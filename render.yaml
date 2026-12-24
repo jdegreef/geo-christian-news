@@ -4,7 +4,7 @@ services:
     type: web
     runtime: docker
     rootDir: backend
-    plan: starter
+    plan: 0.5c-512mb
     healthCheckPath: /api/health/
     autoDeployTrigger: checksPass
     # One command: Render does not run this through a shell, so `&&` would fail.
@@ -22,7 +22,7 @@ services:
     type: web
     runtime: node
     rootDir: frontend
-    plan: starter
+    plan: 0.5c-512mb
     autoDeployTrigger: checksPass
     buildCommand: npm ci --include=dev && npm run build
     startCommand: npm start
@@ -37,4 +37,4 @@ services:
 
 databases:
   - name: geo-news-db
-    plan: basic-256mb
+    plan: 0.1c-256mb
