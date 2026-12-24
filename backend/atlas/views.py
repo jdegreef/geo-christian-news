@@ -1,0 +1,107 @@
+from django.db import connection
+from django.http import Http404
+from rest_framework.decorators import api_view
+from rest_framework.response import Response
+
+from .models import CountryText, Entry, Story
+
+
+def _language(request) -> str:
+    return request.query_params.get("language", "en")
+
+
+def _source(source) -> dict:
+    return {
+        "key": source.key,
+        "title": source.title,
+        "publisher": source.publisher,
+        "url": source.url,
+    }
+
+
+def _figure(figure) -> dict:
+    return {
+        "measure": figure.measure,
+        "year": figure.year,
+        "value": float(figure.value),
+        "projection": figure.projection,
+        "source": _source(figure.source),
+    }
+
+
+@api_view(["GET"])
+def health(request):
+    connection.ensure_connection()
+    return Response({"status": "ok"})
+
+
+@api_view(["GET"])
+def countries(request):
+    """Every country with a name in this language, and its figures, for lists and comparisons."""
+    texts = (
+        CountryText.objects.filter(language=_language(request))
+        .select_related("country")
+        .prefetch_related("country__figures__source")
+        .order_by("name")
+    )
+    return Response(
+        [
+            {
+                "slug": text.country.slug,
+                "name": text.name,
+                "headline": text.headline,
+                "figures": [_figure(f) for f in text.country.figures.all()],
+            }
+            for text in texts
+        ]
+    )
+
+
+@api_view(["GET"])
+def country(request, slug):
+    language = _language(request)
+    text = (
+        CountryText.objects.select_related("country")
+        .filter(country__slug=slug, language=language)
+        .first()
+    )
+    if text is None:
+        raise Http404
+    place = text.country
+    entries = list(place.entries.filter(language=language).select_related("source"))
+    figures = place.figures.select_related("source")
+    stories = place.stories.filter(
+        language=language, status=Story.Status.PUBLISHED
+    ).prefetch_related("links")[:10]
+
+    def lines(kind):
+        return [
+            {"label": e.label, "text": e.text, "source": _source(e.source)}
+            for e in entries
+            if e.kind == kind
+        ]
+
+    return Response(
+        {
+            "slug": place.slug,
+            "name": text.name,
+            "headline": text.headline,
+            "summary": text.summary,
+            "figures": [_figure(f) for f in figures],
+            "history": lines(Entry.Kind.HISTORY),
+            "facts": lines(Entry.Kind.FACT),
+            "prayers": list(
+                place.prayers.filter(language=language).values("weekday", "title", "text")
+            ),
+            "stories": [
+                {
+                    "key": s.key,
+                    "date": s.date,
+                    "headline": s.headline,
+                    "summary": s.summary,
+                    "links": [{"publisher": x.publisher, "url": x.url} for x in s.links.all()],
+                }
+                for s in stories
+            ],
+        }
+    )

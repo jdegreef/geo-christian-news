@@ -1,0 +1,14 @@
+# Conventions
+
+See README.md for the layout and commands.
+
+- **Every fact has a source.** The database refuses a figure, history line or sermon fact without one. Prefer primary or scholarly sources; do not cite Wikipedia.
+- **When sources disagree, show both** and say so. Do not average them.
+- **News needs a human reviewer.** Stories load as drafts, and the database refuses a published story with no reviewer. Do not add a way around this, including for AI translations.
+- **Protect people.** In news about persecution or violence, leave out names of victims and villages, and anything that could identify a believer at risk.
+- **Summarise and link.** Never copy an article's text.
+- **Check the licence before adding data**, and record it under `terms` in `sources.json`. Joshua Project bars revenue-generating use and large-scale republishing without permission, so its figures are not used here.
+- **This repository is public.** No secrets, private contacts or unpublished sensitive reports.
+- **No silent English.** Text missing in a language is left out, not shown in English.
+- Use logical CSS (`margin-inline-start`, not `margin-left`) so right-to-left languages work.
+- `frontend/local-plugins/` is a vendored MIT-licensed plugin copied from Ochorus. Do not edit it.

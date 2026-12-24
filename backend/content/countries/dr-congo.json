@@ -1,0 +1,29 @@
+{
+  "iso2": "CD",
+  "figures": [
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 96.3,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 95.9,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 72,
+      "source": "open-doors-2026"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "DR Congo"
+    }
+  }
+}

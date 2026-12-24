@@ -1,0 +1,21 @@
+import { expect, test } from '@playwright/test';
+
+test('a reader goes from the home page to a country and compares it', async ({ page }) => {
+	await page.goto('/');
+	await page.getByRole('link', { name: 'Nigeria', exact: true }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toContainText('93 million Christians');
+	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
+	await page.getByRole('button', { name: 'Pressure on Christians' }).click();
+	await expect(page.getByText('No score', { exact: true })).toHaveCount(2);
+});
+
+test('draft news stays off the page', async ({ page }) => {
+	await page.goto('/countries/nigeria');
+	await expect(page.getByRole('heading', { name: 'In the news' })).toHaveCount(0);
+});
+
+test('a country with only figures still works, and an unknown one is a 404', async ({ page }) => {
+	await page.goto('/countries/ghana');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ghana');
+	expect((await page.goto('/countries/atlantis'))?.status()).toBe(404);
+});

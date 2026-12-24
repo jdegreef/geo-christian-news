@@ -1,0 +1,8 @@
+build/
+.svelte-kit/
+src/lib/paraglide/
+package-lock.json
+project.inlang/cache/
+local-plugins/
+test-results/
+playwright-report/

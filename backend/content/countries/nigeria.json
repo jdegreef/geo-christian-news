@@ -1,0 +1,129 @@
+{
+  "iso2": "NG",
+  "figures": [
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 43.4,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 31.6,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 89,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 93000000,
+      "source": "pew-nigeria"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 56,
+      "source": "pew-nigeria"
+    },
+    {
+      "measure": "christian_growth",
+      "year": 2020,
+      "value": 25,
+      "source": "pew-nigeria"
+    },
+    {
+      "measure": "muslim_growth",
+      "year": 2020,
+      "value": 32,
+      "source": "pew-nigeria"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Nigeria",
+      "headline": "Nigeria has 93 million Christians, and even more Muslims",
+      "summary": "It has the world’s sixth-largest Christian population and fifth-largest Muslim population. No other country is in the top ten for both.",
+      "history": [
+        {
+          "label": "1859",
+          "text": "Missionary Henry Townsend starts Iwe Irohin, described as Nigeria’s first newspaper.",
+          "source": "dacb-townsend"
+        },
+        {
+          "label": "1864",
+          "text": "Samuel Ajayi Crowther, once sold into slavery as a boy, is appointed an Anglican bishop.",
+          "source": "bu-crowther"
+        },
+        {
+          "label": "1884",
+          "text": "The whole Bible is published in Yoruba.",
+          "source": "wycliffe-crowther"
+        },
+        {
+          "label": "1982",
+          "text": "Nigerian mission agencies form a national network, NEMA. It now has 159 member agencies.",
+          "source": "missio-nexus"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Nigeria is the only country in the world’s top ten for both Christian and Muslim population.",
+          "source": "pew-nigeria"
+        },
+        {
+          "text": "Nigeria had about 93 million Christians in 2020, up 25% in ten years.",
+          "source": "pew-nigeria"
+        },
+        {
+          "text": "Nigerian mission agencies count about 15,600 missionaries. Nigeria sends as well as receives.",
+          "source": "missio-nexus"
+        },
+        {
+          "text": "Of the 4,849 Christians that Open Doors recorded as killed for their faith worldwide in a year, 3,490 were in Nigeria (October 2024 to September 2025).",
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "The whole Bible has been available in Yoruba since 1884.",
+          "source": "wycliffe-crowther"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for tens of millions of Nigerian believers. Ask that churches grow in depth as well as number."
+        },
+        {
+          "title": "For the bereaved",
+          "text": "Ask God to comfort families who have lost loved ones and homes to violence, and to bring them safely back."
+        },
+        {
+          "title": "For Muslim and Christian neighbours",
+          "text": "Pray for friendship, fairness and courage in towns where both live side by side."
+        },
+        {
+          "title": "For those who have not heard",
+          "text": "Pray for communities with few Christians of their own, and for workers who will love them well."
+        },
+        {
+          "title": "For Nigerian missionaries",
+          "text": "Nigeria’s mission network counts about 15,600 workers. Pray for their safety, support and families."
+        },
+        {
+          "title": "For leaders and justice",
+          "text": "Pray for honest government, peaceful elections and fair trials for those accused of violence."
+        },
+        {
+          "title": "For the young",
+          "text": "Pray for good schools, honest work and a living faith for Nigeria’s young people."
+        }
+      ]
+    }
+  }
+}

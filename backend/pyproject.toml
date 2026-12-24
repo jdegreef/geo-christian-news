@@ -1,0 +1,26 @@
+[project]
+name = "geo-christian-news-backend"
+version = "0.1.0"
+description = "Django + DRF API for country profiles, sourced figures, history and news."
+requires-python = ">=3.12"
+dependencies = [
+    "dj-database-url>=3.1",
+    "django>=6.0",
+    "djangorestframework>=3.17",
+    "gunicorn>=26.0",
+    "psycopg[binary]>=3.3",
+    "whitenoise>=6.12",
+]
+
+[dependency-groups]
+dev = ["ruff>=0.15"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["**/migrations/**"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "DJ"]

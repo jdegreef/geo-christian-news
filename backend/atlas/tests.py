@@ -1,0 +1,109 @@
+from django.contrib.auth import get_user_model
+from django.core.management import call_command
+from django.db import IntegrityError, transaction
+from django.test import TestCase
+from django.urls import reverse
+from django.utils import timezone
+
+from .models import Figure, Story
+
+
+class ContentTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("load_content", verbosity=0)
+        cls.editor = get_user_model().objects.create_superuser("editor", password="x")
+
+    def nigeria(self, **params):
+        return self.client.get("/api/countries/nigeria/", params)
+
+    def publish(self, **filters):
+        Story.objects.filter(**filters).update(
+            status="published", reviewed_by=self.editor, reviewed_at=timezone.now()
+        )
+
+    def test_country_page_carries_a_source_for_every_claim(self):
+        body = self.nigeria().json()
+        claims = body["figures"] + body["history"] + body["facts"]
+        self.assertTrue(claims)
+        self.assertTrue(all(c["source"]["url"].startswith("https://") for c in claims))
+        self.assertEqual(len(body["prayers"]), 7)
+
+    def test_drafts_are_not_public(self):
+        self.assertTrue(Story.objects.exists())
+        self.assertEqual(self.nigeria().json()["stories"], [])
+
+    def test_a_story_cannot_be_published_without_a_reviewer(self):
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            Story.objects.update(status="published")
+
+    def test_admin_publish_records_the_reviewer(self):
+        self.client.force_login(self.editor)
+        story = Story.objects.get(key="plateau-arrests")
+        self.client.post(
+            reverse("admin:atlas_story_changelist"),
+            {"action": "publish", "_selected_action": [story.pk]},
+        )
+        story.refresh_from_db()
+        self.assertEqual(story.reviewed_by, self.editor)
+        self.assertEqual([s["key"] for s in self.nigeria().json()["stories"]], ["plateau-arrests"])
+
+    def test_admin_does_not_publish_a_story_with_no_link(self):
+        self.client.force_login(self.editor)
+        story = Story.objects.get(key="plateau-arrests")
+        story.links.all().delete()
+        self.client.post(
+            reverse("admin:atlas_story_changelist"),
+            {"action": "publish", "_selected_action": [story.pk]},
+        )
+        story.refresh_from_db()
+        self.assertEqual(story.status, "draft")
+
+    def edit(self, story, **changes):
+        link = story.links.first()
+        data = {
+            "key": story.key,
+            "language": story.language,
+            "countries": [c.pk for c in story.countries.all()],
+            "date": story.date,
+            "headline": story.headline,
+            "summary": story.summary,
+            "links-TOTAL_FORMS": 1,
+            "links-INITIAL_FORMS": 1,
+            "links-0-id": link.pk,
+            "links-0-story": story.pk,
+            "links-0-publisher": link.publisher,
+            "links-0-url": link.url,
+        } | changes
+        response = self.client.post(reverse("admin:atlas_story_change", args=[story.pk]), data)
+        self.assertEqual(response.status_code, 302)
+        story.refresh_from_db()
+        return story.status
+
+    def test_editing_a_published_story_sends_it_back_for_review(self):
+        self.client.force_login(self.editor)
+        story = Story.objects.get(key="plateau-arrests")
+        for change in ({"summary": "New"}, {"links-0-url": "https://example.org/other"}):
+            self.publish(pk=story.pk)
+            story.refresh_from_db()
+            self.assertEqual(self.edit(story, **change), "draft")
+        self.publish(pk=story.pk)
+        story.refresh_from_db()
+        self.assertEqual(self.edit(story), "published")
+
+    def test_reloading_keeps_editors_work_and_adds_nothing_twice(self):
+        self.publish(key="plateau-arrests")
+        Story.objects.filter(key="plateau-arrests").update(headline="Edited")
+        figures = Figure.objects.count()
+        call_command("load_content", verbosity=0)
+        self.assertEqual(Figure.objects.count(), figures)
+        story = Story.objects.get(key="plateau-arrests")
+        self.assertEqual((story.status, story.headline), ("published", "Edited"))
+
+    def test_no_silent_english_for_other_languages(self):
+        self.assertEqual(self.nigeria(language="fr").status_code, 404)
+        self.assertEqual(self.client.get("/api/countries/?language=fr").json(), [])
+
+    def test_countries_list_and_health(self):
+        self.assertEqual(len(self.client.get("/api/countries/").json()), 5)
+        self.assertEqual(self.client.get("/api/health/").status_code, 200)

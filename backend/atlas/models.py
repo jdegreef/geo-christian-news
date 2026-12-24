@@ -1,0 +1,181 @@
+"""Countries, and everything we say about them.
+
+Two rules are held by the database, not only by code:
+
+* nothing factual exists without a source (``source`` is never null);
+* a news story cannot be published without a named reviewer.
+
+Text is stored one row per language. A language with no row shows nothing;
+readers are never given English in place of their own language unannounced.
+"""
+
+from django.conf import settings
+from django.db import models
+from django.db.models import Q
+
+
+class Source(models.Model):
+    key = models.SlugField(unique=True)
+    title = models.CharField(max_length=300)
+    publisher = models.CharField(max_length=200)
+    url = models.URLField(max_length=500)
+    terms = models.TextField(blank=True, help_text="What the publisher lets us do with it.")
+
+    class Meta:
+        ordering = ["publisher", "title"]
+
+    def __str__(self):
+        return f"{self.publisher}: {self.title}"
+
+
+class Country(models.Model):
+    slug = models.SlugField(unique=True)
+    iso2 = models.CharField(max_length=2, unique=True)
+
+    class Meta:
+        ordering = ["slug"]
+        verbose_name_plural = "countries"
+
+    def __str__(self):
+        return self.slug
+
+
+class CountryText(models.Model):
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="texts")
+    language = models.CharField(max_length=10)
+    name = models.CharField(max_length=100)
+    headline = models.CharField(max_length=200, blank=True)
+    summary = models.TextField(blank=True)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=["country", "language"], name="one_text_per_language")
+        ]
+
+    def __str__(self):
+        return f"{self.name} ({self.language})"
+
+
+class Figure(models.Model):
+    class Measure(models.TextChoices):
+        CHRISTIANS = "christians", "Number of Christians"
+        CHRISTIAN_SHARE = "christian_share", "Christian share of population (%)"
+        MUSLIM_SHARE = "muslim_share", "Muslim share of population (%)"
+        CHRISTIAN_GROWTH = "christian_growth", "Growth in Christians, 2010 to 2020 (%)"
+        MUSLIM_GROWTH = "muslim_growth", "Growth in Muslims, 2010 to 2020 (%)"
+        PRESSURE = "pressure", "Open Doors pressure score (out of 100)"
+
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="figures")
+    measure = models.CharField(max_length=30, choices=Measure.choices)
+    year = models.PositiveSmallIntegerField()
+    value = models.DecimalField(max_digits=14, decimal_places=2)
+    projection = models.BooleanField(default=False)
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="figures")
+
+    class Meta:
+        ordering = ["measure", "year"]
+        constraints = [
+            # Two sources may disagree about the same year, and both are kept.
+            models.UniqueConstraint(
+                fields=["country", "measure", "year", "source"], name="one_figure_per_source"
+            )
+        ]
+
+    def __str__(self):
+        return f"{self.country} {self.measure} {self.year}"
+
+
+class Entry(models.Model):
+    """A sourced line of text on a country page."""
+
+    class Kind(models.TextChoices):
+        HISTORY = "history", "History"
+        FACT = "fact", "Sermon fact"
+
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="entries")
+    kind = models.CharField(max_length=10, choices=Kind.choices)
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    label = models.CharField(max_length=50, blank=True, help_text="The year, for history.")
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="entries")
+
+    class Meta:
+        ordering = ["order"]
+        verbose_name_plural = "entries"
+        constraints = [
+            models.UniqueConstraint(
+                fields=["country", "kind", "language", "order"], name="one_entry_per_place"
+            )
+        ]
+
+    def __str__(self):
+        return self.text[:60]
+
+
+class Prayer(models.Model):
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="prayers")
+    language = models.CharField(max_length=10)
+    weekday = models.PositiveSmallIntegerField(help_text="0 is Sunday, 6 is Saturday.")
+    title = models.CharField(max_length=120)
+    text = models.TextField()
+
+    class Meta:
+        ordering = ["weekday"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["country", "language", "weekday"], name="one_prayer_per_day"
+            ),
+            models.CheckConstraint(condition=Q(weekday__lte=6), name="weekday_in_week"),
+        ]
+
+    def __str__(self):
+        return self.title
+
+
+class Story(models.Model):
+    class Status(models.TextChoices):
+        DRAFT = "draft", "Draft"
+        PUBLISHED = "published", "Published"
+
+    key = models.SlugField(max_length=100)
+    language = models.CharField(max_length=10)
+    countries = models.ManyToManyField(Country, related_name="stories")
+    date = models.DateField()
+    headline = models.CharField(max_length=200)
+    summary = models.TextField()
+    status = models.CharField(max_length=10, choices=Status.choices, default=Status.DRAFT)
+    reviewed_by = models.ForeignKey(
+        settings.AUTH_USER_MODEL,
+        null=True,
+        blank=True,
+        on_delete=models.PROTECT,
+        related_name="reviewed_stories",
+    )
+    reviewed_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ["-date", "key"]
+        verbose_name_plural = "stories"
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_story_per_language"),
+            models.CheckConstraint(
+                condition=~Q(status="published")
+                | Q(reviewed_by__isnull=False, reviewed_at__isnull=False),
+                name="published_story_was_reviewed",
+            ),
+        ]
+
+    def __str__(self):
+        return self.headline
+
+
+class StoryLink(models.Model):
+    """The report a story summarises. We link to it and never copy it."""
+
+    story = models.ForeignKey(Story, on_delete=models.CASCADE, related_name="links")
+    publisher = models.CharField(max_length=200)
+    url = models.URLField(max_length=500)
+
+    def __str__(self):
+        return self.publisher
