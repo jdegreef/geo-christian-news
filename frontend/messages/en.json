@@ -80,8 +80,6 @@
 	"home_intro": "Christian news, data and history, country by country, with numbers you can check and ways to pray.",
 	"home_explore": "Explore countries",
 	"home_pray": "Pray today",
-	"photo_alt": "A smiling congregation in Uganda holds up books in front of a wooden cross",
-	"photo_credit": "A church gathering in Uganda. Photo: Ochorus",
 	"countries_intro": "Open a country for its numbers, its story and its sources.",
 	"christian_share_short": "{n}% Christian in {year}",
 	"compare_intro": "See how countries differ, one measure at a time.",
@@ -112,5 +110,11 @@
 	"about_country": "About {name}",
 	"tagline": "One church. Every nation.",
 	"photo_by": "Photo:",
-	"gallery": "In pictures"
+	"gallery": "In pictures",
+	"photos": "Photos",
+	"photo_previous": "Previous photo",
+	"photo_next": "Next photo",
+	"photo_pause": "Pause the photos",
+	"photo_play": "Play the photos",
+	"photo_count": "{n} of {total}"
 }

@@ -39,6 +39,8 @@ export interface Photo {
 	file: string;
 	width: number;
 	height: number;
+	/** What to keep in view when the photo is cropped, as a CSS object-position. */
+	focus: string;
 	alt: string;
 	caption: string;
 	credit: string;

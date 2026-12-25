@@ -1,17 +1,21 @@
 import { api } from '#lib/server/api.ts';
-import type { CountryCard, CountryPrayers } from '#lib/types.ts';
+import type { CountryCard, CountryPrayers, Photo } from '#lib/types.ts';
 
-const WEEK = 7 * 24 * 60 * 60 * 1000;
+const DAY = 24 * 60 * 60 * 1000;
 
 export const load = async ({ fetch }) => {
-	const [countries, prayers] = await Promise.all([
+	const [countries, prayers, photos] = await Promise.all([
 		api<CountryCard[]>(fetch, 'countries/'),
-		api<CountryPrayers[]>(fetch, 'prayers/')
+		api<CountryPrayers[]>(fetch, 'prayers/'),
+		api<Photo[]>(fetch, 'home-photos/')
 	]);
+	// A different photo opens the page each day.
+	const first = Math.floor(Date.now() / DAY) % photos.length || 0;
 	return {
+		photos: [...photos.slice(first), ...photos.slice(0, first)],
 		countries,
 		// The countries take turns, a week each.
-		pray: prayers.at(Math.floor(Date.now() / WEEK) % prayers.length),
+		pray: prayers.at(Math.floor(Date.now() / (7 * DAY)) % prayers.length),
 		weekday: new Date().getUTCDay()
 	};
 };

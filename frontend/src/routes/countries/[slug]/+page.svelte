@@ -3,7 +3,6 @@
 	import Gallery from '#lib/Gallery.svelte';
 	import HundredPeople from '#lib/HundredPeople.svelte';
 	import PageHead from '#lib/PageHead.svelte';
-	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
 	import { localWeekday, shortDate } from '#lib/dates.svelte.ts';
@@ -148,15 +147,7 @@
 {/snippet}
 
 {#if lead}
-	<PhotoHero
-		src="{folder}/{lead.file}"
-		width={lead.width}
-		height={lead.height}
-		alt={lead.alt}
-		children={words}
-	>
-		{#snippet credit()}{lead.caption}<br /><PhotoCredit photo={lead} />{/snippet}
-	</PhotoHero>
+	<PhotoHero photos={[lead]} {folder} children={words} />
 {:else}
 	<section class="band"><div class="plain col">{@render words()}</div></section>
 {/if}

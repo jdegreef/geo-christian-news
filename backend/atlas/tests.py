@@ -1,3 +1,4 @@
+from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core.management import call_command
 from django.db import IntegrityError, transaction
@@ -6,7 +7,7 @@ from django.urls import reverse
 from django.utils import timezone
 
 from .management.commands import load_content
-from .models import Country, Entry, Figure, Source, Story
+from .models import Country, Entry, Figure, Photo, Source, Story
 
 
 class ContentTests(TestCase):
@@ -45,23 +46,34 @@ class ContentTests(TestCase):
         self.assertIs(french["finished"], False)
 
     def test_photos_come_with_credit_in_the_readers_language_only(self):
-        photo = {
+        fields = {
+            "country": Country.objects.get(slug="nigeria"),
+            "order": 100,
             "file": "lagos",
             "width": 1600,
             "height": 1000,
             "credit": "A Photographer",
             "license": "CC BY 4.0",
             "source_url": "https://example.org/lagos",
-            "languages": {"en": {"alt": "A street", "caption": "Lagos"}},
         }
-        load = load_content.Command().load_photos
-        load("nigeria", [dict(photo)])
-        shown = self.nigeria().json()["photos"]
-        self.assertEqual([p["credit"] for p in shown], ["A Photographer"])
-        load("nigeria", [{**photo, "languages": {"fr": {"alt": "Rue", "caption": "Lagos"}}}])
-        self.assertEqual(self.nigeria().json()["photos"], [])
+        photo = Photo.objects.create(**fields)
+        photo.texts.create(language="en", alt="A street", caption="Lagos")
+        self.assertEqual(self.nigeria().json()["photos"][-1]["credit"], "A Photographer")
+        self.assertEqual(self.client.get("/api/home-photos/?language=fr").json(), [])
         with self.assertRaises(IntegrityError), transaction.atomic():
-            load("nigeria", [{**photo, "credit": ""}])
+            Photo.objects.create(**{**fields, "order": 101, "credit": ""})
+
+    def test_home_photos_are_not_a_countrys(self):
+        home = self.client.get("/api/home-photos/").json()
+        self.assertTrue(home)
+        self.assertTrue(all(p["credit"] and p["license"] and p["alt"] for p in home))
+
+    def test_every_photo_has_its_files(self):
+        folder = settings.BASE_DIR.parent / "frontend/static/photos"
+        for photo in Photo.objects.select_related("country"):
+            for size in (800, 1600):
+                name = photo.country.slug if photo.country else "home"
+                self.assertTrue((folder / name / f"{photo.file}-{size}.webp").exists(), photo)
 
     def test_every_country_has_sourced_facts_and_valid_figures(self):
         for country in Country.objects.all():

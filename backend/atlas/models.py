@@ -147,13 +147,23 @@ class Prayer(models.Model):
 
 
 class Photo(models.Model):
-    """A photo on a country page. The files are in frontend/static/photos/<slug>/."""
+    """A photo on a country page, or on the home page if it has no country.
 
-    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="photos")
+    The files are in frontend/static/photos/<slug>/, or in home/.
+    """
+
+    country = models.ForeignKey(
+        Country, null=True, blank=True, on_delete=models.CASCADE, related_name="photos"
+    )
     order = models.PositiveSmallIntegerField()
     file = models.SlugField(help_text="The file name, without its size and ending.")
     width = models.PositiveSmallIntegerField()
     height = models.PositiveSmallIntegerField()
+    focus = models.CharField(
+        max_length=20,
+        default="50% 15%",
+        help_text="What to keep in view when the photo is cropped: across, then down.",
+    )
     credit = models.CharField(max_length=200)
     license = models.CharField(max_length=100)
     license_url = models.URLField(max_length=500, blank=True)
@@ -163,6 +173,11 @@ class Photo(models.Model):
         ordering = ["order"]
         constraints = [
             models.UniqueConstraint(fields=["country", "order"], name="one_photo_per_place"),
+            models.UniqueConstraint(
+                fields=["order"],
+                condition=Q(country__isnull=True),
+                name="one_home_photo_per_place",
+            ),
             models.CheckConstraint(
                 condition=~Q(credit="") & ~Q(license="") & ~Q(source_url=""),
                 name="photo_has_credit_and_licence",
@@ -170,7 +185,7 @@ class Photo(models.Model):
         ]
 
     def __str__(self):
-        return f"{self.country} {self.file}"
+        return f"{self.country or 'home'} {self.file}"
 
 
 class PhotoText(models.Model):

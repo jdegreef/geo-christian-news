@@ -43,8 +43,8 @@ class Command(BaseCommand):
         country_files = sorted((CONTENT / "countries").glob("*.json"))
         for path in country_files:
             self.load_country(path.stem, read(path))
-            photos = CONTENT / "photos" / path.name
-            self.load_photos(path.stem, read(photos) if photos.exists() else [])
+            self.load_photos(path.stem, Country.objects.get(slug=path.stem))
+        self.load_photos("home", None)
 
         created = sum(
             self.load_story(path.stem, read(path))
@@ -90,10 +90,11 @@ class Command(BaseCommand):
                 for day, prayer in enumerate(text.get("prayers", []))
             )
 
-    def load_photos(self, slug, photos):
-        country = Country.objects.get(slug=slug)
-        country.photos.all().delete()
-        for order, fields in enumerate(photos):
+    def load_photos(self, name, country):
+        """Photos of a country, or of the home page if `country` is None."""
+        path = CONTENT / "photos" / f"{name}.json"
+        Photo.objects.filter(country=country).delete()
+        for order, fields in enumerate(read(path) if path.exists() else []):
             texts = fields.pop("languages")
             photo = Photo.objects.create(country=country, order=order, **fields)
             PhotoText.objects.bulk_create(

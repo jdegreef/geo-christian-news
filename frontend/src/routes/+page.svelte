@@ -14,14 +14,13 @@
 
 <PageHead title={m.tagline()} description={m.home_intro()} />
 
-<PhotoHero src="/photos/uganda-church" width={1600} height={1045} alt={m.photo_alt()}>
+<PhotoHero photos={data.photos} folder="/photos/home">
 	<h1>{m.tagline()}</h1>
 	<p class="lead">{m.home_intro()}</p>
 	<div class="actions">
 		<a class="btn light" href={localizeHref('/countries')}>{m.home_explore()}</a>
 		<a class="btn clear" href={localizeHref('/pray')}>{m.home_pray()}</a>
 	</div>
-	{#snippet credit()}{m.photo_credit()}{/snippet}
 </PhotoHero>
 
 <section class="section">

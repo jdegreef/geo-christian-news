@@ -52,3 +52,22 @@ test('the menu reaches every section, and opens and closes on a phone', async ({
 	await expect(page).toHaveURL(/\/compare$/);
 	await expect(button).toHaveAttribute('aria-expanded', 'false');
 });
+
+test('the home page photos move by themselves, and stop when the reader takes over', async ({
+	page
+}) => {
+	await page.goto('/');
+	const photos = page.getByRole('group', { name: 'Photos' });
+	await expect(photos).toContainText(/^\s*2 of/, { timeout: 10_000 });
+	await photos.getByRole('button', { name: 'Next photo' }).click();
+	await expect(photos.getByRole('button', { name: 'Play the photos' })).toBeVisible();
+	await expect(page.locator('main img[aria-hidden=false]')).toHaveCount(1);
+	await expect(page.locator('main img[aria-hidden=false]')).toHaveAttribute('alt', /.+/);
+});
+
+test('the home page photos stay still for a reader who asks for less motion', async ({ page }) => {
+	await page.emulateMedia({ reducedMotion: 'reduce' });
+	await page.goto('/');
+	await expect(page.getByRole('button', { name: 'Play the photos' })).toBeVisible();
+	await expect(page.locator('main section:first-of-type img')).toHaveCount(1);
+});
