@@ -97,9 +97,9 @@
   {
     "file": "kenya-kericho",
     "width": 1600,
-    "height": 1229,
-    "focus": "85% 45%",
-    "credit": "Edmund Sumner",
+    "height": 823,
+    "focus": "85% 30%",
+    "credit": "Edmund Sumner (cropped)",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source_url": "https://commons.wikimedia.org/wiki/File:Sacred_Heart_Cathedral_of_Kericho_Kenya_by_John_Macaslan_and_Partners_Image_edmund_sumner.jpg",
@@ -338,6 +338,7 @@
     "file": "uganda-watoto-choir",
     "width": 1600,
     "height": 1067,
+    "focus": "45% 45%",
     "credit": "Namwanje Sauyah",
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -347,13 +348,13 @@
         "alt": "A large choir in bright dresses sings on a stage",
         "caption": "The Watoto Church choir sings in Kampala, Uganda"
       }
-    },
-    "focus": "45% 45%"
+    }
   },
   {
     "file": "taiwan-christmas-choir",
     "width": 1600,
     "height": 1067,
+    "focus": "46% 25%",
     "credit": "Lin Yen Ting / Office of the President, Republic of China (Taiwan)",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
@@ -363,13 +364,13 @@
         "alt": "Women in white and red choir robes sing in church",
         "caption": "A choir sings at Christmas in a church in Taiwan"
       }
-    },
-    "focus": "46% 25%"
+    }
   },
   {
     "file": "germany-pentecost",
     "width": 1600,
     "height": 1200,
+    "focus": "62% 45%",
     "credit": "Gerda Arendt",
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -379,13 +380,13 @@
         "alt": "A choir and orchestra perform in a painted church in front of a seated congregation",
         "caption": "An ecumenical Pentecost service in Idstein, Germany"
       }
-    },
-    "focus": "62% 45%"
+    }
   },
   {
     "file": "dr-congo-kinshasa-worship",
     "width": 1600,
     "height": 1009,
+    "focus": "38% 70%",
     "credit": "Dorisbon",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -395,7 +396,38 @@
         "alt": "A preacher on a blue stage faces a hall filled with people on two levels",
         "caption": "A packed church in Kinshasa, DR Congo"
       }
+    }
+  },
+  {
+    "file": "new-zealand-lake-tekapo",
+    "width": 1600,
+    "height": 833,
+    "focus": "42% 30%",
+    "credit": "Bernard Spragg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sunset_Church_Lake_Tekapo._NZ_(9995066593).jpg",
+    "languages": {
+      "en": {
+        "alt": "A small stone church glows in the evening light, with mountains behind",
+        "caption": "Church of the Good Shepherd, Lake Tekapo, New Zealand"
+      }
+    }
+  },
+  {
+    "file": "ecuador-quito",
+    "width": 1600,
+    "height": 1029,
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco,_Quito,_Ecuador,_2015-07-22,_DD_217-219_HDR.JPG",
+    "languages": {
+      "en": {
+        "alt": "A long white and gold church lit up at night across a cobbled square",
+        "caption": "The Church of San Francisco in Quito, Ecuador"
+      }
     },
-    "focus": "38% 70%"
+    "focus": "48% 45%"
   }
 ]
