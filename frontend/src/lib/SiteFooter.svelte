@@ -1,0 +1,76 @@
+<script lang="ts">
+	import { SECTIONS } from '#lib/nav.ts';
+	import { m } from '#lib/paraglide/messages.js';
+	import { localizeHref } from '#lib/paraglide/runtime.js';
+</script>
+
+<footer>
+	<div class="grid col">
+		<div>
+			<p class="name">{m.site_name()}</p>
+			<p class="small muted">{m.footer_tagline()}</p>
+		</div>
+		<nav aria-labelledby="footer-explore">
+			<h2 id="footer-explore">{m.footer_explore()}</h2>
+			<ul>
+				{#each SECTIONS as section (section.path)}
+					<li><a href={localizeHref(section.path)}>{section.label()}</a></li>
+				{/each}
+			</ul>
+		</nav>
+		<nav aria-labelledby="footer-family">
+			<h2 id="footer-family">{m.footer_family()}</h2>
+			<ul>
+				<li><a href="https://ochorus.com/">Ochorus</a><br />{m.footer_ochorus()}</li>
+				<li><a href="https://openwordbible.org/">Open Word Bible</a><br />{m.footer_owb()}</li>
+			</ul>
+		</nav>
+	</div>
+</footer>
+
+<style>
+	footer {
+		position: relative;
+		background: var(--surface-2);
+		border-block-start: 1px solid var(--border);
+	}
+	/* Ochorus's footer edge: indigo running into gold. */
+	footer::before {
+		content: '';
+		position: absolute;
+		inset: 0 0 auto;
+		height: 2px;
+		background: linear-gradient(90deg, var(--accent) 55%, var(--gold));
+	}
+	.grid {
+		display: grid;
+		gap: 2rem;
+		padding-block: 2.5rem;
+	}
+	.name {
+		font: 600 var(--fs-h3) / 1.3 var(--font-display);
+		margin-block-end: 0.25rem;
+	}
+	h2 {
+		margin-block-end: 0.5rem;
+		font: 600 var(--fs-small) / 1.5 var(--font-sans);
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+	}
+	li {
+		font-size: var(--fs-small);
+		line-height: 1.5;
+		color: var(--muted);
+		padding-block: 0.3rem;
+	}
+	li a {
+		display: inline-block;
+		padding-block: 0.15rem;
+		color: var(--text);
+	}
+	@media (min-width: 768px) {
+		.grid {
+			grid-template-columns: 1.4fr 0.8fr 1.1fr;
+		}
+	}
+</style>
