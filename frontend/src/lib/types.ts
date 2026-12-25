@@ -28,11 +28,25 @@ export interface Line {
 	source: Source;
 }
 
+export interface Prayer {
+	weekday: number;
+	title: string;
+	text: string;
+}
+
+export interface CountryPrayers {
+	slug: string;
+	name: string;
+	/** Search engines may list the country. */
+	finished: boolean;
+	prayers: Prayer[];
+}
+
 export interface Country extends CountryCard {
 	summary: string;
 	history: Line[];
 	facts: Line[];
-	prayers: { weekday: number; title: string; text: string }[];
+	prayers: Prayer[];
 	stories: {
 		key: string;
 		date: string;

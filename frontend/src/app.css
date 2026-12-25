@@ -1,28 +1,90 @@
+/* The look is shared with Ochorus (ochorus.com): same colour tokens, typefaces,
+   type scale and corner sizes, under the same names. Light is Ochorus's "Paper"
+   and dark its "Lamplight"; the page follows the reader's device. Use a token for
+   every colour. Gold is for ornament, never for text. */
+@import '@fontsource-variable/fraunces';
+@import '@fontsource-variable/hanken-grotesk';
+
 :root {
 	color-scheme: light dark;
-	--bg: light-dark(#fff, #0d1233);
-	--ink: light-dark(#171c45, #eef0ff);
-	--soft: light-dark(#4a5080, #b9c0ec);
-	--line: light-dark(#c9cdea, #343c7c);
-	--field: light-dark(#e3e6fa, #171e52);
-	--deep: light-dark(#232f86, #182063);
-	--mid: #6f7fd8;
-	--hot: light-dark(#c4361f, #ff8b73);
+	--bg: light-dark(#faf6ef, #16130f);
+	--surface: light-dark(#ffffff, #201b15);
+	--surface-2: light-dark(#f4eee3, #2a241c);
+	--band: light-dark(#f1e8d8, #1d1914);
+	--text: light-dark(#221c15, #ece3d4);
+	--muted: light-dark(#6e6358, #ab9f8b);
+	--accent: light-dark(#3f3d9a, #9c9af2);
+	--accent-contrast: light-dark(#ffffff, #16130f);
+	--accent-soft: light-dark(#ecebf7, #221f33);
+	--accent-soft-border: light-dark(#d9d7f0, #36324f);
+	--gold: light-dark(#b07d22, #e0b45c);
+	--border: light-dark(#e8dfcf, #2d261d);
+	--border-strong: light-dark(#968462, #7c7060);
+	--danger: light-dark(#b23a48, #e8857a);
+	--shadow-card: 0 6px 20px -12px light-dark(rgb(90 70 40 / 0.35), rgb(0 0 0 / 0.55));
+	--shadow-popover: 0 10px 30px light-dark(rgb(90 70 40 / 0.18), rgb(0 0 0 / 0.4));
+
+	--hue-indigo: light-dark(#3f3d9a, #9c9af2);
+	--hue-indigo-soft: light-dark(#ecebf7, #221f33);
+	--hue-oxblood: light-dark(#8a2f2a, #ec958a);
+	--hue-oxblood-soft: light-dark(#f7e7e3, #33201d);
+	--hue-cypress: light-dark(#2c5a43, #8ecaa8);
+	--hue-cypress-soft: light-dark(#e3efe7, #1a2a21);
+	--hue-ochre: light-dark(#7d5512, #e0b45c);
+	--hue-ochre-soft: light-dark(#f6ecd8, #2e2515);
+	--hue-slate: light-dark(#38557a, #9fbfe0);
+	--hue-slate-soft: light-dark(#e5ecf3, #1b2531);
+	--hue-plum: light-dark(#6b3a5e, #d8a5ca);
+	--hue-plum-soft: light-dark(#f3e7f0, #2e1f2a);
+
+	--font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+	--font-sans: 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+	--fs-eyebrow: 0.75rem;
+	--fs-small: 0.875rem;
+	--fs-body: 1rem;
+	--fs-h3: 1.25rem;
+	--fs-h2: 1.563rem;
+	--fs-h1: 1.953rem;
+	--fs-display: clamp(2rem, 5vw, 2.75rem);
+	--radius-card: 12px;
+	--radius-sm: 9px;
+	--radius-pill: 9999px;
+	--duration-fast: 150ms;
+	--z-chrome: 40;
+	--z-skip: 100;
+
+	/* The faint paper tooth Ochorus lays over its pages. */
+	--grain: image-set(url('/textures/grain-paper.png') 1x, url('/textures/grain-paper@2x.png') 2x);
+	accent-color: var(--accent);
 }
+@media (prefers-color-scheme: dark) {
+	:root {
+		--grain: image-set(url('/textures/grain-light.png') 1x, url('/textures/grain-light@2x.png') 2x);
+	}
+}
+@media (max-width: 639.98px) {
+	:root {
+		--fs-eyebrow: 0.8125rem;
+	}
+}
+
 *,
-*::before {
+*::before,
+*::after {
 	box-sizing: border-box;
 	min-width: 0;
 }
+html {
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+	/* The sticky menu bar must not cover what a link jumps to. */
+	scroll-padding-top: 5rem;
+}
 body {
 	margin: 0;
-	background: var(--bg);
-	color: var(--ink);
-	font:
-		400 17px/1.5 'Alegreya Sans',
-		'Noto Sans',
-		system-ui,
-		sans-serif;
+	background: var(--bg) var(--grain);
+	color: var(--text);
+	font: 400 var(--fs-body) / 1.65 var(--font-sans);
 }
 h1,
 h2,
@@ -38,72 +100,148 @@ ul,
 ol {
 	list-style: none;
 }
-h1 {
-	font-size: clamp(34px, 5vw, 52px);
-	line-height: 1.05;
-	font-weight: 800;
+h1,
+h2,
+h3 {
+	font-family: var(--font-display);
+	font-weight: 600;
 	text-wrap: balance;
+	overflow-wrap: break-word;
+}
+h1 {
+	font-size: var(--fs-display);
+	line-height: 1.1;
+	letter-spacing: -0.018em;
 }
 h2 {
-	font-size: clamp(28px, 3.4vw, 38px);
-	line-height: 1.1;
-	font-weight: 800;
-	text-wrap: balance;
-	margin-block-end: 20px;
+	font-size: var(--fs-h2);
+	line-height: 1.2;
 }
 h3 {
-	font-size: 20px;
-	line-height: 1.25;
-	font-weight: 700;
+	font-size: var(--fs-h3);
+	line-height: 1.3;
 }
 p {
 	max-width: 66ch;
 }
 a {
-	color: inherit;
-	text-underline-offset: 3px;
+	color: var(--accent);
+	text-decoration: none;
 }
-small,
-.src {
-	font-size: 14px;
-	color: var(--soft);
-}
-.deep small {
-	color: #d5daff;
+a:hover {
+	text-decoration: underline;
 }
 :focus-visible {
-	outline: 3px solid var(--hot);
+	outline: 2px solid var(--accent);
 	outline-offset: 2px;
 }
-.band {
-	padding-block: clamp(32px, 5vw, 68px);
-	padding-inline: max(5vw, 16px);
+::selection {
+	background: color-mix(in srgb, var(--accent) 24%, transparent);
 }
-.in {
-	max-width: 1240px;
+
+.col {
+	width: 100%;
+	max-width: 76rem;
 	margin-inline: auto;
+	padding-inline: 1.25rem;
 }
-.deep {
-	background: var(--deep);
-	color: #fff;
+.section {
+	padding-block: 3.5rem;
 }
-.field {
-	background: var(--field);
+.band {
+	background: var(--band) var(--grain);
 }
-button {
-	font-family: inherit;
-	font-size: 16px;
-	font-weight: 700;
-	line-height: 1.2;
-	color: var(--ink);
-	background: none;
-	border: 2px solid var(--ink);
-	border-radius: 4px;
+.section-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: end;
+	justify-content: space-between;
+	gap: 0.25rem 1rem;
+	margin-block-end: 1.5rem;
+}
+.section-head p {
+	margin-block-start: 0.25rem;
+}
+.section-head > a {
+	font-size: var(--fs-small);
+	font-weight: 600;
+	padding-block: 0.5rem;
+}
+.muted {
+	color: var(--muted);
+}
+.small {
+	font-size: var(--fs-small);
+	line-height: 1.5;
+}
+.source {
+	font-size: var(--fs-small);
+	line-height: 1.5;
+	color: var(--muted);
+	text-decoration: underline;
+	text-decoration-color: var(--border-strong);
+	text-underline-offset: 3px;
+}
+.source:hover {
+	color: var(--text);
+}
+.eyebrow {
+	font: 600 var(--fs-eyebrow) / 1.4 var(--font-sans);
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+}
+.card {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-card);
+}
+
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
 	min-height: 44px;
-	padding: 8px 16px;
+	padding: 0.6rem 1.1rem;
+	border: 1px solid var(--border);
+	border-radius: var(--radius-sm);
+	background: var(--surface-2);
+	color: var(--text);
+	font: 600 var(--fs-body) / 1.4 var(--font-sans);
 	cursor: pointer;
+	transition:
+		background var(--duration-fast),
+		border-color var(--duration-fast);
 }
-button[aria-pressed='true'] {
-	background: var(--ink);
-	color: var(--bg);
+.btn:hover {
+	background: var(--surface);
+	border-color: var(--accent-soft-border);
+	text-decoration: none;
+}
+.btn-primary {
+	background: var(--accent-soft);
+	color: var(--accent);
+	border-color: var(--accent-soft-border);
+}
+.btn-primary:hover {
+	background: var(--accent-soft);
+	border-color: var(--accent);
+}
+.btn-solid,
+.btn-solid:hover {
+	background: var(--accent);
+	color: var(--accent-contrast);
+	border-color: var(--accent);
+}
+.btn-solid:hover {
+	background: color-mix(in srgb, var(--accent) 86%, var(--text));
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		transition-duration: 0.01ms !important;
+		animation-duration: 0.01ms !important;
+	}
 }
