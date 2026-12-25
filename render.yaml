@@ -43,3 +43,5 @@ services:
 databases:
   - name: church-observer-db
     plan: 0.1c-256mb
+    diskSizeGB: 1 # can grow later, but never shrink
+    ipAllowList: [] # reachable only from our own Render services
