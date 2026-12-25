@@ -84,13 +84,13 @@
 		display: block;
 		height: 1.1rem;
 		border-radius: var(--radius-pill);
-		background: var(--accent);
+		background: var(--bar);
 	}
 	.on {
 		font-weight: 700;
 	}
 	.on i {
-		background: var(--hue-cypress);
+		background: var(--bar-strong);
 	}
 	li span:last-child {
 		text-align: end;

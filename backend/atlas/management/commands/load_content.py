@@ -11,7 +11,18 @@ from django.conf import settings
 from django.core.management.base import BaseCommand
 from django.db import transaction
 
-from atlas.models import Country, CountryText, Entry, Figure, Prayer, Source, Story, StoryLink
+from atlas.models import (
+    Country,
+    CountryText,
+    Entry,
+    Figure,
+    Photo,
+    PhotoText,
+    Prayer,
+    Source,
+    Story,
+    StoryLink,
+)
 
 CONTENT = settings.BASE_DIR / "content"
 
@@ -32,6 +43,8 @@ class Command(BaseCommand):
         country_files = sorted((CONTENT / "countries").glob("*.json"))
         for path in country_files:
             self.load_country(path.stem, read(path))
+            photos = CONTENT / "photos" / path.name
+            self.load_photos(path.stem, read(photos) if photos.exists() else [])
 
         created = sum(
             self.load_story(path.stem, read(path))
@@ -74,6 +87,17 @@ class Command(BaseCommand):
             Prayer.objects.bulk_create(
                 Prayer(country=country, language=language, weekday=day, **prayer)
                 for day, prayer in enumerate(text.get("prayers", []))
+            )
+
+    def load_photos(self, slug, photos):
+        country = Country.objects.get(slug=slug)
+        country.photos.all().delete()
+        for order, fields in enumerate(photos):
+            texts = fields.pop("languages")
+            photo = Photo.objects.create(country=country, order=order, **fields)
+            PhotoText.objects.bulk_create(
+                PhotoText(photo=photo, language=language, **text)
+                for language, text in texts.items()
             )
 
     def load_story(self, key, data):
