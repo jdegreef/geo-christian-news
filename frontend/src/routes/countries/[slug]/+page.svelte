@@ -81,6 +81,7 @@
 <svelte:head>
 	<title>{country.name} | {m.site_name()}</title>
 	{#if country.summary}<meta name="description" content={country.summary} />{/if}
+	{#if !country.finished}<meta name="robots" content="noindex" />{/if}
 </svelte:head>
 
 <section class="band deep">

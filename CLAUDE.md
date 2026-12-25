@@ -12,3 +12,4 @@ See README.md for the layout and commands.
 - **No silent English.** Text missing in a language is left out, not shown in English.
 - Use logical CSS (`margin-inline-start`, not `margin-left`) so right-to-left languages work.
 - `frontend/local-plugins/` is a vendored MIT-licensed plugin copied from Ochorus. Do not edit it.
+- **No thin pages in Google.** A country page is `noindex` and off the sitemap until its content file says `"finished": true` for that language. Set that only when a person has reviewed the page and asked for it. Never block unfinished pages in `robots.txt`: a crawler that cannot read a page cannot see its `noindex`.

@@ -7,6 +7,8 @@ from .models import Country, CountryText, Entry, Figure, Prayer, Source, Story, 
 class CountryTextInline(admin.StackedInline):
     model = CountryText
     extra = 0
+    # A deploy would undo a change made here; the content file is where to set it.
+    readonly_fields = ["finished"]
 
 
 class FigureInline(admin.TabularInline):
