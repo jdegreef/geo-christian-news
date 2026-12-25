@@ -64,14 +64,31 @@ export interface Country extends CountryCard {
 	prayers: Prayer[];
 	/** The first is the lead photo, at the top of the page. */
 	photos: Photo[];
-	stories: {
-		key: string;
-		date: string;
-		headline: string;
-		summary: string;
-		links: { publisher: string; url: string }[];
-	}[];
+	stories: Story[];
 }
+
+/** A country as a story or search result names it. */
+export interface Place {
+	slug: string;
+	iso2: string;
+	/** Null when the country has no page in the reader's language. */
+	name: string | null;
+}
+
+export interface Story {
+	key: string;
+	date: string;
+	headline: string;
+	summary: string;
+	/** Why it matters. May be empty, and so may the prayer. */
+	background: string;
+	prayer: string;
+	countries: Place[];
+	links: { publisher: string; url: string }[];
+}
+
+export const placeName = (place: Place, locale: string) =>
+	place.name ?? new Intl.DisplayNames(locale, { type: 'region' }).of(place.iso2);
 
 export const figure = (figures: Figure[], measure: string, year?: number) =>
 	figures.find((f) => f.measure === measure && (year === undefined || f.year === year));

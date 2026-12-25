@@ -138,7 +138,7 @@
 			justify-content: end;
 		}
 	}
-	@media (max-width: 767.98px) {
+	@media (max-width: 899.98px) {
 		.bar {
 			grid-template-columns: 1fr auto;
 		}

@@ -58,6 +58,33 @@ def _photos(country, language) -> list[dict]:
     ]
 
 
+def _stories(stories, language) -> list[dict]:
+    """The published ones among ``stories``, newest first.
+
+    A country with no page in this language has no name here; the website names
+    it from its code.
+    """
+    stories = stories.filter(language=language, status=Story.Status.PUBLISHED).prefetch_related(
+        "links", "countries"
+    )
+    names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
+    return [
+        {
+            "key": s.key,
+            "date": s.date,
+            "headline": s.headline,
+            "summary": s.summary,
+            "background": s.background,
+            "prayer": s.prayer,
+            "countries": [
+                {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)} for c in s.countries.all()
+            ],
+            "links": [{"publisher": x.publisher, "url": x.url} for x in s.links.all()],
+        }
+        for s in stories
+    ]
+
+
 @api_view(["GET"])
 def health(request):
     connection.ensure_connection()
@@ -105,9 +132,6 @@ def country(request, slug):
     place = text.country
     entries = list(place.entries.filter(language=language).select_related("source"))
     figures = place.figures.select_related("source")
-    stories = place.stories.filter(
-        language=language, status=Story.Status.PUBLISHED
-    ).prefetch_related("links")[:10]
 
     def lines(kind):
         return [
@@ -128,18 +152,15 @@ def country(request, slug):
             "facts": lines(Entry.Kind.FACT),
             "prayers": _prayers(place, language),
             "photos": _photos(place, language),
-            "stories": [
-                {
-                    "key": s.key,
-                    "date": s.date,
-                    "headline": s.headline,
-                    "summary": s.summary,
-                    "links": [{"publisher": x.publisher, "url": x.url} for x in s.links.all()],
-                }
-                for s in stories
-            ],
+            "stories": _stories(place.stories, language)[:10],
         }
     )
+
+
+@api_view(["GET"])
+def news(request):
+    """Published news from the whole world, newest first."""
+    return Response(_stories(Story.objects, _language(request)))
 
 
 @api_view(["GET"])

@@ -40,6 +40,10 @@ class Command(BaseCommand):
             Source.objects.update_or_create(key=key, defaults=fields)
         self.sources = {s.key: s for s in Source.objects.all()}
 
+        # Every country in the world, so news can be about a place with no page yet.
+        for slug, iso2 in read(CONTENT / "places.json").items():
+            Country.objects.update_or_create(slug=slug, defaults={"iso2": iso2})
+
         country_files = sorted((CONTENT / "countries").glob("*.json"))
         for path in country_files:
             self.load_country(path.stem, read(path))
@@ -103,12 +107,14 @@ class Command(BaseCommand):
             )
 
     def load_story(self, key, data):
+        extras = ("background", "prayer", "reviewer_note")
         story, created = Story.objects.get_or_create(
             key=key,
             language=data["language"],
-            defaults={k: data[k] for k in ("date", "headline", "summary")},
+            defaults={k: data[k] for k in ("date", "headline", "summary")}
+            | {k: data.get(k, "") for k in extras},
         )
         if created:
-            story.countries.set(Country.objects.filter(slug__in=data["countries"]))
+            story.countries.set(Country.objects.get(slug=slug) for slug in data["countries"])
             StoryLink.objects.bulk_create(StoryLink(story=story, **link) for link in data["links"])
         return created

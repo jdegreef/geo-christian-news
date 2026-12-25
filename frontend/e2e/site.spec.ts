@@ -12,6 +12,10 @@ test('a reader goes from the home page to a country and compares it', async ({ p
 test('draft news stays off the page', async ({ page }) => {
 	await page.goto('/countries/nigeria');
 	await expect(page.getByRole('heading', { name: 'In the news' })).toHaveCount(0);
+	await page.goto('/news');
+	await expect(page.getByText('waiting for a person to check them')).toBeVisible();
+	await expect(page.locator('main li')).toHaveCount(0);
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
 });
 
 test('search engines are kept away from unfinished country pages', async ({ page, request }) => {
@@ -35,7 +39,7 @@ test('a country with only figures still works, and an unknown one is a 404', asy
 test('the menu reaches every section, and opens and closes on a phone', async ({ page }) => {
 	await page.goto('/');
 	const menu = page.getByRole('navigation', { name: 'Main menu' });
-	for (const name of ['Countries', 'Compare', 'Pray', 'About']) {
+	for (const name of ['Countries', 'News', 'Compare', 'Pray', 'About']) {
 		await menu.getByRole('link', { name }).click();
 		await expect(menu.getByRole('link', { name })).toHaveAttribute('aria-current', 'page');
 		await expect(page.getByRole('heading', { level: 1 })).toBeVisible();

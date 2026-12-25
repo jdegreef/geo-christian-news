@@ -23,7 +23,7 @@ from functools import lru_cache
 import snowballstemmer
 from django.conf import settings
 
-from .models import CountryText, Entry, Prayer, Story
+from .models import Country, CountryText, Entry, Prayer, Story
 
 KINDS = ("country", "story", "fact", "history", "prayer")
 MAX_QUERY = 100
@@ -73,7 +73,7 @@ def _vocabulary() -> dict:
 @dataclass
 class Item:
     kind: str
-    country: CountryText
+    country: dict
     slugs: set[str]
     anchor: str
     title: str
@@ -83,12 +83,17 @@ class Item:
     publisher: str = ""
 
 
+def _place(country: Country, text: CountryText | None) -> dict:
+    """A country as an answer names it. With no page in this language it has no name here."""
+    return {"slug": country.slug, "iso2": country.iso2, "name": text.name if text else None}
+
+
 def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) -> list[Item]:
     """Everything a reader of ``language`` may see. Drafts never enter here."""
     items = [
         Item(
             "country",
-            text,
+            _place(text.country, text),
             {text.country.slug},
             "",
             text.name,
@@ -100,11 +105,11 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
     ]
 
     def add(kind, places, anchor, title, text, extra="", **fields):
-        # A line whose country has no page in this language has nowhere to lead.
-        places = [texts[pk] for pk in places if pk in texts]
-        if not places:
+        # News has its own page; any other line is on its country's page, if there is one.
+        if not places or (kind != "story" and places[0].pk not in texts):
             return
-        names = " ".join(" ".join([p.name, *p.other_names]) for p in places)
+        named = [texts[p.pk] for p in places if p.pk in texts]
+        names = " ".join(" ".join([t.name, *t.other_names]) for t in named)
         searched = [
             (TITLE, title),
             (COUNTRY, names),
@@ -112,31 +117,33 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
             (BODY, extra),
             (BODY, kinds.get(kind, "")),
         ]
-        slugs = {p.country.slug for p in places}
-        items.append(Item(kind, places[0], slugs, anchor, title, text, searched, **fields))
+        slugs = {p.slug for p in places}
+        place = _place(places[0], texts.get(places[0].pk))
+        items.append(Item(kind, place, slugs, anchor, title, text, searched, **fields))
 
     stories = Story.objects.filter(language=language, status=Story.Status.PUBLISHED)
     for s in stories.prefetch_related("countries", "links"):
         publishers = ", ".join(link.publisher for link in s.links.all())
-        places = [c.pk for c in s.countries.all()]
+        extra = " ".join([publishers, s.background, s.prayer])
         add(
-            *("story", places, f"news-{s.key}", s.headline, s.summary, publishers),
+            *("story", list(s.countries.all()), f"news-{s.key}", s.headline, s.summary, extra),
             date=s.date,
             publisher=publishers,
         )
     place, index = None, 0
-    entries = Entry.objects.filter(language=language).select_related("source")
+    entries = Entry.objects.filter(language=language).select_related("source", "country")
     for e in entries.order_by("country__slug", "kind", "order"):
         # A line's anchor is its place in its own list on the country page.
         index = index + 1 if place == (e.country_id, e.kind) else 0
         place = (e.country_id, e.kind)
         source = f"{e.source.publisher} {e.source.title}"
         add(
-            *(e.kind, [e.country_id], f"{e.kind}-{index}", e.label, e.text, source),
+            *(e.kind, [e.country], f"{e.kind}-{index}", e.label, e.text, source),
             publisher=e.source.publisher,
         )
-    for p in Prayer.objects.filter(language=language).order_by("country__slug", "weekday"):
-        add("prayer", [p.country_id], f"prayer-{p.weekday}", p.title, p.text)
+    prayers = Prayer.objects.filter(language=language).select_related("country")
+    for p in prayers.order_by("country__slug", "weekday"):
+        add("prayer", [p.country], f"prayer-{p.weekday}", p.title, p.text)
     return items
 
 
@@ -264,7 +271,7 @@ def find(query: str, language: str, kind: str | None = None, limit: int = 5) -> 
             result["hits"] += [
                 {
                     "type": item.kind,
-                    "country": {"slug": item.country.country.slug, "name": item.country.name},
+                    "country": item.country,
                     "anchor": item.anchor,
                     "title": _marked(item.title, hit),
                     "text": _marked(item.text, hit),

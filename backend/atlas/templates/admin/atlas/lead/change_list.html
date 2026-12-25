@@ -1,0 +1,7 @@
+{% extends "admin/change_list.html" %}
+{% block object-tools %}
+<form method="post" action="{% url 'admin:atlas_lead_find' %}">
+  {% csrf_token %}
+  <p><input type="submit" value="Look for news now"> Takes up to a minute.</p>
+</form>
+{% endblock %}

@@ -1,6 +1,8 @@
 <script lang="ts">
 	import { shortDate } from '#lib/dates.svelte.ts';
+	import { getLocale } from '#lib/paraglide/runtime.js';
 	import { type Hit, type Run } from '#lib/search.ts';
+	import { placeName } from '#lib/types.ts';
 
 	let { hit }: { hit: Hit } = $props();
 	const history = $derived(hit.type === 'history');
@@ -13,7 +15,9 @@
 <!-- A country is its own title; everything else says which country it is about. -->
 {#if hit.type !== 'country'}
 	<small>
-		{hit.country.name}{#if hit.date}, {shortDate(hit.date)}{/if}{#if history && hit.title.length},
+		{placeName(hit.country, getLocale())}{#if hit.date}, {shortDate(
+				hit.date
+			)}{/if}{#if history && hit.title.length},
 			{@render marked(hit.title)}{/if}
 	</small>
 {/if}

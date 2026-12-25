@@ -5,7 +5,8 @@
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
-	import { localWeekday, shortDate } from '#lib/dates.svelte.ts';
+	import StoryList from '#lib/StoryList.svelte';
+	import { localWeekday } from '#lib/dates.svelte.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import { figure, type Line, type Source } from '#lib/types.ts';
@@ -183,24 +184,7 @@
 	<section class="section band">
 		<div class="col">
 			<div class="section-head"><h2>{m.news()}</h2></div>
-			<ul class="news">
-				{#each country.stories as story (story.key)}
-					<li class="card" id="news-{story.key}">
-						<time class="eyebrow" datetime={story.date}>{shortDate(story.date)}</time>
-						<h3>{story.headline}</h3>
-						<p>{story.summary}</p>
-						<p class="small muted">
-							{m.read_more()}
-							{#each story.links as link, i (link.url)}{i ? ', ' : ''}<a
-									class="source"
-									href={link.url}
-								>
-									{link.publisher}
-								</a>{/each}
-						</p>
-					</li>
-				{/each}
-			</ul>
+			<StoryList stories={country.stories} />
 		</div>
 	</section>
 {/if}
@@ -337,18 +321,6 @@
 		margin-block-start: auto;
 		padding-block-start: 0.35rem;
 		color: var(--text);
-	}
-	.news {
-		display: grid;
-		gap: 1rem;
-	}
-	.news li {
-		display: grid;
-		gap: 0.4rem;
-		padding: 1.25rem;
-	}
-	time {
-		color: var(--hue-oxblood);
 	}
 	.time {
 		max-width: 52rem;
