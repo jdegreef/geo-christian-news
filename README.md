@@ -1,4 +1,4 @@
-# Geo Christian News
+# Church Observer
 
 Christian news, data and history, country by country. English first, then many languages.
 

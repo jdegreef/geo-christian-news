@@ -1,8 +1,9 @@
 # Render → New → Blueprint → this repository. Creates three paid services.
 services:
-  - name: geo-news-api
+  - name: church-observer-api
     type: web
     runtime: docker
+    branch: main
     rootDir: backend
     plan: 0.5c-512mb
     healthCheckPath: /api/health/
@@ -14,27 +15,31 @@ services:
         generateValue: true
       - key: DATABASE_URL
         fromDatabase:
-          name: geo-news-db
+          name: church-observer-db
           property: connectionString
 
   # Renders each page when it is asked for, so published news shows at once.
-  - name: geo-news-web
+  - name: church-observer-web
     type: web
     runtime: node
+    branch: main
     rootDir: frontend
     plan: 0.5c-512mb
     autoDeployTrigger: checksPass
     buildCommand: npm ci --include=dev && npm run build
     startCommand: npm start
+    # Render also adds www.church.observer and redirects it here.
+    domains:
+      - church.observer
     envVars:
       - key: NODE_VERSION
         value: "22"
       - key: API_HOSTPORT
         fromService:
-          name: geo-news-api
+          name: church-observer-api
           type: web
           property: hostport
 
 databases:
-  - name: geo-news-db
+  - name: church-observer-db
     plan: 0.1c-256mb

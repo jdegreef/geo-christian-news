@@ -1,5 +1,5 @@
 [project]
-name = "geo-christian-news-backend"
+name = "church-observer-backend"
 version = "0.1.0"
 description = "Django + DRF API for country profiles, sourced figures, history and news."
 requires-python = ">=3.12"

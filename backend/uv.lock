@@ -50,7 +50,7 @@ wheels = [
 ]
 
 [[package]]
-name = "geo-christian-news-backend"
+name = "church-observer-backend"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
