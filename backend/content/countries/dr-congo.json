@@ -23,7 +23,8 @@
   ],
   "languages": {
     "en": {
-      "name": "DR Congo"
+      "name": "DR Congo",
+      "other_names": ["DRC", "Congo", "Congolese", "Democratic Republic of the Congo", "Congo-Kinshasa"]
     }
   }
 }

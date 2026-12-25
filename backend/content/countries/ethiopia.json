@@ -23,7 +23,8 @@
   ],
   "languages": {
     "en": {
-      "name": "Ethiopia"
+      "name": "Ethiopia",
+      "other_names": ["Ethiopian", "Ethiopians"]
     }
   }
 }

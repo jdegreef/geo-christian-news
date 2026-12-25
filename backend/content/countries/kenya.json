@@ -17,7 +17,8 @@
   ],
   "languages": {
     "en": {
-      "name": "Kenya"
+      "name": "Kenya",
+      "other_names": ["Kenyan", "Kenyans"]
     }
   }
 }

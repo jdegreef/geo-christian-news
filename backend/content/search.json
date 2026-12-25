@@ -1,0 +1,26 @@
+{
+  "en": {
+    "ignore": [
+      "a", "about", "all", "an", "and", "any", "are", "as", "at", "be", "by", "can", "compare",
+      "did", "do", "does", "for", "from", "had", "has", "have", "how", "i", "in", "is", "it",
+      "its", "many", "me", "much", "of", "on", "or", "s", "that", "the", "their", "there",
+      "this", "to", "versus", "vs", "was", "we", "were", "what", "when", "where", "which",
+      "who", "why", "will", "with"
+    ],
+    "kinds": {
+      "story": "news stories",
+      "fact": "facts statistics sermon",
+      "history": "history timeline",
+      "prayer": "prayer praying intercession"
+    },
+    "synonyms": [
+      "persecution persecuted persecute pressure violence killed massacre attack martyr",
+      "missionary missionaries missions mission evangelism evangelist",
+      "bible scripture scriptures translation",
+      "church churches christian christians christianity believers",
+      "muslim muslims islam islamic",
+      "youth young children",
+      "government leaders politics elections"
+    ]
+  }
+}
