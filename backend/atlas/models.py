@@ -49,6 +49,9 @@ class CountryText(models.Model):
     )
     headline = models.CharField(max_length=200, blank=True)
     summary = models.TextField(blank=True)
+    history_summary = models.TextField(
+        blank=True, help_text="Opens the country's history page, whose chapters carry the sources."
+    )
     finished = models.BooleanField(
         default=False,
         help_text="Search engines may list this page. Set in the country's content file.",
@@ -124,6 +127,70 @@ class Entry(models.Model):
 
     def __str__(self):
         return self.text[:60]
+
+
+class Chapter(models.Model):
+    """A chapter of a country's Christian history, on its own page."""
+
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="chapters")
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    period = models.CharField(max_length=50)
+    title = models.CharField(max_length=120)
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["country", "language", "order"], name="one_chapter_per_place"
+            )
+        ]
+
+    def __str__(self):
+        return self.title
+
+
+class Passage(models.Model):
+    """A paragraph of a chapter. ``source`` is required; ``also`` holds any further ones."""
+
+    chapter = models.ForeignKey(Chapter, on_delete=models.CASCADE, related_name="passages")
+    order = models.PositiveSmallIntegerField()
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="passages")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_passages")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["chapter", "order"], name="one_passage_per_place")
+        ]
+
+    def __str__(self):
+        return self.text[:60]
+
+
+class Person(models.Model):
+    """Someone who shaped a country's Christian history."""
+
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="people")
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    name = models.CharField(max_length=120)
+    years = models.CharField(max_length=50, blank=True)
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="people")
+
+    class Meta:
+        ordering = ["order"]
+        verbose_name_plural = "people"
+        constraints = [
+            models.UniqueConstraint(
+                fields=["country", "language", "order"], name="one_person_per_place"
+            )
+        ]
+
+    def __str__(self):
+        return self.name
 
 
 class Prayer(models.Model):

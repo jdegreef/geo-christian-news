@@ -8,5 +8,6 @@ urlpatterns = [
     path("home-photos/", views.home_photos),
     path("prayers/", views.prayers),
     path("countries/<slug:slug>/", views.country),
+    path("countries/<slug:slug>/history/", views.history),
     path("search/", views.search),
 ]

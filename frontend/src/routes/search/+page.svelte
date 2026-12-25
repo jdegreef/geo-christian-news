@@ -158,7 +158,7 @@
 					<ul class="hits">
 						{#each group.hits as hit (`${hit.country.slug}#${hit.anchor}`)}
 							<li>
-								<a href={countryHref(hit.country.slug, hit.anchor)} onclick={remember}>
+								<a href={countryHref(hit.country.slug, hit.anchor, hit.page)} onclick={remember}>
 									<SearchHit {hit} />
 								</a>
 							</li>

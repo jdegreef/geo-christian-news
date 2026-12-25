@@ -217,7 +217,12 @@
 {#if country.history.length}
 	<section class="section">
 		<div class="col">
-			<div class="section-head"><h2>{m.history()}</h2></div>
+			<div class="section-head">
+				<h2>{m.history()}</h2>
+				{#if country.has_history_page}
+					<a href={localizeHref(`/countries/${country.slug}/history`)}>{m.history_read()}</a>
+				{/if}
+			</div>
 			<ol class="time">
 				{#each country.history as line, i (line.text)}
 					<li id="history-{i}">

@@ -1,9 +1,10 @@
 from django.db import connection
+from django.db.models import Exists, OuterRef
 from django.http import Http404
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
-from .models import CountryText, Entry, Photo, PhotoText, Story
+from .models import Chapter, CountryText, Entry, Photo, PhotoText, Story
 from .search import KINDS, find
 
 
@@ -28,6 +29,22 @@ def _figure(figure) -> dict:
         "projection": figure.projection,
         "source": _source(figure.source),
     }
+
+
+def _lines(country, language, kind) -> list[dict]:
+    entries = country.entries.filter(language=language, kind=kind).select_related("source")
+    return [{"label": e.label, "text": e.text, "source": _source(e.source)} for e in entries]
+
+
+def _text_or_404(slug, language) -> CountryText:
+    text = (
+        CountryText.objects.select_related("country")
+        .filter(country__slug=slug, language=language)
+        .first()
+    )
+    if text is None:
+        raise Http404
+    return text
 
 
 def _prayers(country, language) -> list[dict]:
@@ -76,6 +93,11 @@ def countries(request):
         CountryText.objects.filter(language=_language(request))
         .select_related("country")
         .prefetch_related("country__figures__source")
+        .annotate(
+            has_history_page=Exists(
+                Chapter.objects.filter(country=OuterRef("country"), language=OuterRef("language"))
+            )
+        )
         .order_by("name")
     )
     return Response(
@@ -85,6 +107,7 @@ def countries(request):
                 "name": text.name,
                 "headline": text.headline,
                 "finished": text.finished,
+                "has_history_page": text.has_history_page,
                 "figures": [_figure(f) for f in text.country.figures.all()],
             }
             for text in texts
@@ -95,26 +118,12 @@ def countries(request):
 @api_view(["GET"])
 def country(request, slug):
     language = _language(request)
-    text = (
-        CountryText.objects.select_related("country")
-        .filter(country__slug=slug, language=language)
-        .first()
-    )
-    if text is None:
-        raise Http404
+    text = _text_or_404(slug, language)
     place = text.country
-    entries = list(place.entries.filter(language=language).select_related("source"))
     figures = place.figures.select_related("source")
     stories = place.stories.filter(
         language=language, status=Story.Status.PUBLISHED
     ).prefetch_related("links")[:10]
-
-    def lines(kind):
-        return [
-            {"label": e.label, "text": e.text, "source": _source(e.source)}
-            for e in entries
-            if e.kind == kind
-        ]
 
     return Response(
         {
@@ -124,8 +133,9 @@ def country(request, slug):
             "summary": text.summary,
             "finished": text.finished,
             "figures": [_figure(f) for f in figures],
-            "history": lines(Entry.Kind.HISTORY),
-            "facts": lines(Entry.Kind.FACT),
+            "history": _lines(place, language, Entry.Kind.HISTORY),
+            "has_history_page": place.chapters.filter(language=language).exists(),
+            "facts": _lines(place, language, Entry.Kind.FACT),
             "prayers": _prayers(place, language),
             "photos": _photos(place, language),
             "stories": [
@@ -138,6 +148,47 @@ def country(request, slug):
                 }
                 for s in stories
             ],
+        }
+    )
+
+
+@api_view(["GET"])
+def history(request, slug):
+    """A country's Christian history in full: chapters, dates and people, every line sourced."""
+    language = _language(request)
+    text = _text_or_404(slug, language)
+    place = text.country
+    chapters = place.chapters.filter(language=language).prefetch_related(
+        "passages__source", "passages__also"
+    )
+    if not chapters:
+        raise Http404
+    return Response(
+        {
+            "slug": place.slug,
+            "name": text.name,
+            "summary": text.history_summary,
+            "finished": text.finished,
+            "chapters": [
+                {
+                    "period": c.period,
+                    "title": c.title,
+                    "passages": [
+                        {
+                            "text": p.text,
+                            "sources": [_source(s) for s in [p.source, *p.also.all()]],
+                        }
+                        for p in c.passages.all()
+                    ],
+                }
+                for c in chapters
+            ],
+            "timeline": _lines(place, language, Entry.Kind.HISTORY),
+            "people": [
+                {"name": p.name, "years": p.years, "text": p.text, "source": _source(p.source)}
+                for p in place.people.filter(language=language).select_related("source")
+            ],
+            "photos": _photos(place, language)[:1],
         }
     )
 

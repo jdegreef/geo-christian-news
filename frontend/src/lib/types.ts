@@ -19,6 +19,8 @@ export interface CountryCard {
 	headline: string;
 	/** Search engines may list the page. */
 	finished: boolean;
+	/** There is a page at /countries/<slug>/history. Search results leave this out. */
+	has_history_page?: boolean;
 	figures: Figure[];
 }
 
@@ -71,6 +73,22 @@ export interface Country extends CountryCard {
 		summary: string;
 		links: { publisher: string; url: string }[];
 	}[];
+}
+
+/** A country's Christian history, on its own page. */
+export interface History {
+	slug: string;
+	name: string;
+	summary: string;
+	finished: boolean;
+	chapters: {
+		period: string;
+		title: string;
+		passages: { text: string; sources: Source[] }[];
+	}[];
+	timeline: Line[];
+	people: { name: string; years: string; text: string; source: Source }[];
+	photos: Photo[];
 }
 
 export const figure = (figures: Figure[], measure: string, year?: number) =>

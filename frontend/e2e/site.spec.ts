@@ -24,6 +24,17 @@ test('search engines are kept away from unfinished country pages', async ({ page
 	expect(sitemap).not.toContain('/countries/ghana');
 });
 
+test('a reader opens the full history and checks a source', async ({ page }) => {
+	await page.goto('/countries/kenya');
+	await page.getByRole('link', { name: 'Read the full history' }).click();
+	await expect(page).toHaveTitle(/Christian history of Kenya/);
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await page.locator('#chapter-0 sup a').first().click();
+	await expect(page).toHaveURL(/#ref-1$/);
+	await expect(page.locator('#ref-1 a')).toHaveAttribute('href', /^https:/);
+	expect((await page.goto('/countries/atlantis/history'))?.status()).toBe(404);
+});
+
 test('a country with only figures still works, and an unknown one is a 404', async ({ page }) => {
 	await page.goto('/countries/ghana');
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ghana');

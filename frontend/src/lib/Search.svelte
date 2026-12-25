@@ -34,7 +34,7 @@
 		found
 			? [
 					...found.named.map((c) => countryHref(c.slug)),
-					...found.hits.map((h) => countryHref(h.country.slug, h.anchor))
+					...found.hits.map((h) => countryHref(h.country.slug, h.anchor, h.page))
 				]
 			: []
 	);

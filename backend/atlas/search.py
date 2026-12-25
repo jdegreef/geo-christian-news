@@ -23,7 +23,7 @@ from functools import lru_cache
 import snowballstemmer
 from django.conf import settings
 
-from .models import CountryText, Entry, Prayer, Story
+from .models import CountryText, Entry, Passage, Person, Prayer, Story
 
 KINDS = ("country", "story", "fact", "history", "prayer")
 MAX_QUERY = 100
@@ -81,6 +81,7 @@ class Item:
     searched: list[tuple[int, str]]
     date: object = None
     publisher: str = ""
+    page: str = ""  # The page under the country's that holds it; empty for the country page.
 
 
 def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) -> list[Item]:
@@ -134,6 +135,21 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
         add(
             *(e.kind, [e.country_id], f"{e.kind}-{index}", e.label, e.text, source),
             publisher=e.source.publisher,
+        )
+    # The history page is searched as history, and a match opens the chapter it is in.
+    passages = Passage.objects.filter(chapter__language=language)
+    for p in passages.select_related("chapter", "source").order_by("chapter__country__slug", "pk"):
+        add(
+            *("history", [p.chapter.country_id], f"chapter-{p.chapter.order}"),
+            *(p.chapter.period, p.text, p.chapter.title),
+            publisher=p.source.publisher,
+            page="history",
+        )
+    for p in Person.objects.filter(language=language).select_related("source"):
+        add(
+            *("history", [p.country_id], f"person-{p.order}", p.name, p.text),
+            publisher=p.source.publisher,
+            page="history",
         )
     for p in Prayer.objects.filter(language=language).order_by("country__slug", "weekday"):
         add("prayer", [p.country_id], f"prayer-{p.weekday}", p.title, p.text)
@@ -223,7 +239,9 @@ def find(query: str, language: str, kind: str | None = None, limit: int = 5) -> 
     corrected, asked = query, []
     for start, end, word in reversed(typed):
         if len(word) > 3 and word.isalpha() and word not in meant and not matches(word):
-            close = get_close_matches(word, sorted(known), n=1, cutoff=0.8)
+            # Few typos are in the first letter: "bibel" means "bible", never "libel".
+            alike = sorted(w for w in known if w[0] == word[0])
+            close = get_close_matches(word, alike, n=1, cutoff=0.8)
             if close:
                 word = close[0]
                 corrected = corrected[:start] + word + corrected[end:]
@@ -265,6 +283,7 @@ def find(query: str, language: str, kind: str | None = None, limit: int = 5) -> 
                 {
                     "type": item.kind,
                     "country": {"slug": item.country.country.slug, "name": item.country.name},
+                    "page": item.page,
                     "anchor": item.anchor,
                     "title": _marked(item.title, hit),
                     "text": _marked(item.text, hit),

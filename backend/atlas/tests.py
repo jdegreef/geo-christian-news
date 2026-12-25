@@ -7,7 +7,7 @@ from django.urls import reverse
 from django.utils import timezone
 
 from .management.commands import load_content
-from .models import Country, Entry, Figure, Photo, Source, Story
+from .models import Chapter, Country, Entry, Figure, Photo, Source, Story
 
 
 class ContentTests(TestCase):
@@ -44,6 +44,25 @@ class ContentTests(TestCase):
         self.assertEqual({slug for slug, done in finished.items() if done}, {"testland"})
         french = self.client.get("/api/countries/testland/?language=fr").json()
         self.assertIs(french["finished"], False)
+
+    def test_every_line_of_a_history_page_has_a_source(self):
+        for country in self.client.get("/api/countries/").json():
+            self.assertIs(country["has_history_page"], True)
+            body = self.client.get(f"/api/countries/{country['slug']}/history/").json()
+            self.assertIs(body["finished"], False)
+            passages = [p for c in body["chapters"] for p in c["passages"]]
+            sources = [s for p in passages for s in p["sources"]]
+            sources += [line["source"] for line in body["timeline"] + body["people"]]
+            self.assertTrue(passages and all(p["sources"] for p in passages))
+            self.assertTrue(all(s["url"].startswith("https://") for s in sources))
+            self.assertFalse(any("wikipedia" in s["url"] for s in sources))
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            Chapter.objects.first().passages.create(order=99, text="Unsourced")
+
+    def test_no_history_page_in_a_language_without_one(self):
+        self.assertEqual(
+            self.client.get("/api/countries/nigeria/history/?language=fr").status_code, 404
+        )
 
     def test_photos_come_with_credit_in_the_readers_language_only(self):
         fields = {
@@ -238,6 +257,10 @@ class SearchTests(TestCase):
         )
         Story.objects.filter(pk=story.pk).update(status="draft")
         self.assertEqual(self.search("plateau")["hits"], [])
+
+    def test_a_history_page_match_opens_its_chapter(self):
+        hits = self.search("Lalibela pilgrims", type="history")["hits"]
+        self.assertEqual((hits[0]["page"], hits[0]["anchor"]), ("history", "chapter-1"))
 
     def test_type_and_limit(self):
         found = self.search("nigeria", type="prayer", limit="6")

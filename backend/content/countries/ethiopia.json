@@ -85,6 +85,73 @@
     "en": {
       "name": "Ethiopia",
       "other_names": ["Ethiopian", "Ethiopians"],
+      "history": [
+        {
+          "label": "About 356",
+          "text": "A Roman emperor writes to the rulers of Aksum about their bishop, Frumentius.",
+          "source": "npnf-constantius"
+        },
+        {
+          "label": "300s",
+          "text": "King Ezana’s coins change from a crescent and disc to a cross.",
+          "source": "seland-aksum"
+        },
+        {
+          "label": "1200s",
+          "text": "Tekle Haymanot founds the monastery later called Debre Libanos.",
+          "source": "dacb-tekle-d"
+        },
+        {
+          "label": "1529",
+          "text": "Ahmad ibn Ibrahim’s invasion begins. Many churches and monasteries are destroyed by 1543.",
+          "source": "smarthistory-ethiopia"
+        },
+        {
+          "label": "1632",
+          "text": "Emperor Susenyos ends his attempt to make the country Catholic.",
+          "source": "brill-jesuits-ethiopia"
+        },
+        {
+          "label": "1840",
+          "text": "The whole Bible is printed in Amharic.",
+          "source": "dacb-abu-rumi"
+        },
+        {
+          "label": "1899",
+          "text": "The whole Bible is printed in Oromo.",
+          "source": "dacb-onesimos"
+        },
+        {
+          "label": "1936",
+          "text": "Italian forces shoot Abuna Petros in Addis Ababa.",
+          "source": "dacb-petros"
+        },
+        {
+          "label": "1937",
+          "text": "Italian troops massacre monks and pilgrims at Debre Libanos.",
+          "source": "lrb-debre-libanos"
+        },
+        {
+          "label": "1959",
+          "text": "Abuna Basilios becomes the first Ethiopian patriarch.",
+          "source": "eotc-hierarchy"
+        },
+        {
+          "label": "1979",
+          "text": "Patriarch Theophilos is killed under the Derg.",
+          "source": "dacb-tewoflos"
+        },
+        {
+          "label": "1982",
+          "text": "The Derg closes all 14 congregations of the Meserete Kristos Church.",
+          "source": "gameo-mkc"
+        },
+        {
+          "label": "2018",
+          "text": "The Orthodox Church heals a split that began in 1991.",
+          "source": "wcc-ethiopia-schism"
+        }
+      ],
       "fact": [
         {
           "text": "Ethiopia had about 73 million Christians in 2020, the eighth-largest Christian population in the world.",
