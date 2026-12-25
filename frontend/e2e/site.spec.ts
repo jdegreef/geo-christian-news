@@ -27,6 +27,8 @@ test('search engines are kept away from unfinished country pages', async ({ page
 test('a country with only figures still works, and an unknown one is a 404', async ({ page }) => {
 	await page.goto('/countries/ghana');
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ghana');
+	await expect(page.getByRole('heading', { name: 'Life in Ghana' })).toBeVisible();
+	await expect(page.getByText('of adults can read and write, 2021')).toBeVisible();
 	expect((await page.goto('/countries/atlantis'))?.status()).toBe(404);
 });
 

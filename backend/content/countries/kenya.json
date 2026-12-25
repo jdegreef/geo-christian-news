@@ -13,11 +13,101 @@
       "value": 80.7,
       "source": "pew-projections",
       "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 83.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 11.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 10.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 57532493,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 36.3,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2024,
+      "value": 31.9,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 35.0,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 63.8,
+      "source": "wb-life-expectancy"
     }
   ],
   "languages": {
     "en": {
-      "name": "Kenya"
+      "name": "Kenya",
+      "fact": [
+        {
+          "text": "Kenya’s 2019 census counted 40.4 million Christians, about 86% of the population.",
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "Protestants are Kenya’s largest Christian group: 15.8 million people, or 33% of the population, in the 2019 census.",
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "Kenya’s 2019 census counted 9.7 million Catholics, about one person in five.",
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "Kenya’s 2019 census counted 9.6 million members of evangelical churches, almost as many as Catholics.",
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "3.3 million Kenyans belonged to African Instituted Churches, which Africans founded, in the 2019 census.",
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "About 201,000 Kenyans were Orthodox Christians in the 2019 census.",
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "The Christian share of Kenya’s population rose from 83.1% in 2010 to 85.7% in 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Kenyans trust religious leaders more than any other institution surveyed: 70% trust them somewhat or a lot (2024).",
+          "source": "afrobarometer-kenya"
+        },
+        {
+          "text": "Kenya’s two main Christian health networks count 998 health facilities and institutions between them.",
+          "source": "ccih-assets"
+        },
+        {
+          "text": "Open Doors places Kenya 54th in the world for pressure on Christians in 2026, just outside its top 50.",
+          "source": "open-doors-2026"
+        }
+      ]
     }
   }
 }
