@@ -1,0 +1,112 @@
+import { m } from '#lib/paraglide/messages.js';
+import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
+import type { CountryCard, Figure } from '#lib/types.ts';
+
+export type Kind = 'country' | 'story' | 'fact' | 'history' | 'prayer';
+
+/** A piece of text; `mark` says it matched the search. */
+export interface Run {
+	text: string;
+	mark: boolean;
+}
+
+export interface Hit {
+	type: Kind;
+	country: { slug: string; name: string };
+	anchor: string;
+	title: Run[];
+	text: Run[];
+	date: string | null;
+	publisher: string;
+}
+
+export interface Found {
+	query: string;
+	/** What was searched instead, when a word was misspelt. */
+	corrected: string;
+	/** True when nothing had every word and these are the closest. */
+	partial: boolean;
+	/** Countries the search names in full, with their figures. */
+	named: CountryCard[];
+	counts: Record<Kind, number>;
+	hits: Hit[];
+}
+
+export const kinds: { type: Kind; label: () => string }[] = [
+	{ type: 'country', label: m.search_country },
+	{ type: 'story', label: m.search_story },
+	{ type: 'fact', label: m.search_fact },
+	{ type: 'history', label: m.search_history },
+	{ type: 'prayer', label: m.search_prayer }
+];
+
+export const total = (found: Found) =>
+	found.named.length + Object.values(found.counts).reduce((sum, n) => sum + n, 0);
+
+export const countryHref = (slug: string, anchor = '') =>
+	localizeHref(`/countries/${slug}`) + (anchor && `#${anchor}`);
+
+export function searchHref(q: string, type?: Kind, limit?: number) {
+	const params = new URLSearchParams({ q });
+	if (type) params.set('type', type);
+	if (limit) params.set('limit', String(limit));
+	return `${localizeHref('/search')}?${params}`;
+}
+
+export const shortDate = (iso: string) =>
+	new Intl.DateTimeFormat(getLocale(), { dateStyle: 'medium', timeZone: 'UTC' }).format(
+		new Date(iso)
+	);
+
+/** The figures that answer "how is the church there?", in reading order. */
+export function keyFigures(figures: Figure[]) {
+	const compact = new Intl.NumberFormat(getLocale(), { notation: 'compact' });
+	const line = (f: Figure) => {
+		const year = String(f.year);
+		switch (f.measure) {
+			case 'christians':
+				return { order: 0, value: compact.format(f.value), label: m.christians({ year }) };
+			case 'christian_share':
+				return f.projection
+					? { order: 2, value: `${f.value}%`, label: m.projected_share({ year }) }
+					: { order: 1, value: `${f.value}%`, label: m.christian_share({ year }) };
+			case 'pressure':
+				return { order: 3, value: String(f.value), label: m.pressure_score({ year }) };
+		}
+	};
+	return figures
+		.flatMap((f) => {
+			const shown = line(f);
+			return shown ? { ...shown, source: f.source } : [];
+		})
+		.sort((a, b) => a.order - b.order);
+}
+
+/** Recent searches stay on this device; they are never sent anywhere. */
+const RECENT = 'recent-searches';
+
+export function recentSearches(): string[] {
+	try {
+		const saved = JSON.parse(localStorage.getItem(RECENT) ?? '[]');
+		return Array.isArray(saved) ? saved.filter((q) => typeof q === 'string') : [];
+	} catch {
+		return [];
+	}
+}
+
+export function rememberSearch(q: string) {
+	const query = q.trim();
+	if (query.length < 2) return;
+	const others = recentSearches().filter((r) => r.toLowerCase() !== query.toLowerCase());
+	save([query, ...others].slice(0, 6));
+}
+
+export const forgetSearches = () => save([]);
+
+function save(list: string[]) {
+	try {
+		localStorage.setItem(RECENT, JSON.stringify(list));
+	} catch {
+		// Storage is full or switched off: searching works without it.
+	}
+}

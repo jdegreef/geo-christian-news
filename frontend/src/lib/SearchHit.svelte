@@ -1,0 +1,39 @@
+<script lang="ts">
+	import { shortDate, type Hit, type Run } from '#lib/search.ts';
+
+	let { hit }: { hit: Hit } = $props();
+	const history = $derived(hit.type === 'history');
+</script>
+
+{#snippet marked(runs: Run[])}
+	{#each runs as run, i (i)}{#if run.mark}<mark>{run.text}</mark>{:else}{run.text}{/if}{/each}
+{/snippet}
+
+<!-- A country is its own title; everything else says which country it is about. -->
+{#if hit.type !== 'country'}
+	<small>
+		{hit.country.name}{#if hit.date}, {shortDate(hit.date)}{/if}{#if history && hit.title.length},
+			{@render marked(hit.title)}{/if}
+	</small>
+{/if}
+{#if hit.title.length && !history}<b>{@render marked(hit.title)}</b>{/if}
+{#if hit.text.length}<span>{@render marked(hit.text)}</span>{/if}
+{#if hit.publisher}<small>{hit.publisher}</small>{/if}
+
+<style>
+	small,
+	b,
+	span {
+		display: block;
+	}
+	small {
+		font-size: var(--fs-small);
+		color: var(--muted);
+	}
+	mark {
+		background: color-mix(in srgb, var(--accent) 18%, transparent);
+		color: inherit;
+		border-radius: 3px;
+		padding-inline: 0.1em;
+	}
+</style>
