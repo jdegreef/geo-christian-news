@@ -31,8 +31,12 @@
 
 <nav aria-label={m.main_nav()} bind:this={nav}>
 	<div class="bar col">
-		<!-- The name in type, until there is a logo. -->
-		<a class="brand" href={localizeHref('/')}>{m.site_name()}</a>
+		<a class="brand" href={localizeHref('/')}>
+			<picture>
+				<source srcset="/logo/logo-one-line-on-dark.svg" media="(prefers-color-scheme: dark)" />
+				<img src="/logo/logo-one-line-on-light.svg" alt={m.site_name()} width="263" height="36" />
+			</picture>
+		</a>
 		<div id="site-menu" class={['links', { open }]}>
 			{#each SECTIONS as section (section.path)}
 				<a
@@ -78,14 +82,12 @@
 	}
 	.brand {
 		justify-self: start;
-		padding-block: 0.5rem;
-		color: var(--text);
-		font: 600 1.375rem / 1.2 var(--font-display);
-		letter-spacing: -0.015em;
-		white-space: nowrap;
+		padding-block: 0.25rem;
 	}
-	.brand:hover {
-		text-decoration: none;
+	.brand img {
+		display: block;
+		max-width: 100%;
+		height: auto;
 	}
 	.links {
 		display: flex;
@@ -133,6 +135,15 @@
 		background: none;
 		color: var(--text);
 		cursor: pointer;
+	}
+	/* Not enough room to centre the links without squeezing the logo. */
+	@media (max-width: 1023.98px) {
+		.bar {
+			grid-template-columns: auto 1fr auto;
+		}
+		.links {
+			justify-content: end;
+		}
 	}
 	@media (max-width: 767.98px) {
 		.bar {

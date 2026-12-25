@@ -137,7 +137,7 @@
 						</h2>
 						{#if country.headline}<p>{country.headline}</p>{/if}
 						<ul class="figures">
-							{#each keyFigures(country.figures) as figure (figure.label)}
+							{#each keyFigures(country.figures) as figure (figure.source.key + figure.label)}
 								<li>
 									<b>{figure.value}</b>
 									{figure.label}

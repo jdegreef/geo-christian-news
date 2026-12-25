@@ -6,7 +6,7 @@ from django.urls import reverse
 from django.utils import timezone
 
 from .management.commands import load_content
-from .models import Figure, Story
+from .models import Country, Entry, Figure, Source, Story
 
 
 class ContentTests(TestCase):
@@ -43,6 +43,25 @@ class ContentTests(TestCase):
         self.assertEqual({slug for slug, done in finished.items() if done}, {"testland"})
         french = self.client.get("/api/countries/testland/?language=fr").json()
         self.assertIs(french["finished"], False)
+
+    def test_every_country_has_sourced_facts_and_valid_figures(self):
+        for country in Country.objects.all():
+            with self.subTest(country=country.slug):
+                facts = country.entries.filter(kind=Entry.Kind.FACT, language="en")
+                self.assertGreaterEqual(facts.count(), 10)
+                self.assertGreaterEqual(facts.values("source").distinct().count(), 4)
+        measures = set(Figure.objects.values_list("measure", flat=True))
+        self.assertLessEqual(measures, set(Figure.Measure.values))
+        shares = Figure.objects.filter(measure__endswith="_share")
+        self.assertFalse(shares.exclude(value__range=(0, 100)).exists())
+
+    def test_every_source_states_its_terms_and_none_is_wikipedia(self):
+        self.assertFalse(Source.objects.filter(url__icontains="wikipedia").exists())
+        # These four came with the first version, before terms were recorded.
+        unrecorded = {"missio-nexus", "dacb-townsend", "bu-crowther", "wycliffe-crowther"}
+        self.assertEqual(
+            set(Source.objects.filter(terms="").values_list("key", flat=True)), unrecorded
+        )
 
     def test_drafts_are_not_public(self):
         self.assertTrue(Story.objects.exists())

@@ -185,7 +185,7 @@
 						onclick={() => rememberSearch(q)}
 					>
 						<b>{country.name}</b>
-						{#each keyFigures(country.figures).slice(0, 2) as figure (figure.label)}
+						{#each keyFigures(country.figures).slice(0, 2) as figure (figure.source.key + figure.label)}
 							<small>{figure.value} {figure.label}</small>
 						{/each}
 					</a>

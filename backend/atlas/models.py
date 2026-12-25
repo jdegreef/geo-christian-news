@@ -71,6 +71,12 @@ class Figure(models.Model):
         CHRISTIAN_GROWTH = "christian_growth", "Growth in Christians, 2010 to 2020 (%)"
         MUSLIM_GROWTH = "muslim_growth", "Growth in Muslims, 2010 to 2020 (%)"
         PRESSURE = "pressure", "Open Doors pressure score (out of 100)"
+        POPULATION = "population", "Population"
+        CHILD_SHARE = "child_share", "Share of people aged 0 to 14 (%)"
+        URBAN_SHARE = "urban_share", "Share of people living in towns and cities (%)"
+        INTERNET_SHARE = "internet_share", "Share of people using the internet (%)"
+        LITERACY = "literacy", "Adults who can read and write (%)"
+        LIFE_EXPECTANCY = "life_expectancy", "Life expectancy at birth (years)"
 
     country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="figures")
     measure = models.CharField(max_length=30, choices=Measure.choices)
