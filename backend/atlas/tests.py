@@ -138,6 +138,12 @@ class ContentTests(TestCase):
         self.assertEqual(self.nigeria(language="fr").status_code, 404)
         self.assertEqual(self.client.get("/api/countries/?language=fr").json(), [])
 
+    def test_prayers_list_only_countries_that_have_them(self):
+        body = self.client.get("/api/prayers/").json()
+        self.assertEqual([c["slug"] for c in body], ["nigeria"])
+        self.assertEqual([p["weekday"] for p in body[0]["prayers"]], list(range(7)))
+        self.assertEqual(self.client.get("/api/prayers/?language=fr").json(), [])
+
     def test_countries_list_and_health(self):
         self.assertEqual(len(self.client.get("/api/countries/").json()), 5)
         self.assertEqual(self.client.get("/api/health/").status_code, 200)
