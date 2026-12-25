@@ -357,6 +357,7 @@
 		color: var(--accent);
 	}
 	.keys {
+		max-width: none;
 		margin: 0;
 		padding: 0.5rem 1rem;
 		border-block-start: 1px solid var(--border);
