@@ -1,0 +1,276 @@
+"""Search across countries, news, facts, history and prayers.
+
+Every search reads the live rows, so a story appears when it is published and
+is gone the moment it is taken down. Only the slow, pure step (splitting text
+into words) is remembered between searches. The text is a few thousand short
+lines, which keeps this quick and lets it forgive typos and half-typed words;
+if it ever holds long articles, move the matching to Postgres full-text search.
+
+A word matches as itself or another form of it ("missionary", "missionaries"),
+as the start of a longer word ("ethi"), or as a synonym from content/search.json.
+A word that matches nothing is corrected to the closest one we have, and the
+answer says so. Words are split on spaces and punctuation, so a language written
+without spaces needs its own splitting before it is added.
+"""
+
+import json
+import re
+import unicodedata
+from dataclasses import dataclass
+from difflib import get_close_matches
+from functools import lru_cache
+
+import snowballstemmer
+from django.conf import settings
+
+from .models import CountryText, Entry, Prayer, Story
+
+KINDS = ("country", "story", "fact", "history", "prayer")
+MAX_QUERY = 100
+MAX_LIMIT = 500
+MAX_NAMED = 3
+
+# How much a match is worth, by how it matched and by where.
+SAME, START, SYNONYM = 1.0, 0.6, 0.4
+TITLE, COUNTRY, BODY = 3, 2, 1
+
+WORD = re.compile(r"\d+(?:[.,]\d+)+|\w+")
+STEMMERS = {"en": "english", "fr": "french", "es": "spanish", "pt": "portuguese", "ar": "arabic"}
+
+
+def fold(word: str) -> str:
+    """Lower case, without accents or the commas inside numbers."""
+    letters = unicodedata.normalize("NFKD", word.casefold().replace(",", ""))
+    return "".join(c for c in letters if not unicodedata.combining(c))
+
+
+@lru_cache(maxsize=50_000)
+def split(text: str) -> tuple[tuple[int, int, str], ...]:
+    """Each word of ``text``: where it starts and ends, and its folded form."""
+    return tuple((m.start(), m.end(), fold(m.group())) for m in WORD.finditer(text))
+
+
+def words(text: str) -> list[str]:
+    return [word for _, _, word in split(text)]
+
+
+@lru_cache(maxsize=50_000)
+def distinct(text: str) -> frozenset[str]:
+    return frozenset(words(text))
+
+
+@lru_cache(maxsize=50_000)
+def stem(word: str, language: str) -> str:
+    algorithm = STEMMERS.get(language)
+    return snowballstemmer.stemmer(algorithm).stemWord(word) if algorithm else word
+
+
+@lru_cache(maxsize=1)
+def _vocabulary() -> dict:
+    return json.loads((settings.BASE_DIR / "content" / "search.json").read_text(encoding="utf-8"))
+
+
+@dataclass
+class Item:
+    kind: str
+    country: CountryText
+    slugs: set[str]
+    anchor: str
+    title: str
+    text: str
+    searched: list[tuple[int, str]]
+    date: object = None
+    publisher: str = ""
+
+
+def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) -> list[Item]:
+    """Everything a reader of ``language`` may see. Drafts never enter here."""
+    items = [
+        Item(
+            "country",
+            text,
+            {text.country.slug},
+            "",
+            text.name,
+            text.headline,
+            [(TITLE, " ".join([text.name, *text.other_names])), (BODY, text.headline)]
+            + [(BODY, text.summary)],
+        )
+        for text in texts.values()
+    ]
+
+    def add(kind, places, anchor, title, text, extra="", **fields):
+        # A line whose country has no page in this language has nowhere to lead.
+        places = [texts[pk] for pk in places if pk in texts]
+        if not places:
+            return
+        names = " ".join(" ".join([p.name, *p.other_names]) for p in places)
+        searched = [
+            (TITLE, title),
+            (COUNTRY, names),
+            (BODY, text),
+            (BODY, extra),
+            (BODY, kinds.get(kind, "")),
+        ]
+        slugs = {p.country.slug for p in places}
+        items.append(Item(kind, places[0], slugs, anchor, title, text, searched, **fields))
+
+    stories = Story.objects.filter(language=language, status=Story.Status.PUBLISHED)
+    for s in stories.prefetch_related("countries", "links"):
+        publishers = ", ".join(link.publisher for link in s.links.all())
+        places = [c.pk for c in s.countries.all()]
+        add(
+            *("story", places, f"news-{s.key}", s.headline, s.summary, publishers),
+            date=s.date,
+            publisher=publishers,
+        )
+    place, index = None, 0
+    entries = Entry.objects.filter(language=language).select_related("source")
+    for e in entries.order_by("country__slug", "kind", "order"):
+        # A line's anchor is its place in its own list on the country page.
+        index = index + 1 if place == (e.country_id, e.kind) else 0
+        place = (e.country_id, e.kind)
+        source = f"{e.source.publisher} {e.source.title}"
+        add(
+            *(e.kind, [e.country_id], f"{e.kind}-{index}", e.label, e.text, source),
+            publisher=e.source.publisher,
+        )
+    for p in Prayer.objects.filter(language=language).order_by("country__slug", "weekday"):
+        add("prayer", [p.country_id], f"prayer-{p.weekday}", p.title, p.text)
+    return items
+
+
+def _named(query: list[str], texts) -> tuple[list[CountryText], list[str]]:
+    """The countries ``query`` spells out in full, and the words left over."""
+    spellings = sorted(
+        ((words(name), text) for text in texts for name in [text.name, *text.other_names]),
+        key=lambda pair: -len(pair[0]),
+    )
+    places, rest = {}, list(query)
+    for spelling, text in spellings:
+        size = len(spelling)
+        start = 0
+        while size and start + size <= len(rest):
+            if rest[start : start + size] == spelling:
+                places.setdefault(start, text)
+                rest[start : start + size] = [None] * size
+            start += 1
+    in_order = {text.pk: text for _, text in sorted(places.items(), key=lambda pair: pair[0])}
+    return list(in_order.values())[:MAX_NAMED], [word for word in rest if word]
+
+
+def _marked(text: str, hit: set[str]) -> list[dict]:
+    """``text`` cut into runs, so the page can mark the matches without any HTML."""
+    runs, end = [], 0
+    for start, stop, word in split(text):
+        if word in hit:
+            if start > end:
+                runs.append({"text": text[end:start], "mark": False})
+            runs.append({"text": text[start:stop], "mark": True})
+            end = stop
+    if end < len(text):
+        runs.append({"text": text[end:], "mark": False})
+    return runs
+
+
+def find(query: str, language: str, kind: str | None = None, limit: int = 5) -> dict:
+    query = " ".join(query[:MAX_QUERY].split())
+    result = {
+        "query": query,
+        "corrected": "",
+        "partial": False,
+        "named": [],
+        "counts": dict.fromkeys(KINDS, 0),
+        "hits": [],
+    }
+    typed = split(query)
+    if not typed or len(query) < 2:
+        return result
+
+    settings_for = _vocabulary().get(language, {})
+    ignore = set(settings_for.get("ignore", []))
+    kinds = settings_for.get("kinds", {})
+    synonyms = [
+        {stem(w, language) for w in words(group)} for group in settings_for.get("synonyms", [])
+    ]
+    texts = {
+        t.country_id: t
+        for t in CountryText.objects.filter(language=language)
+        .select_related("country")
+        .order_by("name")
+    }
+    items = _items(language, texts, kinds)
+    known = set().union(*(distinct(text) for item in items for _, text in item.searched))
+
+    @lru_cache(maxsize=None)
+    def matches(word: str) -> dict[str, float]:
+        """Every word we hold that ``word`` stands for, and how good a match it is."""
+        root = stem(word, language)
+        alike = set().union(*(group for group in synonyms if root in group))
+        found = {}
+        for other in known:
+            other_root = stem(other, language)
+            if other == word or other_root == root:
+                found[other] = SAME
+            elif len(word) > 1 and other.startswith(word):
+                found[other] = START
+            elif other_root in alike:
+                found[other] = SYNONYM
+        return found
+
+    # Correct a word only when it means nothing here at all.
+    meant = set(ignore).union(*(words(text) for text in kinds.values()))
+    corrected, asked = query, []
+    for start, end, word in reversed(typed):
+        if len(word) > 3 and word.isalpha() and word not in meant and not matches(word):
+            close = get_close_matches(word, sorted(known), n=1, cutoff=0.8)
+            if close:
+                word = close[0]
+                corrected = corrected[:start] + word + corrected[end:]
+        asked.insert(0, word)
+    if corrected != query:
+        result["corrected"] = corrected
+
+    result["named"], rest = _named(asked, texts.values())
+    if result["named"]:
+        slugs = {text.country.slug for text in result["named"]}
+        items = [i for i in items if i.kind != "country" and i.slugs & slugs]
+    wanted = [w for w in rest if w not in ignore] or ([] if result["named"] else rest)
+    wanted = list(dict.fromkeys(wanted))
+
+    # Each item with how many of the words it has, and how well it has them.
+    scored = []
+    meanings = [matches(w) for w in wanted]
+    for item in items:
+        held = [(weight, distinct(text)) for weight, text in item.searched]
+        best = [
+            max((weight * how[h] for weight, hs in held for h in hs & how.keys()), default=0)
+            for how in meanings
+        ]
+        scored.append((sum(b > 0 for b in best), sum(best), item))
+    full = [row for row in scored if row[0] == len(wanted)]
+    if not full and len(wanted) > 1:
+        most = max((row[0] for row in scored), default=0)
+        full = [row for row in scored if most and row[0] == most]
+        result["partial"] = bool(full)
+    full.sort(key=lambda row: -row[1])  # equals keep their order: newest news first
+
+    hit = set().union(*meanings)
+    limit = min(limit, MAX_LIMIT)
+    for name in KINDS:
+        rows = [item for _, _, item in full if item.kind == name]
+        result["counts"][name] = len(rows)
+        if kind in (None, name):
+            result["hits"] += [
+                {
+                    "type": item.kind,
+                    "country": {"slug": item.country.country.slug, "name": item.country.name},
+                    "anchor": item.anchor,
+                    "title": _marked(item.title, hit),
+                    "text": _marked(item.text, hit),
+                    "date": item.date,
+                    "publisher": item.publisher,
+                }
+                for item in rows[:limit]
+            ]
+    return result

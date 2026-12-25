@@ -7,4 +7,5 @@ urlpatterns = [
     path("countries/", views.countries),
     path("prayers/", views.prayers),
     path("countries/<slug:slug>/", views.country),
+    path("search/", views.search),
 ]

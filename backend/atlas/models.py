@@ -44,6 +44,9 @@ class CountryText(models.Model):
     country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="texts")
     language = models.CharField(max_length=10)
     name = models.CharField(max_length=100)
+    other_names = models.JSONField(
+        default=list, blank=True, help_text="A list of other words people search for it by."
+    )
     headline = models.CharField(max_length=200, blank=True)
     summary = models.TextField(blank=True)
     finished = models.BooleanField(

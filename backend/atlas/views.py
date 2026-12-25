@@ -4,6 +4,7 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
 from .models import CountryText, Entry, PhotoText, Story
+from .search import KINDS, find
 
 
 def _language(request) -> str:
@@ -125,6 +126,31 @@ def country(request, slug):
             ],
         }
     )
+
+
+@api_view(["GET"])
+def search(request):
+    """Countries the query names, with their figures, then everything else that matches."""
+    params = request.query_params
+    kind = params.get("type")
+    limit = params.get("limit", "")
+    found = find(
+        params.get("q", ""),
+        _language(request),
+        kind=kind if kind in KINDS else None,
+        limit=int(limit) if limit.isdecimal() and len(limit) < 5 else 5,
+    )
+    found["named"] = [
+        {
+            "slug": text.country.slug,
+            "name": text.name,
+            "headline": text.headline,
+            "finished": text.finished,
+            "figures": [_figure(f) for f in text.country.figures.select_related("source")],
+        }
+        for text in found["named"]
+    ]
+    return Response(found)
 
 
 @api_view(["GET"])

@@ -166,3 +166,76 @@ class ContentTests(TestCase):
     def test_countries_list_and_health(self):
         self.assertEqual(len(self.client.get("/api/countries/").json()), 5)
         self.assertEqual(self.client.get("/api/health/").status_code, 200)
+
+
+class SearchTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("load_content", verbosity=0)
+        cls.editor = get_user_model().objects.create_superuser("editor", password="x")
+
+    def search(self, q, **params):
+        return self.client.get("/api/search/", {"q": q, **params}).json()
+
+    def texts(self, q, **params):
+        return ["".join(run["text"] for run in h["text"]) for h in self.search(q, **params)["hits"]]
+
+    def names(self, q):
+        return [c["name"] for c in self.search(q)["named"]]
+
+    def test_a_named_country_leads_with_its_sourced_figures(self):
+        self.assertEqual(self.names("christians in Kenya"), ["Kenya"])
+        self.assertEqual(self.names("kenya vs Ghana"), ["Kenya", "Ghana"])
+        self.assertEqual(self.names("the Democratic Republic of the Congo"), ["DR Congo"])
+        figures = self.search("ghanaian")["named"][0]["figures"]
+        self.assertTrue(figures and all(f["source"]["url"] for f in figures))
+
+    def test_half_typed_words_other_forms_and_synonyms(self):
+        self.assertEqual(self.search("ethi")["hits"][0]["country"]["slug"], "ethiopia")
+        self.assertTrue(any("missionaries" in t for t in self.texts("missionary")))
+        self.assertFalse(any("evangelical" in t for t in self.texts("missionaries", limit="99")))
+        self.assertTrue(any("killed" in t for t in self.texts("persecution")))
+        self.assertTrue(self.texts("4849"))
+
+    def test_typos_are_corrected_and_said(self):
+        found = self.search("yoruba bibel")
+        self.assertEqual(found["corrected"], "yoruba bible")
+        self.assertTrue(found["hits"])
+        self.assertEqual(self.names("nigera"), ["Nigeria"])
+        self.assertEqual(self.search("nigeria news")["corrected"], "")
+
+    def test_closest_matches_are_labelled(self):
+        self.assertFalse(self.search("yoruba bible")["partial"])
+        self.assertTrue(self.search("yoruba airplane")["partial"])
+        self.assertEqual(self.search("xqzzt")["hits"], [])
+
+    def test_matches_are_marked(self):
+        hit = self.search("iwe")["hits"][0]
+        self.assertEqual([r["text"] for r in hit["text"] if r["mark"]], ["Iwe"])
+
+    def test_drafts_are_found_only_while_published(self):
+        story = Story.objects.get(key="plateau-arrests")
+        self.assertEqual(self.search("plateau")["hits"], [])
+        self.assertEqual(self.search("plateu")["corrected"], "")
+        Story.objects.filter(pk=story.pk).update(
+            status="published", reviewed_by=self.editor, reviewed_at=timezone.now()
+        )
+        self.assertEqual(
+            [(h["type"], h["anchor"]) for h in self.search("plateau")["hits"]],
+            [("story", "news-plateau-arrests")],
+        )
+        Story.objects.filter(pk=story.pk).update(status="draft")
+        self.assertEqual(self.search("plateau")["hits"], [])
+
+    def test_type_and_limit(self):
+        found = self.search("nigeria", type="prayer", limit="6")
+        self.assertEqual({h["type"] for h in found["hits"]}, {"prayer"})
+        self.assertEqual((len(found["hits"]), found["counts"]["prayer"]), (6, 7))
+
+    def test_odd_input_is_harmless(self):
+        for q in ("", " ", "a", "<b>", "%", "()", "\x00", "x" * 5000):
+            self.assertEqual(self.search(q, limit="-1", type="nope")["hits"], [])
+
+    def test_no_silent_english(self):
+        self.assertEqual(self.search("nigeria", language="fr")["named"], [])
+        self.assertEqual(self.search("nigeria", language="fr")["hits"], [])

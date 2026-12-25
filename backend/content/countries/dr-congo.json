@@ -84,6 +84,7 @@
   "languages": {
     "en": {
       "name": "DR Congo",
+      "other_names": ["DRC", "Congo", "Congolese", "Democratic Republic of the Congo", "Congo-Kinshasa"],
       "fact": [
         {
           "text": "DR Congo had about 92 million Christians in 2020, the seventh-largest Christian population in the world.",

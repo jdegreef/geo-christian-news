@@ -2,6 +2,7 @@
 	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import Icon from '#lib/Icon.svelte';
+	import Search from '#lib/Search.svelte';
 	import SiteLogo from '#lib/SiteLogo.svelte';
 	import { SECTIONS } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
@@ -46,7 +47,7 @@
 			{/each}
 		</div>
 		<div class="navctl">
-			<!-- Search goes here. -->
+			<Search />
 			<button
 				class="toggle"
 				aria-label={m.menu()}

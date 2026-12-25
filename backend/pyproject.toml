@@ -9,6 +9,7 @@ dependencies = [
     "djangorestframework>=3.17",
     "gunicorn>=26.0",
     "psycopg[binary]>=3.3",
+    "snowballstemmer>=3.2.1",
     "whitenoise>=6.12",
 ]
 

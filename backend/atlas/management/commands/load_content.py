@@ -68,6 +68,7 @@ class Command(BaseCommand):
                 language=language,
                 defaults={
                     **{k: text.get(k, "") for k in ("name", "headline", "summary")},
+                    "other_names": text.get("other_names", []),
                     "finished": text.get("finished", False),
                 },
             )
