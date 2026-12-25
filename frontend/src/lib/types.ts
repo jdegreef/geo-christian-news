@@ -34,6 +34,19 @@ export interface Prayer {
 	text: string;
 }
 
+export interface Photo {
+	/** The file name, without its size and ending. */
+	file: string;
+	width: number;
+	height: number;
+	alt: string;
+	caption: string;
+	credit: string;
+	license: string;
+	license_url: string;
+	source_url: string;
+}
+
 export interface CountryPrayers {
 	slug: string;
 	name: string;
@@ -47,6 +60,8 @@ export interface Country extends CountryCard {
 	history: Line[];
 	facts: Line[];
 	prayers: Prayer[];
+	/** The first is the lead photo, at the top of the page. */
+	photos: Photo[];
 	stories: {
 		key: string;
 		date: string;

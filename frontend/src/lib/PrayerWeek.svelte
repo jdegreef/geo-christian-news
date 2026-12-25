@@ -46,10 +46,10 @@
 		margin-block: 0.25rem 0.4rem;
 	}
 	.now {
-		background: var(--hue-oxblood-soft);
-		border-color: var(--hue-oxblood);
+		background: var(--accent-soft);
+		border-color: var(--bar-strong);
 	}
 	.now .eyebrow {
-		color: var(--hue-oxblood);
+		color: var(--accent);
 	}
 </style>

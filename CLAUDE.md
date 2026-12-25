@@ -12,4 +12,6 @@ See README.md for the layout and commands.
 - **No silent English.** Text missing in a language is left out, not shown in English.
 - Use logical CSS (`margin-inline-start`, not `margin-left`) so right-to-left languages work.
 - `frontend/local-plugins/` is a vendored MIT-licensed plugin copied from Ochorus. Do not edit it.
+- **Photos need credit, a licence that allows resizing and reuse, and care.** Never show an identifiable person where being known as a Christian is dangerous.
+- **Keep colour quiet.** No large blocks of strong colour; the owner dislikes bold colours.
 - **No thin pages in Google.** A country page is `noindex` and off the sitemap until its content file says `"finished": true` for that language. Set that only when a person has reviewed the page and asked for it. Never block unfinished pages in `robots.txt`: a crawler that cannot read a page cannot see its `noindex`.

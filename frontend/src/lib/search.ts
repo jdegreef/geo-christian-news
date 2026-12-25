@@ -69,7 +69,14 @@ export function keyFigures(figures: Figure[]) {
 				return { order: 3, value: String(f.value), label: m.pressure_score({ year }) };
 		}
 	};
+	// Only the newest of each: earlier years are on the country page. Sources that
+	// disagree about the same year all stay.
+	const newest = (f: Figure) =>
+		!figures.some(
+			(g) => g.measure === f.measure && g.projection === f.projection && g.year > f.year
+		);
 	return figures
+		.filter(newest)
 		.flatMap((f) => {
 			const shown = line(f);
 			return shown ? { ...shown, source: f.source } : [];

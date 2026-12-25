@@ -1,7 +1,7 @@
 /* The look is shared with Ochorus (ochorus.com): same colour tokens, typefaces,
    type scale and corner sizes, under the same names. Light is Ochorus's "Paper"
    and dark its "Lamplight"; the page follows the reader's device. Use a token for
-   every colour. Gold is for ornament, never for text. */
+   every colour, and keep colour quiet: soft grounds, never large bold blocks. Gold is for ornament, never for text. */
 @import '@fontsource-variable/fraunces';
 @import '@fontsource-variable/hanken-grotesk';
 
@@ -17,6 +17,9 @@
 	--accent-contrast: light-dark(#ffffff, #16130f);
 	--accent-soft: light-dark(#ecebf7, #221f33);
 	--accent-soft-border: light-dark(#d9d7f0, #36324f);
+	/* Bars and picture charts: quiet, with the one in view a step stronger. */
+	--bar: light-dark(#c3c1df, #4a4770);
+	--bar-strong: light-dark(#8b89c0, #7a78b8);
 	--gold: light-dark(#b07d22, #e0b45c);
 	--border: light-dark(#e8dfcf, #2d261d);
 	--border-strong: light-dark(#968462, #7c7060);

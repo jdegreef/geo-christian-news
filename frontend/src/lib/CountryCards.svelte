@@ -74,6 +74,6 @@
 	.track span {
 		display: block;
 		height: 100%;
-		background: var(--accent);
+		background: var(--bar-strong);
 	}
 </style>

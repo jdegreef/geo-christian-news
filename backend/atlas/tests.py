@@ -44,6 +44,25 @@ class ContentTests(TestCase):
         french = self.client.get("/api/countries/testland/?language=fr").json()
         self.assertIs(french["finished"], False)
 
+    def test_photos_come_with_credit_in_the_readers_language_only(self):
+        photo = {
+            "file": "lagos",
+            "width": 1600,
+            "height": 1000,
+            "credit": "A Photographer",
+            "license": "CC BY 4.0",
+            "source_url": "https://example.org/lagos",
+            "languages": {"en": {"alt": "A street", "caption": "Lagos"}},
+        }
+        load = load_content.Command().load_photos
+        load("nigeria", [dict(photo)])
+        shown = self.nigeria().json()["photos"]
+        self.assertEqual([p["credit"] for p in shown], ["A Photographer"])
+        load("nigeria", [{**photo, "languages": {"fr": {"alt": "Rue", "caption": "Lagos"}}}])
+        self.assertEqual(self.nigeria().json()["photos"], [])
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            load("nigeria", [{**photo, "credit": ""}])
+
     def test_every_country_has_sourced_facts_and_valid_figures(self):
         for country in Country.objects.all():
             with self.subTest(country=country.slug):
@@ -174,6 +193,7 @@ class SearchTests(TestCase):
     def test_half_typed_words_other_forms_and_synonyms(self):
         self.assertEqual(self.search("ethi")["hits"][0]["country"]["slug"], "ethiopia")
         self.assertTrue(any("missionaries" in t for t in self.texts("missionary")))
+        self.assertFalse(any("evangelical" in t for t in self.texts("missionaries", limit="99")))
         self.assertTrue(any("killed" in t for t in self.texts("persecution")))
         self.assertTrue(self.texts("4849"))
 

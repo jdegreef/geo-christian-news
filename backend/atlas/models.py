@@ -146,6 +146,50 @@ class Prayer(models.Model):
         return self.title
 
 
+class Photo(models.Model):
+    """A photo on a country page. The files are in frontend/static/photos/<slug>/."""
+
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="photos")
+    order = models.PositiveSmallIntegerField()
+    file = models.SlugField(help_text="The file name, without its size and ending.")
+    width = models.PositiveSmallIntegerField()
+    height = models.PositiveSmallIntegerField()
+    credit = models.CharField(max_length=200)
+    license = models.CharField(max_length=100)
+    license_url = models.URLField(max_length=500, blank=True)
+    source_url = models.URLField(max_length=500)
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["country", "order"], name="one_photo_per_place"),
+            models.CheckConstraint(
+                condition=~Q(credit="") & ~Q(license="") & ~Q(source_url=""),
+                name="photo_has_credit_and_licence",
+            ),
+        ]
+
+    def __str__(self):
+        return f"{self.country} {self.file}"
+
+
+class PhotoText(models.Model):
+    photo = models.ForeignKey(Photo, on_delete=models.CASCADE, related_name="texts")
+    language = models.CharField(max_length=10)
+    alt = models.CharField(max_length=300, help_text="What the photo shows, for a blind reader.")
+    caption = models.CharField(max_length=300)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=["photo", "language"], name="one_photo_text_per_language"
+            )
+        ]
+
+    def __str__(self):
+        return self.caption
+
+
 class Story(models.Model):
     class Status(models.TextChoices):
         DRAFT = "draft", "Draft"
