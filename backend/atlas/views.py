@@ -3,7 +3,7 @@ from django.http import Http404
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
-from .models import CountryText, Entry, Story
+from .models import CountryText, Entry, PhotoText, Story
 
 
 def _language(request) -> str:
@@ -97,6 +97,22 @@ def country(request, slug):
             "history": lines(Entry.Kind.HISTORY),
             "facts": lines(Entry.Kind.FACT),
             "prayers": _prayers(place, language),
+            "photos": [
+                {
+                    "file": t.photo.file,
+                    "width": t.photo.width,
+                    "height": t.photo.height,
+                    "alt": t.alt,
+                    "caption": t.caption,
+                    "credit": t.photo.credit,
+                    "license": t.photo.license,
+                    "license_url": t.photo.license_url,
+                    "source_url": t.photo.source_url,
+                }
+                for t in PhotoText.objects.filter(photo__country=place, language=language)
+                .select_related("photo")
+                .order_by("photo__order")
+            ],
             "stories": [
                 {
                     "key": s.key,

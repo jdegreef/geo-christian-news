@@ -1,4 +1,5 @@
 <script lang="ts">
+	import SiteLogo from '#lib/SiteLogo.svelte';
 	import { SECTIONS } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
@@ -7,7 +8,8 @@
 <footer>
 	<div class="grid col">
 		<div>
-			<p class="name">{m.site_name()}</p>
+			<SiteLogo />
+			<p class="tagline">{m.tagline()}</p>
 			<p class="small muted">{m.footer_tagline()}</p>
 		</div>
 		<nav aria-labelledby="footer-explore">
@@ -47,9 +49,9 @@
 		gap: 2rem;
 		padding-block: 2.5rem;
 	}
-	.name {
+	.tagline {
+		margin-block: 0.9rem 0.25rem;
 		font: 600 var(--fs-h3) / 1.3 var(--font-display);
-		margin-block-end: 0.25rem;
 	}
 	h2 {
 		margin-block-end: 0.5rem;

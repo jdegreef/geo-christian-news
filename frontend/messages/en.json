@@ -43,8 +43,7 @@
 	"nav_compare": "Compare",
 	"nav_pray": "Pray",
 	"nav_about": "About",
-	"home_title": "The church around the world, country by country",
-	"home_intro": "Numbers you can check, the story behind them, and ways to pray.",
+	"home_intro": "Christian news, data and history, country by country, with numbers you can check and ways to pray.",
 	"home_explore": "Explore countries",
 	"home_pray": "Pray today",
 	"photo_alt": "A smiling congregation in Uganda holds up books in front of a wooden cross",
@@ -66,7 +65,7 @@
 	"about_news": "No news story is published until a person has reviewed it. We write short summaries and link to the original reports.",
 	"about_safe_h": "We protect people at risk",
 	"about_safe": "In stories about persecution or violence, we leave out the names of victims and villages, and details that could identify a believer in danger.",
-	"footer_tagline": "The church around the world, country by country.",
+	"footer_tagline": "Christian news, data and history, country by country.",
 	"footer_explore": "Explore",
 	"footer_family": "From the same family",
 	"footer_ochorus": "Classic Christian books, free to read",
@@ -76,5 +75,8 @@
 	"all_numbers_intro": "Each number links to the source it came from.",
 	"country": "Country",
 	"no_figure": "No figure yet",
-	"about_country": "About {name}"
+	"about_country": "About {name}",
+	"tagline": "One church. Every nation.",
+	"photo_by": "Photo:",
+	"gallery": "In pictures"
 }

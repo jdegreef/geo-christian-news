@@ -1,7 +1,10 @@
 <script lang="ts">
 	import Compare from '#lib/Compare.svelte';
+	import Gallery from '#lib/Gallery.svelte';
 	import HundredPeople from '#lib/HundredPeople.svelte';
 	import PageHead from '#lib/PageHead.svelte';
+	import PhotoCredit from '#lib/PhotoCredit.svelte';
+	import PhotoHero from '#lib/PhotoHero.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
 	import { localWeekday, shortDate } from '#lib/dates.svelte.ts';
 	import { m } from '#lib/paraglide/messages.js';
@@ -10,6 +13,9 @@
 
 	let { data } = $props();
 	const country = $derived(data.country);
+	const folder = $derived(`/photos/${country.slug}`);
+	const lead = $derived(country.photos.at(0));
+	const gallery = $derived(country.photos.slice(1));
 	const share = $derived(figure(country.figures, 'christian_share', 2020));
 	const muslims = $derived(figure(country.figures, 'muslim_share', 2020));
 
@@ -79,35 +85,56 @@
 
 <PageHead title={country.name} description={country.summary} listed={country.finished} />
 
-<section class="band">
-	<div class="hero col">
-		<div>
-			{#if country.headline}<p class="eyebrow">{country.name}</p>{/if}
-			<h1>{country.headline || country.name}</h1>
-			{#if country.summary}<p class="lead">{country.summary}</p>{/if}
-		</div>
-		{#if share && muslims}
-			<div class="card people">
-				<HundredPeople name={country.name} christian={share.value} muslim={muslims.value} />
-			</div>
-		{/if}
-	</div>
-</section>
+{#snippet words()}
+	{#if country.headline}<p class="eyebrow">{country.name}</p>{/if}
+	<h1>{country.headline || country.name}</h1>
+	{#if country.summary}<p class="lead">{country.summary}</p>{/if}
+{/snippet}
+
+{#if lead}
+	<PhotoHero
+		src="{folder}/{lead.file}"
+		width={lead.width}
+		height={lead.height}
+		alt={lead.alt}
+		children={words}
+	>
+		{#snippet credit()}{lead.caption}<br /><PhotoCredit photo={lead} />{/snippet}
+	</PhotoHero>
+{:else}
+	<section class="band"><div class="plain col">{@render words()}</div></section>
+{/if}
 
 <section class="section">
 	<div class="col">
 		<div class="section-head"><h2>{m.numbers()}</h2></div>
-		<ul class="tiles">
-			{#each numbers as n (n.label)}
-				<li style:--ink="var(--hue-{n.hue})" style:--ground="var(--hue-{n.hue}-soft)">
-					<b>{n.value}</b>
-					<span>{n.label}</span>
-					<a class="source" href={n.f.source.url}>{n.f.source.publisher}</a>
-				</li>
-			{/each}
-		</ul>
+		<div class="numbers">
+			{#if share && muslims}
+				<div class="card people">
+					<HundredPeople name={country.name} christian={share.value} muslim={muslims.value} />
+				</div>
+			{/if}
+			<ul class="tiles">
+				{#each numbers as n (n.label)}
+					<li style:--ink="var(--hue-{n.hue})" style:--ground="var(--hue-{n.hue}-soft)">
+						<b>{n.value}</b>
+						<span>{n.label}</span>
+						<a class="source" href={n.f.source.url}>{n.f.source.publisher}</a>
+					</li>
+				{/each}
+			</ul>
+		</div>
 	</div>
 </section>
+
+{#if gallery.length}
+	<section class="section">
+		<div class="col">
+			<div class="section-head"><h2>{m.gallery()}</h2></div>
+			<Gallery photos={gallery} {folder} label={m.gallery()} />
+		</div>
+	</section>
+{/if}
 
 {#if country.stories.length}
 	<section class="section band">
@@ -216,22 +243,28 @@
 </section>
 
 <style>
-	.hero {
-		display: grid;
-		gap: 2rem clamp(2rem, 5vw, 4.5rem);
-		align-items: center;
-		padding-block: 3rem;
+	.plain {
+		padding-block: 3.5rem;
 	}
-	.hero .eyebrow {
+	.plain .eyebrow {
 		margin-block-end: 0.6rem;
 		color: var(--accent);
 	}
-	.lead {
+	.plain .lead {
 		margin-block-start: 1rem;
 		font-size: 1.125rem;
 	}
+	.numbers {
+		display: grid;
+		gap: 0.9rem;
+	}
 	.people {
 		padding: 1.25rem;
+	}
+	@media (min-width: 900px) {
+		.numbers:has(.people) {
+			grid-template-columns: 1fr 1.6fr;
+		}
 	}
 	.tiles {
 		display: grid;
@@ -313,11 +346,5 @@
 		outline: 2px solid var(--gold);
 		outline-offset: 4px;
 		border-radius: var(--radius-sm);
-	}
-	@media (min-width: 768px) {
-		.hero {
-			grid-template-columns: 1.15fr 1fr;
-			padding-block: 4rem;
-		}
 	}
 </style>

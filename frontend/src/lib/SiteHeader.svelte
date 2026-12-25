@@ -2,6 +2,7 @@
 	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import Icon from '#lib/Icon.svelte';
+	import SiteLogo from '#lib/SiteLogo.svelte';
 	import { SECTIONS } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
@@ -31,10 +32,7 @@
 <nav aria-label={m.main_nav()} bind:this={nav}>
 	<div class="bar col">
 		<a class="brand" href={localizeHref('/')}>
-			<picture>
-				<source srcset="/logo/logo-one-line-on-dark.svg" media="(prefers-color-scheme: dark)" />
-				<img src="/logo/logo-one-line-on-light.svg" alt={m.site_name()} width="263" height="36" />
-			</picture>
+			<SiteLogo />
 		</a>
 		<div id="site-menu" class={['links', { open }]}>
 			{#each SECTIONS as section (section.path)}
@@ -82,11 +80,6 @@
 	.brand {
 		justify-self: start;
 		padding-block: 0.25rem;
-	}
-	.brand img {
-		display: block;
-		max-width: 100%;
-		height: auto;
 	}
 	.links {
 		display: flex;

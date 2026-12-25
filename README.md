@@ -42,6 +42,7 @@ Files in `backend/content/` load on every deploy.
 - `sources.json`: every source, with what its publisher lets us do.
 - `countries/<slug>.json`: figures, and the text for each language. The file is the truth: edits made to these in the admin are replaced on the next deploy.
   - **Search engines:** a country page stays out of Google until its language block has `"finished": true`. Until then the page carries a `noindex` tag and is left out of the sitemap. Set it only once a person has reviewed the page and it has a real history to read. Finish pages a few at a time.
+- `photos/<slug>.json`: a country's photos in order, each with its credit and licence. The first one leads the page. Files go in `frontend/static/photos/<slug>/` as `<file>-800.webp` and `<file>-1600.webp`.
 - `news/<key>.json`: draft stories. Each is loaded once and then belongs to the editors. To publish, select it in the admin and choose "I have reviewed these: publish them".
 
 To add a language: add it to `frontend/project.inlang/settings.json`, translate `frontend/messages/en.json`, and add its text to the country files. A country with no text in a language does not appear in that language.

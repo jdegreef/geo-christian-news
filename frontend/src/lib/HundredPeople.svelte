@@ -15,8 +15,8 @@
 
 <svg width="0" height="0" style="position: absolute" aria-hidden="true">
 	<symbol id="c" viewBox="0 0 40 40">
-		<rect width="40" height="40" rx="9" fill="var(--hue-indigo)" />
-		<path d="M20 9v22M12.5 16.5h15" stroke="var(--surface)" stroke-width="3.5" />
+		<rect width="40" height="40" rx="9" fill="var(--bar)" />
+		<path d="M20 9v22M12.5 16.5h15" stroke="var(--hue-indigo)" stroke-width="3.5" />
 	</symbol>
 	<symbol id="m" viewBox="0 0 40 40">
 		<rect width="40" height="40" rx="9" fill="var(--hue-cypress-soft)" />
