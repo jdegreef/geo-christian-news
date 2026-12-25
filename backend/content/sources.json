@@ -40,5 +40,155 @@
     "publisher": "Wycliffe UK",
     "url": "https://wycliffe.org.uk/story/samuel-crowther",
     "terms": ""
+  },
+  "pew-composition": {
+    "title": "Religious composition by country, 2010 and 2020 (June 2025)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/06/PR_2025.06.09_global-religious-change_appendix-b.pdf",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-global-change": {
+    "title": "How the Global Religious Landscape Changed From 2010 to 2020 (June 2025)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/06/PR_2025.06.09_global-religious-change_report.pdf",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-ethiopia-orthodox": {
+    "title": "Ethiopia is an outlier in the Orthodox Christian world (Nov 2017)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/short-reads/2017/11/28/ethiopia-is-an-outlier-in-the-orthodox-christian-world/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-africa-commitment": {
+    "title": "Islam and Christianity in Sub-Saharan Africa, chapter 2 (April 2010)",
+    "publisher": "Pew Research Center",
+    "url": "https://pewresearch.org/wp-content/uploads/sites/20/2024/06/sub-saharan-africa-chapter-2.pdf",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "wb-population": {
+    "title": "Population, total",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-children": {
+    "title": "Population ages 0 to 14, % of total",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-urban": {
+    "title": "Urban population, % of total",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-internet": {
+    "title": "Individuals using the internet, % of population",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-literacy": {
+    "title": "Adult literacy rate, % of people aged 15 and over",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-life-expectancy": {
+    "title": "Life expectancy at birth",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "dhs-nigeria-2023": {
+    "title": "Nigeria Demographic and Health Survey 2023–24: Key Indicators Report",
+    "publisher": "Nigeria’s National Population Commission and ICF",
+    "url": "https://www.dhsprogram.com/pubs/pdf/PR157/PR157.pdf",
+    "terms": "No reuse terms found in the report. We quote single figures with credit and do not copy tables."
+  },
+  "dhs-drc-2023": {
+    "title": "DR Congo Demographic and Health Survey 2023–24: Key Indicators Report (in French)",
+    "publisher": "DR Congo’s Institut National de la Statistique and ICF",
+    "url": "https://dhsprogram.com/pubs/pdf/PR156/PR156.pdf",
+    "terms": "No reuse terms found in the report. We quote single figures with credit and do not copy tables."
+  },
+  "dhs-ghana-2022": {
+    "title": "Ghana Demographic and Health Survey 2022: Key Indicators Report",
+    "publisher": "Ghana Statistical Service and ICF",
+    "url": "https://dhsprogram.com/pubs/pdf/PR149/PR149.pdf",
+    "terms": "No reuse terms found in the report. We quote single figures with credit and do not copy tables."
+  },
+  "census-kenya-2019": {
+    "title": "2019 census, table 2.30: religious affiliation by county",
+    "publisher": "Kenya National Bureau of Statistics, copy held by Africa Check",
+    "url": "https://africacheck.org/sites/default/files/media/documents/2024-04/Kenya-Religion-%20Statistics-2019.pdf",
+    "terms": "Official census table. No reuse terms on the copy. We quote national totals with credit."
+  },
+  "census-ghana-2021": {
+    "title": "2021 Population and Housing Census, volume 3 highlights",
+    "publisher": "Ghana Statistical Service",
+    "url": "https://census2021.statsghana.gov.gh/gssmain/fileUpload/reportthemelist/Volume%203%20Highlights.pdf",
+    "terms": "Official census report. No reuse terms found. We quote single figures with credit."
+  },
+  "irf-ghana": {
+    "title": "2023 Report on International Religious Freedom: Ghana",
+    "publisher": "U.S. Department of State",
+    "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/ghana/",
+    "terms": "U.S. government work; quoted with credit."
+  },
+  "irf-ethiopia": {
+    "title": "2023 Report on International Religious Freedom: Ethiopia",
+    "publisher": "U.S. Department of State",
+    "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/ethiopia/",
+    "terms": "U.S. government work; quoted with credit."
+  },
+  "irf-drc": {
+    "title": "2023 Report on International Religious Freedom: Democratic Republic of the Congo",
+    "publisher": "U.S. Department of State",
+    "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/democratic-republic-of-the-congo/",
+    "terms": "U.S. government work; quoted with credit."
+  },
+  "afrobarometer-leaders": {
+    "title": "For Africa’s religious leaders, popular trust presents opportunity and challenge (July 2022)",
+    "publisher": "Afrobarometer",
+    "url": "https://www.afrobarometer.org/wp-content/uploads/2022/08/AD536-PAP13-For-Africas-religious-leaders-popular-trust-presents-opportunity-and-challenge-Afrobarometer-31july22.pdf",
+    "terms": "Copyright Afrobarometer; its policy asks for credit and does not address commercial use. We quote single figures with credit and do not use the datasets."
+  },
+  "afrobarometer-nigeria": {
+    "title": "Nigerians view religious leaders as more trustworthy, less corrupt than public institutions (Nov 2024)",
+    "publisher": "Afrobarometer",
+    "url": "https://www.afrobarometer.org/publication/ad900-nigerians-view-religious-leaders-as-more-trustworthy-less-corrupt-than-public-institutions/",
+    "terms": "Copyright Afrobarometer; its policy asks for credit and does not address commercial use. We quote single figures with credit and do not use the datasets."
+  },
+  "afrobarometer-kenya": {
+    "title": "Kenyans’ trust in institutions and leaders is on a downward slide (Sept 2025)",
+    "publisher": "Afrobarometer",
+    "url": "https://www.afrobarometer.org/wp-content/uploads/2025/09/AD1052-Kenyans-trust-in-institutions-and-leaders-is-on-a-downward-slide-Afrobarometer-25sept25.pdf",
+    "terms": "Copyright Afrobarometer; its policy asks for credit and does not address commercial use. We quote single figures with credit and do not use the datasets."
+  },
+  "ccih-assets": {
+    "title": "Christian health networks in sub-Saharan Africa: data summary (May 2023)",
+    "publisher": "Christian Connections for International Health",
+    "url": "https://www.ccih.org/christian-health-asset-mapping-consortium/2024_ssa_data_summary",
+    "terms": "Copyright, no reuse terms stated. We quote single figures with credit."
+  },
+  "ubs-report-2025": {
+    "title": "Translation Statistics Report 2025",
+    "publisher": "United Bible Societies",
+    "url": "https://www.die-bibel.ch/wp-content/uploads/2026/05/EN-Translation-Statistics-Report-2025.pdf",
+    "terms": "Copyright, no reuse terms stated. We quote single figures with credit."
+  },
+  "ubs-listing-2025": {
+    "title": "Translation Statistics Listing 2025",
+    "publisher": "United Bible Societies",
+    "url": "https://www.die-bibel.ch/wp-content/uploads/2026/05/EN-Translation-Statistics-Listing-2025.pdf",
+    "terms": "Copyright, no reuse terms stated. We quote single figures with credit."
+  },
+  "unhcr-global-2025": {
+    "title": "Global Report 2025",
+    "publisher": "UNHCR",
+    "url": "https://www.unhcr.org/sites/default/files/2026-06/global-report-2025.pdf",
+    "terms": "Copyright UNHCR. We quote single figures with credit."
   }
 }

@@ -56,6 +56,50 @@
 			})
 	);
 
+	const percent = $derived(new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }));
+	const lifeOrder = [
+		'population',
+		'child_share',
+		'life_expectancy',
+		'literacy',
+		'urban_share',
+		'internet_share'
+	];
+	const life = $derived(
+		country.figures
+			.toSorted((a, b) => lifeOrder.indexOf(a.measure) - lifeOrder.indexOf(b.measure))
+			.flatMap((f) => {
+				const year = String(f.year);
+				const value = `${percent.format(f.value)}%`;
+				switch (f.measure) {
+					case 'population':
+						return {
+							f,
+							hue: 'indigo',
+							value: number.format(f.value),
+							label: m.population({ year })
+						};
+					case 'child_share':
+						return { f, hue: 'ochre', value, label: m.child_share({ year }) };
+					case 'urban_share':
+						return { f, hue: 'slate', value, label: m.urban_share({ year }) };
+					case 'internet_share':
+						return { f, hue: 'cypress', value, label: m.internet_share({ year }) };
+					case 'literacy':
+						return { f, hue: 'indigo', value, label: m.literacy({ year }) };
+					case 'life_expectancy':
+						return {
+							f,
+							hue: 'oxblood',
+							value: percent.format(f.value),
+							label: m.life_expectancy({ year })
+						};
+					default:
+						return [];
+				}
+			})
+	);
+
 	const sources = $derived([
 		...new Map<string, Source>(
 			[...country.figures, ...country.history, ...country.facts].map((x) => [
@@ -82,6 +126,18 @@
 		}
 	}
 </script>
+
+{#snippet tiles(items: typeof numbers)}
+	<ul class="tiles">
+		{#each items as n (n.label)}
+			<li style:--ink="var(--hue-{n.hue})" style:--ground="var(--hue-{n.hue}-soft)">
+				<b>{n.value}</b>
+				<span>{n.label}</span>
+				<a class="source" href={n.f.source.url}>{n.f.source.publisher}</a>
+			</li>
+		{/each}
+	</ul>
+{/snippet}
 
 <PageHead title={country.name} description={country.summary} listed={country.finished} />
 
@@ -114,16 +170,12 @@
 					<HundredPeople name={country.name} christian={share.value} muslim={muslims.value} />
 				</div>
 			{/if}
-			<ul class="tiles">
-				{#each numbers as n (n.label)}
-					<li style:--ink="var(--hue-{n.hue})" style:--ground="var(--hue-{n.hue}-soft)">
-						<b>{n.value}</b>
-						<span>{n.label}</span>
-						<a class="source" href={n.f.source.url}>{n.f.source.publisher}</a>
-					</li>
-				{/each}
-			</ul>
+			{@render tiles(numbers)}
 		</div>
+		{#if life.length}
+			<h3 class="life">{m.life_in({ name: country.name })}</h3>
+			{@render tiles(life)}
+		{/if}
 	</div>
 </section>
 
@@ -270,6 +322,9 @@
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
 		gap: 0.9rem;
+	}
+	.life {
+		margin-block: 2rem 0.9rem;
 	}
 	.tiles li {
 		display: flex;

@@ -43,6 +43,54 @@
       "year": 2020,
       "value": 32,
       "source": "pew-nigeria"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 44.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 54.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 237527782,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 40.5,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2024,
+      "value": 63.0,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 41.2,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2024,
+      "value": 70.4,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 54.6,
+      "source": "wb-life-expectancy"
     }
   ],
   "languages": {
@@ -92,6 +140,50 @@
         {
           "text": "The whole Bible has been available in Yoruba since 1884.",
           "source": "wycliffe-crowther"
+        },
+        {
+          "text": "Half of Nigeria’s people are under 18.",
+          "source": "pew-nigeria"
+        },
+        {
+          "text": "About seven in ten Nigerian adults believe that spells, curses or other magic can influence people’s lives.",
+          "source": "pew-nigeria"
+        },
+        {
+          "text": "Nigeria has not counted religion in a published census since 1963, so every figure today is an estimate.",
+          "source": "pew-nigeria"
+        },
+        {
+          "text": "Estimates differ. Pew counts about 93 million Christians in 2020. Open Doors’ 2026 list, using the World Christian Database, says 107 million.",
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "In a 2023–24 national health survey, 42% of women aged 15 to 49 were Christian: 8% Catholic and 34% other Christian. 58% were Muslim.",
+          "source": "dhs-nigeria-2023"
+        },
+        {
+          "text": "60% of Nigerians say they trust religious leaders somewhat or a lot. For the president it is 27%.",
+          "source": "afrobarometer-nigeria"
+        },
+        {
+          "text": "83% of Nigerians would like, or would not mind, having a neighbour of a different religion.",
+          "source": "afrobarometer-nigeria"
+        },
+        {
+          "text": "The Christian Health Association of Nigeria’s network counts 690 health facilities and institutions, 209 of them hospitals.",
+          "source": "ccih-assets"
+        },
+        {
+          "text": "Bena, a language of about 95,000 speakers, received its first New Testament in 2025.",
+          "source": "ubs-listing-2025"
+        },
+        {
+          "text": "The first Scripture portions in Nigerian Sign Language, Matthew and 1 Peter, came out in 2025. About 800,000 people use the language.",
+          "source": "ubs-listing-2025"
+        },
+        {
+          "text": "About 3.5 million people were displaced inside Nigeria in 2025, one of the ten highest totals in the world.",
+          "source": "unhcr-global-2025"
         }
       ],
       "prayers": [
