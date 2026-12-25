@@ -1,0 +1,153 @@
+[
+  {
+    "file": "bukavu-sunrise",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Kimmyfari",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bukavu_at_Sunrise.jpg",
+    "languages": {
+      "en": {
+        "alt": "An orange and purple sky over a lake and a dark hillside town",
+        "caption": "Sunrise over Bukavu, on Lake Kivu"
+      }
+    },
+    "focus": "50% 80%"
+  },
+  {
+    "file": "bukavu-cathedral",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Lebikk",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_paroisse_cath%C3%A9drale_de_Bukavu.jpg",
+    "languages": {
+      "en": {
+        "alt": "A white cathedral with steep green roofs and a green dome",
+        "caption": "The Catholic cathedral in Bukavu"
+      }
+    }
+  },
+  {
+    "file": "kinshasa-worship",
+    "width": 1600,
+    "height": 1009,
+    "credit": "Dorisbon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amen_Ministry_Church,_Kinshasa-RDC.jpg",
+    "languages": {
+      "en": {
+        "alt": "A preacher on a blue stage faces a hall filled with people on two levels",
+        "caption": "A packed church in Kinshasa"
+      }
+    }
+  },
+  {
+    "file": "lubumbashi-orthodox",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Guy GTK",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%C3%89glise_orthodoxe_Saint-Georges_de_Lubumbashi._03.jpg",
+    "languages": {
+      "en": {
+        "alt": "A brick church with a dome, arches and a tall bell tower",
+        "caption": "St George’s Orthodox Church in Lubumbashi"
+      }
+    }
+  },
+  {
+    "file": "kinshasa-sunday-service",
+    "width": 1600,
+    "height": 900,
+    "credit": "KAPUKU",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Culte_dans_une_%C3%89glise_de_Lingwala.jpg",
+    "languages": {
+      "en": {
+        "alt": "People sit on orange chairs facing a preacher, seen from behind",
+        "caption": "A Sunday service in Lingwala, Kinshasa"
+      }
+    }
+  },
+  {
+    "file": "kinshasa-parish",
+    "width": 1600,
+    "height": 1077,
+    "credit": "Glo Ditu",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paroisse_Bienheureuse_Pauline_Jaricot.jpg",
+    "languages": {
+      "en": {
+        "alt": "People gather outside a simple white church with a cross on its roof",
+        "caption": "A Catholic parish in Kinshasa"
+      }
+    }
+  },
+  {
+    "file": "kinshasa-cbco",
+    "width": 1600,
+    "height": 1330,
+    "credit": "Pierre Ndonganani Lukaku",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Francophone_CBCO_Kintambo.jpg",
+    "languages": {
+      "en": {
+        "alt": "A yellow church with a cross and coloured glass windows",
+        "caption": "A Baptist church in Kintambo, Kinshasa"
+      }
+    }
+  },
+  {
+    "file": "bukavu-rooftops",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Reshlove",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Partie_nord_de_la_ville_de_Bukavu_2.jpg",
+    "languages": {
+      "en": {
+        "alt": "Hundreds of colourful metal roofs cover a hillside",
+        "caption": "Rooftops in the north of Bukavu"
+      }
+    }
+  },
+  {
+    "file": "bukavu-anglican",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Léandre Lsam",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint_Pierre_de_bukavu.jpg",
+    "languages": {
+      "en": {
+        "alt": "A low brick and white church beside a wide earth yard",
+        "caption": "The Anglican cathedral in Bukavu"
+      }
+    }
+  },
+  {
+    "file": "bombo-lumene",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Mark Fischer",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bombo-Lumene_Tree_and_Clouds.jpg",
+    "languages": {
+      "en": {
+        "alt": "A bent tree in tall green grass under a wide cloudy sky",
+        "caption": "Grassland at Bombo-Lumene, near Kinshasa"
+      }
+    }
+  }
+]

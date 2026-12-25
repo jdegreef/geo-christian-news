@@ -1,0 +1,153 @@
+[
+  {
+    "file": "abuja-national-church",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:National_Church_of_Nigeria_in_Abuja_21.jpg",
+    "languages": {
+      "en": {
+        "alt": "A row of tall pointed concrete arches with glass windows beside a lawn",
+        "caption": "The National Church of Nigeria in Abuja"
+      }
+    },
+    "focus": "75% 40%"
+  },
+  {
+    "file": "lagos-cathedral-church-of-christ",
+    "width": 1600,
+    "height": 899,
+    "credit": "Isaacayodele32",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cathedral_Church_of_Christ_Onikan_Lagos,_2024.jpg",
+    "languages": {
+      "en": {
+        "alt": "A grey cathedral with a clock tower among city office blocks",
+        "caption": "The Cathedral Church of Christ on Lagos Island"
+      }
+    }
+  },
+  {
+    "file": "lagos-cathedral-choir",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Kunlekoko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christchurch_Cathedral_Choir_Lagos.JPG",
+    "languages": {
+      "en": {
+        "alt": "A choir in red robes sings in a cathedral, with worshippers seated in front",
+        "caption": "The choir of the Cathedral Church of Christ in Lagos"
+      }
+    }
+  },
+  {
+    "file": "lagos-holy-cross",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Kelechinaba",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Holy_Cross_Cathedral_Lagos.jpg",
+    "languages": {
+      "en": {
+        "alt": "A cream cathedral with a rose window and a tall cross on top",
+        "caption": "Holy Cross Cathedral on Lagos Island"
+      }
+    }
+  },
+  {
+    "file": "onitsha-all-saints",
+    "width": 1600,
+    "height": 1200,
+    "credit": "MikeJanetta",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:All_saints_Cathedral_Onitsha.jpg",
+    "languages": {
+      "en": {
+        "alt": "A tall bell tower and a modern cathedral at the end of a tree-lined drive",
+        "caption": "All Saints’ Cathedral in Onitsha"
+      }
+    }
+  },
+  {
+    "file": "abeokuta-st-peters",
+    "width": 1600,
+    "height": 1067,
+    "credit": "AVA MULTIMEDIA",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_first_Church_in_Nigeria_and_New_Cathedral_of_St_Peters_Ang._Church_Ake,_Abeokuta_Ogun_State.jpg",
+    "languages": {
+      "en": {
+        "alt": "An older church tower and a newer white tower stand side by side",
+        "caption": "The old and new churches of St Peter’s, Ake, in Abeokuta"
+      }
+    }
+  },
+  {
+    "file": "osogbo-st-benedict",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Abby's Lens",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St._Benedict_Catholic_Cathedral_Osogbo_Nigeria._01.jpg",
+    "languages": {
+      "en": {
+        "alt": "A long cream and red church under a bright cloudy sky",
+        "caption": "St Benedict Catholic Cathedral in Osogbo"
+      }
+    }
+  },
+  {
+    "file": "freeman-memorial-cathedral",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Photogbeleyi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_first_church_in_Nigeria_(Closer_view).jpg",
+    "languages": {
+      "en": {
+        "alt": "A large cream church with a pointed front and a wide arched window",
+        "caption": "Freeman Memorial Methodist Cathedral in Badagry"
+      }
+    }
+  },
+  {
+    "file": "lagos-assumption",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Omoeko Media",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_Assumptions,_Ikoyi_Obalende_Lagos-Nigeria.jpg",
+    "languages": {
+      "en": {
+        "alt": "A white church and bell tower behind trees and a lawn",
+        "caption": "The Catholic Church of the Assumption in Ikoyi, Lagos"
+      }
+    }
+  },
+  {
+    "file": "lagos-maryland",
+    "width": 1600,
+    "height": 1064,
+    "credit": "Bamidele Olaoluwa Emmanuel",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_church_in_Maryland,Lagos.jpg",
+    "languages": {
+      "en": {
+        "alt": "A church with a square cross-topped tower under a grey sky",
+        "caption": "A church in Maryland, Lagos"
+      }
+    }
+  }
+]

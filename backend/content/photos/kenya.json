@@ -1,0 +1,153 @@
+[
+  {
+    "file": "kericho-sacred-heart",
+    "width": 1600,
+    "height": 823,
+    "credit": "Edmund Sumner (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sacred_Heart_Cathedral_of_Kericho_Kenya_by_John_Macaslan_and_Partners_Image_edmund_sumner.jpg",
+    "languages": {
+      "en": {
+        "alt": "Children cross a green field in front of a large modern church with a steep tiled roof",
+        "caption": "Sacred Heart Cathedral in Kericho"
+      }
+    },
+    "focus": "85% 30%"
+  },
+  {
+    "file": "nairobi-basilica-and-city",
+    "width": 1600,
+    "height": 630,
+    "credit": "ninara (cropped)",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nairobi_City_centre_including_Basilica.jpg",
+    "languages": {
+      "en": {
+        "alt": "A city centre of tall buildings, with a long low church in front",
+        "caption": "Holy Family Basilica in the centre of Nairobi"
+      }
+    }
+  },
+  {
+    "file": "nairobi-basilica-interior",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Antony Trivet",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IMAGES-1651_24.jpg",
+    "languages": {
+      "en": {
+        "alt": "Rows of pews lead to a tall, coloured glass window in a bright church",
+        "caption": "Inside Holy Family Basilica in Nairobi"
+      }
+    }
+  },
+  {
+    "file": "mombasa-memorial-cathedral",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Bahnfrend",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:ACK_Mombasa_Memorial_Cathedral,_2025_(01).jpg",
+    "languages": {
+      "en": {
+        "alt": "A white and yellow cathedral with a gold dome and small towers",
+        "caption": "Mombasa Memorial Cathedral, an Anglican church"
+      }
+    }
+  },
+  {
+    "file": "mombasa-holy-ghost",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Zahra Abdulmajid",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catholic_Church_in_Mombasa.JPG",
+    "languages": {
+      "en": {
+        "alt": "A grey stone cathedral with two towers behind green trees",
+        "caption": "Holy Ghost Cathedral, a Catholic church in Mombasa"
+      }
+    }
+  },
+  {
+    "file": "nyeri-st-peters",
+    "width": 1600,
+    "height": 1333,
+    "credit": "Shyamal L.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anglican_Church_Nyeri.jpg",
+    "languages": {
+      "en": {
+        "alt": "A low stone church with a steep roof and a pointed window",
+        "caption": "St Peter’s Anglican Church in Nyeri"
+      }
+    }
+  },
+  {
+    "file": "ndarugo-farm-church",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Ngethe b",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Italian-built_church_at_Ndarugo_farm.jpg",
+    "languages": {
+      "en": {
+        "alt": "A small stone church with a round window and pale blue doors",
+        "caption": "A small Presbyterian church at Ndarugo farm"
+      }
+    }
+  },
+  {
+    "file": "voi-st-peters",
+    "width": 1600,
+    "height": 1263,
+    "credit": "Bahnfrend",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Cathedral_(Voi),_2025_(04).jpg",
+    "languages": {
+      "en": {
+        "alt": "A church with a red roof and small tower among palms and steps",
+        "caption": "St Peter’s Anglican Cathedral in Voi"
+      }
+    }
+  },
+  {
+    "file": "nairobi-consolata",
+    "width": 1600,
+    "height": 1200,
+    "credit": "giannip46",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Consolata_Church_in_Nairobi_-_panoramio.jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark modern church with wide sloping roofs and a tall tower",
+        "caption": "Consolata Church in Nairobi"
+      }
+    }
+  },
+  {
+    "file": "kisumu-st-therese",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Quodvultdeus",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St-Therese-of-Lisieux-Cathedral-RC-Archdiocese-of-Kisumu-Kenya.jpg",
+    "languages": {
+      "en": {
+        "alt": "A brick church with a white doorway behind cars on a wet street",
+        "caption": "St Thérèse of Lisieux, the Catholic cathedral in Kisumu"
+      }
+    }
+  }
+]
