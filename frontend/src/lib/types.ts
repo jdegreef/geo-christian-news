@@ -57,6 +57,14 @@ export interface CountryPrayers {
 	prayers: Prayer[];
 }
 
+export interface CountryFacts {
+	slug: string;
+	name: string;
+	/** Search engines may list the country. */
+	finished: boolean;
+	facts: Line[];
+}
+
 export interface Country extends CountryCard {
 	summary: string;
 	history: Line[];
