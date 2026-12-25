@@ -1,0 +1,5 @@
+# Do not block unfinished pages here: a crawler has to read a page to see its noindex tag.
+User-agent: *
+Disallow:
+
+Sitemap: https://church.observer/sitemap.xml

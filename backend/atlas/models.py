@@ -49,6 +49,10 @@ class CountryText(models.Model):
     )
     headline = models.CharField(max_length=200, blank=True)
     summary = models.TextField(blank=True)
+    finished = models.BooleanField(
+        default=False,
+        help_text="Search engines may list this page. Set in the country's content file.",
+    )
 
     class Meta:
         constraints = [

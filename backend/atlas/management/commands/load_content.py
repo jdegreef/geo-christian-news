@@ -53,8 +53,11 @@ class Command(BaseCommand):
             CountryText.objects.update_or_create(
                 country=country,
                 language=language,
-                defaults={k: text.get(k, "") for k in ("name", "headline", "summary")}
-                | {"other_names": text.get("other_names", [])},
+                defaults={
+                    **{k: text.get(k, "") for k in ("name", "headline", "summary")},
+                    "other_names": text.get("other_names", []),
+                    "finished": text.get("finished", False),
+                },
             )
             for kind in Entry.Kind.values:
                 Entry.objects.bulk_create(
