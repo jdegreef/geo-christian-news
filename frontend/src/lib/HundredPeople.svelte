@@ -15,28 +15,16 @@
 
 <svg width="0" height="0" style="position: absolute" aria-hidden="true">
 	<symbol id="c" viewBox="0 0 40 40">
-		<path fill="#fff" d="M0 0h40v40H0z" />
-		<g fill="none" stroke="#232f86" stroke-width="3">
-			<circle cx="20" cy="20" r="14" /><circle cx="20" cy="20" r="7" />
-		</g>
+		<rect width="40" height="40" rx="9" fill="var(--hue-indigo)" />
+		<path d="M20 9v22M12.5 16.5h15" stroke="var(--surface)" stroke-width="3.5" />
 	</symbol>
 	<symbol id="m" viewBox="0 0 40 40">
-		<path fill="#5263c6" d="M0 0h40v40H0z" />
-		<path
-			d="M20 3 37 20 20 37 3 20zM20 12l8 8-8 8-8-8z"
-			fill="none"
-			stroke="#dfe3ff"
-			stroke-width="2.5"
-		/>
+		<rect width="40" height="40" rx="9" fill="var(--hue-cypress-soft)" />
+		<circle cx="20" cy="20" r="8" fill="none" stroke="var(--hue-cypress)" stroke-width="3" />
 	</symbol>
 	<symbol id="o" viewBox="0 0 40 40">
-		<path fill="#ff8b73" d="M0 0h40v40H0z" />
-		<path
-			d="M4 10q8-8 16 0t16 0M4 20q8-8 16 0t16 0M4 30q8-8 16 0t16 0"
-			fill="none"
-			stroke="#171c45"
-			stroke-width="3"
-		/>
+		<rect width="40" height="40" rx="9" fill="var(--hue-ochre-soft)" />
+		<path d="M12 20h16" stroke="var(--hue-ochre)" stroke-width="3.5" />
 	</symbol>
 </svg>
 <figure>
@@ -55,7 +43,7 @@
 				</span>
 			{/each}
 		</div>
-		<small>{caption}</small>
+		<p class="small muted">{caption}</p>
 	</figcaption>
 </figure>
 
@@ -63,7 +51,7 @@
 	.cloth {
 		display: grid;
 		grid-template-columns: repeat(10, 1fr);
-		gap: 3px;
+		gap: 4px;
 	}
 	.cloth svg {
 		display: block;
@@ -72,14 +60,14 @@
 	.key {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 6px 22px;
-		margin-block-start: 12px;
-		font-weight: 700;
+		gap: 0.25rem 1.1rem;
+		margin-block: 0.9rem 0.25rem;
+		font-weight: 600;
 	}
 	.key svg {
-		width: 22px;
-		height: 22px;
-		vertical-align: -5px;
-		margin-inline-end: 7px;
+		width: 1.25rem;
+		height: 1.25rem;
+		vertical-align: -0.25rem;
+		margin-inline-end: 0.4rem;
 	}
 </style>

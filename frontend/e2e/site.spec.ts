@@ -29,3 +29,24 @@ test('a country with only figures still works, and an unknown one is a 404', asy
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ghana');
 	expect((await page.goto('/countries/atlantis'))?.status()).toBe(404);
 });
+
+test('the menu reaches every section, and opens and closes on a phone', async ({ page }) => {
+	await page.goto('/');
+	const menu = page.getByRole('navigation', { name: 'Main menu' });
+	for (const name of ['Countries', 'Compare', 'Pray', 'About']) {
+		await menu.getByRole('link', { name }).click();
+		await expect(menu.getByRole('link', { name })).toHaveAttribute('aria-current', 'page');
+		await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+	}
+	await page.setViewportSize({ width: 390, height: 800 });
+	const button = menu.getByRole('button', { name: 'Menu' });
+	await expect(menu.getByRole('link', { name: 'Pray' })).toBeHidden();
+	await button.click();
+	await expect(menu.getByRole('link', { name: 'Pray' })).toBeVisible();
+	await page.keyboard.press('Escape');
+	await expect(button).toBeFocused();
+	await button.click();
+	await menu.getByRole('link', { name: 'Compare' }).click();
+	await expect(page).toHaveURL(/\/compare$/);
+	await expect(button).toHaveAttribute('aria-expanded', 'false');
+});

@@ -6,6 +6,7 @@
 	import { goto, beforeNavigate } from '$app/navigation';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import Icon from '#lib/Icon.svelte';
 	import SearchHit from '#lib/SearchHit.svelte';
 	import {
 		countryHref,
@@ -127,9 +128,7 @@
 <svelte:window onkeydown={onshortcut} />
 
 <a class="open" href={localizeHref('/search')} onclick={onbutton} aria-label={m.search()}>
-	<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-		<circle cx="11" cy="11" r="7" /><path d="m20 20-3.9-3.9" />
-	</svg>
+	<Icon name="search" />
 	<span aria-hidden="true">{m.search()}</span>
 	<kbd aria-hidden="true">{shortcut}</kbd>
 </a>
@@ -238,7 +237,7 @@
 		min-height: 44px;
 		padding: 0.3rem 0.8rem;
 		border: 1px solid var(--border-strong);
-		border-radius: 999px;
+		border-radius: var(--radius-pill);
 		background: var(--surface);
 		color: var(--muted);
 		font-size: var(--fs-small);
@@ -247,12 +246,6 @@
 	.open:hover {
 		color: var(--text);
 		border-color: var(--accent);
-	}
-	svg {
-		fill: none;
-		stroke: currentColor;
-		stroke-width: 2;
-		stroke-linecap: round;
 	}
 	.open span,
 	kbd {
@@ -273,7 +266,7 @@
 		border-radius: var(--radius-card);
 		background: var(--surface);
 		color: var(--text);
-		box-shadow: 0 20px 60px rgb(0 0 0 / 0.25);
+		box-shadow: var(--shadow-popover);
 		overflow: hidden;
 	}
 	dialog::backdrop {
@@ -345,7 +338,7 @@
 		min-height: 36px;
 		padding: 0.3rem 0.9rem;
 		border: 1px solid var(--border-strong);
-		border-radius: 999px;
+		border-radius: var(--radius-pill);
 		background: none;
 		color: inherit;
 		font: inherit;
@@ -374,7 +367,7 @@
 			display: inline;
 		}
 	}
-	@media (min-width: 768px) and (hover: hover) {
+	@media (min-width: 1280px) and (hover: hover) {
 		kbd {
 			display: inline;
 		}

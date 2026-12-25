@@ -53,11 +53,6 @@ export function searchHref(q: string, type?: Kind, limit?: number) {
 	return `${localizeHref('/search')}?${params}`;
 }
 
-export const shortDate = (iso: string) =>
-	new Intl.DateTimeFormat(getLocale(), { dateStyle: 'medium', timeZone: 'UTC' }).format(
-		new Date(iso)
-	);
-
 /** The figures that answer "how is the church there?", in reading order. */
 export function keyFigures(figures: Figure[]) {
 	const compact = new Intl.NumberFormat(getLocale(), { notation: 'compact' });

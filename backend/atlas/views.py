@@ -30,6 +30,10 @@ def _figure(figure) -> dict:
     }
 
 
+def _prayers(country, language) -> list[dict]:
+    return list(country.prayers.filter(language=language).values("weekday", "title", "text"))
+
+
 @api_view(["GET"])
 def health(request):
     connection.ensure_connection()
@@ -93,9 +97,7 @@ def country(request, slug):
             "figures": [_figure(f) for f in figures],
             "history": lines(Entry.Kind.HISTORY),
             "facts": lines(Entry.Kind.FACT),
-            "prayers": list(
-                place.prayers.filter(language=language).values("weekday", "title", "text")
-            ),
+            "prayers": _prayers(place, language),
             "stories": [
                 {
                     "key": s.key,
@@ -127,8 +129,32 @@ def search(request):
             "slug": text.country.slug,
             "name": text.name,
             "headline": text.headline,
+            "finished": text.finished,
             "figures": [_figure(f) for f in text.country.figures.select_related("source")],
         }
         for text in found["named"]
     ]
     return Response(found)
+
+
+@api_view(["GET"])
+def prayers(request):
+    """Each country's week of prayer, for the countries that have one in this language."""
+    language = _language(request)
+    texts = (
+        CountryText.objects.filter(language=language, country__prayers__language=language)
+        .select_related("country")
+        .distinct()
+        .order_by("name")
+    )
+    return Response(
+        [
+            {
+                "slug": text.country.slug,
+                "name": text.name,
+                "finished": text.finished,
+                "prayers": _prayers(text.country, language),
+            }
+            for text in texts
+        ]
+    )

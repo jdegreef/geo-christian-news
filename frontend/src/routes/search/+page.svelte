@@ -4,6 +4,7 @@
 	import { navigating } from '$app/state';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import PageHead from '#lib/PageHead.svelte';
 	import SearchHit from '#lib/SearchHit.svelte';
 	import {
 		countryHref,
@@ -66,10 +67,7 @@
 	const remember = () => rememberSearch(found.query);
 </script>
 
-<svelte:head>
-	<title>{m.search()} | {m.site_name()}</title>
-	<meta name="robots" content="noindex, follow" />
-</svelte:head>
+<PageHead title={m.search()} listed={false} />
 
 <div class="page">
 	<h1>{m.search_title()}</h1>
@@ -86,7 +84,7 @@
 			aria-label={m.search_placeholder()}
 			placeholder={m.search_placeholder()}
 		/>
-		<button>{m.search()}</button>
+		<button class="btn btn-solid">{m.search()}</button>
 	</form>
 
 	<div class={{ stale: navigating.to?.route.id === '/search' }}>
@@ -96,7 +94,7 @@
 					<h2>{m.search_recent()}</h2>
 					<div class="chips">
 						{#each recent as term (term)}<a href={searchHref(term)}>{term}</a>{/each}
-						<button onclick={forget}>{m.search_clear()}</button>
+						<button class="btn" onclick={forget}>{m.search_clear()}</button>
 					</div>
 				</section>
 			{/if}
@@ -133,7 +131,7 @@
 
 			{#if !data.type}
 				{#each found.named as country (country.slug)}
-					<article>
+					<article class="card">
 						<h2>
 							<a href={countryHref(country.slug)} onclick={remember}>{country.name}</a>
 						</h2>
@@ -143,7 +141,7 @@
 								<li>
 									<b>{figure.value}</b>
 									{figure.label}
-									<a href={figure.source.url}>{figure.source.publisher}</a>
+									<a class="source" href={figure.source.url}>{figure.source.publisher}</a>
 								</li>
 							{/each}
 						</ul>
@@ -212,9 +210,6 @@
 		margin-inline: auto;
 		padding: 2rem 1.25rem 4rem;
 	}
-	h1 {
-		font-size: var(--fs-h2);
-	}
 	h2 {
 		font-size: var(--fs-h3);
 		margin-block: 0 0.5rem;
@@ -265,7 +260,6 @@
 		margin-block-start: 1.5rem;
 		padding: 1.25rem;
 		border-radius: var(--radius-card);
-		background: var(--surface-2);
 	}
 	article h2 a {
 		color: inherit;
@@ -288,7 +282,6 @@
 	}
 	.figures a {
 		display: block;
-		color: var(--muted);
 	}
 	.go {
 		display: inline-block;
@@ -324,7 +317,7 @@
 		min-height: 44px;
 		padding: 0.3rem 1rem;
 		border: 1px solid var(--border-strong);
-		border-radius: 999px;
+		border-radius: var(--radius-pill);
 		color: inherit;
 		text-decoration: none;
 	}

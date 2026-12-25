@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { shortDate, type Hit, type Run } from '#lib/search.ts';
+	import { shortDate } from '#lib/dates.svelte.ts';
+	import { type Hit, type Run } from '#lib/search.ts';
 
 	let { hit }: { hit: Hit } = $props();
 	const history = $derived(hit.type === 'history');
@@ -28,10 +29,11 @@
 	}
 	small {
 		font-size: var(--fs-small);
+		line-height: 1.5;
 		color: var(--muted);
 	}
 	mark {
-		background: color-mix(in srgb, var(--accent) 18%, transparent);
+		background: color-mix(in srgb, var(--gold) 30%, transparent);
 		color: inherit;
 		border-radius: 3px;
 		padding-inline: 0.1em;

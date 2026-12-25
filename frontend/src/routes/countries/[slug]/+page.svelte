@@ -1,9 +1,11 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
 	import Compare from '#lib/Compare.svelte';
 	import HundredPeople from '#lib/HundredPeople.svelte';
+	import PageHead from '#lib/PageHead.svelte';
+	import PrayerWeek from '#lib/PrayerWeek.svelte';
+	import { localWeekday, shortDate } from '#lib/dates.svelte.ts';
 	import { m } from '#lib/paraglide/messages.js';
-	import { getLocale } from '#lib/paraglide/runtime.js';
+	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import { figure, type Line, type Source } from '#lib/types.ts';
 
 	let { data } = $props();
@@ -20,17 +22,28 @@
 				const year = String(f.year);
 				switch (f.measure) {
 					case 'christians':
-						return { f, value: number.format(f.value), label: m.christians({ year }) };
+						return {
+							f,
+							hue: 'indigo',
+							value: number.format(f.value),
+							label: m.christians({ year })
+						};
 					case 'christian_share':
 						return {
 							f,
+							hue: 'slate',
 							value: `${f.value}%`,
 							label: f.projection ? m.projected_share({ year }) : m.christian_share({ year })
 						};
 					case 'christian_growth':
-						return { f, value: `+${f.value}%`, label: m.christian_growth({ year }) };
+						return {
+							f,
+							hue: 'cypress',
+							value: `+${f.value}%`,
+							label: m.christian_growth({ year })
+						};
 					case 'muslim_growth':
-						return { f, value: `+${f.value}%`, label: m.muslim_growth({ year }) };
+						return { f, hue: 'ochre', value: `+${f.value}%`, label: m.muslim_growth({ year }) };
 					default:
 						return [];
 				}
@@ -46,21 +59,7 @@
 		).values()
 	]);
 
-	// The server guesses the day in UTC; the reader's own clock corrects it.
-	let localDay = $state<number>();
-	onMount(() => {
-		localDay = new Date().getDay();
-	});
-	const weekday = $derived(localDay ?? data.weekday);
-	// 4 January 1970 was a Sunday.
-	const dayName = (day: number) =>
-		new Intl.DateTimeFormat(getLocale(), { weekday: 'long', timeZone: 'UTC' }).format(
-			Date.UTC(1970, 0, 4 + day)
-		);
-	const shortDate = (iso: string) =>
-		new Intl.DateTimeFormat(getLocale(), { dateStyle: 'medium', timeZone: 'UTC' }).format(
-			new Date(iso)
-		);
+	const weekday = localWeekday(() => data.weekday);
 
 	let copied = $state<string>();
 	let blocked = $state(false);
@@ -78,32 +77,32 @@
 	}
 </script>
 
-<svelte:head>
-	<title>{country.name} | {m.site_name()}</title>
-	{#if country.summary}<meta name="description" content={country.summary} />{/if}
-	{#if !country.finished}<meta name="robots" content="noindex" />{/if}
-</svelte:head>
+<PageHead title={country.name} description={country.summary} listed={country.finished} />
 
-<section class="band deep">
-	<div class="in hero">
+<section class="band">
+	<div class="hero col">
 		<div>
+			{#if country.headline}<p class="eyebrow">{country.name}</p>{/if}
 			<h1>{country.headline || country.name}</h1>
-			{#if country.summary}<p>{country.summary}</p>{/if}
+			{#if country.summary}<p class="lead">{country.summary}</p>{/if}
 		</div>
 		{#if share && muslims}
-			<HundredPeople name={country.name} christian={share.value} muslim={muslims.value} />
+			<div class="card people">
+				<HundredPeople name={country.name} christian={share.value} muslim={muslims.value} />
+			</div>
 		{/if}
 	</div>
 </section>
 
-<section class="band">
-	<div class="in">
-		<h2>{m.numbers()}</h2>
-		<ul class="figs">
+<section class="section">
+	<div class="col">
+		<div class="section-head"><h2>{m.numbers()}</h2></div>
+		<ul class="tiles">
 			{#each numbers as n (n.label)}
-				<li>
-					<b>{n.value}</b>{n.label}
-					<a class="src" href={n.f.source.url}>{n.f.source.publisher}</a>
+				<li style:--ink="var(--hue-{n.hue})" style:--ground="var(--hue-{n.hue}-soft)">
+					<b>{n.value}</b>
+					<span>{n.label}</span>
+					<a class="source" href={n.f.source.url}>{n.f.source.publisher}</a>
 				</li>
 			{/each}
 		</ul>
@@ -111,23 +110,24 @@
 </section>
 
 {#if country.stories.length}
-	<section class="band field">
-		<div class="in">
-			<h2>{m.news()}</h2>
+	<section class="section band">
+		<div class="col">
+			<div class="section-head"><h2>{m.news()}</h2></div>
 			<ul class="news">
 				{#each country.stories as story (story.key)}
-					<li>
-						<time datetime={story.date}>{shortDate(story.date)}</time>
-						<div>
-							<h3>{story.headline}</h3>
-							<p>{story.summary}</p>
-							<span class="src">
-								{m.read_more()}
-								{#each story.links as link, i (link.url)}{i ? ', ' : ''}<a href={link.url}>
-										{link.publisher}
-									</a>{/each}
-							</span>
-						</div>
+					<li class="card" id="news-{story.key}">
+						<time class="eyebrow" datetime={story.date}>{shortDate(story.date)}</time>
+						<h3>{story.headline}</h3>
+						<p>{story.summary}</p>
+						<p class="small muted">
+							{m.read_more()}
+							{#each story.links as link, i (link.url)}{i ? ', ' : ''}<a
+									class="source"
+									href={link.url}
+								>
+									{link.publisher}
+								</a>{/each}
+						</p>
 					</li>
 				{/each}
 			</ul>
@@ -136,32 +136,25 @@
 {/if}
 
 {#if country.prayers.length}
-	<section class="band deep">
-		<div class="in">
-			<h2>{m.pray()}</h2>
-			<ol class="days">
-				{#each country.prayers as prayer (prayer.weekday)}
-					{const now = $derived(prayer.weekday === weekday)}
-					<li class={{ now }} aria-current={now ? 'date' : undefined}>
-						<small>{dayName(prayer.weekday)}{now ? `, ${m.today()}` : ''}</small>
-						<h3>{prayer.title}</h3>
-						<p>{prayer.text}</p>
-					</li>
-				{/each}
-			</ol>
+	<section class={['section', { band: !country.stories.length }]}>
+		<div class="col">
+			<div class="section-head"><h2>{m.pray()}</h2></div>
+			<PrayerWeek prayers={country.prayers} today={weekday.current} linkable />
 		</div>
 	</section>
 {/if}
 
 {#if country.history.length}
-	<section class="band">
-		<div class="in">
-			<h2>{m.history()}</h2>
+	<section class="section">
+		<div class="col">
+			<div class="section-head"><h2>{m.history()}</h2></div>
 			<ol class="time">
-				{#each country.history as line (line.text)}
-					<li>
+				{#each country.history as line, i (line.text)}
+					<li id="history-{i}">
 						<b>{line.label}</b>
-						<p>{line.text} <a class="src" href={line.source.url}>{line.source.publisher}</a></p>
+						<p>
+							{line.text} <a class="source" href={line.source.url}>{line.source.publisher}</a>
+						</p>
 					</li>
 				{/each}
 			</ol>
@@ -170,16 +163,22 @@
 {/if}
 
 {#if country.facts.length}
-	<section class="band field">
-		<div class="in">
-			<h2>{m.facts()}</h2>
-			<p>{m.facts_intro()}</p>
+	<section class="section band">
+		<div class="col">
+			<div class="section-head">
+				<div>
+					<h2>{m.facts()}</h2>
+					<p class="muted">{m.facts_intro()}</p>
+				</div>
+			</div>
 			<ul class="facts">
-				{#each country.facts as fact (fact.text)}
-					<li>
+				{#each country.facts as fact, i (fact.text)}
+					<li class="card" id="fact-{i}">
 						<p>{fact.text}</p>
-						<a class="src" href={fact.source.url}>{fact.source.publisher}, {fact.source.title}</a>
-						<button onclick={() => copy(fact)}>
+						<a class="source" href={fact.source.url}>
+							{fact.source.publisher}, {fact.source.title}
+						</a>
+						<button class="btn btn-primary" onclick={() => copy(fact)}>
 							{copied === fact.text ? m.copied() : m.copy()}
 						</button>
 					</li>
@@ -190,126 +189,135 @@
 	</section>
 {/if}
 
-<section class="band">
-	<div class="in">
-		<h2>{m.compare()}</h2>
+<section class="section">
+	<div class="col">
+		<div class="section-head">
+			<h2>{m.compare()}</h2>
+			<a href={localizeHref('/compare')}>{m.see_compare()}</a>
+		</div>
 		<Compare countries={data.countries} current={country.slug} />
 	</div>
 </section>
 
-<footer class="band deep">
-	<div class="in">
-		<h2>{m.sources()}</h2>
-		<p>{m.sources_note()}</p>
+<section class="section band">
+	<div class="col">
+		<div class="section-head">
+			<div>
+				<h2>{m.sources()}</h2>
+				<p class="small muted">{m.sources_note()}</p>
+			</div>
+		</div>
 		<ul class="sources">
 			{#each sources as source (source.key)}
-				<li><a href={source.url}>{source.publisher}, {source.title}</a></li>
+				<li><a class="source" href={source.url}>{source.publisher}, {source.title}</a></li>
 			{/each}
 		</ul>
 	</div>
-</footer>
+</section>
 
 <style>
 	.hero {
 		display: grid;
-		gap: 28px clamp(28px, 5vw, 72px);
+		gap: 2rem clamp(2rem, 5vw, 4.5rem);
 		align-items: center;
+		padding-block: 3rem;
 	}
-	.hero p {
-		margin-block-start: 16px;
-		font-size: 19px;
+	.hero .eyebrow {
+		margin-block-end: 0.6rem;
+		color: var(--accent);
 	}
-	.figs {
+	.lead {
+		margin-block-start: 1rem;
+		font-size: 1.125rem;
+	}
+	.people {
+		padding: 1.25rem;
+	}
+	.tiles {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-		gap: 24px;
+		grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
+		gap: 0.9rem;
 	}
-	.figs b {
-		display: block;
-		font-size: clamp(34px, 4vw, 48px);
-		line-height: 1;
-		font-weight: 800;
+	.tiles li {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		padding: 1.25rem 1rem;
+		border-radius: var(--radius-card);
+		background: var(--ground);
+		text-align: center;
+		line-height: 1.4;
 	}
-	.figs a {
-		display: block;
+	.tiles b {
+		color: var(--ink);
+		font: 600 2.25rem / 1.1 var(--font-display);
+		letter-spacing: -0.02em;
+	}
+	/* The soft grounds need the full text colour to stay readable. */
+	.tiles .source {
+		margin-block-start: auto;
+		padding-block-start: 0.35rem;
+		color: var(--text);
+	}
+	.news {
+		display: grid;
+		gap: 1rem;
 	}
 	.news li {
 		display: grid;
-		gap: 4px 28px;
-		padding-block: 20px;
-		border-block-start: 1px solid var(--line);
+		gap: 0.4rem;
+		padding: 1.25rem;
 	}
 	time {
-		font-weight: 700;
-		color: var(--hot);
+		color: var(--hue-oxblood);
 	}
-	.days,
-	.facts {
-		display: grid;
-		gap: 0 36px;
-	}
-	.days li {
-		padding-block: 16px;
-		border-block-start: 1px solid #6271c9;
-	}
-	.days .now {
-		background: #fff;
-		color: #171c45;
-		padding: 18px;
-	}
-	.days .now small {
-		color: #4a5080;
+	.time {
+		max-width: 52rem;
 	}
 	.time li {
 		display: grid;
-		grid-template-columns: 5em minmax(0, 1fr);
-		gap: 16px;
-		padding-block: 14px;
-		border-block-start: 1px solid var(--line);
+		grid-template-columns: 5.5rem minmax(0, 1fr);
+		gap: 1rem;
+		align-items: baseline;
+		padding-block: 1rem;
+		border-block-start: 1px solid var(--border);
 	}
 	.time b {
-		font-size: 24px;
-		line-height: 1.1;
+		color: var(--hue-ochre);
+		font: 600 var(--fs-h3) / 1.2 var(--font-display);
 	}
 	.facts {
-		gap: 24px 36px;
-		margin-block: 24px 16px;
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
+		gap: 1rem;
 	}
 	.facts li {
 		display: flex;
 		flex-direction: column;
-		gap: 8px;
-		padding-block-start: 16px;
-		border-block-start: 3px solid var(--mid);
+		align-items: start;
+		gap: 0.75rem;
+		padding: 1.25rem;
 	}
 	.facts p {
-		font-size: 20px;
-		line-height: 1.35;
-		font-weight: 500;
+		font: 500 1.125rem / 1.45 var(--font-display);
 	}
 	.facts button {
-		align-self: start;
 		margin-block-start: auto;
 	}
 	.sources li {
-		padding-block: 7px;
+		padding-block: 0.4rem;
 		overflow-wrap: anywhere;
 	}
-	@media (min-width: 680px) {
-		.hero {
-			grid-template-columns: 1.05fr 1fr;
-		}
-		.news li {
-			grid-template-columns: 7em minmax(0, 1fr);
-		}
-		.days,
-		.facts {
-			grid-template-columns: repeat(2, 1fr);
-		}
+	/* The line a search result or a shared link points at. */
+	li:target {
+		outline: 2px solid var(--gold);
+		outline-offset: 4px;
+		border-radius: var(--radius-sm);
 	}
-	@media (min-width: 960px) {
-		.facts {
-			grid-template-columns: repeat(3, 1fr);
+	@media (min-width: 768px) {
+		.hero {
+			grid-template-columns: 1.15fr 1fr;
+			padding-block: 4rem;
 		}
 	}
 </style>
