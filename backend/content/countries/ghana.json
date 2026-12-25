@@ -13,11 +13,115 @@
       "value": 70.2,
       "source": "pew-projections",
       "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 71.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 17.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 19.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 35064272,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 35.4,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2024,
+      "value": 58.4,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 72.2,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2021,
+      "value": 76.5,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 65.7,
+      "source": "wb-life-expectancy"
     }
   ],
   "languages": {
     "en": {
-      "name": "Ghana"
+      "name": "Ghana",
+      "fact": [
+        {
+          "text": "About 71% of Ghana’s people were Christian and 20% Muslim in the 2021 census.",
+          "source": "irf-ghana"
+        },
+        {
+          "text": "Pentecostals and Charismatics make up 44% of Ghana’s Christians. Other Protestants are 24%, Catholics 14% and other Christians 18% (2021 census).",
+          "source": "irf-ghana"
+        },
+        {
+          "text": "In a 2022 national health survey, 42% of women aged 15 to 49 were Pentecostal or Charismatic, 9% Catholic, 6% Presbyterian and 5% Methodist.",
+          "source": "dhs-ghana-2022"
+        },
+        {
+          "text": "Women in Ghana are more likely than men to be Pentecostal or Charismatic: 42% against 35% (2022).",
+          "source": "dhs-ghana-2022"
+        },
+        {
+          "text": "The Christian share of Ghana’s population held steady at about 71% from 2010 to 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "More than eight in ten Christians in Ghana fast during Lent, in a survey published in 2010.",
+          "source": "pew-africa-commitment"
+        },
+        {
+          "text": "63% of people in Ghana said they trust religious leaders somewhat or a lot, in a 2019 survey.",
+          "source": "afrobarometer-leaders"
+        },
+        {
+          "text": "The Christian Health Association of Ghana’s network counts 374 health facilities and institutions, 107 of them hospitals.",
+          "source": "ccih-assets"
+        },
+        {
+          "text": "Dagaare, spoken by about 924,000 people in Ghana, received its first full Bible in 2025.",
+          "source": "ubs-report-2025"
+        },
+        {
+          "text": "The Asante Twi Bible came out in Braille for the first time in 2025.",
+          "source": "ubs-report-2025"
+        },
+        {
+          "text": "Ghana had 30.8 million people in 2021, five times as many as in 1960.",
+          "source": "census-ghana-2021"
+        },
+        {
+          "text": "Three in ten people in Ghana aged 6 and over cannot read and write in any language (2021 census).",
+          "source": "census-ghana-2021"
+        }
+      ]
     }
   }
 }
