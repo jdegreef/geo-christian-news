@@ -1,0 +1,153 @@
+[
+  {
+    "file": "kumasi-st-peters",
+    "width": 1600,
+    "height": 900,
+    "credit": "Noahalorwu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Cathedral_Basilica_Kumasi_(4).jpg",
+    "languages": {
+      "en": {
+        "alt": "A brown and white cathedral with two tall towers under a cloudy sky",
+        "caption": "St Peter’s Cathedral Basilica in Kumasi"
+      }
+    },
+    "focus": "56% 0%"
+  },
+  {
+    "file": "cape-coast-christ-church",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Church_Cathedral,_Cape_Coast_(P1100212)_(cropped).jpg",
+    "languages": {
+      "en": {
+        "alt": "A cream church with a square tower and a pointed dark red roof",
+        "caption": "Christ Church, the Anglican cathedral in Cape Coast"
+      }
+    }
+  },
+  {
+    "file": "navrongo-cathedral",
+    "width": 1600,
+    "height": 1018,
+    "credit": "Virtutepetens",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Navrongo_Cathedral_outside_01.JPG",
+    "languages": {
+      "en": {
+        "alt": "A long brown cathedral with a square tower and blue doors, on red earth",
+        "caption": "The cathedral at Navrongo, in Ghana’s Upper East Region"
+      }
+    }
+  },
+  {
+    "file": "navrongo-interior",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Sucram Yef",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Cathedral_Basilica_of_Our_Lady_of_Seven_Sorrows_(Navrongo,_Ghana_2019).jpg",
+    "languages": {
+      "en": {
+        "alt": "Wooden pews and decorated pillars inside a church, facing a simple altar",
+        "caption": "Inside the cathedral at Navrongo"
+      }
+    }
+  },
+  {
+    "file": "cape-coast-wesley",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Maarten van der Bent",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wesley_Methodist_Church_(Cape_Coast,_Ghana_2013).jpg",
+    "languages": {
+      "en": {
+        "alt": "A pale church with a green roof and a tall square tower beside a road",
+        "caption": "Wesley Methodist Church in Cape Coast"
+      }
+    }
+  },
+  {
+    "file": "aburi-presbyterian",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Treysam",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:An_old_Presbyterian_Church_in_Ghana_in_Aburi.jpg",
+    "languages": {
+      "en": {
+        "alt": "A stone church with blue windows and a pointed yellow and green tower",
+        "caption": "A Presbyterian church in Aburi, in the hills north of Accra"
+      }
+    }
+  },
+  {
+    "file": "elmina-methodist",
+    "width": 1600,
+    "height": 900,
+    "credit": "Cornelius Agordome",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Methodist_Church_of_Ghana_(Bethel_Society),_Elmina_-_Front_view.jpg",
+    "languages": {
+      "en": {
+        "alt": "A cream and brown church with a small bell tower at a street corner",
+        "caption": "The Methodist church in Elmina"
+      }
+    }
+  },
+  {
+    "file": "accra-wesley",
+    "width": 1600,
+    "height": 900,
+    "credit": "Shahadusadik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wesley_Methodist_cathedral_Accra.jpg",
+    "languages": {
+      "en": {
+        "alt": "A long red-brown stone church with arched windows and a square tower",
+        "caption": "Wesley Methodist Cathedral in Accra"
+      }
+    }
+  },
+  {
+    "file": "kumasi-wesley",
+    "width": 1600,
+    "height": 1053,
+    "credit": "Sucram Yef",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wesley_Methodist_Cathedral_(Kumasi,_Ghana_2019).jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark red church with white trim and a tall square tower",
+        "caption": "Wesley Methodist Cathedral in Kumasi"
+      }
+    }
+  },
+  {
+    "file": "cape-coast-st-francis",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Flixtey",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Francis_Cathedral_Cape_Coast.jpg",
+    "languages": {
+      "en": {
+        "alt": "A cream cathedral with a pointed spire on a hill above rooftops",
+        "caption": "St Francis de Sales, the Catholic cathedral in Cape Coast"
+      }
+    }
+  }
+]

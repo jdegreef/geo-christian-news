@@ -178,6 +178,7 @@
     "file": "philippines-san-miguel",
     "width": 1600,
     "height": 1190,
+    "focus": "50% 35%",
     "credit": "Diego Delso",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -187,13 +188,13 @@
         "alt": "The nave of a church with a blue and gold painted ceiling, stained glass and wooden pews",
         "caption": "San Miguel Church in Manila, the Philippines"
       }
-    },
-    "focus": "50% 35%"
+    }
   },
   {
     "file": "guinea-africa-mercy",
     "width": 1600,
     "height": 853,
+    "focus": "49% 40%",
     "credit": "Aboubacarkhoraa",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -203,13 +204,13 @@
         "alt": "A large white hospital ship with the Mercy Ships name on its side, in harbour",
         "caption": "The Africa Mercy, a Christian charity’s hospital ship, in port at Conakry, Guinea"
       }
-    },
-    "focus": "49% 40%"
+    }
   },
   {
     "file": "namibia-christ-church",
     "width": 1600,
     "height": 1029,
+    "focus": "76% 0%",
     "credit": "Diego Delso",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -219,13 +220,13 @@
         "alt": "A sandstone church with a red roof and tall spire beside a palm tree",
         "caption": "Christ Church, a Lutheran church in Windhoek, Namibia"
       }
-    },
-    "focus": "76% 0%"
+    }
   },
   {
     "file": "brazil-belem",
     "width": 1600,
     "height": 1067,
+    "focus": "50% 45%",
     "credit": "Prburley",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
@@ -235,13 +236,13 @@
         "alt": "Rows of chairs face a gilded altar in a tall white church",
         "caption": "The Church of Santo Alexandre in Belém, Brazil"
       }
-    },
-    "focus": "50% 45%"
+    }
   },
   {
     "file": "egypt-st-mark",
     "width": 1600,
     "height": 917,
+    "focus": "57% 20%",
     "credit": "Roland Unger",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -251,13 +252,13 @@
         "alt": "A wide modern cathedral of pale stone with a tall arched front",
         "caption": "St Mark’s Coptic Orthodox Cathedral in Cairo, Egypt"
       }
-    },
-    "focus": "57% 20%"
+    }
   },
   {
     "file": "georgia-jvari",
     "width": 1600,
     "height": 1067,
+    "focus": "65% 45%",
     "credit": "Alexxx1979",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -267,13 +268,13 @@
         "alt": "A small stone monastery on top of a steep green hill",
         "caption": "Jvari Monastery, above Mtskheta, Georgia"
       }
-    },
-    "focus": "65% 45%"
+    }
   },
   {
     "file": "canada-montreal",
     "width": 1600,
     "height": 1200,
+    "focus": "50% 62%",
     "credit": "Diego Delso",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -283,13 +284,13 @@
         "alt": "A pipe organ lit in blue and purple beneath a painted, vaulted ceiling",
         "caption": "The organ of Notre-Dame Basilica in Montreal, Canada"
       }
-    },
-    "focus": "50% 62%"
+    }
   },
   {
     "file": "india-st-catherine",
     "width": 1600,
     "height": 1298,
+    "focus": "47% 0%",
     "credit": "Timothy A. Gonsalves",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -299,13 +300,13 @@
         "alt": "A white church with a dome and small towers against a blue sky",
         "caption": "St Catherine Church in Tamil Nadu, India"
       }
-    },
-    "focus": "47% 0%"
+    }
   },
   {
     "file": "ghana-kumasi",
     "width": 1600,
     "height": 900,
+    "focus": "56% 0%",
     "credit": "Noahalorwu",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -315,13 +316,13 @@
         "alt": "A brown and white cathedral with two tall towers under a cloudy sky",
         "caption": "St Peter’s Cathedral Basilica in Kumasi, Ghana"
       }
-    },
-    "focus": "56% 0%"
+    }
   },
   {
     "file": "peru-arequipa",
     "width": 1600,
     "height": 892,
+    "focus": "53% 10%",
     "credit": "Diego Delso",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -331,7 +332,70 @@
         "alt": "A stone church and bell tower lit gold at night",
         "caption": "The Church of San Francisco in Arequipa, Peru"
       }
+    }
+  },
+  {
+    "file": "uganda-watoto-choir",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Namwanje Sauyah",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Watoto_Church_Choir_singing_during_the_33rd_Coronation_anniversary.jpg",
+    "languages": {
+      "en": {
+        "alt": "A large choir in bright dresses sings on a stage",
+        "caption": "The Watoto Church choir sings in Kampala, Uganda"
+      }
     },
-    "focus": "53% 10%"
+    "focus": "45% 45%"
+  },
+  {
+    "file": "taiwan-christmas-choir",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Lin Yen Ting / Office of the President, Republic of China (Taiwan)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_event_of_the_Tai-an_Presbyterian_Church_2025-12-21.jpg",
+    "languages": {
+      "en": {
+        "alt": "Women in white and red choir robes sing in church",
+        "caption": "A choir sings at Christmas in a church in Taiwan"
+      }
+    },
+    "focus": "46% 25%"
+  },
+  {
+    "file": "germany-pentecost",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Gerda Arendt",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Unionskirche,_Idstein,_ecumenical_service_for_Pentecost,_Ngokujabula!.jpg",
+    "languages": {
+      "en": {
+        "alt": "A choir and orchestra perform in a painted church in front of a seated congregation",
+        "caption": "An ecumenical Pentecost service in Idstein, Germany"
+      }
+    },
+    "focus": "62% 45%"
+  },
+  {
+    "file": "dr-congo-kinshasa-worship",
+    "width": 1600,
+    "height": 1009,
+    "credit": "Dorisbon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amen_Ministry_Church,_Kinshasa-RDC.jpg",
+    "languages": {
+      "en": {
+        "alt": "A preacher on a blue stage faces a hall filled with people on two levels",
+        "caption": "A packed church in Kinshasa, DR Congo"
+      }
+    },
+    "focus": "38% 70%"
   }
 ]
