@@ -17,6 +17,8 @@ export interface CountryCard {
 	slug: string;
 	name: string;
 	headline: string;
+	/** Search engines may list the page. */
+	finished: boolean;
 	figures: Figure[];
 }
 

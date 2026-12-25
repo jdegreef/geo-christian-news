@@ -50,6 +50,7 @@ def countries(request):
                 "slug": text.country.slug,
                 "name": text.name,
                 "headline": text.headline,
+                "finished": text.finished,
                 "figures": [_figure(f) for f in text.country.figures.all()],
             }
             for text in texts
@@ -87,6 +88,7 @@ def country(request, slug):
             "name": text.name,
             "headline": text.headline,
             "summary": text.summary,
+            "finished": text.finished,
             "figures": [_figure(f) for f in figures],
             "history": lines(Entry.Kind.HISTORY),
             "facts": lines(Entry.Kind.FACT),

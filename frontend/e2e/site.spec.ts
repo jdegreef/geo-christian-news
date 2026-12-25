@@ -14,6 +14,16 @@ test('draft news stays off the page', async ({ page }) => {
 	await expect(page.getByRole('heading', { name: 'In the news' })).toHaveCount(0);
 });
 
+test('search engines are kept away from unfinished country pages', async ({ page, request }) => {
+	await page.goto('/countries/ghana');
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await page.goto('/');
+	await expect(page.locator('meta[name=robots]')).toHaveCount(0);
+	const sitemap = await (await request.get('/sitemap.xml')).text();
+	expect(sitemap).toContain('<loc>https://church.observer/</loc>');
+	expect(sitemap).not.toContain('/countries/ghana');
+});
+
 test('a country with only figures still works, and an unknown one is a 404', async ({ page }) => {
 	await page.goto('/countries/ghana');
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ghana');

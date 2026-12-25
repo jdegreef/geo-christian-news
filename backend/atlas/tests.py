@@ -5,6 +5,7 @@ from django.test import TestCase
 from django.urls import reverse
 from django.utils import timezone
 
+from .management.commands import load_content
 from .models import Figure, Story
 
 
@@ -28,6 +29,20 @@ class ContentTests(TestCase):
         self.assertTrue(claims)
         self.assertTrue(all(c["source"]["url"].startswith("https://") for c in claims))
         self.assertEqual(len(body["prayers"]), 7)
+
+    def test_a_page_is_unfinished_until_its_file_says_otherwise(self):
+        self.assertIs(self.nigeria().json()["finished"], False)
+        command = load_content.Command()
+        command.sources = {}
+        text = {"name": "Testland", "finished": True}
+        command.load_country(
+            "testland",
+            {"iso2": "XX", "figures": [], "languages": {"en": text, "fr": {"name": "T"}}},
+        )
+        finished = {c["slug"]: c["finished"] for c in self.client.get("/api/countries/").json()}
+        self.assertEqual({slug for slug, done in finished.items() if done}, {"testland"})
+        french = self.client.get("/api/countries/testland/?language=fr").json()
+        self.assertIs(french["finished"], False)
 
     def test_drafts_are_not_public(self):
         self.assertTrue(Story.objects.exists())
