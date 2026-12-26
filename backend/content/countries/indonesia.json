@@ -1,0 +1,267 @@
+{
+  "iso2": "ID",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 28300000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 10.3,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 13.1,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 9.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 87.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 87.0,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 285721236,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 24.2,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 59.4,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 77.6,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2020,
+      "value": 96.0,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 71.3,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Indonesia",
+      "other_names": ["Indonesian", "Indonesians"],
+      "headline": "Twenty-eight million Christians in the country with the most Muslims",
+      "summary": "About one in ten Indonesians is Christian. Some islands and highlands are mostly Christian, while in much of the country believers are a small minority among Muslim neighbours.",
+      "history": [
+        {
+          "label": "1546",
+          "text": "The Christian faith is being preached in the Moluccas, the spice islands.",
+          "topics": ["mission"],
+          "source": "wcc-moluccas"
+        },
+        {
+          "label": "1612",
+          "text": "The first Dutch pastor comes to Timor.",
+          "topics": ["mission"],
+          "source": "wcc-timor"
+        },
+        {
+          "label": "1843",
+          "text": "The first Javanese believers near Surabaya are baptised.",
+          "topics": ["mission"],
+          "source": "wcc-east-java"
+        },
+        {
+          "label": "1855",
+          "text": "German missionaries begin work in Papua.",
+          "topics": ["mission"],
+          "source": "wcc-papua"
+        },
+        {
+          "label": "1864",
+          "text": "Ludwig Nommensen arrives among the Batak people of Sumatra. He stays until his death in 1918.",
+          "topics": ["mission"],
+          "source": "wcc-batak"
+        },
+        {
+          "label": "1913",
+          "text": "Dutch missionaries begin work in the Toraja highlands of Sulawesi.",
+          "topics": ["mission"],
+          "source": "wcc-toraja"
+        },
+        {
+          "label": "1930",
+          "text": "The Batak church becomes self-governing.",
+          "source": "wcc-batak"
+        },
+        {
+          "label": "1942–1945",
+          "text": "Churches suffer under Japanese occupation. On Ambon, a quarter of the ministers are killed.",
+          "topics": ["persecution"],
+          "source": "wcc-moluccas"
+        },
+        {
+          "label": "1966",
+          "text": "A revival in Timor gives rise to prayer fellowships. In time there are more than 2,500.",
+          "topics": ["growth", "worship"],
+          "source": "wcc-timor"
+        },
+        {
+          "label": "1988",
+          "text": "Three churches with Chinese roots, in west, central and east Java, become one Indonesian church.",
+          "topics": ["unity"],
+          "source": "wcc-gki"
+        },
+        {
+          "label": "1999",
+          "text": "Fighting between Christians and Muslims breaks out in the Moluccas and lasts almost four years. Both communities suffer great loss.",
+          "topics": ["peace", "neighbours"],
+          "source": "wcc-moluccas"
+        },
+        {
+          "label": "2024",
+          "text": "Pope Francis and the Grand Imam meet at Jakarta’s Istiqlal Mosque, by the tunnel that links it with the cathedral.",
+          "topics": ["neighbours"],
+          "source": "vatican-indonesia-2024"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Indonesia had about 28 million Christians in 2020, up from about 24 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 0,
+            "photo": "rantepao-church"
+          }
+        },
+        {
+          "text": "Christians were 10.3% of Indonesia’s people in 2020, and Muslims were 87%.",
+          "topics": ["growth", "neighbours"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 13.1% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Indonesia has the largest Muslim population in the world: about 239 million people in 2020.",
+          "topics": ["neighbours"],
+          "source": "pew-global-change",
+          "moment": {
+            "prayer": 1,
+            "photo": "jakarta-cathedral-christmas"
+          }
+        },
+        {
+          "text": "Indonesia counts Protestants and Catholics as two separate religions.",
+          "topics": ["unity"],
+          "source": "wcc-indonesia"
+        },
+        {
+          "text": "The Communion of Churches in Indonesia has more than 80 member churches. Many serve one people or one island.",
+          "topics": ["unity"],
+          "source": "wcc-indonesia",
+          "moment": {
+            "prayer": 2,
+            "photo": "jakarta-immanuel-church"
+          }
+        },
+        {
+          "text": "The architect of Jakarta’s great Istiqlal Mosque was a Christian, Friedrich Silaban.",
+          "topics": ["neighbours"],
+          "source": "vatican-indonesia-2024",
+          "moment": {
+            "prayer": 5,
+            "photo": "bandung-cathedral-interior"
+          }
+        },
+        {
+          "text": "The Protestant Christian Batak Church, in Sumatra, is the largest Protestant church in Indonesia.",
+          "topics": ["unity"],
+          "source": "wcc-batak"
+        },
+        {
+          "text": "About 90% of people in Minahasa, in northern Sulawesi, are Christian.",
+          "source": "wcc-minahasa"
+        },
+        {
+          "text": "Most pastors of the Toraja Church are women.",
+          "source": "wcc-toraja"
+        },
+        {
+          "text": "In Papua, churches of different traditions work together for peace under the words “Papua as Land of Peace”.",
+          "topics": ["unity", "peace"],
+          "source": "wcc-papua"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for believers across thousands of islands. Pray that they would be one in Christ.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "For Muslim neighbours",
+          "text": "Pray for friendship, honesty and respect between Christians and Muslims, and for God’s blessing on every home.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "For pastors in remote places",
+          "text": "Pray for those who travel by boat and mountain road to serve scattered churches.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "For those who are not free to build",
+          "text": "Some churches find it hard to get a place to worship. Pray for patience, fairness and good neighbours.",
+          "topics": ["persecution", "neighbours"]
+        },
+        {
+          "title": "For Papua",
+          "text": "Pray for peace with justice, and for all who have lost homes or family.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For healing after violence",
+          "text": "Pray for the Moluccas and other places where neighbours once fought. Ask God for lasting trust.",
+          "topics": ["peace", "neighbours"]
+        },
+        {
+          "title": "For people facing disaster",
+          "text": "Pray for those hit by earthquakes, floods and eruptions, and for all who come to help.",
+          "topics": ["care"]
+        }
+      ]
+    }
+  }
+}

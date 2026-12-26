@@ -1,0 +1,246 @@
+{
+  "iso2": "AM",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 2800000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 97.3,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 97.4,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 97.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 0.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 3086600,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 19.0,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 65.9,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 83.4,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2024,
+      "value": 99.9,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 78.3,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Armenia",
+      "other_names": ["Armenian", "Armenians"],
+      "headline": "The first nation to become Christian",
+      "summary": "By tradition, Armenia took Christianity as its state religion in 301. Seventeen centuries later, 97% of its people are Christian, most of them in the Armenian Apostolic Church.",
+      "history": [
+        {
+          "label": "1st century",
+          "text": "By ancient tradition, the apostles Thaddeus and Bartholomew preach in Armenia and die there as martyrs.",
+          "topics": ["mission", "persecution"],
+          "source": "wcc-etchmiadzin"
+        },
+        {
+          "label": "301",
+          "text": "King Tiridates III is converted through Gregory the Illuminator, and Armenia becomes officially Christian. This is the traditional date.",
+          "source": "vatican-armenia"
+        },
+        {
+          "label": "Early 5th century",
+          "text": "The Bible is translated into Armenian, just after the Armenian alphabet is made.",
+          "topics": ["bible"],
+          "source": "wcc-etchmiadzin"
+        },
+        {
+          "label": "451",
+          "text": "At Avarayr, Armenians led by Vardan fight to keep their faith.",
+          "topics": ["persecution"],
+          "source": "vatican-armenia"
+        },
+        {
+          "label": "10th century",
+          "text": "Gregory of Narek, a monk, writes prayers that Armenians still love.",
+          "topics": ["worship"],
+          "source": "vatican-narek"
+        },
+        {
+          "label": "1441",
+          "text": "A catholicos, the head of the church, is chosen again at Etchmiadzin. Another remains in Cilicia, and there have been two ever since.",
+          "topics": ["unity"],
+          "source": "wcc-cilicia"
+        },
+        {
+          "label": "1915",
+          "text": "Armenians in the Ottoman Empire are killed or driven out in the First World War. The World Council of Churches puts the dead at one and a half million.",
+          "topics": ["peace", "persecution"],
+          "source": "wcc-cilicia"
+        },
+        {
+          "label": "1930",
+          "text": "The church’s Cilician centre makes its home at Antelias, in Lebanon.",
+          "source": "wcc-cilicia"
+        },
+        {
+          "label": "1994",
+          "text": "A new Armenian translation of the Bible is published.",
+          "topics": ["bible"],
+          "source": "wcc-etchmiadzin"
+        },
+        {
+          "label": "2001",
+          "text": "Armenia marks 1,700 years as a Christian nation. Pope John Paul II writes to thank God for its faith.",
+          "topics": ["unity"],
+          "source": "vatican-armenia"
+        },
+        {
+          "label": "2015",
+          "text": "Pope Francis names Gregory of Narek a Doctor of the Church, a teacher for all Christians.",
+          "topics": ["worship", "unity"],
+          "source": "vatican-narek"
+        }
+      ],
+      "fact": [
+        {
+          "text": "About 2.8 million people in Armenia were Christian in 2020: 97.3% of the population.",
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 0,
+            "photo": "sevanavank-lake-sevan"
+          }
+        },
+        {
+          "text": "Christians are projected to be 97.4% of the population in 2070, almost no change.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Armenia became officially Christian before the Roman Empire did.",
+          "source": "vatican-armenia",
+          "moment": {
+            "prayer": 6,
+            "photo": "khor-virap-mount-ararat"
+          }
+        },
+        {
+          "text": "95% of adults in Armenia say they believe in God.",
+          "topics": ["worship"],
+          "source": "pew-eastern-europe"
+        },
+        {
+          "text": "59% of adults in Armenia say the government should support the spread of religious values.",
+          "source": "pew-eastern-europe"
+        },
+        {
+          "text": "Worship in the Armenian Apostolic Church uses classical Armenian.",
+          "topics": ["worship"],
+          "source": "wcc-etchmiadzin",
+          "moment": {
+            "prayer": 2,
+            "photo": "echmiadzin-cathedral-choir"
+          }
+        },
+        {
+          "text": "More than 2 million Armenians live in Russia and other former Soviet republics, and about 3 million more live elsewhere abroad.",
+          "source": "wcc-etchmiadzin",
+          "moment": {
+            "prayer": 4,
+            "photo": "yerevan-palm-sunday"
+          }
+        },
+        {
+          "text": "The history of the Armenian church has been taught in state schools since 2002.",
+          "source": "wcc-etchmiadzin"
+        },
+        {
+          "text": "The Catholic Church has been present in Armenia since the time of the Crusades. Baptist and other Protestant missions came in the 19th century.",
+          "topics": ["unity", "mission"],
+          "source": "wcc-armenia"
+        },
+        {
+          "text": "In 2026 the World Council of Churches voiced concern about outside interference in the inner life of the Armenian Apostolic Church.",
+          "source": "wcc-armenia-concern"
+        },
+        {
+          "text": "Tradition says that Gregory the Illuminator spent 13 years in a pit before the king was converted.",
+          "topics": ["persecution"],
+          "source": "vatican-armenia"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for seventeen centuries of faith in Armenia. Pray that it would be living faith, not only heritage."
+        },
+        {
+          "title": "For peace",
+          "text": "Pray for lasting peace between Armenia and its neighbours, and for safety along the borders.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For priests and teachers",
+          "text": "Pray for those who lead worship and teach the Bible, and for new clergy in training.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "For those who lost their homes",
+          "text": "Pray for Armenians who have fled war, and for the churches and families who took them in.",
+          "topics": ["care", "peace"]
+        },
+        {
+          "title": "For Armenians abroad",
+          "text": "Pray for Armenians around the world, that faith would hold families together across distance."
+        },
+        {
+          "title": "For the church and the state",
+          "text": "Pray for wisdom, truth and respect between church leaders and the government."
+        },
+        {
+          "title": "For the young",
+          "text": "Pray for work and hope for young people, so that they can build their lives at home."
+        }
+      ]
+    }
+  }
+}

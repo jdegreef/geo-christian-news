@@ -7,7 +7,7 @@ test('a reader goes from the home page to a country and compares it', async ({ p
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
 	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
 	await page.getByRole('button', { name: 'Pressure on Christians' }).click();
-	await expect(page.getByText('No score', { exact: true })).toHaveCount(9);
+	await expect(page.getByText('No score', { exact: true })).toHaveCount(18);
 });
 
 test('draft news stays off the page', async ({ page }) => {
@@ -353,8 +353,8 @@ test('a reader browses by region, opens one, and goes on to a country and the ne
 	const next = page.locator('#next');
 	await expect(next.getByRole('link', { name: 'More of West Africa' })).toBeVisible();
 	await expect(next.locator('h3 a').first()).toHaveText('Nigeria');
-	await next.getByRole('link', { name: /^Next: India/ }).click();
-	await expect(page.getByRole('heading', { level: 1 })).toHaveText('India');
+	await next.getByRole('link', { name: /^Next: Greece/ }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Greece');
 	expect((await page.goto('/regions/atlantis'))?.status()).toBe(404);
 });
 
@@ -373,9 +373,9 @@ test('countries can be grouped by tradition, size and need, and the last leads t
 	await ways.getByRole('link', { name: 'Need' }).click();
 	await expect(group('All three').getByRole('link', { name: 'Nigeria' })).toBeVisible();
 	await page.goto('/countries?by=nonsense');
-	await expect(page.locator('main li h2').first()).toHaveText('Brazil');
+	await expect(page.locator('main li h2').first()).toHaveText('Armenia');
 	await page.goto('/countries/united-states');
-	await expect(page.getByRole('link', { name: 'Next: Brazil' })).toBeVisible();
+	await expect(page.getByRole('link', { name: 'Next: Armenia' })).toBeVisible();
 	await page.goto('/countries/nigeria/history');
 	await page.getByRole('link', { name: /^Next:/ }).click();
 	await expect(page).toHaveURL(/\/history$/);
@@ -390,7 +390,7 @@ test('a topic gathers facts, history and prayer from many countries', async ({ p
 	const facts = page.locator('#facts li:visible');
 	await expect(facts).toHaveCount(6);
 	await expect(facts.first().locator('.source')).toHaveAttribute('href', /^https:/);
-	await expect(page.locator('#history li').first()).toContainText('Moravia');
+	await expect(page.locator('#history li').first()).toContainText('Armenia');
 	await page.locator('#pray').getByRole('link', { name: 'India' }).click();
 	await expect(page).toHaveURL(/\/countries\/india#pray$/);
 	await page.goto('/topics/persecution');

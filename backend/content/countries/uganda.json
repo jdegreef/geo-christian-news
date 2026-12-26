@@ -1,0 +1,266 @@
+{
+  "iso2": "UG",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 39000000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 87.7,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 85.5,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 87.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 11.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 11.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 51384894,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 43.1,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 31.9,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 8.9,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2024,
+      "value": 74.3,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 68.5,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Uganda",
+      "other_names": ["Ugandan", "Ugandans"],
+      "headline": "A church that grew from the witness of its martyrs",
+      "summary": "About nine in ten Ugandans are Christian, most of them Catholic or Anglican. The first missionaries came in 1877, and within ten years young believers at the royal court had died for their faith.",
+      "history": [
+        {
+          "label": "1877",
+          "text": "The first Anglican missionaries reach the court of Muteesa, king of Buganda.",
+          "topics": ["mission"],
+          "source": "dacb-uganda"
+        },
+        {
+          "label": "1879",
+          "text": "Catholic missionaries, the White Fathers, arrive.",
+          "topics": ["mission"],
+          "source": "dacb-uganda"
+        },
+        {
+          "label": "1885",
+          "text": "James Hannington, an Anglican bishop, is killed on his way to Buganda.",
+          "topics": ["persecution", "mission"],
+          "source": "dacb-hannington"
+        },
+        {
+          "label": "1886",
+          "text": "On 3 June, young Christians from the royal court are burned to death at Namugongo. Catholics and Anglicans die together.",
+          "topics": ["persecution", "unity"],
+          "source": "dacb-lwanga"
+        },
+        {
+          "label": "1888–1892",
+          "text": "Muslim, Catholic and Protestant groups fight for power in Buganda.",
+          "topics": ["peace"],
+          "source": "dacb-uganda"
+        },
+        {
+          "label": "1893",
+          "text": "A revival begins through George Pilkington, who also translated the Bible into Luganda.",
+          "topics": ["bible", "mission"],
+          "source": "dacb-pilkington"
+        },
+        {
+          "label": "1929",
+          "text": "Reuben Spartas begins an Orthodox church led by Africans.",
+          "topics": ["unity"],
+          "source": "dacb-uganda"
+        },
+        {
+          "label": "1935",
+          "text": "A convention at Kabale helps the East African Revival to spread. Its people are called Balokole, the saved ones.",
+          "topics": ["growth"],
+          "source": "dacb-balokole"
+        },
+        {
+          "label": "1961",
+          "text": "The Anglican church becomes a self-governing province.",
+          "source": "wcc-uganda-anglican"
+        },
+        {
+          "label": "1963",
+          "text": "Catholics and Protestants form the Uganda Joint Christian Council.",
+          "topics": ["unity"],
+          "source": "dacb-uganda"
+        },
+        {
+          "label": "1969",
+          "text": "Paul VI comes to Kampala. He is the first pope to visit Africa.",
+          "topics": ["mission"],
+          "source": "vatican-uganda-1969"
+        },
+        {
+          "label": "1977",
+          "text": "Archbishop Janani Luwum is shot on the orders of Idi Amin, after speaking out against his rule.",
+          "topics": ["persecution", "peace"],
+          "source": "dacb-luwum"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Uganda had about 39 million Christians in 2020, up from about 28 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 0,
+            "photo": "kampala-namirembe-cathedral-hill"
+          }
+        },
+        {
+          "text": "Christians were 87.7% of Uganda’s people in 2020, almost the same share as in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 85.5% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Within 25 years of the first missionaries, Uganda had become one of the most fruitful mission fields in Africa.",
+          "topics": ["mission", "growth"],
+          "source": "dacb-uganda",
+          "moment": {
+            "prayer": 2,
+            "photo": "adungu-harp-choir"
+          }
+        },
+        {
+          "text": "Twenty-two Catholics among the Uganda martyrs were declared saints in 1964.",
+          "topics": ["persecution"],
+          "source": "dacb-lwanga"
+        },
+        {
+          "text": "Before they were put to death, the young men at Namugongo were held for a week. They prayed and sang together.",
+          "topics": ["persecution", "worship"],
+          "source": "dacb-lwanga"
+        },
+        {
+          "text": "The Church of Uganda, which is Anglican, has about 8 million members.",
+          "topics": ["unity"],
+          "source": "wcc-uganda-anglican"
+        },
+        {
+          "text": "Mengo Hospital, opened by Anglican missionaries in 1897, led the way in modern medicine in Uganda.",
+          "topics": ["care", "mission"],
+          "source": "dacb-uganda",
+          "moment": {
+            "prayer": 4,
+            "photo": "kampala-namirembe-cathedral"
+          }
+        },
+        {
+          "text": "In Kampala in 1969, Pope Paul VI told African Christians that they were now “missionaries to yourselves”.",
+          "topics": ["mission"],
+          "source": "vatican-uganda-1969"
+        },
+        {
+          "text": "More than four in ten people in Uganda are under 15.",
+          "source": "wb-children",
+          "moment": {
+            "prayer": 3,
+            "photo": "watoto-church-choir"
+          }
+        },
+        {
+          "text": "The word Balokole means “the saved people”. It began as a nickname given by critics of the revival.",
+          "source": "dacb-balokole"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for the faith of the Uganda martyrs. Ask him to give today’s church the same courage and joy.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "For unity",
+          "text": "Catholics and Anglicans died side by side at Namugongo. Pray that Christians of every church would serve side by side now.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "For pastors and evangelists",
+          "text": "Pray for those who teach the faith in towns and far-off places, and for good training and rest.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "For children and young people",
+          "text": "Uganda is a very young country. Pray for schools, for work, and for a faith that lasts."
+        },
+        {
+          "title": "For the sick",
+          "text": "Pray for church hospitals and clinics, and for those who care for people living with HIV.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For refugees",
+          "text": "Pray for families who have fled to Uganda from war, and for those who welcome them.",
+          "topics": ["care", "peace"]
+        },
+        {
+          "title": "For leaders and peace",
+          "text": "Pray for honest leaders, fair government, and healing where past violence still hurts.",
+          "topics": ["peace"]
+        }
+      ]
+    }
+  }
+}

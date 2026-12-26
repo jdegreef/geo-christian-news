@@ -1,0 +1,247 @@
+{
+  "iso2": "CO",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 43600000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 86.2,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 75.1,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 66,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 92.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 53425635,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 20.0,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 78.8,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 79.3,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2025,
+      "value": 95.5,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 77.9,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Colombia",
+      "other_names": ["Colombian", "Colombians"],
+      "headline": "Churches working for peace after years of conflict",
+      "summary": "About 44 million people in Colombia were Christian in 2020. Most are Catholic, Protestant churches are growing slowly, and more young adults now say they have no religion.",
+      "history": [
+        {
+          "label": "16th century",
+          "text": "Spain colonises the land, where Indigenous peoples have long lived.",
+          "source": "wcc-colombia"
+        },
+        {
+          "label": "1654",
+          "text": "Peter Claver dies in Cartagena, after forty years of serving enslaved people.",
+          "topics": ["care", "peace"],
+          "source": "vatican-cartagena"
+        },
+        {
+          "label": "1856",
+          "text": "The first Presbyterian missionary arrives.",
+          "topics": ["mission"],
+          "source": "wcc-colombia-presbyterian"
+        },
+        {
+          "label": "1914",
+          "text": "Laura Montoya, a teacher, sets out from Medellín with a few companions to live among Indigenous people.",
+          "topics": ["mission"],
+          "source": "vatican-laura"
+        },
+        {
+          "label": "1937",
+          "text": "Presbyterians form their own synod.",
+          "source": "wcc-colombia-presbyterian"
+        },
+        {
+          "label": "1968",
+          "text": "Paul VI comes to Bogotá, the first pope to visit Latin America. The bishops then meet in Medellín.",
+          "source": "vatican-news-medellin"
+        },
+        {
+          "label": "2008",
+          "text": "A World Council of Churches team visits communities hurt by armed violence.",
+          "topics": ["peace"],
+          "source": "wcc-colombia"
+        },
+        {
+          "label": "2013",
+          "text": "Laura Montoya becomes the first saint born in Colombia.",
+          "topics": ["mission"],
+          "source": "vatican-laura-2013"
+        },
+        {
+          "label": "2017",
+          "text": "Pope Francis visits and asks Colombians to take the first step towards peace with one another.",
+          "topics": ["peace"],
+          "source": "vatican-cartagena"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Colombia had about 44 million Christians in 2020: 86.2% of the population, down from 92.4% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 0,
+            "photo": "villa-de-leyva-church"
+          }
+        },
+        {
+          "text": "Christians are projected to be 75.1% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "60% of adults in Colombia were Catholic in 2024, down from 79% about ten years before.",
+          "topics": ["growth"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "15% of adults were Protestant in 2024, up from 13% about ten years before.",
+          "topics": ["growth"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "23% of adults had no religion in a 2024 survey, up from 6% about ten years before. This survey counts adults only, so it differs from the figures for the whole population.",
+          "topics": ["growth"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "A third of adults under 35 say they have no religion, compared with one in ten of those aged 50 and over.",
+          "topics": ["growth"],
+          "source": "pew-latin-america-identity",
+          "moment": {
+            "prayer": 3,
+            "photo": "zipaquira-cathedral"
+          }
+        },
+        {
+          "text": "57% of adults say religion is very important in their lives, and most pray every day.",
+          "topics": ["worship"],
+          "source": "pew-latin-america",
+          "moment": {
+            "prayer": 2,
+            "photo": "cartagena-cathedral-interior"
+          }
+        },
+        {
+          "text": "Open Doors ranks Colombia 47th in the world for pressure on Christians in 2026.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "About half of Colombia’s Protestants are Pentecostal.",
+          "topics": ["unity"],
+          "source": "wcc-colombia"
+        },
+        {
+          "text": "The Catholic Church in Colombia has often tried to make peace in the conflict, sometimes in great danger.",
+          "topics": ["peace"],
+          "source": "wcc-colombia",
+          "moment": {
+            "prayer": 1,
+            "photo": "popayan-cathedral"
+          }
+        },
+        {
+          "text": "When Laura Montoya died in 1949, her order had 467 sisters in 90 houses.",
+          "topics": ["mission"],
+          "source": "vatican-laura"
+        },
+        {
+          "text": "In Villavicencio in 2017, Pope Francis said that victims who overcome the wish for revenge are the most credible builders of peace.",
+          "topics": ["peace"],
+          "source": "vatican-villavicencio"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for the faith of Colombia’s people. Pray for churches full of life, truth and love."
+        },
+        {
+          "title": "For peace",
+          "text": "Pray that armed groups would lay down their weapons, and that peace would reach every valley and town.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For prayer in homes",
+          "text": "Most Colombians pray every day. Ask God to meet them and to draw them close.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "For young people",
+          "text": "Pray for young people who have left the faith, and for safety, work and hope.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "For pastors under threat",
+          "text": "Some church leaders face threats because they speak for peace. Pray for protection and courage.",
+          "topics": ["persecution", "peace"]
+        },
+        {
+          "title": "For those who were driven out",
+          "text": "Pray for families forced from their land, and for people who have come from Venezuela.",
+          "topics": ["care", "peace"]
+        },
+        {
+          "title": "For forgiveness",
+          "text": "Pray for victims and for those who did wrong, for truth, justice and a new start.",
+          "topics": ["peace"]
+        }
+      ]
+    }
+  }
+}

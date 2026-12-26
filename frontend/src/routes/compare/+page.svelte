@@ -30,6 +30,12 @@
 		})
 	);
 
+	/** A browser does not scroll to a focused link that only the measures' names cover. */
+	function showLink({ target }: FocusEvent) {
+		if (target instanceof HTMLAnchorElement && target.matches(':focus-visible'))
+			target.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+	}
+
 	const compact = $derived(new Intl.NumberFormat(getLocale(), { notation: 'compact' }));
 	const plain = $derived(new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }));
 	const count = (n: number) => compact.format(n);
@@ -98,7 +104,13 @@
 		</div>
 		<!-- Focusable, so a keyboard can scroll it on a narrow screen. -->
 		<!-- svelte-ignore a11y_no_noninteractive_tabindex -->
-		<div class="scroll card" role="region" aria-labelledby="side-by-side" tabindex="0">
+		<div
+			class="scroll card"
+			role="region"
+			aria-labelledby="side-by-side"
+			tabindex="0"
+			onfocusin={showLink}
+		>
 			<table style:min-width="{11 + picked.length * 7}rem">
 				<thead>
 					<tr>
@@ -171,7 +183,7 @@
 	.scroll {
 		--names: min(11rem, 45vw);
 		overflow-x: auto;
-		/* A link reached with the keyboard must not hide behind the measures' names. */
+		/* Keeps a link from hiding behind the measures' names, with showLink. */
 		scroll-padding-inline-start: var(--names);
 	}
 	table {

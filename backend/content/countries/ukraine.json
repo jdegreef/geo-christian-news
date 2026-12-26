@@ -1,0 +1,249 @@
+{
+  "iso2": "UA",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 37300000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 83.4,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 84.6,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 85.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 0.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 0.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 38980376,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 13.7,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 69.6,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 82.5,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 74.7,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Ukraine",
+      "other_names": ["Ukrainian", "Ukrainians"],
+      "headline": "Churches at prayer in a country at war",
+      "summary": "More than eight in ten people in Ukraine were Christian in 2020. Most are Orthodox, and there are Greek Catholics, Roman Catholics and Protestants too. Since 2022 millions have had to flee their homes.",
+      "history": [
+        {
+          "label": "988",
+          "text": "Prince Vladimir and his people are baptised in Kyiv.",
+          "source": "vatican-kyiv-2001"
+        },
+        {
+          "label": "1596",
+          "text": "At Brest, bishops of the Kyiv church proclaim their union with Rome. The Ukrainian Greek Catholic Church grows from it.",
+          "topics": ["unity"],
+          "source": "vatican-brest"
+        },
+        {
+          "label": "1946",
+          "text": "The Soviet state outlaws the Ukrainian Greek Catholic Church. Its people worship in secret.",
+          "topics": ["persecution"],
+          "source": "vatican-ukraine-2000"
+        },
+        {
+          "label": "1991",
+          "text": "The Soviet Union ends and Ukraine becomes independent. In that year 39% of adults say they are Orthodox.",
+          "topics": ["growth"],
+          "source": "pew-ukraine"
+        },
+        {
+          "label": "1996",
+          "text": "Churches and other faiths form the Ukrainian Council of Churches and Religious Organizations.",
+          "topics": ["unity", "neighbours"],
+          "source": "wcc-ukraine-2026"
+        },
+        {
+          "label": "2001",
+          "text": "Pope John Paul II visits Kyiv and Lviv, and honours martyrs of the 20th century.",
+          "topics": ["persecution"],
+          "source": "vatican-lviv-2001"
+        },
+        {
+          "label": "2019",
+          "text": "The Ecumenical Patriarch in Constantinople signs a decree that recognises an independent Orthodox church in Ukraine, after more than 300 years of ties to the Russian church.",
+          "topics": ["unity"],
+          "source": "pew-ukraine"
+        },
+        {
+          "label": "2022",
+          "text": "Russia invades on 24 February. Within six months close to 14 million people have had to leave their homes.",
+          "topics": ["peace"],
+          "source": "wcc-war-2022"
+        },
+        {
+          "label": "2023",
+          "text": "A World Council of Churches team meets both large Orthodox churches. Both say they are willing to talk.",
+          "topics": ["unity", "peace"],
+          "source": "wcc-ukraine-2023"
+        },
+        {
+          "label": "2026",
+          "text": "Church leaders from abroad visit to pray with churches and communities for an end to the war.",
+          "topics": ["peace"],
+          "source": "wcc-ukraine-2026"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Ukraine had about 37 million Christians in 2020: 83.4% of the population.",
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 0,
+            "photo": "kyiv-st-sophia-winter"
+          }
+        },
+        {
+          "text": "Christians are projected to be 84.6% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "15% of people in Ukraine had no religion in 2020, up from 13% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "The share of adults who say they are Orthodox rose from 39% in 1991 to 78% in 2015. The later survey left out some contested areas in the east.",
+          "topics": ["growth"],
+          "source": "pew-ukraine"
+        },
+        {
+          "text": "Ukraine had about 35 million Orthodox Christians before the war, the third-largest number in the world.",
+          "topics": ["unity"],
+          "source": "pew-ukraine"
+        },
+        {
+          "text": "The Council of Churches and Religious Organizations represents more than 90% of Ukraine’s religious communities.",
+          "topics": ["unity", "neighbours"],
+          "source": "wcc-ukraine-2026",
+          "moment": {
+            "prayer": 1,
+            "photo": "kyiv-monastery-of-the-caves"
+          }
+        },
+        {
+          "text": "Ukraine has two large Orthodox churches. One was recognised by the Patriarch of Constantinople. The other was linked to Moscow, and says it is now independent.",
+          "topics": ["unity"],
+          "source": "wcc-ukraine-2023"
+        },
+        {
+          "text": "Visitors from the World Council of Churches in 2023 heard concerns for religious freedom over state steps to move one Orthodox church out of the Kyiv Lavra monastery.",
+          "topics": ["unity"],
+          "source": "wcc-ukraine-2023"
+        },
+        {
+          "text": "In 2026 the same council told visitors that new state rules on religious groups do not threaten religious freedom.",
+          "source": "wcc-ukraine-2026"
+        },
+        {
+          "text": "People in western Ukraine are more likely than people in the east to go to church every week.",
+          "topics": ["worship"],
+          "source": "pew-eastern-europe",
+          "moment": {
+            "prayer": 3,
+            "photo": "lviv-latin-cathedral"
+          }
+        },
+        {
+          "text": "In 2001 Pope John Paul II recalled that Christians of many churches had been killed for Christ in Ukraine, and called their shared witness a call to unity.",
+          "topics": ["persecution", "unity"],
+          "source": "vatican-lviv-2001",
+          "moment": {
+            "prayer": 2,
+            "photo": "buchach-monastery"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For peace",
+          "text": "Pray for an end to the war, and for a just and lasting peace.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For all who serve together",
+          "text": "Thank God for churches that work side by side to feed, shelter and comfort people.",
+          "topics": ["care", "unity"]
+        },
+        {
+          "title": "For unity among Christians",
+          "text": "Pray for healing between the Orthodox churches, and for patience, truth and love.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "For priests and pastors",
+          "text": "Pray for strength for those who lead worship, bury the dead and sit with the grieving.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For those far from home",
+          "text": "Pray for families who had to leave, for those who are apart, and for all who welcome them.",
+          "topics": ["care", "peace"]
+        },
+        {
+          "title": "For those who mourn",
+          "text": "Pray for all who have lost someone, for the wounded, and for prisoners and their families.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For children",
+          "text": "Pray for children who live with fear. Ask God to keep them safe and give them hope.",
+          "topics": ["peace"]
+        }
+      ]
+    }
+  }
+}

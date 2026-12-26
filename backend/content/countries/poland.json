@@ -1,0 +1,241 @@
+{
+  "iso2": "PL",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 34800000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 91.2,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 88.4,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 97.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 36415130,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 14.5,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 60.1,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 89.7,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 78.4,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Poland",
+      "other_names": ["Polish", "Poles", "Polska"],
+      "headline": "One of the most Catholic countries in Europe, and slowly changing",
+      "summary": "Nine in ten people in Poland were Christian in 2020, nearly all of them Catholic. Orthodox and Protestant Christians are small communities with long histories.",
+      "history": [
+        {
+          "label": "966",
+          "text": "The traditional date of the baptism of Poland.",
+          "source": "vatican-czestochowa"
+        },
+        {
+          "label": "1079",
+          "text": "Stanislaus, Bishop of Krakow, dies as a martyr.",
+          "topics": ["persecution"],
+          "source": "vatican-warsaw-1979"
+        },
+        {
+          "label": "16th century",
+          "text": "The Lutheran Reformation makes early gains, starting in East Prussia. Later most of it is undone.",
+          "topics": ["unity"],
+          "source": "wcc-poland-lutheran"
+        },
+        {
+          "label": "1906",
+          "text": "The Mariavites form their own church in Warsaw.",
+          "topics": ["unity"],
+          "source": "wcc-mariavite"
+        },
+        {
+          "label": "1925",
+          "text": "The Orthodox Church in Poland is declared self-governing.",
+          "topics": ["unity"],
+          "source": "wcc-poland-orthodox"
+        },
+        {
+          "label": "1938",
+          "text": "Sister Faustina Kowalska, whose visions spread devotion to Divine Mercy, dies in Krakow.",
+          "topics": ["worship"],
+          "source": "vatican-faustina"
+        },
+        {
+          "label": "1939–1945",
+          "text": "At Auschwitz the priest Maximilian Kolbe and the nun Edith Stein are killed.",
+          "topics": ["persecution"],
+          "source": "vatican-auschwitz-1979"
+        },
+        {
+          "label": "After 1945",
+          "text": "Borders move. The number of Orthodox Christians in Poland falls from at least five million to less than half a million.",
+          "topics": ["unity"],
+          "source": "wcc-poland-orthodox"
+        },
+        {
+          "label": "1979",
+          "text": "John Paul II, the first Polish pope, comes home and preaches in Warsaw.",
+          "source": "vatican-warsaw-1979"
+        },
+        {
+          "label": "1991",
+          "text": "A law gives the Orthodox Church equal rights.",
+          "topics": ["unity"],
+          "source": "wcc-poland-orthodox"
+        },
+        {
+          "label": "2016",
+          "text": "Pope Francis marks 1,050 years since the baptism of Poland at Częstochowa.",
+          "source": "vatican-czestochowa"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Poland had about 35 million Christians in 2020, about 2 million fewer than in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 0,
+            "photo": "swieta-woda-torch-procession"
+          }
+        },
+        {
+          "text": "The Christian share of Poland’s people fell from 97.3% in 2010 to 91.2% in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "8.6% of people in Poland had no religion in 2020, up from 2.7% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 1,
+            "photo": "gdansk-easter-vigil"
+          }
+        },
+        {
+          "text": "Christians are projected to be 88.4% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "45% of Catholics in Poland said they went to Mass every week in a survey published in 2017, a high share for the region.",
+          "topics": ["worship"],
+          "source": "pew-eastern-europe"
+        },
+        {
+          "text": "96% of adults in Poland were raised Catholic, and 92% are Catholic now.",
+          "topics": ["growth"],
+          "source": "pew-switching-tables"
+        },
+        {
+          "text": "The largest Protestant church in Poland is Lutheran.",
+          "topics": ["unity"],
+          "source": "wcc-poland-lutheran",
+          "moment": {
+            "prayer": 5,
+            "photo": "chorzow-martin-luther-church"
+          }
+        },
+        {
+          "text": "Since 1958, Lutherans have held evangelistic meetings at Dzięgielów for people of every age and church.",
+          "topics": ["mission"],
+          "source": "wcc-poland-lutheran"
+        },
+        {
+          "text": "Catholic, Orthodox and Lutheran charities raise money together to help children at Christmas.",
+          "topics": ["care", "unity"],
+          "source": "wcc-poland-lutheran",
+          "moment": {
+            "prayer": 3,
+            "photo": "lyse-palm-sunday"
+          }
+        },
+        {
+          "text": "The Orthodox Church has about 80 monks and nuns in eight monasteries and convents.",
+          "topics": ["unity"],
+          "source": "wcc-poland-orthodox"
+        },
+        {
+          "text": "Mariavites were severely persecuted in the Second World War.",
+          "topics": ["persecution", "unity"],
+          "source": "wcc-mariavite"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for more than a thousand years of faith in Poland. Pray for a church that is humble and alive."
+        },
+        {
+          "title": "For young people",
+          "text": "Many young people are drifting from the church. Pray that they would find Christ and people who listen to them.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "For priests and nuns",
+          "text": "Pray for holiness, courage and good friends for those who serve."
+        },
+        {
+          "title": "For children and families",
+          "text": "Pray for families under strain, and for children to be safe and loved.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For healing and trust",
+          "text": "Pray for all who were abused in churches, and for truth, justice and change.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For smaller churches",
+          "text": "Pray for Orthodox, Lutheran, Pentecostal and other Christians, and for friendship between the churches.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "For neighbours from Ukraine",
+          "text": "Pray for people who fled the war, and for the homes and parishes that opened their doors.",
+          "topics": ["care"]
+        }
+      ]
+    }
+  }
+}
