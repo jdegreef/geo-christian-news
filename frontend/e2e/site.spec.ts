@@ -7,7 +7,7 @@ test('a reader goes from the home page to a country and compares it', async ({ p
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
 	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
 	await page.getByRole('button', { name: 'Pressure on Christians' }).click();
-	await expect(page.getByText('No score', { exact: true })).toHaveCount(2);
+	await expect(page.getByText('No score', { exact: true })).toHaveCount(9);
 });
 
 test('draft news stays off the page', async ({ page }) => {

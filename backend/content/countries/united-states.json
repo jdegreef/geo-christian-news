@@ -1,0 +1,209 @@
+{
+  "iso2": "US",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 217270000,
+      "source": "pew-global-change"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 64.0,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 47.8,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 78.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 0.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 1.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 341784857,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 17.1,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 80.2,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 94.7,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 78.9,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "United States",
+      "other_names": ["USA", "America", "American", "Americans"],
+      "headline": "217 million Christians, more than any other country",
+      "summary": "The share is falling, from 78% of the population in 2010 to 64% in 2020. In a 2023-24 survey, 40% of adults were Protestant and 19% Catholic.",
+      "history": [
+        {
+          "label": "1709",
+          "text": "The first presbytery is organised, in Philadelphia.",
+          "source": "wcc-pcusa"
+        },
+        {
+          "label": "1784",
+          "text": "The Methodist Episcopal Church is formed.",
+          "source": "wcc-umc"
+        },
+        {
+          "label": "1789",
+          "text": "After independence, former Anglicans form the Episcopal Church.",
+          "source": "wcc-episcopal"
+        },
+        {
+          "label": "1814",
+          "text": "Baptists form their first national body, to support missionaries in Burma.",
+          "source": "wcc-abcusa"
+        },
+        {
+          "label": "1816",
+          "text": "The African Methodist Episcopal Church is formed. Richard Allen becomes the country’s first Black bishop.",
+          "source": "wcc-ame"
+        },
+        {
+          "label": "1845",
+          "text": "Baptists divide over slavery. Those in the south form the Southern Baptist Convention.",
+          "source": "wcc-abcusa"
+        },
+        {
+          "label": "1886",
+          "text": "The National Baptist Convention, now the largest African American religious convention, is founded.",
+          "source": "wcc-nbcusa"
+        },
+        {
+          "label": "1950s and 1960s",
+          "text": "African American churches stand at the heart of the Civil Rights movement.",
+          "source": "wcc-us"
+        },
+        {
+          "label": "1968",
+          "text": "Two churches unite as the United Methodist Church.",
+          "source": "wcc-umc"
+        },
+        {
+          "label": "1975",
+          "text": "Elizabeth Ann Seton becomes the first saint born in the United States.",
+          "source": "vatican-seton"
+        },
+        {
+          "label": "2025",
+          "text": "Robert Prevost, born in Chicago, becomes Pope Leo XIV, the first pope from the United States.",
+          "source": "vatican-leo-xiv"
+        }
+      ],
+      "fact": [
+        {
+          "text": "The United States has more Christians than any other country: about 217 million in 2020.",
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "By 2070, DR Congo is projected to pass the United States as the country with the most Christians.",
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "In a 2023-24 survey, 62% of adults in the United States called themselves Christian: 40% Protestant, 19% Catholic and 3% other Christians.",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "The Christian share of adults fell from 78% in 2007 to 62% in 2023-24, but has held fairly steady in recent years.",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "29% of adults have no religion (2023-24).",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "44% of adults pray at least once a day, and 33% go to services at least once a month (2023-24).",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "83% of adults believe in God or a universal spirit (2023-24).",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "35% of adults no longer have the religion they were raised in (2023-24).",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "The Southern Baptist Convention is the largest evangelical denomination. About 4% of adults belong to it, and 3% to the United Methodist Church (2023-24).",
+          "source": "pew-us-identity"
+        },
+        {
+          "text": "About 101 million people in the United States had no religion in 2020, up from 16% of the population in 2010 to 30%.",
+          "source": "pew-global-change"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for the millions who gather each Sunday across the United States. Ask that their faith would show in love for God and neighbour."
+        },
+        {
+          "title": "For those who have drifted away",
+          "text": "Many who were raised in church no longer go. Pray for honest friendships, patient listening and a way home."
+        },
+        {
+          "title": "For unity across race",
+          "text": "Remember churches once divided over slavery and segregation. Pray for repentance, justice and friendship that lasts."
+        },
+        {
+          "title": "For the young",
+          "text": "Pray for children, students and young adults, that they would meet Jesus for themselves and find churches that know their names."
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for wisdom, honesty and humility for those who govern, and for Christians who disagree about politics to treat one another with grace."
+        },
+        {
+          "title": "For newcomers",
+          "text": "Pray for immigrants and refugees, and for the churches that welcome them and the many congregations they have started."
+        },
+        {
+          "title": "For the world",
+          "text": "Thank God for missionaries and gifts sent from the United States. Ask that they would serve humbly and learn from the churches they join."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "iso2": "BR",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 168300000,
+      "source": "pew-global-change"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 80.7,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 74.0,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 89.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 212812405,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 19.4,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 88.2,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 84.9,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2025,
+      "value": 95.1,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 76.0,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Brazil",
+      "other_names": ["Brasil", "Brazilian", "Brazilians"],
+      "headline": "Brazil has the world’s second-largest Christian population",
+      "summary": "About 168 million Brazilians were Christian in 2020, four in five of the population. In a 2024 survey, 46% of adults were Catholic and 29% Protestant.",
+      "history": [
+        {
+          "label": "1500s",
+          "text": "The young Jesuit José de Anchieta comes as a missionary. He is made a saint in 2014.",
+          "source": "vatican-anchieta"
+        },
+        {
+          "label": "1810",
+          "text": "The first Anglican chaplaincies open, for foreigners.",
+          "source": "wcc-anglican-brazil"
+        },
+        {
+          "label": "1824",
+          "text": "German settlers bring the Lutheran church.",
+          "source": "wcc-lutheran-brazil"
+        },
+        {
+          "label": "1867",
+          "text": "Methodist congregations begin to take root.",
+          "source": "wcc-methodist-brazil"
+        },
+        {
+          "label": "1891",
+          "text": "A new constitution separates church and state.",
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "1903",
+          "text": "Brazilian Presbyterians form the Independent Presbyterian Church.",
+          "source": "wcc-ipib"
+        },
+        {
+          "label": "1910",
+          "text": "An Italian missionary starts the Christian Congregation, a Pentecostal church, among immigrants in São Paulo.",
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "1911",
+          "text": "Swedish missionaries start the church in Belém that becomes the Assemblies of God.",
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "1930",
+          "text": "The Methodist Church becomes independent.",
+          "source": "wcc-methodist-brazil"
+        },
+        {
+          "label": "1955",
+          "text": "Manoel de Mello starts Brazil for Christ. He is the first Brazilian to found a large Pentecostal church.",
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "1977",
+          "text": "Edir Macedo founds the Universal Church of the Kingdom of God.",
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "2007",
+          "text": "Frei Galvão becomes the first Brazilian-born saint.",
+          "source": "vatican-galvao"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Brazil had about 168 million Christians in 2020. Only the United States had more.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "In a 2024 survey, 46% of Brazilian adults were Catholic, 29% Protestant and 15% had no religion.",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "13% of Brazilian adults were raised Catholic and are now Protestant (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "98% of Brazilian adults believe in God (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "76% of Brazilian adults pray at least once a day (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "79% of Brazilian adults say religion is very important in their lives (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "Even among Brazilians with no religion, 92% believe in God (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "In the 2010 census, 65% of Brazilians were Catholic: about 123 million people.",
+          "source": "pew-brazil"
+        },
+        {
+          "text": "Protestants grew from 15% of Brazilians in the 2000 census to 22% in 2010.",
+          "source": "pew-brazil"
+        },
+        {
+          "text": "21% of adults in Brazil no longer have the religion they were raised in (2024).",
+          "source": "pew-switching"
+        },
+        {
+          "text": "About 28 million people in Brazil had no religion in 2020.",
+          "source": "pew-global-change"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for the great faith of Brazil. Ask that it would grow deep as well as wide."
+        },
+        {
+          "title": "For unity",
+          "text": "Pray for Catholics, Pentecostals and other Protestants to honour one another, in families as well as in public life."
+        },
+        {
+          "title": "For the poor",
+          "text": "Pray for families in poor city districts and the dry countryside, and for the churches that serve them."
+        },
+        {
+          "title": "For peace in the cities",
+          "text": "Pray for places troubled by gangs and violence, for those who grieve, and for young people to be kept safe."
+        },
+        {
+          "title": "For Indigenous peoples",
+          "text": "Pray for Indigenous Christians and their neighbours, for their land and languages, and for the forest they live in."
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for honest leaders in government and in the church, and for Christians with influence to use it humbly."
+        },
+        {
+          "title": "For workers sent out",
+          "text": "Brazilian Christians serve in many countries. Pray for their safety, their families and their work."
+        }
+      ]
+    }
+  }
+}

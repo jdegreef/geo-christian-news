@@ -1546,5 +1546,617 @@
     "publisher": "International Union for Conservation of Nature",
     "url": "https://iucn.org/news/species-survival-commission/202110/world-okapi-day",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-umc": {
+    "title": "United Methodist Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/united-methodist-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-ame": {
+    "title": "African Methodist Episcopal Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/african-methodist-episcopal-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-episcopal": {
+    "title": "The Episcopal Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/the-episcopal-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-pcusa": {
+    "title": "Presbyterian Church (USA)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/presbyterian-church-usa",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-abcusa": {
+    "title": "American Baptist Churches in the USA",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/american-baptist-churches-in-the-usa",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-nbcusa": {
+    "title": "National Baptist Convention USA, Inc.",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/national-baptist-convention-usa-inc",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-wales": {
+    "title": "Church in Wales",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-in-wales",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-england": {
+    "title": "Church of England",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-england",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-scotland": {
+    "title": "Church of Scotland",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-scotland",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-baptist-gb": {
+    "title": "Baptist Union of Great Britain",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/baptist-union-of-great-britain",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-methodist-gb": {
+    "title": "Methodist Church (Great Britain)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/methodist-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-anglican-brazil": {
+    "title": "Episcopal Anglican Church of Brazil",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/episcopal-anglican-church-of-brazil",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-lutheran-brazil": {
+    "title": "Evangelical Church of the Lutheran Confession in Brazil",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-church-of-the-lutheran-confession-in-brazil",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-methodist-brazil": {
+    "title": "Methodist Church in Brazil",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/methodist-church-in-brazil",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-ipib": {
+    "title": "Independent Presbyterian Church of Brazil",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/independent-presbyterian-church-of-brazil",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-ifi": {
+    "title": "Philippine Independent Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/philippine-independent-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-cpbc": {
+    "title": "Convention of Philippine Baptist Churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/convention-of-philippine-baptist-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-uccp": {
+    "title": "United Church of Christ in the Philippines",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/united-church-of-christ-in-the-philippines",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-mar-thoma": {
+    "title": "Mar Thoma Syrian Church of Malabar",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/mar-thoma-syrian-church-of-malabar",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-malankara": {
+    "title": "Malankara Orthodox Syrian Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/malankara-orthodox-syrian-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-csi": {
+    "title": "Church of South India",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-south-india",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-cni": {
+    "title": "Church of North India",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-north-india",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-cbcnei": {
+    "title": "Council of Baptist Churches in North East India",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/council-of-baptist-churches-in-north-east-india",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-pck": {
+    "title": "Presbyterian Church of Korea",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/presbyterian-church-of-korea",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prok": {
+    "title": "Presbyterian Church in the Republic of Korea",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/presbyterian-church-in-the-republic-of-korea",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-kmc": {
+    "title": "Korean Methodist Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/korean-methodist-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-methodist-mexico": {
+    "title": "Methodist Church of Mexico",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/methodist-church-of-mexico",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-coptic": {
+    "title": "Coptic Orthodox Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/coptic-orthodox-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-epc-egypt": {
+    "title": "Evangelical Presbyterian Church of Egypt (Synod of the Nile)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-presbyterian-church-of-egypt-synod-of-the-nile",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-waldensian": {
+    "title": "Waldensian Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/waldensian-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-baptist-italy": {
+    "title": "Evangelical Baptist Union of Italy",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-baptist-union-of-italy",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-methodist-italy": {
+    "title": "Evangelical Methodist Church in Italy",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-methodist-church-in-italy",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-urcsa": {
+    "title": "Uniting Reformed Church in Southern Africa",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/uniting-reformed-church-in-southern-africa",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-drc-sa": {
+    "title": "Dutch Reformed Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/dutch-reformed-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-us": {
+    "title": "United States of America",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/united-states-of-america",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-philippines": {
+    "title": "Philippines",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/philippines",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-mexico": {
+    "title": "Mexico",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/mexico",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-korea": {
+    "title": "Republic of Korea",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/korea-republic-of-korea",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-italy": {
+    "title": "Italy",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/italy",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-south-africa": {
+    "title": "South Africa",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/south-africa",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-history": {
+    "title": "History of the World Council of Churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/about-the-wcc/history",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-pantaenus": {
+    "title": "Pantaenus",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/egypt/pantaenus/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-anthony": {
+    "title": "Anthony of Egypt",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/egypt/anthony-egypt/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-pachomius": {
+    "title": "Pachomius",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/egypt/pachomius/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-athanasius": {
+    "title": "Athanasius",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/egypt/athanasius/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-catherine": {
+    "title": "Catherine of Alexandria",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/egypt/catherine-alexandria/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-trasher": {
+    "title": "Lillian Trasher",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/egypt/trasher-lillian/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-habib": {
+    "title": "Samuel Habib",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/egypt/habib-samuel/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-schmidt": {
+    "title": "Georg Schmidt",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/southafrica/schmidt-georg/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-tikhuie": {
+    "title": "Magdalena Tikhuie",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/southafrica/tikhuie-vmagdalena/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-vanderkemp": {
+    "title": "Johannes van der Kemp",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/southafrica/vanderkemp-johannes/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-ntsikana": {
+    "title": "Ntsikana",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/southafrica/ntsikana/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-moffat": {
+    "title": "Robert Moffat",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/southafrica/moffat-robert/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-soga": {
+    "title": "Tiyo Soga",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/southafrica/soga-tiyo/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-mokone": {
+    "title": "Mangena Mokone",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/southafrica/mokone-mangena/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-shembe": {
+    "title": "Isaiah Shembe",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/southafrica/shembe-isiah/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-luthuli": {
+    "title": "Albert Luthuli",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/southafrica/luthuli-albert/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-naude": {
+    "title": "Beyers Naudé",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/southafrica/naude-beyers/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-seton": {
+    "title": "Homily at the canonisation of Elizabeth Ann Seton (14 September 1975)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/paul-vi/en/homilies/1975/documents/hf_p-vi_hom_19750914.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-leo-xiv": {
+    "title": "Biography of Pope Leo XIV (2025)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/leo-xiv/en/biography/documents/biografia_leone-xiv.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-newman": {
+    "title": "Homily at the beatification of John Henry Newman, Birmingham (19 September 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2010/documents/hf_ben-xvi_hom_20100919_beatif-newman.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-anchieta": {
+    "title": "Homily in thanks for the canonisation of José de Anchieta (24 April 2014)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2014/documents/papa-francesco_20140424_omelia-san-jose-de-anchieta.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-galvao": {
+    "title": "Homily at the canonisation of Frei Galvão, São Paulo (11 May 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2007/documents/hf_ben-xvi_hom_20070511_canonization-brazil.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-ruiz": {
+    "title": "Lawrence Ruiz and companions, martyrs in Japan",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_19871018_ruiz-compagni_en.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-manila-2015": {
+    "title": "Homily at Rizal Park, Manila (18 January 2015)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2015/documents/papa-francesco_20150118_srilanka-filippine-omelia-rizal-park.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-teresa": {
+    "title": "Mother Teresa of Calcutta",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20031019_madre-teresa_en.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-alphonsa": {
+    "title": "Alphonsa of the Immaculate Conception",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/2008/ns_lit_doc_20081012_alfonsa_en.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-korea-1984": {
+    "title": "Homily at the canonisation of the Korean martyrs, Seoul (6 May 1984)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/1984/documents/hf_jp-ii_hom_19840506_martiri-coreani.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-korea-2014": {
+    "title": "Homily at the beatification of Paul Yun Ji-chung and companions, Seoul (16 August 2014)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2014/documents/papa-francesco_20140816_corea-omelia-beatificazione.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-juan-diego": {
+    "title": "Juan Diego Cuauhtlatoatzin",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_en.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-guadalupe": {
+    "title": "Homily at the Basilica of Our Lady of Guadalupe (27 January 1979)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/1979/documents/hf_jp-ii_hom_19790127_messico-guadalupe.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-mexico-martyrs": {
+    "title": "Homily at the canonisation of the Mexican martyrs (21 May 2000)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/2000/documents/hf_jp-ii_hom_20000521_canonizations.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-tawadros": {
+    "title": "Speech to Pope Tawadros II, Cairo (28 April 2017)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2017/april/documents/papa-francesco_20170428_egitto-tawadros-ii.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-paul": {
+    "title": "Audience on the martyrdom of St Paul (4 February 2009)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090204.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-benedict": {
+    "title": "Audience on St Benedict of Norcia (9 April 2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080409.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-francis": {
+    "title": "Audience on St Francis of Assisi (27 January 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100127.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-lateran": {
+    "title": "Lateran Pacts (11 February 1929), in Italian",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19290211_patti-lateranensi_it.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-waldensians": {
+    "title": "Speech at the Waldensian church in Turin (22 June 2015)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2015/june/documents/papa-francesco_20150622_torino-chiesa-valdese.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "pew-us-landscape": {
+    "title": "Religious Landscape Study, executive summary (Feb 2025)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-executive-summary/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-us-identity": {
+    "title": "Religious Landscape Study, religious identity (Feb 2025)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-religious-identity/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-philippines": {
+    "title": "5 facts about religion in the Philippines (June 2026)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/short-reads/2026/06/30/5-facts-about-religion-in-the-philippines/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-latin-america": {
+    "title": "Catholicism has declined in Latin America over the past decade (Jan 2026)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2026/01/21/catholicism-has-declined-in-latin-america-over-the-past-decade/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-brazil": {
+    "title": "Brazil’s Changing Religious Landscape (July 2013)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2013/07/18/brazils-changing-religious-landscape/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-india": {
+    "title": "8 key findings about Christians in India (July 2021)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/short-reads/2021/07/12/8-key-findings-about-christians-in-india/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-korea": {
+    "title": "6 facts about South Korea’s growing Christian population (Aug 2014)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/short-reads/2014/08/12/6-facts-about-christianity-in-south-korea/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-switching": {
+    "title": "Around the World, Many People Are Leaving Their Childhood Religions (March 2025)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2025/03/26/around-the-world-many-people-are-leaving-their-childhood-religions/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-spirits": {
+    "title": "Believing in Spirits and Life After Death Is Common Around the World (May 2025)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2025/05/06/believing-in-spirits-and-life-after-death-is-common-around-the-world/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-future-christians": {
+    "title": "The Future of the Global Christian Population (Nov 2026)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2026/11/18/the-future-of-the-global-christian-population/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-western-europe": {
+    "title": "Being Christian in Western Europe (May 2018)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2018/05/29/being-christian-in-western-europe/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-western-europe-practice": {
+    "title": "Religious practice and belief in Western Europe (May 2018)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2018/05/29/religious-practice-and-belief/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-egypt": {
+    "title": "How many Christians are there in Egypt? (Feb 2011)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/2011/02/16/how-many-christians-are-there-in-egypt/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-pentecostal-brazil": {
+    "title": "Historical Overview of Pentecostalism in Brazil (Oct 2006)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-brazil/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-pentecostal-india": {
+    "title": "Historical Overview of Pentecostalism in India (Oct 2006)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-india/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-pentecostal-korea": {
+    "title": "Historical Overview of Pentecostalism in South Korea (Oct 2006)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-south-korea/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-pentecostal-philippines": {
+    "title": "Historical Overview of Pentecostalism in the Philippines (Oct 2006)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-philippines/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-pentecostal-south-africa": {
+    "title": "Historical Overview of Pentecostalism in South Africa (Oct 2006)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-south-africa/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "open-doors-india": {
+    "title": "India, World Watch List 2026",
+    "publisher": "Open Doors",
+    "url": "https://www.opendoors.org/wwl/india",
+    "terms": "Copyright. We state facts in our own words with credit to Open Doors International and a link."
+  },
+  "open-doors-egypt": {
+    "title": "Egypt, World Watch List 2026",
+    "publisher": "Open Doors",
+    "url": "https://www.opendoors.org/wwl/egypt",
+    "terms": "Copyright. We state facts in our own words with credit to Open Doors International and a link."
+  },
+  "open-doors-mexico": {
+    "title": "Mexico, World Watch List 2026",
+    "publisher": "Open Doors",
+    "url": "https://www.opendoors.org/wwl/mexico",
+    "terms": "Copyright. We state facts in our own words with credit to Open Doors International and a link."
+  },
+  "census-ew-2021": {
+    "title": "Religion, England and Wales: Census 2021 (Nov 2022)",
+    "publisher": "Office for National Statistics",
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021",
+    "terms": "Open Government Licence v3.0: reuse allowed, including commercially, with credit to the Office for National Statistics."
+  },
+  "census-south-africa-2022": {
+    "title": "Census 2022, statistical release P0301.4",
+    "publisher": "Statistics South Africa",
+    "url": "https://www.gov.za/sites/default/files/P03014_Census_2022_Statistical_Release.pdf",
+    "terms": "Copyright. Single figures quoted with credit to Statistics South Africa and a link."
+  },
+  "census-mexico-2020": {
+    "title": "Results of the 2020 population census (Jan 2021), in Spanish",
+    "publisher": "INEGI",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2021/EstSociodemo/ResultCenso2020_Nal.pdf",
+    "terms": "Copyright. Single figures quoted with credit to INEGI and a link."
   }
 }

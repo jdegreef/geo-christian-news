@@ -79,8 +79,10 @@ class ContentTests(TestCase):
         self.assertIs(french["finished"], False)
 
     def test_every_line_of_a_history_page_has_a_source(self):
-        for country in self.client.get("/api/countries/").json():
-            self.assertIs(country["has_history_page"], True)
+        countries = self.client.get("/api/countries/").json()
+        written = [c for c in countries if c["has_history_page"]]
+        self.assertEqual(len(written), 5)
+        for country in written:
             body = self.client.get(f"/api/countries/{country['slug']}/history/").json()
             self.assertIs(body["finished"], False)
             passages = [p for c in body["chapters"] for p in c["passages"]]
@@ -331,7 +333,7 @@ class ContentTests(TestCase):
 
     def test_prayers_list_only_countries_that_have_them(self):
         body = self.client.get("/api/prayers/").json()
-        self.assertEqual(len(body), 5)
+        self.assertEqual(len(body), 15)
         for country in body:
             self.assertEqual([p["weekday"] for p in country["prayers"]], list(range(7)))
         self.assertEqual(self.client.get("/api/prayers/?language=fr").json(), [])
@@ -352,7 +354,7 @@ class ContentTests(TestCase):
 
     def test_facts_come_from_every_country_with_their_sources(self):
         body = self.client.get("/api/facts/").json()
-        self.assertEqual(len(body), 5)
+        self.assertEqual(len(body), 15)
         for country in body:
             page = self.client.get(f"/api/countries/{country['slug']}/").json()
             self.assertEqual(country["facts"], page["facts"])
@@ -360,7 +362,7 @@ class ContentTests(TestCase):
         self.assertEqual(self.client.get("/api/facts/?language=fr").json(), [])
 
     def test_countries_list_and_health(self):
-        self.assertEqual(len(self.client.get("/api/countries/").json()), 5)
+        self.assertEqual(len(self.client.get("/api/countries/").json()), 15)
         self.assertEqual(self.client.get("/api/health/").status_code, 200)
 
 
