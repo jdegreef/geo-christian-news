@@ -190,5 +190,893 @@
     "publisher": "UNHCR",
     "url": "https://www.unhcr.org/sites/default/files/2026-06/global-report-2025.pdf",
     "terms": "Copyright UNHCR. We quote single figures with credit."
+  },
+  "kenny-tropical-africa": {
+    "title": "The Catholic Church in Tropical Africa, chapter 3 (Joseph Kenny OP)",
+    "publisher": "Dominican Priory, Ibadan",
+    "url": "https://dhspriory.org/kenny/ccta/CCTA3.htm",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cup-crusade": {
+    "title": "The African Adoption of the Portuguese Crusade during the Fifteenth and Sixteenth Centuries",
+    "publisher": "The Historical Journal",
+    "url": "https://www.cambridge.org/core/journals/historical-journal/article/african-adoption-of-the-portuguese-crusade-during-the-fifteenth-and-sixteenth-centuries/AF453862570D4A97C125DA663230C856",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "erivwo-nigeria": {
+    "title": "History of Christianity in Nigeria, chapter 1 (Samuel Erivwo)",
+    "publisher": "Urhobo Digital Library and Museum",
+    "url": "https://urhobodigitallibrarymuseum.com/history-of-christianity-in-nigeria-chapter-one/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-wilhelm": {
+    "title": "Andrew Wilhelm",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/nigeria/wilhelm-andrew/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-freeman": {
+    "title": "Thomas Birch Freeman",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ghana/freeman-t/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-slessor": {
+    "title": "Mary Slessor",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/nigeria/slessor-mary/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cup-slessor": {
+    "title": "Twins Reunited, with an article on Mary Slessor (2014)",
+    "publisher": "Twin Research and Human Genetics",
+    "url": "https://www.cambridge.org/core/journals/twin-research-and-human-genetics/article/twins-reunited-scientific-and-personal-perspectivestwin-research-studies-multiple-birth-effects-on-iq-and-body-size-life-style-muscles-and-metabolism-monochorionic-dizygotic-twin-with-blood-chimerism-amniocentesis-for-twinstwins-in-the-media-identical-doctors-freedom-fighter-for-twins-twin-scholarships-auguste-and-jeanfelix-piccard-twins-born-apart/7B3DA3625468FA3C57BACDE3E90FCF36",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cup-niger": {
+    "title": "The First Indigenous Anglican Diocese of Western Africa (2023)",
+    "publisher": "Journal of Anglican Studies",
+    "url": "https://www.cambridge.org/core/journals/journal-of-anglican-studies/article/first-indigenous-anglican-diocese-of-western-africa-contested-legacy-of-the-diocese-on-the-niger-and-cms-mission-in-igboland/5C9B3D4355EECA933CB5B501629A4EA0",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-crowther-e": {
+    "title": "Samuel Ajayi Crowther",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/nigeria/crowther4-samajayi/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "acns-crowther": {
+    "title": "Canterbury remembers Crowther (July 2014)",
+    "publisher": "Anglican Communion News Service",
+    "url": "https://www.anglicannews.org/news/2014/07/canterbury-remembers-crowther.aspx",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-agbebi": {
+    "title": "Mojola Agbebi",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/2017/08/16/agbebi-mojola-david-brown-vincent-1860-1917/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-agbebi": {
+    "title": "Mojola Agbebi",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/nigeria/agbebi-2mojola/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-coker": {
+    "title": "Jacob Kehinde Coker",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/nigeria/coker-jacobk2/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-okosi": {
+    "title": "Samuel Okolo Okosi",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/nigeria/okosi-okolo/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-shanahan": {
+    "title": "Joseph Shanahan",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/nigeria/shanahan-joseph/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "sim-history": {
+    "title": "Our history",
+    "publisher": "SIM International",
+    "url": "https://www.sim.org/history",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-bingham": {
+    "title": "Rowland Victor Bingham",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/sudan/bingham-rowlandvictor/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "brill-north": {
+    "title": "Colonial Politics, Missionary Rivalry, and the Beginnings of Seventh-Day Adventist Mission in Northern Nigeria (2021)",
+    "publisher": "Mission Studies",
+    "url": "https://brill.com/view/journals/mist/38/2/article-p213_7.xml?language=en",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cup-headway": {
+    "title": "Christian Missions and the Evangelization of the North, 1900–35, in Making Headway",
+    "publisher": "Cambridge University Press",
+    "url": "https://www.cambridge.org/core/books/abs/making-headway/christian-missions-and-the-evangelization-of-the-north-190035/77AA7EE190A0655C7ABC58D0C2204950",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-miller": {
+    "title": "Walter Miller",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/nigeria/miller-wr-samuel/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-babalola": {
+    "title": "Joseph Ayodele Babalola",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/nigeria/babalola2-joseph/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-babalola-d": {
+    "title": "Joseph Ayodele Babalola, another biography",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/nigeria/babalola4-joseph/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "burgess-revival": {
+    "title": "The Civil War Revival and its Pentecostal Progeny (PhD thesis, Richard Burgess, 2004)",
+    "publisher": "University of Birmingham",
+    "url": "https://etheses.bham.ac.uk/id/eprint/910/1/Burgess04PhD.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "pew-pentecostal-nigeria": {
+    "title": "Historical Overview of Pentecostalism in Nigeria (Oct 2006)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-nigeria/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "dacb-akindayomi": {
+    "title": "Josiah Olufemi Akindayomi",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/nigeria/akindayomi-josiah/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-tansi": {
+    "title": "Homily at Kubwa, Abuja (23 March 1998)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/1998/documents/hf_jp-ii_hom_19980323_nigeria-kubwa-arena.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "hrw-nigeria-2013": {
+    "title": "“Leave Everything to God”: Accountability for Inter-Communal Violence in Plateau and Kaduna States (Dec 2013)",
+    "publisher": "Human Rights Watch",
+    "url": "https://www.hrw.org/report/2013/12/12/leave-everything-god/accountability-inter-communal-violence-plateau-and-kaduna",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "hrw-kaduna-2003": {
+    "title": "The “Miss World Riots”: Continued Impunity for Killings in Kaduna (July 2003)",
+    "publisher": "Human Rights Watch",
+    "url": "https://www.hrw.org/reports/2003/nigeria0703/2.htm",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cob-chibok": {
+    "title": "Chibok abduction 10 years on (2024)",
+    "publisher": "Church of the Brethren",
+    "url": "https://www.brethren.org/messenger/uncategorized/chibok-abduction-10-years/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cob-newsline-2014": {
+    "title": "Newsline for 4 November 2014",
+    "publisher": "Church of the Brethren",
+    "url": "https://www.brethren.org/news/2014/newsline-for-nov-4-2014/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "npnf-constantius": {
+    "title": "Athanasius, Defence before Constantius, with the emperor’s letter to Aksum (about 356)",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://ccel.org/ccel/schaff/npnf204/npnf204.xviii.ii.xxxi.html",
+    "terms": "Translation in the public domain."
+  },
+  "seland-aksum": {
+    "title": "Early Christianity in East Africa and Red Sea/Indian Ocean Commerce (2014)",
+    "publisher": "African Archaeological Review",
+    "url": "https://link.springer.com/article/10.1007/s10437-014-9172-5",
+    "terms": "Open access article. We state facts in our own words with a link."
+  },
+  "aethiopica-ezana": {
+    "title": "Aethiopica 28 (2025), article on the conversion of Ezana",
+    "publisher": "University of Hamburg",
+    "url": "https://journals.sub.uni-hamburg.de/aethiopica/article/download/2433/2360",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "aethiopica-bible": {
+    "title": "Aksum and the Bible: Old Assumptions and New Perspectives (Pierluigi Piovanelli, 2018)",
+    "publisher": "Aethiopica, University of Hamburg",
+    "url": "https://journals.sub.uni-hamburg.de/aethiopica/article/view/1161",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "eotc-origins": {
+    "title": "The early church in Ethiopia",
+    "publisher": "Ethiopian Orthodox Tewahedo Church",
+    "url": "https://www.ethiopianorthodox.org/english/ethiopian/prechristian.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "eotc-hierarchy": {
+    "title": "The hierarchy of the church",
+    "publisher": "Ethiopian Orthodox Tewahedo Church",
+    "url": "https://www.ethiopianorthodox.org/english/ethiopian/hierarchy.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-frumentius": {
+    "title": "Frumentius",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/frumentius4/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "smarthistory-ethiopia": {
+    "title": "Christian Ethiopian art",
+    "publisher": "Smarthistory",
+    "url": "https://smarthistory.org/christian-ethiopian-art/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "met-lalibela": {
+    "title": "The Rock-hewn Churches of Lalibela",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-rock-hewn-churches-of-lalibela",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "unesco-lalibela": {
+    "title": "Rock-Hewn Churches, Lalibela",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/18",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "dacb-tekle": {
+    "title": "Tekle Haymanot",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/takla-haymanot/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-tekle-d": {
+    "title": "Tekle Haymanot, another biography",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/takla2-haymanot/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-zara": {
+    "title": "Zara Yaqob",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/zara-yakub2/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "met-ethiopia": {
+    "title": "Ethiopia’s Enduring Cultural Heritage",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/ethiopias-enduring-cultural-heritage",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-enbaqom": {
+    "title": "Enbaqom",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/enbaqom/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "jesuits-africa": {
+    "title": "Jesuits in Africa (2022)",
+    "publisher": "Brill",
+    "url": "https://brill.com/display/book/9789004512856/9789004512856_webready_content_text.pdf",
+    "terms": "Open access book. We state facts in our own words with a link."
+  },
+  "brill-jesuits-ethiopia": {
+    "title": "Patience, Suffering, and Tolerance: The Experience of Defeat and Exile among the Jesuits of Ethiopia, 1632–59 (2022)",
+    "publisher": "Journal of Jesuit Studies",
+    "url": "https://brill.com/view/journals/jjs/9/1/article-p76_76.xml?language=en",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-susenyos": {
+    "title": "Susenyos",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/susneyos/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-fasilides": {
+    "title": "Fasilides",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/fasilidas/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-abu-rumi": {
+    "title": "Abu Rumi",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/rumi-abu/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-onesimos": {
+    "title": "Onesimos Nesib",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/onesimus-nesib/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "lwf-pentecostal-dialogue": {
+    "title": "International Lutheran-Pentecostal Dialogue statement, 2016–2022",
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/sites/default/files/2023-12/20230810%20Lutheran-Pentecostal%20dialogue%20EN.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-petros": {
+    "title": "Abuna Petros",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/petros2-abuna/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cc-debre-libanos": {
+    "title": "The martyrs of Debre Libanos",
+    "publisher": "The Christian Century",
+    "url": "https://www.christiancentury.org/martyrs-debre-libanos",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "lrb-debre-libanos": {
+    "title": "Where are those crowns? The Debre Libanos massacre (John Foot, 2022)",
+    "publisher": "London Review of Books",
+    "url": "https://www.lrb.co.uk/the-paper/v44/n08/john-foot/where-are-those-crowns",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-dubala": {
+    "title": "Biru Dubalä",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/dubala-biru/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-wandaro": {
+    "title": "Wandaro Dabaro",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/dabaro-wandaro/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "iirf-overcomers": {
+    "title": "Overcomers",
+    "publisher": "International Institute for Religious Freedom",
+    "url": "https://iirf.global/wp-content/uploads/Books/978-3-86269-162-3-1.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-tewoflos": {
+    "title": "Abuna Theophilos",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/tewoflos2/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-gudina": {
+    "title": "Gudina Tumsa",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/gudina-tumsa/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "gameo-mkc": {
+    "title": "Meserete Kristos Church",
+    "publisher": "Global Anabaptist Mennonite Encyclopedia Online",
+    "url": "https://gameo.org/index.php?title=Meserete_Kristos_Church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-ethiopia-schism": {
+    "title": "Jubilation after Ethiopian Orthodox Tewahedo Church’s 27-year-old schism is healed (2018)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/jubilation-after-ethiopian-orthodox-tewahedo-churchs-27-year-old-schism-is-healed",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "lwf-mekane-yesus": {
+    "title": "Ethiopian church fosters peace and reconciliation in Gambella (2016)",
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/news/ethiopian-church-fosters-peace-and-reconciliation-gambella",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-afonso": {
+    "title": "Afonso I",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/congo/afonso2/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oxford-kongo": {
+    "title": "Christianity in Kongo",
+    "publisher": "Oxford Research Encyclopedia of African History",
+    "url": "https://oxfordre.com/africanhistory/display/10.1093/acrefore/9780190277734.001.0001/acrefore-9780190277734-e-641",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "thornton-kongo-church": {
+    "title": "The Development of an African Catholic Church in the Kingdom of Kongo, 1491–1750 (John Thornton)",
+    "publisher": "The Journal of African History",
+    "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "met-kongo": {
+    "title": "Christianity and Kongo Visual Culture",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/christianity-kongo-visual-culture",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "unesco-mbanza": {
+    "title": "Three sites added to the World Heritage List, with Mbanza Kongo (2017)",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/news/1687",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "dacb-bonaventura": {
+    "title": "Bonaventura da Sardegna",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/congo/bonaventura-de-sardegna/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kimpa": {
+    "title": "Kimpa Vita",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/congo/kimpa2-vita/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kimpa-d": {
+    "title": "Kimpa Vita, another biography",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/congo/kimpa3-vita/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cup-kimpa": {
+    "title": "The Kongolese Saint Anthony: Dona Beatriz Kimpa Vita and the Antonian Movement (John Thornton, 1998)",
+    "publisher": "Cambridge University Press",
+    "url": "https://www.cambridge.org/core/books/abs/kongolese-saint-anthony/introduction/B6B1C18A5ACA28FFF98C549593DAE791",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "met-kimpa": {
+    "title": "Dona Beatriz, Kongo Prophet",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/dona-beatriz-kongo-prophet",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-grenfell": {
+    "title": "George Grenfell",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/cameroon/legacy-grenfell/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-sims": {
+    "title": "Aaron Sims",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/democratic-republic-of-congo/sims-aaron/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-mantantu": {
+    "title": "Mantantu Dundulu",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/democratic-republic-of-congo/mantantu-dundulu/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cup-cicm": {
+    "title": "The Archives of the Congregation of the Immaculate Heart of Mary",
+    "publisher": "History in Africa",
+    "url": "https://www.cambridge.org/core/journals/history-in-africa/article/abs/archives-of-the-congregation-of-the-immaculate-heart-of-mary-cicm/0B2B627EE5990643C46BF05E10BBBBE3",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "phs-congo": {
+    "title": "Guide to the American Presbyterian Congo Mission Records",
+    "publisher": "Presbyterian Historical Society",
+    "url": "https://history.pcusa.org/collections/research-tools/guides-archival-collections/rg-432",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "phs-sheppard": {
+    "title": "Guide to the William H. Sheppard Papers",
+    "publisher": "Presbyterian Historical Society",
+    "url": "https://history.pcusa.org/collections/research-tools/guides-archival-collections/rg-457",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "liverpool-harris": {
+    "title": "Brutal Exposure: the Congo",
+    "publisher": "National Museums Liverpool",
+    "url": "https://www.liverpoolmuseums.org.uk/whatson/international-slavery-museum/exhibition/brutal-exposure-congo",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "autograph-harris": {
+    "title": "Brutal Exposure: The Congo",
+    "publisher": "Autograph",
+    "url": "https://autograph.org.uk/exhibitions/brutal-exposure-the-congo-international-slavery-museum",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "loc-congo-handbook": {
+    "title": "Belgian Congo, handbook of the British Foreign Office (1920)",
+    "publisher": "Library of Congress",
+    "url": "https://tile.loc.gov/storage-services/service/gdc/gdclccn/a2/20/00/95/6/a22000956/a22000956.pdf",
+    "terms": "Published in 1920; public domain in the United States."
+  },
+  "dacb-roelens": {
+    "title": "Victor Roelens",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/democratic-republic-of-congo/roelens-victor/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kimbangu": {
+    "title": "Simon Kimbangu",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/democratic-republic-of-congo/kimbangu-simon/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kimbangu-f": {
+    "title": "Simon Kimbangu, another biography",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/democratic-republic-of-congo/kimbangu6-simon/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-kimbanguist": {
+    "title": "Church of Jesus Christ on Earth by His Special Envoy Simon Kimbangu",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-jesus-christ-on-earth-by-his-special-envoy-simon-kimbangu",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-anuarite": {
+    "title": "Blessed Anuarite is also a model for all young people (2018)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2018-12/blessed-anuarite-is-also-a-model-for-all-young-people.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "dacb-bokeleale": {
+    "title": "Jean Bokeleale",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/democratic-republic-of-congo/bokeleale-jean/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-malula": {
+    "title": "Joseph Malula",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/democratic-republic-of-congo/malula-joseph/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-malula-d": {
+    "title": "Joseph Malula, another biography",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/democratic-republic-of-congo/malula-2joseph/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-zaire-rite": {
+    "title": "“Catholic and African”: the Zaire Rite (2023)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2023-02/zaire-rite-use-catholicity-africanness-congo-drc-libambu.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "okapi-1992": {
+    "title": "16 février 1992 : la « marche de l’espoir » réprimée dans le sang (2016, in French)",
+    "publisher": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2016/02/16/actualite/societe/16-fevrier-1992-la-marche-de-lespoir-reprimee-dans-le-sang",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ja-1992": {
+    "title": "Ce jour-là : le 16 février 1992 (in French)",
+    "publisher": "Jeune Afrique",
+    "url": "https://www.jeuneafrique.com/531192/politique/ce-jour-la-le-16-fevrier-1992-la-marche-de-lespoir-est-reprimee-par-mobutu-sese-seko/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "un-drc-2017": {
+    "title": "Security Council welcomes DR Congo political accord (Jan 2017)",
+    "publisher": "United Nations News",
+    "url": "https://www.un.org/apps/news/story.asp?NewsID=55911",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "irf-drc-2017": {
+    "title": "2017 Report on International Religious Freedom: Democratic Republic of the Congo",
+    "publisher": "U.S. Department of State",
+    "url": "https://www.state.gov/reports/2017-report-on-international-religious-freedom/democratic-republic-of-the-congo",
+    "terms": "U.S. government work; quoted with credit."
+  },
+  "irf-drc-2019": {
+    "title": "2019 Report on International Religious Freedom: Democratic Republic of the Congo",
+    "publisher": "U.S. Department of State",
+    "url": "https://2017-2021.state.gov/reports/2019-report-on-international-religious-freedom/democratic-republic-of-the-congo",
+    "terms": "U.S. government work; quoted with credit."
+  },
+  "dacb-kenya-survey": {
+    "title": "The Beginning and Development of Christianity in Kenya: A Survey",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/histories/kenya-beginning-development/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-mombasa-martyrs": {
+    "title": "Mombasa Martyrs",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/kenya/mombasa-martyrs/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "unesco-fort-jesus": {
+    "title": "Fort Jesus, Mombasa",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1295/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "dacb-krapf": {
+    "title": "Johann Ludwig Krapf",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/legacy-krapf/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-rebmann": {
+    "title": "Johannes Rebmann",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/kenya/rebmann-johannes/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ack-history": {
+    "title": "Our history",
+    "publisher": "Anglican Church of Kenya",
+    "url": "https://www.ackenya.org/mission-of-the-church/about-mission",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-price": {
+    "title": "William Salter Price",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/kenya/price-william-salter/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-hannington": {
+    "title": "James Hannington",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/uganda/hannington-james2/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "aim-history": {
+    "title": "Our history",
+    "publisher": "Africa Inland Mission",
+    "url": "https://za.aimint.org/our-history",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "consolata-karuri": {
+    "title": "Paramount Chief Karũri wa Gakure",
+    "publisher": "Consolata Missionaries",
+    "url": "https://consolata.org/index.php/missione/notizie/paramount-chief-karuri-wa-gakure",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ncck-history": {
+    "title": "Our history",
+    "publisher": "National Council of Churches of Kenya",
+    "url": "https://ncck.org/our-history/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-weston": {
+    "title": "Frank Weston",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/tanzania/weston-frank/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-watson": {
+    "title": "Minnie Watson",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/kenya/watson-minnie/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "jah-aipca": {
+    "title": "Resurrecting the African Independent Pentecostal Church: Land, Education, and the Politics of Reconciliation during Kenya’s Decolonisation, 1952–69",
+    "publisher": "The Journal of African History",
+    "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/resurrecting-the-african-independent-pentecostal-church-land-education-and-the-politics-of-reconciliation-during-kenyas-decolonisation-195269/5180E5AC17068A07F5DE90943B67AC47",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cup-pilgrims": {
+    "title": "Introduction: The Pilgrims’ Politics, in Ethnic Patriotism and the East African Revival (Derek Peterson, 2012)",
+    "publisher": "Cambridge University Press",
+    "url": "https://assets.cambridge.org/97811070/21167/excerpt/9781107021167_excerpt.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kariuki": {
+    "title": "Obadiah Kariuki",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/kenya/kariuki-obadiah/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "jah-maumau": {
+    "title": "Who Deserves to Die? The Moral Logic of Mau Mau Killings in Colonial Kenya, 1952–56 (2024)",
+    "publisher": "The Journal of African History",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2F0F9B4AE40B77115365760EE1F526A6/S002185372400046Xa.pdf/who_deserves_to_die_the_moral_logic_of_mau_mau_killings_in_colonial_kenya_195256.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-olang": {
+    "title": "Festo Olang’",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/kenya/olang-festo/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-otunga": {
+    "title": "Maurice Otunga",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/kenya/otunga-michael/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "hrw-kenya-1992": {
+    "title": "World Report 1992: Kenya",
+    "publisher": "Human Rights Watch",
+    "url": "https://www.hrw.org/reports/1992/WR92/AFW-03.htm",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-muge": {
+    "title": "Alexander Muge",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/kenya/muge-kipsang/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ncck-goons": {
+    "title": "NCCK warns against use of goons",
+    "publisher": "National Council of Churches of Kenya",
+    "url": "https://ncck.org/ncck-warns-against-use-of-goons/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "hrw-garissa": {
+    "title": "Deaths and Disappearances: Abuses in Counterterrorism Operations (2016)",
+    "publisher": "Human Rights Watch",
+    "url": "https://www.hrw.org/report/2016/07/21/deaths-and-disappearances/abuses-counterterrorism-operations-nairobi-and",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "irf-kenya-2015": {
+    "title": "2015 Report on International Religious Freedom: Kenya",
+    "publisher": "U.S. Department of State",
+    "url": "https://2009-2017.state.gov/j/drl/rls/irf/2015/af/256035.htm",
+    "terms": "U.S. government work; quoted with credit."
+  },
+  "cup-elmina": {
+    "title": "“Watch the Waves of the Sea”: Literacy, Feedback, and the European Encounter in Elmina",
+    "publisher": "History in Africa",
+    "url": "https://www.cambridge.org/core/journals/history-in-africa/article/abs/watch-the-waves-of-the-sea-literacy-feedback-and-the-european-encounter-in-elmina/19354349D7D963F287DB0DA929B3FF10",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-protten": {
+    "title": "Christian Jacob Protten",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ghana/protten-cj/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-capitein": {
+    "title": "Jacobus Capitein",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ghana/capitein-jacobus/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-quaque": {
+    "title": "Philip Quaque",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ghana/quaque-philip/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "jacb-2021": {
+    "title": "Journal of African Christian Biography 6:1 (Jan 2021)",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/resources/journal/6-1/6-1-JAN2021-JACB-ejournal.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "pcg-history": {
+    "title": "Brief history",
+    "publisher": "Presbyterian Church of Ghana",
+    "url": "https://pcgonline.org/brief-history/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "springer-basel": {
+    "title": "The Colonial Space of Knowledge: The Medical Mission in West Africa (2023)",
+    "publisher": "Springer",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-031-27128-1_4",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-christaller": {
+    "title": "Johannes Gottlieb Christaller",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ghana/christaller-j/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-methodist-ghana": {
+    "title": "Methodist Church Ghana",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/methodist-church-ghana",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "methodist-timeline": {
+    "title": "A timeline of Methodist missionaries",
+    "publisher": "Methodist Heritage",
+    "url": "https://www.methodistheritage.org.uk/methodist-history/missionary-history/a-timeline-of-methodist-missionaries/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-ep-ghana": {
+    "title": "Evangelical Presbyterian Church, Ghana",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-presbyterian-church-ghana",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-aku": {
+    "title": "Andreas Aku",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ghana/aku-a/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cbcg-history": {
+    "title": "Historical document",
+    "publisher": "Ghana Catholic Bishops’ Conference",
+    "url": "https://www.cbcgha.org/history/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "unesco-navrongo": {
+    "title": "Navrongo Catholic Cathedral (tentative list)",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/1393/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "ulzen-elmina": {
+    "title": "First fathers of the Society of African Missions arrive in Elmina",
+    "publisher": "Edward A. Ulzen Memorial Foundation",
+    "url": "https://www.eaumf.org/ejm-blog/2018/5/19/may-18-1888-first-fathers-of-society-of-african-missions-sma-arrive-in-elmina",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-harris": {
+    "title": "William Wadé Harris",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/liberia/legacy-harris/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "jacb-harris": {
+    "title": "Journal of African Christian Biography 1:5 (Oct 2016), on William Wadé Harris",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/resources/journal/1-5/1-5-Oct2016JACB-e-journal.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "jacb-2026": {
+    "title": "Journal of African Christian Biography 11:1 (Jan 2026)",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/resources/journal/11-1/11-1-jacb-jan2026-ejournal.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-swatson": {
+    "title": "John Swatson",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ghana/swatson-john/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-anim": {
+    "title": "Peter Anim",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ghana/anim-peter/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cop-history": {
+    "title": "Brief history",
+    "publisher": "The Church of Pentecost",
+    "url": "https://thecophq.org/brief-history/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cop-mckeown": {
+    "title": "Rev. James McKeown",
+    "publisher": "The Church of Pentecost",
+    "url": "https://thecophq.org/rev-james-mckeown-the-man-who-was-unleashed-for-global-influence/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "irf-ghana-2000": {
+    "title": "2000 Annual Report for International Religious Freedom: Ghana",
+    "publisher": "U.S. Department of State",
+    "url": "https://1997-2001.state.gov/global/human_rights/irf/irf_rpt/irf_ghana.html",
+    "terms": "U.S. government work; quoted with credit."
+  },
+  "brill-neopentecostal": {
+    "title": "Religion and Sustainable Development in Africa: Neo-Pentecostal Economies in Perspective (2022)",
+    "publisher": "Religion and Development",
+    "url": "https://brill.com/view/journals/rnd/1/1/article-p73_5.xml?language=en",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-zaire-1972": {
+    "title": "Legislating Ecumenism in Zaire (1972)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1972/03/legislating-ecumenism-in-zaire",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "spu-history": {
+    "title": "Our history",
+    "publisher": "St. Paul’s University, Kenya",
+    "url": "https://spu.ac.ke/about-spu/history",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-otunga": {
+    "title": "Kenya: faithful gather to honour Cardinal Otunga (2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2025-09/kenya-faithful-gather-to-honour-cardinal-otunga-on-his-22nd-ann.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-zara-b": {
+    "title": "Zara Yaqob, another biography",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/zara-yakub/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }

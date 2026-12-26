@@ -73,6 +73,73 @@
     "en": {
       "name": "Ghana",
       "other_names": ["Ghanaian", "Ghanaians"],
+      "history": [
+        {
+          "label": "1482",
+          "text": "Portuguese priests say Mass under a tree at Elmina.",
+          "source": "kenny-tropical-africa"
+        },
+        {
+          "label": "1766",
+          "text": "Philip Quaque, the first African ordained in the Church of England, returns to Cape Coast.",
+          "source": "dacb-quaque"
+        },
+        {
+          "label": "1828",
+          "text": "The Basel Mission arrives.",
+          "source": "jacb-2021"
+        },
+        {
+          "label": "1831",
+          "text": "A Bible study group begins at Cape Coast.",
+          "source": "methodist-timeline"
+        },
+        {
+          "label": "1839",
+          "text": "Thomas Birch Freeman reaches Kumasi, the Asante capital.",
+          "source": "dacb-freeman"
+        },
+        {
+          "label": "1843",
+          "text": "West Indian Christians settle at Akropong.",
+          "source": "springer-basel"
+        },
+        {
+          "label": "1847",
+          "text": "The Bremen Mission begins work among the Ewe.",
+          "source": "dacb-aku"
+        },
+        {
+          "label": "1871",
+          "text": "The whole Bible is printed in Twi.",
+          "source": "dacb-christaller"
+        },
+        {
+          "label": "1880",
+          "text": "Catholic priests of the Society of African Missions land at Elmina.",
+          "source": "cbcg-history"
+        },
+        {
+          "label": "1914",
+          "text": "The prophet William Wadé Harris preaches in the south-west.",
+          "source": "dacb-harris"
+        },
+        {
+          "label": "1937",
+          "text": "James McKeown arrives to help Peter Anim’s Pentecostal movement.",
+          "source": "dacb-anim"
+        },
+        {
+          "label": "1962",
+          "text": "The Church of Pentecost takes its name.",
+          "source": "cop-mckeown"
+        },
+        {
+          "label": "1992",
+          "text": "A law requiring churches to register, passed in 1989, is repealed.",
+          "source": "irf-ghana-2000"
+        }
+      ],
       "fact": [
         {
           "text": "About 71% of Ghana’s people were Christian and 20% Muslim in the 2021 census.",
@@ -121,6 +188,36 @@
         {
           "text": "Three in ten people in Ghana aged 6 and over cannot read and write in any language (2021 census).",
           "source": "census-ghana-2021"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for the many churches of Ghana. Ask that Sunday’s worship would shape work, business and home life all week."
+        },
+        {
+          "title": "For unity",
+          "text": "Pray for Pentecostal, Catholic, Presbyterian, Methodist and other churches to honour one another and serve their towns together."
+        },
+        {
+          "title": "For Muslim and Christian neighbours",
+          "text": "Thank God for families and streets where both live in peace. Ask him to guard that friendship."
+        },
+        {
+          "title": "For Christian hospitals and clinics",
+          "text": "Pray for nurses, doctors and patients in the church-run hospitals and clinics, and for care that reaches the poor."
+        },
+        {
+          "title": "For readers of the Bible",
+          "text": "Many languages are spoken in Ghana. Pray for new readers of Scripture in their own language, and for adults learning to read."
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for wise and honest leaders in government and in the church, and for fair, peaceful elections."
+        },
+        {
+          "title": "For the young",
+          "text": "Pray for students and young workers, that they would find good jobs and a faith of their own."
         }
       ]
     }

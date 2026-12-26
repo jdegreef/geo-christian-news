@@ -1,14 +1,33 @@
 from django.contrib import admin
+from django.db.models import Count
+from django.http import HttpResponseNotAllowed
+from django.shortcuts import redirect
+from django.urls import path, reverse
 from django.utils import timezone
+from django.utils.html import format_html
 
-from .models import Country, CountryText, Entry, Figure, Prayer, Source, Story, StoryLink
+from . import feeds
+from .models import (
+    Chapter,
+    Country,
+    CountryText,
+    Entry,
+    Figure,
+    Lead,
+    Passage,
+    Person,
+    Prayer,
+    Source,
+    Story,
+    StoryLink,
+)
 
 
 class CountryTextInline(admin.StackedInline):
     model = CountryText
     extra = 0
     # A deploy would undo a change made here; the content file is where to set it.
-    readonly_fields = ["finished"]
+    readonly_fields = ["finished", "history_summary"]
 
 
 class FigureInline(admin.TabularInline):
@@ -18,6 +37,7 @@ class FigureInline(admin.TabularInline):
 
 @admin.register(Country)
 class CountryAdmin(admin.ModelAdmin):
+    search_fields = ["slug", "texts__name"]
     inlines = [CountryTextInline, FigureInline]
 
 
@@ -30,6 +50,24 @@ class SourceAdmin(admin.ModelAdmin):
 class EntryAdmin(admin.ModelAdmin):
     list_display = ["text", "country", "kind", "language", "source"]
     list_filter = ["kind", "language", "country"]
+
+
+class PassageInline(admin.StackedInline):
+    model = Passage
+    extra = 0
+
+
+@admin.register(Chapter)
+class ChapterAdmin(admin.ModelAdmin):
+    list_display = ["title", "period", "country", "language"]
+    list_filter = ["language", "country"]
+    inlines = [PassageInline]
+
+
+@admin.register(Person)
+class PersonAdmin(admin.ModelAdmin):
+    list_display = ["name", "years", "country", "language", "source"]
+    list_filter = ["language", "country"]
 
 
 @admin.register(Prayer)
@@ -46,11 +84,19 @@ class StoryLinkInline(admin.TabularInline):
 class StoryAdmin(admin.ModelAdmin):
     """Status is changed only through the two actions, so a reviewer is always recorded."""
 
-    list_display = ["headline", "language", "date", "status", "reviewed_by"]
-    list_filter = ["status", "language", "countries"]
+    list_display = ["headline", "language", "date", "status", "sources", "reviewed_by"]
+    list_filter = ["status", "language", ("countries", admin.RelatedOnlyFieldListFilter)]
+    autocomplete_fields = ["countries"]
     readonly_fields = ["status", "reviewed_by", "reviewed_at"]
     inlines = [StoryLinkInline]
     actions = ["publish", "unpublish"]
+
+    def get_queryset(self, request):
+        return super().get_queryset(request).annotate(sources=Count("links", distinct=True))
+
+    @admin.display(ordering="sources")
+    def sources(self, story):
+        return story.sources
 
     @admin.action(description="I have reviewed these: publish them", permissions=["change"])
     def publish(self, request, queryset):
@@ -86,3 +132,39 @@ class StoryAdmin(admin.ModelAdmin):
         story.status = Story.Status.DRAFT
         story.reviewed_by = None
         story.reviewed_at = None
+
+
+@admin.register(Lead)
+class LeadAdmin(admin.ModelAdmin):
+    """Headlines to look into. Nothing here is ever shown to readers."""
+
+    list_display = ["title", "read", "publisher", "published_at", "status"]
+    list_filter = ["status", "publisher"]
+    list_editable = ["status"]
+    search_fields = ["title"]
+    list_per_page = 50
+    change_list_template = "admin/atlas/lead/change_list.html"
+
+    def has_add_permission(self, request):
+        return False
+
+    @admin.display(description="report")
+    def read(self, lead):
+        return format_html(
+            '<a href="{}" target="_blank" rel="noopener noreferrer">Read it</a>', lead.url
+        )
+
+    def get_urls(self):
+        find = self.admin_site.admin_view(self.find)
+        return [path("find/", find, name="atlas_lead_find"), *super().get_urls()]
+
+    def find(self, request):
+        if request.method != "POST":
+            return HttpResponseNotAllowed(["POST"])
+        if not self.has_change_permission(request):
+            return redirect("admin:index")
+        found, problems = feeds.find()
+        self.message_user(request, f"New headlines: {found}.")
+        for problem in problems:
+            self.message_user(request, f"Could not read {problem}", "warning")
+        return redirect(reverse("admin:atlas_lead_changelist"))

@@ -1,10 +1,18 @@
+import logging
+
+from django.core.exceptions import ValidationError
+from django.core.validators import validate_email
 from django.db import connection
+from django.db.models import Exists, OuterRef
 from django.http import Http404
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
-from .models import CountryText, Entry, Photo, PhotoText, Story
+from . import emails
+from .models import Chapter, CountryText, Entry, Photo, PhotoText, Story
 from .search import KINDS, find
+
+logger = logging.getLogger(__name__)
 
 
 def _language(request) -> str:
@@ -28,6 +36,26 @@ def _figure(figure) -> dict:
         "projection": figure.projection,
         "source": _source(figure.source),
     }
+
+
+def _line(entry) -> dict:
+    return {"label": entry.label, "text": entry.text, "source": _source(entry.source)}
+
+
+def _lines(country, language, kind) -> list[dict]:
+    entries = country.entries.filter(language=language, kind=kind).select_related("source")
+    return [_line(e) for e in entries]
+
+
+def _text_or_404(slug, language) -> CountryText:
+    text = (
+        CountryText.objects.select_related("country")
+        .filter(country__slug=slug, language=language)
+        .first()
+    )
+    if text is None:
+        raise Http404
+    return text
 
 
 def _prayers(country, language) -> list[dict]:
@@ -58,6 +86,33 @@ def _photos(country, language) -> list[dict]:
     ]
 
 
+def _stories(stories, language) -> list[dict]:
+    """The published ones among ``stories``, newest first.
+
+    A country with no page in this language has no name here; the website names
+    it from its code.
+    """
+    stories = stories.filter(language=language, status=Story.Status.PUBLISHED).prefetch_related(
+        "links", "countries"
+    )
+    names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
+    return [
+        {
+            "key": s.key,
+            "date": s.date,
+            "headline": s.headline,
+            "summary": s.summary,
+            "background": s.background,
+            "prayer": s.prayer,
+            "countries": [
+                {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)} for c in s.countries.all()
+            ],
+            "links": [{"publisher": x.publisher, "url": x.url} for x in s.links.all()],
+        }
+        for s in stories
+    ]
+
+
 @api_view(["GET"])
 def health(request):
     connection.ensure_connection()
@@ -76,6 +131,11 @@ def countries(request):
         CountryText.objects.filter(language=_language(request))
         .select_related("country")
         .prefetch_related("country__figures__source")
+        .annotate(
+            has_history_page=Exists(
+                Chapter.objects.filter(country=OuterRef("country"), language=OuterRef("language"))
+            )
+        )
         .order_by("name")
     )
     return Response(
@@ -85,6 +145,7 @@ def countries(request):
                 "name": text.name,
                 "headline": text.headline,
                 "finished": text.finished,
+                "has_history_page": text.has_history_page,
                 "figures": [_figure(f) for f in text.country.figures.all()],
             }
             for text in texts
@@ -95,26 +156,9 @@ def countries(request):
 @api_view(["GET"])
 def country(request, slug):
     language = _language(request)
-    text = (
-        CountryText.objects.select_related("country")
-        .filter(country__slug=slug, language=language)
-        .first()
-    )
-    if text is None:
-        raise Http404
+    text = _text_or_404(slug, language)
     place = text.country
-    entries = list(place.entries.filter(language=language).select_related("source"))
     figures = place.figures.select_related("source")
-    stories = place.stories.filter(
-        language=language, status=Story.Status.PUBLISHED
-    ).prefetch_related("links")[:10]
-
-    def lines(kind):
-        return [
-            {"label": e.label, "text": e.text, "source": _source(e.source)}
-            for e in entries
-            if e.kind == kind
-        ]
 
     return Response(
         {
@@ -124,22 +168,61 @@ def country(request, slug):
             "summary": text.summary,
             "finished": text.finished,
             "figures": [_figure(f) for f in figures],
-            "history": lines(Entry.Kind.HISTORY),
-            "facts": lines(Entry.Kind.FACT),
+            "history": _lines(place, language, Entry.Kind.HISTORY),
+            "has_history_page": place.chapters.filter(language=language).exists(),
+            "facts": _lines(place, language, Entry.Kind.FACT),
             "prayers": _prayers(place, language),
             "photos": _photos(place, language),
-            "stories": [
-                {
-                    "key": s.key,
-                    "date": s.date,
-                    "headline": s.headline,
-                    "summary": s.summary,
-                    "links": [{"publisher": x.publisher, "url": x.url} for x in s.links.all()],
-                }
-                for s in stories
-            ],
+            "stories": _stories(place.stories, language)[:10],
         }
     )
+
+
+@api_view(["GET"])
+def history(request, slug):
+    """A country's Christian history in full: chapters, dates and people, every line sourced."""
+    language = _language(request)
+    text = _text_or_404(slug, language)
+    place = text.country
+    chapters = place.chapters.filter(language=language).prefetch_related(
+        "passages__source", "passages__also"
+    )
+    if not chapters:
+        raise Http404
+    return Response(
+        {
+            "slug": place.slug,
+            "name": text.name,
+            "summary": text.history_summary,
+            "finished": text.finished,
+            "chapters": [
+                {
+                    "period": c.period,
+                    "title": c.title,
+                    "passages": [
+                        {
+                            "text": p.text,
+                            "sources": [_source(s) for s in [p.source, *p.also.all()]],
+                        }
+                        for p in c.passages.all()
+                    ],
+                }
+                for c in chapters
+            ],
+            "timeline": _lines(place, language, Entry.Kind.HISTORY),
+            "people": [
+                {"name": p.name, "years": p.years, "text": p.text, "source": _source(p.source)}
+                for p in place.people.filter(language=language).select_related("source")
+            ],
+            "photos": _photos(place, language)[:1],
+        }
+    )
+
+
+@api_view(["GET"])
+def news(request):
+    """Published news from the whole world, newest first."""
+    return Response(_stories(Story.objects, _language(request)))
 
 
 @api_view(["GET"])
@@ -171,12 +254,6 @@ def search(request):
 def prayers(request):
     """Each country's week of prayer, for the countries that have one in this language."""
     language = _language(request)
-    texts = (
-        CountryText.objects.filter(language=language, country__prayers__language=language)
-        .select_related("country")
-        .distinct()
-        .order_by("name")
-    )
     return Response(
         [
             {
@@ -185,6 +262,67 @@ def prayers(request):
                 "finished": text.finished,
                 "prayers": _prayers(text.country, language),
             }
-            for text in texts
+            for text in emails.praying_countries(language)
+        ]
+    )
+
+
+@api_view(["GET", "POST"])
+def subscribe(request):
+    """Whether readers can sign up for the daily prayer. A POST sends the link that confirms it."""
+    if request.method == "GET":
+        return Response({"open": emails.is_on()})
+    if not emails.is_on():
+        raise Http404
+    address = str(request.data.get("email", "")).strip()
+    try:
+        validate_email(address)
+    except ValidationError:
+        return Response(status=400)
+    if len(address) > 254:
+        return Response(status=400)
+    if not emails.may_send_confirmation(address.lower()):
+        return Response(status=429)
+    return _ask_resend(emails.send_confirmation, address)
+
+
+@api_view(["POST"])
+def confirm(request):
+    """The reader pressed the button on the page our link opens."""
+    if not emails.is_on():
+        raise Http404
+    address = emails.read_token(str(request.data.get("token", "")))
+    if address is None:
+        return Response(status=400)
+    return _ask_resend(emails.add_reader, address)
+
+
+def _ask_resend(action, address) -> Response:
+    try:
+        action(address)
+    except emails.ResendError as error:
+        logger.error("%s failed: %s", action.__name__, error)
+        return Response(status=503)
+    return Response(status=204)
+
+
+@api_view(["GET"])
+def facts(request):
+    """Every country's sermon facts, for the countries that have some in this language."""
+    language = _language(request)
+    lines = {}
+    entries = Entry.objects.filter(kind=Entry.Kind.FACT, language=language)
+    for entry in entries.select_related("source"):
+        lines.setdefault(entry.country_id, []).append(_line(entry))
+    texts = CountryText.objects.filter(language=language, country__in=lines)
+    return Response(
+        [
+            {
+                "slug": text.country.slug,
+                "name": text.name,
+                "finished": text.finished,
+                "facts": lines[text.country_id],
+            }
+            for text in texts.select_related("country").order_by("name")
         ]
     )

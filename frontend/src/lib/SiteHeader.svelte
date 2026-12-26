@@ -130,15 +130,23 @@
 		cursor: pointer;
 	}
 	/* Not enough room to centre the links without squeezing the logo. */
-	@media (max-width: 1023.98px) {
+	@media (max-width: 1199.98px) {
 		.bar {
 			grid-template-columns: auto 1fr auto;
 		}
 		.links {
 			justify-content: end;
 		}
+		.links a {
+			padding-inline: 0.6rem;
+		}
 	}
-	@media (max-width: 767.98px) {
+	@media (min-width: 900px) and (max-width: 1023.98px) {
+		.links :global(svg) {
+			display: none;
+		}
+	}
+	@media (max-width: 899.98px) {
 		.bar {
 			grid-template-columns: 1fr auto;
 		}

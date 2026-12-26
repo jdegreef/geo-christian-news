@@ -1,13 +1,23 @@
+import re
+from datetime import date, timedelta
+from email.utils import format_datetime
+from io import StringIO
+from unittest.mock import patch
+from urllib.parse import unquote
+
 from django.conf import settings
 from django.contrib.auth import get_user_model
-from django.core.management import call_command
+from django.core import signing
+from django.core.cache import cache
+from django.core.management import CommandError, call_command
 from django.db import IntegrityError, transaction
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
+from . import emails
 from .management.commands import load_content
-from .models import Country, Entry, Figure, Photo, Source, Story
+from .models import Chapter, Country, Entry, Figure, Lead, Photo, Source, Story
 
 
 class ContentTests(TestCase):
@@ -45,6 +55,25 @@ class ContentTests(TestCase):
         french = self.client.get("/api/countries/testland/?language=fr").json()
         self.assertIs(french["finished"], False)
 
+    def test_every_line_of_a_history_page_has_a_source(self):
+        for country in self.client.get("/api/countries/").json():
+            self.assertIs(country["has_history_page"], True)
+            body = self.client.get(f"/api/countries/{country['slug']}/history/").json()
+            self.assertIs(body["finished"], False)
+            passages = [p for c in body["chapters"] for p in c["passages"]]
+            sources = [s for p in passages for s in p["sources"]]
+            sources += [line["source"] for line in body["timeline"] + body["people"]]
+            self.assertTrue(passages and all(p["sources"] for p in passages))
+            self.assertTrue(all(s["url"].startswith("https://") for s in sources))
+            self.assertFalse(any("wikipedia" in s["url"] for s in sources))
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            Chapter.objects.first().passages.create(order=99, text="Unsourced")
+
+    def test_no_history_page_in_a_language_without_one(self):
+        self.assertEqual(
+            self.client.get("/api/countries/nigeria/history/?language=fr").status_code, 404
+        )
+
     def test_photos_come_with_credit_in_the_readers_language_only(self):
         fields = {
             "country": Country.objects.get(slug="nigeria"),
@@ -76,7 +105,7 @@ class ContentTests(TestCase):
                 self.assertTrue((folder / name / f"{photo.file}-{size}.webp").exists(), photo)
 
     def test_every_country_has_sourced_facts_and_valid_figures(self):
-        for country in Country.objects.all():
+        for country in Country.objects.filter(texts__language="en"):
             with self.subTest(country=country.slug):
                 facts = country.entries.filter(kind=Entry.Kind.FACT, language="en")
                 self.assertGreaterEqual(facts.count(), 10)
@@ -171,9 +200,33 @@ class ContentTests(TestCase):
 
     def test_prayers_list_only_countries_that_have_them(self):
         body = self.client.get("/api/prayers/").json()
-        self.assertEqual([c["slug"] for c in body], ["nigeria"])
-        self.assertEqual([p["weekday"] for p in body[0]["prayers"]], list(range(7)))
+        self.assertEqual(len(body), 5)
+        for country in body:
+            self.assertEqual([p["weekday"] for p in country["prayers"]], list(range(7)))
         self.assertEqual(self.client.get("/api/prayers/?language=fr").json(), [])
+
+    def test_world_news_holds_only_published_stories_even_from_places_with_no_page(self):
+        self.assertEqual(self.client.get("/api/news/").json(), [])
+        story = Story.objects.get(key="plateau-arrests")
+        story.countries.set(Country.objects.filter(slug__in=["nigeria", "syria"]))
+        self.publish(pk=story.pk)
+        body = self.client.get("/api/news/").json()
+        self.assertEqual([s["key"] for s in body], ["plateau-arrests"])
+        self.assertEqual(
+            {c["slug"]: c["name"] for c in body[0]["countries"]},
+            {"nigeria": "Nigeria", "syria": None},
+        )
+        self.assertNotIn("reviewer_note", body[0])
+        self.assertEqual(self.client.get("/api/news/?language=fr").json(), [])
+
+    def test_facts_come_from_every_country_with_their_sources(self):
+        body = self.client.get("/api/facts/").json()
+        self.assertEqual(len(body), 5)
+        for country in body:
+            page = self.client.get(f"/api/countries/{country['slug']}/").json()
+            self.assertEqual(country["facts"], page["facts"])
+            self.assertTrue(all(f["source"]["url"] for f in country["facts"]))
+        self.assertEqual(self.client.get("/api/facts/?language=fr").json(), [])
 
     def test_countries_list_and_health(self):
         self.assertEqual(len(self.client.get("/api/countries/").json()), 5)
@@ -239,6 +292,19 @@ class SearchTests(TestCase):
         Story.objects.filter(pk=story.pk).update(status="draft")
         self.assertEqual(self.search("plateau")["hits"], [])
 
+    def test_a_history_page_match_opens_its_chapter(self):
+        hits = self.search("Lalibela pilgrims", type="history")["hits"]
+        self.assertEqual((hits[0]["page"], hits[0]["anchor"]), ("history", "chapter-1"))
+
+    def test_news_from_a_place_with_no_page_is_found(self):
+        story = Story.objects.get(key="plateau-arrests")
+        story.countries.set(Country.objects.filter(slug="syria"))
+        Story.objects.filter(pk=story.pk).update(
+            status="published", reviewed_by=self.editor, reviewed_at=timezone.now()
+        )
+        hit = self.search("plateau")["hits"][0]
+        self.assertEqual(hit["country"], {"slug": "syria", "iso2": "SY", "name": None})
+
     def test_type_and_limit(self):
         found = self.search("nigeria", type="prayer", limit="6")
         self.assertEqual({h["type"] for h in found["hits"]}, {"prayer"})
@@ -251,3 +317,156 @@ class SearchTests(TestCase):
     def test_no_silent_english(self):
         self.assertEqual(self.search("nigeria", language="fr")["named"], [])
         self.assertEqual(self.search("nigeria", language="fr")["hits"], [])
+
+
+@override_settings(RESEND_API_KEY="key", RESEND_SEGMENT_ID="list")
+class EmailTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("load_content", verbosity=0)
+
+    def setUp(self):
+        cache.clear()
+        patcher = patch("atlas.emails.call", return_value={"data": []})
+        self.resend = patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def post(self, path, **body):
+        response = self.client.post(f"/api/{path}", body, content_type="application/json")
+        return response.status_code
+
+    def sent(self):
+        return [call.args[:2] for call in self.resend.call_args_list]
+
+    def test_an_address_joins_the_list_only_after_its_owner_confirms(self):
+        self.assertEqual(self.post("subscribe/", email="ann+pray@example.org"), 204)
+        self.assertEqual(self.sent(), [("POST", "emails")])
+        email = self.resend.call_args.args[2]
+        self.assertEqual(email["to"], ["ann+pray@example.org"])
+        token = unquote(re.search(r"token=(\S+)", email["text"])[1])
+        self.resend.reset_mock()
+        self.assertEqual(self.post("subscribe/confirm/", token=token), 204)
+        contact = "contacts/ann%2Bpray%40example.org"
+        self.assertEqual(
+            self.sent(),
+            [("POST", "contacts"), ("PATCH", contact), ("POST", f"{contact}/segments/list")],
+        )
+
+    def test_old_and_forged_links_are_refused(self):
+        with patch("time.time", return_value=0):
+            old = signing.dumps("ann@example.org", salt=emails.SALT)
+        other = signing.dumps("ann@example.org", salt="something-else")
+        for token in (old, other, "", "nonsense"):
+            self.assertEqual(self.post("subscribe/confirm/", token=token), 400)
+        self.resend.assert_not_called()
+
+    def test_bad_addresses_and_floods_are_refused(self):
+        for bad in ("", "ann", "a@b.org, c@d.org", "a@b.org\nBcc: c@d.org"):
+            self.assertEqual(self.post("subscribe/", email=bad), 400)
+        answers = [self.post("subscribe/", email=e) for e in ["a@b.org", "A@b.org"] * 2]
+        self.assertEqual(answers, [204, 204, 204, 429])
+        with patch.object(emails, "CONFIRMATIONS_A_DAY", 4):
+            self.assertEqual(self.post("subscribe/", email="c@d.org"), 204)
+            self.assertEqual(self.post("subscribe/", email="e@f.org"), 429)
+
+    def test_a_failure_at_resend_is_reported_to_the_reader(self):
+        self.resend.side_effect = emails.ResendError("down")
+        with self.assertLogs("atlas.views", "ERROR") as logs:
+            self.assertEqual(self.post("subscribe/", email="ann@example.org"), 503)
+            token = signing.dumps("ann@example.org", salt=emails.SALT)
+            self.assertEqual(self.post("subscribe/confirm/", token=token), 503)
+        self.assertNotIn("ann@", "".join(logs.output))
+
+    def test_everything_is_off_without_a_key(self):
+        self.assertEqual(self.client.get("/api/subscribe/").json(), {"open": True})
+        with override_settings(RESEND_API_KEY=""):
+            self.assertEqual(self.client.get("/api/subscribe/").json(), {"open": False})
+            self.assertEqual(self.post("subscribe/", email="ann@example.org"), 404)
+            self.assertEqual(self.post("subscribe/confirm/", token="x"), 404)
+            with self.assertRaises(CommandError):
+                call_command("send_prayer")
+        self.resend.assert_not_called()
+
+    def test_the_prayer_goes_to_the_list_once_a_day(self):
+        call_command("send_prayer", verbosity=0, stdout=StringIO())
+        self.assertEqual(self.sent(), [("GET", "broadcasts"), ("POST", "broadcasts")])
+        email = self.resend.call_args.args[2]
+        self.assertEqual((email["segment_id"], email["send"]), ("list", True))
+        for part in ("html", "text"):
+            self.assertIn("{{{RESEND_UNSUBSCRIBE_URL}}}", email[part])
+        self.resend.reset_mock()
+        self.resend.return_value = {"data": [{"name": email["name"]}]}
+        call_command("send_prayer", verbosity=0, stdout=StringIO())
+        self.assertEqual(self.sent(), [("GET", "broadcasts")])
+
+    def test_the_email_and_the_pray_page_agree_on_the_day(self):
+        # The same day and country are checked against the page in e2e/site.spec.ts.
+        text, prayer = emails.prayer_on(date(2027, 3, 5))
+        self.assertEqual((text.name, prayer.weekday), ("Ghana", 5))
+
+
+def feed(*items):
+    entries = "".join(
+        f"<item><title>{title}</title><link>{link}</link><pubDate>{format_datetime(when)}</pubDate>"
+        "<description>The whole article.</description></item>"
+        for title, link, when in items
+    )
+    return f"<rss version='2.0'><channel>{entries}</channel></rss>".encode()
+
+
+class FindNewsTests(TestCase):
+    def setUp(self):
+        self.now = timezone.now() - timedelta(minutes=1)
+        self.feeds = {
+            "https://a.example/rss": feed(
+                ("Church &amp;amp; state", "https://a.example/1", self.now),
+                ("Old", "https://a.example/2", self.now - timedelta(days=40)),
+                ("Bad link", "javascript:alert(1)", self.now),
+            ),
+            "https://b.example/rss": OSError("down"),
+        }
+        listed = [{"publisher": url[8], "url": url} for url in self.feeds]
+        for name, value in (("feeds", lambda: listed), ("fetch", self.fetch)):
+            patcher = patch(f"atlas.feeds.{name}", value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def fetch(self, url):
+        if isinstance(self.feeds[url], Exception):
+            raise self.feeds[url]
+        return self.feeds[url]
+
+    def look(self):
+        self.client.force_login(
+            get_user_model().objects.get_or_create(
+                username="editor", is_staff=True, is_superuser=True
+            )[0]
+        )
+        return self.client.post(reverse("admin:atlas_lead_find"), follow=True)
+
+    def test_an_editor_looks_for_news_and_a_broken_feed_does_not_stop_it(self):
+        page = self.look()
+        self.assertContains(page, "New headlines: 1.")
+        self.assertContains(page, "Could not read b: down")
+        lead = Lead.objects.get()
+        self.assertEqual((lead.title, lead.url), ("Church & state", "https://a.example/1"))
+        self.assertContains(page, "Read it")
+
+    def test_looking_again_keeps_what_editors_decided(self):
+        self.look()
+        Lead.objects.update(status="dismissed")
+        self.assertContains(self.look(), "New headlines: 0.")
+        self.assertEqual(Lead.objects.get().status, "dismissed")
+
+    def test_a_date_inside_the_description_counts(self):
+        self.feeds["https://b.example/rss"] = (
+            b"<rss version='2.0'><channel><item><title>T</title><link>https://b.example/1</link>"
+            b"<description>&lt;time datetime=&quot;%b&quot;&gt;Today&lt;/time&gt;</description>"
+            b"</item></channel></rss>" % self.now.isoformat().encode()
+        )
+        self.look()
+        self.assertEqual(Lead.objects.get(publisher="b").published_at, self.now)
+
+    def test_only_an_editor_can_look(self):
+        self.client.post(reverse("admin:atlas_lead_find"))
+        self.assertFalse(Lead.objects.exists())

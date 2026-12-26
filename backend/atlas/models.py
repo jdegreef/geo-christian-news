@@ -29,6 +29,8 @@ class Source(models.Model):
 
 
 class Country(models.Model):
+    """A place in the world. It has a page in each language it has a CountryText for."""
+
     slug = models.SlugField(unique=True)
     iso2 = models.CharField(max_length=2, unique=True)
 
@@ -49,6 +51,9 @@ class CountryText(models.Model):
     )
     headline = models.CharField(max_length=200, blank=True)
     summary = models.TextField(blank=True)
+    history_summary = models.TextField(
+        blank=True, help_text="Opens the country's history page, whose chapters carry the sources."
+    )
     finished = models.BooleanField(
         default=False,
         help_text="Search engines may list this page. Set in the country's content file.",
@@ -124,6 +129,70 @@ class Entry(models.Model):
 
     def __str__(self):
         return self.text[:60]
+
+
+class Chapter(models.Model):
+    """A chapter of a country's Christian history, on its own page."""
+
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="chapters")
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    period = models.CharField(max_length=50)
+    title = models.CharField(max_length=120)
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["country", "language", "order"], name="one_chapter_per_place"
+            )
+        ]
+
+    def __str__(self):
+        return self.title
+
+
+class Passage(models.Model):
+    """A paragraph of a chapter. ``source`` is required; ``also`` holds any further ones."""
+
+    chapter = models.ForeignKey(Chapter, on_delete=models.CASCADE, related_name="passages")
+    order = models.PositiveSmallIntegerField()
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="passages")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_passages")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["chapter", "order"], name="one_passage_per_place")
+        ]
+
+    def __str__(self):
+        return self.text[:60]
+
+
+class Person(models.Model):
+    """Someone who shaped a country's Christian history."""
+
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="people")
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    name = models.CharField(max_length=120)
+    years = models.CharField(max_length=50, blank=True)
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="people")
+
+    class Meta:
+        ordering = ["order"]
+        verbose_name_plural = "people"
+        constraints = [
+            models.UniqueConstraint(
+                fields=["country", "language", "order"], name="one_person_per_place"
+            )
+        ]
+
+    def __str__(self):
+        return self.name
 
 
 class Prayer(models.Model):
@@ -215,7 +284,15 @@ class Story(models.Model):
     countries = models.ManyToManyField(Country, related_name="stories")
     date = models.DateField()
     headline = models.CharField(max_length=200)
-    summary = models.TextField()
+    summary = models.TextField(help_text="What happened, and who says so.")
+    background = models.TextField(
+        blank=True,
+        help_text="Why it matters: the history and numbers behind it, all from the links.",
+    )
+    prayer = models.TextField(blank=True, help_text="One sentence on how to pray.")
+    reviewer_note = models.TextField(
+        blank=True, help_text="What to check before publishing. Readers never see this."
+    )
     status = models.CharField(max_length=10, choices=Status.choices, default=Status.DRAFT)
     reviewed_by = models.ForeignKey(
         settings.AUTH_USER_MODEL,
@@ -243,7 +320,7 @@ class Story(models.Model):
 
 
 class StoryLink(models.Model):
-    """The report a story summarises. We link to it and never copy it."""
+    """A report a story rests on. We link to it and never copy it."""
 
     story = models.ForeignKey(Story, on_delete=models.CASCADE, related_name="links")
     publisher = models.CharField(max_length=200)
@@ -251,3 +328,27 @@ class StoryLink(models.Model):
 
     def __str__(self):
         return self.publisher
+
+
+class Lead(models.Model):
+    """A headline found by ``find_news``: something an editor might look into.
+
+    Never public. It holds the headline and the link, and none of the article.
+    """
+
+    class Status(models.TextChoices):
+        NEW = "new", "New"
+        CHOSEN = "chosen", "Chosen"
+        DISMISSED = "dismissed", "Not for us"
+
+    url = models.URLField(max_length=500, unique=True)
+    title = models.CharField(max_length=300)
+    publisher = models.CharField(max_length=200)
+    published_at = models.DateTimeField()
+    status = models.CharField(max_length=10, choices=Status.choices, default=Status.NEW)
+
+    class Meta:
+        ordering = ["-published_at"]
+
+    def __str__(self):
+        return self.title

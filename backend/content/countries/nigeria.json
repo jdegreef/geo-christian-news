@@ -101,6 +101,21 @@
       "summary": "It has the world’s sixth-largest Christian population and fifth-largest Muslim population. No other country is in the top ten for both.",
       "history": [
         {
+          "label": "1515",
+          "text": "Portuguese priests reach Benin, the first known to have come there.",
+          "source": "kenny-tropical-africa"
+        },
+        {
+          "label": "1842",
+          "text": "Thomas Birch Freeman and William de Graft open a Methodist mission at Badagry.",
+          "source": "dacb-freeman"
+        },
+        {
+          "label": "1846",
+          "text": "Presbyterians from Jamaica and Scotland reach Calabar.",
+          "source": "dacb-slessor"
+        },
+        {
           "label": "1859",
           "text": "Missionary Henry Townsend starts Iwe Irohin, described as Nigeria’s first newspaper.",
           "source": "dacb-townsend"
@@ -116,9 +131,39 @@
           "source": "wycliffe-crowther"
         },
         {
+          "label": "1885",
+          "text": "Catholic missionaries reach Onitsha.",
+          "source": "dacb-okosi"
+        },
+        {
+          "label": "1888",
+          "text": "The Native Baptist Church is founded in Lagos, often called Nigeria’s first independent church.",
+          "source": "bu-agbebi"
+        },
+        {
+          "label": "1902",
+          "text": "The Sudan Interior Mission opens its first lasting station, at Patigi.",
+          "source": "sim-history"
+        },
+        {
+          "label": "1930",
+          "text": "Joseph Babalola leads a revival at Ilesa that spreads across the south-west.",
+          "source": "dacb-babalola-d"
+        },
+        {
+          "label": "1976",
+          "text": "The Christian Association of Nigeria is formed.",
+          "source": "pew-pentecostal-nigeria"
+        },
+        {
           "label": "1982",
           "text": "Nigerian mission agencies form a national network, NEMA. It now has 159 member agencies.",
           "source": "missio-nexus"
+        },
+        {
+          "label": "1998",
+          "text": "Pope John Paul II declares Cyprian Iwene Tansi “Blessed”, the first Nigerian so honoured.",
+          "source": "vatican-tansi"
         }
       ],
       "fact": [

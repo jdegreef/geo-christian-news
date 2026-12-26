@@ -67,6 +67,73 @@
     "en": {
       "name": "Kenya",
       "other_names": ["Kenyan", "Kenyans"],
+      "history": [
+        {
+          "label": "1598",
+          "text": "Augustinian friars arrive in Mombasa.",
+          "source": "dacb-mombasa-martyrs"
+        },
+        {
+          "label": "1631",
+          "text": "The sultan of Mombasa turns on the Christians, and 288 are killed for their faith.",
+          "source": "dacb-mombasa-martyrs"
+        },
+        {
+          "label": "1844",
+          "text": "Johann Ludwig Krapf arrives in Mombasa.",
+          "source": "dacb-krapf"
+        },
+        {
+          "label": "1846",
+          "text": "Krapf and Johannes Rebmann open a mission at Rabai.",
+          "source": "dacb-rebmann"
+        },
+        {
+          "label": "1875",
+          "text": "Freretown is founded near Mombasa for people freed from slavery.",
+          "source": "dacb-price"
+        },
+        {
+          "label": "1895",
+          "text": "The Africa Inland Mission begins work.",
+          "source": "aim-history"
+        },
+        {
+          "label": "1902",
+          "text": "Consolata missionaries say their first Mass at Tuthu.",
+          "source": "consolata-karuri"
+        },
+        {
+          "label": "1914",
+          "text": "Johana Owalo founds the Nomiya Luo Mission, Kenya’s first African-led church.",
+          "source": "dacb-kenya-survey"
+        },
+        {
+          "label": "1937",
+          "text": "The East African Revival holds its first Kenyan convention, at Kabete.",
+          "source": "dacb-kariuki"
+        },
+        {
+          "label": "1955",
+          "text": "Festo Olang’ and Obadiah Kariuki become the first African Anglican bishops in Kenya.",
+          "source": "dacb-olang"
+        },
+        {
+          "label": "1973",
+          "text": "Maurice Otunga becomes Kenya’s first cardinal.",
+          "source": "dacb-otunga"
+        },
+        {
+          "label": "1990",
+          "text": "Bishop Alexander Muge, a critic of the government, dies in a car crash after threats.",
+          "source": "hrw-kenya-1992"
+        },
+        {
+          "label": "2015",
+          "text": "Al-Shabaab gunmen kill 148 people at a university in Garissa.",
+          "source": "hrw-garissa"
+        }
+      ],
       "fact": [
         {
           "text": "Kenya’s 2019 census counted 40.4 million Christians, about 86% of the population.",
@@ -107,6 +174,36 @@
         {
           "text": "Open Doors places Kenya 54th in the world for pressure on Christians in 2026, just outside its top 50.",
           "source": "open-doors-2026"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for Kenya’s millions of believers. Ask for churches that teach the Bible well and care for the weak."
+        },
+        {
+          "title": "For pastors",
+          "text": "Many Kenyans trust their religious leaders. Pray that pastors would be humble, truthful and worthy of that trust."
+        },
+        {
+          "title": "For the north and the coast",
+          "text": "Pray for peace and friendship between Muslims and Christians, and for believers who live as a small minority."
+        },
+        {
+          "title": "For health workers",
+          "text": "Pray for the staff of Christian hospitals and clinics, and for the families who depend on them."
+        },
+        {
+          "title": "For rain and harvests",
+          "text": "Ask God to provide for farmers and herders, and to help communities share land and water peacefully."
+        },
+        {
+          "title": "For leaders and justice",
+          "text": "Pray for leaders who refuse bribes, and for courts and police that treat rich and poor alike."
+        },
+        {
+          "title": "For the young",
+          "text": "Pray for young people looking for work and purpose. Ask that churches would listen to them and make room for them."
         }
       ]
     }

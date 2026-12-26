@@ -2,7 +2,7 @@
 
 Christian news, data and history, country by country. English first, then many languages.
 
-- `backend/`: Django and Django REST Framework. The public API is read-only; editing happens in the Django admin.
+- `backend/`: Django and Django REST Framework. The public API only reads, apart from the email sign-up; editing happens in the Django admin.
 - `frontend/`: SvelteKit. Pages are rendered when asked for, so published news appears without a rebuild.
 - `render.yaml`: the API, the website and a Postgres database on Render.
 
@@ -42,10 +42,34 @@ Files in `backend/content/` load on every deploy.
 - `sources.json`: every source, with what its publisher lets us do.
 - `countries/<slug>.json`: figures, and the text for each language. The file is the truth: edits made to these in the admin are replaced on the next deploy.
   - **Search engines:** a country page stays out of Google until its language block has `"finished": true`. Until then the page carries a `noindex` tag and is left out of the sitemap. Set it only once a person has reviewed the page and it has a real history to read. Finish pages a few at a time.
+- `histories/<slug>.json`: the country's history page at `/countries/<slug>/history`, for each language: a summary, chapters of short passages, and people to know. Every passage lists one or more sources by their key in `sources.json`. The page follows the country's `"finished"` switch. Its timeline is the `history` list in the country file.
 - `photos/<slug>.json`: a country's photos in order, each with its credit and licence. The first one leads the page. `photos/home.json` is the home page slideshow. The files are `frontend/static/photos/<slug>/<file>-800.webp` and `-1600.webp`. To make them from full-size photos and a `photos.json` list, run `uv run scripts/import_photos.py <folder> <slug>`.
 - `news/<key>.json`: draft stories. Each is loaded once and then belongs to the editors. To publish, select it in the admin and choose "I have reviewed these: publish them".
+- `places.json`: every country in the world, so news can be about a place that has no page yet.
+- `feeds.json`: the news feeds we look through, each with its publisher and what its `terms` allow.
 - `search.json`: for each language, the words search ignores and the words it treats as alike.
+
+### The news desk
+
+1. **Find.** In the admin, open Leads and choose "Look for news now", or run `uv run python manage.py find_news`. It saves headlines and links from `feeds.json`, never article text. Mark each one "Chosen" or "Not for us"; the rest are deleted after 30 days.
+2. **Draft.** Open and read every report you use. Write what happened (`summary`), why it matters (`background`) and how to pray (`prayer`) in our own words, with a link for every fact. A serious claim needs two independent reports; if there is only one, the story says who claims it. Put anything the reviewer should check in `reviewer_note`: readers never see it, but this repository is public, so nothing sensitive belongs there.
+3. **Review.** A person publishes it in the admin. It then shows at `/news`, on the home page, in search, and on the page of each country it names.
+
+`/news` carries a `noindex` tag until the owner decides there is enough news for Google.
 
 Give each country `"other_names"` in its file ("Kenyan", "DRC"), so search recognises them.
 
 To add a language: add it to `frontend/project.inlang/settings.json`, translate `frontend/messages/en.json`, and add its text to the country files and `search.json`. A country with no text in a language does not appear in that language.
+
+## Daily prayer by email
+
+Readers sign up on the Pray page and confirm from a link we email them. [Resend](https://resend.com) keeps the list, sends the prayer and handles unsubscribing; our database holds no addresses. The sign-up form stays hidden until both of the first two settings are on the API service:
+
+- `RESEND_API_KEY`: a key with full access. Sending access alone can't add readers to the list.
+- `RESEND_SEGMENT_ID`: the list, called a segment at Resend.
+- `EMAIL_FROM`: optional. The default is `Church Observer <prayer@church.observer>`, and its domain must be verified at Resend.
+- `EMAIL_POSTAL_ADDRESS`: optional, shown at the foot of each prayer. Many countries require one in emails to a list.
+
+`python manage.py send_prayer` sends today's prayer, by the UTC calendar, and only once however often it runs. Run it daily from a Render cron job. `--preview` prints the email and sends nothing; `--to you@example.org` sends it to one address as a test.
+
+Keep the API at one process: the limits on sign-up emails are counted in its memory. When Resend is on a paid plan, raise `CONFIRMATIONS_A_DAY` in `backend/atlas/emails.py`.

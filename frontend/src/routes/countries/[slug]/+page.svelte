@@ -1,14 +1,16 @@
 <script lang="ts">
 	import Compare from '#lib/Compare.svelte';
+	import FactList from '#lib/FactList.svelte';
 	import Gallery from '#lib/Gallery.svelte';
 	import HundredPeople from '#lib/HundredPeople.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
-	import { localWeekday, shortDate } from '#lib/dates.svelte.ts';
+	import StoryList from '#lib/StoryList.svelte';
+	import { localDay } from '#lib/dates.svelte.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
-	import { figure, type Line, type Source } from '#lib/types.ts';
+	import { figure, type Source } from '#lib/types.ts';
 
 	let { data } = $props();
 	const country = $derived(data.country);
@@ -108,22 +110,7 @@
 		).values()
 	]);
 
-	const weekday = localWeekday(() => data.weekday);
-
-	let copied = $state<string>();
-	let blocked = $state(false);
-	async function copy({ text, source }: Line) {
-		try {
-			await navigator.clipboard.writeText(
-				`${text}\n${m.source()}: ${source.publisher}, ${source.title}, ${source.url}`
-			);
-			copied = text;
-			blocked = false;
-		} catch {
-			copied = undefined;
-			blocked = true;
-		}
-	}
+	const today = localDay(() => data.day);
 </script>
 
 {#snippet tiles(items: typeof numbers)}
@@ -183,24 +170,7 @@
 	<section class="section band">
 		<div class="col">
 			<div class="section-head"><h2>{m.news()}</h2></div>
-			<ul class="news">
-				{#each country.stories as story (story.key)}
-					<li class="card" id="news-{story.key}">
-						<time class="eyebrow" datetime={story.date}>{shortDate(story.date)}</time>
-						<h3>{story.headline}</h3>
-						<p>{story.summary}</p>
-						<p class="small muted">
-							{m.read_more()}
-							{#each story.links as link, i (link.url)}{i ? ', ' : ''}<a
-									class="source"
-									href={link.url}
-								>
-									{link.publisher}
-								</a>{/each}
-						</p>
-					</li>
-				{/each}
-			</ul>
+			<StoryList stories={country.stories} />
 		</div>
 	</section>
 {/if}
@@ -209,7 +179,7 @@
 	<section class={['section', { band: !country.stories.length }]}>
 		<div class="col">
 			<div class="section-head"><h2>{m.pray()}</h2></div>
-			<PrayerWeek prayers={country.prayers} today={weekday.current} linkable />
+			<PrayerWeek prayers={country.prayers} today={today.weekday} linkable />
 		</div>
 	</section>
 {/if}
@@ -217,7 +187,12 @@
 {#if country.history.length}
 	<section class="section">
 		<div class="col">
-			<div class="section-head"><h2>{m.history()}</h2></div>
+			<div class="section-head">
+				<h2>{m.history()}</h2>
+				{#if country.has_history_page}
+					<a href={localizeHref(`/countries/${country.slug}/history`)}>{m.history_read()}</a>
+				{/if}
+			</div>
 			<ol class="time">
 				{#each country.history as line, i (line.text)}
 					<li id="history-{i}">
@@ -240,21 +215,9 @@
 					<h2>{m.facts()}</h2>
 					<p class="muted">{m.facts_intro()}</p>
 				</div>
+				<a href={localizeHref('/facts')}>{m.facts_more()}</a>
 			</div>
-			<ul class="facts">
-				{#each country.facts as fact, i (fact.text)}
-					<li class="card" id="fact-{i}">
-						<p>{fact.text}</p>
-						<a class="source" href={fact.source.url}>
-							{fact.source.publisher}, {fact.source.title}
-						</a>
-						<button class="btn btn-primary" onclick={() => copy(fact)}>
-							{copied === fact.text ? m.copied() : m.copy()}
-						</button>
-					</li>
-				{/each}
-			</ul>
-			<p role="status">{blocked ? m.copy_blocked() : ''}</p>
+			<FactList facts={country.facts} linkable />
 		</div>
 	</section>
 {/if}
@@ -338,18 +301,6 @@
 		padding-block-start: 0.35rem;
 		color: var(--text);
 	}
-	.news {
-		display: grid;
-		gap: 1rem;
-	}
-	.news li {
-		display: grid;
-		gap: 0.4rem;
-		padding: 1.25rem;
-	}
-	time {
-		color: var(--hue-oxblood);
-	}
 	.time {
 		max-width: 52rem;
 	}
@@ -364,24 +315,6 @@
 	.time b {
 		color: var(--hue-ochre);
 		font: 600 var(--fs-h3) / 1.2 var(--font-display);
-	}
-	.facts {
-		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
-		gap: 1rem;
-	}
-	.facts li {
-		display: flex;
-		flex-direction: column;
-		align-items: start;
-		gap: 0.75rem;
-		padding: 1.25rem;
-	}
-	.facts p {
-		font: 500 1.125rem / 1.45 var(--font-display);
-	}
-	.facts button {
-		margin-block-start: auto;
 	}
 	.sources li {
 		padding-block: 0.4rem;
