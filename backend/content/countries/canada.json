@@ -1,0 +1,246 @@
+{
+  "iso2": "CA",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 20300000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 53.3,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 33.3,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 67.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 3.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 4.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 41651653,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 15.0,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 82.9,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 94.4,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 82.1,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Canada",
+      "other_names": ["Canadian", "Canadians"],
+      "headline": "From two-thirds Christian to about half in ten years",
+      "summary": "About 20 million people in Canada were Christian in 2020: 53% of the population, down from 67% in 2010. Churches are also facing up to the harm done to Indigenous children in schools they ran.",
+      "history": [
+        {
+          "label": "1534",
+          "text": "A French priest says the first Mass, on the Gaspé coast.",
+          "topics": ["worship", "mission"],
+          "source": "vatican-news-canada"
+        },
+        {
+          "label": "1608",
+          "text": "The city of Quebec is founded. Catholic missions among Indigenous peoples follow.",
+          "topics": ["mission"],
+          "source": "vatican-news-canada"
+        },
+        {
+          "label": "1676",
+          "text": "Kateri Tekakwitha, a young Mohawk woman, is baptised. She later joins a mission near Montreal.",
+          "topics": ["mission"],
+          "source": "vatican-kateri"
+        },
+        {
+          "label": "1787",
+          "text": "Canada’s first Anglican bishop is consecrated.",
+          "source": "wcc-canada-anglican"
+        },
+        {
+          "label": "1875",
+          "text": "Four Presbyterian synods unite.",
+          "topics": ["unity"],
+          "source": "wcc-canada-presbyterian"
+        },
+        {
+          "label": "19th and 20th centuries",
+          "text": "Anglican, Catholic, Presbyterian and United churches run residential schools for the government. Many Indigenous children suffer abuse, and are cut off from their language and culture.",
+          "topics": ["peace"],
+          "source": "wcc-canada"
+        },
+        {
+          "label": "1925",
+          "text": "Methodists, Congregationalists and most Presbyterians form the United Church of Canada.",
+          "topics": ["unity"],
+          "source": "wcc-canada-united"
+        },
+        {
+          "label": "1984",
+          "text": "John Paul II is the first pope to visit Canada.",
+          "source": "vatican-news-canada"
+        },
+        {
+          "label": "2012",
+          "text": "Kateri Tekakwitha is declared a saint, the first Indigenous woman of North America to be honoured in this way.",
+          "source": "vatican-kateri"
+        },
+        {
+          "label": "2022",
+          "text": "At Maskwacis, Pope Francis asks Indigenous peoples to forgive the evil done by so many Christians.",
+          "topics": ["peace"],
+          "source": "vatican-maskwacis"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Canada had about 20 million Christians in 2020, nearly 3 million fewer than in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 0,
+            "photo": "montreal-notre-dame-night"
+          }
+        },
+        {
+          "text": "The Christian share of Canada’s people fell from 67.2% in 2010 to 53.3% in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "35% of people in Canada had no religion in 2020, up from 24% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 2,
+            "photo": "montreal-mary-queen-of-the-world"
+          }
+        },
+        {
+          "text": "In 1971 only 4% of Canadians had no religion.",
+          "topics": ["growth"],
+          "source": "pew-canada-landscape"
+        },
+        {
+          "text": "Christians are projected to be 33.3% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "In 2018, 29% of adults in Canada were Catholic and 18% were Protestant.",
+          "topics": ["unity"],
+          "source": "pew-canada"
+        },
+        {
+          "text": "39% of adults in Canada were raised Catholic, and 21% are Catholic now.",
+          "topics": ["growth"],
+          "source": "pew-switching-tables"
+        },
+        {
+          "text": "Two-thirds of Canadian adults said in 2018 that religion matters less in their country than it did 20 years before.",
+          "source": "pew-canada"
+        },
+        {
+          "text": "About one in ten members of the Anglican Church of Canada is First Nations, Inuit or Métis.",
+          "source": "wcc-canada-anglican"
+        },
+        {
+          "text": "The United Church of Canada, formed in 1925, is one of the oldest unions of different churches in the world.",
+          "topics": ["unity"],
+          "source": "wcc-canada",
+          "moment": {
+            "prayer": 1,
+            "photo": "montreal-st-james-choir"
+          }
+        },
+        {
+          "text": "Presbyterians in Canada have worshipped in French, Hungarian, Italian, Chinese, Ukrainian and Gaelic as well as English.",
+          "topics": ["worship", "unity"],
+          "source": "wcc-canada-presbyterian",
+          "moment": {
+            "prayer": 4,
+            "photo": "toronto-greek-palm-sunday"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for faithful believers from coast to coast. Pray for fresh life in churches old and new.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "For unity",
+          "text": "Pray for Christians of many traditions and languages to love one another and serve together.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "For those who have no faith",
+          "text": "More than a third of Canadians have no religion. Pray that they would meet Christians who are kind and true.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "For Indigenous peoples",
+          "text": "Pray for survivors of residential schools and their families, and for truth, justice and healing.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For newcomers",
+          "text": "Pray for people making a new home in Canada, and for the churches they join and begin.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For pastors in small places",
+          "text": "Pray for those who serve far northern towns, prairie farms and shrinking city parishes."
+        },
+        {
+          "title": "For people who are alone",
+          "text": "Pray for the lonely, the homeless and those who struggle with addiction or despair.",
+          "topics": ["care"]
+        }
+      ]
+    }
+  }
+}

@@ -2164,5 +2164,419 @@
     "publisher": "INEGI",
     "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2021/EstSociodemo/ResultCenso2020_Nal.pdf",
     "terms": "Copyright. Single figures quoted with credit to INEGI and a link."
+  },
+  "dacb-lwanga": {
+    "title": "Charles Lwanga",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/uganda/lwanga-charles/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-luwum": {
+    "title": "Janani Luwum",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/uganda/luwum-janani/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-pilkington": {
+    "title": "George Pilkington",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/uganda/pilkington-george/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-balokole": {
+    "title": "“Tukutendereza Yesu”: The Balokole Revival in Uganda",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/histories/uganda-tukutendereza-yesu/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-uganda-1969": {
+    "title": "Homily in Kampala (31 July 1969)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/paul-vi/en/homilies/1969/documents/hf_p-vi_hom_19690731.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-uganda-anglican": {
+    "title": "Church of Uganda",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-uganda",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-indonesia": {
+    "title": "Indonesia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/indonesia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-moluccas": {
+    "title": "Protestant Church in the Moluccas",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/protestant-church-in-the-moluccas",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-timor": {
+    "title": "Protestant Evangelical Church in Timor",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/protestant-evangelical-church-in-timor",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-minahasa": {
+    "title": "Christian Evangelical Church in Minahasa",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/christian-evangelical-church-in-minahasa",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-toraja": {
+    "title": "Toraja Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/toraja-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-gki": {
+    "title": "Indonesian Christian Church (GKI)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/indonesian-christian-church-gki",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-east-java": {
+    "title": "East Java Christian Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/east-java-christian-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-indonesia-2024": {
+    "title": "Interreligious meeting in the Istiqlal Mosque, Jakarta (5 September 2024)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2024/september/documents/20240905-indonesia-incontro-interreligioso.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-armenia": {
+    "title": "Armenia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/armenia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-etchmiadzin": {
+    "title": "Armenian Apostolic Church (Mother See of Holy Etchmiadzin)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/armenian-apostolic-church-mother-see-of-holy-etchmiadzin",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-cilicia": {
+    "title": "Armenian Apostolic Church (Holy See of Cilicia)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/armenian-apostolic-church-holy-see-of-cilicia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-armenia-concern": {
+    "title": "WCC expresses deep concern on current situation affecting Armenian Apostolic Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/wcc-expresses-deep-concern-on-current-situation-affecting-armenian-apostolic-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-narek": {
+    "title": "Message on the 100th anniversary of “Metz Yeghern” and St Gregory of Narek (12 April 2015)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/messages/pont-messages/2015/documents/papa-francesco_20150412_messaggio-armeni.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "pew-eastern-europe": {
+    "title": "Religious Belief and National Belonging in Central and Eastern Europe (May 2017)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2017/05/10/religious-belief-and-national-belonging-in-central-and-eastern-europe/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "wcc-germany": {
+    "title": "Germany",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/germany",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-ekd": {
+    "title": "Evangelical Church in Germany",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-church-in-germany",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-central-germany": {
+    "title": "Evangelical Church in Central Germany",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/ekd-evangelical-church-in-central-germany",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-mennonites-germany": {
+    "title": "Association of Mennonite Congregations in Germany",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/association-of-mennonite-congregations-in-germany",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-barmen": {
+    "title": "German church declaration rejecting Nazi policy remains inspiration",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/german-church-declaration-rejecting-nazi-policy-remains-inspiration-says-wcc-general-secretary",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-berlin-wall": {
+    "title": "Berlin Wall 30th anniversary commemorated as Germany tackles rising tensions",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/berlin-wall-30th-anniversary-commemorated-as-germany-tackles-rising-tensions",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "pew-switching-tables": {
+    "title": "Religious switching, detailed tables (April 2026)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/04/SR_26.04.23_religious-switching_DetailedTables_1f2669.pdf",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "wcc-russia-country": {
+    "title": "Russian Federation",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/russian-federation",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "pew-russia": {
+    "title": "Russians Return to Religion, But Not to Church (February 2014)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2014/02/10/russians-return-to-religion-but-not-to-church/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-orthodox": {
+    "title": "Orthodox Christianity in the 21st Century (November 2017)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2017/11/08/orthodox-christianity-in-the-21st-century/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "vatican-havana": {
+    "title": "Joint declaration of Pope Francis and Patriarch Kirill, Havana (12 February 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2016/february/documents/papa-francesco_20160212_dichiarazione-comune-kirill.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-kirill-2023": {
+    "title": "WCC general secretary to Patriarch Kirill: “the war in Ukraine must come to an end”",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/wcc-general-secretary-to-patriarch-kirill-the-war-in-ukraine-must-come-to-an-end",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-war-2022": {
+    "title": "War in Ukraine, Peace and Justice in the European Region (2022)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/documents/war-in-ukraine-peace-and-justice-in-the-european-region",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-kyiv-2001": {
+    "title": "Welcome ceremony in Kyiv (23 June 2001)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/2001/june/documents/hf_jp-ii_spe_20010623_ucraina-arrival.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-brest": {
+    "title": "Letter for the fourth centenary of the Union of Brest (12 November 1995)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1995/documents/hf_jp-ii_apl_19951112_iv-cent-union-brest.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-ukraine-2000": {
+    "title": "Address to the bishops of the Ukrainian Greek Catholic Church (1 December 2000)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/2000/oct-dec/documents/hf_jp-ii_spe_20001201_chiesa-ucraina.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-lviv-2001": {
+    "title": "Liturgy and beatifications in Lviv (27 June 2001)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/2001/documents/hf_jp-ii_hom_20010627_ucraina-beat.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "pew-ukraine": {
+    "title": "Split between Ukrainian, Russian churches shows political importance of Orthodox Christianity (January 2019)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/short-reads/2019/01/14/split-between-ukrainian-russian-churches-shows-political-importance-of-orthodox-christianity/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "wcc-ukraine-2023": {
+    "title": "WCC leadership delegation meets with churches in Ukraine (2023)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/wcc-leadership-delegation-meets-with-churches-in-ukraine",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-ukraine-2026": {
+    "title": "WCC delegation makes solidarity visit to Ukraine (2026)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/wcc-delegation-makes-solidarity-visit-to-ukraine",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-poland-lutheran": {
+    "title": "Evangelical Church of the Augsburg Confession in Poland",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-church-of-the-augsburg-confession-in-poland",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-poland-orthodox": {
+    "title": "Polish Autocephalous Orthodox Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/polish-autocephalous-orthodox-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-mariavite": {
+    "title": "Old-Catholic Mariavite Church in Poland",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/old-catholic-mariavite-church-in-poland",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-warsaw-1979": {
+    "title": "Homily in Warsaw (2 June 1979)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/1979/documents/hf_jp-ii_hom_19790602_polonia-varsavia.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-auschwitz-1979": {
+    "title": "Homily at Auschwitz-Birkenau (7 June 1979)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/1979/documents/hf_jp-ii_hom_19790607_polonia-brzezinka.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-czestochowa": {
+    "title": "Mass for the 1,050th anniversary of the baptism of Poland (28 July 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20160728_omelia-polonia-czestochowa.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-faustina": {
+    "title": "Mary Faustina Kowalska",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20000430_faustina_en.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-greece": {
+    "title": "Greece",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/greece",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-church-of-greece": {
+    "title": "Church of Greece",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-greece",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-greece-evangelical": {
+    "title": "Evangelical Church of Greece",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-church-of-greece",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-athens-2001": {
+    "title": "Visit to the Archbishop of Athens (4 May 2001)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/2001/may/documents/hf_jp-ii_spe_20010504_archbishop-athens.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-lesvos": {
+    "title": "Joint declaration on Lesvos (16 April 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2016/april/documents/papa-francesco_20160416_lesvos-dichiarazione-congiunta.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-canada": {
+    "title": "Canada",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/canada",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-canada-anglican": {
+    "title": "Anglican Church of Canada",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/anglican-church-of-canada",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-canada-presbyterian": {
+    "title": "Presbyterian Church in Canada",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/presbyterian-church-in-canada",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-canada-united": {
+    "title": "United Church of Canada",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/united-church-of-canada",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-news-canada": {
+    "title": "An overview of the Church in Canada (July 2022)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2022-07/an-overwiew-of-the-church-in-canada.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-kateri": {
+    "title": "Saint Kateri Tekakwitha (30 August 2023)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/audiences/2023/documents/20230830-udienza-generale.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-maskwacis": {
+    "title": "Meeting with Indigenous peoples at Maskwacis (25 July 2022)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2022/july/documents/20220725-popolazioniindigene-canada.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "pew-canada": {
+    "title": "5 facts about religion in Canada (July 2019)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/short-reads/2019/07/01/5-facts-about-religion-in-canada/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-canada-landscape": {
+    "title": "Canada’s Changing Religious Landscape (June 2013)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2013/06/27/canadas-changing-religious-landscape/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "wcc-colombia": {
+    "title": "Colombia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/colombia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-colombia-presbyterian": {
+    "title": "Presbyterian Church of Colombia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/presbyterian-church-of-colombia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-cartagena": {
+    "title": "Homily in Cartagena (10 September 2017)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2017/documents/papa-francesco_20170910_omelia-viaggioapostolico-colombiacartagena.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-villavicencio": {
+    "title": "Homily in Villavicencio (8 September 2017)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2017/documents/papa-francesco_20170908_omelia-viaggioapostolico-colombiavillavicencio.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-laura": {
+    "title": "Laura Montoya, in Spanish",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20040425_montoya_sp.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-laura-2013": {
+    "title": "Canonisation homily (12 May 2013)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2013/documents/papa-francesco_20130512_omelia-canonizzazioni.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-news-medellin": {
+    "title": "Fifty years since the first papal visit to Latin America, in Portuguese (August 2018)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/pt/papa/news/2018-08/papa-paulo-vi-colombia-50-anos-primeiro-pontifice-america.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "pew-latin-america-identity": {
+    "title": "Religious identity and switching in Latin American countries (January 2026)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/global/2026/01/21/religious-affiliation-in-latin-america/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
   }
 }

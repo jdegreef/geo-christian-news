@@ -1,0 +1,252 @@
+{
+  "iso2": "DE",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 47000000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 56.2,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 41.9,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 62.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 5.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 6.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 83522129,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 13.9,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 82.1,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 94.6,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 80.8,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Germany",
+      "other_names": ["German", "Germans", "Deutschland"],
+      "headline": "The home of the Reformation, where many are leaving the church",
+      "summary": "Just over half of people in Germany were Christian in 2020. Catholics and Protestants are present in similar numbers, and more than a third of people have no religion.",
+      "history": [
+        {
+          "label": "3rd–12th centuries",
+          "text": "Christianity spreads, region by region, through the lands that are now Germany.",
+          "topics": ["mission"],
+          "source": "wcc-germany"
+        },
+        {
+          "label": "8th century",
+          "text": "Boniface, a monk from England, preaches across Germany and founds dioceses and monasteries. He dies as a martyr in his old age.",
+          "topics": ["mission", "persecution"],
+          "source": "vatican-boniface"
+        },
+        {
+          "label": "1517",
+          "text": "Martin Luther issues his 95 Theses at Wittenberg. The Protestant Reformation begins.",
+          "topics": ["unity"],
+          "source": "wcc-germany"
+        },
+        {
+          "label": "16th century",
+          "text": "Luther translates the New Testament into German at the Wartburg castle.",
+          "topics": ["bible"],
+          "source": "wcc-central-germany"
+        },
+        {
+          "label": "1536",
+          "text": "Menno Simons joins the Anabaptists, who are persecuted by both Catholics and Lutherans. Mennonites take their name from him.",
+          "topics": ["persecution", "unity"],
+          "source": "wcc-mennonites-germany"
+        },
+        {
+          "label": "1886",
+          "text": "Mennonite congregations form a union in Germany.",
+          "source": "wcc-mennonites-germany"
+        },
+        {
+          "label": "1934",
+          "text": "Lutheran, Reformed and United Christians meet at Barmen and reject the “German Christians” who support Nazi policy.",
+          "topics": ["unity", "peace"],
+          "source": "wcc-barmen"
+        },
+        {
+          "label": "1970s",
+          "text": "Mennonites begin to arrive from Russia. About 40,000 come over the years.",
+          "source": "wcc-mennonites-germany"
+        },
+        {
+          "label": "1989",
+          "text": "Prayers for peace at a Leipzig church grow into the Monday demonstrations. On 9 November the Berlin Wall falls.",
+          "topics": ["peace", "worship"],
+          "source": "wcc-berlin-wall"
+        },
+        {
+          "label": "2009",
+          "text": "Two Protestant churches in the land of Luther join as one.",
+          "topics": ["unity"],
+          "source": "wcc-central-germany"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Germany had about 47 million Christians in 2020, about 3 million fewer than in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 0,
+            "photo": "bamberg-cathedral-interior"
+          }
+        },
+        {
+          "text": "The Christian share of Germany’s people fell from 62.2% in 2010 to 56.2% in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "36% of people in Germany had no religion in 2020, up from 32% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 2,
+            "photo": "beuron-monk-choir-stalls"
+          }
+        },
+        {
+          "text": "Christians are projected to be 41.9% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "For every German who becomes a Christian after growing up outside the faith, almost 20 who grew up Christian have left it.",
+          "topics": ["growth"],
+          "source": "pew-switching"
+        },
+        {
+          "text": "36% of adults in Germany were raised Catholic, and 21% are Catholic now.",
+          "topics": ["growth"],
+          "source": "pew-switching-tables"
+        },
+        {
+          "text": "41% of adults in Germany were raised Protestant, and 26% are Protestant now.",
+          "topics": ["growth"],
+          "source": "pew-switching-tables"
+        },
+        {
+          "text": "Twenty regional churches, Lutheran, Reformed and United, form the Evangelical Church in Germany.",
+          "topics": ["unity"],
+          "source": "wcc-ekd"
+        },
+        {
+          "text": "The Barmen Declaration of 1934 was the first statement made together by Germany’s Lutheran, Reformed and United churches since the Reformation.",
+          "topics": ["unity", "peace"],
+          "source": "wcc-barmen",
+          "moment": {
+            "prayer": 1,
+            "photo": "idstein-pentecost-service"
+          }
+        },
+        {
+          "text": "The Evangelical Church in Germany has parishes and pastors in more than 60 countries.",
+          "topics": ["mission"],
+          "source": "wcc-ekd"
+        },
+        {
+          "text": "There were Christians in Thuringia, where Luther went to school, as early as the 6th century.",
+          "source": "wcc-central-germany"
+        },
+        {
+          "text": "In 1989 the prayers for peace in Leipzig gave help and comfort to people who opposed the East German state.",
+          "topics": ["peace", "worship"],
+          "source": "wcc-berlin-wall",
+          "moment": {
+            "prayer": 4,
+            "photo": "leipzig-brass-festival-service"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for all that Christians in Germany have given the world. Ask him to renew their faith."
+        },
+        {
+          "title": "For unity",
+          "text": "Pray for Catholics, Protestants, Orthodox and free churches to honour one another and serve together.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "For those who have left",
+          "text": "Many have left the church. Pray that they would meet Christ afresh, and find a welcome if they return.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "For pastors and priests",
+          "text": "Pray for energy and hope for those who lead shrinking parishes and care for old buildings."
+        },
+        {
+          "title": "For courage",
+          "text": "Remember those who prayed for peace and stood against lies. Pray for truth and courage today.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For newcomers",
+          "text": "Pray for people who have come to Germany from other lands, and for the churches they bring to life.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For healing and trust",
+          "text": "Pray for all who were abused in churches, and for honesty, justice and care.",
+          "topics": ["peace"]
+        }
+      ]
+    }
+  }
+}

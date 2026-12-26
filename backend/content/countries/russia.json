@@ -1,0 +1,257 @@
+{
+  "iso2": "RU",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 102350000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 69.9,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 72.6,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 77.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 8.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 8.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 143513328,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 17.0,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 75.3,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 95.6,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2021,
+      "value": 99.9,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 73.4,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Russia",
+      "other_names": ["Russian", "Russians", "Russian Federation"],
+      "headline": "A church that came back after decades of persecution",
+      "summary": "About 102 million people in Russia were Christian in 2020, most of them Orthodox. Many more people call themselves Orthodox than did in 1991, but few go to church often.",
+      "history": [
+        {
+          "label": "About 988",
+          "text": "Vladimir, who rules from Kyiv, is baptised and makes Christianity the faith of his lands.",
+          "source": "wcc-russia"
+        },
+        {
+          "label": "Early 14th century",
+          "text": "The seat of the church’s leader, the metropolitan, moves from Kyiv to Moscow.",
+          "source": "wcc-russia"
+        },
+        {
+          "label": "1589",
+          "text": "Moscow becomes a patriarchate.",
+          "source": "wcc-russia"
+        },
+        {
+          "label": "Early 18th century",
+          "text": "Peter the Great ends the office of patriarch and puts a synod named by the emperor in its place.",
+          "source": "wcc-russia"
+        },
+        {
+          "label": "1917–1918",
+          "text": "A church council in Moscow restores the patriarchate.",
+          "source": "wcc-russia"
+        },
+        {
+          "label": "Soviet years",
+          "text": "Christians of every church are severely persecuted under communist rule.",
+          "topics": ["persecution"],
+          "source": "wcc-russia-country"
+        },
+        {
+          "label": "1991",
+          "text": "The Soviet Union ends. More and more people begin to call themselves Orthodox.",
+          "topics": ["growth"],
+          "source": "pew-russia"
+        },
+        {
+          "label": "2000",
+          "text": "The Russian Orthodox Church publishes its social teaching.",
+          "source": "wcc-russia"
+        },
+        {
+          "label": "2016",
+          "text": "Pope Francis and Patriarch Kirill meet in Havana, the first meeting ever between a pope and a patriarch of Moscow.",
+          "topics": ["unity"],
+          "source": "vatican-havana"
+        },
+        {
+          "label": "2022",
+          "text": "Russia invades Ukraine. The World Council of Churches, to which the Russian Orthodox Church belongs, calls the war “illegal and unjustifiable”.",
+          "topics": ["peace"],
+          "source": "wcc-war-2022"
+        },
+        {
+          "label": "2023",
+          "text": "The council’s leader meets Patriarch Kirill in Moscow and proposes a round table of churches about the war. The patriarch says outside influences stand in the way.",
+          "topics": ["peace", "unity"],
+          "source": "wcc-kirill-2023"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Russia had about 102 million Christians in 2020, about 9 million fewer than in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 0,
+            "photo": "novgorod-yuriev-monastery"
+          }
+        },
+        {
+          "text": "Christians were 69.9% of Russia’s people in 2020, down from 77.1% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 72.6% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "20% of people in Russia had no religion in 2020, up from 13% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Muslims were 8.2% of Russia’s people in 2020.",
+          "topics": ["neighbours"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "The share of adults in Russia who call themselves Orthodox rose from 31% in 1991 to 72% in 2008.",
+          "topics": ["growth"],
+          "source": "pew-russia"
+        },
+        {
+          "text": "In the same years, no more than about one in ten adults said they went to services at least once a month.",
+          "topics": ["worship"],
+          "source": "pew-russia",
+          "moment": {
+            "prayer": 2,
+            "photo": "moscow-wooden-st-george"
+          }
+        },
+        {
+          "text": "Among Orthodox adults in Russia, 6% go to church every week and 18% pray every day.",
+          "topics": ["worship"],
+          "source": "pew-orthodox",
+          "moment": {
+            "prayer": 1,
+            "photo": "belaya-gora-church-from-above"
+          }
+        },
+        {
+          "text": "Russia has more Orthodox Christians than any other country: more than 100 million.",
+          "topics": ["unity"],
+          "source": "pew-orthodox"
+        },
+        {
+          "text": "Baptists, Pentecostals, Adventists, Lutherans, Methodists and Catholics also live and worship in Russia.",
+          "topics": ["unity"],
+          "source": "wcc-russia-country",
+          "moment": {
+            "prayer": 3,
+            "photo": "solovetsky-monastery"
+          }
+        },
+        {
+          "text": "In 2016 Pope Francis and Patriarch Kirill thanked God that thousands of new churches and hundreds of monasteries had been built in 25 years.",
+          "topics": ["growth", "unity"],
+          "source": "vatican-havana"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for believers who kept the faith through long years of persecution. Pray for a church true to Christ.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "For prayer and worship",
+          "text": "Many call themselves Christian but seldom go to church. Pray for a hunger to know God.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "For priests and pastors",
+          "text": "Pray for faithful teaching and for shepherds who love their people."
+        },
+        {
+          "title": "For smaller churches",
+          "text": "Pray for Christians in small communities, that they would be free to worship and be good neighbours.",
+          "topics": ["persecution", "unity"]
+        },
+        {
+          "title": "For peace",
+          "text": "Pray for an end to the war in Ukraine, for a just peace, and for truth to be spoken.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For families in grief",
+          "text": "Pray for all who have lost someone, or who wait for news. Ask God to comfort them.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for leaders of church and state to seek justice, mercy and peace.",
+          "topics": ["peace"]
+        }
+      ]
+    }
+  }
+}
