@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 
 test('a reader goes from the home page to a country and compares it', async ({ page }) => {
 	await page.goto('/');
-	await page.getByRole('link', { name: 'Nigeria', exact: true }).click();
+	await page.getByRole('main').getByRole('listitem').getByRole('link', { name: 'Nigeria' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
 	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
 	await page.getByRole('button', { name: 'Pressure on Christians' }).click();
@@ -220,4 +220,35 @@ test('a history shows photos with their credit, and marks the part being read', 
 	const contents = page.getByRole('navigation', { name: 'On this page' });
 	await contents.getByRole('link', { name: 'Pentecost' }).click();
 	await expect(contents.locator('[aria-current]')).toHaveText('Pentecost');
+});
+
+test('a reader opens a country from the map on the home page', async ({ page }) => {
+	await page.goto('/countries');
+	const count = await page.locator('main li h3').count();
+	await page.goto('/');
+	const map = page.getByRole('navigation', { name: 'World map' });
+	// Every country with a page is on the map.
+	await expect(map.getByRole('link')).toHaveCount(count);
+	await expect(map.locator('text')).toHaveCount(0);
+	await page.getByRole('link', { name: 'Africa', exact: true }).click();
+	await expect(page).toHaveURL(/\?map=africa$/);
+	await expect(map.locator('text', { hasText: 'Kenya' })).toBeVisible();
+	await map.getByRole('link', { name: 'Kenya' }).click();
+	await expect(page).toHaveURL(/\/countries\/kenya$/);
+});
+
+test.describe('on a phone', () => {
+	test.use({ viewport: { width: 390, height: 800 }, hasTouch: true });
+
+	test('a tap just beside a small country on the map still opens it', async ({ page }) => {
+		await page.goto('/');
+		const ghana = page.getByRole('navigation', { name: 'World map' }).getByRole('link', {
+			name: 'Ghana'
+		});
+		await ghana.scrollIntoViewIfNeeded();
+		const box = (await ghana.boundingBox())!;
+		expect(box.width).toBeLessThan(12);
+		await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height + 6);
+		await expect(page).toHaveURL(/\/countries\/ghana$/);
+	});
 });
