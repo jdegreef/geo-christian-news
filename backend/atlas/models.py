@@ -493,6 +493,11 @@ class Story(models.Model):
         help_text="Why it matters: the history and numbers behind it, all from the links.",
     )
     prayer = models.TextField(blank=True, help_text="One sentence on how to pray.")
+    correction = models.TextField(
+        blank=True,
+        help_text="For a mistake readers may have seen: the date, what was wrong, what is right. "
+        "It shows on the story.",
+    )
     reviewer_note = models.TextField(
         blank=True, help_text="What to check before publishing. Readers never see this."
     )

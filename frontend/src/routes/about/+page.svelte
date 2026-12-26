@@ -1,11 +1,12 @@
 <script lang="ts">
 	import PageHead from '#lib/PageHead.svelte';
 	import { m } from '#lib/paraglide/messages.js';
+	import { localizeHref } from '#lib/paraglide/runtime.js';
 
 	const promises = [
 		{ hue: 'indigo', title: m.about_sources_h, text: m.about_sources },
 		{ hue: 'ochre', title: m.about_disagree_h, text: m.about_disagree },
-		{ hue: 'cypress', title: m.about_news_h, text: m.about_news },
+		{ hue: 'cypress', title: m.about_news_h, text: m.about_news, more: '/news/how-we-check' },
 		{ hue: 'oxblood', title: m.about_safe_h, text: m.about_safe }
 	];
 </script>
@@ -19,6 +20,9 @@
 			<li style:--ink="var(--hue-{promise.hue})" style:--ground="var(--hue-{promise.hue}-soft)">
 				<h2>{promise.title()}</h2>
 				<p>{promise.text()}</p>
+				{#if promise.more}
+					<p class="more"><a href={localizeHref(promise.more)}>{m.check_link()}</a></p>
+				{/if}
 			</li>
 		{/each}
 	</ul>
@@ -42,5 +46,8 @@
 	h2 {
 		margin-block-end: 0.5rem;
 		color: var(--ink);
+	}
+	.more {
+		margin-block-start: 0.5rem;
 	}
 </style>

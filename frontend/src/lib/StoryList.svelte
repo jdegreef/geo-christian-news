@@ -35,6 +35,9 @@
 			{#if story.prayer}
 				<p><b>{m.news_prayer()}</b> {story.prayer}</p>
 			{/if}
+			{#if story.correction}
+				<p><b>{m.news_correction()}</b> {story.correction}</p>
+			{/if}
 			<p class="small muted">
 				{m.read_more()}
 				{#each story.links as link, i (link.url)}{i ? ', ' : ''}<a class="source" href={link.url}>
