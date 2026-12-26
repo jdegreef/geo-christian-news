@@ -1,34 +1,339 @@
 [
   {
-    "file": "uganda-church",
+    "file": "united-states-raised-hands",
     "width": 1600,
-    "height": 1045,
-    "focus": "50% 30%",
-    "credit": "Ochorus",
-    "license": "used with permission",
-    "source_url": "https://ochorus.com/about",
-    "languages": {
-      "en": {
-        "alt": "A smiling congregation holds up books in front of a wooden cross",
-        "caption": "A church gathering in Uganda"
-      }
-    }
-  },
-  {
-    "file": "north-macedonia-kaneo",
-    "width": 1600,
-    "height": 1018,
-    "focus": "74% 100%",
-    "credit": "kallerna",
+    "height": 1200,
+    "credit": "Assemblies of God",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_St._John_at_Kaneo_6.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centennial_worship.jpg",
     "languages": {
       "en": {
-        "alt": "A small stone and brick church on a cliff above a wide blue lake",
-        "caption": "Church of St John at Kaneo, above Lake Ohrid, North Macedonia"
+        "alt": "Worshippers singing with raised hands in a large hall",
+        "caption": "Worshippers sing in Springfield, Missouri, United States"
       }
-    }
+    },
+    "focus": "25% 15%"
+  },
+  {
+    "file": "rwanda-choir",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Nibeza",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mass_Choir_for_praise_and_worship_in_Rwanda.jpg",
+    "languages": {
+      "en": {
+        "alt": "Choir in red and white robes singing from red folders beside a keyboard player",
+        "caption": "A choir sings praise in Rwanda"
+      }
+    },
+    "focus": "80% 40%"
+  },
+  {
+    "file": "ethiopia-epiphany-choirs",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Yonas.aster",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ethiopian_Epiphany_Celebration_-_choirs.jpg",
+    "languages": {
+      "en": {
+        "alt": "Rows of choir members in white, blue and brown robes singing outdoors",
+        "caption": "Choirs celebrate Epiphany in Ethiopia"
+      }
+    },
+    "focus": "50% 40%"
+  },
+  {
+    "file": "canada-easter-candles",
+    "width": 1600,
+    "height": 1200,
+    "credit": "ΙΣΧΣΝΙΚΑ-888",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paschal_Candles_-_Annunciation,_Toronto.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church filled with worshippers holding lit candles in the dark",
+        "caption": "Easter candles at an Orthodox church in Toronto, Canada"
+      }
+    },
+    "focus": "78% 35%"
+  },
+  {
+    "file": "ghana-church-members",
+    "width": 1600,
+    "height": 1159,
+    "credit": "Amuzujoe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Apostle_Revolution_Society_Church.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church members in red tops and white skirts walking together along a road",
+        "caption": "Apostles Revelation Society church members in Ghana"
+      }
+    },
+    "focus": "58% 60%"
+  },
+  {
+    "file": "australia-choir",
+    "width": 1600,
+    "height": 1066,
+    "credit": "Toby Hudson / Amandajm",
+    "license": "CC BY-SA 3.0 au",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_James%27_Church,_Sydney_44_brighter.jpg",
+    "languages": {
+      "en": {
+        "alt": "Choir in red robes singing from books in front of an altar",
+        "caption": "The choir of St James' Church in Sydney, Australia"
+      }
+    },
+    "focus": "47% 55%"
+  },
+  {
+    "file": "mexico-palm-sunday",
+    "width": 1600,
+    "height": 900,
+    "credit": "Isaacvp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sacerdotes_entrando_a_la_misa_de_Domingo_de_Ramos_en_Orizaba.jpg",
+    "languages": {
+      "en": {
+        "alt": "Priest in a gold robe carrying a tall palm branch past a crowd",
+        "caption": "Priests arrive for Palm Sunday Mass in Orizaba, Mexico"
+      }
+    },
+    "focus": "36% 80%"
+  },
+  {
+    "file": "poland-orthodox-palm-sunday",
+    "width": 1600,
+    "height": 1072,
+    "credit": "Adrian Grycuk",
+    "license": "CC BY-SA 3.0 pl",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nabo%C5%BCe%C5%84stwo_Niedziela_Palmowa_Sob%C3%B3r_metropolitalny_%C5%9Awi%C4%99tej_R%C3%B3wnej_Aposto%C5%82om_Marii_Magdaleny_w_Warszawie.JPG",
+    "languages": {
+      "en": {
+        "alt": "Congregation before a golden icon screen on Palm Sunday",
+        "caption": "Palm Sunday at the Orthodox cathedral in Warsaw, Poland"
+      }
+    },
+    "focus": "50% 100%"
+  },
+  {
+    "file": "dominican-republic-mass",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Mariordo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Misa_Catedral_Primada_CCSD_08_2019_7328.jpg",
+    "languages": {
+      "en": {
+        "alt": "Altar servers with a cross leading clergy in green through a stone cathedral",
+        "caption": "Mass at the cathedral in Santo Domingo, Dominican Republic"
+      }
+    },
+    "focus": "30% 80%"
+  },
+  {
+    "file": "norway-sami-communion",
+    "width": 1600,
+    "height": 1011,
+    "credit": "www.kirken.no",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Prest_for_s%C3%B6rsamer,_Bierna_Bientie_fra_Sn%C3%A5sa_forrettet_nattverden_under_gudstjenesten.jpg",
+    "languages": {
+      "en": {
+        "alt": "Priest at an altar in a large tent with people in Sami dress and a fire in front",
+        "caption": "A Sami priest leads communion in Norway"
+      }
+    },
+    "focus": "54% 30%"
+  },
+  {
+    "file": "kenya-communion",
+    "width": 1600,
+    "height": 1028,
+    "credit": "Tish Madesh",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Easter_Holy_Communion_in_church.jpg",
+    "languages": {
+      "en": {
+        "alt": "Hands passing a tray of small communion cups",
+        "caption": "Holy Communion at Easter in Kenya"
+      }
+    },
+    "focus": "36% 60%"
+  },
+  {
+    "file": "malaysia-palm-sunday",
+    "width": 1600,
+    "height": 1200,
+    "credit": "John Ragai",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Palm_Sunday_at_St_Ignatius_Church_in_Petaling_Jaya,_Selangor.jpg",
+    "languages": {
+      "en": {
+        "alt": "Priest in red walking between people holding palm branches",
+        "caption": "Palm Sunday in Petaling Jaya, Malaysia"
+      }
+    },
+    "focus": "38% 30%"
+  },
+  {
+    "file": "singapore-choir",
+    "width": 1600,
+    "height": 1071,
+    "credit": "Jacklee",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Concert_at_the_Church_of_Saint_Mary_of_the_Angels,_Singapore_-_20101128-01.jpg",
+    "languages": {
+      "en": {
+        "alt": "Choir in black robes and bright stoles singing beside musicians in a church",
+        "caption": "Church of Saint Mary of the Angels, Singapore"
+      }
+    },
+    "focus": "34% 60%"
+  },
+  {
+    "file": "finland-blessing-water",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Whoiswho",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blessing_of_the_holy_water_at_Uspenski_cathedral,_6_January_2009.jpg",
+    "languages": {
+      "en": {
+        "alt": "Orthodox clergy with candles blessing water inside a cathedral",
+        "caption": "Blessing of water at Uspenski Cathedral, Helsinki, Finland"
+      }
+    },
+    "focus": "68% 30%"
+  },
+  {
+    "file": "guatemala-holy-week",
+    "width": 1600,
+    "height": 1018,
+    "credit": "Mcknightspear",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Semana_santa_procession_Guatemala.jpg",
+    "languages": {
+      "en": {
+        "alt": "Rows of people in purple robes carrying a large float past a church",
+        "caption": "A Holy Week procession in Guatemala"
+      }
+    },
+    "focus": "43% 25%"
+  },
+  {
+    "file": "vietnam-mass",
+    "width": 1600,
+    "height": 1065,
+    "credit": "Hoangvantoanajc",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:M%E1%BB%99t_bu%E1%BB%95i_l%E1%BB%85_b%C3%AAn_trong_nh%C3%A0_th%E1%BB%9D.JPG",
+    "languages": {
+      "en": {
+        "alt": "Congregation seen from behind at Mass in a tall stone cathedral",
+        "caption": "Mass in the cathedral in Nha Trang, Vietnam"
+      }
+    },
+    "focus": "52% 80%"
+  },
+  {
+    "file": "malawi-nurses-singing",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Hodge120",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nurses_singing.jpg",
+    "languages": {
+      "en": {
+        "alt": "Nurses in white singing at the front of a brick chapel",
+        "caption": "Nurses sing together in Malawi"
+      }
+    },
+    "focus": "50% 60%"
+  },
+  {
+    "file": "romania-baptist-choir",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Coddot",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Choir_of_the_First_Baptist_Church_of_Iasi_-_Buna_Vestire_(The_Annunciation).jpg",
+    "languages": {
+      "en": {
+        "alt": "Choir singing at the front of a bright Baptist church",
+        "caption": "First Baptist Church choir in Iași, Romania"
+      }
+    },
+    "focus": "66% 70%"
+  },
+  {
+    "file": "peru-palm-sunday",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Alex Proimos",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Palm_Sunday_-_Barranco,_Lima_Peru_(6891518426).jpg",
+    "languages": {
+      "en": {
+        "alt": "People in the pews of a white church decorated with tall palms",
+        "caption": "Palm Sunday in Barranco, Lima, Peru"
+      }
+    },
+    "focus": "50% 70%"
+  },
+  {
+    "file": "chile-choir",
+    "width": 1600,
+    "height": 1200,
+    "credit": "José Ignacio Gallardo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coro_Exalumnas_Colegio_Santa_%C3%9Arsula_de_Vitacura.jpg",
+    "languages": {
+      "en": {
+        "alt": "Women's choir singing in a church under a round chandelier",
+        "caption": "A choir sings at Christmas in Vitacura, Chile"
+      }
+    },
+    "focus": "55% 100%"
+  },
+  {
+    "file": "united-kingdom-easter",
+    "width": 1600,
+    "height": 1200,
+    "credit": "CDavies",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Easter_Sunday_2016.jpg",
+    "languages": {
+      "en": {
+        "alt": "Full church on Easter Sunday below tall stained glass",
+        "caption": "Easter at St James's, Piccadilly, London, United Kingdom"
+      }
+    },
+    "focus": "48% 80%"
   },
   {
     "file": "nigeria-cathedral-choir",
@@ -43,310 +348,6 @@
       "en": {
         "alt": "A choir in red robes sings in a cathedral, with worshippers seated in front",
         "caption": "The choir of the Cathedral Church of Christ in Lagos, Nigeria"
-      }
-    }
-  },
-  {
-    "file": "iceland-budir",
-    "width": 1600,
-    "height": 1067,
-    "focus": "62% 35%",
-    "credit": "Eric Kilby",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Black_Church_and_Mountains_2021-10-04.jpg",
-    "languages": {
-      "en": {
-        "alt": "A small black wooden church in front of snowy mountains and dark clouds",
-        "caption": "The black church at Búðir, Iceland"
-      }
-    }
-  },
-  {
-    "file": "ethiopia-bete-giyorgis",
-    "width": 1600,
-    "height": 1129,
-    "focus": "48% 75%",
-    "credit": "Bernard Gagnon",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_01.jpg",
-    "languages": {
-      "en": {
-        "alt": "A cross-shaped church cut down into solid rock, seen from above",
-        "caption": "Bete Giyorgis, the Church of St George, cut from the rock at Lalibela, Ethiopia"
-      }
-    }
-  },
-  {
-    "file": "italy-st-jacob",
-    "width": 1600,
-    "height": 1068,
-    "focus": "16% 45%",
-    "credit": "Wolfgang Moroder",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Dlieja_da_Sacun_cun_Saslonch.jpg",
-    "languages": {
-      "en": {
-        "alt": "A white church with a tall spire among pine trees, with a rocky peak behind",
-        "caption": "St Jacob’s Church in Val Gardena, Italy"
-      }
-    }
-  },
-  {
-    "file": "kenya-kericho",
-    "width": 1600,
-    "height": 823,
-    "focus": "85% 30%",
-    "credit": "Edmund Sumner (cropped)",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Sacred_Heart_Cathedral_of_Kericho_Kenya_by_John_Macaslan_and_Partners_Image_edmund_sumner.jpg",
-    "languages": {
-      "en": {
-        "alt": "Children cross a green field in front of a large modern church with a steep tiled roof",
-        "caption": "Sacred Heart Cathedral in Kericho, Kenya"
-      }
-    }
-  },
-  {
-    "file": "armenia-sevanavank",
-    "width": 1600,
-    "height": 1067,
-    "focus": "72% 15%",
-    "credit": "Marcin Konsek / Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:2014_Prowincja_Gegharkunik,_Sewanawank,_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tych_Aposto%C5%82%C3%B3w_(07).jpg",
-    "languages": {
-      "en": {
-        "alt": "A dark stone church and carved cross-stones on a grassy hill above a lake",
-        "caption": "Sevanavank monastery, above Lake Sevan, Armenia"
-      }
-    }
-  },
-  {
-    "file": "ukraine-st-sophia",
-    "width": 1600,
-    "height": 1091,
-    "focus": "50% 15%",
-    "credit": "Rbrechko",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:80-391-9014_Kyiv_Sofia_2_RB_24.jpg",
-    "languages": {
-      "en": {
-        "alt": "A white cathedral with gold and green domes behind bare trees in the snow",
-        "caption": "St Sophia’s Cathedral in Kyiv, Ukraine"
-      }
-    }
-  },
-  {
-    "file": "finland-helsinki",
-    "width": 1600,
-    "height": 1166,
-    "focus": "55% 4%",
-    "credit": "Diego Delso",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_Luterana_de_Helsinki,_Finlandia,_2012-08-14,_DD_14.JPG",
-    "languages": {
-      "en": {
-        "alt": "A white cathedral with columns and green domes under a blue sky",
-        "caption": "Helsinki Cathedral, the Lutheran cathedral in Helsinki, Finland"
-      }
-    }
-  },
-  {
-    "file": "belgium-bruges",
-    "width": 1600,
-    "height": 1200,
-    "focus": "52% 0%",
-    "credit": "© Giles Laurent, gileslaurent.com",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:1010_Church_of_Our_Lady_(Bruges)_Photo_by_Giles_Laurent.jpg",
-    "languages": {
-      "en": {
-        "alt": "A tall church spire rises over the red roofs of an old city",
-        "caption": "The Church of Our Lady over the rooftops of Bruges, Belgium"
-      }
-    }
-  },
-  {
-    "file": "philippines-san-miguel",
-    "width": 1600,
-    "height": 1190,
-    "focus": "50% 35%",
-    "credit": "Diego Delso",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Miguel,_Manila,_Filipinas,_2023-08-27,_DD_29-31_HDR.jpg",
-    "languages": {
-      "en": {
-        "alt": "The nave of a church with a blue and gold painted ceiling, stained glass and wooden pews",
-        "caption": "San Miguel Church in Manila, the Philippines"
-      }
-    }
-  },
-  {
-    "file": "guinea-africa-mercy",
-    "width": 1600,
-    "height": 853,
-    "focus": "49% 40%",
-    "credit": "Aboubacarkhoraa",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Africa_Mercy_%C3%A0_Conakry.jpg",
-    "languages": {
-      "en": {
-        "alt": "A large white hospital ship with the Mercy Ships name on its side, in harbour",
-        "caption": "The Africa Mercy, a Christian charity’s hospital ship, in port at Conakry, Guinea"
-      }
-    }
-  },
-  {
-    "file": "namibia-christ-church",
-    "width": 1600,
-    "height": 1029,
-    "focus": "76% 0%",
-    "credit": "Diego Delso",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Cristo,_Windhoek,_Namibia,_2018-08-04,_DD_02.jpg",
-    "languages": {
-      "en": {
-        "alt": "A sandstone church with a red roof and tall spire beside a palm tree",
-        "caption": "Christ Church, a Lutheran church in Windhoek, Namibia"
-      }
-    }
-  },
-  {
-    "file": "brazil-belem",
-    "width": 1600,
-    "height": 1067,
-    "focus": "50% 45%",
-    "credit": "Prburley",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_de_Santo_Alexandre--Nave_Centro_Hist%C3%B3rico_Bel%C3%A9m_Par%C3%A1_2023-8639.jpg",
-    "languages": {
-      "en": {
-        "alt": "Rows of chairs face a gilded altar in a tall white church",
-        "caption": "The Church of Santo Alexandre in Belém, Brazil"
-      }
-    }
-  },
-  {
-    "file": "egypt-st-mark",
-    "width": 1600,
-    "height": 917,
-    "focus": "57% 20%",
-    "credit": "Roland Unger",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:CairoAbbasiyaMarkEntrance-Cropped.jpg",
-    "languages": {
-      "en": {
-        "alt": "A wide modern cathedral of pale stone with a tall arched front",
-        "caption": "St Mark’s Coptic Orthodox Cathedral in Cairo, Egypt"
-      }
-    }
-  },
-  {
-    "file": "georgia-jvari",
-    "width": 1600,
-    "height": 1067,
-    "focus": "65% 45%",
-    "credit": "Alexxx1979",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Georgia_Jvari_monastery_IMG_9345_2070.jpg",
-    "languages": {
-      "en": {
-        "alt": "A small stone monastery on top of a steep green hill",
-        "caption": "Jvari Monastery, above Mtskheta, Georgia"
-      }
-    }
-  },
-  {
-    "file": "canada-montreal",
-    "width": 1600,
-    "height": 1200,
-    "focus": "50% 62%",
-    "credit": "Diego Delso",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-12,_DD_07-09_HDR.jpg",
-    "languages": {
-      "en": {
-        "alt": "A pipe organ lit in blue and purple beneath a painted, vaulted ceiling",
-        "caption": "The organ of Notre-Dame Basilica in Montreal, Canada"
-      }
-    }
-  },
-  {
-    "file": "india-st-catherine",
-    "width": 1600,
-    "height": 1298,
-    "focus": "47% 0%",
-    "credit": "Timothy A. Gonsalves",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Front_Catherine_Church_Eraviputhenthurai_Mar24_A7C_09986g.jpg",
-    "languages": {
-      "en": {
-        "alt": "A white church with a dome and small towers against a blue sky",
-        "caption": "St Catherine Church in Tamil Nadu, India"
-      }
-    }
-  },
-  {
-    "file": "ghana-kumasi",
-    "width": 1600,
-    "height": 900,
-    "focus": "56% 0%",
-    "credit": "Noahalorwu",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Cathedral_Basilica_Kumasi_(4).jpg",
-    "languages": {
-      "en": {
-        "alt": "A brown and white cathedral with two tall towers under a cloudy sky",
-        "caption": "St Peter’s Cathedral Basilica in Kumasi, Ghana"
-      }
-    }
-  },
-  {
-    "file": "peru-arequipa",
-    "width": 1600,
-    "height": 892,
-    "focus": "53% 10%",
-    "credit": "Diego Delso",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Complejo_San_Francisco,_Arequipa,_Per%C3%BA,_2015-08-02,_DD_79-81_HDR.JPG",
-    "languages": {
-      "en": {
-        "alt": "A stone church and bell tower lit gold at night",
-        "caption": "The Church of San Francisco in Arequipa, Peru"
-      }
-    }
-  },
-  {
-    "file": "uganda-watoto-choir",
-    "width": 1600,
-    "height": 1067,
-    "focus": "45% 45%",
-    "credit": "Namwanje Sauyah",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Watoto_Church_Choir_singing_during_the_33rd_Coronation_anniversary.jpg",
-    "languages": {
-      "en": {
-        "alt": "A large choir in bright dresses sings on a stage",
-        "caption": "The Watoto Church choir sings in Kampala, Uganda"
       }
     }
   },
@@ -399,36 +400,20 @@
     }
   },
   {
-    "file": "new-zealand-lake-tekapo",
+    "file": "ethiopia-bete-giyorgis",
     "width": 1600,
-    "height": 833,
-    "focus": "42% 30%",
-    "credit": "Bernard Spragg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Sunset_Church_Lake_Tekapo._NZ_(9995066593).jpg",
+    "height": 1129,
+    "focus": "48% 75%",
+    "credit": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_01.jpg",
     "languages": {
       "en": {
-        "alt": "A small stone church glows in the evening light, with mountains behind",
-        "caption": "Church of the Good Shepherd, Lake Tekapo, New Zealand"
+        "alt": "A cross-shaped church cut down into solid rock, seen from above",
+        "caption": "Bete Giyorgis, the Church of St George, cut from the rock at Lalibela, Ethiopia"
       }
     }
-  },
-  {
-    "file": "ecuador-quito",
-    "width": 1600,
-    "height": 1029,
-    "credit": "Diego Delso",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco,_Quito,_Ecuador,_2015-07-22,_DD_217-219_HDR.JPG",
-    "languages": {
-      "en": {
-        "alt": "A long white and gold church lit up at night across a cobbled square",
-        "caption": "The Church of San Francisco in Quito, Ecuador"
-      }
-    },
-    "focus": "48% 45%"
   },
   {
     "file": "japan-oura-church",
@@ -443,6 +428,53 @@
       "en": {
         "alt": "A white church with a green spire rises above trees and palms, at the top of steep steps",
         "caption": "Oura Church in Nagasaki, Japan"
+      }
+    }
+  },
+  {
+    "file": "north-macedonia-kaneo",
+    "width": 1600,
+    "height": 1018,
+    "focus": "74% 100%",
+    "credit": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_St._John_at_Kaneo_6.jpg",
+    "languages": {
+      "en": {
+        "alt": "A small stone and brick church on a cliff above a wide blue lake",
+        "caption": "Church of St John at Kaneo, above Lake Ohrid, North Macedonia"
+      }
+    }
+  },
+  {
+    "file": "uganda-church",
+    "width": 1600,
+    "height": 1045,
+    "focus": "50% 30%",
+    "credit": "Ochorus",
+    "license": "used with permission",
+    "source_url": "https://ochorus.com/about",
+    "languages": {
+      "en": {
+        "alt": "A smiling congregation holds up books in front of a wooden cross",
+        "caption": "A church gathering in Uganda"
+      }
+    }
+  },
+  {
+    "file": "uganda-watoto-choir",
+    "width": 1600,
+    "height": 1067,
+    "focus": "45% 45%",
+    "credit": "Namwanje Sauyah",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Watoto_Church_Choir_singing_during_the_33rd_Coronation_anniversary.jpg",
+    "languages": {
+      "en": {
+        "alt": "A large choir in bright dresses sings on a stage",
+        "caption": "The Watoto Church choir sings in Kampala, Uganda"
       }
     }
   }
