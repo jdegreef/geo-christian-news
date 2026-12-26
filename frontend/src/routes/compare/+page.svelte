@@ -3,6 +3,7 @@
 	import Compare from '#lib/Compare.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import Pills from '#lib/Pills.svelte';
+	import { MORE } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import type { Figure } from '#lib/types.ts';
@@ -145,6 +146,19 @@
 		<p class="small muted">{m.sources_note()}</p>
 	</div>
 </section>
+<section class="section">
+	<div class="col">
+		<h2>{m.more_ways()}</h2>
+		<ul>
+			{#each MORE as { path, label, intro } (path)}
+				<li>
+					<h3><a href={localizeHref(path)}>{label()}</a></h3>
+					<p class="muted">{intro()}</p>
+				</li>
+			{/each}
+		</ul>
+	</div>
+</section>
 
 <style>
 	.choose {
@@ -201,5 +215,11 @@
 	}
 	.notes {
 		margin-block: 1rem 0.25rem;
+	}
+	ul {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
+		gap: 1.5rem 2.5rem;
+		margin-block-start: 1.25rem;
 	}
 </style>

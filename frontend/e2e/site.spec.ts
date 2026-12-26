@@ -177,3 +177,37 @@ test.describe('on a phone', () => {
 		await expect(page).toHaveURL(/\/countries\/ghana$/);
 	});
 });
+
+test('a reader changes the ranking and opens a country from it', async ({ page }) => {
+	await page.goto('/compare');
+	await page.getByRole('main').getByRole('link', { name: 'Country rankings' }).click();
+	const rows = page.locator('main ol li');
+	await expect(rows.first()).toContainText('United States');
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await page.getByRole('link', { name: 'Most pressured' }).click();
+	await expect(page).toHaveURL(/by=pressure/);
+	await expect(rows).toHaveCount(50);
+	await expect(rows.first()).toContainText('North Korea');
+	await rows.getByRole('link', { name: 'Nigeria' }).click();
+	await expect(page).toHaveURL(/\/countries\/nigeria$/);
+	await page.goto('/rankings?by=nonsense');
+	await expect(rows.first()).toContainText('United States');
+});
+
+test('the needs map shows each need, and says where a figure is missing', async ({ page }) => {
+	await page.goto('/needs');
+	await expect(page.getByRole('img', { name: /World map/ })).toBeVisible();
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await expect(page.locator('main tbody tr').filter({ hasText: 'Nigeria' })).toHaveCount(1);
+	// Nobody has measured poverty in Afghanistan, so its other two needs are a minimum.
+	await expect(page.locator('main tbody tr').filter({ hasText: 'Afghanistan' })).toHaveCount(0);
+	const readout = page.locator('.readout');
+	await page.locator('g[data-slug=afghanistan] path').first().hover();
+	await expect(readout).toHaveText('Afghanistan at least two needs');
+	await page.getByRole('link', { name: 'Poverty', exact: true }).click();
+	await expect(page).toHaveURL(/show=poverty/);
+	await page.locator('g[data-slug=afghanistan] path').first().hover();
+	await expect(readout).toHaveText('Afghanistan Not enough figures');
+	await page.getByRole('link', { name: 'Church workers' }).click();
+	await expect(page.locator('main tbody tr')).toHaveCount(5);
+});

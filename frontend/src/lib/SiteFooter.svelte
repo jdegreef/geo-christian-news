@@ -1,6 +1,6 @@
 <script lang="ts">
 	import SiteLogo from '#lib/SiteLogo.svelte';
-	import { SECTIONS } from '#lib/nav.ts';
+	import { MORE, SECTIONS } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 </script>
@@ -15,7 +15,7 @@
 		<nav aria-labelledby="footer-explore">
 			<h2 id="footer-explore">{m.footer_explore()}</h2>
 			<ul>
-				{#each SECTIONS as section (section.path)}
+				{#each [...SECTIONS, ...MORE] as section (section.path)}
 					<li><a href={localizeHref(section.path)}>{section.label()}</a></li>
 				{/each}
 			</ul>

@@ -113,6 +113,27 @@ export interface Story {
 	links: { publisher: string; url: string }[];
 }
 
+/** The leading countries by one measure. Equal values can share a rank. */
+export interface Ranking {
+	measure: 'christians' | 'christian_growth' | 'christian_share' | 'pressure';
+	source: Source;
+	rows: (Place & { rank: number; year: number; value: number })[];
+}
+
+export interface YearValue {
+	year: number;
+	value: number;
+}
+
+/** What the needs map shows. A country's figures leave out what nobody has measured. */
+export interface Needs {
+	places: (Place & { figures: Record<string, YearValue | undefined> })[];
+	/** People for each Catholic priest, by continent. */
+	regions: Record<string, YearValue>;
+	/** Where each measure comes from. */
+	sources: Record<string, Source>;
+}
+
 export const placeName = (place: Place, locale: string) =>
 	place.name ?? new Intl.DisplayNames(locale, { type: 'region' }).of(place.iso2);
 
