@@ -1,0 +1,135 @@
+{
+  "north-africa": {
+    "view": [-18, 8, 39, 38],
+    "countries": ["algeria", "libya", "morocco", "sudan", "tunisia"],
+    "languages": {
+      "en": {"name": "North Africa", "finished": false}
+    }
+  },
+  "west-africa": {
+    "view": [-26, 3, 17, 28],
+    "countries": ["benin", "burkina-faso", "cape-verde", "gambia", "ghana", "guinea", "guinea-bissau", "ivory-coast", "liberia", "mali", "mauritania", "niger", "nigeria", "senegal", "sierra-leone", "togo"],
+    "languages": {
+      "en": {"name": "West Africa", "finished": false}
+    }
+  },
+  "central-africa": {
+    "view": [5, -19, 32, 24],
+    "countries": ["angola", "cameroon", "central-african-republic", "chad", "congo", "dr-congo", "equatorial-guinea", "gabon", "sao-tome-and-principe"],
+    "languages": {
+      "en": {"name": "Central Africa", "finished": false}
+    }
+  },
+  "east-africa": {
+    "view": [23, -27, 59, 19],
+    "countries": ["burundi", "comoros", "djibouti", "eritrea", "ethiopia", "kenya", "madagascar", "mauritius", "rwanda", "seychelles", "somalia", "south-sudan", "tanzania", "uganda"],
+    "languages": {
+      "en": {"name": "East Africa", "finished": false}
+    }
+  },
+  "southern-africa": {
+    "view": [10, -36, 42, -7],
+    "countries": ["botswana", "eswatini", "lesotho", "malawi", "mozambique", "namibia", "south-africa", "zambia", "zimbabwe"],
+    "languages": {
+      "en": {"name": "Southern Africa", "finished": false}
+    }
+  },
+  "middle-east": {
+    "view": [23, 11, 65, 43],
+    "countries": ["bahrain", "egypt", "iran", "iraq", "israel", "jordan", "kuwait", "lebanon", "oman", "palestine", "qatar", "saudi-arabia", "syria", "turkey", "united-arab-emirates", "yemen"],
+    "languages": {
+      "en": {"name": "Middle East", "in_sentence": "the Middle East", "finished": false}
+    }
+  },
+  "central-asia-and-caucasus": {
+    "view": [38, 34, 89, 56],
+    "countries": ["armenia", "azerbaijan", "georgia", "kazakhstan", "kyrgyzstan", "tajikistan", "turkmenistan", "uzbekistan"],
+    "languages": {
+      "en": {"name": "Central Asia and the Caucasus", "finished": false}
+    }
+  },
+  "south-asia": {
+    "view": [59, -2, 99, 39],
+    "countries": ["afghanistan", "bangladesh", "bhutan", "india", "maldives", "nepal", "pakistan", "sri-lanka"],
+    "languages": {
+      "en": {"name": "South Asia", "finished": false}
+    }
+  },
+  "southeast-asia": {
+    "view": [91, -12, 142, 29],
+    "countries": ["brunei", "cambodia", "indonesia", "laos", "malaysia", "myanmar", "philippines", "singapore", "thailand", "timor-leste", "vietnam"],
+    "languages": {
+      "en": {"name": "Southeast Asia", "finished": false}
+    }
+  },
+  "east-asia": {
+    "view": [73, 17, 147, 54],
+    "countries": ["china", "hong-kong", "japan", "mongolia", "north-korea", "south-korea", "taiwan"],
+    "languages": {
+      "en": {"name": "East Asia", "finished": false}
+    }
+  },
+  "northern-europe": {
+    "view": [-25, 49, 32, 71],
+    "countries": ["denmark", "estonia", "finland", "iceland", "ireland", "latvia", "lithuania", "norway", "sweden", "united-kingdom"],
+    "languages": {
+      "en": {"name": "Northern Europe", "finished": false}
+    }
+  },
+  "western-europe": {
+    "view": [-6, 41, 18, 56],
+    "countries": ["austria", "belgium", "france", "germany", "liechtenstein", "luxembourg", "monaco", "netherlands", "switzerland"],
+    "languages": {
+      "en": {"name": "Western Europe", "finished": false}
+    }
+  },
+  "southern-europe": {
+    "view": [-11, 33, 36, 48],
+    "countries": ["albania", "andorra", "bosnia-and-herzegovina", "croatia", "cyprus", "greece", "italy", "kosovo", "malta", "montenegro", "north-macedonia", "portugal", "san-marino", "serbia", "slovenia", "spain", "vatican-city"],
+    "languages": {
+      "en": {"name": "Southern Europe", "finished": false}
+    }
+  },
+  "eastern-europe": {
+    "view": [11, 40, 70, 71],
+    "countries": ["belarus", "bulgaria", "czechia", "hungary", "moldova", "poland", "romania", "russia", "slovakia", "ukraine"],
+    "languages": {
+      "en": {"name": "Eastern Europe", "finished": false}
+    }
+  },
+  "north-america": {
+    "view": [-150, 23, -55, 68],
+    "countries": ["canada", "united-states"],
+    "languages": {
+      "en": {"name": "North America", "finished": false}
+    }
+  },
+  "mexico-and-central-america": {
+    "view": [-118, 6, -76, 33],
+    "countries": ["belize", "costa-rica", "el-salvador", "guatemala", "honduras", "mexico", "nicaragua", "panama"],
+    "languages": {
+      "en": {"name": "Mexico and Central America", "finished": false}
+    }
+  },
+  "caribbean": {
+    "view": [-86, 9, -58, 28],
+    "countries": ["antigua-and-barbuda", "bahamas", "barbados", "cuba", "dominica", "dominican-republic", "grenada", "haiti", "jamaica", "puerto-rico", "st-kitts-and-nevis", "st-lucia", "st-vincent-and-grenadines", "trinidad-and-tobago"],
+    "languages": {
+      "en": {"name": "Caribbean", "in_sentence": "the Caribbean", "finished": false}
+    }
+  },
+  "south-america": {
+    "view": [-83, -56, -34, 13],
+    "countries": ["argentina", "bolivia", "brazil", "chile", "colombia", "ecuador", "guyana", "paraguay", "peru", "suriname", "uruguay", "venezuela"],
+    "languages": {
+      "en": {"name": "South America", "finished": false}
+    }
+  },
+  "oceania": {
+    "view": [112, -47, 180, 8],
+    "countries": ["australia", "fiji", "kiribati", "marshall-islands", "micronesia", "nauru", "new-zealand", "palau", "papua-new-guinea", "samoa", "solomon-islands", "tonga", "tuvalu", "vanuatu"],
+    "languages": {
+      "en": {"name": "Oceania", "finished": false}
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "persecution": {
+    "photo": "egypt/cairo-cave-church",
+    "measure": "pressure",
+    "languages": {
+      "en": {
+        "name": "Christians under pressure",
+        "headline": "Where following Jesus is costly",
+        "summary": "In some places Christians face threats, unfair laws or attack because of their faith. Here is where the pressure is greatest, how it has come before, and how to pray.",
+        "finished": false
+      }
+    }
+  },
+  "growth": {
+    "photo": "dr-congo/kinshasa-worship",
+    "measure": "christian_growth",
+    "languages": {
+      "en": {
+        "name": "Where the church is growing",
+        "headline": "And where it is shrinking",
+        "summary": "The number of Christians is rising quickly in some countries and falling in others. These figures and stories show both.",
+        "finished": false
+      }
+    }
+  },
+  "bible": {
+    "photo": "nigeria/abeokuta-st-peters",
+    "languages": {
+      "en": {
+        "name": "The Bible in every language",
+        "headline": "From the first translations to this year’s",
+        "summary": "People have worked for centuries to put Scripture into the languages people speak at home. The work goes on.",
+        "finished": false
+      }
+    }
+  },
+  "mission": {
+    "photo": "south-africa/genadendal-church",
+    "languages": {
+      "en": {
+        "name": "Sent to the nations",
+        "headline": "Mission from everywhere to everywhere",
+        "summary": "The good news has travelled with friars, scattered believers and freed slaves. Today countries that once received missionaries send them too.",
+        "finished": false
+      }
+    }
+  },
+  "worship": {
+    "photo": "brazil/sao-luis-entrance-song",
+    "languages": {
+      "en": {
+        "name": "How Christians worship and pray",
+        "headline": "Sunday, and the days between",
+        "summary": "How often do Christians go to church, pray, fast and give? Surveys give some answers, country by country.",
+        "finished": false
+      }
+    }
+  },
+  "unity": {
+    "photo": "south-korea/ganghwa-anglican-interior",
+    "languages": {
+      "en": {
+        "name": "Many churches, one Lord",
+        "headline": "Catholic, Orthodox, Protestant, Pentecostal and more",
+        "summary": "Christians belong to many traditions. Some have divided, and some have found their way back to one another.",
+        "finished": false
+      }
+    }
+  },
+  "care": {
+    "photo": "united-states/galveston-baptist-volunteers",
+    "languages": {
+      "en": {
+        "name": "Caring for those in need",
+        "headline": "Schools, clinics and homes",
+        "summary": "Churches run schools, hospitals and homes, and feed and shelter people in trouble. Here is some of that work, and how to pray for it.",
+        "finished": false
+      }
+    }
+  },
+  "peace": {
+    "photo": "south-africa/cape-town-st-georges-cathedral",
+    "languages": {
+      "en": {
+        "name": "Peace and justice",
+        "headline": "Where Christians have faced war and wrong",
+        "summary": "Christians have worked for peace and freedom, and some have helped to do harm. These lines tell of both.",
+        "finished": false
+      }
+    }
+  },
+  "neighbours": {
+    "photo": "kenya/mombasa-memorial-cathedral",
+    "languages": {
+      "en": {
+        "name": "Living beside other faiths",
+        "headline": "Christians and their neighbours",
+        "summary": "In many countries Christians live next door to Muslims, Hindus and others. Here is how many, and how to pray for good friendships.",
+        "finished": false
+      }
+    }
+  }
+}

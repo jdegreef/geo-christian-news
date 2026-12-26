@@ -15,12 +15,16 @@ from .models import (
     ChildrensPage,
     Country,
     CountryText,
+    DayPrayer,
     Entry,
     Figure,
     Milestone,
     Photo,
     PhotoText,
+    Prayer,
+    RegionText,
     Story,
+    TopicText,
     WorldFigure,
 )
 from .prayer_year import EPOCH, prayers_from
@@ -32,6 +36,11 @@ logger = logging.getLogger(__name__)
 # How many places each ranking shows. Pew's terms allow excerpts, not whole tables.
 RANKINGS = {"christians": 20, "christian_growth": 20, "christian_share": 20, "pressure": 50}
 NEEDS = ("poverty", "literacy", "internet_share")
+TRADITIONS = {
+    "catholic_share": "catholic",
+    "protestant_share": "protestant",
+    "orthodox_share": "orthodox",
+}
 
 
 def _language(request) -> str:
@@ -350,20 +359,251 @@ def spread(request):
         .select_related("source")
         .prefetch_related("also")
     )
+    return Response([_milestone(e) for e in milestones])
+
+
+def _milestone(e) -> dict:
+    return {
+        "year": e.year,
+        "when": e.when,
+        "place": e.place,
+        "latitude": e.latitude,
+        "longitude": e.longitude,
+        "faded": e.faded,
+        "text": e.text,
+        "sources": [_source(s) for s in [e.source, *e.also.all()]],
+    }
+
+
+def _places(language) -> dict[int, dict]:
+    """Every country in the world, with its next day in the round of prayer, by its id.
+
+    ``name`` is null only where the language has neither a page nor a prayer for it.
+    """
+    pages = _names(language)
+    turns = {
+        prayer.country_id: (day, prayer)
+        for day, prayer in prayers_from(emails.today(), None, language)
+    }
+    places = {}
+    for c in Country.objects.select_related("region"):
+        day, prayer = turns.get(c.pk, (None, None))
+        places[c.pk] = {
+            "slug": c.slug,
+            "iso2": c.iso2,
+            "name": pages.get(c.pk) or (prayer.name if prayer else None),
+            "has_page": c.pk in pages,
+            "region": c.region.slug if c.region else None,
+            "day": (day - EPOCH).days if day else None,
+        }
+    return places
+
+
+@api_view(["GET"])
+def places(request):
+    """Every country in the world, with what readers can browse by."""
+    found = _places(_language(request))
+    for place in found.values():
+        place |= {"tradition": None, "christians": None, "figures": {}}
+    sources = {}
+    figures = WorldFigure.objects.filter(
+        measure__in=["christians", *TRADITIONS, *NEEDS], country__isnull=False
+    )
+    for figure in figures.select_related("source"):
+        place, value = found[figure.country_id], float(figure.value)
+        if figure.measure in TRADITIONS:
+            place["tradition"] = TRADITIONS[figure.measure]
+            sources["tradition"] = _source(figure.source)
+        elif figure.measure == "christians":
+            place["christians"] = value
+            sources["christians"] = _source(figure.source)
+        else:
+            place["figures"][figure.measure] = {"year": figure.year, "value": value}
+            sources[figure.measure] = _source(figure.source)
+    return Response({"places": list(found.values()), "sources": sources})
+
+
+@api_view(["GET"])
+def regions(request):
+    texts = RegionText.objects.filter(language=_language(request)).select_related("region")
     return Response(
         [
-            {
-                "year": e.year,
-                "when": e.when,
-                "place": e.place,
-                "latitude": e.latitude,
-                "longitude": e.longitude,
-                "faded": e.faded,
-                "text": e.text,
-                "sources": [_source(s) for s in [e.source, *e.also.all()]],
-            }
-            for e in milestones
+            {"slug": t.region.slug, "name": t.name, "finished": t.finished}
+            for t in texts.order_by("region__order")
         ]
+    )
+
+
+@api_view(["GET"])
+def region(request, slug):
+    """A part of the world: its countries, its figures, and what we have written about it."""
+    language = _language(request)
+    text = RegionText.objects.filter(region__slug=slug, language=language).first()
+    if text is None:
+        raise Http404
+    all_places = _places(language)
+    countries = {pk: p for pk, p in all_places.items() if p["region"] == slug}
+    figures = WorldFigure.objects.filter(
+        country__in=countries, measure__in=["population", "christians", "pressure", *TRADITIONS]
+    ).select_related("source")
+    by_measure = {}
+    for figure in figures:
+        by_measure.setdefault(figure.measure, []).append(figure)
+
+    def total(measure):
+        """The sum over the region, and how many of its countries have a figure to add."""
+        found = by_measure.get(measure)
+        if not found:
+            return None
+        return {
+            "value": float(sum(f.value for f in found)),
+            "year": max(f.year for f in found),
+            "countries": len(found),
+            "source": _source(found[0].source),
+        }
+
+    # Open Doors ranks its whole list, so a country's rank counts the world, not the region.
+    ranks = {
+        row["slug"]: row["rank"]
+        for ranking in _rankings(["pressure"], language)
+        for row in ranking["rows"]
+    }
+    milestones = text.region.milestones.filter(language=language)
+    return Response(
+        {
+            "slug": slug,
+            "name": text.name,
+            "in_sentence": text.in_sentence,
+            "finished": text.finished,
+            "view": text.region.view,
+            "places": list(countries.values()),
+            "population": total("population"),
+            "christians": total("christians"),
+            # Pew's terms allow excerpts, not whole tables.
+            "largest": [
+                countries[f.country_id] | {"value": float(f.value)}
+                for f in by_measure.get("christians", [])[:3]
+            ],
+            "traditions": [
+                {
+                    "tradition": name,
+                    "countries": len(by_measure[measure]),
+                    "source": _source(by_measure[measure][0].source),
+                }
+                for measure, name in TRADITIONS.items()
+                if measure in by_measure
+            ],
+            "pressure": [
+                countries[f.country_id]
+                | {
+                    "value": float(f.value),
+                    "rank": ranks[countries[f.country_id]["slug"]],
+                    "source": _source(f.source),
+                }
+                for f in by_measure.get("pressure", [])
+            ],
+            "milestones": [
+                _milestone(e) for e in milestones.select_related("source").prefetch_related("also")
+            ],
+            "facts": _facts_from(countries, language),
+            "prayer": _next_prayer(countries, language),
+            "stories": _stories(Story.objects.filter(countries__in=countries).distinct(), language)[
+                :10
+            ],
+        }
+    )
+
+
+def _facts_from(countries, language) -> list[dict]:
+    """The first two facts of each country, so that none of them fills the page."""
+    entries = Entry.objects.filter(
+        country__in=countries, kind=Entry.Kind.FACT, language=language, order__lt=2
+    ).select_related("source")
+    return [
+        {"country": _named(countries[e.country_id]), **_line(e)}
+        for e in sorted(entries, key=lambda e: (countries[e.country_id]["name"] or "", e.order))
+        if countries[e.country_id]["has_page"]
+    ]
+
+
+def _named(place) -> dict:
+    return {"slug": place["slug"], "name": place["name"]}
+
+
+def _next_prayer(countries, language) -> dict | None:
+    """The prayer for the country among these whose day comes first."""
+    prayers = DayPrayer.objects.filter(country__in=countries, language=language)
+    prayer = min(prayers, key=lambda p: countries[p.country_id]["day"], default=None)
+    return prayer and {
+        "day": countries[prayer.country_id]["day"],
+        "in_sentence": prayer.in_sentence,
+        "title": prayer.title,
+        "text": prayer.text,
+    }
+
+
+@api_view(["GET"])
+def topics(request):
+    language = _language(request)
+    texts = TopicText.objects.filter(language=language).select_related("topic")
+    return Response([_topic(text, language) for text in texts.order_by("topic__order")])
+
+
+def _topic(text, language) -> dict:
+    slug, file = text.topic.photo.split("/")
+    photo = (
+        PhotoText.objects.filter(photo__country__slug=slug, photo__file=file, language=language)
+        .select_related("photo")
+        .first()
+    )
+    return {
+        "slug": text.topic.slug,
+        "name": text.name,
+        "headline": text.headline,
+        "summary": text.summary,
+        "finished": text.finished,
+        "photo": photo and _photo(photo),
+        "photo_country": slug,
+    }
+
+
+@api_view(["GET"])
+def topic(request, slug):
+    """What every country's page, the spread map and the news have on one subject."""
+    language = _language(request)
+    text = (
+        TopicText.objects.select_related("topic")
+        .filter(topic__slug=slug, language=language)
+        .first()
+    )
+    if text is None:
+        raise Http404
+    texts = CountryText.objects.filter(language=language).select_related("country")
+    places = {t.country_id: {"slug": t.country.slug, "name": t.name} for t in texts}
+
+    def about(rows):
+        """SQLite can't look inside a list, and there are only a few hundred rows."""
+        return [row for row in rows.filter(language=language) if slug in row.topics]
+
+    def by_country(rows, show):
+        rows = [row for row in about(rows) if row.country_id in places]
+        rows.sort(key=lambda row: places[row.country_id]["name"])
+        return [{"country": places[row.country_id], **show(row)} for row in rows]
+
+    entries = Entry.objects.select_related("source")
+    return Response(
+        _topic(text, language)
+        | {
+            "ranking": next(iter(_rankings([text.topic.measure], language)), None),
+            "facts": by_country(entries.filter(kind=Entry.Kind.FACT), _line),
+            "history": by_country(entries.filter(kind=Entry.Kind.HISTORY), _line),
+            "milestones": [
+                _milestone(e)
+                for e in about(Milestone.objects.select_related("source").prefetch_related("also"))
+            ],
+            "prayers": by_country(Prayer.objects, lambda p: {"title": p.title, "text": p.text}),
+            "stories": _stories(text.topic.stories, language)[:10],
+        }
     )
 
 
@@ -380,11 +620,15 @@ def _names(language) -> dict[int, str]:
 
 @api_view(["GET"])
 def rankings(request):
+    return Response(_rankings(RANKINGS, _language(request)))
+
+
+def _rankings(measures, language) -> list[dict]:
     """The leading countries by each measure. Equal values share a rank."""
-    names = _names(_language(request))
-    lists = {measure: [] for measure in RANKINGS}
+    names = _names(language)
+    lists = {measure: [] for measure in measures}
     sources = {}
-    figures = WorldFigure.objects.filter(measure__in=RANKINGS).select_related("country", "source")
+    figures = WorldFigure.objects.filter(measure__in=measures).select_related("country", "source")
     for figure in figures:
         rows = lists[figure.measure]
         sources[figure.measure] = figure.source
@@ -405,13 +649,11 @@ def rankings(request):
                 "value": value,
             }
         )
-    return Response(
-        [
-            {"measure": measure, "source": _source(sources[measure]), "rows": rows}
-            for measure, rows in lists.items()
-            if rows
-        ]
-    )
+    return [
+        {"measure": measure, "source": _source(sources[measure]), "rows": rows}
+        for measure, rows in lists.items()
+        if rows
+    ]
 
 
 @api_view(["GET"])

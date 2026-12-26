@@ -100,11 +100,13 @@
         {
           "label": "1700s",
           "text": "German Lutherans and British Baptists start Protestant missions.",
+          "topics": ["mission"],
           "source": "pew-pentecostal-india"
         },
         {
           "label": "1828",
           "text": "The Bible is translated into Malayalam.",
+          "topics": ["bible"],
           "source": "wcc-mar-thoma"
         },
         {
@@ -115,11 +117,13 @@
         {
           "label": "1836",
           "text": "American Baptists begin work in the north-east.",
+          "topics": ["mission"],
           "source": "wcc-cbcnei"
         },
         {
           "label": "1905",
           "text": "A revival in the hills of present-day Meghalaya helps Christianity grow among tribal peoples.",
+          "topics": ["growth"],
           "source": "pew-pentecostal-india"
         },
         {
@@ -130,16 +134,19 @@
         {
           "label": "1947",
           "text": "Anglicans, Methodists, Presbyterians and Congregationalists unite as the Church of South India.",
+          "topics": ["unity"],
           "source": "wcc-csi"
         },
         {
           "label": "1950",
           "text": "Mother Teresa’s Missionaries of Charity are established in Calcutta.",
+          "topics": ["care"],
           "source": "vatican-teresa"
         },
         {
           "label": "1970",
           "text": "Six churches unite as the Church of North India.",
+          "topics": ["unity"],
           "source": "wcc-cni"
         },
         {
@@ -159,38 +166,47 @@
         },
         {
           "text": "37% of Indian Christians are Catholic and 13% Baptist. The Church of North India and the Church of South India have 7% each (2019-20 survey).",
+          "topics": ["unity"],
           "source": "pew-india"
         },
         {
           "text": "77% of Indian Christians pray every day, and 55% go to church every week (2019-20 survey).",
+          "topics": ["worship"],
           "source": "pew-india"
         },
         {
           "text": "89% of Indian Christians give money to a church (2019-20 survey).",
+          "topics": ["worship"],
           "source": "pew-india"
         },
         {
           "text": "76% of Indian Christians say religion is very important in their lives (2019-20 survey).",
+          "topics": ["worship"],
           "source": "pew-india"
         },
         {
           "text": "Conversion is rare in India: 0.4% of adults are Hindus who became Christians (2019-20 survey).",
+          "topics": ["growth"],
           "source": "pew-india"
         },
         {
           "text": "Nagaland had a Christian majority by 1961, and Mizoram and Meghalaya by 1991.",
+          "topics": ["growth"],
           "source": "pew-pentecostal-india"
         },
         {
           "text": "Since 1950, Christian Dalits have been left out of the places reserved for Dalits in education, public jobs and parliament.",
+          "topics": ["peace"],
           "source": "pew-pentecostal-india"
         },
         {
           "text": "Open Doors ranks India 12th on its 2026 list of countries where Christians face the most persecution.",
+          "topics": ["persecution"],
           "source": "open-doors-2026"
         },
         {
           "text": "Laws against conversion are in force in 12 Indian states. Open Doors says a false report under them can lead to arrest or mob violence.",
+          "topics": ["persecution"],
           "source": "open-doors-india"
         }
       ],
@@ -201,19 +217,23 @@
         },
         {
           "title": "For those under pressure",
-          "text": "Pray for Christians who face threats, false charges or attack. Ask God to protect them and to give them courage and grace."
+          "text": "Pray for Christians who face threats, false charges or attack. Ask God to protect them and to give them courage and grace.",
+          "topics": ["persecution"]
         },
         {
           "title": "For people who are despised",
-          "text": "Pray for Dalit and tribal Christians, for equal treatment in law and in church, and for their gifts to be honoured."
+          "text": "Pray for Dalit and tribal Christians, for equal treatment in law and in church, and for their gifts to be honoured.",
+          "topics": ["peace"]
         },
         {
           "title": "For neighbours",
-          "text": "Pray for friendship and trust between Hindus, Muslims, Christians, Sikhs and others in towns and villages."
+          "text": "Pray for friendship and trust between Hindus, Muslims, Christians, Sikhs and others in towns and villages.",
+          "topics": ["neighbours"]
         },
         {
           "title": "For those who serve",
-          "text": "Pray for Christian schools, hospitals and homes for the poor, and for everyone who works in them."
+          "text": "Pray for Christian schools, hospitals and homes for the poor, and for everyone who works in them.",
+          "topics": ["care"]
         },
         {
           "title": "For leaders",
@@ -221,7 +241,8 @@
         },
         {
           "title": "For the Bible in every language",
-          "text": "India has hundreds of languages. Pray for translators, and for people hearing Scripture in their own tongue."
+          "text": "India has hundreds of languages. Pray for translators, and for people hearing Scripture in their own tongue.",
+          "topics": ["bible"]
         }
       ]
     }

@@ -91,6 +91,7 @@
         {
           "label": "1491",
           "text": "The king of Kongo is baptised as João I.",
+          "topics": ["mission"],
           "source": "oxford-kongo"
         },
         {
@@ -111,16 +112,19 @@
         {
           "label": "1878",
           "text": "The first modern Protestant missionaries reach the Congo.",
+          "topics": ["mission"],
           "source": "dacb-grenfell"
         },
         {
           "label": "1891",
           "text": "William Sheppard and Samuel Lapsley open the Presbyterian mission at Luebo.",
+          "topics": ["mission"],
           "source": "phs-congo"
         },
         {
           "label": "1909",
           "text": "Sheppard is tried for libel after criticising a rubber company, and acquitted.",
+          "topics": ["peace"],
           "source": "phs-congo"
         },
         {
@@ -131,32 +135,38 @@
         {
           "label": "1921",
           "text": "Simon Kimbangu begins to preach and is imprisoned within months.",
+          "topics": ["persecution"],
           "source": "dacb-kimbangu"
         },
         {
           "label": "1964",
           "text": "Sister Anuarite Nengapeta is killed at Isiro.",
+          "topics": ["persecution"],
           "source": "vn-anuarite"
         },
         {
           "label": "1969",
           "text": "The Kimbanguist church joins the World Council of Churches.",
+          "topics": ["unity"],
           "source": "wcc-kimbanguist"
         },
         {
           "label": "1988",
           "text": "Rome approves the Zaire Rite of the Mass.",
+          "topics": ["worship"],
           "source": "vn-zaire-rite"
         },
         {
           "label": "1992",
           "text": "Soldiers fire on a Christian march for democracy in Kinshasa.",
+          "topics": ["peace"],
           "source": "okapi-1992"
         }
       ],
       "fact": [
         {
           "text": "DR Congo had about 92 million Christians in 2020, the seventh-largest Christian population in the world.",
+          "topics": ["growth"],
           "source": "pew-global-change"
         },
         {
@@ -170,15 +180,18 @@
         },
         {
           "text": "In a 2023–24 national health survey, 39% of women aged 15 to 49 belonged to non-denominational churches, 27% were Protestant and 24% Catholic.",
+          "topics": ["unity"],
           "source": "dhs-drc-2023"
         },
         {
           "text": "In 2015, 72% of primary pupils and 65% of secondary pupils went to government-funded schools run by religious organisations, by an Education Ministry estimate.",
+          "topics": ["care"],
           "source": "irf-drc",
           "moment": { "prayer": 4, "photo": "kinshasa-cbco" }
         },
         {
           "text": "Protestant and Catholic health networks in DR Congo count 3,187 health facilities and institutions between them.",
+          "topics": ["care"],
           "source": "ccih-assets",
           "moment": { "prayer": 6, "photo": "lubumbashi-orthodox" }
         },
@@ -188,14 +201,17 @@
         },
         {
           "text": "Open Doors recorded 339 Christians killed for their faith in DR Congo from October 2024 to September 2025.",
+          "topics": ["persecution"],
           "source": "open-doors-2026"
         },
         {
           "text": "Open Doors ranks DR Congo 29th on its 2026 World Watch List, with a pressure score of 72 out of 100.",
+          "topics": ["persecution"],
           "source": "open-doors-2026"
         },
         {
           "text": "About 5.7 million people were displaced inside DR Congo in 2025, the third-highest total in the world.",
+          "topics": ["peace"],
           "source": "unhcr-global-2025",
           "moment": { "prayer": 2, "photo": "bombo-lumene" }
         },
@@ -211,11 +227,13 @@
         },
         {
           "title": "For peace in the east",
-          "text": "Pray for an end to the violence, and for God’s protection over towns, churches and families."
+          "text": "Pray for an end to the violence, and for God’s protection over towns, churches and families.",
+          "topics": ["peace"]
         },
         {
           "title": "For people far from home",
-          "text": "Millions have had to flee. Pray for food, shelter and safety, and for the day they can return."
+          "text": "Millions have had to flee. Pray for food, shelter and safety, and for the day they can return.",
+          "topics": ["peace"]
         },
         {
           "title": "For the grieving and wounded",
@@ -223,15 +241,18 @@
         },
         {
           "title": "For church schools",
-          "text": "Churches run many of the country’s schools. Pray for teachers, for fair pay, and for children who cannot yet attend."
+          "text": "Churches run many of the country’s schools. Pray for teachers, for fair pay, and for children who cannot yet attend.",
+          "topics": ["care"]
         },
         {
           "title": "For leaders and justice",
-          "text": "Pray for leaders who seek peace, and for the country’s natural wealth to serve its own people."
+          "text": "Pray for leaders who seek peace, and for the country’s natural wealth to serve its own people.",
+          "topics": ["peace"]
         },
         {
           "title": "For church hospitals",
-          "text": "Pray for nurses, doctors and chaplains, and for medicine to reach the villages that need it most."
+          "text": "Pray for nurses, doctors and chaplains, and for medicine to reach the villages that need it most.",
+          "topics": ["care"]
         }
       ]
     }
