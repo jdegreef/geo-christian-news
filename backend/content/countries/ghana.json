@@ -73,6 +73,73 @@
     "en": {
       "name": "Ghana",
       "other_names": ["Ghanaian", "Ghanaians"],
+      "history": [
+        {
+          "label": "1482",
+          "text": "Portuguese priests say Mass under a tree at Elmina.",
+          "source": "kenny-tropical-africa"
+        },
+        {
+          "label": "1766",
+          "text": "Philip Quaque, the first African ordained in the Church of England, returns to Cape Coast.",
+          "source": "dacb-quaque"
+        },
+        {
+          "label": "1828",
+          "text": "The Basel Mission arrives.",
+          "source": "jacb-2021"
+        },
+        {
+          "label": "1831",
+          "text": "A Bible study group begins at Cape Coast.",
+          "source": "methodist-timeline"
+        },
+        {
+          "label": "1839",
+          "text": "Thomas Birch Freeman reaches Kumasi, the Asante capital.",
+          "source": "dacb-freeman"
+        },
+        {
+          "label": "1843",
+          "text": "West Indian Christians settle at Akropong.",
+          "source": "springer-basel"
+        },
+        {
+          "label": "1847",
+          "text": "The Bremen Mission begins work among the Ewe.",
+          "source": "dacb-aku"
+        },
+        {
+          "label": "1871",
+          "text": "The whole Bible is printed in Twi.",
+          "source": "dacb-christaller"
+        },
+        {
+          "label": "1880",
+          "text": "Catholic priests of the Society of African Missions land at Elmina.",
+          "source": "cbcg-history"
+        },
+        {
+          "label": "1914",
+          "text": "The prophet William Wadé Harris preaches in the south-west.",
+          "source": "dacb-harris"
+        },
+        {
+          "label": "1937",
+          "text": "James McKeown arrives to help Peter Anim’s Pentecostal movement.",
+          "source": "dacb-anim"
+        },
+        {
+          "label": "1962",
+          "text": "The Church of Pentecost takes its name.",
+          "source": "cop-mckeown"
+        },
+        {
+          "label": "1992",
+          "text": "A law requiring churches to register, passed in 1989, is repealed.",
+          "source": "irf-ghana-2000"
+        }
+      ],
       "fact": [
         {
           "text": "About 71% of Ghana’s people were Christian and 20% Muslim in the 2021 census.",

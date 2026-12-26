@@ -13,6 +13,8 @@ export interface Run {
 export interface Hit {
 	type: Kind;
 	country: Place;
+	/** A page under the country's own, or '' for its own. */
+	page: string;
 	anchor: string;
 	title: Run[];
 	text: Run[];
@@ -43,14 +45,14 @@ export const kinds: { type: Kind; label: () => string }[] = [
 export const total = (found: Found) =>
 	found.named.length + Object.values(found.counts).reduce((sum, n) => sum + n, 0);
 
-export const countryHref = (slug: string, anchor = '') =>
-	localizeHref(`/countries/${slug}`) + (anchor && `#${anchor}`);
+export const countryHref = (slug: string, anchor = '', page = '') =>
+	localizeHref(`/countries/${slug}${page && `/${page}`}`) + (anchor && `#${anchor}`);
 
 /** News is read on its own page, everything else on its country's. */
 export const hitHref = (hit: Hit) =>
 	hit.type === 'story'
 		? `${localizeHref('/news')}#${hit.anchor}`
-		: countryHref(hit.country.slug, hit.anchor);
+		: countryHref(hit.country.slug, hit.anchor, hit.page);
 
 export function searchHref(q: string, type?: Kind, limit?: number) {
 	const params = new URLSearchParams({ q });

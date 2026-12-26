@@ -12,10 +12,13 @@ from django.core.management.base import BaseCommand
 from django.db import transaction
 
 from atlas.models import (
+    Chapter,
     Country,
     CountryText,
     Entry,
     Figure,
+    Passage,
+    Person,
     Photo,
     PhotoText,
     Prayer,
@@ -32,7 +35,7 @@ def read(path):
 
 
 class Command(BaseCommand):
-    help = "Load sources, countries and draft stories from the content folder."
+    help = "Load sources, countries, histories and draft stories from the content folder."
 
     @transaction.atomic
     def handle(self, *args, **options):
@@ -47,7 +50,9 @@ class Command(BaseCommand):
         country_files = sorted((CONTENT / "countries").glob("*.json"))
         for path in country_files:
             self.load_country(path.stem, read(path))
-            self.load_photos(path.stem, Country.objects.get(slug=path.stem))
+            country = Country.objects.get(slug=path.stem)
+            self.load_photos(path.stem, country)
+            self.load_history(path.stem, country)
         self.load_photos("home", None)
 
         created = sum(
@@ -104,6 +109,34 @@ class Command(BaseCommand):
             PhotoText.objects.bulk_create(
                 PhotoText(photo=photo, language=language, **text)
                 for language, text in texts.items()
+            )
+
+    def load_history(self, name, country):
+        """The country's history page: chapters of sourced passages, and people."""
+        path = CONTENT / "histories" / f"{name}.json"
+        country.chapters.all().delete()
+        country.people.all().delete()
+        country.texts.update(history_summary="")
+        for language, history in (read(path) if path.exists() else {}).items():
+            country.texts.filter(language=language).update(history_summary=history["summary"])
+            for order, fields in enumerate(history["chapters"]):
+                passages = fields.pop("passages")
+                chapter = Chapter.objects.create(
+                    country=country, language=language, order=order, **fields
+                )
+                for place, passage in enumerate(passages):
+                    first, *also = [self.sources[key] for key in passage["sources"]]
+                    Passage.objects.create(
+                        chapter=chapter, order=place, text=passage["text"], source=first
+                    ).also.set(also)
+            Person.objects.bulk_create(
+                Person(
+                    country=country,
+                    language=language,
+                    order=order,
+                    **{**person, "source": self.sources[person["source"]]},
+                )
+                for order, person in enumerate(history["people"])
             )
 
     def load_story(self, key, data):

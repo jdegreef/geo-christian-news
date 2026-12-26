@@ -8,11 +8,14 @@ from django.utils.html import format_html
 
 from . import feeds
 from .models import (
+    Chapter,
     Country,
     CountryText,
     Entry,
     Figure,
     Lead,
+    Passage,
+    Person,
     Prayer,
     Source,
     Story,
@@ -24,7 +27,7 @@ class CountryTextInline(admin.StackedInline):
     model = CountryText
     extra = 0
     # A deploy would undo a change made here; the content file is where to set it.
-    readonly_fields = ["finished"]
+    readonly_fields = ["finished", "history_summary"]
 
 
 class FigureInline(admin.TabularInline):
@@ -47,6 +50,24 @@ class SourceAdmin(admin.ModelAdmin):
 class EntryAdmin(admin.ModelAdmin):
     list_display = ["text", "country", "kind", "language", "source"]
     list_filter = ["kind", "language", "country"]
+
+
+class PassageInline(admin.StackedInline):
+    model = Passage
+    extra = 0
+
+
+@admin.register(Chapter)
+class ChapterAdmin(admin.ModelAdmin):
+    list_display = ["title", "period", "country", "language"]
+    list_filter = ["language", "country"]
+    inlines = [PassageInline]
+
+
+@admin.register(Person)
+class PersonAdmin(admin.ModelAdmin):
+    list_display = ["name", "years", "country", "language", "source"]
+    list_filter = ["language", "country"]
 
 
 @admin.register(Prayer)

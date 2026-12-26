@@ -1,0 +1,258 @@
+{
+  "en": {
+    "summary": "One of the oldest Christian nations in the world. Its kings became Christian in the fourth century, and its church has outlasted invasion, occupation and revolution.",
+    "chapters": [
+      {
+        "period": "300s",
+        "title": "A kingdom becomes Christian",
+        "passages": [
+          {
+            "text": "The Ethiopian Orthodox Church remembers the official baptised by Philip in Acts 8 as the one who first brought the faith home. This is the church’s tradition, and there is no other record of it.",
+            "sources": [
+              "eotc-origins"
+            ]
+          },
+          {
+            "text": "The first Christian we can place in history is Frumentius, from Tyre. He was brought to the court of Aksum as a boy and later went to Alexandria, where Bishop Athanasius made him the first bishop of Aksum.",
+            "sources": [
+              "dacb-frumentius"
+            ]
+          },
+          {
+            "text": "A letter from the time survives. In about 356 the Roman emperor Constantius wrote to Ezana and Sazana, the rulers of Aksum. He wanted Frumentius sent to Egypt to be examined, because Athanasius was his opponent.",
+            "sources": [
+              "npnf-constantius",
+              "seland-aksum"
+            ]
+          },
+          {
+            "text": "King Ezana’s coins tell the same story. Early ones carry a crescent and disc, and later ones a cross.",
+            "sources": [
+              "seland-aksum"
+            ]
+          },
+          {
+            "text": "How the change happened is debated. Many scholars accept the account of the Roman writer Rufinus, in which the king came first. A 2025 study argues that he wrote long afterwards and far away, and that evidence from Aksum itself should count for more.",
+            "sources": [
+              "seland-aksum",
+              "aethiopica-ezana"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "400s to 1400s",
+        "title": "Monks, books and churches of rock",
+        "passages": [
+          {
+            "text": "Ethiopian tradition tells of nine saints who came from abroad in the late 400s and spread the faith.",
+            "sources": [
+              "seland-aksum"
+            ]
+          },
+          {
+            "text": "The Garima Gospels show how early the church had books of its own. Tests date the parchment of these two illustrated Gospel books to between the 300s and the 600s, older than scholars once thought.",
+            "sources": [
+              "smarthistory-ethiopia",
+              "aethiopica-bible"
+            ]
+          },
+          {
+            "text": "At Lalibela, eleven churches were cut down into solid rock. Tradition says King Lalibela made them as a new Jerusalem, for pilgrims who could no longer reach the old one. Scholars think the work took four or five phases, from the 600s to the 1200s.",
+            "sources": [
+              "unesco-lalibela",
+              "met-lalibela"
+            ]
+          },
+          {
+            "text": "In the late 1200s the monk Tekle Haymanot founded a monastery in Shewa. As Debre Libanos, it became the most influential centre of Christianity in the country.",
+            "sources": [
+              "dacb-tekle",
+              "dacb-tekle-d"
+            ]
+          },
+          {
+            "text": "In the 1400s Emperor Zara Yaqob led the first organised effort to spread the faith since Tekle Haymanot. It was also harsh. He punished idol worship with death, even in his own family.",
+            "sources": [
+              "dacb-zara",
+              "dacb-zara-b"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1529 to 1632",
+        "title": "War, and a quarrel with Rome",
+        "passages": [
+          {
+            "text": "From 1529 the Muslim leader Ahmad ibn Ibrahim, known as Gragn, conquered much of the Christian kingdom. Churches, monasteries and their libraries were destroyed.",
+            "sources": [
+              "smarthistory-ethiopia",
+              "met-ethiopia",
+              "dacb-enbaqom"
+            ]
+          },
+          {
+            "text": "Portuguese soldiers came to help, and Ahmad was killed in 1543.",
+            "sources": [
+              "jesuits-africa"
+            ]
+          },
+          {
+            "text": "Jesuit missionaries followed. Emperor Susenyos became a Catholic, in 1621 or 1622 depending on the source, and made it the religion of the state. Rebellions broke out.",
+            "sources": [
+              "dacb-susenyos",
+              "brill-jesuits-ethiopia"
+            ]
+          },
+          {
+            "text": "On 24 June 1632 Susenyos gave up the attempt and restored the Orthodox faith. He died that September. His son Fasilides became emperor and drove the Jesuits out.",
+            "sources": [
+              "dacb-susenyos",
+              "dacb-fasilides",
+              "brill-jesuits-ethiopia"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1800s",
+        "title": "The Bible in the people’s languages",
+        "passages": [
+          {
+            "text": "The church’s Bible was in Ge’ez, which few people could follow. In Cairo in the early 1800s an Ethiopian named Abu Rumi translated all of it into Amharic. The whole Bible was printed in 1840.",
+            "sources": [
+              "dacb-abu-rumi"
+            ]
+          },
+          {
+            "text": "Onesimos Nesib had been taken into slavery as a child and later freed. With Aster Ganno, who knew the language and its sayings far better than he did, he put the Bible into Oromo. It was printed in 1899.",
+            "sources": [
+              "dacb-onesimos",
+              "lwf-pentecostal-dialogue"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1936 to 1941",
+        "title": "Under Italian occupation",
+        "passages": [
+          {
+            "text": "Italy invaded in 1935. Abuna Petros, a bishop, joined the resistance and was captured during an attack on Addis Ababa in July 1936. He was tried in public and shot.",
+            "sources": [
+              "dacb-petros"
+            ]
+          },
+          {
+            "text": "In May 1937 Italian troops killed the community at Debre Libanos. Marshal Graziani reported 297 monks shot. The historian Ian Campbell puts the dead at 1,200 to 1,600 or more, counting pilgrims.",
+            "sources": [
+              "lrb-debre-libanos",
+              "cc-debre-libanos"
+            ]
+          },
+          {
+            "text": "In the south, foreign missionaries were forced to leave Wolaitta in April 1937. The young church there had 49 baptised members.",
+            "sources": [
+              "dacb-dubala"
+            ]
+          },
+          {
+            "text": "Led by Ethiopians who were beaten and jailed for it, that church grew. Accounts of what the missionaries found on their return give 10,000 or 18,000 believers.",
+            "sources": [
+              "dacb-wandaro",
+              "iirf-overcomers"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1959 to 1991",
+        "title": "A patriarch, then a revolution",
+        "passages": [
+          {
+            "text": "For some sixteen centuries Ethiopia’s chief bishop was sent from Egypt. The first Ethiopian bishops were consecrated in the late 1920s, four or five of them by different accounts. In 1959 Abuna Basilios became the first Ethiopian patriarch.",
+            "sources": [
+              "eotc-hierarchy",
+              "dacb-petros"
+            ]
+          },
+          {
+            "text": "In 1974 a military council, the Derg, overthrew Emperor Haile Selassie. Patriarch Theophilos was detained in 1976 and killed in 1979. For years nobody knew where or how he had died.",
+            "sources": [
+              "dacb-tewoflos"
+            ]
+          },
+          {
+            "text": "Gudina Tumsa led the Mekane Yesus church, which is Lutheran. Friends abroad offered to help him escape. He stayed with his church and was killed in July 1979.",
+            "sources": [
+              "dacb-gudina"
+            ]
+          },
+          {
+            "text": "Many Protestant churches were closed. The Meserete Kristos Church, which is Mennonite, lost all 14 of its congregations in 1982. It met in small groups and grew from 5,000 members to 34,000 by 1991.",
+            "sources": [
+              "gameo-mkc"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1991 to today",
+        "title": "Divided and reconciled",
+        "passages": [
+          {
+            "text": "When the Derg fell in 1991 the Orthodox patriarch, Abune Merkorios, went into exile and the church split. The two sides were reconciled in July 2018 and agreed that he would return.",
+            "sources": [
+              "wcc-ethiopia-schism"
+            ]
+          },
+          {
+            "text": "Protestant churches have grown quickly. By 2016 Mekane Yesus reported nearly 7.9 million members, making it the largest church in the Lutheran World Federation.",
+            "sources": [
+              "lwf-mekane-yesus"
+            ]
+          },
+          {
+            "text": "Ethiopia had about 73 million Christians in 2020, the eighth-largest number of any country.",
+            "sources": [
+              "pew-global-change"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Frumentius",
+        "years": "300s",
+        "text": "Brought to Aksum as a boy, he became its first bishop. Ethiopians call him Abba Salama, Revealer of the Light.",
+        "source": "dacb-frumentius"
+      },
+      {
+        "name": "Tekle Haymanot",
+        "years": "1200s",
+        "text": "The monk whose monastery became Debre Libanos. Much of his life story is legend.",
+        "source": "dacb-tekle"
+      },
+      {
+        "name": "Aster Ganno",
+        "years": "1874 to 1964",
+        "text": "An Oromo woman who gathered the words and sayings behind the first Oromo Bible.",
+        "source": "dacb-onesimos"
+      },
+      {
+        "name": "Abuna Petros",
+        "years": "1882 to 1936",
+        "text": "The bishop shot by Italian forces in Addis Ababa, remembered as a martyr.",
+        "source": "dacb-petros"
+      },
+      {
+        "name": "Gudina Tumsa",
+        "years": "1929 to 1979",
+        "text": "The Lutheran leader who refused to leave Ethiopia under the Derg and was killed.",
+        "source": "dacb-gudina"
+      }
+    ]
+  }
+}

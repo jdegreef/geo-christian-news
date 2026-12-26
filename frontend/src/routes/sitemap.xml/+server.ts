@@ -8,7 +8,12 @@ export const GET = async ({ fetch }) => {
 	const paths = [
 		'/',
 		'/about',
-		...countries.filter((c) => c.finished).map((c) => `/countries/${c.slug}`)
+		...countries
+			.filter((c) => c.finished)
+			.flatMap((c) => [
+				`/countries/${c.slug}`,
+				...(c.has_history_page ? [`/countries/${c.slug}/history`] : [])
+			])
 	];
 	const urls = paths.map((path) => `<url><loc>https://${SITE_HOST}${path}</loc></url>`).join('');
 	return new Response(
