@@ -9,6 +9,7 @@
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { prayerOn } from '#lib/prayer.ts';
+	import { PHOTOS } from '#lib/site.ts';
 
 	let { data, form } = $props();
 	const today = localDay(() => data.today);
@@ -54,7 +55,7 @@
 	{#if photo}
 		<!-- A new country is a new photo, so it starts afresh. -->
 		{#key slug}
-			<PhotoHero photos={[photo]} folder="/photos/{slug}" children={prayer} tall />
+			<PhotoHero photos={[photo]} folder="{PHOTOS}/{slug}" children={prayer} tall />
 		{/key}
 	{:else}
 		<section class="section band">
