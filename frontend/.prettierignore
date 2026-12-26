@@ -2,6 +2,7 @@ build/
 .svelte-kit/
 src/lib/paraglide/
 package-lock.json
+src/lib/map.json
 project.inlang/cache/
 local-plugins/
 test-results/
