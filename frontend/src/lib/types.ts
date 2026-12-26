@@ -32,6 +32,21 @@ export interface Line {
 	source: Source;
 }
 
+/** A moment in the spread of Christianity, for the animated map. */
+export interface Milestone {
+	/** For sorting and dividing into periods. Readers see `when`. */
+	year: number;
+	when: string;
+	place: string;
+	/** Null, with `longitude`, if this is about the whole world. */
+	latitude: number | null;
+	longitude: number | null;
+	/** The church here was lost or driven underground. */
+	faded: boolean;
+	text: string;
+	sources: Source[];
+}
+
 export interface Prayer {
 	weekday: number;
 	title: string;
@@ -151,6 +166,27 @@ export interface Story {
 	prayer: string;
 	countries: Place[];
 	links: { publisher: string; url: string }[];
+}
+
+/** The leading countries by one measure. Equal values can share a rank. */
+export interface Ranking {
+	measure: 'christians' | 'christian_growth' | 'christian_share' | 'pressure';
+	source: Source;
+	rows: (Place & { rank: number; year: number; value: number })[];
+}
+
+export interface YearValue {
+	year: number;
+	value: number;
+}
+
+/** What the needs map shows. A country's figures leave out what nobody has measured. */
+export interface Needs {
+	places: (Place & { figures: Record<string, YearValue | undefined> })[];
+	/** People for each Catholic priest, by continent. */
+	regions: Record<string, YearValue>;
+	/** Where each measure comes from. */
+	sources: Record<string, Source>;
 }
 
 export const placeName = (place: Place, locale: string) =>

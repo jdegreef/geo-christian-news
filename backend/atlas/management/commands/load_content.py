@@ -19,6 +19,7 @@ from atlas.models import (
     CountryText,
     Entry,
     Figure,
+    Milestone,
     Passage,
     Person,
     Photo,
@@ -27,6 +28,7 @@ from atlas.models import (
     Source,
     Story,
     StoryLink,
+    WorldFigure,
 )
 
 CONTENT = settings.BASE_DIR / "content"
@@ -49,6 +51,8 @@ class Command(BaseCommand):
         for slug, iso2 in read(CONTENT / "places.json").items():
             Country.objects.update_or_create(slug=slug, defaults={"iso2": iso2})
 
+        self.load_world()
+
         country_files = sorted((CONTENT / "countries").glob("*.json"))
         for path in country_files:
             self.load_country(path.stem, read(path))
@@ -57,12 +61,37 @@ class Command(BaseCommand):
             self.load_history(path.stem, country)
             self.load_childrens_page(path.stem, country)
         self.load_photos("home", None)
+        self.load_milestones(read(CONTENT / "spread.json"))
 
         created = sum(
             self.load_story(path.stem, read(path))
             for path in sorted((CONTENT / "news").glob("*.json"))
         )
         self.stdout.write(f"{len(country_files)} countries, {created} new draft stories")
+
+    def load_world(self):
+        """The figures behind the rankings and the needs map: one file for each measure."""
+        countries = {c.slug: c for c in Country.objects.all()}
+        figures = [
+            WorldFigure(**{**f, "source": self.sources[f["source"]]})
+            for f in read(CONTENT / "world/regions.json")
+        ]
+        for path in sorted((CONTENT / "world").glob("*.json")):
+            if path.stem == "regions":
+                continue
+            data = read(path)
+            figures += [
+                WorldFigure(
+                    country=countries[slug],
+                    measure=data["measure"],
+                    year=year,
+                    value=value,
+                    source=self.sources[data["source"]],
+                )
+                for slug, (year, value) in data["values"].items()
+            ]
+        WorldFigure.objects.all().delete()
+        WorldFigure.objects.bulk_create(figures)
 
     def load_country(self, slug, data):
         country, _ = Country.objects.update_or_create(slug=slug, defaults={"iso2": data["iso2"]})
@@ -141,6 +170,24 @@ class Command(BaseCommand):
                 )
                 for order, person in enumerate(history["people"])
             )
+
+    def load_milestones(self, milestones):
+        """The animated map of how Christianity spread, in the order it is told."""
+        Milestone.objects.all().delete()
+        for order, fields in enumerate(milestones):
+            latitude, longitude = fields["at"] or (None, None)
+            first, *also = [self.sources[key] for key in fields["sources"]]
+            for language, text in fields["languages"].items():
+                Milestone.objects.create(
+                    language=language,
+                    order=order,
+                    year=fields["year"],
+                    latitude=latitude,
+                    longitude=longitude,
+                    faded=fields.get("faded", False),
+                    source=first,
+                    **text,
+                ).also.set(also)
 
     def load_childrens_page(self, name, country):
         """The country's page for children, in each language that has one."""

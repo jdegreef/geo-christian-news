@@ -20,6 +20,11 @@
 	/* Bars and picture charts: quiet, with the one in view a step stronger. */
 	--bar: light-dark(#c3c1df, #4a4770);
 	--bar-strong: light-dark(#8b89c0, #7a78b8);
+	/* Shades for a map, from least to most. */
+	--step-1: light-dark(#cfcdea, #3d3a5e);
+	--step-2: light-dark(#aeabd7, #5a5785);
+	--step-3: light-dark(#8b89c0, #7a78b8);
+	--step-4: light-dark(#6462a2, #a3a1e2);
 	--gold: light-dark(#b07d22, #e0b45c);
 	--border: light-dark(#e8dfcf, #2d261d);
 	--border-strong: light-dark(#968462, #7c7060);
