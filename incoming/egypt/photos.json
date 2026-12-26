@@ -1,0 +1,212 @@
+[
+  {
+    "file": "cairo-cave-church.jpg",
+    "country": "Egypt",
+    "type": "church",
+    "credit": "Fadyashrafmahfouz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Church_of_Saint_Simon_Al-Kharaz.jpg",
+    "languages": {
+      "en": {
+        "alt": "Rows of seats below a huge cave opening with blue sky and clouds",
+        "caption": "The cave church of Saint Simon in the Mokattam hills of Cairo, Egypt."
+      }
+    }
+  },
+  {
+    "file": "cairo-kasr-el-dobara-church.jpg",
+    "country": "Egypt",
+    "type": "church",
+    "credit": "Roland Unger",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CairoQasrDubaraChurchInside.jpg",
+    "languages": {
+      "en": {
+        "alt": "Bright church interior with wooden pews and hanging iron lamps",
+        "caption": "Inside the Kasr El Dobara Evangelical Church in Cairo, Egypt."
+      }
+    }
+  },
+  {
+    "file": "cairo-st-marks-cathedral.jpg",
+    "country": "Egypt",
+    "type": "church",
+    "credit": "Roland Unger",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CairoAbbasiyaMarkEntrance.jpg",
+    "languages": {
+      "en": {
+        "alt": "Modern cathedral with a tall pointed arch above wide steps",
+        "caption": "The entrance of St. Mark's Cathedral in Cairo, Egypt."
+      }
+    }
+  },
+  {
+    "file": "wadi-natrun-st-bishoy.jpg",
+    "country": "Egypt",
+    "type": "church",
+    "credit": "John Farrier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:StBishoyMonestary_01.JPG",
+    "languages": {
+      "en": {
+        "alt": "Monastery towers beside palm trees and bright red flowers",
+        "caption": "The Monastery of St. Bishoy in Wadi Natrun, Egypt."
+      }
+    }
+  },
+  {
+    "file": "aswan-catholic-church.jpg",
+    "country": "Egypt",
+    "type": "church",
+    "credit": "Francesco Gasparetti from Senigallia, Italy",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Aswan,_chiesa_cattolica_(1).jpg",
+    "languages": {
+      "en": {
+        "alt": "Yellow church interior with sunlight through colored glass",
+        "caption": "Inside the Catholic church in Aswan, Egypt."
+      }
+    }
+  },
+  {
+    "file": "coptic-cairo-church-interior.jpg",
+    "country": "Egypt",
+    "type": "church",
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cairo,_chiesa_di_santa_maria_01.JPG",
+    "languages": {
+      "en": {
+        "alt": "Wide church with a wooden ceiling, pews and an icon screen",
+        "caption": "Inside a church in Coptic Cairo, Egypt."
+      }
+    }
+  },
+  {
+    "file": "luxor-presbyterian-church.jpg",
+    "country": "Egypt",
+    "type": "church",
+    "credit": "Marc Ryckaert (MJJR)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Luxor_Presbyterian_Church_R01.jpg",
+    "languages": {
+      "en": {
+        "alt": "Pale church with two square towers and palm trees",
+        "caption": "The Presbyterian church in Luxor, Egypt."
+      }
+    }
+  },
+  {
+    "file": "cairo-azbakeya-chapel.jpg",
+    "country": "Egypt",
+    "type": "church",
+    "credit": "Marsupium",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Mark%27s_Coptic_Orthodox_Cathedral,_Azbakeya_01.jpg",
+    "languages": {
+      "en": {
+        "alt": "Chapel with chandeliers, wooden pews and a dark icon screen",
+        "caption": "Inside a chapel at Saint Mark's Coptic Orthodox Cathedral in Azbakeya, Cairo, Egypt."
+      }
+    }
+  },
+  {
+    "file": "wadi-natrun-st-pishoy-church.jpg",
+    "country": "Egypt",
+    "type": "church",
+    "credit": "Einsamer Schütze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Pishoy_10.JPG",
+    "languages": {
+      "en": {
+        "alt": "Large pale church with domes and arches",
+        "caption": "The Monastery of Saint Pishoy at Wadi Natrun, Egypt."
+      }
+    }
+  },
+  {
+    "file": "alexandria-icon-screen.jpg",
+    "country": "Egypt",
+    "type": "church",
+    "credit": "Papillus",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cathedrale_alexandrie_2.JPG",
+    "languages": {
+      "en": {
+        "alt": "Painted wooden icon screen below a gold chandelier",
+        "caption": "An icon screen in a church in Alexandria, Egypt."
+      }
+    }
+  },
+  {
+    "file": "cairo-hanging-church.jpg",
+    "country": "Egypt",
+    "type": "church",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hanging_Church,_Old_Cairo,_Egypt4.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church front with two white bell towers seen from a courtyard",
+        "caption": "The Hanging Church in Old Cairo, Egypt."
+      }
+    }
+  },
+  {
+    "file": "cairo-st-simon-monastery.jpg",
+    "country": "Egypt",
+    "type": "church",
+    "credit": "Elghol",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3_%D8%B3%D9%85%D8%B9%D8%A7%D9%86_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church with two towers built below tall rock cliffs",
+        "caption": "The Monastery of Saint Simon in Cairo, Egypt."
+      }
+    }
+  },
+  {
+    "file": "luxor-nile.jpg",
+    "country": "Egypt",
+    "type": "place",
+    "credit": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Luxor_Nile_R16.jpg",
+    "languages": {
+      "en": {
+        "alt": "Two white sails on a calm river with palm trees and hills",
+        "caption": "The Nile at Luxor, Egypt."
+      }
+    }
+  },
+  {
+    "file": "mount-sinai-view.jpg",
+    "country": "Egypt",
+    "type": "place",
+    "credit": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_2.jpg",
+    "languages": {
+      "en": {
+        "alt": "Red rock mountains at sunrise under a pale blue sky",
+        "caption": "The view from Mount Sinai, Egypt."
+      }
+    }
+  }
+]
