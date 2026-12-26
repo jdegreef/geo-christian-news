@@ -83,13 +83,21 @@ USE_TZ = True
 STATIC_URL = "static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
 
-# The public API is read-only. Editing happens in the Django admin.
+# The public API only reads, apart from the email sign-up. Editing happens in the Django admin.
 REST_FRAMEWORK = {
     "DEFAULT_AUTHENTICATION_CLASSES": [],
     "DEFAULT_PERMISSION_CLASSES": ["rest_framework.permissions.AllowAny"],
     "DEFAULT_RENDERER_CLASSES": ["rest_framework.renderers.JSONRenderer"],
     "UNAUTHENTICATED_USER": None,
 }
+
+# The daily prayer by email. Sign-up stays hidden until the key and the list are both set.
+RESEND_API_KEY = os.getenv("RESEND_API_KEY", "")
+RESEND_SEGMENT_ID = os.getenv("RESEND_SEGMENT_ID", "")
+EMAIL_FROM = os.getenv("EMAIL_FROM", "Church Observer <prayer@church.observer>")
+# Many countries require a postal address in emails to a list.
+EMAIL_POSTAL_ADDRESS = os.getenv("EMAIL_POSTAL_ADDRESS", "")
+SITE_URL = os.getenv("SITE_URL", "https://church.observer")
 
 if not DEBUG:
     SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
