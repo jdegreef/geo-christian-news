@@ -19,8 +19,8 @@
 		limit = Infinity
 	}: {
 		facts: Line[];
-		/** The country they are about. */
-		slug: string;
+		/** The country they are about, unless each fact names its own. */
+		slug?: string;
 		/** Give each fact an id. Only for a page with one country on it. */
 		linkable?: boolean;
 		/** Show this many, and the rest when the reader asks. */
@@ -48,6 +48,7 @@
 
 <ul bind:this={list}>
 	{#each facts as fact, i (fact.text)}
+		{const home = $derived(fact.country?.slug ?? slug)}
 		<li
 			class="card"
 			id={linkable ? `fact-${i}` : undefined}
@@ -63,9 +64,11 @@
 			<a class="source" href={fact.source.url}>{fact.source.publisher}, {fact.source.title}</a>
 			<div>
 				<CopyButton text={withSource(fact)} label={m.copy()} />
-				<a class="btn" href={localizeHref(`/countries/${slug}/share?fact=${i}`)}>
-					{m.share_make()}
-				</a>
+				{#if home}
+					<a class="btn" href={localizeHref(`/countries/${home}/share?fact=${fact.place}`)}>
+						{m.share_make()}
+					</a>
+				{/if}
 			</div>
 		</li>
 	{/each}

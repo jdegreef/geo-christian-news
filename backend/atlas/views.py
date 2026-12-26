@@ -70,7 +70,12 @@ def _figure(figure) -> dict:
 
 
 def _line(entry) -> dict:
-    return {"label": entry.label, "text": entry.text, "source": _source(entry.source)}
+    return {
+        "place": entry.order,
+        "label": entry.label,
+        "text": entry.text,
+        "source": _source(entry.source),
+    }
 
 
 def _lines(country, language, kind) -> list[dict]:

@@ -567,3 +567,18 @@ test('a reader makes a picture of a fact, with its source and the photo’s cred
 		page.getByRole('img', { name: /^Nigeria is the only country in the world’s top ten/ })
 	).toBeVisible();
 });
+
+test('a fact on a region or topic page makes a picture of that same fact', async ({ page }) => {
+	for (const address of ['/regions/west-africa', '/topics/persecution']) {
+		await page.goto(address);
+		// Not the first: its place in this list and in its country's own list differ.
+		const card = page
+			.getByRole('listitem')
+			.filter({ has: page.getByRole('link', { name: 'Make a picture' }) })
+			.nth(3);
+		const words = (await card.locator('p').textContent())!.trim();
+		await card.getByRole('link', { name: 'Make a picture' }).click();
+		await expect(page).toHaveURL(/\/countries\/[a-z-]+\/share\?fact=\d+$/);
+		await expect(page.getByRole('img', { name: words, exact: true })).toBeVisible();
+	}
+});
