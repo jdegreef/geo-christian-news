@@ -46,7 +46,8 @@ Files in `backend/content/` load on every deploy.
 - `photos/<slug>.json`: a country's photos in order, each with its credit and licence. The first one leads the page. `photos/home.json` is the home page slideshow. The files are `frontend/static/photos/<slug>/<file>-800.webp` and `-1600.webp`. To make them from full-size photos and a `photos.json` list, run `uv run scripts/import_photos.py <folder> <slug>`.
 - `news/<key>.json`: draft stories. Each is loaded once and then belongs to the editors. To publish, select it in the admin and choose "I have reviewed these: publish them".
 - `places.json`: every country in the world, so news can be about a place that has no page yet.
-- `feeds.json`: the news feeds we look through, each with its publisher and what its `terms` allow.
+- `feeds.json`: the news feeds we look through, each with its publisher and what its `terms` allow. Set `"page": true` for a news page with no RSS whose links carry their date. Leave out `publisher` for a feed that gathers from many sites.
+  - Asked for and not used, because their terms or their sites do not allow it without permission: Vatican News, Orthodox Times, UCA News, ACI Africa, Anglican Communion News Service, UM News, Adventist News Network, Sight Magazine.
 - `search.json`: for each language, the words search ignores and the words it treats as alike.
 
 ### The news desk
