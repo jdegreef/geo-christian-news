@@ -17,7 +17,7 @@ from django.utils import timezone
 
 from . import emails
 from .management.commands import load_content
-from .models import Chapter, Country, Entry, Figure, Lead, Photo, Source, Story
+from .models import Chapter, ChildrensPage, Country, Entry, Figure, Lead, Photo, Source, Story
 
 
 class ContentTests(TestCase):
@@ -40,6 +40,14 @@ class ContentTests(TestCase):
         self.assertTrue(claims)
         self.assertTrue(all(c["source"]["url"].startswith("https://") for c in claims))
         self.assertEqual(len(body["prayers"]), 7)
+
+    def test_the_country_list_carries_each_lead_photo(self):
+        for country in self.client.get("/api/countries/").json():
+            page = self.client.get(f"/api/countries/{country['slug']}/").json()
+            self.assertEqual(country["photo"], page["photos"][0])
+            self.assertTrue(country["photo"]["credit"] and country["photo"]["license"])
+        Photo.objects.all().delete()
+        self.assertIsNone(self.client.get("/api/countries/").json()[0]["photo"])
 
     def test_a_page_is_unfinished_until_its_file_says_otherwise(self):
         self.assertIs(self.nigeria().json()["finished"], False)
@@ -68,6 +76,41 @@ class ContentTests(TestCase):
             self.assertFalse(any("wikipedia" in s["url"] for s in sources))
         with self.assertRaises(IntegrityError), transaction.atomic():
             Chapter.objects.first().passages.create(order=99, text="Unsourced")
+
+    def test_a_history_photo_is_one_of_the_countrys_own(self):
+        chosen = {(c.country.slug, c.photo) for c in Chapter.objects.exclude(photo="")}
+        theirs = set(Photo.objects.values_list("country__slug", "file"))
+        self.assertTrue(chosen)
+        self.assertLessEqual(chosen, theirs)
+        body = self.client.get("/api/countries/ghana/history/").json()
+        shown = [c["photo"]["file"] for c in body["chapters"] if c["photo"]]
+        self.assertIn("navrongo-cathedral", shown)
+
+    def test_childrens_pages_are_sourced_and_their_quiz_can_be_answered(self):
+        listed = self.client.get("/api/children/").json()
+        self.assertTrue(listed)
+        for card in listed:
+            with self.subTest(country=card["slug"]):
+                self.assertIs(card["finished"], False)
+                body = self.client.get(f"/api/countries/{card['slug']}/children/").json()
+                self.assertTrue(body["photo"] and body["capital"] and body["prayer"])
+                self.assertEqual(len(body["figures"]), 2)
+                self.assertGreaterEqual(len(body["facts"]), 5)
+                places = {fact["answer"] for fact in body["facts"]}
+                self.assertGreater(len(places), 1, "The right answer is always in the same place")
+                for fact in body["facts"]:
+                    self.assertTrue(fact["source"]["url"].startswith("https://"))
+                    self.assertEqual(len(set(fact["answers"])), 3)
+                    self.assertLess(fact["answer"], 3)
+        own = set(Photo.objects.values_list("country__slug", "file"))
+        for page in ChildrensPage.objects.select_related("country"):
+            chosen = {page.photo, *page.facts.exclude(photo="").values_list("photo", flat=True)}
+            self.assertLessEqual({(page.country.slug, file) for file in chosen}, own)
+
+    def test_no_childrens_page_in_a_language_without_one(self):
+        self.assertEqual(self.client.get("/api/children/?language=fr").json(), [])
+        response = self.client.get("/api/countries/nigeria/children/?language=fr")
+        self.assertEqual(response.status_code, 404)
 
     def test_no_history_page_in_a_language_without_one(self):
         self.assertEqual(

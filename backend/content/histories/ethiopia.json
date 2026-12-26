@@ -43,6 +43,7 @@
       {
         "period": "400s to 1400s",
         "title": "Monks, books and churches of rock",
+        "photo": "lalibela-courtyard",
         "passages": [
           {
             "text": "Ethiopian tradition tells of nine saints who came from abroad in the late 400s and spread the faith.",
@@ -137,6 +138,7 @@
       {
         "period": "1936 to 1941",
         "title": "Under Italian occupation",
+        "photo": "debre-libanos-cross",
         "passages": [
           {
             "text": "Italy invaded in 1935. Abuna Petros, a bishop, joined the resistance and was captured during an attack on Addis Ababa in July 1936. He was tried in public and shot.",
@@ -200,6 +202,7 @@
       {
         "period": "1991 to today",
         "title": "Divided and reconciled",
+        "photo": "lalibela-priest",
         "passages": [
           {
             "text": "When the Derg fell in 1991 the Orthodox patriarch, Abune Merkorios, went into exile and the church split. The two sides were reconciled in July 2018 and agreed that he would return.",

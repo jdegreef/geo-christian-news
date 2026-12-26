@@ -1,0 +1,94 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "lagos-cathedral-church-of-christ",
+    "capital": "Abuja",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Four neighbours and the sea",
+        "text": "Nigeria is in West Africa. The sea is to the south. On land it has four neighbours: Benin, Niger, Chad and Cameroon.",
+        "source": "natural-earth",
+        "question": "Which of these countries is next door to Nigeria?",
+        "answers": [
+          "Kenya",
+          "Cameroon",
+          "Egypt"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "people",
+        "title": "So many people!",
+        "text": "More people live in Nigeria than in any other country in Africa.",
+        "source": "wb-population",
+        "question": "Which country has the most people in Africa?",
+        "answers": [
+          "Nigeria",
+          "Ghana",
+          "Ethiopia"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "nature",
+        "title": "A very big fish",
+        "text": "At the Argungu fishing festival, crowds of fishermen race into the river with nets and big hollow gourds. In 2026 the biggest fish weighed 59 kilograms.",
+        "source": "guardian-argungu",
+        "question": "What do fishermen carry at the Argungu festival?",
+        "answers": [
+          "Nets and hollow gourds",
+          "Umbrellas",
+          "Drums and flags"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "bible",
+        "title": "A Bible for people who sign",
+        "text": "Many deaf people in Nigeria talk with their hands, in Nigerian Sign Language. In 2025 the first parts of the Bible came out in their language: Matthew and 1 Peter.",
+        "source": "ubs-listing-2025",
+        "question": "Which part of the Bible came out in Nigerian Sign Language in 2025?",
+        "answers": [
+          "Jonah",
+          "Genesis",
+          "Matthew"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "Samuel Ajayi Crowther",
+        "text": "When Ajayi was a boy, slave traders took him from his family. A British ship set him free, and he went to school and became a teacher. He grew up to be a bishop, and he helped put the Bible into Yoruba, the language of his people.",
+        "source": "dacb-crowther-e",
+        "question": "What did Samuel Ajayi Crowther help to do?",
+        "answers": [
+          "Build a railway",
+          "Put the Bible into Yoruba",
+          "Sail around the world"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "church",
+        "title": "Sending helpers to the world",
+        "text": "Churches in Nigeria send people to tell others about Jesus. Nigerian mission groups count about 15,600 missionaries.",
+        "source": "missio-nexus",
+        "photo": "lagos-cathedral-choir",
+        "question": "What do Nigerian mission groups send out?",
+        "answers": [
+          "Missionaries",
+          "Astronauts",
+          "Kings"
+        ],
+        "answer": 0
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Nigeria. Please keep them safe. Help Christians and Muslims to be kind neighbours. Thank you for everyone who shares your love. Amen.",
+    "talk": [
+      "Samuel Ajayi Crowther gave people the Bible in their own language. Why does it help to hear about God in the language you speak at home?",
+      "Who could you be a kind neighbour to this week?"
+    ]
+  }
+}
