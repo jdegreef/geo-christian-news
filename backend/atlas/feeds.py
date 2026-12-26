@@ -15,6 +15,7 @@ from urllib.request import Request, urlopen
 import feedparser
 from django.conf import settings
 from django.utils import timezone
+from django.utils.dateparse import parse_datetime
 
 from .models import Lead
 
@@ -32,11 +33,21 @@ def fetch(url: str) -> bytes:
         return response.read(MAX_BYTES)
 
 
+def _published(entry) -> datetime | None:
+    if when := entry.get("published_parsed") or entry.get("updated_parsed"):
+        return datetime.fromtimestamp(calendar.timegm(when), UTC)
+    # The World Council of Churches gives its date only inside the description.
+    if inside := re.search(r'<time datetime="([^"]+)"', entry.get("summary", "")):
+        when = parse_datetime(inside[1])
+        return when if when and when.tzinfo else None
+    return None
+
+
 def parse(body: bytes, publisher: str) -> list[Lead]:
     """The dated, linked headlines in a feed. Anything else in it is passed over."""
     leads = []
     for entry in feedparser.parse(body).entries:
-        when = entry.get("published_parsed") or entry.get("updated_parsed")
+        when = _published(entry)
         link = entry.get("link", "")
         title = " ".join(html.unescape(re.sub(r"<[^>]+>", "", entry.get("title", ""))).split())
         if when and title and link.startswith(("https://", "http://")) and len(link) <= 500:
@@ -45,7 +56,7 @@ def parse(body: bytes, publisher: str) -> list[Lead]:
                     url=link,
                     title=title[:300],
                     publisher=publisher,
-                    published_at=datetime.fromtimestamp(calendar.timegm(when), UTC),
+                    published_at=when,
                 )
             )
     return leads

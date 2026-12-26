@@ -333,6 +333,15 @@ class FindNewsTests(TestCase):
         self.assertContains(self.look(), "New headlines: 0.")
         self.assertEqual(Lead.objects.get().status, "dismissed")
 
+    def test_a_date_inside_the_description_counts(self):
+        self.feeds["https://b.example/rss"] = (
+            b"<rss version='2.0'><channel><item><title>T</title><link>https://b.example/1</link>"
+            b"<description>&lt;time datetime=&quot;%b&quot;&gt;Today&lt;/time&gt;</description>"
+            b"</item></channel></rss>" % self.now.isoformat().encode()
+        )
+        self.look()
+        self.assertEqual(Lead.objects.get(publisher="b").published_at, self.now)
+
     def test_only_an_editor_can_look(self):
         self.client.post(reverse("admin:atlas_lead_find"))
         self.assertFalse(Lead.objects.exists())
