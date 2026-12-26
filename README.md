@@ -49,6 +49,7 @@ Files in `backend/content/` load on every deploy.
 - `news/<key>.json`: draft stories. Each is loaded once and then belongs to the editors. To publish, select it in the admin and choose "I have reviewed these: publish them".
 - `places.json`: every country in the world, so news can be about a place that has no page yet.
   The home page map is `frontend/src/lib/map.json`, drawn by `scripts/build_map.py`. It shades each country as soon as it has a page. After adding a place, draw the map again.
+- `world/`: figures for every country a source covers, behind `/rankings` and `/needs`. One file for each measure, always from a single source, because figures from different sources don't compare. `regions.json` holds figures counted by continent. Run `uv run scripts/update_world_bank.py` for the latest World Bank figures. Pew's come from the table named in `sources.json`: where Pew prints no count of Christians, ours is its population times its share, and growth compares 2010 with 2020 where Christians were at least a million people and 5% of the population in both years.
 - `feeds.json`: the news feeds we look through, each with its publisher and what its `terms` allow. Set `"page": true` for a news page with no RSS whose links carry their date. Leave out `publisher` for a feed that gathers from many sites.
   - Asked for and not used, because their terms or their sites do not allow it without permission: Vatican News, Orthodox Times, UCA News, ACI Africa, Anglican Communion News Service, UM News, Adventist News Network, Sight Magazine.
 - `search.json`: for each language, the words search ignores and the words it treats as alike.
@@ -59,7 +60,7 @@ Files in `backend/content/` load on every deploy.
 2. **Draft.** Open and read every report you use. Write what happened (`summary`), why it matters (`background`) and how to pray (`prayer`) in our own words, with a link for every fact. A serious claim needs two independent reports; if there is only one, the story says who claims it. Put anything the reviewer should check in `reviewer_note`: readers never see it, but this repository is public, so nothing sensitive belongs there.
 3. **Review.** A person publishes it in the admin. It then shows at `/news`, on the home page, in search, and on the page of each country it names.
 
-`/news` carries a `noindex` tag until the owner decides there is enough news for Google.
+`/news` carries a `noindex` tag until the owner decides there is enough news for Google. So do `/rankings` and `/needs`, until the owner has seen them.
 
 Give each country `"other_names"` in its file ("Kenyan", "DRC"), so search recognises them.
 

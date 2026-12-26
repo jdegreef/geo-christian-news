@@ -12,6 +12,7 @@ from . import emails
 from .models import (
     Chapter,
     ChildrensPage,
+    Country,
     CountryText,
     Entry,
     Figure,
@@ -19,10 +20,16 @@ from .models import (
     Photo,
     PhotoText,
     Story,
+    WorldFigure,
 )
 from .search import KINDS, find
 
 logger = logging.getLogger(__name__)
+
+
+# How many places each ranking shows. Pew's terms allow excerpts, not whole tables.
+RANKINGS = {"christians": 20, "christian_growth": 20, "christian_share": 20, "pressure": 50}
+NEEDS = ("poverty", "literacy", "internet_share")
 
 
 def _language(request) -> str:
@@ -343,6 +350,68 @@ def spread(request):
 def news(request):
     """Published news from the whole world, newest first."""
     return Response(_stories(Story.objects, _language(request)))
+
+
+def _names(language) -> dict[int, str]:
+    """The countries with a page in this language. The website names the others by code."""
+    return dict(CountryText.objects.filter(language=language).values_list("country", "name"))
+
+
+@api_view(["GET"])
+def rankings(request):
+    """The leading countries by each measure. Equal values share a rank."""
+    names = _names(_language(request))
+    lists = {measure: [] for measure in RANKINGS}
+    sources = {}
+    figures = WorldFigure.objects.filter(measure__in=RANKINGS).select_related("country", "source")
+    for figure in figures:
+        rows = lists[figure.measure]
+        sources[figure.measure] = figure.source
+        value = float(figure.value)
+        rank = len(rows) + 1
+        # Open Doors ranks every country apart, by decimals it doesn't publish.
+        if rows and rows[-1]["value"] == value and figure.measure != "pressure":
+            rank = rows[-1]["rank"]
+        if rank > RANKINGS[figure.measure]:
+            continue
+        rows.append(
+            {
+                "rank": rank,
+                "slug": figure.country.slug,
+                "iso2": figure.country.iso2,
+                "name": names.get(figure.country_id),
+                "year": figure.year,
+                "value": value,
+            }
+        )
+    return Response(
+        [
+            {"measure": measure, "source": _source(sources[measure]), "rows": rows}
+            for measure, rows in lists.items()
+            if rows
+        ]
+    )
+
+
+@api_view(["GET"])
+def needs(request):
+    """Every country's figures for poverty, reading and internet use, and church workers
+    by continent. A figure we don't have is left out."""
+    names = _names(_language(request))
+    places = {
+        c.pk: {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk), "figures": {}}
+        for c in Country.objects.all()
+    }
+    sources, regions = {}, {}
+    figures = WorldFigure.objects.filter(measure__in=[*NEEDS, "people_per_priest"])
+    for figure in figures.select_related("source"):
+        sources[figure.measure] = _source(figure.source)
+        shown = {"year": figure.year, "value": float(figure.value)}
+        if figure.country_id:
+            places[figure.country_id]["figures"][figure.measure] = shown
+        else:
+            regions[figure.region] = shown
+    return Response({"places": list(places.values()), "regions": regions, "sources": sources})
 
 
 @api_view(["GET"])

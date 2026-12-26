@@ -1085,6 +1085,18 @@
     "url": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
     "terms": "Public domain. Credit is welcome but not required."
   },
+  "wb-poverty": {
+    "title": "People living on less than $3.00 a day (2021 prices), % of population",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "fides-2026": {
+    "title": "Catholic Church Statistics 2026, from the Church’s Book of Statistics",
+    "publisher": "Agenzia Fides",
+    "url": "https://www.fides.va/content/dam/fides/archive/en/attachments/view/file/Catholic_Church_Statistics_2026-ENG.pdf",
+    "terms": "CC BY 4.0: reuse allowed with credit to Agenzia Fides."
+  },
   "acts-2": {
     "title": "Acts of the Apostles, chapter 2",
     "publisher": "New American Bible, on the Vatican website",
