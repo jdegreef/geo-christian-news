@@ -30,6 +30,87 @@ export interface Line {
 	label: string;
 	text: string;
 	source: Source;
+	/** On a page about more than one country, the one this is about. */
+	country?: Named;
+}
+
+export interface Named {
+	slug: string;
+	name: string;
+}
+
+/** Any country in the world, whether or not it has a page. */
+export interface WorldPlace extends Place {
+	has_page: boolean;
+	region: string | null;
+	/** Its next day in "Pray for the world", counted from 1 January 1970. */
+	day: number | null;
+}
+
+export type Tradition = 'catholic' | 'protestant' | 'orthodox';
+
+/** What readers can browse every country by. */
+export interface Browse {
+	places: (WorldPlace & {
+		tradition: Tradition | null;
+		christians: number | null;
+		figures: Record<string, YearValue | undefined>;
+	})[];
+	/** Where each comes from: "tradition", "christians" and the needs. */
+	sources: Record<string, Source>;
+}
+
+/** A region or topic in a list. */
+export interface RegionCard extends Named {
+	/** Search engines may list the page. */
+	finished: boolean;
+}
+
+export interface TopicCard extends Named {
+	headline: string;
+	summary: string;
+	/** Search engines may list the page. */
+	finished: boolean;
+	photo: Photo | null;
+	/** The country the photo is from, which names its folder. */
+	photo_country: string;
+}
+
+interface Total {
+	value: number;
+	year: number;
+	/** How many of the region's countries have a figure to add. */
+	countries: number;
+	source: Source;
+}
+
+/** A part of the world, on its own page. */
+export interface RegionPage extends RegionCard {
+	/** The name after "in", such as "the Caribbean". */
+	in_sentence: string;
+	/** What its map shows: west, south, east and north, in degrees. */
+	view: [number, number, number, number];
+	places: WorldPlace[];
+	population: Total | null;
+	christians: Total | null;
+	largest: (WorldPlace & { value: number })[];
+	traditions: { tradition: Tradition; countries: number; source: Source }[];
+	/** `rank` counts the whole world. */
+	pressure: (WorldPlace & { value: number; rank: number; source: Source })[];
+	milestones: Milestone[];
+	facts: Line[];
+	prayer: { day: number; in_sentence: string; title: string; text: string } | null;
+	stories: Story[];
+}
+
+/** Everything the site has on one subject. */
+export interface TopicPage extends TopicCard {
+	ranking: Ranking | null;
+	facts: Line[];
+	history: Line[];
+	milestones: Milestone[];
+	prayers: { country: Named; title: string; text: string }[];
+	stories: Story[];
 }
 
 /** A moment in the spread of Christianity, for the animated map. */
@@ -117,6 +198,7 @@ export interface CountryFacts {
 }
 
 export interface Country extends CountryCard {
+	region: Named | null;
 	/** There is a page at /countries/<slug>/children. */
 	has_childrens_page: boolean;
 	summary: string;

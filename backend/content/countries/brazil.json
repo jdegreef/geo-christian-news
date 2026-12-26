@@ -103,11 +103,13 @@
         {
           "label": "1910",
           "text": "An Italian missionary starts the Christian Congregation, a Pentecostal church, among immigrants in São Paulo.",
+          "topics": ["mission"],
           "source": "pew-pentecostal-brazil"
         },
         {
           "label": "1911",
           "text": "Swedish missionaries start the church in Belém that becomes the Assemblies of God.",
+          "topics": ["mission", "growth"],
           "source": "pew-pentecostal-brazil"
         },
         {
@@ -134,26 +136,32 @@
       "fact": [
         {
           "text": "Brazil had about 168 million Christians in 2020. Only the United States had more.",
+          "topics": ["growth"],
           "source": "pew-global-change"
         },
         {
           "text": "In a 2024 survey, 46% of Brazilian adults were Catholic, 29% Protestant and 15% had no religion.",
+          "topics": ["unity"],
           "source": "pew-latin-america"
         },
         {
           "text": "13% of Brazilian adults were raised Catholic and are now Protestant (2024).",
+          "topics": ["growth"],
           "source": "pew-latin-america"
         },
         {
           "text": "98% of Brazilian adults believe in God (2024).",
+          "topics": ["worship"],
           "source": "pew-latin-america"
         },
         {
           "text": "76% of Brazilian adults pray at least once a day (2024).",
+          "topics": ["worship"],
           "source": "pew-latin-america"
         },
         {
           "text": "79% of Brazilian adults say religion is very important in their lives (2024).",
+          "topics": ["worship"],
           "source": "pew-latin-america"
         },
         {
@@ -166,6 +174,7 @@
         },
         {
           "text": "Protestants grew from 15% of Brazilians in the 2000 census to 22% in 2010.",
+          "topics": ["growth"],
           "source": "pew-brazil"
         },
         {
@@ -174,6 +183,7 @@
         },
         {
           "text": "About 28 million people in Brazil had no religion in 2020.",
+          "topics": ["growth"],
           "source": "pew-global-change"
         }
       ],
@@ -184,15 +194,18 @@
         },
         {
           "title": "For unity",
-          "text": "Pray for Catholics, Pentecostals and other Protestants to honour one another, in families as well as in public life."
+          "text": "Pray for Catholics, Pentecostals and other Protestants to honour one another, in families as well as in public life.",
+          "topics": ["unity"]
         },
         {
           "title": "For the poor",
-          "text": "Pray for families in poor city districts and the dry countryside, and for the churches that serve them."
+          "text": "Pray for families in poor city districts and the dry countryside, and for the churches that serve them.",
+          "topics": ["care"]
         },
         {
           "title": "For peace in the cities",
-          "text": "Pray for places troubled by gangs and violence, for those who grieve, and for young people to be kept safe."
+          "text": "Pray for places troubled by gangs and violence, for those who grieve, and for young people to be kept safe.",
+          "topics": ["peace"]
         },
         {
           "title": "For Indigenous peoples",
@@ -204,7 +217,8 @@
         },
         {
           "title": "For workers sent out",
-          "text": "Brazilian Christians serve in many countries. Pray for their safety, their families and their work."
+          "text": "Brazilian Christians serve in many countries. Pray for their safety, their families and their work.",
+          "topics": ["mission"]
         }
       ]
     }

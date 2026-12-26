@@ -73,11 +73,13 @@
         {
           "label": "1784",
           "text": "Korean scholars who read Christian books send one of their number to Peking, where he is baptised. Lay people found the church.",
+          "topics": ["growth"],
           "source": "vatican-korea-1984"
         },
         {
           "label": "1791 to 1866",
           "text": "Wave after wave of persecution. About ten thousand Catholics die in less than a century.",
+          "topics": ["persecution"],
           "source": "vatican-korea-1984"
         },
         {
@@ -88,21 +90,25 @@
         {
           "label": "1884",
           "text": "Presbyterian missionaries arrive. Koreans already have the New Testament in their own language.",
+          "topics": ["bible", "mission"],
           "source": "wcc-pck"
         },
         {
           "label": "1907",
           "text": "Revival in Pyongyang spreads across the country.",
+          "topics": ["growth"],
           "source": "pew-pentecostal-korea"
         },
         {
           "label": "1910 to 1945",
           "text": "Under Japanese rule, Christians are pressed to worship at Shinto shrines.",
+          "topics": ["persecution"],
           "source": "wcc-prok"
         },
         {
           "label": "1919",
           "text": "Christians are about 1% of Koreans, yet 16 of the 33 signers of the Declaration of Independence.",
+          "topics": ["peace"],
           "source": "pew-pentecostal-korea"
         },
         {
@@ -123,6 +129,7 @@
         {
           "label": "1960s and 1970s",
           "text": "Many Christians stand at the front of the struggle for democracy and human rights.",
+          "topics": ["peace"],
           "source": "wcc-korea"
         },
         {
@@ -139,18 +146,22 @@
       "fact": [
         {
           "text": "In 1900, only 1% of Koreans were Christian.",
+          "topics": ["growth"],
           "source": "pew-korea"
         },
         {
           "text": "The Christian share of South Korea’s people held steady at 32% from 2010 to 2020.",
+          "topics": ["growth"],
           "source": "pew-composition"
         },
         {
           "text": "48% of South Koreans had no religion in 2020, up from 41% in 2010. Buddhists fell from 26% to 19%.",
+          "topics": ["growth"],
           "source": "pew-composition"
         },
         {
           "text": "Catholics grew from 5% of South Koreans in 1985 to 11% in 2005.",
+          "topics": ["growth"],
           "source": "pew-korea"
         },
         {
@@ -163,10 +174,12 @@
         },
         {
           "text": "By 1988, Yoido Full Gospel Church in Seoul was the world’s largest congregation, with more than 500,000 members.",
+          "topics": ["growth"],
           "source": "pew-pentecostal-korea"
         },
         {
           "text": "Korean churches have sent thousands of missionaries to all parts of the world.",
+          "topics": ["mission"],
           "source": "wcc-korea"
         },
         {
@@ -185,7 +198,8 @@
       "prayers": [
         {
           "title": "For the church",
-          "text": "Thank God for the prayer and courage of Korea’s first Christians. Ask that today’s churches would share their love for Scripture."
+          "text": "Thank God for the prayer and courage of Korea’s first Christians. Ask that today’s churches would share their love for Scripture.",
+          "topics": ["bible"]
         },
         {
           "title": "For the young",
@@ -193,7 +207,8 @@
         },
         {
           "title": "For North Korea",
-          "text": "Pray for the people of the North, for believers who must stay hidden, and for families kept apart to meet again."
+          "text": "Pray for the people of the North, for believers who must stay hidden, and for families kept apart to meet again.",
+          "topics": ["persecution"]
         },
         {
           "title": "For trust",
@@ -209,7 +224,8 @@
         },
         {
           "title": "For missionaries",
-          "text": "Thank God for the thousands sent out from Korea. Pray for their health, their children and the people they serve."
+          "text": "Thank God for the thousands sent out from Korea. Pray for their health, their children and the people they serve.",
+          "topics": ["mission"]
         }
       ]
     }

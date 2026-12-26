@@ -106,6 +106,7 @@
         {
           "label": "1529",
           "text": "Ahmad ibn Ibrahim’s invasion begins. Many churches and monasteries are destroyed by 1543.",
+          "topics": ["persecution"],
           "source": "smarthistory-ethiopia"
         },
         {
@@ -116,21 +117,25 @@
         {
           "label": "1840",
           "text": "The whole Bible is printed in Amharic.",
+          "topics": ["bible"],
           "source": "dacb-abu-rumi"
         },
         {
           "label": "1899",
           "text": "The whole Bible is printed in Oromo.",
+          "topics": ["bible"],
           "source": "dacb-onesimos"
         },
         {
           "label": "1936",
           "text": "Italian forces shoot Abuna Petros in Addis Ababa.",
+          "topics": ["persecution"],
           "source": "dacb-petros"
         },
         {
           "label": "1937",
           "text": "Italian troops massacre monks and pilgrims at Debre Libanos.",
+          "topics": ["persecution"],
           "source": "lrb-debre-libanos"
         },
         {
@@ -141,22 +146,26 @@
         {
           "label": "1979",
           "text": "Patriarch Theophilos is killed under the Derg.",
+          "topics": ["persecution"],
           "source": "dacb-tewoflos"
         },
         {
           "label": "1982",
           "text": "The Derg closes all 14 congregations of the Meserete Kristos Church.",
+          "topics": ["persecution"],
           "source": "gameo-mkc"
         },
         {
           "label": "2018",
           "text": "The Orthodox Church heals a split that began in 1991.",
+          "topics": ["unity"],
           "source": "wcc-ethiopia-schism"
         }
       ],
       "fact": [
         {
           "text": "Ethiopia had about 73 million Christians in 2020, the eighth-largest Christian population in the world.",
+          "topics": ["growth"],
           "source": "pew-global-change",
           "moment": { "prayer": 0, "photo": "lalibela-cross-roof" }
         },
@@ -166,11 +175,13 @@
         },
         {
           "text": "At the last census to report religion, in 2007, 44% of Ethiopians were Ethiopian Orthodox, 34% Sunni Muslim and 19% evangelical or Pentecostal.",
+          "topics": ["unity", "neighbours"],
           "source": "irf-ethiopia",
           "moment": { "prayer": 3, "photo": "addis-ababa-entoto-maryam" }
         },
         {
           "text": "Ethiopia had about 36 million Orthodox Christians in 2010, up from about 3 million in 1910.",
+          "topics": ["growth"],
           "source": "pew-ethiopia-orthodox"
         },
         {
@@ -179,18 +190,22 @@
         },
         {
           "text": "78% of Orthodox Ethiopians say they go to church every week.",
+          "topics": ["worship"],
           "source": "pew-ethiopia-orthodox"
         },
         {
           "text": "98% of Orthodox Ethiopians say religion is very important to them.",
+          "topics": ["worship"],
           "source": "pew-ethiopia-orthodox"
         },
         {
           "text": "87% of Orthodox Ethiopians fast during holy times such as Lent. Among Orthodox Christians in Central and Eastern Europe the typical (median) figure is 27%.",
+          "topics": ["worship"],
           "source": "pew-ethiopia-orthodox"
         },
         {
           "text": "57% of Orthodox Ethiopians say they tithe.",
+          "topics": ["worship"],
           "source": "pew-ethiopia-orthodox"
         },
         {
@@ -203,11 +218,13 @@
         },
         {
           "text": "East Oromo, spoken by about 10.8 million people, received its first full Bible in 2025.",
+          "topics": ["bible"],
           "source": "ubs-listing-2025",
           "moment": { "prayer": 4, "photo": "lalibela-courtyard" }
         },
         {
           "text": "Open Doors ranks Ethiopia 36th on its 2026 World Watch List, with a pressure score of 70 out of 100.",
+          "topics": ["persecution"],
           "source": "open-doors-2026",
           "moment": { "prayer": 5, "photo": "debre-libanos-cross" }
         }
@@ -219,23 +236,28 @@
         },
         {
           "title": "For unity among Christians",
-          "text": "Pray for respect and kindness between Orthodox, evangelical and Catholic believers."
+          "text": "Pray for respect and kindness between Orthodox, evangelical and Catholic believers.",
+          "topics": ["unity"]
         },
         {
           "title": "For peace",
-          "text": "Pray for an end to fighting, for people forced from their homes, and for neighbours of different peoples to forgive one another."
+          "text": "Pray for an end to fighting, for people forced from their homes, and for neighbours of different peoples to forgive one another.",
+          "topics": ["peace"]
         },
         {
           "title": "For Muslim and Christian neighbours",
-          "text": "Pray for honest friendship and for calm wherever there is tension."
+          "text": "Pray for honest friendship and for calm wherever there is tension.",
+          "topics": ["neighbours"]
         },
         {
           "title": "For Scripture in every language",
-          "text": "Thank God for new Bible translations. Pray for people hearing Scripture in their own language for the first time."
+          "text": "Thank God for new Bible translations. Pray for people hearing Scripture in their own language for the first time.",
+          "topics": ["bible"]
         },
         {
           "title": "For believers under pressure",
-          "text": "Pray for Christians rejected by family or community because of their faith. Ask God for courage, and for friends to stand with them."
+          "text": "Pray for Christians rejected by family or community because of their faith. Ask God for courage, and for friends to stand with them.",
+          "topics": ["persecution"]
         },
         {
           "title": "For the young",

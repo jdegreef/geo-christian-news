@@ -122,6 +122,7 @@ class StoryAdmin(admin.ModelAdmin):
     list_display = ["headline", "language", "date", "status", "sources", "reviewed_by"]
     list_filter = ["status", "language", ("countries", admin.RelatedOnlyFieldListFilter)]
     autocomplete_fields = ["countries"]
+    filter_horizontal = ["topics"]
     readonly_fields = ["status", "reviewed_by", "reviewed_at"]
     inlines = [StoryLinkInline]
     actions = ["publish", "unpublish"]

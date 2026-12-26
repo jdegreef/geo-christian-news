@@ -78,26 +78,31 @@
         {
           "label": "1631",
           "text": "The sultan of Mombasa turns on the Christians, and 288 are killed for their faith.",
+          "topics": ["persecution"],
           "source": "dacb-mombasa-martyrs"
         },
         {
           "label": "1844",
           "text": "Johann Ludwig Krapf arrives in Mombasa.",
+          "topics": ["mission"],
           "source": "dacb-krapf"
         },
         {
           "label": "1846",
           "text": "Krapf and Johannes Rebmann open a mission at Rabai.",
+          "topics": ["mission"],
           "source": "dacb-rebmann"
         },
         {
           "label": "1875",
           "text": "Freretown is founded near Mombasa for people freed from slavery.",
+          "topics": ["peace"],
           "source": "dacb-price"
         },
         {
           "label": "1895",
           "text": "The Africa Inland Mission begins work.",
+          "topics": ["mission"],
           "source": "aim-history"
         },
         {
@@ -113,6 +118,7 @@
         {
           "label": "1937",
           "text": "The East African Revival holds its first Kenyan convention, at Kabete.",
+          "topics": ["growth"],
           "source": "dacb-kariuki"
         },
         {
@@ -128,11 +134,13 @@
         {
           "label": "1990",
           "text": "Bishop Alexander Muge, a critic of the government, dies in a car crash after threats.",
+          "topics": ["peace"],
           "source": "hrw-kenya-1992"
         },
         {
           "label": "2015",
           "text": "Al-Shabaab gunmen kill 148 people at a university in Garissa.",
+          "topics": ["persecution"],
           "source": "hrw-garissa"
         }
       ],
@@ -144,6 +152,7 @@
         },
         {
           "text": "Protestants are Kenya’s largest Christian group: 15.8 million people, or 33% of the population, in the 2019 census.",
+          "topics": ["unity"],
           "source": "census-kenya-2019"
         },
         {
@@ -156,6 +165,7 @@
         },
         {
           "text": "3.3 million Kenyans belonged to African Instituted Churches, which Africans founded, in the 2019 census.",
+          "topics": ["unity"],
           "source": "census-kenya-2019"
         },
         {
@@ -164,6 +174,7 @@
         },
         {
           "text": "The Christian share of Kenya’s population rose from 83.1% in 2010 to 85.7% in 2020.",
+          "topics": ["growth"],
           "source": "pew-composition"
         },
         {
@@ -173,11 +184,13 @@
         },
         {
           "text": "Kenya’s two main Christian health networks count 998 health facilities and institutions between them.",
+          "topics": ["care"],
           "source": "ccih-assets",
           "moment": { "prayer": 3, "photo": "nairobi-consolata" }
         },
         {
           "text": "Open Doors places Kenya 54th in the world for pressure on Christians in 2026, just outside its top 50.",
+          "topics": ["persecution"],
           "source": "open-doors-2026",
           "moment": { "prayer": 2, "photo": "mombasa-memorial-cathedral" }
         }
@@ -193,11 +206,13 @@
         },
         {
           "title": "For the north and the coast",
-          "text": "Pray for peace and friendship between Muslims and Christians, and for believers who live as a small minority."
+          "text": "Pray for peace and friendship between Muslims and Christians, and for believers who live as a small minority.",
+          "topics": ["neighbours"]
         },
         {
           "title": "For health workers",
-          "text": "Pray for the staff of Christian hospitals and clinics, and for the families who depend on them."
+          "text": "Pray for the staff of Christian hospitals and clinics, and for the families who depend on them.",
+          "topics": ["care"]
         },
         {
           "title": "For rain and harvests",
@@ -205,7 +220,8 @@
         },
         {
           "title": "For leaders and justice",
-          "text": "Pray for leaders who refuse bribes, and for courts and police that treat rich and poor alike."
+          "text": "Pray for leaders who refuse bribes, and for courts and police that treat rich and poor alike.",
+          "topics": ["peace"]
         },
         {
           "title": "For the young",

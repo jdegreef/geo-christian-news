@@ -95,6 +95,7 @@
         {
           "label": "About 294",
           "text": "Anthony goes to live alone with God in the desert near the Red Sea.",
+          "topics": ["worship"],
           "source": "dacb-anthony"
         },
         {
@@ -105,6 +106,7 @@
         {
           "label": "346",
           "text": "Pachomius dies. More than 5,000 monks live in the communities he started.",
+          "topics": ["worship"],
           "source": "dacb-pachomius"
         },
         {
@@ -115,16 +117,19 @@
         {
           "label": "642",
           "text": "Arab armies conquer Egypt. Long periods of peace are broken by times of persecution.",
+          "topics": ["persecution", "neighbours"],
           "source": "wcc-coptic"
         },
         {
           "label": "1854",
           "text": "American missionaries begin what becomes the Evangelical Presbyterian Church.",
+          "topics": ["mission"],
           "source": "wcc-epc-egypt"
         },
         {
           "label": "1911",
           "text": "Lillian Trasher opens a home for abandoned children in Assiut.",
+          "topics": ["care"],
           "source": "dacb-trasher"
         },
         {
@@ -135,16 +140,19 @@
         {
           "label": "1960",
           "text": "Samuel Habib becomes the first director of a Coptic Evangelical service to the poor.",
+          "topics": ["care"],
           "source": "dacb-habib"
         },
         {
           "label": "1973",
           "text": "Pope Paul VI and the Coptic pope, Shenouda III, sign a common declaration of faith.",
+          "topics": ["unity"],
           "source": "vatican-tawadros"
         },
         {
           "label": "2017",
           "text": "Pope Francis visits the Coptic pope, Tawadros II, in Cairo.",
+          "topics": ["unity"],
           "source": "vatican-tawadros"
         }
       ],
@@ -167,6 +175,7 @@
         },
         {
           "text": "In the 1927 census, 8.3% of people in Egypt were Christian. In 1996 it was 5.7%.",
+          "topics": ["growth"],
           "source": "pew-egypt"
         },
         {
@@ -179,6 +188,7 @@
         },
         {
           "text": "The Copts are descended from the ancient Egyptians. Their old language, Coptic, is still used in church.",
+          "topics": ["worship"],
           "source": "wcc-coptic"
         },
         {
@@ -187,14 +197,17 @@
         },
         {
           "text": "Open Doors ranks Egypt 42nd on its 2026 list of countries where Christians face the most persecution.",
+          "topics": ["persecution"],
           "source": "open-doors-2026"
         },
         {
           "text": "Building new churches is still restricted in Egypt, Open Doors reports, although the president has promised a church in every new neighbourhood.",
+          "topics": ["persecution"],
           "source": "open-doors-egypt"
         },
         {
           "text": "Most trouble for Christians happens at village and neighbourhood level, mainly in rural Upper Egypt, Open Doors reports.",
+          "topics": ["persecution"],
           "source": "open-doors-egypt"
         }
       ],
@@ -205,23 +218,28 @@
         },
         {
           "title": "For those under pressure",
-          "text": "Pray for Christians who face threats or unfair treatment, above all in poor and rural places. Ask God to guard them."
+          "text": "Pray for Christians who face threats or unfair treatment, above all in poor and rural places. Ask God to guard them.",
+          "topics": ["persecution"]
         },
         {
           "title": "For those who grieve",
-          "text": "Pray for families who have lost loved ones to attacks on Christians. Ask God to comfort them and heal their fear."
+          "text": "Pray for families who have lost loved ones to attacks on Christians. Ask God to comfort them and heal their fear.",
+          "topics": ["persecution"]
         },
         {
           "title": "For neighbours",
-          "text": "Thank God for Muslims and Christians who protect and help one another. Pray for more such friendships."
+          "text": "Thank God for Muslims and Christians who protect and help one another. Pray for more such friendships.",
+          "topics": ["neighbours"]
         },
         {
           "title": "For monks and nuns",
-          "text": "Pray for those who live a life of prayer in the desert, and for the many pilgrims who visit them."
+          "text": "Pray for those who live a life of prayer in the desert, and for the many pilgrims who visit them.",
+          "topics": ["worship"]
         },
         {
           "title": "For those who serve",
-          "text": "Pray for church schools, clinics and homes for children, and for all who work with the poor."
+          "text": "Pray for church schools, clinics and homes for children, and for all who work with the poor.",
+          "topics": ["care"]
         },
         {
           "title": "For leaders",

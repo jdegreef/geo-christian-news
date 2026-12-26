@@ -90,6 +90,7 @@
         {
           "label": "1738",
           "text": "Georg Schmidt, a Moravian, founds the mission later called Genadendal among the Khoikhoi.",
+          "topics": ["mission"],
           "source": "dacb-schmidt"
         },
         {
@@ -100,16 +101,19 @@
         {
           "label": "1799",
           "text": "Johannes van der Kemp becomes the first missionary among the Xhosa.",
+          "topics": ["mission"],
           "source": "dacb-vanderkemp"
         },
         {
           "label": "1821",
           "text": "Ntsikana dies. This Xhosa prophet leaves the first hymns written in his language.",
+          "topics": ["worship"],
           "source": "dacb-ntsikana"
         },
         {
           "label": "1824",
           "text": "Robert Moffat founds a mission at Kuruman. His work helps make Tswana a written language.",
+          "topics": ["mission"],
           "source": "dacb-moffat"
         },
         {
@@ -120,11 +124,13 @@
         {
           "label": "1857",
           "text": "The Dutch Reformed synod allows separate services by race. A separate church follows in 1881.",
+          "topics": ["peace"],
           "source": "wcc-urcsa"
         },
         {
           "label": "1892",
           "text": "Mangena Mokone leaves the Methodists over racial separation and founds the Ethiopian Church.",
+          "topics": ["peace"],
           "source": "dacb-mokone"
         },
         {
@@ -140,21 +146,25 @@
         {
           "label": "1960",
           "text": "Albert Luthuli, a Zulu Christian and leader of the ANC, is awarded the Nobel Peace Prize.",
+          "topics": ["peace"],
           "source": "dacb-luthuli"
         },
         {
           "label": "1963",
           "text": "Beyers Naudé, a Dutch Reformed minister, founds the Christian Institute to work against apartheid.",
+          "topics": ["peace"],
           "source": "dacb-naude"
         },
         {
           "label": "1986",
           "text": "The Dutch Reformed Church rejects racism and opens its membership to all.",
+          "topics": ["peace"],
           "source": "wcc-drc-sa"
         },
         {
           "label": "1994",
           "text": "Two churches once kept apart by race unite as the Uniting Reformed Church.",
+          "topics": ["unity", "peace"],
           "source": "wcc-urcsa"
         }
       ],
@@ -165,6 +175,7 @@
         },
         {
           "text": "7.8% of South Africans follow traditional African religions, 1.6% are Muslim and 1.1% Hindu. 2.9% have no religion (2022 census).",
+          "topics": ["neighbours"],
           "source": "census-south-africa-2022"
         },
         {
@@ -181,6 +192,7 @@
         },
         {
           "text": "The Christian share rose slightly, from 84.3% in 2010 to 85.3% in 2020.",
+          "topics": ["growth"],
           "source": "pew-composition"
         },
         {
@@ -189,6 +201,7 @@
         },
         {
           "text": "By 1990, South Africa had more than 6,000 independent African Pentecostal churches.",
+          "topics": ["growth"],
           "source": "pew-pentecostal-south-africa"
         },
         {
@@ -203,11 +216,13 @@
       "prayers": [
         {
           "title": "For the church",
-          "text": "Thank God for the singing, prayer and courage of South Africa’s churches. Ask that they would be one in Christ."
+          "text": "Thank God for the singing, prayer and courage of South Africa’s churches. Ask that they would be one in Christ.",
+          "topics": ["unity"]
         },
         {
           "title": "For healing",
-          "text": "The wounds of apartheid are still felt. Pray for truth, justice and friendship across race and language."
+          "text": "The wounds of apartheid are still felt. Pray for truth, justice and friendship across race and language.",
+          "topics": ["peace"]
         },
         {
           "title": "For those without work",
@@ -215,11 +230,13 @@
         },
         {
           "title": "For safety",
-          "text": "Pray for homes and streets free from violence, and for women and children to be protected."
+          "text": "Pray for homes and streets free from violence, and for women and children to be protected.",
+          "topics": ["peace"]
         },
         {
           "title": "For those who are sick",
-          "text": "Pray for people living with HIV and tuberculosis, and for the clinics and churches that care for them."
+          "text": "Pray for people living with HIV and tuberculosis, and for the clinics and churches that care for them.",
+          "topics": ["care"]
         },
         {
           "title": "For leaders",

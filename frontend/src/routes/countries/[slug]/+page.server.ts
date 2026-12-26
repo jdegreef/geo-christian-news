@@ -1,5 +1,6 @@
 import { utcDay } from '#lib/dates.svelte.ts';
 import { api } from '#lib/server/api.ts';
+import { whereNext } from '#lib/server/next.ts';
 import type { Country, CountryCard } from '#lib/types.ts';
 
 export const load = async ({ fetch, params }) => {
@@ -7,5 +8,5 @@ export const load = async ({ fetch, params }) => {
 		api<Country>(fetch, `countries/${encodeURIComponent(params.slug)}/`),
 		api<CountryCard[]>(fetch, 'countries/')
 	]);
-	return { country, countries, day: utcDay() };
+	return { country, countries, where: whereNext(country.slug, countries), day: utcDay() };
 };

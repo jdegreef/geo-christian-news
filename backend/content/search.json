@@ -8,6 +8,7 @@
       "who", "why", "will", "with"
     ],
     "kinds": {
+      "topic": "region regions",
       "story": "news stories",
       "fact": "facts statistics sermon",
       "history": "history timeline",

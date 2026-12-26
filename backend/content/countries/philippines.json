@@ -85,16 +85,19 @@
         {
           "label": "1565",
           "text": "Augustinian missionaries arrive with the Spanish.",
+          "topics": ["mission"],
           "source": "wcc-ifi"
         },
         {
           "label": "1637",
           "text": "Lawrence Ruiz, a layman from Manila, dies for his faith in Japan. He becomes the first Filipino martyr.",
+          "topics": ["persecution"],
           "source": "vatican-ruiz"
         },
         {
           "label": "1872",
           "text": "Three Filipino priests are put to death. Their deaths stir the call for independence.",
+          "topics": ["peace"],
           "source": "wcc-ifi"
         },
         {
@@ -115,11 +118,13 @@
         {
           "label": "1948",
           "text": "Several Protestant churches unite as the United Church of Christ in the Philippines.",
+          "topics": ["unity"],
           "source": "wcc-uccp"
         },
         {
           "label": "1963",
           "text": "The National Council of Churches is formed.",
+          "topics": ["unity"],
           "source": "wcc-philippines"
         },
         {
@@ -145,6 +150,7 @@
         },
         {
           "text": "In a 2026 survey, 76% of Filipino adults were Catholic, 12% Protestant and 3% other Christians.",
+          "topics": ["unity"],
           "source": "pew-philippines"
         },
         {
@@ -153,14 +159,17 @@
         },
         {
           "text": "99% of Filipino adults believe in God (2024).",
+          "topics": ["worship"],
           "source": "pew-philippines"
         },
         {
           "text": "79% of Filipino adults pray every day: 77% of Catholics and 88% of Protestants (2024).",
+          "topics": ["worship"],
           "source": "pew-philippines"
         },
         {
           "text": "82% of Filipino adults say the Bible should have a great deal or a fair amount of influence on the country’s laws (2024).",
+          "topics": ["bible"],
           "source": "pew-philippines"
         },
         {
@@ -181,6 +190,7 @@
         },
         {
           "text": "Muslims were 6.5% of the population in 2020.",
+          "topics": ["neighbours"],
           "source": "pew-composition"
         }
       ],
@@ -195,11 +205,13 @@
         },
         {
           "title": "For those who face storms",
-          "text": "Pray for people living with typhoons, floods and earthquakes, and for churches that shelter and rebuild."
+          "text": "Pray for people living with typhoons, floods and earthquakes, and for churches that shelter and rebuild.",
+          "topics": ["care"]
         },
         {
           "title": "For Mindanao",
-          "text": "Pray for peace and trust between Christians, Muslims and Indigenous peoples in the south."
+          "text": "Pray for peace and trust between Christians, Muslims and Indigenous peoples in the south.",
+          "topics": ["neighbours", "peace"]
         },
         {
           "title": "For the poor",

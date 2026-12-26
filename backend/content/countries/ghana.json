@@ -89,31 +89,37 @@
         {
           "label": "1828",
           "text": "The Basel Mission arrives.",
+          "topics": ["mission"],
           "source": "jacb-2021"
         },
         {
           "label": "1831",
           "text": "A Bible study group begins at Cape Coast.",
+          "topics": ["bible"],
           "source": "methodist-timeline"
         },
         {
           "label": "1839",
           "text": "Thomas Birch Freeman reaches Kumasi, the Asante capital.",
+          "topics": ["mission"],
           "source": "dacb-freeman"
         },
         {
           "label": "1843",
           "text": "West Indian Christians settle at Akropong.",
+          "topics": ["mission"],
           "source": "springer-basel"
         },
         {
           "label": "1847",
           "text": "The Bremen Mission begins work among the Ewe.",
+          "topics": ["mission"],
           "source": "dacb-aku"
         },
         {
           "label": "1871",
           "text": "The whole Bible is printed in Twi.",
+          "topics": ["bible"],
           "source": "dacb-christaller"
         },
         {
@@ -124,6 +130,7 @@
         {
           "label": "1914",
           "text": "The prophet William Wadé Harris preaches in the south-west.",
+          "topics": ["growth"],
           "source": "dacb-harris"
         },
         {
@@ -145,11 +152,13 @@
       "fact": [
         {
           "text": "About 71% of Ghana’s people were Christian and 20% Muslim in the 2021 census.",
+          "topics": ["neighbours"],
           "source": "irf-ghana",
           "moment": { "prayer": 2, "photo": "cape-coast-christ-church" }
         },
         {
           "text": "Pentecostals and Charismatics make up 44% of Ghana’s Christians. Other Protestants are 24%, Catholics 14% and other Christians 18% (2021 census).",
+          "topics": ["unity"],
           "source": "irf-ghana",
           "moment": { "prayer": 1, "photo": "accra-wesley" }
         },
@@ -163,10 +172,12 @@
         },
         {
           "text": "The Christian share of Ghana’s population held steady at about 71% from 2010 to 2020.",
+          "topics": ["growth"],
           "source": "pew-composition"
         },
         {
           "text": "More than eight in ten Christians in Ghana fast during Lent, in a survey published in 2010.",
+          "topics": ["worship"],
           "source": "pew-africa-commitment"
         },
         {
@@ -175,16 +186,19 @@
         },
         {
           "text": "The Christian Health Association of Ghana’s network counts 374 health facilities and institutions, 107 of them hospitals.",
+          "topics": ["care"],
           "source": "ccih-assets",
           "moment": { "prayer": 3, "photo": "cape-coast-st-francis" }
         },
         {
           "text": "Dagaare, spoken by about 924,000 people in Ghana, received its first full Bible in 2025.",
+          "topics": ["bible"],
           "source": "ubs-report-2025",
           "moment": { "prayer": 4, "photo": "navrongo-interior" }
         },
         {
           "text": "The Asante Twi Bible came out in Braille for the first time in 2025.",
+          "topics": ["bible"],
           "source": "ubs-report-2025"
         },
         {
@@ -193,6 +207,7 @@
         },
         {
           "text": "Three in ten people in Ghana aged 6 and over cannot read and write in any language (2021 census).",
+          "topics": ["bible"],
           "source": "census-ghana-2021"
         }
       ],
@@ -203,23 +218,28 @@
         },
         {
           "title": "For unity",
-          "text": "Pray for Pentecostal, Catholic, Presbyterian, Methodist and other churches to honour one another and serve their towns together."
+          "text": "Pray for Pentecostal, Catholic, Presbyterian, Methodist and other churches to honour one another and serve their towns together.",
+          "topics": ["unity"]
         },
         {
           "title": "For Muslim and Christian neighbours",
-          "text": "Thank God for families and streets where both live in peace. Ask him to guard that friendship."
+          "text": "Thank God for families and streets where both live in peace. Ask him to guard that friendship.",
+          "topics": ["neighbours"]
         },
         {
           "title": "For Christian hospitals and clinics",
-          "text": "Pray for nurses, doctors and patients in the church-run hospitals and clinics, and for care that reaches the poor."
+          "text": "Pray for nurses, doctors and patients in the church-run hospitals and clinics, and for care that reaches the poor.",
+          "topics": ["care"]
         },
         {
           "title": "For readers of the Bible",
-          "text": "Many languages are spoken in Ghana. Pray for new readers of Scripture in their own language, and for adults learning to read."
+          "text": "Many languages are spoken in Ghana. Pray for new readers of Scripture in their own language, and for adults learning to read.",
+          "topics": ["bible"]
         },
         {
           "title": "For leaders",
-          "text": "Pray for wise and honest leaders in government and in the church, and for fair, peaceful elections."
+          "text": "Pray for wise and honest leaders in government and in the church, and for fair, peaceful elections.",
+          "topics": ["peace"]
         },
         {
           "title": "For the young",

@@ -28,11 +28,95 @@ class Source(models.Model):
         return f"{self.publisher}: {self.title}"
 
 
+class Region(models.Model):
+    """A part of the world, such as West Africa. Every country is in one."""
+
+    slug = models.SlugField(unique=True)
+    order = models.PositiveSmallIntegerField()
+    view = models.JSONField(
+        help_text="What its map shows: west, south, east and north, in degrees."
+    )
+
+    class Meta:
+        ordering = ["order"]
+
+    def __str__(self):
+        return self.slug
+
+
+class RegionText(models.Model):
+    region = models.ForeignKey(Region, on_delete=models.CASCADE, related_name="texts")
+    language = models.CharField(max_length=10)
+    name = models.CharField(max_length=100)
+    in_sentence = models.CharField(
+        max_length=100, help_text='The name after "in", such as "the Caribbean".'
+    )
+    finished = models.BooleanField(
+        default=False, help_text="Search engines may list this page. Set in its content file."
+    )
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=["region", "language"], name="one_region_text_per_language"
+            )
+        ]
+
+    def __str__(self):
+        return f"{self.name} ({self.language})"
+
+
+class Topic(models.Model):
+    """A subject, such as the Bible, that gathers what the site has on it from every country.
+
+    Facts, history lines and prayers name their topics in the content files.
+    """
+
+    slug = models.SlugField(unique=True)
+    order = models.PositiveSmallIntegerField()
+    photo = models.CharField(
+        max_length=200, help_text="One of a country's photos, as kenya/file-name, to lead the page."
+    )
+    measure = models.CharField(
+        max_length=30, blank=True, help_text="The ranking to show on the page, if one fits."
+    )
+
+    class Meta:
+        ordering = ["order"]
+
+    def __str__(self):
+        return self.slug
+
+
+class TopicText(models.Model):
+    topic = models.ForeignKey(Topic, on_delete=models.CASCADE, related_name="texts")
+    language = models.CharField(max_length=10)
+    name = models.CharField(max_length=100)
+    headline = models.CharField(max_length=200)
+    summary = models.TextField()
+    finished = models.BooleanField(
+        default=False, help_text="Search engines may list this page. Set in its content file."
+    )
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=["topic", "language"], name="one_topic_text_per_language"
+            )
+        ]
+
+    def __str__(self):
+        return f"{self.name} ({self.language})"
+
+
 class Country(models.Model):
     """A place in the world. It has a page in each language it has a CountryText for."""
 
     slug = models.SlugField(unique=True)
     iso2 = models.CharField(max_length=2, unique=True)
+    region = models.ForeignKey(
+        Region, null=True, blank=True, on_delete=models.SET_NULL, related_name="countries"
+    )
 
     class Meta:
         ordering = ["slug"]
@@ -72,6 +156,9 @@ class Figure(models.Model):
     class Measure(models.TextChoices):
         CHRISTIANS = "christians", "Number of Christians"
         CHRISTIAN_SHARE = "christian_share", "Christian share of population (%)"
+        CATHOLIC_SHARE = "catholic_share", "Catholic share of population (%)"
+        PROTESTANT_SHARE = "protestant_share", "Protestant share of population (%)"
+        ORTHODOX_SHARE = "orthodox_share", "Orthodox share of population (%)"
         MUSLIM_SHARE = "muslim_share", "Muslim share of population (%)"
         CHRISTIAN_GROWTH = "christian_growth", "Growth in Christians, 2010 to 2020 (%)"
         MUSLIM_GROWTH = "muslim_growth", "Growth in Muslims, 2010 to 2020 (%)"
@@ -178,6 +265,7 @@ class Entry(models.Model):
     moment_photo = models.SlugField(
         blank=True, help_text="The file name of the country's photo to show with this fact."
     )
+    topics = models.JSONField(default=list, blank=True, help_text="The topics it belongs to.")
 
     class Meta:
         ordering = ["order"]
@@ -270,6 +358,10 @@ class Milestone(models.Model):
     year = models.PositiveSmallIntegerField(
         help_text="Used to divide the map into periods. Readers see `when`, which can be vaguer."
     )
+    region = models.ForeignKey(
+        Region, null=True, blank=True, on_delete=models.SET_NULL, related_name="milestones"
+    )
+    topics = models.JSONField(default=list, blank=True, help_text="The topics it belongs to.")
     when = models.CharField(max_length=50)
     place = models.CharField(max_length=80)
     latitude = models.FloatField(null=True, blank=True)
@@ -311,6 +403,7 @@ class Prayer(models.Model):
     weekday = models.PositiveSmallIntegerField(help_text="0 is Sunday, 6 is Saturday.")
     title = models.CharField(max_length=120)
     text = models.TextField()
+    topics = models.JSONField(default=list, blank=True, help_text="The topics it belongs to.")
 
     class Meta:
         ordering = ["weekday"]
@@ -485,6 +578,7 @@ class Story(models.Model):
     key = models.SlugField(max_length=100)
     language = models.CharField(max_length=10)
     countries = models.ManyToManyField(Country, related_name="stories")
+    topics = models.ManyToManyField(Topic, blank=True, related_name="stories")
     date = models.DateField()
     headline = models.CharField(max_length=200)
     summary = models.TextField(help_text="What happened, and who says so.")

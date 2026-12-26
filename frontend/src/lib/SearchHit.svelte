@@ -13,7 +13,7 @@
 {/snippet}
 
 <!-- A country is its own title; everything else says which country it is about. -->
-{#if hit.type !== 'country'}
+{#if hit.country && hit.type !== 'country'}
 	<small>
 		{placeName(hit.country, getLocale())}{#if hit.date}, {shortDate(
 				hit.date

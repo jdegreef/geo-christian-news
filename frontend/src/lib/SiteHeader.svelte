@@ -12,7 +12,11 @@
 	let nav: HTMLElement;
 	let toggle: HTMLButtonElement;
 
-	const isActive = (path: string) => (page.route.id ?? '').startsWith(path);
+	const isActive = (path: string) => {
+		// A region's page is part of the countries section.
+		const here = (page.route.id ?? '').replace(/^\/regions/, '/countries');
+		return here.startsWith(path);
+	};
 
 	afterNavigate(() => {
 		open = false;
@@ -161,8 +165,11 @@
 			padding-block: 0.5rem 1rem;
 			border-block-start: 1px solid var(--border);
 		}
+		/* On a short screen the menu scrolls by itself, because the bar stays put. */
 		.links.open {
 			display: flex;
+			max-height: calc(100dvh - 4.1rem);
+			overflow-y: auto;
 		}
 		.links a {
 			gap: 0.75rem;

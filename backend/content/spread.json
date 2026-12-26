@@ -5,6 +5,7 @@
       31.78,
       35.22
     ],
+    "region": "middle-east",
     "sources": [
       "acts-2"
     ],
@@ -22,6 +23,7 @@
       36.2,
       36.16
     ],
+    "region": "middle-east",
     "sources": [
       "acts-11"
     ],
@@ -39,6 +41,7 @@
       35.1,
       33.4
     ],
+    "region": "southern-europe",
     "sources": [
       "acts-11",
       "wcc-cyprus"
@@ -57,6 +60,7 @@
       41.01,
       24.28
     ],
+    "region": "southern-europe",
     "sources": [
       "acts-16"
     ],
@@ -74,6 +78,7 @@
       10.2,
       76.2
     ],
+    "region": "south-asia",
     "sources": [
       "wcc-malankara"
     ],
@@ -91,6 +96,7 @@
       41.9,
       12.5
     ],
+    "region": "southern-europe",
     "sources": [
       "acts-28"
     ],
@@ -108,6 +114,7 @@
       31.2,
       29.92
     ],
+    "region": "middle-east",
     "sources": [
       "wcc-coptic"
     ],
@@ -125,6 +132,7 @@
       37.16,
       38.79
     ],
+    "region": "middle-east",
     "sources": [
       "wcc-assyrian"
     ],
@@ -141,6 +149,10 @@
     "at": [
       45.76,
       4.84
+    ],
+    "region": "western-europe",
+    "topics": [
+      "persecution"
     ],
     "sources": [
       "vatican-irenaeus"
@@ -159,6 +171,7 @@
       36.85,
       10.32
     ],
+    "region": "north-africa",
     "sources": [
       "vatican-tertullian"
     ],
@@ -176,6 +189,7 @@
       33.09,
       44.58
     ],
+    "region": "middle-east",
     "sources": [
       "wcc-assyrian"
     ],
@@ -193,6 +207,7 @@
       40.16,
       44.29
     ],
+    "region": "central-asia-and-caucasus",
     "sources": [
       "vatican-armenia"
     ],
@@ -210,6 +225,7 @@
       41.84,
       44.72
     ],
+    "region": "central-asia-and-caucasus",
     "sources": [
       "vatican-georgia",
       "ot-georgia"
@@ -228,6 +244,7 @@
       14.13,
       38.72
     ],
+    "region": "east-africa",
     "sources": [
       "dacb-frumentius"
     ],
@@ -245,6 +262,7 @@
       54.35,
       -6.65
     ],
+    "region": "northern-europe",
     "sources": [
       "wcc-ireland"
     ],
@@ -262,6 +280,7 @@
       18.22,
       30.74
     ],
+    "region": "north-africa",
     "sources": [
       "dacb-sudan"
     ],
@@ -278,6 +297,10 @@
     "at": [
       51.28,
       1.08
+    ],
+    "region": "northern-europe",
+    "topics": [
+      "mission"
     ],
     "sources": [
       "wcc-england",
@@ -297,6 +320,7 @@
       34.27,
       108.94
     ],
+    "region": "east-asia",
     "sources": [
       "wcc-china",
       "wcc-assyrian"
@@ -315,6 +339,10 @@
       50.55,
       9.67
     ],
+    "region": "western-europe",
+    "topics": [
+      "mission"
+    ],
     "sources": [
       "vatican-boniface"
     ],
@@ -331,6 +359,10 @@
     "at": [
       55.75,
       9.42
+    ],
+    "region": "northern-europe",
+    "topics": [
+      "mission"
     ],
     "sources": [
       "wcc-denmark"
@@ -349,6 +381,11 @@
       49.1,
       17.4
     ],
+    "region": "eastern-europe",
+    "topics": [
+      "bible",
+      "mission"
+    ],
     "sources": [
       "vatican-slavs"
     ],
@@ -366,6 +403,7 @@
       43.36,
       27.13
     ],
+    "region": "eastern-europe",
     "sources": [
       "vatican-gniezno",
       "vatican-slavs"
@@ -384,6 +422,7 @@
       52.53,
       17.6
     ],
+    "region": "eastern-europe",
     "sources": [
       "vatican-slavs"
     ],
@@ -401,6 +440,7 @@
       50.45,
       30.52
     ],
+    "region": "eastern-europe",
     "sources": [
       "wcc-russia",
       "vatican-gniezno"
@@ -419,6 +459,7 @@
       34.27,
       108.94
     ],
+    "region": "east-asia",
     "faded": true,
     "sources": [
       "vatican-asia"
@@ -437,6 +478,7 @@
       47.79,
       18.74
     ],
+    "region": "eastern-europe",
     "sources": [
       "vatican-hungary"
     ],
@@ -454,6 +496,7 @@
       64.25,
       -21.13
     ],
+    "region": "northern-europe",
     "sources": [
       "wcc-iceland"
     ],
@@ -471,6 +514,7 @@
       63.43,
       10.4
     ],
+    "region": "northern-europe",
     "sources": [
       "wcc-norway"
     ],
@@ -488,6 +532,7 @@
       36.85,
       10.32
     ],
+    "region": "north-africa",
     "faded": true,
     "sources": [
       "vatican-libya"
@@ -506,6 +551,7 @@
       39.9,
       116.4
     ],
+    "region": "east-asia",
     "sources": [
       "vatican-montecorvino",
       "vatican-taiwan"
@@ -524,6 +570,7 @@
       54.69,
       25.28
     ],
+    "region": "northern-europe",
     "sources": [
       "vatican-lithuania"
     ],
@@ -541,6 +588,7 @@
       39.9,
       116.4
     ],
+    "region": "east-asia",
     "faded": true,
     "sources": [
       "vatican-asia"
@@ -559,6 +607,7 @@
       -6.27,
       14.24
     ],
+    "region": "central-africa",
     "sources": [
       "dacb-afonso",
       "vatican-luanda"
@@ -576,6 +625,10 @@
     "at": [
       18.9,
       -71.2
+    ],
+    "region": "caribbean",
+    "topics": [
+      "peace"
     ],
     "sources": [
       "vatican-america",
@@ -595,6 +648,7 @@
       18.22,
       30.74
     ],
+    "region": "north-africa",
     "faded": true,
     "sources": [
       "dacb-sudan",
@@ -614,6 +668,7 @@
       10.3,
       123.9
     ],
+    "region": "southeast-asia",
     "sources": [
       "vn-philippines",
       "wcc-philippines"
@@ -632,6 +687,7 @@
       19.43,
       -99.13
     ],
+    "region": "mexico-and-central-america",
     "sources": [
       "vatican-tlaxcala",
       "vatican-mexico"
@@ -650,6 +706,7 @@
       33.2,
       129.6
     ],
+    "region": "east-asia",
     "sources": [
       "vn-japan"
     ],
@@ -667,6 +724,7 @@
       -23.55,
       -46.63
     ],
+    "region": "south-america",
     "sources": [
       "vn-anchieta"
     ],
@@ -683,6 +741,10 @@
     "at": [
       -12.05,
       -77.04
+    ],
+    "region": "south-america",
+    "topics": [
+      "bible"
     ],
     "sources": [
       "vn-turibius",
@@ -702,6 +764,7 @@
       39.9,
       116.4
     ],
+    "region": "east-asia",
     "sources": [
       "vatican-ricci"
     ],
@@ -719,6 +782,7 @@
       37.21,
       -76.78
     ],
+    "region": "north-america",
     "sources": [
       "wcc-episcopal-usa"
     ],
@@ -735,6 +799,10 @@
     "at": [
       33.2,
       129.6
+    ],
+    "region": "east-asia",
+    "topics": [
+      "persecution"
     ],
     "faded": true,
     "sources": [
@@ -754,6 +822,7 @@
       46.81,
       -71.21
     ],
+    "region": "north-america",
     "sources": [
       "vn-quebec"
     ],
@@ -771,6 +840,7 @@
       11.03,
       79.85
     ],
+    "region": "south-asia",
     "sources": [
       "wcc-india-lutheran"
     ],
@@ -788,6 +858,7 @@
       18.34,
       -64.93
     ],
+    "region": "caribbean",
     "sources": [
       "wcc-moravian-family"
     ],
@@ -805,6 +876,7 @@
       -34.03,
       19.55
     ],
+    "region": "southern-africa",
     "sources": [
       "wcc-moravian-africa"
     ],
@@ -821,6 +893,11 @@
     "at": [
       17.99,
       -76.79
+    ],
+    "region": "caribbean",
+    "topics": [
+      "peace",
+      "mission"
     ],
     "sources": [
       "wcc-jamaica"
@@ -839,6 +916,7 @@
       37.57,
       126.98
     ],
+    "region": "east-asia",
     "sources": [
       "vatican-korea-1984",
       "vatican-korea-2014"
@@ -857,6 +935,7 @@
       -33.87,
       151.21
     ],
+    "region": "oceania",
     "sources": [
       "wcc-australia"
     ],
@@ -873,6 +952,10 @@
     "at": [
       8.48,
       -13.23
+    ],
+    "region": "west-africa",
+    "topics": [
+      "mission"
     ],
     "sources": [
       "wcc-sierra-leone"
@@ -891,6 +974,7 @@
       57.79,
       -152.41
     ],
+    "region": "north-america",
     "sources": [
       "wcc-orthodox-america"
     ],
@@ -908,6 +992,7 @@
       -17.55,
       -149.56
     ],
+    "region": "oceania",
     "sources": [
       "wcc-tahiti"
     ],
@@ -924,6 +1009,11 @@
     "at": [
       23.13,
       113.26
+    ],
+    "region": "east-asia",
+    "topics": [
+      "bible",
+      "mission"
     ],
     "sources": [
       "cd-morrison"
@@ -942,6 +1032,10 @@
       16.84,
       96.17
     ],
+    "region": "southeast-asia",
+    "topics": [
+      "mission"
+    ],
     "sources": [
       "wcc-myanmar"
     ],
@@ -958,6 +1052,10 @@
     "at": [
       -35.18,
       174.08
+    ],
+    "region": "oceania",
+    "topics": [
+      "mission"
     ],
     "sources": [
       "wcc-new-zealand"
@@ -976,6 +1074,10 @@
       -18.88,
       47.5
     ],
+    "region": "east-africa",
+    "topics": [
+      "persecution"
+    ],
     "sources": [
       "wcc-madagascar"
     ],
@@ -992,6 +1094,10 @@
     "at": [
       -13.83,
       -171.77
+    ],
+    "region": "oceania",
+    "topics": [
+      "mission"
     ],
     "sources": [
       "wcc-samoa"
@@ -1010,6 +1116,10 @@
       -18.14,
       178.44
     ],
+    "region": "oceania",
+    "topics": [
+      "mission"
+    ],
     "sources": [
       "wcc-fiji"
     ],
@@ -1027,6 +1137,7 @@
       -4.05,
       39.67
     ],
+    "region": "east-africa",
     "sources": [
       "dacb-krapf",
       "dacb-kenya-survey"
@@ -1045,6 +1156,10 @@
       7.16,
       3.35
     ],
+    "region": "west-africa",
+    "topics": [
+      "bible"
+    ],
     "sources": [
       "dacb-crowther-e"
     ],
@@ -1061,6 +1176,10 @@
     "at": [
       2.0,
       99.0
+    ],
+    "region": "southeast-asia",
+    "topics": [
+      "mission"
     ],
     "sources": [
       "wcc-batak"
@@ -1079,6 +1198,7 @@
       -9.47,
       147.16
     ],
+    "region": "oceania",
     "sources": [
       "wcc-papua"
     ],
@@ -1095,6 +1215,10 @@
     "at": [
       33.2,
       129.6
+    ],
+    "region": "east-asia",
+    "topics": [
+      "persecution"
     ],
     "sources": [
       "vn-japan"
@@ -1113,6 +1237,10 @@
       0.31,
       32.58
     ],
+    "region": "east-africa",
+    "topics": [
+      "persecution"
+    ],
     "sources": [
       "dacb-uganda"
     ],
@@ -1130,6 +1258,11 @@
       34.05,
       -118.24
     ],
+    "region": "north-america",
+    "topics": [
+      "growth",
+      "mission"
+    ],
     "sources": [
       "wcc-pentecostal"
     ],
@@ -1144,6 +1277,9 @@
   {
     "year": 1910,
     "at": null,
+    "topics": [
+      "growth"
+    ],
     "sources": [
       "pew-christianity-2011"
     ],
@@ -1161,6 +1297,10 @@
       5.2,
       -3.74
     ],
+    "region": "west-africa",
+    "topics": [
+      "growth"
+    ],
     "sources": [
       "dacb-harris"
     ],
@@ -1175,6 +1315,9 @@
   {
     "year": 2020,
     "at": null,
+    "topics": [
+      "growth"
+    ],
     "sources": [
       "pew-global-change"
     ],

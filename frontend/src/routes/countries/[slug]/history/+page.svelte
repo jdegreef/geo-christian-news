@@ -3,6 +3,7 @@
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
+	import WhereNext from '#lib/WhereNext.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
@@ -166,6 +167,8 @@
 		</p>
 	</article>
 </div>
+
+<WhereNext {...data.where} page="/history" />
 
 <style>
 	.layout {

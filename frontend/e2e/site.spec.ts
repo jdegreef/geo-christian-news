@@ -68,7 +68,7 @@ test('a country page shows its words and figures, and an unknown one is a 404', 
 test('the menu reaches every section, and opens and closes on a phone', async ({ page }) => {
 	await page.goto('/');
 	const menu = page.getByRole('navigation', { name: 'Main menu' });
-	for (const name of ['Countries', 'News', 'Compare', 'Pray', 'Facts', 'About']) {
+	for (const name of ['Countries', 'Topics', 'News', 'Compare', 'Pray', 'Facts', 'About']) {
 		await menu.getByRole('link', { name }).click();
 		await expect(menu.getByRole('link', { name })).toHaveAttribute('aria-current', 'page');
 		await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
@@ -333,6 +333,71 @@ test('a reader watches Christianity spread, takes over, and checks a source', as
 	await expect(place).toHaveText('The whole world');
 	await map.getByRole('button', { name: 'Play again' }).click();
 	await expect(place).toHaveText('Jerusalem');
+});
+
+test('a reader browses by region, opens one, and goes on to a country and the next', async ({
+	page
+}) => {
+	await page.goto('/regions');
+	await expect(page).toHaveURL(/\/countries\?by=region$/);
+	const groups = page.locator('.groups > li');
+	await expect(groups).toHaveCount(19);
+	// Every country is in a group. One with no page yet opens its day of prayer.
+	await expect(groups.locator('li a')).toHaveCount(199);
+	await expect(page.getByRole('link', { name: 'Senegal' })).toHaveAttribute('href', /\/pray\?day=/);
+	await page.getByRole('link', { name: 'West Africa' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('West Africa');
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await expect(page.getByRole('group', { name: 'Map of West Africa' })).toBeVisible();
+	await page.getByRole('heading', { name: 'Ghana' }).getByRole('link').click();
+	const next = page.locator('#next');
+	await expect(next.getByRole('link', { name: 'More of West Africa' })).toBeVisible();
+	await expect(next.locator('h3 a').first()).toHaveText('Nigeria');
+	await next.getByRole('link', { name: /^Next: India/ }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('India');
+	expect((await page.goto('/regions/atlantis'))?.status()).toBe(404);
+});
+
+test('countries can be grouped by tradition, size and need, and the last leads to the first', async ({
+	page
+}) => {
+	await page.goto('/countries');
+	const ways = page.getByRole('navigation', { name: 'Browse countries by' });
+	const group = (name: string) => page.locator('.groups > li').filter({ hasText: name });
+	await ways.getByRole('link', { name: 'Tradition' }).click();
+	await expect(group('Mostly Orthodox').getByRole('link', { name: 'Ethiopia' })).toBeVisible();
+	await ways.getByRole('link', { name: 'Size of the church' }).click();
+	await expect(
+		group('100 million Christians or more').getByRole('link', { name: 'Brazil' })
+	).toBeVisible();
+	await ways.getByRole('link', { name: 'Need' }).click();
+	await expect(group('All three').getByRole('link', { name: 'Nigeria' })).toBeVisible();
+	await page.goto('/countries?by=nonsense');
+	await expect(page.locator('main li h2').first()).toHaveText('Brazil');
+	await page.goto('/countries/united-states');
+	await expect(page.getByRole('link', { name: 'Next: Brazil' })).toBeVisible();
+	await page.goto('/countries/nigeria/history');
+	await page.getByRole('link', { name: /^Next:/ }).click();
+	await expect(page).toHaveURL(/\/history$/);
+});
+
+test('a topic gathers facts, history and prayer from many countries', async ({ page, request }) => {
+	await page.goto('/topics');
+	await expect(page.locator('main img[alt]:not([alt=""])')).toHaveCount(9);
+	await expect(page.locator('main .credit a[href^="https"]').first()).toBeVisible();
+	await page.getByRole('link', { name: 'The Bible in every language' }).click();
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	const facts = page.locator('#facts li:visible');
+	await expect(facts).toHaveCount(6);
+	await expect(facts.first().locator('.source')).toHaveAttribute('href', /^https:/);
+	await expect(page.locator('#history li').first()).toContainText('Moravia');
+	await page.locator('#pray').getByRole('link', { name: 'India' }).click();
+	await expect(page).toHaveURL(/\/countries\/india#pray$/);
+	await page.goto('/topics/persecution');
+	await expect(page.locator('#ranking li').first()).toContainText('North Korea');
+	expect((await page.goto('/topics/nonsense'))?.status()).toBe(404);
+	const sitemap = await (await request.get('/sitemap.xml')).text();
+	expect(sitemap).not.toMatch(/\/(topics|regions)/);
 });
 
 test('every country card has a photo with its credit', async ({ page }) => {

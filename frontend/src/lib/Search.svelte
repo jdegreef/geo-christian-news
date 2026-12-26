@@ -197,7 +197,7 @@
 						{/each}
 					</a>
 				{/each}
-				{#each found?.hits ?? [] as hit, n (`${hit.country.slug}#${hit.anchor}`)}
+				{#each found?.hits ?? [] as hit, n (hitHref(hit))}
 					{const i = $derived(n + (found?.named.length ?? 0))}
 					<a
 						id="find-{i}"
