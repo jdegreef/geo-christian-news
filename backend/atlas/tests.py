@@ -15,7 +15,7 @@ from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
-from . import emails
+from . import emails, feeds
 from .management.commands import load_content
 from .models import Chapter, ChildrensPage, Country, Entry, Figure, Lead, Photo, Source, Story
 
@@ -458,6 +458,8 @@ def feed(*items):
 
 
 class FindNewsTests(TestCase):
+    real_feeds = staticmethod(feeds.feeds)
+
     def setUp(self):
         self.now = timezone.now() - timedelta(minutes=1)
         self.feeds = {
@@ -509,6 +511,34 @@ class FindNewsTests(TestCase):
         )
         self.look()
         self.assertEqual(Lead.objects.get(publisher="b").published_at, self.now)
+
+    def test_a_page_with_dates_in_its_links_can_stand_in_for_a_feed(self):
+        day = f"{self.now:%Y/%m/%d}"
+        body = (
+            f'<a class="x" href="/news/{day}/one.html"><img src="a.jpg"></a>'
+            f'<a href="/news/{day}/one.html">One &amp;\n two</a><a href="/about">About</a>'
+        )
+        listed = {"publisher": "P", "url": "https://p.example/news", "page": True}
+        (lead,) = feeds.parse(body.encode(), listed)
+        self.assertEqual(
+            (lead.title, lead.url), ("One & two", f"https://p.example/news/{day}/one.html")
+        )
+
+    def test_a_gathered_feed_credits_each_site_and_drops_repeats_and_adverts(self):
+        later = timezone.now() + timedelta(hours=9)
+        body = feed(
+            ("Peace , they said", "https://www.one.example/a", later),
+            ("Peace , they said", "https://two.example/a", later),
+            ("#ADVERT#", "https://two.example/b", later),
+        )
+        (lead,) = feeds.parse(body, {"url": "https://g.example"})
+        self.assertEqual((lead.title, lead.publisher), ("Peace, they said", "one.example"))
+        self.assertLessEqual(lead.published_at, timezone.now())
+
+    def test_every_feed_states_its_terms(self):
+        for listed in self.real_feeds():
+            self.assertTrue(listed["terms"], listed["url"])
+            self.assertTrue(listed["url"].startswith("https://"))
 
     def test_only_an_editor_can_look(self):
         self.client.post(reverse("admin:atlas_lead_find"))
