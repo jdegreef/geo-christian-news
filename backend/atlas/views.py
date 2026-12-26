@@ -31,9 +31,13 @@ def _figure(figure) -> dict:
     }
 
 
+def _line(entry) -> dict:
+    return {"label": entry.label, "text": entry.text, "source": _source(entry.source)}
+
+
 def _lines(country, language, kind) -> list[dict]:
     entries = country.entries.filter(language=language, kind=kind).select_related("source")
-    return [{"label": e.label, "text": e.text, "source": _source(e.source)} for e in entries]
+    return [_line(e) for e in entries]
 
 
 def _text_or_404(slug, language) -> CountryText:
@@ -237,5 +241,27 @@ def prayers(request):
                 "prayers": _prayers(text.country, language),
             }
             for text in texts
+        ]
+    )
+
+
+@api_view(["GET"])
+def facts(request):
+    """Every country's sermon facts, for the countries that have some in this language."""
+    language = _language(request)
+    lines = {}
+    entries = Entry.objects.filter(kind=Entry.Kind.FACT, language=language)
+    for entry in entries.select_related("source"):
+        lines.setdefault(entry.country_id, []).append(_line(entry))
+    texts = CountryText.objects.filter(language=language, country__in=lines)
+    return Response(
+        [
+            {
+                "slug": text.country.slug,
+                "name": text.name,
+                "finished": text.finished,
+                "facts": lines[text.country_id],
+            }
+            for text in texts.select_related("country").order_by("name")
         ]
     )

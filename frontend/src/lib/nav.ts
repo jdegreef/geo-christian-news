@@ -6,5 +6,6 @@ export const SECTIONS: { path: string; label: () => string; icon: IconName; hue:
 	{ path: '/countries', label: m.nav_countries, icon: 'globe', hue: 'indigo' },
 	{ path: '/compare', label: m.nav_compare, icon: 'bars', hue: 'cypress' },
 	{ path: '/pray', label: m.nav_pray, icon: 'heart', hue: 'oxblood' },
+	{ path: '/facts', label: m.nav_facts, icon: 'quote', hue: 'ochre' },
 	{ path: '/about', label: m.nav_about, icon: 'info', hue: 'slate' }
 ];
