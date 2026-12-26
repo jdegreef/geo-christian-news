@@ -41,6 +41,14 @@ class ContentTests(TestCase):
         self.assertTrue(all(c["source"]["url"].startswith("https://") for c in claims))
         self.assertEqual(len(body["prayers"]), 7)
 
+    def test_the_country_list_carries_each_lead_photo(self):
+        for country in self.client.get("/api/countries/").json():
+            page = self.client.get(f"/api/countries/{country['slug']}/").json()
+            self.assertEqual(country["photo"], page["photos"][0])
+            self.assertTrue(country["photo"]["credit"] and country["photo"]["license"])
+        Photo.objects.all().delete()
+        self.assertIsNone(self.client.get("/api/countries/").json()[0]["photo"])
+
     def test_a_page_is_unfinished_until_its_file_says_otherwise(self):
         self.assertIs(self.nigeria().json()["finished"], False)
         command = load_content.Command()

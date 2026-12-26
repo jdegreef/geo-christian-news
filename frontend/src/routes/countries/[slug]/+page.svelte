@@ -3,6 +3,7 @@
 	import FactList from '#lib/FactList.svelte';
 	import Gallery from '#lib/Gallery.svelte';
 	import HundredPeople from '#lib/HundredPeople.svelte';
+	import JumpNav from '#lib/JumpNav.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
@@ -110,6 +111,19 @@
 		).values()
 	]);
 
+	const jumps = $derived(
+		[
+			{ id: 'numbers', text: m.numbers(), show: true },
+			{ id: 'photos', text: m.photos(), show: gallery.length },
+			{ id: 'news', text: m.nav_news(), show: country.stories.length },
+			{ id: 'pray', text: m.nav_pray(), show: country.prayers.length },
+			{ id: 'history', text: m.search_history(), show: country.history.length },
+			{ id: 'facts', text: m.nav_facts(), show: country.facts.length },
+			{ id: 'compare', text: m.nav_compare(), show: true },
+			{ id: 'sources', text: m.sources(), show: true }
+		].filter((jump) => jump.show)
+	);
+
 	const today = localDay(() => data.day);
 </script>
 
@@ -139,7 +153,9 @@
 	<section class="band"><div class="plain col">{@render words()}</div></section>
 {/if}
 
-<section class="section">
+<JumpNav items={jumps} />
+
+<section id="numbers" class="section">
 	<div class="col">
 		<div class="section-head"><h2>{m.numbers()}</h2></div>
 		<div class="numbers">
@@ -158,7 +174,7 @@
 </section>
 
 {#if gallery.length}
-	<section class="section">
+	<section id="photos" class="section">
 		<div class="col">
 			<div class="section-head"><h2>{m.gallery()}</h2></div>
 			<Gallery photos={gallery} {folder} label={m.gallery()} />
@@ -167,7 +183,7 @@
 {/if}
 
 {#if country.stories.length}
-	<section class="section band">
+	<section id="news" class="section band">
 		<div class="col">
 			<div class="section-head"><h2>{m.news()}</h2></div>
 			<StoryList stories={country.stories} />
@@ -176,7 +192,7 @@
 {/if}
 
 {#if country.prayers.length}
-	<section class={['section', { band: !country.stories.length }]}>
+	<section id="pray" class={['section', { band: !country.stories.length }]}>
 		<div class="col">
 			<div class="section-head"><h2>{m.pray()}</h2></div>
 			<PrayerWeek prayers={country.prayers} today={today.weekday} linkable />
@@ -185,7 +201,7 @@
 {/if}
 
 {#if country.history.length}
-	<section class="section">
+	<section id="history" class="section">
 		<div class="col">
 			<div class="section-head">
 				<h2>{m.history()}</h2>
@@ -208,7 +224,7 @@
 {/if}
 
 {#if country.facts.length}
-	<section class="section band">
+	<section id="facts" class="section band">
 		<div class="col">
 			<div class="section-head">
 				<div>
@@ -222,7 +238,7 @@
 	</section>
 {/if}
 
-<section class="section">
+<section id="compare" class="section">
 	<div class="col">
 		<div class="section-head">
 			<h2>{m.compare()}</h2>
@@ -232,7 +248,7 @@
 	</div>
 </section>
 
-<section class="section band">
+<section id="sources" class="section band">
 	<div class="col">
 		<div class="section-head">
 			<div>

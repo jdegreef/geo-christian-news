@@ -62,6 +62,22 @@ def _prayers(country, language) -> list[dict]:
     return list(country.prayers.filter(language=language).values("weekday", "title", "text"))
 
 
+def _photo(text) -> dict:
+    photo = text.photo
+    return {
+        "file": photo.file,
+        "width": photo.width,
+        "height": photo.height,
+        "focus": photo.focus,
+        "alt": text.alt,
+        "caption": text.caption,
+        "credit": photo.credit,
+        "license": photo.license,
+        "license_url": photo.license_url,
+        "source_url": photo.source_url,
+    }
+
+
 def _photos(country, language) -> list[dict]:
     """A country's photos, or the home page's if `country` is None."""
     texts = (
@@ -69,21 +85,20 @@ def _photos(country, language) -> list[dict]:
         .select_related("photo")
         .order_by("photo__order")
     )
-    return [
-        {
-            "file": t.photo.file,
-            "width": t.photo.width,
-            "height": t.photo.height,
-            "focus": t.photo.focus,
-            "alt": t.alt,
-            "caption": t.caption,
-            "credit": t.photo.credit,
-            "license": t.photo.license,
-            "license_url": t.photo.license_url,
-            "source_url": t.photo.source_url,
-        }
-        for t in texts
-    ]
+    return [_photo(t) for t in texts]
+
+
+def _lead_photos(language) -> dict[int, dict]:
+    """Each country's first photo, by the country's id."""
+    texts = (
+        PhotoText.objects.filter(photo__country__isnull=False, language=language)
+        .select_related("photo")
+        .order_by("photo__order")
+    )
+    photos = {}
+    for text in texts:
+        photos.setdefault(text.photo.country_id, text)
+    return {country: _photo(text) for country, text in photos.items()}
 
 
 def _stories(stories, language) -> list[dict]:
@@ -127,8 +142,10 @@ def home_photos(request):
 @api_view(["GET"])
 def countries(request):
     """Every country with a name in this language, and its figures, for lists and comparisons."""
+    language = _language(request)
+    photos = _lead_photos(language)
     texts = (
-        CountryText.objects.filter(language=_language(request))
+        CountryText.objects.filter(language=language)
         .select_related("country")
         .prefetch_related("country__figures__source")
         .annotate(
@@ -146,6 +163,7 @@ def countries(request):
                 "headline": text.headline,
                 "finished": text.finished,
                 "has_history_page": text.has_history_page,
+                "photo": photos.get(text.country_id),
                 "figures": [_figure(f) for f in text.country.figures.all()],
             }
             for text in texts

@@ -22,6 +22,8 @@ export interface CountryCard {
 	/** There is a page at /countries/<slug>/history. Search results leave this out. */
 	has_history_page?: boolean;
 	figures: Figure[];
+	/** The country's lead photo, if it has one. Search results leave this out. */
+	photo?: Photo | null;
 }
 
 export interface Line {

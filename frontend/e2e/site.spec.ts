@@ -39,12 +39,18 @@ test('a reader opens the full history and checks a source', async ({ page }) => 
 	expect((await page.goto('/countries/atlantis/history'))?.status()).toBe(404);
 });
 
-test('a country with only figures still works, and an unknown one is a 404', async ({ page }) => {
+test('a country page shows its words and figures, and an unknown one is a 404', async ({
+	page
+}) => {
 	await page.goto('/countries/ghana');
-	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ghana');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText(
+		'Seven in ten people in Ghana are Christian'
+	);
 	await expect(page.getByRole('heading', { name: 'Life in Ghana' })).toBeVisible();
 	await expect(page.getByText('of adults can read and write, 2021')).toBeVisible();
 	expect((await page.goto('/countries/atlantis'))?.status()).toBe(404);
+	await page.getByRole('main').getByRole('link', { name: 'All countries' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Countries');
 });
 
 test('the menu reaches every section, and opens and closes on a phone', async ({ page }) => {
@@ -145,4 +151,43 @@ test('the email sign-up is hidden until the email service is set up', async ({ p
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
 	await page.getByRole('button', { name: 'Yes, send me the daily prayer' }).click();
 	await expect(page.getByRole('alert')).toBeVisible();
+});
+
+test('every country card has a photo with its credit', async ({ page }) => {
+	await page.goto('/countries');
+	const cards = page.locator('main li');
+	await expect(cards.first()).toBeVisible();
+	const count = await cards.count();
+	await expect(cards.locator('img[alt]:not([alt=""])')).toHaveCount(count);
+	await expect(cards.getByText('Photo:')).toHaveCount(count);
+	await page.getByRole('link', { name: 'Kenya', exact: true }).click();
+	await expect(page).toHaveURL(/\/countries\/kenya$/);
+});
+
+test('a reader jumps to a part of a long country page', async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 800 });
+	await page.goto('/countries/nigeria');
+	const jumps = page.getByRole('navigation', { name: 'On this page' });
+	for (const link of await jumps.getByRole('link').all()) {
+		const target = await link.getAttribute('href');
+		await expect(page.locator(target!)).toHaveCount(1);
+	}
+	await jumps.getByRole('link', { name: 'Facts' }).click();
+	await expect(page.getByRole('heading', { name: 'Facts you can use on Sunday' })).toBeInViewport();
+	await expect(jumps).toBeInViewport();
+});
+
+test('a shared link carries a title, a description and a picture', async ({ page, request }) => {
+	await page.goto('/countries/kenya');
+	const content = (name: string) =>
+		page.locator(`meta[property="og:${name}"]`).getAttribute('content');
+	expect(await content('title')).toBe('Kenya');
+	expect(await content('description')).toContain('86%');
+	expect(await content('url')).toMatch(/\/countries\/kenya$/);
+	const picture = await request.get(new URL((await content('image'))!).pathname);
+	expect(picture.headers()['content-type']).toBe('image/png');
+	// An unfinished page has noindex, and no canonical address to contradict it.
+	await expect(page.locator('link[rel=canonical]')).toHaveCount(0);
+	await page.goto('/about?from=email');
+	await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', /\/about$/);
 });
