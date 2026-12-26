@@ -54,7 +54,7 @@
 					/>
 				</div>
 			</div>
-			<FactList facts={country.facts} />
+			<FactList facts={country.facts} slug={country.slug} />
 		</section>
 	{/each}
 </div>

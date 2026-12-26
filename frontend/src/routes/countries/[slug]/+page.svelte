@@ -246,7 +246,7 @@
 				<a href={localizeHref(`/countries/${country.slug}/pack`)}>{m.pack_get()}</a>
 				<a href={localizeHref('/facts')}>{m.facts_more()}</a>
 			</div>
-			<FactList facts={country.facts} linkable limit={6} />
+			<FactList facts={country.facts} slug={country.slug} linkable limit={6} />
 		</div>
 	</section>
 {/if}

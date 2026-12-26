@@ -23,7 +23,7 @@ export default defineConfig({
 					'default-src': ['self'],
 					'script-src': ['self'],
 					'style-src': ['self', 'unsafe-inline'],
-					'img-src': ['self', 'data:', ...photoHost],
+					'img-src': ['self', 'data:', 'blob:', ...photoHost],
 					'font-src': ['self', 'data:'],
 					'object-src': ['none'],
 					'base-uri': ['self'],

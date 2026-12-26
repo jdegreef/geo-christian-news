@@ -14,10 +14,13 @@
 
 	let {
 		facts,
+		slug,
 		linkable = false,
 		limit = Infinity
 	}: {
 		facts: Line[];
+		/** The country they are about. */
+		slug: string;
 		/** Give each fact an id. Only for a page with one country on it. */
 		linkable?: boolean;
 		/** Show this many, and the rest when the reader asks. */
@@ -58,7 +61,12 @@
 			{/if}
 			<p>{fact.text}</p>
 			<a class="source" href={fact.source.url}>{fact.source.publisher}, {fact.source.title}</a>
-			<div><CopyButton text={withSource(fact)} label={m.copy()} /></div>
+			<div>
+				<CopyButton text={withSource(fact)} label={m.copy()} />
+				<a class="btn" href={localizeHref(`/countries/${slug}/share?fact=${i}`)}>
+					{m.share_make()}
+				</a>
+			</div>
 		</li>
 	{/each}
 </ul>
@@ -91,6 +99,9 @@
 		font: 500 1.125rem / 1.45 var(--font-display);
 	}
 	div {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
 		margin-block-start: auto;
 	}
 	/* The fact a search result or a shared link points at. */

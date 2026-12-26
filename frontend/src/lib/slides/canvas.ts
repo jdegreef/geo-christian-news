@@ -62,16 +62,17 @@ function drawText(context: CanvasRenderingContext2D, part: TextPart) {
 	context.restore();
 }
 
-/** Draws the slide at 16:9, `width` pixels wide. */
+/** Draws the slide `width` pixels wide. */
 export async function drawSlide(slide: Slide, width: number): Promise<HTMLCanvasElement> {
 	await loadFonts();
+	const { w, h } = slide.size ?? { w: WIDTH, h: HEIGHT };
 	const canvas = document.createElement('canvas');
 	canvas.width = width;
-	canvas.height = Math.round((width * HEIGHT) / WIDTH);
+	canvas.height = Math.round((width * h) / w);
 	const context = canvas.getContext('2d')!;
-	context.scale(width / WIDTH, width / WIDTH);
+	context.scale(width / w, width / w);
 	context.fillStyle = INK.paper;
-	context.fillRect(0, 0, WIDTH, HEIGHT);
+	context.fillRect(0, 0, w, h);
 	for (const part of slide.parts) {
 		if (part.kind === 'photo') await drawPhoto(context, part);
 		else if (part.kind === 'text') drawText(context, part);
@@ -95,9 +96,9 @@ export async function photoAsJpeg(part: PhotoPart): Promise<string> {
 	return canvas.toDataURL('image/jpeg', 0.85);
 }
 
-/** The slide as a 1920 by 1080 picture, for church software that shows pictures. */
-export async function slideAsPicture(slide: Slide): Promise<Blob> {
-	const canvas = await drawSlide(slide, 1920);
+/** The slide as a picture. The usual width suits church software that shows pictures. */
+export async function slideAsPicture(slide: Slide, width = 1920): Promise<Blob> {
+	const canvas = await drawSlide(slide, width);
 	return new Promise((resolve, reject) =>
 		canvas.toBlob(
 			(blob) => (blob ? resolve(blob) : reject(new Error('No picture'))),
