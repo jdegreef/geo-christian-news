@@ -27,6 +27,8 @@ export interface CountryCard {
 }
 
 export interface Line {
+	/** Its place in its country's own list, counted from 0. */
+	place: number;
 	label: string;
 	text: string;
 	source: Source;

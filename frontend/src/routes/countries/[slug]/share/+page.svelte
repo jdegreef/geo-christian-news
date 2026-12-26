@@ -23,8 +23,9 @@
 		const name = asked.get('shape');
 		return name && Object.hasOwn(SHAPES, name) ? (name as Shape) : 'square';
 	});
-	const place = $derived(country.facts[Number(asked.get('fact'))] ? Number(asked.get('fact')) : 0);
-	const fact = $derived(country.facts[place]);
+	const fact = $derived(
+		country.facts.find((f) => f.place === Number(asked.get('fact'))) ?? country.facts[0]
+	);
 	const photo = $derived.by(() => {
 		const name = asked.get('photo');
 		if (name === 'none') return undefined;
@@ -36,7 +37,7 @@
 		);
 	});
 	const card = $derived(factCard(country.slug, country.name, fact, photo, shape));
-	const file = $derived(`${country.slug}-fact-${place + 1}-${shape}.jpg`);
+	const file = $derived(`${country.slug}-fact-${fact.place + 1}-${shape}.jpg`);
 	const words = $derived(
 		[
 			withSource(fact),
@@ -54,8 +55,8 @@
 		return localizeHref(`${home}/share?${next}`);
 	}
 	/** Another fact brings its own photo, unless the reader has asked for none. */
-	function chooseFact(i: number) {
-		const next = new URLSearchParams({ fact: String(i), shape });
+	function chooseFact(place: number) {
+		const next = new URLSearchParams({ fact: String(place), shape });
 		if (!photo) next.set('photo', 'none');
 		return localizeHref(`${home}/share?${next}`);
 	}
@@ -209,9 +210,13 @@
 	<div class="col">
 		<div class="section-head"><h2>{m.share_fact()}</h2></div>
 		<ul class="facts">
-			{#each country.facts as other, i (other.text)}
+			{#each country.facts as other (other.text)}
 				<li>
-					<a class="card" href={chooseFact(i)} aria-current={i === place ? 'true' : undefined}>
+					<a
+						class="card"
+						href={chooseFact(other.place)}
+						aria-current={other === fact ? 'true' : undefined}
+					>
 						{other.text}
 					</a>
 				</li>
