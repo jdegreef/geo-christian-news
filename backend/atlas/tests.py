@@ -385,6 +385,29 @@ class ContentTests(TestCase):
         story.refresh_from_db()
         self.assertEqual(self.edit(story), "published")
 
+    def test_a_correction_shows_once_a_person_has_checked_the_story_again(self):
+        self.client.force_login(self.editor)
+        story = Story.objects.get(key="plateau-arrests")
+        self.publish(pk=story.pk)
+        note = "3 January 2027: we first said nine arrests. It was seven."
+        self.assertEqual(self.edit(story, correction=note), "draft")
+        self.assertEqual(self.client.get("/api/news/").json(), [])
+        self.publish(pk=story.pk)
+        self.assertEqual(self.client.get("/api/news/").json()[0]["correction"], note)
+
+    def test_the_news_sources_are_named_with_a_link_to_their_front_page(self):
+        sources = self.client.get("/api/news/sources/").json()
+        self.assertEqual(len(sources), len(feeds.feeds()))
+        self.assertIn(
+            {
+                "name": "Agenzia Fides",
+                "url": "https://www.fides.va/",
+                "is_index": False,
+            },
+            sources,
+        )
+        self.assertEqual([s["name"] for s in sources if s["is_index"]], ["The GDELT Project"])
+
     def test_reloading_keeps_editors_work_and_adds_nothing_twice(self):
         self.publish(key="plateau-arrests")
         Story.objects.filter(key="plateau-arrests").update(headline="Edited")
