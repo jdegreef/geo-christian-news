@@ -61,7 +61,7 @@
 			<h2 class="eyebrow">{m.pray_title({ name: turn.country.name })}</h2>
 			<p class="title">{turn.prayer.title}</p>
 			<p class="text">{turn.prayer.text}</p>
-			<a class="btn" href={localizeHref('/pray')}>{m.pray_next()}</a>
+			<a class="btn" href={localizeHref('/pray')}>{m.home_pray()}</a>
 		</div>
 	</section>
 {/if}

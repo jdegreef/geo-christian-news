@@ -1,0 +1,94 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "elmina-methodist",
+    "capital": "Accra",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Three neighbours and the sea",
+        "text": "Ghana is in West Africa. The sea is to the south. On land its neighbours are Ivory Coast, Burkina Faso and Togo.",
+        "source": "natural-earth",
+        "question": "What is on the south side of Ghana?",
+        "answers": [
+          "A desert",
+          "The sea",
+          "Snowy mountains"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "people",
+        "title": "Kente, a cloth that speaks",
+        "text": "Kente is a colourful cloth from Ghana. Weavers make long strips on a loom and join them together. The patterns have names, and some come from wise sayings.",
+        "source": "unesco-kente",
+        "question": "What is kente?",
+        "answers": [
+          "A drum",
+          "A kind of soup",
+          "A colourful woven cloth"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "church",
+        "title": "A cathedral made of mud",
+        "text": "The cathedral at Navrongo is built from mud bricks. It is 60 metres long, about as long as five buses in a row.",
+        "source": "unesco-navrongo",
+        "photo": "navrongo-interior",
+        "question": "What is the cathedral at Navrongo built from?",
+        "answers": [
+          "Mud bricks",
+          "Ice",
+          "Steel"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "bible",
+        "title": "The Bible in Twi",
+        "text": "Twi is a language of Ghana. David Asante and Theophilus Opoku worked with a missionary, Johannes Christaller, to put the whole Bible into Twi. It was printed in 1871.",
+        "source": "dacb-christaller",
+        "question": "What did David Asante and Theophilus Opoku help to do?",
+        "answers": [
+          "Climb a mountain",
+          "Put the Bible into Twi",
+          "Build a ship"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "bible",
+        "title": "A Bible you read with your fingers",
+        "text": "Braille is writing made of little bumps, for people who cannot see. In 2025 the Asante Twi Bible came out in Braille for the first time.",
+        "source": "ubs-report-2025",
+        "question": "How do people read Braille?",
+        "answers": [
+          "With their ears",
+          "With their toes",
+          "With their fingers"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "Philip Quaque",
+        "text": "Philip came from Cape Coast. He became the first African priest in the Church of England. He came back home and opened a school for children.",
+        "source": "dacb-quaque",
+        "question": "What did Philip Quaque open in Cape Coast?",
+        "answers": [
+          "A school",
+          "A bakery",
+          "A zoo"
+        ],
+        "answer": 0
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Ghana. Thank you for the Bible in the languages they speak. Help everyone who is learning to read, and help neighbours to be good friends. Amen.",
+    "talk": [
+      "Some people read with their eyes, some with their fingers and some listen. How do you like to hear Bible stories?",
+      "If you made a cloth with a pattern, what wise saying would you give it?"
+    ]
+  }
+}
