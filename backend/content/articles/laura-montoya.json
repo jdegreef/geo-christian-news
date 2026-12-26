@@ -1,0 +1,111 @@
+{
+  "kind": "person",
+  "year": 1874,
+  "countries": [
+    "colombia"
+  ],
+  "tradition": "catholic",
+  "photo": "colombia/villa-de-leyva-church",
+  "languages": {
+    "en": {
+      "title": "Laura Montoya",
+      "names": [
+        "Mother Laura",
+        "Laura Montoya Upegui",
+        "Saint Laura Montoya"
+      ],
+      "summary": "The teacher who walked into the forest to live among Indigenous people, and was named a saint in 2013.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "26 May 1874, Jericó, Colombia",
+          "sources": [
+            "vatican-laura"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "21 October 1949, Medellín",
+          "sources": [
+            "vatican-laura"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Mission among Indigenous peoples",
+          "sources": [
+            "vatican-laura",
+            "vatican-laura-2013"
+          ]
+        },
+        {
+          "label": "Named a saint",
+          "text": "12 May 2013",
+          "sources": [
+            "vatican-laura-2013"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A child of war",
+          "passages": [
+            {
+              "text": "Laura was two when her father was killed in a civil war. The family lost everything, and she grew up poor in the homes of relatives. She said that her mother taught her to forgive.",
+              "sources": [
+                "vatican-laura"
+              ]
+            },
+            {
+              "text": "She had little schooling until, at 16, she entered a teachers’ college in Medellín. She became a respected teacher and writer.",
+              "sources": [
+                "vatican-laura"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Into the forest",
+          "passages": [
+            {
+              "text": "On 5 May 1914 she left Medellín for Dabeiba with her mother and a small group of companions, to live among Indigenous people. They went, her official biography says, without weapons.",
+              "sources": [
+                "vatican-laura"
+              ]
+            },
+            {
+              "text": "She wanted to share the people’s life, in poverty and simplicity, and to break down the racial prejudice of some leaders in church and state. Some bishops did not understand nuns who lived like this, and accused her.",
+              "sources": [
+                "vatican-laura"
+              ]
+            },
+            {
+              "text": "Her sisters often had no chapel. She told them to look for God in nature.",
+              "sources": [
+                "vatican-laura"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What she left",
+          "passages": [
+            {
+              "text": "The order she founded in 1914, the Missionary Sisters of Mary Immaculate and Saint Catherine of Siena, had 467 sisters in three countries when she died. She spent her last nine years in a wheelchair, still writing and teaching.",
+              "sources": [
+                "vatican-laura"
+              ]
+            },
+            {
+              "text": "Pope Francis named her a saint in 2013. He called her a spiritual mother of Indigenous people, whose way of teaching respected their culture.",
+              "sources": [
+                "vatican-laura-2013"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

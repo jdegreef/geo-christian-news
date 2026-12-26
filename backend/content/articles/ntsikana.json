@@ -1,0 +1,99 @@
+{
+  "kind": "person",
+  "year": 1760,
+  "countries": [
+    "south-africa"
+  ],
+  "tradition": "african-instituted",
+  "languages": {
+    "en": {
+      "title": "Ntsikana",
+      "names": [],
+      "summary": "The Xhosa prophet and singer whose hymns were the first ever composed in his language.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1760",
+          "sources": [
+            "dacb-ntsikana"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1821",
+          "sources": [
+            "dacb-ntsikana"
+          ]
+        },
+        {
+          "label": "People",
+          "text": "Xhosa",
+          "sources": [
+            "dacb-ntsikana"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The first hymns composed in Xhosa",
+          "sources": [
+            "dacb-ntsikana"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A vision, not a missionary",
+          "passages": [
+            {
+              "text": "Ntsikana was the son of a chief’s councillor. He was known as a speaker, singer and dancer. He had heard missionaries of the London Missionary Society, but his followers always said that it was a vision that made him a Christian, in 1815.",
+              "sources": [
+                "dacb-ntsikana"
+              ]
+            },
+            {
+              "text": "That mattered to them. It meant that Xhosa Christianity had a beginning of its own.",
+              "sources": [
+                "dacb-ntsikana"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Two prophets",
+          "passages": [
+            {
+              "text": "It was a time of brutal war on the frontier, as white settlers pushed in. Another Xhosa prophet, Nxele, taught that white and black people had gods who were opposed to each other. Ntsikana spoke of sin, repentance and salvation, in the language of hunters and herders.",
+              "sources": [
+                "dacb-ntsikana"
+              ]
+            },
+            {
+              "text": "His message drew people whom the wars had uprooted, and others who fitted in neither the colony nor Xhosa society.",
+              "sources": [
+                "dacb-ntsikana"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Songs that lasted",
+          "passages": [
+            {
+              "text": "His best known hymn praises “the Great God in Heaven”.",
+              "sources": [
+                "dacb-ntsikana"
+              ]
+            },
+            {
+              "text": "One of his first followers was the father of Tiyo Soga, who became the first ordained Xhosa minister. A century after Ntsikana’s death, a Black workers’ union took up his memory too.",
+              "sources": [
+                "dacb-ntsikana"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

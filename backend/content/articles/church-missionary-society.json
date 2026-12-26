@@ -1,0 +1,125 @@
+{
+  "kind": "society",
+  "year": 1799,
+  "countries": [
+    "united-kingdom",
+    "sierra-leone",
+    "nigeria",
+    "kenya",
+    "uganda"
+  ],
+  "tradition": "anglican",
+  "photo": "kenya/mombasa-memorial-cathedral",
+  "languages": {
+    "en": {
+      "title": "The Church Missionary Society",
+      "names": [
+        "Church Missionary Society",
+        "CMS"
+      ],
+      "summary": "The Anglican society, founded in 1799, that began much of the church in East and West Africa, and changed its mind about who should lead it.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1799, London",
+          "sources": [
+            "bu-venn"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Church of England",
+          "sources": [
+            "bu-venn"
+          ]
+        },
+        {
+          "label": "Best-known leader",
+          "text": "Henry Venn, secretary from 1841",
+          "sources": [
+            "bu-venn"
+          ]
+        },
+        {
+          "label": "Missionaries in 1873",
+          "text": "230 Europeans, 148 Africans and Asians",
+          "sources": [
+            "bu-venn"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The Clapham friends",
+          "passages": [
+            {
+              "text": "The society was formed in 1799 with John Venn in the chair. He was pastor to William Wilberforce and the circle of friends known as the Clapham Sect.",
+              "sources": [
+                "bu-venn"
+              ]
+            },
+            {
+              "text": "In the early years a number of its missionaries were Lutherans, trained by the Basel Mission. Johann Ludwig Krapf and Johannes Rebmann, who began its work in East Africa, were two of them.",
+              "sources": [
+                "dacb-krapf",
+                "dacb-rebmann"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Freed people as missionaries",
+          "passages": [
+            {
+              "text": "In Sierra Leone the society taught people who had been freed from slave ships. In 1827 it founded a school at Fourah Bay to train Sierra Leoneans for Christian work, and Samuel Ajayi Crowther was among its first students.",
+              "sources": [
+                "bu-crowther"
+              ]
+            },
+            {
+              "text": "Crowther went with the Niger Expedition of 1841, in which 40 of the 45 Europeans died of malaria. His fellow missionary J.F. Schön then urged the society to let Africans take the gospel to their own people.",
+              "sources": [
+                "dacb-crowther-e"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Churches that stand on their own",
+          "passages": [
+            {
+              "text": "Henry Venn, John’s son, led the society for more than thirty years. He taught that a church should govern itself, pay its own way and spread the gospel itself.",
+              "sources": [
+                "bu-venn"
+              ]
+            },
+            {
+              "text": "In 1864 he helped to make Crowther a bishop. After Venn’s death the mood changed. Young Europeans took over Crowther’s Niger Mission, and dismissed, suspended or moved its African staff.",
+              "sources": [
+                "bu-crowther"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "East Africa",
+          "passages": [
+            {
+              "text": "The first Anglican bishop of East Africa, James Hannington, was killed on the way to Buganda in 1885. The deaths of the Uganda Martyrs followed.",
+              "sources": [
+                "dacb-hannington"
+              ]
+            },
+            {
+              "text": "The Anglican Church of Kenya looks back to Krapf as its founder.",
+              "sources": [
+                "dacb-krapf"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

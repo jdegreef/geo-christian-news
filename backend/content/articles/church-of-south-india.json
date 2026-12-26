@@ -1,0 +1,104 @@
+{
+  "kind": "church",
+  "year": 1947,
+  "countries": [
+    "india",
+    "sri-lanka"
+  ],
+  "tradition": "protestant",
+  "photo": "india/medak-cathedral",
+  "languages": {
+    "en": {
+      "title": "The Church of South India",
+      "names": [
+        "Church of South India",
+        "CSI"
+      ],
+      "summary": "The church formed in 1947 when Anglicans, Methodists, Presbyterians and Congregationalists became one.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Formed",
+          "text": "1947",
+          "sources": [
+            "wcc-csi"
+          ]
+        },
+        {
+          "label": "After",
+          "text": "Thirty years of talks",
+          "sources": [
+            "wcc-csi"
+          ]
+        },
+        {
+          "label": "Dioceses",
+          "text": "22, one of them in Sri Lanka",
+          "sources": [
+            "wcc-csi"
+          ]
+        },
+        {
+          "label": "Joined together",
+          "text": "Anglicans, Methodists, Presbyterians and Congregationalists",
+          "sources": [
+            "wcc-csi"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Thirty years of talking",
+          "passages": [
+            {
+              "text": "The Presbyterians and Congregationalists of South India had already come together in one church. Talks to unite it with the Anglican dioceses and the Methodists of the south took thirty years.",
+              "sources": [
+                "wcc-csi"
+              ]
+            },
+            {
+              "text": "The new church was inaugurated in 1947.",
+              "sources": [
+                "wcc-csi"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How they did it",
+          "passages": [
+            {
+              "text": "The churches agreed to have bishops, but under a constitution that sets out their role. From the beginning, every new minister has been ordained by a bishop.",
+              "sources": [
+                "wcc-csi"
+              ]
+            },
+            {
+              "text": "Anglican churches elsewhere did not at once share fully in worship and ministry with the new church. In 1968 and 1971 their leaders urged them to look at the question again.",
+              "sources": [
+                "wcc-csi"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The church describes itself as a servant of God that stands with broken communities. It works in health, teaching, training for jobs and development in villages and cities.",
+              "sources": [
+                "wcc-csi"
+              ]
+            },
+            {
+              "text": "With the Church of North India and the Mar Thoma Church, one of the churches of the Saint Thomas Christians, it belongs to the Communion of Churches in India.",
+              "sources": [
+                "wcc-csi"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

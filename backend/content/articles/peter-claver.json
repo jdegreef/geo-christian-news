@@ -1,0 +1,124 @@
+{
+  "kind": "person",
+  "year": 1580,
+  "countries": [
+    "colombia",
+    "spain"
+  ],
+  "tradition": "catholic",
+  "photo": "colombia/cartagena-cathedral-interior",
+  "languages": {
+    "en": {
+      "title": "Peter Claver",
+      "names": [
+        "Saint Peter Claver",
+        "St Peter Claver"
+      ],
+      "summary": "The Jesuit who met the slave ships at Cartagena for forty years, with food, medicine and a cloak.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1580, Catalonia, Spain",
+          "sources": [
+            "vaticannews-claver"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "8 September 1654, Cartagena, Colombia",
+          "sources": [
+            "vaticannews-claver",
+            "vatican-cartagena"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Serving enslaved Africans",
+          "sources": [
+            "vaticannews-claver"
+          ]
+        },
+        {
+          "label": "Named a saint",
+          "text": "1888",
+          "sources": [
+            "vaticannews-claver"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A porter’s advice",
+          "passages": [
+            {
+              "text": "As a student in Mallorca, Peter Claver made friends with the old doorkeeper of the Jesuit college, Alphonsus Rodriguez. Rodriguez told him that he was meant for a suffering people far away.",
+              "sources": [
+                "vaticannews-claver"
+              ]
+            },
+            {
+              "text": "In 1610 he sailed for Cartagena, now in Colombia. It was a centre of the Spanish slave trade, and ships from West Africa brought 10,000 people there every year.",
+              "sources": [
+                "vaticannews-claver"
+              ]
+            },
+            {
+              "text": "Jesuits had been at work in South America for two generations. José de Anchieta, for one, had reached Brazil in 1553.",
+              "sources": [
+                "vn-anchieta"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Into the holds",
+          "passages": [
+            {
+              "text": "Before a ship came in he begged for bread and medicine. As soon as it docked he went down into the hold, where people were chained and many had died on the way. “We must speak with our hands,” he said, “before we speak to them with our lips.”",
+              "sources": [
+                "vaticannews-claver"
+              ]
+            },
+            {
+              "text": "He did not work alone. Another Jesuit, Alonso de Sandoval, had begun before him and taught him, and a team of interpreters went with him to the ships.",
+              "sources": [
+                "vaticannews-claver",
+                "vatican-cartagena"
+              ]
+            },
+            {
+              "text": "When he took his final vows in 1622, he signed himself “the slave of the Africans forever”.",
+              "sources": [
+                "vaticannews-claver"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Forgotten, then remembered",
+          "passages": [
+            {
+              "text": "Some rich people would not enter a church where enslaved people prayed. He preached to them too, and pressed owners to treat those he baptised as fellow Christians.",
+              "sources": [
+                "vaticannews-claver"
+              ]
+            },
+            {
+              "text": "Plague broke his health in 1650, and he spent four years in bed, badly cared for. When he was dying the city remembered him, and crowds came to his room.",
+              "sources": [
+                "vaticannews-claver"
+              ]
+            },
+            {
+              "text": "In 1985 Colombia’s congress honoured Claver and Sandoval, and made Cartagena its seat for human rights. Pope Francis prayed at Claver’s shrine there in 2017.",
+              "sources": [
+                "vatican-cartagena"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

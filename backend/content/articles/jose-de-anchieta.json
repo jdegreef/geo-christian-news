@@ -1,0 +1,118 @@
+{
+  "kind": "person",
+  "year": 1534,
+  "countries": [
+    "brazil",
+    "spain"
+  ],
+  "tradition": "catholic",
+  "photo": "brazil/salvador-pelourinho",
+  "languages": {
+    "en": {
+      "title": "José de Anchieta",
+      "names": [
+        "Jose de Anchieta",
+        "Saint José de Anchieta",
+        "Anchieta"
+      ],
+      "summary": "The young Jesuit who learned Tupi, wrote plays and poems, and was there when São Paulo began.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "19 March 1534, Tenerife, Canary Islands",
+          "sources": [
+            "vn-anchieta"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "9 June 1597, Reritiba, Brazil",
+          "sources": [
+            "vn-anchieta"
+          ]
+        },
+        {
+          "label": "Known as",
+          "text": "The apostle of Brazil",
+          "sources": [
+            "vn-anchieta"
+          ]
+        },
+        {
+          "label": "Named a saint",
+          "text": "April 2014",
+          "sources": [
+            "vatican-anchieta",
+            "vn-anchieta"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Sent for his health",
+          "passages": [
+            {
+              "text": "Anchieta joined the Jesuits in Portugal at 17. Tuberculosis of the bone bent his back, and doctors advised him to go to Brazil for the climate. He arrived in 1553, aged 19.",
+              "sources": [
+                "vn-anchieta",
+                "vatican-anchieta"
+              ]
+            },
+            {
+              "text": "He worked as a teacher, nurse, shoemaker, builder and musician. He learned Tupi, the main language of the coast, and wrote a grammar of it.",
+              "sources": [
+                "vn-anchieta"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A school that became a city",
+          "passages": [
+            {
+              "text": "In January 1554 he took part in the opening of a small Jesuit school at Piratininga. The city of São Paulo grew up around it.",
+              "sources": [
+                "vn-anchieta"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A poem in the sand",
+          "passages": [
+            {
+              "text": "In 1563 the Tamoio people rose against Portuguese rule. Anchieta and his superior, Manuel da Nóbrega, went to make peace. Anchieta stayed as a hostage for five months while the talks went on.",
+              "sources": [
+                "vn-anchieta"
+              ]
+            },
+            {
+              "text": "In those months he composed a long poem to Mary. The story is told that he wrote its lines in the sand.",
+              "sources": [
+                "vn-anchieta"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How he is remembered",
+          "passages": [
+            {
+              "text": "He led the Jesuits in Brazil from 1577 to 1585. He is seen as the founder of Brazilian poetry and theatre, and the town where he died now bears his name.",
+              "sources": [
+                "vn-anchieta"
+              ]
+            },
+            {
+              "text": "When Pope Francis gave thanks for him as a saint in 2014, he spoke above all of his joy.",
+              "sources": [
+                "vatican-anchieta"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

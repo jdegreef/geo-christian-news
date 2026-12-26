@@ -1,0 +1,111 @@
+{
+  "kind": "person",
+  "year": 1600,
+  "countries": [
+    "philippines",
+    "japan"
+  ],
+  "tradition": "catholic",
+  "photo": "philippines/manila-cathedral-advent",
+  "languages": {
+    "en": {
+      "title": "Lorenzo Ruiz",
+      "names": [
+        "Lawrence Ruiz",
+        "San Lorenzo Ruiz",
+        "Saint Lorenzo Ruiz"
+      ],
+      "summary": "A husband and father from Manila who died for his faith in Nagasaki, and is honoured as the first martyr of the Philippines.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Binondo, Manila",
+          "sources": [
+            "vatican-ruiz"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "About 1637, Nagasaki, Japan",
+          "sources": [
+            "vatican-ruiz"
+          ]
+        },
+        {
+          "label": "Family",
+          "text": "Chinese father, Filipino mother",
+          "sources": [
+            "vatican-ruiz"
+          ]
+        },
+        {
+          "label": "Honoured as",
+          "text": "First martyr of the Philippines",
+          "sources": [
+            "vatican-ruiz"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Running from trouble",
+          "passages": [
+            {
+              "text": "Lorenzo Ruiz was taught by the Dominicans in Manila. He married and had three children. Then he was caught up in what the Vatican calls an obscure incident with bloodshed, and joined a group of missionaries on a ship to get away.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Into Japan",
+          "passages": [
+            {
+              "text": "Japan’s rulers had banned Christianity in 1614, calling it a threat to the state and to the country’s own religions. The Dominicans of Manila sent the group in 1636 to help Christians there.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            },
+            {
+              "text": "They were arrested as soon as they reached Okinawa. After a year in prison they were taken to Nagasaki and tortured. Ruiz held to his faith until he died.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sixteen together",
+          "passages": [
+            {
+              "text": "He is remembered with fifteen others who died in Japan between 1633 and 1637. He was the only Filipino. The others were Japanese, Spanish, French and Italian, and among them were priests, lay teachers and two women.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            },
+            {
+              "text": "Two of his own group gave way under torture, and then returned to the faith and died for it.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            },
+            {
+              "text": "The healing of a small girl in Manila in 1983 was accepted as the miracle for their canonisation.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            },
+            {
+              "text": "Pope John Paul II recognised it on 1 June 1987.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

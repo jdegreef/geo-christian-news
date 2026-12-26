@@ -1,0 +1,112 @@
+{
+  "kind": "society",
+  "year": 1815,
+  "countries": [
+    "switzerland",
+    "ghana"
+  ],
+  "tradition": "reformed",
+  "photo": "ghana/aburi-presbyterian",
+  "languages": {
+    "en": {
+      "title": "The Basel Mission",
+      "names": [
+        "Basel Mission"
+      ],
+      "summary": "A mission school in a Swiss city that kept sending people to Ghana when most of those before them had died.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1815, Basel, Switzerland",
+          "sources": [
+            "pcg-history"
+          ]
+        },
+        {
+          "label": "Roots",
+          "text": "Pietism, a movement for a warm and personal faith",
+          "sources": [
+            "pcg-history",
+            "dacb-krapf"
+          ]
+        },
+        {
+          "label": "Began in Ghana",
+          "text": "1828",
+          "sources": [
+            "wcc-pcg"
+          ]
+        },
+        {
+          "label": "Church it helped to found",
+          "text": "The Presbyterian Church of Ghana",
+          "sources": [
+            "wcc-pcg"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A school for missionaries",
+          "passages": [
+            {
+              "text": "At first the mission only trained people, whom it lent to other societies. The Church Missionary Society in England took a number of them, Johann Ludwig Krapf among them.",
+              "sources": [
+                "pcg-history",
+                "dacb-krapf"
+              ]
+            },
+            {
+              "text": "It taught them to put faithfulness before quick results, which they would need.",
+              "sources": [
+                "dacb-krapf"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Hard beginnings in Ghana",
+          "passages": [
+            {
+              "text": "Three parties of missionaries landed on the Gold Coast from 1828. By 1839 Andreas Riis and his wife were the only ones left alive. It is often said that they lived because they took local remedies in place of European ones.",
+              "sources": [
+                "dacb-riis"
+              ]
+            },
+            {
+              "text": "Riis had moved the mission inland to Akropong in 1835. He also won support for a plan to bring Christians from the West Indies, who had once been enslaved, to form an African Christian community there. He was stubborn and quarrelled with many people, and in 1845 he was called home.",
+              "sources": [
+                "dacb-riis"
+              ]
+            },
+            {
+              "text": "With the help of the West Indian settlers, the mission was firmly established by 1854.",
+              "sources": [
+                "wcc-pcg"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Words, schools and a church",
+          "passages": [
+            {
+              "text": "The mission put Twi into writing. Johann Gottlieb Christaller, David Asante and Theophilus Opoku completed the Twi Bible in 1871.",
+              "sources": [
+                "wcc-pcg",
+                "dacb-christaller"
+              ]
+            },
+            {
+              "text": "The Basel missionaries had to leave in the First World War, and the Church of Scotland sent help. That is why the church took a Presbyterian form. It is now the Presbyterian Church of Ghana, which runs more than a thousand schools, and four hospitals.",
+              "sources": [
+                "wcc-pcg"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

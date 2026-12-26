@@ -331,9 +331,9 @@ export interface Guide extends GuideCard {
 	}[];
 }
 
-/** An article on a person, a church or an event, as a list of articles shows it. */
+/** An article, as a list of articles shows it. */
 export interface ArticleCard extends Titled {
-	kind: 'person' | 'church' | 'event';
+	kind: 'person' | 'church' | 'event' | 'place' | 'bible' | 'society';
 	summary: string;
 	/** Search engines may list the page. */
 	finished: boolean;

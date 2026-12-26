@@ -3526,5 +3526,167 @@
     "publisher": "Dictionary of African Christian Biography",
     "url": "https://dacb.org/stories/southafrica/legacy-philip/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-carey": {
+    "title": "William Carey",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/missionaries/william-carey.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-jerome": {
+    "title": "Jerome",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/scholarsandscientists/jerome.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-bonhoeffer": {
+    "title": "Dietrich Bonhoeffer",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/martyrs/dietrich-bonhoeffer.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-kjv": {
+    "title": "1611: Publication of the King James Bible",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/issues/issue-28/1611-publication-of-king-james-bible.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-vulgate": {
+    "title": "405: Jerome completes the Vulgate",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/issues/issue-28/405-jerome-completes-vulgate.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-schism": {
+    "title": "1054: The East-West Schism",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/issues/issue-28/1054-east-west-schism.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-antony": {
+    "title": "Antony of Egypt",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/innertravelers/antony-of-egypt.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-taylor": {
+    "title": "Hudson Taylor",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/missionaries/hudson-taylor.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-livingstone": {
+    "title": "David Livingstone",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/missionaries/david-livingstone.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-bonhoeffer-barmen": {
+    "title": "Radical Resistance",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/issues/issue-32/radical-resistance.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-jerome-1": {
+    "title": "Saint Jerome (1) (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20071107.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-jasna-1979": {
+    "title": "Homily at Jasna Góra (John Paul II, 1979)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/1979/documents/hf_jp-ii_hom_19790604_polonia-jasna-gora.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-kolbe": {
+    "title": "Homily at the canonisation of Maximilian Kolbe, in Portuguese (John Paul II, 1982)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/pt/homilies/1982/documents/hf_jp-ii_hom_19821010_canonizzazione-kolbe.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-teresa-2016": {
+    "title": "Homily at the canonisation of Mother Teresa (Francis, 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20160904_omelia-canonizzazione-madre-teresa.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "unesco-echmiatsin": {
+    "title": "Cathedral and Churches of Echmiatsin",
+    "publisher": "UNESCO",
+    "url": "https://whc.unesco.org/en/list/1011/",
+    "terms": "CC BY-SA IGO 3.0 for the description. We state facts in our own words with a link."
+  },
+  "unesco-kyiv": {
+    "title": "Saint-Sophia Cathedral and Kyiv-Pechersk Lavra",
+    "publisher": "UNESCO",
+    "url": "https://whc.unesco.org/en/list/527/",
+    "terms": "CC BY-SA IGO 3.0 for the description. We state facts in our own words with a link."
+  },
+  "unesco-istanbul": {
+    "title": "Historic Areas of Istanbul",
+    "publisher": "UNESCO",
+    "url": "https://whc.unesco.org/en/list/356/",
+    "terms": "CC BY-SA IGO 3.0 for the description. We state facts in our own words with a link."
+  },
+  "bu-venn": {
+    "title": "Henry Venn",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/t-u-v/venn-henry-1796-1873/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-livingstone": {
+    "title": "David Livingstone",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/l-m/livingstone-david-1813-1873/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-lavigerie": {
+    "title": "Charles Lavigerie (A)",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/algeria/lavigerie-charles/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-lavigerie-c": {
+    "title": "Charles Lavigerie (B)",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/uganda/lavigerie-charles3/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-hallbeck": {
+    "title": "Hans Peter Hallbeck",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/southafrica/hallbeck-hans/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-riis": {
+    "title": "Andreas Riis",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ghana/riis-andreas/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vaticannews-claver": {
+    "title": "Saint Peter Claver",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/saints/09/09/st--peter-claver--jesuit--apostle-of--slaves-.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vaticannews-white": {
+    "title": "White Fathers set to celebrate 150th anniversary",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2018-11/white-fathers-set-to-celebrate-150th-anniversary.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-hagia": {
+    "title": "Letter on Hagia Sophia (2020)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/wcc-letter-to-president-erdogan-to-keep-hagia-sophia-as-the-shared-heritage-of-humanity",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-pcg": {
+    "title": "Presbyterian Church of Ghana",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/presbyterian-church-of-ghana",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }

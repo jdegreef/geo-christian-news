@@ -1,0 +1,117 @@
+{
+  "kind": "bible",
+  "year": 1522,
+  "countries": [
+    "germany"
+  ],
+  "tradition": "lutheran",
+  "languages": {
+    "en": {
+      "title": "The Luther Bible",
+      "names": [
+        "Luther Bible",
+        "Luther’s Bible",
+        "German Bible"
+      ],
+      "summary": "The Bible that Martin Luther put into the German of the marketplace, and which helped to shape the language itself.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Language",
+          "text": "German",
+          "sources": [
+            "ct-luther-bible"
+          ]
+        },
+        {
+          "label": "Translator",
+          "text": "Martin Luther, with a team of scholars",
+          "sources": [
+            "ct-luther-bible"
+          ]
+        },
+        {
+          "label": "New Testament",
+          "text": "September 1522",
+          "sources": [
+            "ct-luther-bible"
+          ]
+        },
+        {
+          "label": "Made from",
+          "text": "The Greek and Hebrew",
+          "sources": [
+            "ct-luther-bible"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Eleven weeks in a castle",
+          "passages": [
+            {
+              "text": "After the Diet of Worms in 1521, Martin Luther was hidden for his own safety in the Wartburg castle. There he translated the New Testament from Greek in only eleven weeks.",
+              "sources": [
+                "ct-luther-bible"
+              ]
+            },
+            {
+              "text": "It came out in September 1522 with woodcuts from the workshop of Lucas Cranach. An estimated five thousand copies were sold in two months.",
+              "sources": [
+                "ct-luther-bible"
+              ]
+            },
+            {
+              "text": "For a thousand years, translations in the West had been made from the Latin Vulgate. Luther went behind it, as William Tyndale would soon do in English.",
+              "sources": [
+                "ct-vulgate",
+                "ct-tyndale",
+                "ct-luther-bible"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A Bible for the ear",
+          "passages": [
+            {
+              "text": "For the Old Testament he gathered a team that included Philipp Melanchthon. “Translators must never work by themselves,” he wrote.",
+              "sources": [
+                "ct-luther-bible"
+              ]
+            },
+            {
+              "text": "He wanted the words to sound like speech. He talked at length with old people in different regions, and he had a butcher cut up sheep so that he could understand the sacrifices in the law of Moses.",
+              "sources": [
+                "ct-luther-bible"
+              ]
+            },
+            {
+              "text": "Making the prophets speak German, he complained, was like forcing a nightingale to sing like a cuckoo.",
+              "sources": [
+                "ct-luther-bible"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it changed",
+          "passages": [
+            {
+              "text": "For many families it was one of the few books they could afford. Its phrases became common speech, and it helped to draw many dialects towards one German language.",
+              "sources": [
+                "ct-luther-bible"
+              ]
+            },
+            {
+              "text": "Bibles in Holland, Sweden, Denmark and Iceland were made directly from it. It also left its mark on William Tyndale, who was working on an English New Testament at about the same time.",
+              "sources": [
+                "ct-luther-bible"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

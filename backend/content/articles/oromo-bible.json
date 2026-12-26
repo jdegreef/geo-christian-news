@@ -1,0 +1,117 @@
+{
+  "kind": "bible",
+  "year": 1899,
+  "countries": [
+    "ethiopia",
+    "eritrea"
+  ],
+  "tradition": "lutheran",
+  "languages": {
+    "en": {
+      "title": "The Oromo Bible",
+      "names": [
+        "Oromo Bible",
+        "Bible into Oromo",
+        "Onesimos Nesib",
+        "Onesimus Nesib"
+      ],
+      "summary": "The Bible in the Oromo language, translated by a man and a woman who had both been taken as slaves.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Language",
+          "text": "Oromo",
+          "sources": [
+            "dacb-onesimos"
+          ]
+        },
+        {
+          "label": "Translators",
+          "text": "Onesimos Nesib and Aster Ganno",
+          "sources": [
+            "dacb-onesimos"
+          ]
+        },
+        {
+          "label": "New Testament",
+          "text": "1893",
+          "sources": [
+            "dacb-onesimos"
+          ]
+        },
+        {
+          "label": "Whole Bible",
+          "text": "1899",
+          "sources": [
+            "dacb-onesimos"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A boy named Translator",
+          "passages": [
+            {
+              "text": "He was born around 1856 in the west of what is now Ethiopia. His name was Hika, which is Oromo for “translator”. Raiders stole him from his mother when he was small, and he was sold several times.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            },
+            {
+              "text": "A consular official freed him at Massawa on the Red Sea. He went to a school run by Swedish missionaries, was baptised in 1872, and took the name Onesimos. He later studied in Sweden.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Finding the words",
+          "passages": [
+            {
+              "text": "Three times he set out to reach the Oromo with the gospel, and three times his party had to turn back. In 1886 he began to translate the Bible.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            },
+            {
+              "text": "He was not the first to try. Johann Ludwig Krapf, a German missionary, had already put much of the Bible into Oromo.",
+              "sources": [
+                "dacb-krapf"
+              ]
+            },
+            {
+              "text": "He had been taken from home so young that he lacked many Oromo words. Aster Ganno, a young woman who had been rescued from slavery, had them. She made a dictionary for him, and wrote down from memory five hundred riddles, proverbs, stories and songs.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            },
+            {
+              "text": "When the New Testament was printed in 1893, her part in it was not acknowledged.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The whole Bible",
+          "passages": [
+            {
+              "text": "Onesimos finished the Old Testament in 1897 and saw the Bible through the press at Saint Chrischona in Switzerland. It was completed in June 1899. While he was there, news came that his baby daughter had died in Eritrea. His wife, Lydia, told him to stay until the work was done.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            },
+            {
+              "text": "In 1904 he reached Wellega in western Ethiopia, and opened a school. In 1906 he was put on trial for his teaching, and for a time he was in chains. The Bible was used for more than seventy-five years before it was revised.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
