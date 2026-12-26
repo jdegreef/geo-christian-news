@@ -139,6 +139,9 @@ class Chapter(models.Model):
     order = models.PositiveSmallIntegerField()
     period = models.CharField(max_length=50)
     title = models.CharField(max_length=120)
+    photo = models.SlugField(
+        blank=True, help_text="The file name of one of the country's photos, to go with the text."
+    )
 
     class Meta:
         ordering = ["order"]

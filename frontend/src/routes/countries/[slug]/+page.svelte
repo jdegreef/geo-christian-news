@@ -142,18 +142,21 @@
 <PageHead title={country.name} description={country.summary} listed={country.finished} />
 
 {#snippet words()}
-	{#if country.headline}<p class="eyebrow">{country.name}</p>{/if}
-	<h1>{country.headline || country.name}</h1>
-	{#if country.summary}<p class="lead">{country.summary}</p>{/if}
+	<h1 class="country">{country.name}</h1>
+	{#if country.headline}<p class="headline">{country.headline}</p>{/if}
 {/snippet}
 
 {#if lead}
-	<PhotoHero photos={[lead]} {folder} children={words} />
+	<PhotoHero photos={[lead]} {folder} children={words} tall />
 {:else}
 	<section class="band"><div class="plain col">{@render words()}</div></section>
 {/if}
 
 <JumpNav items={jumps} />
+
+{#if country.summary}
+	<section class="intro col"><p>{country.summary}</p></section>
+{/if}
 
 <section id="numbers" class="section">
 	<div class="col">
@@ -233,7 +236,7 @@
 				</div>
 				<a href={localizeHref('/facts')}>{m.facts_more()}</a>
 			</div>
-			<FactList facts={country.facts} linkable />
+			<FactList facts={country.facts} linkable limit={6} />
 		</div>
 	</section>
 {/if}
@@ -256,11 +259,14 @@
 				<p class="small muted">{m.sources_note()}</p>
 			</div>
 		</div>
-		<ul class="sources">
-			{#each sources as source (source.key)}
-				<li><a class="source" href={source.url}>{source.publisher}, {source.title}</a></li>
-			{/each}
-		</ul>
+		<details>
+			<summary>{m.sources_show({ n: String(sources.length) })}</summary>
+			<ul class="sources">
+				{#each sources as source (source.key)}
+					<li><a class="source" href={source.url}>{source.publisher}, {source.title}</a></li>
+				{/each}
+			</ul>
+		</details>
 	</div>
 </section>
 
@@ -268,17 +274,25 @@
 	.plain {
 		padding-block: 3.5rem;
 	}
-	.plain .eyebrow {
-		margin-block-end: 0.6rem;
-		color: var(--accent);
+	h1.country {
+		font-size: clamp(3.25rem, 10vw, 7rem);
+		line-height: 1;
 	}
-	.plain .lead {
+	.headline {
+		max-width: 32ch;
 		margin-block-start: 1rem;
-		font-size: 1.125rem;
+		font: 500 clamp(1.25rem, 2.4vw, 1.75rem) / 1.35 var(--font-display);
+	}
+	.intro {
+		padding-block-start: clamp(4rem, 8vw, 6.5rem);
+	}
+	.intro p {
+		max-width: 40ch;
+		font: 400 clamp(1.375rem, 2.6vw, 1.875rem) / 1.45 var(--font-display);
 	}
 	.numbers {
 		display: grid;
-		gap: 0.9rem;
+		gap: 1.25rem;
 	}
 	.people {
 		padding: 1.25rem;
@@ -291,7 +305,7 @@
 	.tiles {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
-		gap: 0.9rem;
+		gap: 1.25rem;
 	}
 	.life {
 		margin-block: 2rem 0.9rem;
@@ -331,6 +345,11 @@
 	.time b {
 		color: var(--hue-ochre);
 		font: 600 var(--fs-h3) / 1.2 var(--font-display);
+	}
+	summary {
+		padding-block: 0.6rem;
+		font-weight: 600;
+		cursor: pointer;
 	}
 	.sources li {
 		padding-block: 0.4rem;

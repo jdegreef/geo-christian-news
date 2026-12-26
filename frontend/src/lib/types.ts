@@ -58,6 +58,8 @@ export interface CountryPrayers {
 	name: string;
 	/** Search engines may list the country. */
 	finished: boolean;
+	/** The country's lead photo, if it has one. */
+	photo: Photo | null;
 	prayers: Prayer[];
 }
 
@@ -88,6 +90,8 @@ export interface History {
 	chapters: {
 		period: string;
 		title: string;
+		/** One of the country's photos that goes with this part of the story. */
+		photo: Photo | null;
 		passages: { text: string; sources: Source[] }[];
 	}[];
 	timeline: Line[];

@@ -207,6 +207,8 @@ def history(request, slug):
     )
     if not chapters:
         raise Http404
+    photos = _photos(place, language)
+    by_file = {photo["file"]: photo for photo in photos}
     return Response(
         {
             "slug": place.slug,
@@ -217,6 +219,7 @@ def history(request, slug):
                 {
                     "period": c.period,
                     "title": c.title,
+                    "photo": by_file.get(c.photo),
                     "passages": [
                         {
                             "text": p.text,
@@ -232,7 +235,7 @@ def history(request, slug):
                 {"name": p.name, "years": p.years, "text": p.text, "source": _source(p.source)}
                 for p in place.people.filter(language=language).select_related("source")
             ],
-            "photos": _photos(place, language)[:1],
+            "photos": photos[:1],
         }
     )
 
@@ -272,12 +275,14 @@ def search(request):
 def prayers(request):
     """Each country's week of prayer, for the countries that have one in this language."""
     language = _language(request)
+    photos = _lead_photos(language)
     return Response(
         [
             {
                 "slug": text.country.slug,
                 "name": text.name,
                 "finished": text.finished,
+                "photo": photos.get(text.country_id),
                 "prayers": _prayers(text.country, language),
             }
             for text in emails.praying_countries(language)

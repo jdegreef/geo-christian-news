@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('a reader goes from the home page to a country and compares it', async ({ page }) => {
 	await page.goto('/');
 	await page.getByRole('link', { name: 'Nigeria', exact: true }).click();
-	await expect(page.getByRole('heading', { level: 1 })).toContainText('93 million Christians');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
 	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
 	await page.getByRole('button', { name: 'Pressure on Christians' }).click();
 	await expect(page.getByText('No score', { exact: true })).toHaveCount(2);
@@ -43,9 +43,8 @@ test('a country page shows its words and figures, and an unknown one is a 404', 
 	page
 }) => {
 	await page.goto('/countries/ghana');
-	await expect(page.getByRole('heading', { level: 1 })).toHaveText(
-		'Seven in ten people in Ghana are Christian'
-	);
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ghana');
+	await expect(page.getByText('Seven in ten people in Ghana are Christian')).toBeVisible();
 	await expect(page.getByRole('heading', { name: 'Life in Ghana' })).toBeVisible();
 	await expect(page.getByText('of adults can read and write, 2021')).toBeVisible();
 	expect((await page.goto('/countries/atlantis'))?.status()).toBe(404);
@@ -145,6 +144,8 @@ test('a comparison keeps the chosen countries in its address', async ({ page }) 
 
 test('the email sign-up is hidden until the email service is set up', async ({ page }) => {
 	await page.goto('/pray');
+	await expect(page.getByRole('heading', { name: 'The next six days' })).toBeHidden();
+	await page.getByText('More prayers').click();
 	await expect(page.getByRole('heading', { name: 'The next six days' })).toBeVisible();
 	await expect(page.getByLabel('Your email address')).toHaveCount(0);
 	await page.goto('/pray/confirm?token=nonsense');
@@ -190,4 +191,33 @@ test('a shared link carries a title, a description and a picture', async ({ page
 	await expect(page.locator('link[rel=canonical]')).toHaveCount(0);
 	await page.goto('/about?from=email');
 	await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', /\/about$/);
+});
+
+test('a country page folds away the later facts, and a link to one opens them', async ({
+	page
+}) => {
+	await page.goto('/countries/nigeria');
+	const facts = page.locator('#facts li');
+	await expect(facts.nth(5)).toBeVisible();
+	await expect(facts.nth(6)).toBeHidden();
+	await page
+		.locator('#facts')
+		.getByRole('button', { name: /Show all/ })
+		.click();
+	await expect(facts.nth(6)).toBeFocused();
+	await expect(facts.last()).toBeVisible();
+	await page.goto('/countries/kenya#fact-8');
+	await expect(page.locator('#fact-8')).toBeInViewport();
+});
+
+test('a history shows photos with their credit, and marks the part being read', async ({
+	page
+}) => {
+	await page.goto('/countries/ghana/history');
+	const photos = page.locator('article figure');
+	await expect(photos).toHaveCount(4);
+	await expect(photos.getByText('Photo:')).toHaveCount(4);
+	const contents = page.getByRole('navigation', { name: 'On this page' });
+	await contents.getByRole('link', { name: 'Pentecost' }).click();
+	await expect(contents.locator('[aria-current]')).toHaveText('Pentecost');
 });

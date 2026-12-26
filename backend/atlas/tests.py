@@ -77,6 +77,15 @@ class ContentTests(TestCase):
         with self.assertRaises(IntegrityError), transaction.atomic():
             Chapter.objects.first().passages.create(order=99, text="Unsourced")
 
+    def test_a_history_photo_is_one_of_the_countrys_own(self):
+        chosen = {(c.country.slug, c.photo) for c in Chapter.objects.exclude(photo="")}
+        theirs = set(Photo.objects.values_list("country__slug", "file"))
+        self.assertTrue(chosen)
+        self.assertLessEqual(chosen, theirs)
+        body = self.client.get("/api/countries/ghana/history/").json()
+        shown = [c["photo"]["file"] for c in body["chapters"] if c["photo"]]
+        self.assertIn("navrongo-cathedral", shown)
+
     def test_no_history_page_in_a_language_without_one(self):
         self.assertEqual(
             self.client.get("/api/countries/nigeria/history/?language=fr").status_code, 404
