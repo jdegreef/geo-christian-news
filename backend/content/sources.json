@@ -245,12 +245,6 @@
     "url": "https://dacb.org/stories/nigeria/crowther4-samajayi/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "acns-crowther": {
-    "title": "Canterbury remembers Crowther (July 2014)",
-    "publisher": "Anglican Communion News Service",
-    "url": "https://www.anglicannews.org/news/2014/07/canterbury-remembers-crowther.aspx",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "bu-agbebi": {
     "title": "Mojola Agbebi",
     "publisher": "Boston University",
@@ -377,12 +371,6 @@
     "url": "https://ccel.org/ccel/schaff/npnf204/npnf204.xviii.ii.xxxi.html",
     "terms": "Translation in the public domain."
   },
-  "seland-aksum": {
-    "title": "Early Christianity in East Africa and Red Sea/Indian Ocean Commerce (2014)",
-    "publisher": "African Archaeological Review",
-    "url": "https://link.springer.com/article/10.1007/s10437-014-9172-5",
-    "terms": "Open access article. We state facts in our own words with a link."
-  },
   "aethiopica-ezana": {
     "title": "Aethiopica 28 (2025), article on the conversion of Ezana",
     "publisher": "University of Hamburg",
@@ -392,7 +380,7 @@
   "aethiopica-bible": {
     "title": "Aksum and the Bible: Old Assumptions and New Perspectives (Pierluigi Piovanelli, 2018)",
     "publisher": "Aethiopica, University of Hamburg",
-    "url": "https://journals.sub.uni-hamburg.de/aethiopica/article/view/1161",
+    "url": "https://journals.sub.uni-hamburg.de/aethiopica/article/download/1161/1173",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "eotc-origins": {
@@ -411,18 +399,6 @@
     "title": "Frumentius",
     "publisher": "Dictionary of African Christian Biography",
     "url": "https://dacb.org/stories/ethiopia/frumentius4/",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "smarthistory-ethiopia": {
-    "title": "Christian Ethiopian art",
-    "publisher": "Smarthistory",
-    "url": "https://smarthistory.org/christian-ethiopian-art/",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "met-lalibela": {
-    "title": "The Rock-hewn Churches of Lalibela",
-    "publisher": "The Metropolitan Museum of Art",
-    "url": "https://www.metmuseum.org/essays/the-rock-hewn-churches-of-lalibela",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "unesco-lalibela": {
@@ -449,23 +425,11 @@
     "url": "https://dacb.org/stories/ethiopia/zara-yakub2/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "met-ethiopia": {
-    "title": "Ethiopia’s Enduring Cultural Heritage",
-    "publisher": "The Metropolitan Museum of Art",
-    "url": "https://www.metmuseum.org/essays/ethiopias-enduring-cultural-heritage",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "dacb-enbaqom": {
     "title": "Enbaqom",
     "publisher": "Dictionary of African Christian Biography",
     "url": "https://dacb.org/stories/ethiopia/enbaqom/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "jesuits-africa": {
-    "title": "Jesuits in Africa (2022)",
-    "publisher": "Brill",
-    "url": "https://brill.com/display/book/9789004512856/9789004512856_webready_content_text.pdf",
-    "terms": "Open access book. We state facts in our own words with a link."
   },
   "brill-jesuits-ethiopia": {
     "title": "Patience, Suffering, and Tolerance: The Experience of Defeat and Exile among the Jesuits of Ethiopia, 1632–59 (2022)",
@@ -509,12 +473,6 @@
     "url": "https://dacb.org/stories/ethiopia/petros2-abuna/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "cc-debre-libanos": {
-    "title": "The martyrs of Debre Libanos",
-    "publisher": "The Christian Century",
-    "url": "https://www.christiancentury.org/martyrs-debre-libanos",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "lrb-debre-libanos": {
     "title": "Where are those crowns? The Debre Libanos massacre (John Foot, 2022)",
     "publisher": "London Review of Books",
@@ -551,12 +509,6 @@
     "url": "https://dacb.org/stories/ethiopia/gudina-tumsa/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "gameo-mkc": {
-    "title": "Meserete Kristos Church",
-    "publisher": "Global Anabaptist Mennonite Encyclopedia Online",
-    "url": "https://gameo.org/index.php?title=Meserete_Kristos_Church",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "wcc-ethiopia-schism": {
     "title": "Jubilation after Ethiopian Orthodox Tewahedo Church’s 27-year-old schism is healed (2018)",
     "publisher": "World Council of Churches",
@@ -575,22 +527,10 @@
     "url": "https://dacb.org/stories/congo/afonso2/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "oxford-kongo": {
-    "title": "Christianity in Kongo",
-    "publisher": "Oxford Research Encyclopedia of African History",
-    "url": "https://oxfordre.com/africanhistory/display/10.1093/acrefore/9780190277734.001.0001/acrefore-9780190277734-e-641",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "thornton-kongo-church": {
     "title": "The Development of an African Catholic Church in the Kingdom of Kongo, 1491–1750 (John Thornton)",
     "publisher": "The Journal of African History",
     "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/development-of-an-african-catholic-church-in-the-kingdom-of-kongo-149117501/2FB5AD22282AF36704DE49E593623693",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "met-kongo": {
-    "title": "Christianity and Kongo Visual Culture",
-    "publisher": "The Metropolitan Museum of Art",
-    "url": "https://www.metmuseum.org/essays/christianity-kongo-visual-culture",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "unesco-mbanza": {
@@ -623,12 +563,6 @@
     "url": "https://www.cambridge.org/core/books/abs/kongolese-saint-anthony/introduction/B6B1C18A5ACA28FFF98C549593DAE791",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "met-kimpa": {
-    "title": "Dona Beatriz, Kongo Prophet",
-    "publisher": "The Metropolitan Museum of Art",
-    "url": "https://www.metmuseum.org/essays/dona-beatriz-kongo-prophet",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "dacb-grenfell": {
     "title": "George Grenfell",
     "publisher": "Dictionary of African Christian Biography",
@@ -651,24 +585,6 @@
     "title": "The Archives of the Congregation of the Immaculate Heart of Mary",
     "publisher": "History in Africa",
     "url": "https://www.cambridge.org/core/journals/history-in-africa/article/abs/archives-of-the-congregation-of-the-immaculate-heart-of-mary-cicm/0B2B627EE5990643C46BF05E10BBBBE3",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "phs-congo": {
-    "title": "Guide to the American Presbyterian Congo Mission Records",
-    "publisher": "Presbyterian Historical Society",
-    "url": "https://history.pcusa.org/collections/research-tools/guides-archival-collections/rg-432",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "phs-sheppard": {
-    "title": "Guide to the William H. Sheppard Papers",
-    "publisher": "Presbyterian Historical Society",
-    "url": "https://history.pcusa.org/collections/research-tools/guides-archival-collections/rg-457",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "liverpool-harris": {
-    "title": "Brutal Exposure: the Congo",
-    "publisher": "National Museums Liverpool",
-    "url": "https://www.liverpoolmuseums.org.uk/whatson/international-slavery-museum/exhibition/brutal-exposure-congo",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "autograph-harris": {
@@ -749,12 +665,6 @@
     "url": "https://www.jeuneafrique.com/531192/politique/ce-jour-la-le-16-fevrier-1992-la-marche-de-lespoir-est-reprimee-par-mobutu-sese-seko/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "un-drc-2017": {
-    "title": "Security Council welcomes DR Congo political accord (Jan 2017)",
-    "publisher": "United Nations News",
-    "url": "https://www.un.org/apps/news/story.asp?NewsID=55911",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "irf-drc-2017": {
     "title": "2017 Report on International Religious Freedom: Democratic Republic of the Congo",
     "publisher": "U.S. Department of State",
@@ -795,12 +705,6 @@
     "title": "Johannes Rebmann",
     "publisher": "Dictionary of African Christian Biography",
     "url": "https://dacb.org/stories/kenya/rebmann-johannes/",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "ack-history": {
-    "title": "Our history",
-    "publisher": "Anglican Church of Kenya",
-    "url": "https://www.ackenya.org/mission-of-the-church/about-mission",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "dacb-price": {
@@ -947,12 +851,6 @@
     "url": "https://pcgonline.org/brief-history/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "springer-basel": {
-    "title": "The Colonial Space of Knowledge: The Medical Mission in West Africa (2023)",
-    "publisher": "Springer",
-    "url": "https://link.springer.com/chapter/10.1007/978-3-031-27128-1_4",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "dacb-christaller": {
     "title": "Johannes Gottlieb Christaller",
     "publisher": "Dictionary of African Christian Biography",
@@ -981,12 +879,6 @@
     "title": "Andreas Aku",
     "publisher": "Dictionary of African Christian Biography",
     "url": "https://dacb.org/stories/ghana/aku-a/",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "cbcg-history": {
-    "title": "Historical document",
-    "publisher": "Ghana Catholic Bishops’ Conference",
-    "url": "https://www.cbcgha.org/history/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "unesco-navrongo": {
@@ -3195,6 +3087,60 @@
     "title": "1962: The Second Vatican Council",
     "publisher": "Christianity Today",
     "url": "https://www.christianitytoday.com/history/issues/issue-28/1962-second-vatican-council.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-sheppard": {
+    "title": "Sheppard, William Henry",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/demrepcongo/sheppard-william/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-lapsley": {
+    "title": "Lapsley, Samuel Norvell",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/democratic-republic-of-congo/lapsley-samuel/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-morrison": {
+    "title": "Morrison, William McCutchan",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/democratic-republic-of-congo/morrison-william/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-anuarite": {
+    "title": "Anuarite Nengapeta",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/democratic-republic-of-congo/anuarite-mc/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "hrw-garissa-2015": {
+    "title": "Kenya: At Least 147 Dead in Heinous Garissa Attack (Apr 2015)",
+    "publisher": "Human Rights Watch",
+    "url": "https://www.hrw.org/news/2015/04/03/kenya-least-147-dead-heinous-garissa-attack",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "antiquity-lalibela": {
+    "title": "The rock-cut churches of Lalibela and the cave church of Washa Mika’el (2021), abstract",
+    "publisher": "Antiquity",
+    "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/rockcut-churches-of-lalibela-and-the-cave-church-of-washa-mikael-troglodytism-and-the-christianisation-of-the-ethiopian-highlands/DC1B8FC2A2221141A7E648F9B9219755",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "antiquity-medieval": {
+    "title": "The archaeology of complexity and cosmopolitanism in medieval Ethiopia: an introduction",
+    "publisher": "Antiquity",
+    "url": "https://www.cambridge.org/core/journals/antiquity/article/archaeology-of-complexity-and-cosmopolitanism-in-medieval-ethiopia-an-introduction/4F3CD1227F4A53E7732F4DAD9BE21F30",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "aethiopica-debre-libanos": {
+    "title": "Review of Ian Campbell, The Massacre of Debre Libanos (Aram Mattioli, 2017, in German)",
+    "publisher": "Aethiopica, University of Hamburg",
+    "url": "https://journals.sub.uni-hamburg.de/aethiopica/article/download/1090/1084/3176",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-ethiopia-1985": {
+    "title": "Ethiopia Continues to Impose Restrictions on the Church (Oct 1985)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1985/10/ethiopia-continues-to-impose-restrictions-on-church/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }

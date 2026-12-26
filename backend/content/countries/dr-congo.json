@@ -92,7 +92,7 @@
           "label": "1491",
           "text": "The king of Kongo is baptised as João I.",
           "topics": ["mission"],
-          "source": "oxford-kongo"
+          "source": "dacb-afonso"
         },
         {
           "label": "1518",
@@ -101,8 +101,8 @@
         },
         {
           "label": "1624",
-          "text": "A catechism in Kikongo and Portuguese is printed.",
-          "source": "met-kongo"
+          "text": "A catechism in Kikongo is in use.",
+          "source": "thornton-kongo-church"
         },
         {
           "label": "1706",
@@ -116,16 +116,16 @@
           "source": "dacb-grenfell"
         },
         {
-          "label": "1891",
-          "text": "William Sheppard and Samuel Lapsley open the Presbyterian mission at Luebo.",
+          "label": "1890",
+          "text": "William Sheppard and Samuel Lapsley leave to found the Presbyterian mission at Luebo.",
           "topics": ["mission"],
-          "source": "phs-congo"
+          "source": "dacb-lapsley"
         },
         {
           "label": "1909",
           "text": "Sheppard is tried for libel after criticising a rubber company, and acquitted.",
           "topics": ["peace"],
-          "source": "phs-congo"
+          "source": "dacb-sheppard"
         },
         {
           "label": "1917",
@@ -142,13 +142,13 @@
           "label": "1964",
           "text": "Sister Anuarite Nengapeta is killed at Isiro.",
           "topics": ["persecution"],
-          "source": "vn-anuarite"
+          "source": "dacb-anuarite"
         },
         {
           "label": "1969",
           "text": "The Kimbanguist church joins the World Council of Churches.",
           "topics": ["unity"],
-          "source": "wcc-kimbanguist"
+          "source": "dacb-kimbangu"
         },
         {
           "label": "1988",

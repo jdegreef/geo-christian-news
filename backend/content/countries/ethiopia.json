@@ -95,8 +95,8 @@
         },
         {
           "label": "300s",
-          "text": "King Ezana’s coins change from a crescent and disc to a cross.",
-          "source": "seland-aksum"
+          "text": "King Ezana puts the cross on his coins.",
+          "source": "aethiopica-ezana"
         },
         {
           "label": "1200s",
@@ -104,15 +104,15 @@
           "source": "dacb-tekle-d"
         },
         {
-          "label": "1529",
-          "text": "Ahmad ibn Ibrahim’s invasion begins. Many churches and monasteries are destroyed by 1543.",
+          "label": "1526",
+          "text": "Ahmad ibn Ibrahim’s revolt begins. Many churches and monasteries are destroyed by 1543.",
           "topics": ["persecution"],
-          "source": "smarthistory-ethiopia"
+          "source": "dacb-enbaqom"
         },
         {
           "label": "1632",
           "text": "Emperor Susenyos ends his attempt to make the country Catholic.",
-          "source": "brill-jesuits-ethiopia"
+          "source": "dacb-susenyos"
         },
         {
           "label": "1840",
@@ -153,7 +153,7 @@
           "label": "1982",
           "text": "The Derg closes all 14 congregations of the Meserete Kristos Church.",
           "topics": ["persecution"],
-          "source": "gameo-mkc"
+          "source": "iirf-overcomers"
         },
         {
           "label": "2018",
