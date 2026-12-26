@@ -17,7 +17,7 @@ from django.utils import timezone
 
 from . import emails
 from .management.commands import load_content
-from .models import Chapter, Country, Entry, Figure, Lead, Photo, Source, Story
+from .models import Chapter, Country, Entry, Figure, Lead, Photo, Source, Story, WorldFigure
 
 
 class ContentTests(TestCase):
@@ -114,6 +114,46 @@ class ContentTests(TestCase):
         self.assertLessEqual(measures, set(Figure.Measure.values))
         shares = Figure.objects.filter(measure__endswith="_share")
         self.assertFalse(shares.exclude(value__range=(0, 100)).exists())
+
+    def test_rankings_run_from_the_top_with_one_source_each(self):
+        found = {r["measure"]: r for r in self.client.get("/api/rankings/").json()}
+        self.assertEqual(
+            list(found), ["christians", "christian_growth", "christian_share", "pressure"]
+        )
+        self.assertEqual(found["christians"]["rows"][0]["slug"], "united-states")
+        for ranking in found.values():
+            values = [row["value"] for row in ranking["rows"]]
+            self.assertEqual(values, sorted(values, reverse=True))
+            self.assertTrue(ranking["source"]["url"].startswith("https://"))
+        # Equal values share a rank, and the next one skips.
+        shares = [row["rank"] for row in found["christian_share"]["rows"]]
+        self.assertEqual(shares[:3], [1, 1, 3])
+        # Open Doors ranks countries with equal scores apart.
+        pressure = found["pressure"]["rows"]
+        self.assertEqual([row["rank"] for row in pressure], list(range(1, 51)))
+        self.assertEqual([row["slug"] for row in pressure[4:6]], ["eritrea", "syria"])
+
+    def test_needs_cover_every_country_and_leave_gaps_open(self):
+        body = self.client.get("/api/needs/").json()
+        places = {p["slug"]: p for p in body["places"]}
+        self.assertEqual(len(places), Country.objects.count())
+        self.assertNotIn("poverty", places["afghanistan"]["figures"])
+        self.assertEqual(places["nigeria"]["name"], "Nigeria")
+        self.assertIsNone(places["afghanistan"]["name"])
+        self.assertEqual(set(body["regions"]), {"africa", "america", "asia", "europe", "oceania"})
+        measures = {m for p in body["places"] for m in p["figures"]} | {"people_per_priest"}
+        self.assertEqual(measures, set(body["sources"]))
+
+    def test_world_figures_agree_with_country_pages(self):
+        """Same measure, source and year: the two files must not drift apart."""
+        checked = 0
+        for world in WorldFigure.objects.filter(country__isnull=False):
+            for figure in Figure.objects.filter(
+                country=world.country, measure=world.measure, source=world.source, year=world.year
+            ):
+                checked += 1
+                self.assertEqual(world.value, figure.value, world)
+        self.assertGreater(checked, 10)
 
     def test_every_source_states_its_terms_and_none_is_wikipedia(self):
         self.assertFalse(Source.objects.filter(url__icontains="wikipedia").exists())

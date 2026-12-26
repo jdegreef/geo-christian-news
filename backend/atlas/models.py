@@ -82,6 +82,8 @@ class Figure(models.Model):
         INTERNET_SHARE = "internet_share", "Share of people using the internet (%)"
         LITERACY = "literacy", "Adults who can read and write (%)"
         LIFE_EXPECTANCY = "life_expectancy", "Life expectancy at birth (years)"
+        POVERTY = "poverty", "Share of people living on less than $3.00 a day (%)"
+        PEOPLE_PER_PRIEST = "people_per_priest", "People for each Catholic priest"
 
     country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="figures")
     measure = models.CharField(max_length=30, choices=Measure.choices)
@@ -101,6 +103,57 @@ class Figure(models.Model):
 
     def __str__(self):
         return f"{self.country} {self.measure} {self.year}"
+
+
+class WorldFigure(models.Model):
+    """One of a set of figures from one source, for every country it covers.
+
+    Rankings and world maps use these, because figures from different sources don't compare.
+    A country's own page shows its ``Figure`` rows instead, where sources may disagree.
+    """
+
+    class Region(models.TextChoices):
+        AFRICA = "africa", "Africa"
+        AMERICA = "america", "America"
+        ASIA = "asia", "Asia"
+        EUROPE = "europe", "Europe"
+        OCEANIA = "oceania", "Oceania"
+
+    country = models.ForeignKey(
+        Country, null=True, blank=True, on_delete=models.CASCADE, related_name="world_figures"
+    )
+    region = models.CharField(
+        max_length=10,
+        choices=Region.choices,
+        blank=True,
+        help_text="For a source that counts by continent. Then there is no country.",
+    )
+    measure = models.CharField(max_length=30, choices=Figure.Measure.choices)
+    year = models.PositiveSmallIntegerField()
+    value = models.DecimalField(max_digits=14, decimal_places=2)
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="world_figures")
+
+    class Meta:
+        # Where a source ranks countries with equal scores, the file keeps its order.
+        ordering = ["measure", "-value", "pk"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["measure", "country"], name="one_world_figure_per_country"
+            ),
+            models.UniqueConstraint(
+                fields=["measure", "region"],
+                condition=Q(country__isnull=True),
+                name="one_world_figure_per_region",
+            ),
+            models.CheckConstraint(
+                condition=Q(country__isnull=False, region="")
+                | (Q(country__isnull=True) & ~Q(region="")),
+                name="world_figure_has_country_or_region",
+            ),
+        ]
+
+    def __str__(self):
+        return f"{self.country or self.region} {self.measure} {self.year}"
 
 
 class Entry(models.Model):
