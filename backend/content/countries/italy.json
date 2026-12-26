@@ -1,0 +1,220 @@
+{
+  "iso2": "IT",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 48210000,
+      "source": "pew-global-change"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 80.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 58.0,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 88.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 3.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 4.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 58943146,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 11.7,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 69.7,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 90.3,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2019,
+      "value": 99.3,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 84.0,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Italy",
+      "other_names": ["Italia", "Italian", "Italians"],
+      "headline": "Four in five Italians are Christian, and the share is falling",
+      "summary": "About 48 million people in Italy were Christian in 2020, most of them Catholic. By ancient tradition, Peter and Paul died in Rome.",
+      "history": [
+        {
+          "label": "1st century",
+          "text": "By ancient tradition, Peter and Paul die as martyrs in Rome.",
+          "source": "vatican-paul"
+        },
+        {
+          "label": "529",
+          "text": "Benedict settles at Monte Cassino. His way of life goes on to shape Europe’s monasteries.",
+          "source": "vatican-benedict"
+        },
+        {
+          "label": "1184",
+          "text": "The Waldensians, who preach the gospel among the poor, are excommunicated. They spread to Piedmont, where most of their churches still are.",
+          "source": "wcc-waldensian"
+        },
+        {
+          "label": "1208",
+          "text": "Francis of Assisi hears a Gospel reading that sends him out to preach in poverty.",
+          "source": "vatican-francis"
+        },
+        {
+          "label": "1226",
+          "text": "Francis dies at the Portiuncula, near Assisi.",
+          "source": "vatican-francis"
+        },
+        {
+          "label": "1848",
+          "text": "Waldensians gain political and religious freedom.",
+          "source": "wcc-waldensian"
+        },
+        {
+          "label": "1863",
+          "text": "British Baptist missionaries arrive.",
+          "source": "wcc-baptist-italy"
+        },
+        {
+          "label": "1929",
+          "text": "The Lateran Pacts settle relations between Italy and the Holy See.",
+          "source": "vatican-lateran"
+        },
+        {
+          "label": "1946",
+          "text": "Italy’s two Methodist churches unite.",
+          "source": "wcc-methodist-italy"
+        },
+        {
+          "label": "1975",
+          "text": "Waldensians and Methodists join as one church.",
+          "source": "wcc-waldensian"
+        },
+        {
+          "label": "1984",
+          "text": "The Catholic Church is no longer the state church.",
+          "source": "wcc-italy"
+        },
+        {
+          "label": "2015",
+          "text": "Pope Francis visits the Waldensians in Turin and asks their forgiveness.",
+          "source": "vatican-waldensians"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Italy had about 48 million Christians in 2020, the tenth-largest number in the world.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "The Christian share of Italy’s people fell from 88.5% in 2010 to 80.5% in 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "13% of people in Italy had no religion in 2020, up from 7% in 2010.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Italy and Russia are projected to drop out of the ten countries with the most Christians by 2070.",
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "43% of adults in Italy went to services at least once a month in a 2017 survey, the highest share in Western Europe.",
+          "source": "pew-western-europe-practice"
+        },
+        {
+          "text": "Italy was the only one of the Western European countries surveyed in 2017 where churchgoing Christians outnumbered those who seldom go.",
+          "source": "pew-western-europe"
+        },
+        {
+          "text": "74% of churchgoing Christians in Italy said churches play an important part in helping the poor (2017).",
+          "source": "pew-western-europe"
+        },
+        {
+          "text": "The Waldensian movement began more than three centuries before the Protestant Reformation.",
+          "source": "wcc-waldensian"
+        },
+        {
+          "text": "Italian Baptists signed an agreement on religious freedom with the state in 1995 and asked for no public money.",
+          "source": "wcc-baptist-italy"
+        },
+        {
+          "text": "Christians are projected to be 58% of the population by 2070.",
+          "source": "pew-projections"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for the long story of faith in Italy, from the first martyrs to today. Ask him to renew it."
+        },
+        {
+          "title": "For those who no longer go",
+          "text": "Many were baptised but seldom come to church. Pray that they would hear the good news as if for the first time."
+        },
+        {
+          "title": "For priests and pastors",
+          "text": "Pray for joy and strength for those who serve many parishes, or small and scattered churches."
+        },
+        {
+          "title": "For unity",
+          "text": "Pray for Catholics, Waldensians, Pentecostals, Orthodox and others to serve Christ together."
+        },
+        {
+          "title": "For people arriving by sea",
+          "text": "Pray for those who cross the Mediterranean, for those who have died on the way, and for all who give a welcome."
+        },
+        {
+          "title": "For families and the young",
+          "text": "Pray for young people who cannot find work, and for families caring for small children and ageing parents."
+        },
+        {
+          "title": "For the pope and all church leaders",
+          "text": "Pray for wisdom, honesty and love for those whose words are heard around the world."
+        }
+      ]
+    }
+  }
+}

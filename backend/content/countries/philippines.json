@@ -1,0 +1,219 @@
+{
+  "iso2": "PH",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 102510000,
+      "source": "pew-global-change"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 91.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 87.2,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 91.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 5.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 6.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 116786962,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 27.1,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 55.8,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 67.3,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2020,
+      "value": 98.5,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 69.9,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Philippines",
+      "other_names": ["Filipino", "Filipinos", "Pilipinas"],
+      "headline": "Nine in ten Filipinos are Christian",
+      "summary": "The Philippines has the fourth-largest Christian population in the world, about 103 million in 2020. Three in four adults are Catholic.",
+      "history": [
+        {
+          "label": "1565",
+          "text": "Augustinian missionaries arrive with the Spanish.",
+          "source": "wcc-ifi"
+        },
+        {
+          "label": "1637",
+          "text": "Lawrence Ruiz, a layman from Manila, dies for his faith in Japan. He becomes the first Filipino martyr.",
+          "source": "vatican-ruiz"
+        },
+        {
+          "label": "1872",
+          "text": "Three Filipino priests are put to death. Their deaths stir the call for independence.",
+          "source": "wcc-ifi"
+        },
+        {
+          "label": "1902",
+          "text": "The Philippine Independent Church is born and draws about two million Catholics.",
+          "source": "wcc-ifi"
+        },
+        {
+          "label": "1906",
+          "text": "The supreme court orders the new church to return its buildings to the Catholic Church. This weakens it.",
+          "source": "wcc-ifi"
+        },
+        {
+          "label": "1935",
+          "text": "The Convention of Philippine Baptist Churches is formed.",
+          "source": "wcc-cpbc"
+        },
+        {
+          "label": "1948",
+          "text": "Several Protestant churches unite as the United Church of Christ in the Philippines.",
+          "source": "wcc-uccp"
+        },
+        {
+          "label": "1963",
+          "text": "The National Council of Churches is formed.",
+          "source": "wcc-philippines"
+        },
+        {
+          "label": "1978",
+          "text": "Eddie Villanueva founds the Jesus is Lord church.",
+          "source": "pew-pentecostal-philippines"
+        },
+        {
+          "label": "1981",
+          "text": "Couples for Christ begins as a Catholic charismatic programme.",
+          "source": "pew-pentecostal-philippines"
+        },
+        {
+          "label": "2015",
+          "text": "Pope Francis celebrates Mass at Rizal Park in Manila.",
+          "source": "vatican-manila-2015"
+        }
+      ],
+      "fact": [
+        {
+          "text": "The Philippines had about 103 million Christians in 2020, the fourth-largest number in the world.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "In a 2026 survey, 76% of Filipino adults were Catholic, 12% Protestant and 3% other Christians.",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "The country has the world’s third-largest Catholic population, after Brazil and Mexico.",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "99% of Filipino adults believe in God (2024).",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "79% of Filipino adults pray every day: 77% of Catholics and 88% of Protestants (2024).",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "82% of Filipino adults say the Bible should have a great deal or a fair amount of influence on the country’s laws (2024).",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "56% of Filipino Catholics believe the spirits of ancestors can help or hurt them. Among Protestants it is 26% (2024).",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "79% of Filipino Catholics have a favourable view of Pope Leo XIV (2026).",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "The United Church of Christ in the Philippines is the largest Protestant church in the country.",
+          "source": "wcc-uccp"
+        },
+        {
+          "text": "Almost half the local churches of the Convention of Philippine Baptist Churches are led by women. It has ordained women since 1979.",
+          "source": "wcc-cpbc"
+        },
+        {
+          "text": "Muslims were 6.5% of the population in 2020.",
+          "source": "pew-composition"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for a people known for prayer and joy. Ask that worship on Sunday would shape work and home all week."
+        },
+        {
+          "title": "For families apart",
+          "text": "Many Filipinos work far from home. Pray for them, for the children who miss them, and for the witness they carry."
+        },
+        {
+          "title": "For those who face storms",
+          "text": "Pray for people living with typhoons, floods and earthquakes, and for churches that shelter and rebuild."
+        },
+        {
+          "title": "For Mindanao",
+          "text": "Pray for peace and trust between Christians, Muslims and Indigenous peoples in the south."
+        },
+        {
+          "title": "For the poor",
+          "text": "Pray for families in crowded city districts and poor farming villages, and for work that pays fairly."
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for honest government, just courts and church leaders who speak truth with love."
+        },
+        {
+          "title": "For the young",
+          "text": "Pray for children and students, that they would be safe, learn well and follow Jesus with a faith of their own."
+        }
+      ]
+    }
+  }
+}

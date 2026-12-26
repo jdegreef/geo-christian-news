@@ -6,7 +6,7 @@ test('a reader goes from the home page to a country and compares it', async ({ p
 	await expect(page.getByRole('heading', { level: 1 })).toContainText('93 million Christians');
 	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
 	await page.getByRole('button', { name: 'Pressure on Christians' }).click();
-	await expect(page.getByText('No score', { exact: true })).toHaveCount(2);
+	await expect(page.getByText('No score', { exact: true })).toHaveCount(9);
 });
 
 test('draft news stays off the page', async ({ page }) => {
@@ -114,13 +114,13 @@ test('the prayer of the day follows the reader’s own calendar, and moves on to
 	await page.goto('/pray');
 	await expect(page.getByText('Friday, today').first()).toBeVisible();
 	// The daily email must agree: the same day is checked in backend/atlas/tests.py.
-	await expect(country).toHaveText('Pray for Ghana');
+	await expect(country).toHaveText('Pray for Egypt');
 	const next = await page.locator('ol.next h3').first().textContent();
 	await page.clock.setFixedTime(new Date('2027-03-06T12:00:00Z'));
 	await page.goto('/pray');
 	await expect(page.getByText('Saturday, today').first()).toBeVisible();
 	await expect(country).toHaveText(`Pray for ${next}`);
-	expect(next).not.toBe('Ghana');
+	expect(next).not.toBe('Egypt');
 });
 
 test('a comparison keeps the chosen countries in its address', async ({ page }) => {

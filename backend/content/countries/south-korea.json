@@ -1,0 +1,217 @@
+{
+  "iso2": "KR",
+  "figures": [
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 32.0,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 26.3,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 32.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 0.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 0.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 51684564,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 10.2,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 81.2,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 96.1,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 83.6,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "South Korea",
+      "other_names": ["Korea", "Republic of Korea", "Korean", "Koreans"],
+      "headline": "From 1% to almost a third in little more than a century",
+      "summary": "Only 1% of Koreans were Christian in 1900. By 2020 it was 32% in South Korea, though nearly half the people had no religion.",
+      "history": [
+        {
+          "label": "1784",
+          "text": "Korean scholars who read Christian books send one of their number to Peking, where he is baptised. Lay people found the church.",
+          "source": "vatican-korea-1984"
+        },
+        {
+          "label": "1791 to 1866",
+          "text": "Wave after wave of persecution. About ten thousand Catholics die in less than a century.",
+          "source": "vatican-korea-1984"
+        },
+        {
+          "label": "1836",
+          "text": "The first French missionaries arrive.",
+          "source": "vatican-korea-1984"
+        },
+        {
+          "label": "1884",
+          "text": "Presbyterian missionaries arrive. Koreans already have the New Testament in their own language.",
+          "source": "wcc-pck"
+        },
+        {
+          "label": "1907",
+          "text": "Revival in Pyongyang spreads across the country.",
+          "source": "pew-pentecostal-korea"
+        },
+        {
+          "label": "1910 to 1945",
+          "text": "Under Japanese rule, Christians are pressed to worship at Shinto shrines.",
+          "source": "wcc-prok"
+        },
+        {
+          "label": "1919",
+          "text": "Christians are about 1% of Koreans, yet 16 of the 33 signers of the Declaration of Independence.",
+          "source": "pew-pentecostal-korea"
+        },
+        {
+          "label": "1930",
+          "text": "The Korean Methodist Church becomes independent.",
+          "source": "wcc-kmc"
+        },
+        {
+          "label": "1953",
+          "text": "Presbyterians divide over how to study the Bible.",
+          "source": "wcc-prok"
+        },
+        {
+          "label": "1958",
+          "text": "Cho Yonggi and Choi Jashil start a church in a tent. It becomes Yoido Full Gospel Church.",
+          "source": "pew-pentecostal-korea"
+        },
+        {
+          "label": "1960s and 1970s",
+          "text": "Many Christians stand at the front of the struggle for democracy and human rights.",
+          "source": "wcc-korea"
+        },
+        {
+          "label": "1984",
+          "text": "Pope John Paul II declares 103 Korean martyrs saints in Seoul.",
+          "source": "vatican-korea-1984"
+        },
+        {
+          "label": "2014",
+          "text": "Pope Francis beatifies Paul Yun Ji-chung and 123 others in Seoul.",
+          "source": "vatican-korea-2014"
+        }
+      ],
+      "fact": [
+        {
+          "text": "In 1900, only 1% of Koreans were Christian.",
+          "source": "pew-korea"
+        },
+        {
+          "text": "The Christian share of South Korea’s people held steady at 32% from 2010 to 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "48% of South Koreans had no religion in 2020, up from 41% in 2010. Buddhists fell from 26% to 19%.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Catholics grew from 5% of South Koreans in 1985 to 11% in 2005.",
+          "source": "pew-korea"
+        },
+        {
+          "text": "Half of South Korean adults no longer have the religion they were raised in (2024).",
+          "source": "pew-switching"
+        },
+        {
+          "text": "6% of South Korean adults were raised with no religion and are now Christian (2024).",
+          "source": "pew-switching"
+        },
+        {
+          "text": "By 1988, Yoido Full Gospel Church in Seoul was the world’s largest congregation, with more than 500,000 members.",
+          "source": "pew-pentecostal-korea"
+        },
+        {
+          "text": "Korean churches have sent thousands of missionaries to all parts of the world.",
+          "source": "wcc-korea"
+        },
+        {
+          "text": "Christian women in South Korea have fewer than one child each on average, among the lowest rates in the world.",
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "The Presbyterian Church in the Republic of Korea has ordained women as ministers since 1974.",
+          "source": "wcc-prok"
+        },
+        {
+          "text": "Christians are projected to be 26% of the population by 2070.",
+          "source": "pew-projections"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for the prayer and courage of Korea’s first Christians. Ask that today’s churches would share their love for Scripture."
+        },
+        {
+          "title": "For the young",
+          "text": "Many young people have left church or never known it. Pray for them, and for relief from the weight of study and work."
+        },
+        {
+          "title": "For North Korea",
+          "text": "Pray for the people of the North, for believers who must stay hidden, and for families kept apart to meet again."
+        },
+        {
+          "title": "For trust",
+          "text": "Pray for church leaders to be honest and humble, and for trust to be restored where it was lost."
+        },
+        {
+          "title": "For the old and the lonely",
+          "text": "South Korea is growing old quickly. Pray for those who live alone and the churches that visit them."
+        },
+        {
+          "title": "For those in despair",
+          "text": "Pray for people who feel life is too heavy, that they would find help, hope and someone to walk with them."
+        },
+        {
+          "title": "For missionaries",
+          "text": "Thank God for the thousands sent out from Korea. Pray for their health, their children and the people they serve."
+        }
+      ]
+    }
+  }
+}

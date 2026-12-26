@@ -1,0 +1,208 @@
+{
+  "iso2": "GB",
+  "figures": [
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 49.4,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 25.4,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 62.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 5.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 6.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 69502000,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 17.0,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 83.3,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 95.5,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 81.4,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "United Kingdom",
+      "other_names": ["UK", "Britain", "Great Britain", "British", "England", "Scotland", "Wales", "Northern Ireland"],
+      "headline": "Christians are no longer a majority in the United Kingdom",
+      "summary": "About 49% of people were Christian in 2020, down from 62% in 2010, and 40% had no religion. The church here goes back to Roman times.",
+      "history": [
+        {
+          "label": "2nd century",
+          "text": "Christianity probably reaches Wales.",
+          "source": "wcc-wales"
+        },
+        {
+          "label": "597",
+          "text": "Augustine becomes the first archbishop of Canterbury.",
+          "source": "wcc-england"
+        },
+        {
+          "label": "1530s",
+          "text": "The Church of England breaks with Rome.",
+          "source": "wcc-england"
+        },
+        {
+          "label": "1611",
+          "text": "A group of exiles returns from the Netherlands. The General Baptists grow from it.",
+          "source": "wcc-baptist-gb"
+        },
+        {
+          "label": "1690",
+          "text": "The Church of Scotland is established as a Presbyterian church.",
+          "source": "wcc-scotland"
+        },
+        {
+          "label": "1700s",
+          "text": "John Wesley travels and preaches across the British Isles. The Methodist Church grows from his work.",
+          "source": "wcc-methodist-gb"
+        },
+        {
+          "label": "1792",
+          "text": "The Baptist Missionary Society is founded.",
+          "source": "wcc-baptist-gb"
+        },
+        {
+          "label": "1910",
+          "text": "A world missionary conference meets in Edinburgh. It is one of the roots of the World Council of Churches.",
+          "source": "wcc-history"
+        },
+        {
+          "label": "1920",
+          "text": "The Church in Wales becomes a province of its own.",
+          "source": "wcc-wales"
+        },
+        {
+          "label": "1932",
+          "text": "The main Methodist churches unite.",
+          "source": "wcc-methodist-gb"
+        },
+        {
+          "label": "2010",
+          "text": "Pope Benedict XVI beatifies John Henry Newman in Birmingham.",
+          "source": "vatican-newman"
+        },
+        {
+          "label": "2021",
+          "text": "For the first time in a census of England and Wales, fewer than half the people say they are Christian.",
+          "source": "census-ew-2021"
+        }
+      ],
+      "fact": [
+        {
+          "text": "In the 2021 census, 46.2% of people in England and Wales called themselves Christian: 27.5 million people.",
+          "source": "census-ew-2021"
+        },
+        {
+          "text": "The Christian share in the England and Wales census fell from 59.3% in 2011 to 46.2% in 2021. The question is voluntary, and 94% of people answered it.",
+          "source": "census-ew-2021"
+        },
+        {
+          "text": "37.2% of people in England and Wales said they had no religion in 2021.",
+          "source": "census-ew-2021"
+        },
+        {
+          "text": "In Wales, more people said they had no religion (46.5%) than said they were Christian (43.6%) in 2021.",
+          "source": "census-ew-2021"
+        },
+        {
+          "text": "The United Kingdom is one of the countries that lost its Christian majority between 2010 and 2020.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "About 27 million people in the United Kingdom had no religion in 2020.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "Christians are projected to be 25% of the population by 2070.",
+          "source": "pew-projections"
+        },
+        {
+          "text": "If nobody changed religion, that 2070 figure would be 40% instead of 25%.",
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "In a 2017 survey, Christians who seldom go to church were a larger group in the United Kingdom than Christians who go at least once a month.",
+          "source": "pew-western-europe"
+        },
+        {
+          "text": "Methodists are the fourth largest church in Britain, after Anglicans, Catholics and the Church of Scotland.",
+          "source": "wcc-methodist-gb"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for faith handed down in these islands for many centuries. Ask him to renew churches large and small."
+        },
+        {
+          "title": "For those with no religion",
+          "text": "Millions say they have no religion. Pray for Christians to be good neighbours, ready to listen and to speak of their hope."
+        },
+        {
+          "title": "For ministers and small congregations",
+          "text": "Pray for strength for those who care for old buildings, scattered villages and few helpers."
+        },
+        {
+          "title": "For children and young people",
+          "text": "Pray for families, schools and youth groups where the young can ask hard questions and meet Jesus."
+        },
+        {
+          "title": "For churches from around the world",
+          "text": "Thank God for Christians who have come from other countries to worship and serve here. Pray for real friendship between old churches and new."
+        },
+        {
+          "title": "For the four nations",
+          "text": "Pray for England, Scotland, Wales and Northern Ireland, for good government, and for lasting peace."
+        },
+        {
+          "title": "For those in need",
+          "text": "Pray for people who are lonely, cold or hungry, and for the churches that open their doors to them."
+        }
+      ]
+    }
+  }
+}

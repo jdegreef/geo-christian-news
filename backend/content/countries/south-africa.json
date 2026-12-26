@@ -1,0 +1,235 @@
+{
+  "iso2": "ZA",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 51630000,
+      "source": "pew-global-change"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 85.3,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 85.9,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 84.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 1.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 1.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 64747319,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 25.7,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 63.8,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 78.4,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2024,
+      "value": 91.2,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 66.3,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "South Africa",
+      "other_names": ["South African", "South Africans"],
+      "headline": "More than eight in ten South Africans are Christian",
+      "summary": "The Christian share held steady from 2010 to 2020, at about 85%. Churches here both defended apartheid and helped to end it.",
+      "history": [
+        {
+          "label": "1652",
+          "text": "The Dutch arrive at the Cape. They bring in slavery, and start a school to teach slaves the Christian religion.",
+          "source": "wcc-urcsa"
+        },
+        {
+          "label": "1738",
+          "text": "Georg Schmidt, a Moravian, founds the mission later called Genadendal among the Khoikhoi.",
+          "source": "dacb-schmidt"
+        },
+        {
+          "label": "1744",
+          "text": "Schmidt leaves. Magdalena Tikhuie, a Khoi Christian, keeps gathering people to pray.",
+          "source": "dacb-tikhuie"
+        },
+        {
+          "label": "1799",
+          "text": "Johannes van der Kemp becomes the first missionary among the Xhosa.",
+          "source": "dacb-vanderkemp"
+        },
+        {
+          "label": "1821",
+          "text": "Ntsikana dies. This Xhosa prophet leaves the first hymns written in his language.",
+          "source": "dacb-ntsikana"
+        },
+        {
+          "label": "1824",
+          "text": "Robert Moffat founds a mission at Kuruman. His work helps make Tswana a written language.",
+          "source": "dacb-moffat"
+        },
+        {
+          "label": "1856",
+          "text": "Tiyo Soga is ordained, the first Black South African minister.",
+          "source": "dacb-soga"
+        },
+        {
+          "label": "1857",
+          "text": "The Dutch Reformed synod allows separate services by race. A separate church follows in 1881.",
+          "source": "wcc-urcsa"
+        },
+        {
+          "label": "1892",
+          "text": "Mangena Mokone leaves the Methodists over racial separation and founds the Ethiopian Church.",
+          "source": "dacb-mokone"
+        },
+        {
+          "label": "1911",
+          "text": "Isaiah Shembe founds the Nazirite Baptist Church among the Zulu.",
+          "source": "dacb-shembe"
+        },
+        {
+          "label": "1925",
+          "text": "Engenas Lekganyane forms the Zion Christian Church.",
+          "source": "pew-pentecostal-south-africa"
+        },
+        {
+          "label": "1960",
+          "text": "Albert Luthuli, a Zulu Christian and leader of the ANC, is awarded the Nobel Peace Prize.",
+          "source": "dacb-luthuli"
+        },
+        {
+          "label": "1963",
+          "text": "Beyers Naudé, a Dutch Reformed minister, founds the Christian Institute to work against apartheid.",
+          "source": "dacb-naude"
+        },
+        {
+          "label": "1986",
+          "text": "The Dutch Reformed Church rejects racism and opens its membership to all.",
+          "source": "wcc-drc-sa"
+        },
+        {
+          "label": "1994",
+          "text": "Two churches once kept apart by race unite as the Uniting Reformed Church.",
+          "source": "wcc-urcsa"
+        }
+      ],
+      "fact": [
+        {
+          "text": "In the 2022 census, 85.3% of South Africans were Christian.",
+          "source": "census-south-africa-2022"
+        },
+        {
+          "text": "7.8% of South Africans follow traditional African religions, 1.6% are Muslim and 1.1% Hindu. 2.9% have no religion (2022 census).",
+          "source": "census-south-africa-2022"
+        },
+        {
+          "text": "The Northern Cape has the largest share of Christians, 97.8%. KwaZulu-Natal has the smallest, 74.9% (2022 census).",
+          "source": "census-south-africa-2022"
+        },
+        {
+          "text": "A third of Indian and Asian South Africans are Christian (2022 census).",
+          "source": "census-south-africa-2022"
+        },
+        {
+          "text": "South Africa had about 52 million Christians in 2020, the ninth-largest number in the world.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "The Christian share rose slightly, from 84.3% in 2010 to 85.3% in 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "The Zion Christian Church is the largest church that began in South Africa. It has about eight million members.",
+          "source": "wcc-south-africa"
+        },
+        {
+          "text": "By 1990, South Africa had more than 6,000 independent African Pentecostal churches.",
+          "source": "pew-pentecostal-south-africa"
+        },
+        {
+          "text": "79% of South African adults believe the spirits of ancestors can help or harm them (2024).",
+          "source": "pew-spirits"
+        },
+        {
+          "text": "12% of South African adults have changed from one religion to another (2024).",
+          "source": "pew-switching"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for the singing, prayer and courage of South Africa’s churches. Ask that they would be one in Christ."
+        },
+        {
+          "title": "For healing",
+          "text": "The wounds of apartheid are still felt. Pray for truth, justice and friendship across race and language."
+        },
+        {
+          "title": "For those without work",
+          "text": "Pray for the many who cannot find a job, above all the young, and for hope that does not run out."
+        },
+        {
+          "title": "For safety",
+          "text": "Pray for homes and streets free from violence, and for women and children to be protected."
+        },
+        {
+          "title": "For those who are sick",
+          "text": "Pray for people living with HIV and tuberculosis, and for the clinics and churches that care for them."
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for honest leaders who serve the poor, and for churches to speak the truth kindly and clearly."
+        },
+        {
+          "title": "For neighbours from other countries",
+          "text": "Pray for migrants who have come to live and work here, that they would be safe and made welcome."
+        }
+      ]
+    }
+  }
+}

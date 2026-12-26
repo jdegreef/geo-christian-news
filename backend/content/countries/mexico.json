@@ -1,0 +1,203 @@
+{
+  "iso2": "MX",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 113070000,
+      "source": "pew-global-change"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 89.2,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 76.7,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 71,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 95.0,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 131946900,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 24.1,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 80.0,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 83.1,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2025,
+      "value": 96.0,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 75.3,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Mexico",
+      "other_names": ["México", "Mexican", "Mexicans"],
+      "headline": "Mexico has 113 million Christians, the third most in the world",
+      "summary": "In the 2020 census, 78% of Mexicans were Catholic and 11% Protestant or evangelical. The share with no religion is growing.",
+      "history": [
+        {
+          "label": "1500s",
+          "text": "The Catholic Church arrives with Spanish rule.",
+          "source": "wcc-mexico"
+        },
+        {
+          "label": "About 1524",
+          "text": "Juan Diego, aged about 50, is baptised by one of the first Franciscan missionaries.",
+          "source": "vatican-juan-diego"
+        },
+        {
+          "label": "1531",
+          "text": "By tradition, Mary appears to Juan Diego at Tepeyac. The shrine of Guadalupe is built there.",
+          "source": "vatican-juan-diego"
+        },
+        {
+          "label": "1871",
+          "text": "A young Mexican who became a Methodist in the United States comes home to share his faith.",
+          "source": "wcc-methodist-mexico"
+        },
+        {
+          "label": "1873",
+          "text": "Methodist missionaries arrive from the United States.",
+          "source": "wcc-methodist-mexico"
+        },
+        {
+          "label": "1930",
+          "text": "The Methodist Church of Mexico becomes independent.",
+          "source": "wcc-methodist-mexico"
+        },
+        {
+          "label": "1979",
+          "text": "Pope John Paul II celebrates Mass at the Basilica of Guadalupe.",
+          "source": "vatican-guadalupe"
+        },
+        {
+          "label": "2000",
+          "text": "Cristóbal Magallanes and 24 other martyrs, priests and lay people, are made saints.",
+          "source": "vatican-mexico-martyrs"
+        },
+        {
+          "label": "2002",
+          "text": "Juan Diego is made a saint.",
+          "source": "vatican-juan-diego"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Mexico had about 113 million Christians in 2020, the third-largest number in the world.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "In the 2020 census, 77.7% of people in Mexico were Catholic and 11.2% Protestant or evangelical.",
+          "source": "census-mexico-2020"
+        },
+        {
+          "text": "8.1% of people in Mexico had no religion in the 2020 census. Another 2.5% said they believed but had no church.",
+          "source": "census-mexico-2020"
+        },
+        {
+          "text": "In a 2024 survey, 67% of Mexican adults were Catholic and 20% had no religion.",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "59% of Mexican adults go to services at least once a month (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "45% of Mexican adults wear or carry a religious item (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "About three-quarters of Mexicans with no religion say they believe in God (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "The Presbyterian Church is the largest Protestant church in Mexico.",
+          "source": "wcc-mexico"
+        },
+        {
+          "text": "Open Doors ranks Mexico 30th on its 2026 list of countries where Christians face the most persecution.",
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "In Mexico, church leaders who work for peace can become targets of criminal groups, Open Doors reports.",
+          "source": "open-doors-mexico"
+        },
+        {
+          "text": "In some Indigenous communities, Christians who leave local rituals risk fines, prison or losing their homes, Open Doors reports.",
+          "source": "open-doors-mexico"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for faith kept warm in homes, streets and churches. Ask that it would grow in the knowledge of Jesus."
+        },
+        {
+          "title": "For peace",
+          "text": "Pray for towns ruled by fear of criminal groups, for the families of those who are missing, and for an end to the violence."
+        },
+        {
+          "title": "For priests and pastors",
+          "text": "Some risk their lives by standing for peace. Pray for their safety and courage."
+        },
+        {
+          "title": "For Indigenous peoples",
+          "text": "Pray for Indigenous Christians, for the Bible in their languages, and for villages where believers of different churches can live in peace."
+        },
+        {
+          "title": "For migrants",
+          "text": "Pray for those who travel north through Mexico, and for the shelters and churches that give them food and rest."
+        },
+        {
+          "title": "For the young",
+          "text": "Pray for young people to find good work, true friends and a faith of their own."
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for honest leaders, brave judges and police who protect the weak."
+        }
+      ]
+    }
+  }
+}

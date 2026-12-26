@@ -1,0 +1,229 @@
+{
+  "iso2": "IN",
+  "figures": [
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 2.2,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 2.2,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 84,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 2.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 14.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 15.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 1463865525,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 24.2,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 35.7,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 70.0,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2025,
+      "value": 78.2,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 72.2,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "India",
+      "other_names": ["Indian", "Indians", "Bharat"],
+      "headline": "A small share of India, and millions of Christians",
+      "summary": "Christians were about 2% of India’s people in 2020. By tradition the church began with the Apostle Thomas in the year 52. About half of all Indian Christians live in the south.",
+      "history": [
+        {
+          "label": "52",
+          "text": "By tradition, the Apostle Thomas brings the gospel to the south-west coast.",
+          "source": "wcc-mar-thoma"
+        },
+        {
+          "label": "1498",
+          "text": "The Portuguese arrive. Their missionaries begin to press the ancient church to follow Rome.",
+          "source": "wcc-malankara"
+        },
+        {
+          "label": "1653",
+          "text": "At the Bent Cross in Cochin, Thomas Christians pledge to be free of Portuguese and Roman rule.",
+          "source": "wcc-malankara"
+        },
+        {
+          "label": "1700s",
+          "text": "German Lutherans and British Baptists start Protestant missions.",
+          "source": "pew-pentecostal-india"
+        },
+        {
+          "label": "1828",
+          "text": "The Bible is translated into Malayalam.",
+          "source": "wcc-mar-thoma"
+        },
+        {
+          "label": "1836",
+          "text": "A reform movement begins that leads to the Mar Thoma Church.",
+          "source": "wcc-mar-thoma"
+        },
+        {
+          "label": "1836",
+          "text": "American Baptists begin work in the north-east.",
+          "source": "wcc-cbcnei"
+        },
+        {
+          "label": "1905",
+          "text": "A revival in the hills of present-day Meghalaya helps Christianity grow among tribal peoples.",
+          "source": "pew-pentecostal-india"
+        },
+        {
+          "label": "1912",
+          "text": "The Malankara Orthodox Church gains its own Catholicos.",
+          "source": "wcc-malankara"
+        },
+        {
+          "label": "1947",
+          "text": "Anglicans, Methodists, Presbyterians and Congregationalists unite as the Church of South India.",
+          "source": "wcc-csi"
+        },
+        {
+          "label": "1950",
+          "text": "Mother Teresa’s Missionaries of Charity are established in Calcutta.",
+          "source": "vatican-teresa"
+        },
+        {
+          "label": "1970",
+          "text": "Six churches unite as the Church of North India.",
+          "source": "wcc-cni"
+        },
+        {
+          "label": "2008",
+          "text": "Sister Alphonsa of Kerala is made a saint.",
+          "source": "vatican-alphonsa"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Sources disagree on how many Christians India has. Pew counts 2.2% of the population in 2020. Open Doors counts 72 million, or 5%, in 2026.",
+          "source": "open-doors-india"
+        },
+        {
+          "text": "About half of India’s Christians live in the south.",
+          "source": "pew-india"
+        },
+        {
+          "text": "37% of Indian Christians are Catholic and 13% Baptist. The Church of North India and the Church of South India have 7% each (2019-20 survey).",
+          "source": "pew-india"
+        },
+        {
+          "text": "77% of Indian Christians pray every day, and 55% go to church every week (2019-20 survey).",
+          "source": "pew-india"
+        },
+        {
+          "text": "89% of Indian Christians give money to a church (2019-20 survey).",
+          "source": "pew-india"
+        },
+        {
+          "text": "76% of Indian Christians say religion is very important in their lives (2019-20 survey).",
+          "source": "pew-india"
+        },
+        {
+          "text": "Conversion is rare in India: 0.4% of adults are Hindus who became Christians (2019-20 survey).",
+          "source": "pew-india"
+        },
+        {
+          "text": "Nagaland had a Christian majority by 1961, and Mizoram and Meghalaya by 1991.",
+          "source": "pew-pentecostal-india"
+        },
+        {
+          "text": "Since 1950, Christian Dalits have been left out of the places reserved for Dalits in education, public jobs and parliament.",
+          "source": "pew-pentecostal-india"
+        },
+        {
+          "text": "Open Doors ranks India 12th on its 2026 list of countries where Christians face the most persecution.",
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Laws against conversion are in force in 12 Indian states. Open Doors says a false report under them can lead to arrest or mob violence.",
+          "source": "open-doors-india"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for a church that has lived in India for many centuries. Ask him to keep it faithful, humble and full of joy."
+        },
+        {
+          "title": "For those under pressure",
+          "text": "Pray for Christians who face threats, false charges or attack. Ask God to protect them and to give them courage and grace."
+        },
+        {
+          "title": "For people who are despised",
+          "text": "Pray for Dalit and tribal Christians, for equal treatment in law and in church, and for their gifts to be honoured."
+        },
+        {
+          "title": "For neighbours",
+          "text": "Pray for friendship and trust between Hindus, Muslims, Christians, Sikhs and others in towns and villages."
+        },
+        {
+          "title": "For those who serve",
+          "text": "Pray for Christian schools, hospitals and homes for the poor, and for everyone who works in them."
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for just laws, fair courts and police who protect everyone alike."
+        },
+        {
+          "title": "For the Bible in every language",
+          "text": "India has hundreds of languages. Pray for translators, and for people hearing Scripture in their own tongue."
+        }
+      ]
+    }
+  }
+}
