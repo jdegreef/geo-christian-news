@@ -3,6 +3,7 @@
     "file": "abuja-national-church",
     "width": 1600,
     "height": 1067,
+    "focus": "75% 40%",
     "credit": "Kritzolina",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -12,20 +13,19 @@
         "alt": "A row of tall pointed concrete arches with glass windows beside a lawn",
         "caption": "The National Church of Nigeria in Abuja"
       }
-    },
-    "focus": "75% 40%"
+    }
   },
   {
-    "file": "lagos-cathedral-church-of-christ",
+    "file": "lagos-cathedral-marina",
     "width": 1600,
-    "height": 899,
-    "credit": "Isaacayodele32",
+    "height": 1067,
+    "credit": "Omoeko Media",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Cathedral_Church_of_Christ_Onikan_Lagos,_2024.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cathedral_Church_CMS,_Lagos_Island_East,_Lagos-Nigeria.jpg",
     "languages": {
       "en": {
-        "alt": "A grey cathedral with a clock tower among city office blocks",
+        "alt": "A grey cathedral with a clock tower between office blocks, seen over market roofs",
         "caption": "The Cathedral Church of Christ on Lagos Island"
       }
     }

@@ -3,6 +3,7 @@
 	import FactList from '#lib/FactList.svelte';
 	import Gallery from '#lib/Gallery.svelte';
 	import HundredPeople from '#lib/HundredPeople.svelte';
+	import JumpNav from '#lib/JumpNav.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
@@ -110,6 +111,19 @@
 		).values()
 	]);
 
+	const jumps = $derived(
+		[
+			{ id: 'numbers', text: m.numbers(), show: true },
+			{ id: 'photos', text: m.photos(), show: gallery.length },
+			{ id: 'news', text: m.nav_news(), show: country.stories.length },
+			{ id: 'pray', text: m.nav_pray(), show: country.prayers.length },
+			{ id: 'history', text: m.search_history(), show: country.history.length },
+			{ id: 'facts', text: m.nav_facts(), show: country.facts.length },
+			{ id: 'compare', text: m.nav_compare(), show: true },
+			{ id: 'sources', text: m.sources(), show: true }
+		].filter((jump) => jump.show)
+	);
+
 	const today = localDay(() => data.day);
 </script>
 
@@ -128,18 +142,30 @@
 <PageHead title={country.name} description={country.summary} listed={country.finished} />
 
 {#snippet words()}
-	{#if country.headline}<p class="eyebrow">{country.name}</p>{/if}
-	<h1>{country.headline || country.name}</h1>
-	{#if country.summary}<p class="lead">{country.summary}</p>{/if}
+	<h1 class="country">{country.name}</h1>
+	{#if country.headline}<p class="headline">{country.headline}</p>{/if}
 {/snippet}
 
 {#if lead}
-	<PhotoHero photos={[lead]} {folder} children={words} />
+	<PhotoHero photos={[lead]} {folder} children={words} tall />
 {:else}
 	<section class="band"><div class="plain col">{@render words()}</div></section>
 {/if}
 
-<section class="section">
+<JumpNav items={jumps} />
+
+{#if country.summary || country.has_childrens_page}
+	<section class="intro col">
+		{#if country.summary}<p>{country.summary}</p>{/if}
+		{#if country.has_childrens_page}
+			<a class="btn" href={localizeHref(`/countries/${country.slug}/children`)}>
+				{m.children_link({ name: country.name })}
+			</a>
+		{/if}
+	</section>
+{/if}
+
+<section id="numbers" class="section">
 	<div class="col">
 		<div class="section-head"><h2>{m.numbers()}</h2></div>
 		<div class="numbers">
@@ -158,7 +184,7 @@
 </section>
 
 {#if gallery.length}
-	<section class="section">
+	<section id="photos" class="section">
 		<div class="col">
 			<div class="section-head"><h2>{m.gallery()}</h2></div>
 			<Gallery photos={gallery} {folder} label={m.gallery()} />
@@ -167,7 +193,7 @@
 {/if}
 
 {#if country.stories.length}
-	<section class="section band">
+	<section id="news" class="section band">
 		<div class="col">
 			<div class="section-head"><h2>{m.news()}</h2></div>
 			<StoryList stories={country.stories} />
@@ -176,7 +202,7 @@
 {/if}
 
 {#if country.prayers.length}
-	<section class={['section', { band: !country.stories.length }]}>
+	<section id="pray" class={['section', { band: !country.stories.length }]}>
 		<div class="col">
 			<div class="section-head"><h2>{m.pray()}</h2></div>
 			<PrayerWeek prayers={country.prayers} today={today.weekday} linkable />
@@ -185,7 +211,7 @@
 {/if}
 
 {#if country.history.length}
-	<section class="section">
+	<section id="history" class="section">
 		<div class="col">
 			<div class="section-head">
 				<h2>{m.history()}</h2>
@@ -208,7 +234,7 @@
 {/if}
 
 {#if country.facts.length}
-	<section class="section band">
+	<section id="facts" class="section band">
 		<div class="col">
 			<div class="section-head">
 				<div>
@@ -217,12 +243,12 @@
 				</div>
 				<a href={localizeHref('/facts')}>{m.facts_more()}</a>
 			</div>
-			<FactList facts={country.facts} linkable />
+			<FactList facts={country.facts} linkable limit={6} />
 		</div>
 	</section>
 {/if}
 
-<section class="section">
+<section id="compare" class="section">
 	<div class="col">
 		<div class="section-head">
 			<h2>{m.compare()}</h2>
@@ -232,7 +258,7 @@
 	</div>
 </section>
 
-<section class="section band">
+<section id="sources" class="section band">
 	<div class="col">
 		<div class="section-head">
 			<div>
@@ -240,11 +266,14 @@
 				<p class="small muted">{m.sources_note()}</p>
 			</div>
 		</div>
-		<ul class="sources">
-			{#each sources as source (source.key)}
-				<li><a class="source" href={source.url}>{source.publisher}, {source.title}</a></li>
-			{/each}
-		</ul>
+		<details>
+			<summary>{m.sources_show({ n: String(sources.length) })}</summary>
+			<ul class="sources">
+				{#each sources as source (source.key)}
+					<li><a class="source" href={source.url}>{source.publisher}, {source.title}</a></li>
+				{/each}
+			</ul>
+		</details>
 	</div>
 </section>
 
@@ -252,17 +281,28 @@
 	.plain {
 		padding-block: 3.5rem;
 	}
-	.plain .eyebrow {
-		margin-block-end: 0.6rem;
-		color: var(--accent);
+	h1.country {
+		font-size: clamp(3.25rem, 10vw, 7rem);
+		line-height: 1;
 	}
-	.plain .lead {
+	.headline {
+		max-width: 32ch;
 		margin-block-start: 1rem;
-		font-size: 1.125rem;
+		font: 500 clamp(1.25rem, 2.4vw, 1.75rem) / 1.35 var(--font-display);
+	}
+	.intro {
+		padding-block-start: clamp(4rem, 8vw, 6.5rem);
+	}
+	.intro p {
+		max-width: 40ch;
+		font: 400 clamp(1.375rem, 2.6vw, 1.875rem) / 1.45 var(--font-display);
+	}
+	.intro p + .btn {
+		margin-block-start: 1.75rem;
 	}
 	.numbers {
 		display: grid;
-		gap: 0.9rem;
+		gap: 1.25rem;
 	}
 	.people {
 		padding: 1.25rem;
@@ -275,7 +315,7 @@
 	.tiles {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
-		gap: 0.9rem;
+		gap: 1.25rem;
 	}
 	.life {
 		margin-block: 2rem 0.9rem;
@@ -315,6 +355,11 @@
 	.time b {
 		color: var(--hue-ochre);
 		font: 600 var(--fs-h3) / 1.2 var(--font-display);
+	}
+	summary {
+		padding-block: 0.6rem;
+		font-weight: 600;
+		cursor: pointer;
 	}
 	.sources li {
 		padding-block: 0.4rem;
