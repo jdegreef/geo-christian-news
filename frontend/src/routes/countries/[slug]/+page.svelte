@@ -154,8 +154,15 @@
 
 <JumpNav items={jumps} />
 
-{#if country.summary}
-	<section class="intro col"><p>{country.summary}</p></section>
+{#if country.summary || country.has_childrens_page}
+	<section class="intro col">
+		{#if country.summary}<p>{country.summary}</p>{/if}
+		{#if country.has_childrens_page}
+			<a class="btn" href={localizeHref(`/countries/${country.slug}/children`)}>
+				{m.children_link({ name: country.name })}
+			</a>
+		{/if}
+	</section>
 {/if}
 
 <section id="numbers" class="section">
@@ -289,6 +296,9 @@
 	.intro p {
 		max-width: 40ch;
 		font: 400 clamp(1.375rem, 2.6vw, 1.875rem) / 1.45 var(--font-display);
+	}
+	.intro p + .btn {
+		margin-block-start: 1.75rem;
 	}
 	.numbers {
 		display: grid;

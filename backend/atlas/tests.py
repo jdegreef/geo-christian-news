@@ -19,6 +19,7 @@ from . import emails, feeds
 from .management.commands import load_content
 from .models import (
     Chapter,
+    ChildrensPage,
     Country,
     CountryText,
     DayPrayer,
@@ -97,6 +98,32 @@ class ContentTests(TestCase):
         body = self.client.get("/api/countries/ghana/history/").json()
         shown = [c["photo"]["file"] for c in body["chapters"] if c["photo"]]
         self.assertIn("navrongo-cathedral", shown)
+
+    def test_childrens_pages_are_sourced_and_their_quiz_can_be_answered(self):
+        listed = self.client.get("/api/children/").json()
+        self.assertTrue(listed)
+        for card in listed:
+            with self.subTest(country=card["slug"]):
+                self.assertIs(card["finished"], False)
+                body = self.client.get(f"/api/countries/{card['slug']}/children/").json()
+                self.assertTrue(body["photo"] and body["capital"] and body["prayer"])
+                self.assertEqual(len(body["figures"]), 2)
+                self.assertGreaterEqual(len(body["facts"]), 5)
+                places = {fact["answer"] for fact in body["facts"]}
+                self.assertGreater(len(places), 1, "The right answer is always in the same place")
+                for fact in body["facts"]:
+                    self.assertTrue(fact["source"]["url"].startswith("https://"))
+                    self.assertEqual(len(set(fact["answers"])), 3)
+                    self.assertLess(fact["answer"], 3)
+        own = set(Photo.objects.values_list("country__slug", "file"))
+        for page in ChildrensPage.objects.select_related("country"):
+            chosen = {page.photo, *page.facts.exclude(photo="").values_list("photo", flat=True)}
+            self.assertLessEqual({(page.country.slug, file) for file in chosen}, own)
+
+    def test_no_childrens_page_in_a_language_without_one(self):
+        self.assertEqual(self.client.get("/api/children/?language=fr").json(), [])
+        response = self.client.get("/api/countries/nigeria/children/?language=fr")
+        self.assertEqual(response.status_code, 404)
 
     def test_no_history_page_in_a_language_without_one(self):
         self.assertEqual(

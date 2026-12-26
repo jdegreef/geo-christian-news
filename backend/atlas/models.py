@@ -247,6 +247,70 @@ class DayPrayer(models.Model):
         return f"{self.name}: {self.title}"
 
 
+class ChildrensPage(models.Model):
+    """A country's page for children: a few sourced facts, a quiz made from them, and a prayer.
+
+    Its own ``finished`` decides if search engines may list it, not the country's.
+    """
+
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="childrens_pages")
+    language = models.CharField(max_length=10)
+    photo = models.SlugField(
+        blank=True, help_text="The file name of one of the country's photos, to lead the page."
+    )
+    capital = models.CharField(max_length=100)
+    capital_source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="capitals")
+    prayer = models.TextField(help_text="Short enough for a child to read aloud.")
+    talk = models.JSONField(default=list, help_text="A list of questions to talk about together.")
+    finished = models.BooleanField(
+        default=False, help_text="Search engines may list this page. Set in its content file."
+    )
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=["country", "language"], name="one_childrens_page_per_language"
+            )
+        ]
+
+    def __str__(self):
+        return f"{self.country} ({self.language})"
+
+
+class ChildrensFact(models.Model):
+    """A fact, and the quiz question it answers, so the quiz rests on the same source."""
+
+    class Topic(models.TextChoices):
+        PLACE = "place", "Place"
+        NATURE = "nature", "Nature"
+        PEOPLE = "people", "People"
+        CHURCH = "church", "Church"
+        BIBLE = "bible", "Bible"
+        PERSON = "person", "Someone to know"
+
+    page = models.ForeignKey(ChildrensPage, on_delete=models.CASCADE, related_name="facts")
+    order = models.PositiveSmallIntegerField()
+    topic = models.CharField(max_length=10, choices=Topic.choices)
+    title = models.CharField(max_length=80)
+    text = models.TextField()
+    photo = models.SlugField(
+        blank=True, help_text="The file name of one of the country's photos, to go with the text."
+    )
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="childrens_facts")
+    question = models.CharField(max_length=200)
+    answers = models.JSONField(help_text="A list of answers to choose from.")
+    answer = models.PositiveSmallIntegerField(help_text="Which answer is right, counting from 0.")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["page", "order"], name="one_childrens_fact_per_place")
+        ]
+
+    def __str__(self):
+        return self.title
+
+
 class Photo(models.Model):
     """A photo on a country page, or on the home page if it has no country.
 

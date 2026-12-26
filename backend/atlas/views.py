@@ -10,7 +10,7 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
 from . import emails
-from .models import Chapter, CountryText, Entry, Photo, PhotoText, Story
+from .models import Chapter, ChildrensPage, CountryText, Entry, Figure, Photo, PhotoText, Story
 from .prayer_year import EPOCH, prayers_from
 from .search import KINDS, find
 
@@ -189,6 +189,7 @@ def country(request, slug):
             "finished": text.finished,
             "figures": [_figure(f) for f in figures],
             "history": _lines(place, language, Entry.Kind.HISTORY),
+            "has_childrens_page": place.childrens_pages.filter(language=language).exists(),
             "has_history_page": place.chapters.filter(language=language).exists(),
             "facts": _lines(place, language, Entry.Kind.FACT),
             "prayers": _prayers(place, language),
@@ -238,6 +239,69 @@ def history(request, slug):
                 for p in place.people.filter(language=language).select_related("source")
             ],
             "photos": photos[:1],
+        }
+    )
+
+
+@api_view(["GET"])
+def childrens_pages(request):
+    """The countries with a page for children, for a list of them."""
+    language = _language(request)
+    names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
+    photos = _lead_photos(language)
+    pages = ChildrensPage.objects.filter(language=language, country__in=names)
+    return Response(
+        sorted(
+            (
+                {
+                    "slug": page.country.slug,
+                    "name": names[page.country_id],
+                    "finished": page.finished,
+                    "photo": photos.get(page.country_id),
+                }
+                for page in pages.select_related("country")
+            ),
+            key=lambda page: page["name"],
+        )
+    )
+
+
+@api_view(["GET"])
+def childrens_page(request, slug):
+    language = _language(request)
+    text = _text_or_404(slug, language)
+    place = text.country
+    page = place.childrens_pages.filter(language=language).select_related("capital_source").first()
+    if page is None:
+        raise Http404
+    by_file = {photo["file"]: photo for photo in _photos(place, language)}
+    figures = place.figures.filter(
+        measure__in=[Figure.Measure.POPULATION, Figure.Measure.CHILD_SHARE]
+    )
+    return Response(
+        {
+            "slug": place.slug,
+            "name": text.name,
+            "finished": page.finished,
+            "photo": by_file.get(page.photo),
+            "capital": page.capital,
+            "capital_source": _source(page.capital_source),
+            "figures": [_figure(f) for f in figures.select_related("source")],
+            "facts": [
+                {
+                    "topic": f.topic,
+                    "title": f.title,
+                    "text": f.text,
+                    "photo": by_file.get(f.photo),
+                    "source": _source(f.source),
+                    "question": f.question,
+                    "answers": f.answers,
+                    "answer": f.answer,
+                }
+                for f in page.facts.select_related("source")
+            ],
+            "prayer": page.prayer,
+            "talk": page.talk,
         }
     )
 

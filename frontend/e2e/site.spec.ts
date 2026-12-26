@@ -175,6 +175,37 @@ test('the email sign-up is hidden until the email service is set up', async ({ p
 	await expect(page.getByRole('alert')).toBeVisible();
 });
 
+test('a reader opens a country from the map on the home page', async ({ page }) => {
+	await page.goto('/countries');
+	const count = await page.locator('main li h3').count();
+	await page.goto('/');
+	const map = page.getByRole('navigation', { name: 'World map' });
+	// Every country with a page is on the map.
+	await expect(map.getByRole('link')).toHaveCount(count);
+	await expect(map.locator('text')).toHaveCount(0);
+	await page.getByRole('link', { name: 'Africa', exact: true }).click();
+	await expect(page).toHaveURL(/\?map=africa$/);
+	await expect(map.locator('text', { hasText: 'Kenya' })).toBeVisible();
+	await map.getByRole('link', { name: 'Kenya' }).click();
+	await expect(page).toHaveURL(/\/countries\/kenya$/);
+});
+
+test.describe('on a phone', () => {
+	test.use({ viewport: { width: 390, height: 800 }, hasTouch: true });
+
+	test('a tap just beside a small country on the map still opens it', async ({ page }) => {
+		await page.goto('/');
+		const ghana = page.getByRole('navigation', { name: 'World map' }).getByRole('link', {
+			name: 'Ghana'
+		});
+		await ghana.scrollIntoViewIfNeeded();
+		const box = (await ghana.boundingBox())!;
+		expect(box.width).toBeLessThan(12);
+		await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height + 6);
+		await expect(page).toHaveURL(/\/countries\/ghana$/);
+	});
+});
+
 test('every country card has a photo with its credit', async ({ page }) => {
 	await page.goto('/countries');
 	const cards = page.locator('main li');
@@ -243,33 +274,38 @@ test('a history shows photos with their credit, and marks the part being read', 
 	await expect(contents.locator('[aria-current]')).toHaveText('Pentecost');
 });
 
-test('a reader opens a country from the map on the home page', async ({ page }) => {
-	await page.goto('/countries');
-	const count = await page.locator('main li h3').count();
-	await page.goto('/');
-	const map = page.getByRole('navigation', { name: 'World map' });
-	// Every country with a page is on the map.
-	await expect(map.getByRole('link')).toHaveCount(count);
-	await expect(map.locator('text')).toHaveCount(0);
-	await page.getByRole('link', { name: 'Africa', exact: true }).click();
-	await expect(page).toHaveURL(/\?map=africa$/);
-	await expect(map.locator('text', { hasText: 'Kenya' })).toBeVisible();
-	await map.getByRole('link', { name: 'Kenya' }).click();
-	await expect(page).toHaveURL(/\/countries\/kenya$/);
+test('a child opens a country’s page, reads it and plays the quiz', async ({ page }) => {
+	await page.goto('/countries/kenya');
+	await page.getByRole('link', { name: 'Kenya for children' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Come and meet Kenya!');
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await expect(page.getByRole('img', { name: 'Map of Africa with Kenya shaded' })).toBeVisible();
+
+	const questions = page.locator('main li').filter({ hasText: 'Question' });
+	const count = await questions.count();
+	expect(count).toBeGreaterThanOrEqual(5);
+	await page.getByRole('button', { name: 'The finish line' }).click();
+	await expect(page.getByText('Not this time. The answer is: The equator.')).toBeVisible();
+	// The first answer counts.
+	await page.getByRole('button', { name: 'The equator' }).click({ force: true });
+	await expect(page.getByText('Yes, that’s right!')).toHaveCount(0);
+	await page.getByRole('button', { name: 'Flamingos' }).click();
+	await expect(page.getByText('Yes, that’s right!')).toHaveCount(1);
+	for (let i = 2; i < count; i++) await questions.nth(i).getByRole('button').first().click();
+	await expect(page.getByText(new RegExp(`^You got \\d out of ${count}\\.$`))).toBeVisible();
+	await page.getByRole('button', { name: 'Play again' }).click();
+	await expect(page.locator('[aria-pressed=true]')).toHaveCount(0);
+
+	await page.locator('main').getByRole('link', { name: 'Ghana' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Come and meet Ghana!');
 });
 
-test.describe('on a phone', () => {
-	test.use({ viewport: { width: 390, height: 800 }, hasTouch: true });
-
-	test('a tap just beside a small country on the map still opens it', async ({ page }) => {
-		await page.goto('/');
-		const ghana = page.getByRole('navigation', { name: 'World map' }).getByRole('link', {
-			name: 'Ghana'
-		});
-		await ghana.scrollIntoViewIfNeeded();
-		const box = (await ghana.boundingBox())!;
-		expect(box.width).toBeLessThan(12);
-		await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height + 6);
-		await expect(page).toHaveURL(/\/countries\/ghana$/);
-	});
+test('the children’s pages stay out of the sitemap until they are finished', async ({
+	page,
+	request
+}) => {
+	await page.goto('/children');
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	expect(await (await request.get('/sitemap.xml')).text()).not.toContain('children');
+	expect((await request.get('/countries/atlantis/children')).status()).toBe(404);
 });

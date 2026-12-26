@@ -1,0 +1,80 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "bukavu-sunrise",
+    "capital": "Kinshasa",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Nearly the biggest in Africa",
+        "text": "DR Congo is in the middle of Africa. Of all the countries in Africa, only Algeria is bigger. DR is short for Democratic Republic.",
+        "source": "wb-area",
+        "question": "Which country in Africa is bigger than DR Congo?",
+        "answers": [
+          "Algeria",
+          "Kenya",
+          "Ghana"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "nature",
+        "title": "A land of trees",
+        "text": "More than half of DR Congo is covered in forest. Imagine the land cut into ten equal pieces: about six of them would be full of trees.",
+        "source": "wb-forest",
+        "question": "How much of DR Congo is forest?",
+        "answers": [
+          "None of it",
+          "A tiny corner",
+          "More than half"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "nature",
+        "title": "Meet the okapi",
+        "text": "The okapi has stripy legs, so it looks a bit like a zebra. But its only living relative is the giraffe! Wild okapi live in the forests of DR Congo and nowhere else.",
+        "source": "iucn-okapi",
+        "question": "Which animal is the okapi’s relative?",
+        "answers": [
+          "The zebra",
+          "The giraffe",
+          "The lion"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "church",
+        "title": "Going to a church school",
+        "text": "Many schools here are run by churches. In 2015, about seven in every ten younger pupils went to a school run by churches or other religious groups.",
+        "source": "irf-drc",
+        "question": "Who runs many of the schools in DR Congo?",
+        "answers": [
+          "Football clubs",
+          "Zoos",
+          "Churches"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "Stefano Kaoze",
+        "text": "Stefano Kaoze studied hard for many years. In 1917 he became the first Catholic priest from the Congo.",
+        "source": "dacb-roelens",
+        "question": "What did Stefano Kaoze become in 1917?",
+        "answers": [
+          "A priest",
+          "A pilot",
+          "A painter"
+        ],
+        "answer": 0
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of DR Congo. Please bring peace where there is fighting. Be close to families who have had to leave home, and help them to go back safely. Amen.",
+    "talk": [
+      "Some families in DR Congo have had to leave home to be safe. What would you miss most about your home?",
+      "God made the okapi and the forest. How can we look after what God has made?"
+    ]
+  }
+}
