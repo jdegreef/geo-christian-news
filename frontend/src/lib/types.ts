@@ -30,6 +30,21 @@ export interface Line {
 	source: Source;
 }
 
+/** A moment in the spread of Christianity, for the animated map. */
+export interface Milestone {
+	/** For sorting and dividing into periods. Readers see `when`. */
+	year: number;
+	when: string;
+	place: string;
+	/** Null, with `longitude`, if this is about the whole world. */
+	latitude: number | null;
+	longitude: number | null;
+	/** The church here was lost or driven underground. */
+	faded: boolean;
+	text: string;
+	sources: Source[];
+}
+
 export interface Prayer {
 	weekday: number;
 	title: string;

@@ -17,6 +17,7 @@ from atlas.models import (
     CountryText,
     Entry,
     Figure,
+    Milestone,
     Passage,
     Person,
     Photo,
@@ -54,6 +55,7 @@ class Command(BaseCommand):
             self.load_photos(path.stem, country)
             self.load_history(path.stem, country)
         self.load_photos("home", None)
+        self.load_milestones(read(CONTENT / "spread.json"))
 
         created = sum(
             self.load_story(path.stem, read(path))
@@ -138,6 +140,24 @@ class Command(BaseCommand):
                 )
                 for order, person in enumerate(history["people"])
             )
+
+    def load_milestones(self, milestones):
+        """The animated map of how Christianity spread, in the order it is told."""
+        Milestone.objects.all().delete()
+        for order, fields in enumerate(milestones):
+            latitude, longitude = fields["at"] or (None, None)
+            first, *also = [self.sources[key] for key in fields["sources"]]
+            for language, text in fields["languages"].items():
+                Milestone.objects.create(
+                    language=language,
+                    order=order,
+                    year=fields["year"],
+                    latitude=latitude,
+                    longitude=longitude,
+                    faded=fields.get("faded", False),
+                    source=first,
+                    **text,
+                ).also.set(also)
 
     def load_story(self, key, data):
         extras = ("background", "prayer", "reviewer_note")
