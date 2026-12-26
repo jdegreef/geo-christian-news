@@ -58,7 +58,7 @@ VIEWS = {
 
 
 def project(lon: float, lat: float) -> tuple[float, float]:
-    """Equal Earth (Šavrič, Patterson and Jenny, 2018)."""
+    """Equal Earth (Šavrič, Patterson and Jenny, 2018). Also in frontend/src/lib/project.ts."""
     a1, a2, a3, a4 = 1.340264, -0.081106, 0.000893, 0.003796
     t = asin(sqrt(3) / 2 * sin(radians(lat)))
     slope = 9 * a4 * t**8 + 7 * a3 * t**6 + 3 * a2 * t**2 + a1
@@ -158,6 +158,8 @@ def main() -> None:
     result = {
         "world": [0, 0, round(right - left), round(bottom - top)],
         "views": views,
+        # So the site can put any place on the map: see frontend/src/lib/project.ts.
+        "projection": {"middle": MIDDLE, "scale": SCALE, "left": left, "top": top},
         "rest": path(big[-1], left, top),
         "countries": countries,
     }

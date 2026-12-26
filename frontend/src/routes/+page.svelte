@@ -47,7 +47,10 @@
 			</div>
 			<a href={localizeHref('/countries')}>{m.see_countries()}</a>
 		</div>
-		<div class="map"><WorldMap countries={data.countries} /></div>
+		<div class="map">
+			<WorldMap countries={data.countries} />
+			<a href={localizeHref('/spread')}>{m.spread_link()}</a>
+		</div>
 		<CountryCards countries={data.countries} />
 	</div>
 </section>

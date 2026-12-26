@@ -177,3 +177,35 @@ test.describe('on a phone', () => {
 		await expect(page).toHaveURL(/\/countries\/ghana$/);
 	});
 });
+
+test('a reader watches Christianity spread, takes over, and checks a source', async ({ page }) => {
+	await page.clock.install();
+	await page.goto('/');
+	await page.getByRole('link', { name: 'Watch how Christianity spread' }).click();
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	const map = page.locator('#map');
+	const place = map.getByRole('heading', { level: 2 });
+	await expect(place).toHaveText('Jerusalem');
+	await map.getByRole('button', { name: 'Play' }).click();
+	await page.clock.runFor(4000);
+	await expect(place).toHaveText('Antioch');
+	await map.getByRole('button', { name: 'Next' }).click();
+	await expect(place).toHaveText('Cyprus');
+	await page.clock.runFor(8000);
+	await expect(place).toHaveText('Cyprus');
+
+	// A church that was lost shows as a hollow dot.
+	await page
+		.getByRole('listitem')
+		.filter({ hasText: 'By 1000' })
+		.getByRole('link', { name: 'Show on the map' })
+		.click();
+	await expect(place).toHaveText('Xi’an, China');
+	await expect(map.locator('.hole.now')).toHaveCount(1);
+	await expect(map.locator('.words .source')).toHaveAttribute('href', /^https:/);
+
+	await map.getByRole('slider', { name: 'Move through time' }).press('End');
+	await expect(place).toHaveText('The whole world');
+	await map.getByRole('button', { name: 'Play again' }).click();
+	await expect(place).toHaveText('Jerusalem');
+});

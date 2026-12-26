@@ -14,6 +14,7 @@ from .models import (
     Entry,
     Figure,
     Lead,
+    Milestone,
     Passage,
     Person,
     Prayer,
@@ -168,3 +169,9 @@ class LeadAdmin(admin.ModelAdmin):
         for problem in problems:
             self.message_user(request, f"Could not read {problem}", "warning")
         return redirect(reverse("admin:atlas_lead_changelist"))
+
+
+@admin.register(Milestone)
+class MilestoneAdmin(admin.ModelAdmin):
+    list_display = ["when", "place", "text", "language", "source"]
+    list_filter = ["language", "faded"]
