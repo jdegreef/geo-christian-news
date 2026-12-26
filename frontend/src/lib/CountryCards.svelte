@@ -2,6 +2,7 @@
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { PHOTOS } from '#lib/site.ts';
 	import { figure, type CountryCard } from '#lib/types.ts';
 
 	let { countries }: { countries: CountryCard[] } = $props();
@@ -13,7 +14,7 @@
 		<li class="card">
 			{#if country.photo}
 				<img
-					src="/photos/{country.slug}/{country.photo.file}-800.webp"
+					src="{PHOTOS}/{country.slug}/{country.photo.file}-800.webp"
 					width={country.photo.width}
 					height={country.photo.height}
 					alt={country.photo.alt}

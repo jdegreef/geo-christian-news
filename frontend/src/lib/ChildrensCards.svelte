@@ -1,6 +1,7 @@
 <script lang="ts">
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { PHOTOS } from '#lib/site.ts';
 	import type { ChildrensCard } from '#lib/types.ts';
 
 	let { countries }: { countries: ChildrensCard[] } = $props();
@@ -12,7 +13,7 @@
 			<a class="card" href={localizeHref(`/countries/${slug}/children`)}>
 				{#if photo}
 					<img
-						src="/photos/{slug}/{photo.file}-800.webp"
+						src="{PHOTOS}/{slug}/{photo.file}-800.webp"
 						width={photo.width}
 						height={photo.height}
 						alt=""

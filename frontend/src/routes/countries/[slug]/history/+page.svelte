@@ -5,6 +5,7 @@
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { PHOTOS } from '#lib/site.ts';
 	import type { Source } from '#lib/types.ts';
 
 	let { data } = $props();
@@ -70,7 +71,7 @@
 <PageHead {title} description={history.summary} listed={history.finished} />
 
 {#if history.photos.length}
-	<PhotoHero photos={history.photos} folder="/photos/{history.slug}" children={words} />
+	<PhotoHero photos={history.photos} folder="{PHOTOS}/{history.slug}" children={words} />
 {:else}
 	<section class="section band"><div class="col">{@render words()}</div></section>
 {/if}
@@ -97,8 +98,8 @@
 					{const photo = $derived(chapter.photo)}
 					<figure>
 						<img
-							src="/photos/{history.slug}/{photo.file}-800.webp"
-							srcset="/photos/{history.slug}/{photo.file}-800.webp 800w, /photos/{history.slug}/{photo.file}-1600.webp 1600w"
+							src="{PHOTOS}/{history.slug}/{photo.file}-800.webp"
+							srcset="{PHOTOS}/{history.slug}/{photo.file}-800.webp 800w, {PHOTOS}/{history.slug}/{photo.file}-1600.webp 1600w"
 							sizes="(min-width: 900px) 44rem, 90vw"
 							width={photo.width}
 							height={photo.height}
