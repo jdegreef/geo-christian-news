@@ -20,6 +20,7 @@ from .models import (
     DayPrayer,
     Entry,
     Figure,
+    Guide,
     Milestone,
     Photo,
     PhotoText,
@@ -438,6 +439,73 @@ def regions(request):
             {"slug": t.region.slug, "name": t.name, "finished": t.finished}
             for t in texts.order_by("region__order")
         ]
+    )
+
+
+def _guide_photo(guide) -> dict | None:
+    """A guide borrows one of our photos. ``folder`` says where its file is."""
+    if not guide.photo:
+        return None
+    folder, file = guide.photo.split("/")
+    texts = PhotoText.objects.filter(language=guide.language, photo__file=file)
+    text = (
+        texts.filter(photo__country=None)
+        if folder == "home"
+        else texts.filter(photo__country__slug=folder)
+    )
+    text = text.select_related("photo").first()
+    return {**_photo(text), "folder": folder} if text else None
+
+
+def _guide_card(guide) -> dict:
+    return {
+        "key": guide.key,
+        "kind": guide.kind,
+        "title": guide.title,
+        "summary": guide.summary,
+        "finished": guide.finished,
+        "photo": _guide_photo(guide),
+    }
+
+
+@api_view(["GET"])
+def guides(request):
+    """Every guide to the world church in this language, in order."""
+    found = Guide.objects.filter(language=_language(request))
+    return Response([_guide_card(guide) for guide in found])
+
+
+@api_view(["GET"])
+def guide(request, key):
+    """One guide in full, every passage and chart with its sources."""
+    found = Guide.objects.filter(key=key, language=_language(request)).first()
+    if found is None:
+        raise Http404
+    sections = found.sections.select_related("chart_source").prefetch_related(
+        "passages__source", "passages__also"
+    )
+    return Response(
+        {
+            **_guide_card(found),
+            "sections": [
+                {
+                    "title": s.title,
+                    "passages": [
+                        {"text": p.text, "sources": [_source(x) for x in [p.source, *p.also.all()]]}
+                        for p in s.passages.all()
+                    ],
+                    "chart": {
+                        "title": s.chart_title,
+                        "unit": s.chart_unit,
+                        "rows": [{"label": label, "value": value} for label, value in s.chart_rows],
+                        "source": _source(s.chart_source),
+                    }
+                    if s.chart_rows
+                    else None,
+                }
+                for s in sections
+            ],
+        }
     )
 
 

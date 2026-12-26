@@ -16,6 +16,9 @@ from .models import (
     DayPrayer,
     Entry,
     Figure,
+    Guide,
+    GuidePassage,
+    GuideSection,
     Lead,
     Milestone,
     Passage,
@@ -108,6 +111,33 @@ class ChildrensPageAdmin(admin.ModelAdmin):
     # A deploy would undo a change made here; the content file is where to set it.
     readonly_fields = ["finished"]
     inlines = [ChildrensFactInline]
+
+
+class GuideSectionInline(admin.TabularInline):
+    model = GuideSection
+    extra = 0
+    fields = ["order", "title"]
+    show_change_link = True
+
+
+@admin.register(Guide)
+class GuideAdmin(admin.ModelAdmin):
+    list_display = ["title", "kind", "language", "finished"]
+    list_filter = ["kind", "language", "finished"]
+    # A deploy would undo a change made here; the content file is where to set it.
+    readonly_fields = ["finished"]
+    inlines = [GuideSectionInline]
+
+
+class GuidePassageInline(admin.StackedInline):
+    model = GuidePassage
+    extra = 0
+
+
+@admin.register(GuideSection)
+class GuideSectionAdmin(admin.ModelAdmin):
+    list_display = ["title", "guide"]
+    inlines = [GuidePassageInline]
 
 
 class StoryLinkInline(admin.TabularInline):

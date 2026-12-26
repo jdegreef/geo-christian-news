@@ -1,0 +1,134 @@
+{
+  "kind": "tradition",
+  "photo": "home/poland-orthodox-palm-sunday",
+  "languages": {
+    "en": {
+      "title": "The Orthodox Church",
+      "summary": "Self-governing churches, many of them in Eastern Europe, that share one faith, one liturgy and a deep sense of living the life of the early church.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What Orthodox Christians believe",
+          "passages": [
+            {
+              "text": "The Orthodox Church understands itself as the unbroken continuation of the church that Christ and his apostles founded. Its faith is that of the seven ecumenical councils, the last of which met in 787.",
+              "sources": [
+                "wcc-eastern-orthodox"
+              ]
+            },
+            {
+              "text": "The resurrection of Christ stands at the centre. Salvation means more than being freed from sin. It means sharing, by grace, in God’s own life. The Orthodox call this theosis.",
+              "sources": [
+                "wcc-orthodoxy-dictionary"
+              ]
+            },
+            {
+              "text": "Mary is honoured as Mother of God, and the saints are asked for their prayers.",
+              "sources": [
+                "wcc-eastern-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How they worship",
+          "passages": [
+            {
+              "text": "The main service is the Divine Liturgy, in which the Eucharist is celebrated. The Orthodox believe that the bread and wine become the body and blood of Christ. People prepare to receive them by fasting and confession.",
+              "sources": [
+                "orthodox-visit",
+                "wcc-eastern-orthodox"
+              ]
+            },
+            {
+              "text": "Icons fill the church, and a screen of icons stands before the altar. They are venerated as windows between heaven and earth. Most Orthodox Christians keep icons at home too.",
+              "sources": [
+                "orthodox-visit",
+                "pew-orthodox"
+              ]
+            },
+            {
+              "text": "Babies are baptised by full immersion, then anointed and given communion straight away.",
+              "sources": [
+                "wcc-eastern-orthodox"
+              ]
+            },
+            {
+              "text": "Married men may become priests. Bishops are chosen from among monks.",
+              "sources": [
+                "wcc-eastern-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where it came from",
+          "passages": [
+            {
+              "text": "Four of its churches are among the oldest anywhere: Constantinople, Alexandria, Antioch and Jerusalem. Others grew later, among them those of Russia, Serbia, Romania, Bulgaria, Georgia and Greece.",
+              "sources": [
+                "wcc-eastern-orthodox"
+              ]
+            },
+            {
+              "text": "East and West grew apart over many centuries. The main disputes were the authority of the Pope and words the West had added to the creed. The date usually given is 1054. The crusaders’ attack on Constantinople in 1204 did great harm, and the final break came later still.",
+              "sources": [
+                "wcc-orthodoxy-dictionary",
+                "wcc-eastern-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where the Orthodox live today",
+          "passages": [
+            {
+              "text": "There is no single agreed count. The World Council of Churches gives 300 million for the Eastern Orthodox alone. Pew’s 2017 study gives about 260 million for Eastern and Oriental Orthodox together.",
+              "sources": [
+                "wcc-eastern-orthodox",
+                "pew-orthodox"
+              ]
+            },
+            {
+              "text": "In that study 77% of all Orthodox Christians lived in Europe, counting the whole of Russia. Russia had more than any other country.",
+              "sources": [
+                "pew-orthodox",
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "text": "Churchgoing varies widely. About 6% of Orthodox adults in Russia said they went to church every week. Decades of Soviet pressure on religion may be part of the reason.",
+              "sources": [
+                "pew-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "No one leader rules the whole church. The Patriarch of Constantinople, called the Ecumenical Patriarch, is first among equals. Orthodox leaders do not always agree on questions of who governs where.",
+              "sources": [
+                "wcc-eastern-orthodox",
+                "wcc-orthodoxy-dictionary"
+              ]
+            },
+            {
+              "text": "Like the early church, they say, the Orthodox share communion only among themselves. At the end of the liturgy everyone, visitors included, is welcome to take blessed bread.",
+              "sources": [
+                "orthodox-visit"
+              ]
+            },
+            {
+              "text": "In 1965 Patriarch Athenagoras and Pope Paul VI together put the excommunications of 1054 out of the memory of their churches. The two are still not in full communion.",
+              "sources": [
+                "vatican-1054"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

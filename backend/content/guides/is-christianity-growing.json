@@ -1,0 +1,105 @@
+{
+  "kind": "question",
+  "photo": "home/dr-congo-kinshasa-worship",
+  "languages": {
+    "en": {
+      "title": "Is Christianity growing?",
+      "summary": "Yes in numbers, no as a share of the world. There are more Christians than ever, but other groups are growing faster.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "In numbers, yes",
+          "passages": [
+            {
+              "text": "Between 2010 and 2020 the number of Christians rose from about 2.1 billion to 2.3 billion. That is 122 million more people, a rise of 6%.",
+              "sources": [
+                "pew-christian-change",
+                "pew-landscape-2020"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "As a share, no",
+          "passages": [
+            {
+              "text": "In the same years the number of people who are not Christians rose by 15%. So the Christian share of the world slipped from about 31% to 29%.",
+              "sources": [
+                "pew-christian-change"
+              ]
+            },
+            {
+              "text": "Over a longer time the share has changed less than many people think. It was about 35% in 1910 and 32% in 2010, by Pew’s earlier count.",
+              "sources": [
+                "pew-christianity-2011"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Growth in number of people, 2010 to 2020",
+            "unit": "%",
+            "source": "pew-christian-change",
+            "rows": [
+              [
+                "Christians",
+                6
+              ],
+              [
+                "Everyone else",
+                15
+              ]
+            ]
+          }
+        },
+        {
+          "title": "It depends where you look",
+          "passages": [
+            {
+              "text": "In sub-Saharan Africa the number of Christians grew by 31% in ten years. In Europe it fell by 9%, and in North America by 11%.",
+              "sources": [
+                "pew-christian-change"
+              ]
+            },
+            {
+              "text": "Growth in Africa comes mostly from births, not from people changing religion. Losses in the West come mostly from people raised as Christians who no longer say they are.",
+              "sources": [
+                "pew-christian-change"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Change in number of Christians, 2010 to 2020",
+            "unit": "%",
+            "source": "pew-christian-change",
+            "rows": [
+              [
+                "Sub-Saharan Africa",
+                31
+              ],
+              [
+                "Europe",
+                -9
+              ],
+              [
+                "North America",
+                -11
+              ]
+            ]
+          }
+        },
+        {
+          "title": "What may come next",
+          "passages": [
+            {
+              "text": "Pew projects 687 million more Christians by 2070, with the share of the world staying at about 29%. It assumes that present trends go on. Wars, epidemics or economic change could alter the picture.",
+              "sources": [
+                "pew-future-christians",
+                "pew-future-religions"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

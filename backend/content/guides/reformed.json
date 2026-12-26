@@ -1,0 +1,94 @@
+{
+  "kind": "tradition",
+  "photo": "south-africa/cape-town-groote-kerk",
+  "languages": {
+    "en": {
+      "title": "Reformed and Presbyterian churches",
+      "summary": "Churches of the Swiss, French and Scottish Reformation, led by elders and centred on the word of God.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What Reformed Christians believe",
+          "passages": [
+            {
+              "text": "The risen Christ is the only head of the church. God is sovereign over all of life, and salvation is by grace, through faith in Jesus Christ. Scripture is the authority for teaching.",
+              "sources": [
+                "wcc-reformed-family"
+              ]
+            },
+            {
+              "text": "Faith is meant to show in public life as well. Reformed Christians speak of a calling to help transform the world.",
+              "sources": [
+                "wcc-reformed-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How they worship",
+          "passages": [
+            {
+              "text": "Worship is usually simple and orderly, with the reading and preaching of the Bible at its centre. Communion is more often monthly than weekly.",
+              "sources": [
+                "wcc-reformed-family"
+              ]
+            },
+            {
+              "text": "There are no bishops in most of these churches. Ministers and elected elders lead together, in the local church, in a regional presbytery and in a national synod or assembly. The word Presbyterian comes from this pattern.",
+              "sources": [
+                "wcc-reformed-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they came from",
+          "passages": [
+            {
+              "text": "The roots lie in the Reformation of the 1500s in Switzerland and France, with leaders such as Ulrich Zwingli, Heinrich Bullinger and John Calvin. John Knox was another of its leaders.",
+              "sources": [
+                "wcc-reformed-family",
+                "wcc-wcrc"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they live today",
+          "passages": [
+            {
+              "text": "The World Communion of Reformed Churches says it brings together 80 million people in 230 churches and 108 countries. Its members include Presbyterian, Congregational and united churches.",
+              "sources": [
+                "wcc-wcrc"
+              ]
+            },
+            {
+              "text": "They range from the Church of Scotland to the Presbyterian Church of East Africa, and from Korea to the Pacific islands.",
+              "sources": [
+                "wcc-reformed-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "The family has several world bodies, because churches differ on how to hold the old confessions today. Many Reformed churches have joined with others to form united churches, as in India.",
+              "sources": [
+                "wcc-reformed-family",
+                "wcc-united-family"
+              ]
+            },
+            {
+              "text": "In 2017 the World Communion joined the statement on justification that Catholics and Lutherans had signed in 1999.",
+              "sources": [
+                "lwf-jddj-2019"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

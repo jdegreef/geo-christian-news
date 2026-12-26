@@ -2,7 +2,7 @@ import { m } from '#lib/paraglide/messages.js';
 import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 import type { CountryCard, Figure, Place } from '#lib/types.ts';
 
-export type Kind = 'country' | 'topic' | 'story' | 'fact' | 'history' | 'prayer';
+export type Kind = 'country' | 'guide' | 'topic' | 'story' | 'fact' | 'history' | 'prayer';
 
 /** A piece of text; `mark` says it matched the search. */
 export interface Run {
@@ -12,7 +12,7 @@ export interface Run {
 
 export interface Hit {
 	type: Kind;
-	/** Null for a region or a topic, which are about no single country. */
+	/** Null for a guide, a region or a topic, which are about no single country. */
 	country: Place | null;
 	/** A page under the country's own, or '' for its own. With no country, the whole address. */
 	page: string;
@@ -37,6 +37,7 @@ export interface Found {
 
 export const kinds: { type: Kind; label: () => string }[] = [
 	{ type: 'country', label: m.search_country },
+	{ type: 'guide', label: m.search_guide },
 	{ type: 'topic', label: m.search_topic },
 	{ type: 'story', label: m.search_story },
 	{ type: 'fact', label: m.search_fact },

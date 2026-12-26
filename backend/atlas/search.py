@@ -1,4 +1,4 @@
-"""Search across countries, regions, topics, news, facts, history and prayers.
+"""Search across countries, guides, regions, topics, news, facts, history and prayers.
 
 Every search reads the live rows, so a story appears when it is published and
 is gone the moment it is taken down. Only the slow, pure step (splitting text
@@ -28,6 +28,7 @@ from .models import (
     CountryText,
     DayPrayer,
     Entry,
+    Guide,
     Passage,
     Person,
     Prayer,
@@ -36,7 +37,7 @@ from .models import (
     TopicText,
 )
 
-KINDS = ("country", "topic", "story", "fact", "history", "prayer")
+KINDS = ("country", "guide", "topic", "story", "fact", "history", "prayer")
 MAX_QUERY = 100
 MAX_LIMIT = 500
 MAX_NAMED = 3
@@ -84,7 +85,7 @@ def _vocabulary() -> dict:
 @dataclass
 class Item:
     kind: str
-    country: dict | None  # Regions and topics are about no single one.
+    country: dict | None  # Guides, regions and topics are about no single one.
     slugs: set[str]
     anchor: str
     title: str
@@ -165,6 +166,19 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
             *("story", list(s.countries.all()), f"news-{s.key}", s.headline, s.summary, extra),
             date=s.date,
             publisher=publishers,
+        )
+    # A guide is found by any of its words, but listed once.
+    guides = Guide.objects.filter(language=language).prefetch_related("sections__passages")
+    for g in guides:
+        body = " ".join(
+            line
+            for section in g.sections.all()
+            for line in [section.title, *(p.text for p in section.passages.all())]
+        )
+        searched = [(TITLE, g.title), (COUNTRY, g.summary), (BODY, body)]
+        searched.append((BODY, kinds.get("guide", "")))
+        items.append(
+            Item("guide", None, set(), "", g.title, g.summary, searched, page=f"guides/{g.key}")
         )
     place, index = None, 0
     entries = Entry.objects.filter(language=language).select_related("source", "country")

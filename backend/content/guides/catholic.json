@@ -1,0 +1,156 @@
+{
+  "kind": "tradition",
+  "photo": "philippines/manila-cathedral-advent",
+  "languages": {
+    "en": {
+      "title": "The Catholic Church",
+      "summary": "One worldwide church, gathered around the Eucharist and led by its bishops together with the Pope.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What Catholics believe",
+          "passages": [
+            {
+              "text": "Catholics believe that Jesus Christ founded the church and promised to stay with it always. It is, they say, a sign and instrument of union with God and of the unity of all people.",
+              "sources": [
+                "wcc-catholic-family"
+              ]
+            },
+            {
+              "text": "Its bishops are seen as successors of the apostles. The Pope, as bishop of Rome, is seen as the successor of the apostle Peter, and as the visible source of unity for the bishops and all the faithful.",
+              "sources": [
+                "catechism-bishops",
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "text": "Catholics receive God’s word through both Scripture and the living Tradition handed down from the apostles. The church’s teaching office, they hold, is not above the word of God but serves it.",
+              "sources": [
+                "wcc-catholic-family"
+              ]
+            },
+            {
+              "text": "Mary, the mother of Jesus, has a special place, and Catholics ask her and the saints to pray for them. The church teaches that this honour is essentially different from the worship given to God alone.",
+              "sources": [
+                "catechism-mary",
+                "catechism-saints"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How they worship",
+          "passages": [
+            {
+              "text": "There are seven sacraments: baptism, confirmation, the Eucharist, reconciliation, anointing of the sick, holy orders and marriage.",
+              "sources": [
+                "catechism-sacraments"
+              ]
+            },
+            {
+              "text": "The Eucharist, celebrated at Mass, is the source and summit of Catholic life. Catholics believe that the bread and wine truly become the body and blood of Christ.",
+              "sources": [
+                "wcc-catholic-family",
+                "catechism-eucharist"
+              ]
+            },
+            {
+              "text": "Most Catholics belong to the Latin, or Western, church. In 2011 there were also 22 Eastern Catholic churches, each with its own leaders, prayers and customs, all in communion with the Pope.",
+              "sources": [
+                "pew-traditions-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where it came from",
+          "passages": [
+            {
+              "text": "Catholics trace their church to the apostles. The break with the Eastern churches grew over centuries and is usually dated to 1054. The Protestant Reformation followed in the 1500s.",
+              "sources": [
+                "wcc-catholic-family",
+                "wcc-orthodoxy-dictionary",
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "text": "The Second Vatican Council, from 1962 to 1965, renewed the church’s life. It stressed that all the baptised share in its mission, and opened a new chapter with other Christians.",
+              "sources": [
+                "wcc-catholic-family",
+                "vatican-ecumenism"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where Catholics live today",
+          "passages": [
+            {
+              "text": "The church counted 1.42 billion baptised Catholics in mid-2024, about 18% of everyone on earth. Nearly half live in the Americas.",
+              "sources": [
+                "fides-2026"
+              ]
+            },
+            {
+              "text": "Numbers grew on every continent that year, and most in Africa. Africa now has slightly more Catholics than Europe.",
+              "sources": [
+                "fides-2026"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Catholics by continent, 2024",
+            "unit": "million",
+            "source": "fides-2026",
+            "rows": [
+              [
+                "Americas",
+                679
+              ],
+              [
+                "Africa",
+                288
+              ],
+              [
+                "Europe",
+                287
+              ],
+              [
+                "Asia",
+                156
+              ],
+              [
+                "Oceania",
+                12
+              ]
+            ]
+          }
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "The council taught that people baptised in other churches are in real, though imperfect, communion with the Catholic Church, and are rightly called brothers. It said that people on both sides had been to blame for the divisions.",
+              "sources": [
+                "vatican-ecumenism"
+              ]
+            },
+            {
+              "text": "In 1965 the Pope and the Patriarch of Constantinople removed from memory the excommunications of 1054. In 1999 Catholics and Lutherans signed a shared statement on how people are made right with God.",
+              "sources": [
+                "vatican-1054",
+                "lwf-jddj-2019"
+              ]
+            },
+            {
+              "text": "The Catholic Church is not a member of the World Council of Churches, but it takes part in much of its work.",
+              "sources": [
+                "wcc-catholic-family"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

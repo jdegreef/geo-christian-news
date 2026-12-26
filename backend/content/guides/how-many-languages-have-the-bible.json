@@ -1,0 +1,46 @@
+{
+  "kind": "question",
+  "photo": "home/uganda-church",
+  "languages": {
+    "en": {
+      "title": "How many languages have the Bible?",
+      "summary": "About 99% of people have at least part of it in their language. Hundreds of small languages are still waiting for a translator.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "How far it has come",
+          "passages": [
+            {
+              "text": "Wycliffe Global Alliance reported for 2024 that 99% of the world’s people had at least some of the Bible in their language. That can mean a few books and not the whole Bible.",
+              "sources": [
+                "cd-bible-access"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Work still to do",
+          "passages": [
+            {
+              "text": "Translators were at work in 3,526 languages, in 173 countries. Another 544 languages, spoken by about 37 million people, still had no translation project.",
+              "sources": [
+                "cd-bible-access"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Printing and listening",
+          "passages": [
+            {
+              "text": "The United Bible Societies gave out 148 million printed Scriptures in 2025, among them 22.4 million whole Bibles. People also played audio Scripture 1.4 billion times.",
+              "sources": [
+                "cd-bible-societies"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "kind": "question",
+  "languages": {
+    "en": {
+      "title": "How many Christians face persecution?",
+      "summary": "Open Doors estimates more than 388 million, one in seven. Other researchers measure it in other ways, so the figure needs care.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "The most quoted figure",
+          "passages": [
+            {
+              "text": "Open Doors, a charity that works with persecuted Christians, says that more than 388 million Christians face high levels of persecution and discrimination. That is one in seven worldwide, one in five in Africa and two in five in Asia.",
+              "sources": [
+                "open-doors-list-2026"
+              ]
+            },
+            {
+              "text": "Persecution here does not only mean attack. Open Doors scores two things in each country: violence, and pressure on Christians in private, family, community, national and church life.",
+              "sources": [
+                "open-doors-list-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Violence",
+          "passages": [
+            {
+              "text": "For its 2026 list, Open Doors recorded 4,849 Christians killed for their faith in a year, up from 4,476. Of these, 3,490 were in Nigeria.",
+              "sources": [
+                "vn-open-doors-2026",
+                "ru-open-doors-2026"
+              ]
+            },
+            {
+              "text": "Causes are often mixed. In Nigeria, Open Doors points to weak government and organised crime as well as religious hostility. Muslims are killed there too.",
+              "sources": [
+                "vn-open-doors-2026",
+                "ru-open-doors-2026",
+                "pew-harassment-2023"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Another way to measure",
+          "passages": [
+            {
+              "text": "Pew Research Center does not count victims. It asks in how many countries a religious group is harassed at all, from insults to killings. For Christians the answer was 165 countries in 2023, and for Muslims 143.",
+              "sources": [
+                "pew-harassment-2023"
+              ]
+            },
+            {
+              "text": "Christians and Muslims are the two largest groups, and are harassed in more countries than any other. Christians also live in more parts of the world than others do, which is worth remembering when reading the figure.",
+              "sources": [
+                "pew-harassment-2023",
+                "pew-landscape-2020"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where it is hardest",
+          "passages": [
+            {
+              "text": "Open Doors gives North Korea its highest score, followed by Somalia, Yemen, Sudan, Eritrea and Syria.",
+              "sources": [
+                "open-doors-list-2026"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

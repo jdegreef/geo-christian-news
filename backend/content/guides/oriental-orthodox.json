@@ -1,0 +1,122 @@
+{
+  "kind": "tradition",
+  "photo": "home/ethiopia-epiphany-choirs",
+  "languages": {
+    "en": {
+      "title": "The Oriental Orthodox churches",
+      "summary": "Ancient churches of Egypt, Ethiopia, Eritrea, Armenia, Syria and India, shaped by monks, martyrs and long prayer.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What Oriental Orthodox Christians believe",
+          "passages": [
+            {
+              "text": "These churches hold the faith of the first three ecumenical councils: Nicaea in 325, Constantinople in 381 and Ephesus in 431.",
+              "sources": [
+                "wcc-oriental-orthodox"
+              ]
+            },
+            {
+              "text": "Their great teacher is Saint Cyril of Alexandria, who spoke of one nature of the Word of God made flesh. The World Council of Churches calls the old label Monophysite, which others gave them, a mistake.",
+              "sources": [
+                "wcc-oriental-orthodox"
+              ]
+            },
+            {
+              "text": "In joint statements with the Catholic Church, the heads of the Coptic Church in 1973 and the Armenian Church in 1996 confessed Christ as perfect God and perfect man, his divinity united to his humanity.",
+              "sources": [
+                "vatican-coptic-1973",
+                "vatican-armenian-1996"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How they worship",
+          "passages": [
+            {
+              "text": "Worship is ancient, long and rich, and shaped by the prayer of monasteries. Fasting and the daily remembrance of saints are part of ordinary life. In the Coptic Church most Wednesdays and Fridays are fast days.",
+              "sources": [
+                "wcc-oriental-orthodox",
+                "wcc-coptic"
+              ]
+            },
+            {
+              "text": "In Ethiopia about three quarters of Orthodox Christians say they go to church every week, far more than among the Orthodox in most of Europe.",
+              "sources": [
+                "pew-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they came from",
+          "passages": [
+            {
+              "text": "Each of these churches looks back to the time of the apostles. Tradition says that Mark founded the church in Egypt. Armenia became the first Christian nation, by tradition in 301. Ethiopia received its first bishop from Alexandria in the 300s.",
+              "sources": [
+                "wcc-coptic",
+                "vatican-armenia",
+                "dacb-frumentius"
+              ]
+            },
+            {
+              "text": "In 451 the Council of Chalcedon described Christ in words these churches could not accept. The break that followed was the first lasting division among the churches of the Roman empire.",
+              "sources": [
+                "wcc-oriental-orthodox",
+                "wcc-orthodoxy-dictionary"
+              ]
+            },
+            {
+              "text": "They have suffered much since, under Byzantine, Persian, Muslim and Ottoman rulers. The memory of the martyrs runs through their worship.",
+              "sources": [
+                "wcc-oriental-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they live today",
+          "passages": [
+            {
+              "text": "The World Council of Churches puts the family at about 60 million people. Most are in Ethiopia, Egypt, Eritrea, Armenia, India, Syria and Lebanon, with large communities abroad.",
+              "sources": [
+                "wcc-oriental-orthodox"
+              ]
+            },
+            {
+              "text": "Ethiopia has by far the most. Pew counted about 36 million Orthodox Christians there in 2010.",
+              "sources": [
+                "pew-orthodox"
+              ]
+            },
+            {
+              "text": "Monasteries, Sunday schools and youth movements have brought new life in recent generations.",
+              "sources": [
+                "wcc-oriental-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "The six churches share one faith, though each governs itself. Their leaders met together in Addis Ababa in 1965 after centuries of isolation.",
+              "sources": [
+                "wcc-oriental-orthodox"
+              ]
+            },
+            {
+              "text": "Talks with the Eastern Orthodox since 1985 have led to agreement about Christ. Many on both sides now see the old quarrel as largely one of words. The two families are still not in communion.",
+              "sources": [
+                "wcc-oriental-orthodox",
+                "wcc-orthodoxy-dictionary"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

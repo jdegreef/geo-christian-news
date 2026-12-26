@@ -1,0 +1,81 @@
+{
+  "kind": "tradition",
+  "photo": "philippines/pasig-christs-commission",
+  "languages": {
+    "en": {
+      "title": "Evangelical Christians",
+      "summary": "A movement found in many churches, known for personal conversion, trust in the Bible and sharing the faith.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What evangelicals believe",
+          "passages": [
+            {
+              "text": "Three things define the movement: being born again through a personal conversion, the Bible as God’s message to humanity, and a strong commitment to telling others the good news.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            },
+            {
+              "text": "Evangelical is not the name of one church. Evangelicals may be Anglican, Baptist, Methodist, Presbyterian or Pentecostal, or belong to churches of their own.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where the word came from",
+          "passages": [
+            {
+              "text": "Martin Luther used the word evangelical, from the Greek for good news, for those who held to salvation by grace. In German-speaking countries it long meant simply Protestant or Lutheran.",
+              "sources": [
+                "wcc-evangelical-family"
+              ]
+            },
+            {
+              "text": "In Britain it was used from about 1750 for the revival led by the Wesleys and others. Conversion became its centre. In the 1900s evangelicals set out to be faithful to the Bible without withdrawing from the wider church and society.",
+              "sources": [
+                "wcc-evangelical-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they live today",
+          "passages": [
+            {
+              "text": "One estimate for 2010 counted more than 285 million evangelicals. About 38% lived in sub-Saharan Africa, 33% in the Americas and 21% in Asia and the Pacific. Many are also Pentecostal, so the two totals should not be added together.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            },
+            {
+              "text": "The word has often been linked with conservative views, and many evangelicals hold them. Many also want to be known for their work on poverty, racial justice and human rights.",
+              "sources": [
+                "wcc-evangelical-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "The World Evangelical Alliance began in 1846, when some 800 leaders from 52 denominations and 11 countries met to show their unity. It links 143 national alliances today.",
+              "sources": [
+                "wcc-wea"
+              ]
+            },
+            {
+              "text": "It is not a member of the World Council of Churches, but the two have regular contact.",
+              "sources": [
+                "wcc-wea"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

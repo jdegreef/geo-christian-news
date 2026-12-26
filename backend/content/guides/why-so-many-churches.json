@@ -1,0 +1,82 @@
+{
+  "kind": "question",
+  "photo": "home/germany-pentecost",
+  "languages": {
+    "en": {
+      "title": "Why are there so many churches?",
+      "summary": "Three great divisions, many fresh starts, and the ordinary spread of the faith into new places and languages.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "Three great divisions",
+          "passages": [
+            {
+              "text": "In the 400s churches in Egypt, Syria, Armenia and Persia parted from the rest, over how to speak of Christ as God and human. Many on both sides now think the difference was largely one of words.",
+              "sources": [
+                "wcc-oriental-orthodox",
+                "wcc-assyrian",
+                "wcc-orthodoxy-dictionary"
+              ]
+            },
+            {
+              "text": "The Greek-speaking East and the Latin West then drew apart. Authority was the main issue, above all the Pope’s, and so were words added to the creed. The usual date is 1054, but it was a slow separation.",
+              "sources": [
+                "wcc-eastern-orthodox",
+                "wcc-orthodoxy-dictionary"
+              ]
+            },
+            {
+              "text": "In the 1500s the Reformation divided the West over grace, the Bible and authority in the church.",
+              "sources": [
+                "pew-traditions-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Fresh starts",
+          "passages": [
+            {
+              "text": "Many churches began as renewal movements. Methodists set out to revive the Church of England. Pentecostals sought the gifts described in the book of Acts. African Christians formed churches free from foreign control.",
+              "sources": [
+                "wcc-methodist-family",
+                "wcc-pentecostal",
+                "wcc-aic-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Not every difference is a quarrel",
+          "passages": [
+            {
+              "text": "Many churches are separate only because they are in different countries. The 153 churches of the Lutheran World Federation, for example, share one communion.",
+              "sources": [
+                "lwf-who",
+                "wcc-lwf"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Coming together again",
+          "passages": [
+            {
+              "text": "Some divisions have been healed. There are about 50 united churches, made by churches that chose to become one. The World Council of Churches brings 356 churches into one fellowship.",
+              "sources": [
+                "wcc-united-family",
+                "wcc-about"
+              ]
+            },
+            {
+              "text": "Catholics, Lutherans, Methodists, Anglicans and Reformed churches have now all put their names to a common statement on how God accepts us, the question at the heart of the Reformation.",
+              "sources": [
+                "lwf-jddj-2019"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

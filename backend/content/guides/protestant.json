@@ -1,0 +1,123 @@
+{
+  "kind": "tradition",
+  "photo": "south-korea/seoul-myungsung-church",
+  "languages": {
+    "en": {
+      "title": "Protestant churches",
+      "summary": "Not one church but many families, joined by trust in God’s grace and in the Bible as the final authority.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What Protestants believe",
+          "passages": [
+            {
+              "text": "Protestants differ on a good deal, but most share three convictions. People are saved by God’s grace, through faith alone. The Bible is the final authority. Every believer can come directly to God, which is often called the priesthood of all believers.",
+              "sources": [
+                "pew-traditions-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How they worship",
+          "passages": [
+            {
+              "text": "There is no single pattern. Lutheran and Anglican services keep much of the ancient order. Reformed worship is simple and built around the sermon. Baptists baptise only people who can profess faith for themselves. Pentecostal services leave room for healing and prophecy.",
+              "sources": [
+                "wcc-lutheran-family",
+                "wcc-anglican-family",
+                "wcc-reformed-family",
+                "wcc-baptist-family",
+                "pew-movements-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they came from",
+          "passages": [
+            {
+              "text": "In the 1500s Martin Luther, John Calvin and others protested against teachings and practices of the Catholic Church of their day. New national churches took shape in Europe.",
+              "sources": [
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "text": "Later movements added more. Baptists began in 1609, Methodists in the 1700s, and Pentecostals at the start of the 1900s.",
+              "sources": [
+                "wcc-baptist-family",
+                "wcc-methodist-family",
+                "wcc-pentecostal"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they live today",
+          "passages": [
+            {
+              "text": "Pew counted about 801 million Protestants in 2010, in a broad sense that includes Anglicans and independent churches. That was 37% of all Christians.",
+              "sources": [
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "text": "Protestantism began in Europe, but only 13% of Protestants lived there by 2010. Nigeria had more than twice as many as Germany, where the Reformation began.",
+              "sources": [
+                "pew-traditions-2011",
+                "pew-christianity-2011"
+              ]
+            },
+            {
+              "text": "The largest named families are Anglican, with about 11% of Protestants, Lutheran, about 10%, Baptist, 9%, and Reformed or Presbyterian, 7%. Most of the rest belong to independent churches or smaller families.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Where Protestants live, 2010",
+            "unit": "%",
+            "source": "pew-traditions-2011",
+            "rows": [
+              [
+                "Sub-Saharan Africa",
+                37
+              ],
+              [
+                "Americas",
+                33
+              ],
+              [
+                "Asia and Pacific",
+                17
+              ],
+              [
+                "Europe",
+                13
+              ]
+            ]
+          }
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "Churches that once split have also joined. There are about 50 united churches in the world, such as the Church of South India, formed in 1947 by Anglicans and other Protestants.",
+              "sources": [
+                "wcc-united-family"
+              ]
+            },
+            {
+              "text": "The grouping here is Pew’s, and it is a broad one. Anglicans, for instance, often describe their church as a middle way among Christian traditions.",
+              "sources": [
+                "wcc-anglican-family",
+                "pew-traditions-2011"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -347,6 +347,94 @@ class Person(models.Model):
         return self.name
 
 
+class Guide(models.Model):
+    """A page that explains the world church: where to start, a tradition, or a big question.
+
+    Its words are in sections of sourced passages, like a history page. Its own
+    ``finished`` decides if search engines may list it.
+    """
+
+    class Kind(models.TextChoices):
+        START = "start", "Where to start"
+        TRADITION = "tradition", "Tradition"
+        QUESTION = "question", "Big question"
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    kind = models.CharField(max_length=10, choices=Kind.choices)
+    order = models.PositiveSmallIntegerField()
+    title = models.CharField(max_length=120)
+    summary = models.TextField(
+        help_text="Opens the page; for a question, the short answer. Its sections are sourced."
+    )
+    photo = models.CharField(
+        max_length=100,
+        blank=True,
+        help_text='A photo we hold, as "ghana/kumasi-wesley", or "home/…" for the home page\'s.',
+    )
+    finished = models.BooleanField(
+        default=False, help_text="Search engines may list this page. Set in its content file."
+    )
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_guide_per_language"),
+            models.UniqueConstraint(fields=["language", "order"], name="one_guide_per_place"),
+        ]
+
+    def __str__(self):
+        return f"{self.title} ({self.language})"
+
+
+class GuideSection(models.Model):
+    """Part of a guide, with a bar chart if its figures are easier to see than to read."""
+
+    guide = models.ForeignKey(Guide, on_delete=models.CASCADE, related_name="sections")
+    order = models.PositiveSmallIntegerField()
+    title = models.CharField(max_length=120)
+    chart_title = models.CharField(max_length=120, blank=True)
+    chart_unit = models.CharField(max_length=20, blank=True, help_text='Such as "%" or "million".')
+    chart_rows = models.JSONField(
+        default=list, blank=True, help_text="A list of [label, number] pairs."
+    )
+    chart_source = models.ForeignKey(
+        Source, null=True, blank=True, on_delete=models.PROTECT, related_name="guide_charts"
+    )
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["guide", "order"], name="one_guide_section_per_place"),
+            models.CheckConstraint(
+                condition=Q(chart_rows=[]) | Q(chart_source__isnull=False),
+                name="guide_chart_has_a_source",
+            ),
+        ]
+
+    def __str__(self):
+        return self.title
+
+
+class GuidePassage(models.Model):
+    """A paragraph of a guide. ``source`` is required; ``also`` holds any further ones."""
+
+    section = models.ForeignKey(GuideSection, on_delete=models.CASCADE, related_name="passages")
+    order = models.PositiveSmallIntegerField()
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="guide_passages")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_guide_passages")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["section", "order"], name="one_guide_passage_per_place")
+        ]
+
+    def __str__(self):
+        return self.text[:60]
+
+
 class Milestone(models.Model):
     """A moment in the spread of Christianity, for the animated map.
 

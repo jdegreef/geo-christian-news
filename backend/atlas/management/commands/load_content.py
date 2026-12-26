@@ -20,6 +20,9 @@ from atlas.models import (
     DayPrayer,
     Entry,
     Figure,
+    Guide,
+    GuidePassage,
+    GuideSection,
     Milestone,
     Passage,
     Person,
@@ -70,6 +73,7 @@ class Command(BaseCommand):
         self.load_photos("home", None)
         self.load_prayer_year(read(CONTENT / "prayer-year.json"))
         self.load_milestones(read(CONTENT / "spread.json"))
+        self.load_guides()
 
         created = sum(
             self.load_story(path.stem, read(path))
@@ -262,6 +266,45 @@ class Command(BaseCommand):
                     source=first,
                     **text,
                 ).also.set(also)
+
+    def load_guides(self):
+        """The guides to the world church, in the order their list gives."""
+        Guide.objects.all().delete()
+        for order, key in enumerate(read(CONTENT / "guides.json")):
+            data = read(CONTENT / "guides" / f"{key}.json")
+            for language, fields in data["languages"].items():
+                sections = fields.pop("sections")
+                guide = Guide.objects.create(
+                    key=key,
+                    language=language,
+                    kind=data["kind"],
+                    order=order,
+                    photo=data.get("photo", ""),
+                    **fields,
+                )
+                for place, section in enumerate(sections):
+                    self.load_guide_section(guide, place, section)
+
+    def load_guide_section(self, guide, order, fields):
+        chart = fields.get("chart")
+        section = GuideSection.objects.create(
+            guide=guide,
+            order=order,
+            title=fields["title"],
+            **{
+                "chart_title": chart["title"],
+                "chart_unit": chart["unit"],
+                "chart_rows": chart["rows"],
+                "chart_source": self.sources[chart["source"]],
+            }
+            if chart
+            else {},
+        )
+        for place, passage in enumerate(fields["passages"]):
+            first, *also = [self.sources[key] for key in passage["sources"]]
+            GuidePassage.objects.create(
+                section=section, order=place, text=passage["text"], source=first
+            ).also.set(also)
 
     def load_childrens_page(self, name, country):
         """The country's page for children, in each language that has one."""

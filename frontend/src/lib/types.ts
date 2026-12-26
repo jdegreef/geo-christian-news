@@ -283,6 +283,34 @@ export interface Story {
 	links: { publisher: string; url: string }[];
 }
 
+/** A page that explains the world church, as a list of guides shows it. */
+export interface GuideCard {
+	key: string;
+	kind: 'start' | 'tradition' | 'question';
+	title: string;
+	/** For a question, the short answer. */
+	summary: string;
+	finished: boolean;
+	/** One of our photos. `folder` is where its files are, under /photos. */
+	photo: (Photo & { folder: string }) | null;
+}
+
+export interface GuideChart {
+	title: string;
+	/** '%', or a word such as "million". */
+	unit: string;
+	rows: { label: string; value: number }[];
+	source: Source;
+}
+
+export interface Guide extends GuideCard {
+	sections: {
+		title: string;
+		passages: { text: string; sources: Source[] }[];
+		chart: GuideChart | null;
+	}[];
+}
+
 /** Somewhere the news desk looks for headlines. An index gathers from many publishers. */
 export interface NewsSource {
 	name: string;
