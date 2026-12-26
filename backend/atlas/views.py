@@ -1,11 +1,18 @@
+import logging
+
+from django.core.exceptions import ValidationError
+from django.core.validators import validate_email
 from django.db import connection
 from django.db.models import Exists, OuterRef
 from django.http import Http404
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
+from . import emails
 from .models import Chapter, CountryText, Entry, Photo, PhotoText, Story
 from .search import KINDS, find
+
+logger = logging.getLogger(__name__)
 
 
 def _language(request) -> str:
@@ -247,12 +254,6 @@ def search(request):
 def prayers(request):
     """Each country's week of prayer, for the countries that have one in this language."""
     language = _language(request)
-    texts = (
-        CountryText.objects.filter(language=language, country__prayers__language=language)
-        .select_related("country")
-        .distinct()
-        .order_by("name")
-    )
     return Response(
         [
             {
@@ -261,9 +262,48 @@ def prayers(request):
                 "finished": text.finished,
                 "prayers": _prayers(text.country, language),
             }
-            for text in texts
+            for text in emails.praying_countries(language)
         ]
     )
+
+
+@api_view(["GET", "POST"])
+def subscribe(request):
+    """Whether readers can sign up for the daily prayer. A POST sends the link that confirms it."""
+    if request.method == "GET":
+        return Response({"open": emails.is_on()})
+    if not emails.is_on():
+        raise Http404
+    address = str(request.data.get("email", "")).strip()
+    try:
+        validate_email(address)
+    except ValidationError:
+        return Response(status=400)
+    if len(address) > 254:
+        return Response(status=400)
+    if not emails.may_send_confirmation(address.lower()):
+        return Response(status=429)
+    return _ask_resend(emails.send_confirmation, address)
+
+
+@api_view(["POST"])
+def confirm(request):
+    """The reader pressed the button on the page our link opens."""
+    if not emails.is_on():
+        raise Http404
+    address = emails.read_token(str(request.data.get("token", "")))
+    if address is None:
+        return Response(status=400)
+    return _ask_resend(emails.add_reader, address)
+
+
+def _ask_resend(action, address) -> Response:
+    try:
+        action(address)
+    except emails.ResendError as error:
+        logger.error("%s failed: %s", action.__name__, error)
+        return Response(status=503)
+    return Response(status=204)
 
 
 @api_view(["GET"])

@@ -12,6 +12,10 @@ export default defineConfig({
 		command: 'npm run build && PORT=4173 npm start',
 		port: 4173,
 		timeout: 120_000,
-		env: { API_URL: process.env.API_URL ?? 'http://127.0.0.1:8000' }
+		env: {
+			API_URL: process.env.API_URL ?? 'http://127.0.0.1:8000',
+			// The server assumes https, and refuses a form that seems to come from another site.
+			ORIGIN: 'http://localhost:4173'
+		}
 	}
 });

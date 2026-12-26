@@ -1,15 +1,21 @@
-from datetime import timedelta
+import re
+from datetime import date, timedelta
 from email.utils import format_datetime
+from io import StringIO
 from unittest.mock import patch
+from urllib.parse import unquote
 
 from django.conf import settings
 from django.contrib.auth import get_user_model
-from django.core.management import call_command
+from django.core import signing
+from django.core.cache import cache
+from django.core.management import CommandError, call_command
 from django.db import IntegrityError, transaction
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
+from . import emails
 from .management.commands import load_content
 from .models import Chapter, Country, Entry, Figure, Lead, Photo, Source, Story
 
@@ -311,6 +317,92 @@ class SearchTests(TestCase):
     def test_no_silent_english(self):
         self.assertEqual(self.search("nigeria", language="fr")["named"], [])
         self.assertEqual(self.search("nigeria", language="fr")["hits"], [])
+
+
+@override_settings(RESEND_API_KEY="key", RESEND_SEGMENT_ID="list")
+class EmailTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("load_content", verbosity=0)
+
+    def setUp(self):
+        cache.clear()
+        patcher = patch("atlas.emails.call", return_value={"data": []})
+        self.resend = patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def post(self, path, **body):
+        response = self.client.post(f"/api/{path}", body, content_type="application/json")
+        return response.status_code
+
+    def sent(self):
+        return [call.args[:2] for call in self.resend.call_args_list]
+
+    def test_an_address_joins_the_list_only_after_its_owner_confirms(self):
+        self.assertEqual(self.post("subscribe/", email="ann+pray@example.org"), 204)
+        self.assertEqual(self.sent(), [("POST", "emails")])
+        email = self.resend.call_args.args[2]
+        self.assertEqual(email["to"], ["ann+pray@example.org"])
+        token = unquote(re.search(r"token=(\S+)", email["text"])[1])
+        self.resend.reset_mock()
+        self.assertEqual(self.post("subscribe/confirm/", token=token), 204)
+        contact = "contacts/ann%2Bpray%40example.org"
+        self.assertEqual(
+            self.sent(),
+            [("POST", "contacts"), ("PATCH", contact), ("POST", f"{contact}/segments/list")],
+        )
+
+    def test_old_and_forged_links_are_refused(self):
+        with patch("time.time", return_value=0):
+            old = signing.dumps("ann@example.org", salt=emails.SALT)
+        other = signing.dumps("ann@example.org", salt="something-else")
+        for token in (old, other, "", "nonsense"):
+            self.assertEqual(self.post("subscribe/confirm/", token=token), 400)
+        self.resend.assert_not_called()
+
+    def test_bad_addresses_and_floods_are_refused(self):
+        for bad in ("", "ann", "a@b.org, c@d.org", "a@b.org\nBcc: c@d.org"):
+            self.assertEqual(self.post("subscribe/", email=bad), 400)
+        answers = [self.post("subscribe/", email=e) for e in ["a@b.org", "A@b.org"] * 2]
+        self.assertEqual(answers, [204, 204, 204, 429])
+        with patch.object(emails, "CONFIRMATIONS_A_DAY", 4):
+            self.assertEqual(self.post("subscribe/", email="c@d.org"), 204)
+            self.assertEqual(self.post("subscribe/", email="e@f.org"), 429)
+
+    def test_a_failure_at_resend_is_reported_to_the_reader(self):
+        self.resend.side_effect = emails.ResendError("down")
+        with self.assertLogs("atlas.views", "ERROR") as logs:
+            self.assertEqual(self.post("subscribe/", email="ann@example.org"), 503)
+            token = signing.dumps("ann@example.org", salt=emails.SALT)
+            self.assertEqual(self.post("subscribe/confirm/", token=token), 503)
+        self.assertNotIn("ann@", "".join(logs.output))
+
+    def test_everything_is_off_without_a_key(self):
+        self.assertEqual(self.client.get("/api/subscribe/").json(), {"open": True})
+        with override_settings(RESEND_API_KEY=""):
+            self.assertEqual(self.client.get("/api/subscribe/").json(), {"open": False})
+            self.assertEqual(self.post("subscribe/", email="ann@example.org"), 404)
+            self.assertEqual(self.post("subscribe/confirm/", token="x"), 404)
+            with self.assertRaises(CommandError):
+                call_command("send_prayer")
+        self.resend.assert_not_called()
+
+    def test_the_prayer_goes_to_the_list_once_a_day(self):
+        call_command("send_prayer", verbosity=0, stdout=StringIO())
+        self.assertEqual(self.sent(), [("GET", "broadcasts"), ("POST", "broadcasts")])
+        email = self.resend.call_args.args[2]
+        self.assertEqual((email["segment_id"], email["send"]), ("list", True))
+        for part in ("html", "text"):
+            self.assertIn("{{{RESEND_UNSUBSCRIBE_URL}}}", email[part])
+        self.resend.reset_mock()
+        self.resend.return_value = {"data": [{"name": email["name"]}]}
+        call_command("send_prayer", verbosity=0, stdout=StringIO())
+        self.assertEqual(self.sent(), [("GET", "broadcasts")])
+
+    def test_the_email_and_the_pray_page_agree_on_the_day(self):
+        # The same day and country are checked against the page in e2e/site.spec.ts.
+        text, prayer = emails.prayer_on(date(2027, 3, 5))
+        self.assertEqual((text.name, prayer.weekday), ("Ghana", 5))
 
 
 def feed(*items):
