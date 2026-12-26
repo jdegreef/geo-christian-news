@@ -26,7 +26,7 @@ const HEADING: Style = { size: 34, font: 'display', bold: true, color: INK.text,
 const EYEBROW: Style = { size: 16, font: 'sans', bold: true, color: INK.accent };
 const SMALL: Style = { size: 11, font: 'sans', color: INK.muted };
 
-const text = (box: Box, words: string | Run[], style: Style): TextPart => ({
+export const text = (box: Box, words: string | Run[], style: Style): TextPart => ({
 	kind: 'text',
 	...box,
 	...style,
@@ -34,7 +34,7 @@ const text = (box: Box, words: string | Run[], style: Style): TextPart => ({
 });
 const rect = (box: Box, fill: string): Part => ({ kind: 'rect', ...box, fill });
 
-const photoPart = (slug: string, photo: Photo, box: Box, shade = false): PhotoPart => ({
+export const photoPart = (slug: string, photo: Photo, box: Box, shade = false): PhotoPart => ({
 	kind: 'photo',
 	...box,
 	src: `/photos/${slug}/${photo.file}-1600.webp`,
@@ -44,7 +44,7 @@ const photoPart = (slug: string, photo: Photo, box: Box, shade = false): PhotoPa
 });
 
 /** The licences ask for the name, a link to each, and a word about any change. */
-const creditRuns = (photo: Photo): Run[] => [
+export const creditRuns = (photo: Photo): Run[] => [
 	{ text: `${photo.caption}. ${m.photo_by()} ` },
 	{ text: photo.credit.replace(/ \(cropped\)$/, ''), link: photo.source_url },
 	{ text: ', ' },
@@ -59,7 +59,7 @@ const sourceRuns = ({ source }: { source: Figure['source'] }): Run[] => [
 const sourceNote = ({ source }: { source: Figure['source'] }) =>
 	`${m.source()}: ${source.publisher}, ${source.title}, ${source.url}`;
 
-const runsText = (runs: Run[]) => runs.map((run) => run.text).join('');
+export const runsText = (runs: Run[]) => runs.map((run) => run.text).join('');
 
 const inGroups = <T>(items: T[], most: number): T[][] => {
 	const groups = Math.ceil(items.length / most);

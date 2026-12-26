@@ -1,7 +1,7 @@
 /**
  * A slide as plain data. `canvas.ts` draws it as a picture and `powerpoint.ts` writes it as
  * editable PowerPoint, so what a reader sees on the page is what they download.
- * Sizes are inches on a 13.333 by 7.5 slide; type is in points.
+ * Sizes are inches, on a 13.333 by 7.5 slide unless it has its own `size`; type is in points.
  */
 export const WIDTH = 13.333;
 export const HEIGHT = 7.5;
@@ -58,6 +58,8 @@ export interface RectPart extends Box {
 export type Part = TextPart | PhotoPart | RectPart;
 
 export interface Slide {
+	/** Inches, for a picture of another shape. A slide in a deck leaves this out. */
+	size?: { w: number; h: number };
 	/** What the slide says, for a blind reader. */
 	title: string;
 	parts: Part[];

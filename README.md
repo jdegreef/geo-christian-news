@@ -59,6 +59,10 @@ Files in `backend/content/` load on every deploy.
 
 `/countries/<slug>/pack` offers slides, a handout and a prayer sheet, all made from the country's own content, so they are never out of date and nothing extra needs writing. Slides are described once, as plain data, in `frontend/src/lib/slides/pack.ts`; the reader's browser draws them on the page and writes the PowerPoint file, so the server does no work. The two sheets are ordinary pages with print styles. Packs always carry `noindex`, because they repeat the country page.
 
+### Pictures of facts
+
+Every fact has a "Make a picture" button, which opens `/countries/<slug>/share`. The reader picks a shape and one of the country's photos, and the browser draws the picture, so new facts and photos need nothing extra. It starts with the photo matched to the fact as its mission moment, or else the country's lead photo. The source, our name and the photo's credit are part of every picture; keep them there. The shapes are in `frontend/src/lib/slides/card.ts`.
+
 ### The news desk
 
 1. **Find.** In the admin, open Leads and choose "Look for news now", or run `uv run python manage.py find_news`. It saves headlines and links from `feeds.json`, never article text. Mark each one "Chosen" or "Not for us"; the rest are deleted after 30 days.

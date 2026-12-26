@@ -425,3 +425,44 @@ test('the children’s pages stay out of the sitemap until they are finished', a
 	expect(await (await request.get('/sitemap.xml')).text()).not.toContain('children');
 	expect((await request.get('/countries/atlantis/children')).status()).toBe(404);
 });
+
+test('a reader makes a picture of a fact, with its source and the photo’s credit', async ({
+	page,
+	context
+}) => {
+	await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+	await page.goto('/facts?country=nigeria');
+	await page.getByRole('link', { name: 'Make a picture' }).nth(1).click();
+	await expect(page).toHaveURL(/countries\/nigeria\/share\?fact=1$/);
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	const picture = page.getByRole('img', { name: /^Nigeria had about 93 million Christians/ });
+	const size = () =>
+		picture.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight]);
+	await expect.poll(size).toEqual([1080, 1080]);
+
+	await page.getByRole('link', { name: 'Tall, for stories and status' }).click();
+	await expect.poll(size).toEqual([1080, 1920]);
+	const download = page.waitForEvent('download');
+	await page.getByRole('button', { name: 'Download the picture' }).click();
+	expect((await download).suggestedFilename()).toBe('nigeria-fact-2-story.jpg');
+
+	await page.getByRole('button', { name: 'Copy the words' }).click();
+	const copied = await page.evaluate(() => navigator.clipboard.readText());
+	expect(copied).toMatch(
+		/Source: Pew.*https:.*Photo: .*https:.*church\.observer\/countries\/nigeria/s
+	);
+	await page.getByRole('link', { name: 'No photo' }).click();
+	await expect(page.getByText('Photo: ')).toHaveCount(0);
+
+	// Another fact keeps the shape and the choice of no photo.
+	await page.getByRole('link', { name: 'Half of Nigeria’s people are under 18.' }).click();
+	await expect(page).toHaveURL(/fact=5&shape=story&photo=none$/);
+	await expect
+		.poll(async () => page.getByRole('img', { name: /^Half of Nigeria/ }).count())
+		.toBe(1);
+
+	await page.goto('/countries/nigeria/share?fact=999&shape=toString&photo=nonsense');
+	await expect(
+		page.getByRole('img', { name: /^Nigeria is the only country in the world’s top ten/ })
+	).toBeVisible();
+});
