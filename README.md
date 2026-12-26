@@ -42,12 +42,17 @@ Files in `backend/content/` load on every deploy.
 - `sources.json`: every source, with what its publisher lets us do.
 - `countries/<slug>.json`: figures, and the text for each language. The file is the truth: edits made to these in the admin are replaced on the next deploy.
   - **Search engines:** a country page stays out of Google until its language block has `"finished": true`. Until then the page carries a `noindex` tag and is left out of the sitemap. Set it only once a person has reviewed the page and it has a real history to read. Finish pages a few at a time.
+  - **Mission moments:** add `"moment": { "prayer": 4, "photo": "file-name" }` to a fact that a pastor could show in a service. It names the prayer to go with it (0 is Sunday's) and one of the country's own photos. The fact then takes its turn at `/mission-moment`, which gives each Sunday one country, and gets a slide in the country's pack. Mark about four a country. Choose a photo that still makes sense cropped to a tall shape, with no adverts and nobody whose face is the subject.
 - `histories/<slug>.json`: the country's history page at `/countries/<slug>/history`, for each language: a summary, chapters of short passages, and people to know. Every passage lists one or more sources by their key in `sources.json`. The page follows the country's `"finished"` switch. Its timeline is the `history` list in the country file.
 - `photos/<slug>.json`: a country's photos in order, each with its credit and licence. The first one leads the page. `photos/home.json` is the home page slideshow. The files are `frontend/static/photos/<slug>/<file>-800.webp` and `-1600.webp`. To make them from full-size photos and a `photos.json` list, run `uv run scripts/import_photos.py <folder> <slug>`.
 - `news/<key>.json`: draft stories. Each is loaded once and then belongs to the editors. To publish, select it in the admin and choose "I have reviewed these: publish them".
 - `places.json`: every country in the world, so news can be about a place that has no page yet.
 - `feeds.json`: the news feeds we look through, each with its publisher and what its `terms` allow.
 - `search.json`: for each language, the words search ignores and the words it treats as alike.
+
+### Packs for churches
+
+`/countries/<slug>/pack` offers slides, a handout and a prayer sheet, all made from the country's own content, so they are never out of date and nothing extra needs writing. Slides are described once, as plain data, in `frontend/src/lib/slides/pack.ts`; the reader's browser draws them on the page and writes the PowerPoint file, so the server does no work. The two sheets are ordinary pages with print styles. Packs always carry `noindex`, because they repeat the country page.
 
 ### The news desk
 

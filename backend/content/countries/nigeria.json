@@ -173,15 +173,18 @@
         },
         {
           "text": "Nigeria had about 93 million Christians in 2020, up 25% in ten years.",
-          "source": "pew-nigeria"
+          "source": "pew-nigeria",
+          "moment": { "prayer": 0, "photo": "lagos-cathedral-choir" }
         },
         {
           "text": "Nigerian mission agencies count about 15,600 missionaries. Nigeria sends as well as receives.",
-          "source": "missio-nexus"
+          "source": "missio-nexus",
+          "moment": { "prayer": 4, "photo": "lagos-holy-cross" }
         },
         {
           "text": "Of the 4,849 Christians that Open Doors recorded as killed for their faith worldwide in a year, 3,490 were in Nigeria (October 2024 to September 2025).",
-          "source": "open-doors-2026"
+          "source": "open-doors-2026",
+          "moment": { "prayer": 1, "photo": "lagos-maryland" }
         },
         {
           "text": "The whole Bible has been available in Yoruba since 1884.",
@@ -189,7 +192,8 @@
         },
         {
           "text": "Half of Nigeria’s people are under 18.",
-          "source": "pew-nigeria"
+          "source": "pew-nigeria",
+          "moment": { "prayer": 6, "photo": "lagos-assumption" }
         },
         {
           "text": "About seven in ten Nigerian adults believe that spells, curses or other magic can influence people’s lives.",
@@ -213,7 +217,8 @@
         },
         {
           "text": "83% of Nigerians would like, or would not mind, having a neighbour of a different religion.",
-          "source": "afrobarometer-nigeria"
+          "source": "afrobarometer-nigeria",
+          "moment": { "prayer": 2, "photo": "osogbo-st-benedict" }
         },
         {
           "text": "The Christian Health Association of Nigeria’s network counts 690 health facilities and institutions, 209 of them hospitals.",

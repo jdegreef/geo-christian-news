@@ -117,6 +117,14 @@ class Entry(models.Model):
     label = models.CharField(max_length=50, blank=True, help_text="The year, for history.")
     text = models.TextField()
     source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="entries")
+    # A fact with both of these takes its turn as the weekly mission moment, and
+    # gets a slide in its country's pack.
+    moment_prayer = models.PositiveSmallIntegerField(
+        null=True, blank=True, help_text="The weekday of the prayer to show with this fact."
+    )
+    moment_photo = models.SlugField(
+        blank=True, help_text="The file name of the country's photo to show with this fact."
+    )
 
     class Meta:
         ordering = ["order"]

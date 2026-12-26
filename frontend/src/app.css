@@ -5,7 +5,9 @@
 @import '@fontsource-variable/fraunces';
 @import '@fontsource-variable/hanken-grotesk';
 
-:root {
+/* `.paper` is a page to print. It names the tokens again, so they follow its own scheme. */
+:root,
+.paper {
 	color-scheme: light dark;
 	--bg: light-dark(#faf6ef, #16130f);
 	--surface: light-dark(#ffffff, #201b15);
@@ -59,6 +61,9 @@
 	/* The faint paper tooth Ochorus lays over its pages. */
 	--grain: image-set(url('/textures/grain-paper.png') 1x, url('/textures/grain-paper@2x.png') 2x);
 	accent-color: var(--accent);
+}
+.paper {
+	color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
 	:root {
@@ -246,5 +251,31 @@ a:hover {
 	*::after {
 		transition-duration: 0.01ms !important;
 		animation-duration: 0.01ms !important;
+	}
+}
+
+/* On paper: the page itself, without the site's menu and footer. */
+@media print {
+	:root {
+		color-scheme: light;
+	}
+	body {
+		background: none;
+	}
+	body > div > nav,
+	body > div > footer,
+	.skip,
+	.no-print {
+		display: none !important;
+	}
+	.card,
+	li,
+	h2,
+	h3 {
+		break-inside: avoid;
+	}
+	h2,
+	h3 {
+		break-after: avoid;
 	}
 }

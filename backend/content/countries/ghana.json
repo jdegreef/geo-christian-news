@@ -143,11 +143,13 @@
       "fact": [
         {
           "text": "About 71% of Ghana’s people were Christian and 20% Muslim in the 2021 census.",
-          "source": "irf-ghana"
+          "source": "irf-ghana",
+          "moment": { "prayer": 2, "photo": "cape-coast-christ-church" }
         },
         {
           "text": "Pentecostals and Charismatics make up 44% of Ghana’s Christians. Other Protestants are 24%, Catholics 14% and other Christians 18% (2021 census).",
-          "source": "irf-ghana"
+          "source": "irf-ghana",
+          "moment": { "prayer": 1, "photo": "accra-wesley" }
         },
         {
           "text": "In a 2022 national health survey, 42% of women aged 15 to 49 were Pentecostal or Charismatic, 9% Catholic, 6% Presbyterian and 5% Methodist.",
@@ -171,11 +173,13 @@
         },
         {
           "text": "The Christian Health Association of Ghana’s network counts 374 health facilities and institutions, 107 of them hospitals.",
-          "source": "ccih-assets"
+          "source": "ccih-assets",
+          "moment": { "prayer": 3, "photo": "cape-coast-st-francis" }
         },
         {
           "text": "Dagaare, spoken by about 924,000 people in Ghana, received its first full Bible in 2025.",
-          "source": "ubs-report-2025"
+          "source": "ubs-report-2025",
+          "moment": { "prayer": 4, "photo": "navrongo-interior" }
         },
         {
           "text": "The Asante Twi Bible came out in Braille for the first time in 2025.",

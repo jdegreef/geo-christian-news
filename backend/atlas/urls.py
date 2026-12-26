@@ -7,6 +7,7 @@ urlpatterns = [
     path("countries/", views.countries),
     path("home-photos/", views.home_photos),
     path("prayers/", views.prayers),
+    path("moments/", views.moments),
     path("subscribe/", views.subscribe),
     path("subscribe/confirm/", views.confirm),
     path("facts/", views.facts),

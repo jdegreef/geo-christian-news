@@ -163,7 +163,8 @@
         },
         {
           "text": "More than 96 in every 100 people in DR Congo were Christian in 2020.",
-          "source": "pew-composition"
+          "source": "pew-composition",
+          "moment": { "prayer": 0, "photo": "kinshasa-worship" }
         },
         {
           "text": "In a 2023–24 national health survey, 39% of women aged 15 to 49 belonged to non-denominational churches, 27% were Protestant and 24% Catholic.",
@@ -171,11 +172,13 @@
         },
         {
           "text": "In 2015, 72% of primary pupils and 65% of secondary pupils went to government-funded schools run by religious organisations, by an Education Ministry estimate.",
-          "source": "irf-drc"
+          "source": "irf-drc",
+          "moment": { "prayer": 4, "photo": "kinshasa-cbco" }
         },
         {
           "text": "Protestant and Catholic health networks in DR Congo count 3,187 health facilities and institutions between them.",
-          "source": "ccih-assets"
+          "source": "ccih-assets",
+          "moment": { "prayer": 6, "photo": "lubumbashi-orthodox" }
         },
         {
           "text": "69% of Christians in DR Congo expected Jesus to return in their lifetime, in a survey published in 2010.",
@@ -191,7 +194,8 @@
         },
         {
           "text": "About 5.7 million people were displaced inside DR Congo in 2025, the third-highest total in the world.",
-          "source": "unhcr-global-2025"
+          "source": "unhcr-global-2025",
+          "moment": { "prayer": 2, "photo": "bombo-lumene" }
         },
         {
           "text": "Nearly half of DR Congo’s people, 46%, are under 15.",

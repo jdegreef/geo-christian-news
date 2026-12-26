@@ -137,7 +137,8 @@
       "fact": [
         {
           "text": "Kenya’s 2019 census counted 40.4 million Christians, about 86% of the population.",
-          "source": "census-kenya-2019"
+          "source": "census-kenya-2019",
+          "moment": { "prayer": 0, "photo": "nairobi-basilica-interior" }
         },
         {
           "text": "Protestants are Kenya’s largest Christian group: 15.8 million people, or 33% of the population, in the 2019 census.",
@@ -165,15 +166,18 @@
         },
         {
           "text": "Kenyans trust religious leaders more than any other institution surveyed: 70% trust them somewhat or a lot (2024).",
-          "source": "afrobarometer-kenya"
+          "source": "afrobarometer-kenya",
+          "moment": { "prayer": 1, "photo": "mombasa-holy-ghost" }
         },
         {
           "text": "Kenya’s two main Christian health networks count 998 health facilities and institutions between them.",
-          "source": "ccih-assets"
+          "source": "ccih-assets",
+          "moment": { "prayer": 3, "photo": "nairobi-consolata" }
         },
         {
           "text": "Open Doors places Kenya 54th in the world for pressure on Christians in 2026, just outside its top 50.",
-          "source": "open-doors-2026"
+          "source": "open-doors-2026",
+          "moment": { "prayer": 2, "photo": "mombasa-memorial-cathedral" }
         }
       ],
       "prayers": [

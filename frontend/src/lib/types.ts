@@ -51,6 +51,21 @@ export interface Photo {
 	source_url: string;
 }
 
+/** A fact, a prayer and a photo that go together, for one slide in a service. */
+export interface Moment {
+	fact: Line;
+	prayer: Prayer;
+	photo: Photo;
+}
+
+export interface CountryMoments {
+	slug: string;
+	name: string;
+	/** Search engines may list the country. */
+	finished: boolean;
+	moments: Moment[];
+}
+
 export interface CountryPrayers {
 	slug: string;
 	name: string;
@@ -72,6 +87,7 @@ export interface Country extends CountryCard {
 	history: Line[];
 	facts: Line[];
 	prayers: Prayer[];
+	moments: Moment[];
 	/** The first is the lead photo, at the top of the page. */
 	photos: Photo[];
 	stories: Story[];
@@ -118,3 +134,8 @@ export const placeName = (place: Place, locale: string) =>
 
 export const figure = (figures: Figure[], measure: string, year?: number) =>
 	figures.find((f) => f.measure === measure && (year === undefined || f.year === year));
+
+/** What these figures and lines rest on, each source once, in order. */
+export const sourcesOf = (...groups: { source: Source }[][]): Source[] => [
+	...new Map(groups.flat().map(({ source }) => [source.key, source])).values()
+];
