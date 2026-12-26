@@ -8,6 +8,7 @@
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
 	import StoryList from '#lib/StoryList.svelte';
+	import WhereNext from '#lib/WhereNext.svelte';
 	import { localDay } from '#lib/dates.svelte.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
@@ -278,6 +279,8 @@
 		</details>
 	</div>
 </section>
+
+<WhereNext {...data.where} region={country.region} />
 
 <style>
 	.plain {

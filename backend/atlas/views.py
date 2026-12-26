@@ -4,7 +4,7 @@ from datetime import timedelta
 from django.core.exceptions import ValidationError
 from django.core.validators import validate_email
 from django.db import connection
-from django.db.models import Exists, OuterRef
+from django.db.models import Exists, F, OuterRef
 from django.http import Http404
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
@@ -231,6 +231,10 @@ def country(request, slug):
             "headline": text.headline,
             "summary": text.summary,
             "finished": text.finished,
+            "region": place.region_id
+            and place.region.texts.filter(language=language)
+            .values("name", slug=F("region__slug"))
+            .first(),
             "figures": [_figure(f) for f in figures],
             "history": _lines(place, language, Entry.Kind.HISTORY),
             "has_childrens_page": place.childrens_pages.filter(language=language).exists(),

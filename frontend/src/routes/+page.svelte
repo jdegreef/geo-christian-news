@@ -46,6 +46,7 @@
 				<h2>{m.nav_countries()}</h2>
 				<p class="muted">{m.countries_intro()}</p>
 			</div>
+			<a href={localizeHref('/countries?by=region')}>{m.browse_by_region()}</a>
 			<a href={localizeHref('/countries')}>{m.see_countries()}</a>
 		</div>
 		<div class="map">
@@ -71,6 +72,23 @@
 	<div class="col">
 		<div class="section-head">
 			<div>
+				<h2>{m.nav_topics()}</h2>
+				<p class="muted">{m.topics_intro()}</p>
+			</div>
+			<a href={localizeHref('/topics')}>{m.topics_all()}</a>
+		</div>
+		<ul class="topics">
+			{#each data.topics as topic (topic.slug)}
+				<li><a class="btn" href={localizeHref(`/topics/${topic.slug}`)}>{topic.name}</a></li>
+			{/each}
+		</ul>
+	</div>
+</section>
+
+<section class="section band">
+	<div class="col">
+		<div class="section-head">
+			<div>
 				<h2>{m.compare()}</h2>
 				<p class="muted">{m.compare_intro()}</p>
 			</div>
@@ -81,6 +99,11 @@
 </section>
 
 <style>
+	.topics {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.6rem;
+	}
 	.map {
 		margin-block-end: 2rem;
 	}
