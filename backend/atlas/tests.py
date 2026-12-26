@@ -15,9 +15,9 @@ from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
-from . import emails
+from . import emails, feeds
 from .management.commands import load_content
-from .models import Chapter, Country, Entry, Figure, Lead, Photo, Source, Story
+from .models import Chapter, ChildrensPage, Country, Entry, Figure, Lead, Photo, Source, Story
 
 
 class ContentTests(TestCase):
@@ -40,6 +40,14 @@ class ContentTests(TestCase):
         self.assertTrue(claims)
         self.assertTrue(all(c["source"]["url"].startswith("https://") for c in claims))
         self.assertEqual(len(body["prayers"]), 7)
+
+    def test_the_country_list_carries_each_lead_photo(self):
+        for country in self.client.get("/api/countries/").json():
+            page = self.client.get(f"/api/countries/{country['slug']}/").json()
+            self.assertEqual(country["photo"], page["photos"][0])
+            self.assertTrue(country["photo"]["credit"] and country["photo"]["license"])
+        Photo.objects.all().delete()
+        self.assertIsNone(self.client.get("/api/countries/").json()[0]["photo"])
 
     def test_a_page_is_unfinished_until_its_file_says_otherwise(self):
         self.assertIs(self.nigeria().json()["finished"], False)
@@ -70,6 +78,41 @@ class ContentTests(TestCase):
             self.assertFalse(any("wikipedia" in s["url"] for s in sources))
         with self.assertRaises(IntegrityError), transaction.atomic():
             Chapter.objects.first().passages.create(order=99, text="Unsourced")
+
+    def test_a_history_photo_is_one_of_the_countrys_own(self):
+        chosen = {(c.country.slug, c.photo) for c in Chapter.objects.exclude(photo="")}
+        theirs = set(Photo.objects.values_list("country__slug", "file"))
+        self.assertTrue(chosen)
+        self.assertLessEqual(chosen, theirs)
+        body = self.client.get("/api/countries/ghana/history/").json()
+        shown = [c["photo"]["file"] for c in body["chapters"] if c["photo"]]
+        self.assertIn("navrongo-cathedral", shown)
+
+    def test_childrens_pages_are_sourced_and_their_quiz_can_be_answered(self):
+        listed = self.client.get("/api/children/").json()
+        self.assertTrue(listed)
+        for card in listed:
+            with self.subTest(country=card["slug"]):
+                self.assertIs(card["finished"], False)
+                body = self.client.get(f"/api/countries/{card['slug']}/children/").json()
+                self.assertTrue(body["photo"] and body["capital"] and body["prayer"])
+                self.assertEqual(len(body["figures"]), 2)
+                self.assertGreaterEqual(len(body["facts"]), 5)
+                places = {fact["answer"] for fact in body["facts"]}
+                self.assertGreater(len(places), 1, "The right answer is always in the same place")
+                for fact in body["facts"]:
+                    self.assertTrue(fact["source"]["url"].startswith("https://"))
+                    self.assertEqual(len(set(fact["answers"])), 3)
+                    self.assertLess(fact["answer"], 3)
+        own = set(Photo.objects.values_list("country__slug", "file"))
+        for page in ChildrensPage.objects.select_related("country"):
+            chosen = {page.photo, *page.facts.exclude(photo="").values_list("photo", flat=True)}
+            self.assertLessEqual({(page.country.slug, file) for file in chosen}, own)
+
+    def test_no_childrens_page_in_a_language_without_one(self):
+        self.assertEqual(self.client.get("/api/children/?language=fr").json(), [])
+        response = self.client.get("/api/countries/nigeria/children/?language=fr")
+        self.assertEqual(response.status_code, 404)
 
     def test_no_history_page_in_a_language_without_one(self):
         self.assertEqual(
@@ -417,6 +460,8 @@ def feed(*items):
 
 
 class FindNewsTests(TestCase):
+    real_feeds = staticmethod(feeds.feeds)
+
     def setUp(self):
         self.now = timezone.now() - timedelta(minutes=1)
         self.feeds = {
@@ -468,6 +513,34 @@ class FindNewsTests(TestCase):
         )
         self.look()
         self.assertEqual(Lead.objects.get(publisher="b").published_at, self.now)
+
+    def test_a_page_with_dates_in_its_links_can_stand_in_for_a_feed(self):
+        day = f"{self.now:%Y/%m/%d}"
+        body = (
+            f'<a class="x" href="/news/{day}/one.html"><img src="a.jpg"></a>'
+            f'<a href="/news/{day}/one.html">One &amp;\n two</a><a href="/about">About</a>'
+        )
+        listed = {"publisher": "P", "url": "https://p.example/news", "page": True}
+        (lead,) = feeds.parse(body.encode(), listed)
+        self.assertEqual(
+            (lead.title, lead.url), ("One & two", f"https://p.example/news/{day}/one.html")
+        )
+
+    def test_a_gathered_feed_credits_each_site_and_drops_repeats_and_adverts(self):
+        later = timezone.now() + timedelta(hours=9)
+        body = feed(
+            ("Peace , they said", "https://www.one.example/a", later),
+            ("Peace , they said", "https://two.example/a", later),
+            ("#ADVERT#", "https://two.example/b", later),
+        )
+        (lead,) = feeds.parse(body, {"url": "https://g.example"})
+        self.assertEqual((lead.title, lead.publisher), ("Peace, they said", "one.example"))
+        self.assertLessEqual(lead.published_at, timezone.now())
+
+    def test_every_feed_states_its_terms(self):
+        for listed in self.real_feeds():
+            self.assertTrue(listed["terms"], listed["url"])
+            self.assertTrue(listed["url"].startswith("https://"))
 
     def test_only_an_editor_can_look(self):
         self.client.post(reverse("admin:atlas_lead_find"))
