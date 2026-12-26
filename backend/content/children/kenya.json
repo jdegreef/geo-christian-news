@@ -1,0 +1,81 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "kericho-sacred-heart",
+    "capital": "Nairobi",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "On the middle line of the world",
+        "text": "The equator is a pretend line around the middle of the Earth. It runs right through Kenya, in East Africa.",
+        "source": "natural-earth",
+        "question": "Which line runs through Kenya?",
+        "answers": [
+          "The finish line",
+          "The equator",
+          "The railway to China"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "nature",
+        "title": "Millions of flamingos",
+        "text": "Lesser flamingos are pink birds with long legs. As many as four million of them move between three lakes in Kenya, looking for food.",
+        "source": "unesco-kenya-lakes",
+        "question": "Which birds gather at Kenya’s lakes?",
+        "answers": [
+          "Flamingos",
+          "Penguins",
+          "Parrots"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "church",
+        "title": "Lots of Christians",
+        "text": "If you met 100 people in Kenya, about 86 of them would be Christians. Kenya counted everyone in 2019 to find out.",
+        "source": "census-kenya-2019",
+        "photo": "nairobi-basilica-interior",
+        "question": "Out of 100 people in Kenya, about how many are Christians?",
+        "answers": [
+          "2",
+          "20",
+          "86"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "Obadiah Kariuki",
+        "text": "When Obadiah was a boy, he looked after calves, goats and sheep. An uncle helped him go to school. He grew up to be one of the first two African bishops of the Anglican church in Kenya.",
+        "source": "dacb-kariuki",
+        "question": "What did Obadiah Kariuki look after when he was a boy?",
+        "answers": [
+          "Elephants",
+          "Goats and sheep",
+          "Fishing boats"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "bible",
+        "title": "Luke and John in Swahili",
+        "text": "Johannes Rebmann was a missionary who lived near Mombasa for many years. He put two books about Jesus, Luke and John, into the Swahili language.",
+        "source": "dacb-rebmann",
+        "question": "Which books of the Bible did Johannes Rebmann put into Swahili?",
+        "answers": [
+          "Luke and John",
+          "Ruth and Esther",
+          "Exodus and Numbers"
+        ],
+        "answer": 0
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Kenya. Please send rain so that food can grow. Bless teachers, nurses and pastors as they help others. Amen.",
+    "talk": [
+      "Obadiah was a shepherd boy. Which shepherds can you remember from the Bible?",
+      "Obadiah’s uncle helped him go to school. Who has helped you to learn?"
+    ]
+  }
+}

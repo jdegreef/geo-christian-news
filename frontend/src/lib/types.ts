@@ -22,6 +22,8 @@ export interface CountryCard {
 	/** There is a page at /countries/<slug>/history. Search results leave this out. */
 	has_history_page?: boolean;
 	figures: Figure[];
+	/** The country's lead photo, if it has one. Search results leave this out. */
+	photo?: Photo | null;
 }
 
 export interface Line {
@@ -71,6 +73,8 @@ export interface CountryPrayers {
 	name: string;
 	/** Search engines may list the country. */
 	finished: boolean;
+	/** The country's lead photo, if it has one. */
+	photo: Photo | null;
 	prayers: Prayer[];
 }
 
@@ -83,6 +87,8 @@ export interface CountryFacts {
 }
 
 export interface Country extends CountryCard {
+	/** There is a page at /countries/<slug>/children. */
+	has_childrens_page: boolean;
 	summary: string;
 	history: Line[];
 	facts: Line[];
@@ -102,11 +108,45 @@ export interface History {
 	chapters: {
 		period: string;
 		title: string;
+		/** One of the country's photos that goes with this part of the story. */
+		photo: Photo | null;
 		passages: { text: string; sources: Source[] }[];
 	}[];
 	timeline: Line[];
 	people: { name: string; years: string; text: string; source: Source }[];
 	photos: Photo[];
+}
+
+/** A country in the list of pages for children. */
+export interface ChildrensCard {
+	slug: string;
+	name: string;
+	/** Search engines may list the page. */
+	finished: boolean;
+	photo: Photo | null;
+}
+
+export interface ChildrensFact {
+	topic: 'place' | 'nature' | 'people' | 'church' | 'bible' | 'person';
+	title: string;
+	text: string;
+	photo: Photo | null;
+	source: Source;
+	/** The quiz question this fact answers. `answer` counts from 0. */
+	question: string;
+	answers: string[];
+	answer: number;
+}
+
+/** A country's page for children. */
+export interface ChildrensPage extends ChildrensCard {
+	capital: string;
+	capital_source: Source;
+	/** Its population, and its share of children. */
+	figures: Figure[];
+	facts: ChildrensFact[];
+	prayer: string;
+	talk: string[];
 }
 
 /** A country as a story or search result names it. */

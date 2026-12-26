@@ -129,7 +129,7 @@ function titleSlide(country: Country): Slide {
 				{ ...SMALL, color }
 			)
 		],
-		notes: [country.summary, m.pack_notes()].filter(Boolean).join('\n\n')
+		notes: [country.headline, country.summary, m.pack_notes()].filter(Boolean).join('\n\n')
 	};
 }
 

@@ -1,0 +1,81 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "lalibela-sunset",
+    "capital": "Addis Ababa",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "A country with no seaside",
+        "text": "Ethiopia is in East Africa. It has land on every side and no sea. Its six neighbours are Eritrea, Djibouti, Somalia, Kenya, South Sudan and Sudan.",
+        "source": "natural-earth",
+        "question": "What does Ethiopia not have?",
+        "answers": [
+          "Neighbours",
+          "A seaside",
+          "A capital city"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "nature",
+        "title": "The goat that lives nowhere else",
+        "text": "The Walia ibex is a wild mountain goat. It lives in the Simien Mountains of Ethiopia, and nowhere else in the world.",
+        "source": "unesco-simien",
+        "question": "What is a Walia ibex?",
+        "answers": [
+          "A big bird",
+          "A river fish",
+          "A wild mountain goat"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "church",
+        "title": "Churches cut from rock",
+        "text": "At Lalibela there are eleven very old churches. Nobody built them up from the ground. Workers cut them down into solid rock! Christians still go there to pray.",
+        "source": "unesco-lalibela",
+        "photo": "lalibela-cross-roof",
+        "question": "How were the churches of Lalibela made?",
+        "answers": [
+          "Cut out of solid rock",
+          "Built from snow",
+          "Made of glass"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "person",
+        "title": "Frumentius",
+        "text": "Long ago, a boy called Frumentius was taken to Ethiopia, far from his home. He grew up there and worked for the king. Later he became Ethiopia’s first bishop. People called him the Revealer of the Light.",
+        "source": "dacb-frumentius",
+        "question": "What did people call Frumentius?",
+        "answers": [
+          "The Tallest King",
+          "The Revealer of the Light",
+          "The Captain of the Sea"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "bible",
+        "title": "Aster Ganno and the 500 sayings",
+        "text": "Aster Ganno was good with words. From memory she wrote down five hundred riddles, fables, proverbs and songs in the Oromo language. She also helped to put the Bible into Oromo.",
+        "source": "dacb-onesimos",
+        "question": "What did Aster Ganno write down from memory?",
+        "answers": [
+          "Recipes for bread",
+          "The names of stars",
+          "Riddles, fables and songs"
+        ],
+        "answer": 2
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Ethiopia, and for people who have loved you there for so long. Please bring peace. Give every family enough to eat. Amen.",
+    "talk": [
+      "The churches of Lalibela took a lot of hard work. What could you make to show God you love him?",
+      "Aster Ganno remembered hundreds of songs and stories. Which Bible story do you know by heart?"
+    ]
+  }
+}

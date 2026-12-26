@@ -9,6 +9,8 @@ from django.utils.html import format_html
 from . import feeds
 from .models import (
     Chapter,
+    ChildrensFact,
+    ChildrensPage,
     Country,
     CountryText,
     Entry,
@@ -73,6 +75,19 @@ class PersonAdmin(admin.ModelAdmin):
 @admin.register(Prayer)
 class PrayerAdmin(admin.ModelAdmin):
     list_display = ["title", "country", "language", "weekday"]
+
+
+class ChildrensFactInline(admin.StackedInline):
+    model = ChildrensFact
+    extra = 0
+
+
+@admin.register(ChildrensPage)
+class ChildrensPageAdmin(admin.ModelAdmin):
+    list_display = ["country", "language", "finished"]
+    # A deploy would undo a change made here; the content file is where to set it.
+    readonly_fields = ["finished"]
+    inlines = [ChildrensFactInline]
 
 
 class StoryLinkInline(admin.TabularInline):

@@ -1078,5 +1078,59 @@
     "publisher": "Dictionary of African Christian Biography",
     "url": "https://dacb.org/stories/ethiopia/zara-yakub/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "natural-earth": {
+    "title": "Admin 0 countries, 1:50m (the maps on this site)",
+    "publisher": "Natural Earth",
+    "url": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "terms": "Public domain. Credit is welcome but not required."
+  },
+  "wb-capitals": {
+    "title": "Countries and their capital cities",
+    "publisher": "World Bank",
+    "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-forest": {
+    "title": "Forest area (% of land area)",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-area": {
+    "title": "Surface area (square kilometres)",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "unesco-simien": {
+    "title": "Simien National Park",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/9",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-kenya-lakes": {
+    "title": "Kenya Lake System in the Great Rift Valley",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1060",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-kente": {
+    "title": "Decision 19.COM 7.B.38: craftsmanship of traditional woven textile Kente",
+    "publisher": "UNESCO Intangible Cultural Heritage",
+    "url": "https://ich.unesco.org/en/decisions/19.COM/7.B.38",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "guardian-argungu": {
+    "title": "59-kilo monster fish catches eyes at Nigeria’s Argungu fishing festival",
+    "publisher": "The Guardian (Nigeria)",
+    "url": "https://guardian.ng/life/culture-lifestyle/59-kilo-monster-fish-catches-eyes-at-nigerias-argungu-fishing-festival/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "iucn-okapi": {
+    "title": "World Okapi Day",
+    "publisher": "International Union for Conservation of Nature",
+    "url": "https://iucn.org/news/species-survival-commission/202110/world-okapi-day",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }

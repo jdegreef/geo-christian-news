@@ -9,7 +9,7 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
 from . import emails
-from .models import Chapter, CountryText, Entry, Photo, PhotoText, Story
+from .models import Chapter, ChildrensPage, CountryText, Entry, Figure, Photo, PhotoText, Story
 from .search import KINDS, find
 
 logger = logging.getLogger(__name__)
@@ -62,6 +62,22 @@ def _prayers(country, language) -> list[dict]:
     return list(country.prayers.filter(language=language).values("weekday", "title", "text"))
 
 
+def _photo(text) -> dict:
+    photo = text.photo
+    return {
+        "file": photo.file,
+        "width": photo.width,
+        "height": photo.height,
+        "focus": photo.focus,
+        "alt": text.alt,
+        "caption": text.caption,
+        "credit": photo.credit,
+        "license": photo.license,
+        "license_url": photo.license_url,
+        "source_url": photo.source_url,
+    }
+
+
 def _photos(country, language) -> list[dict]:
     """A country's photos, or the home page's if `country` is None."""
     texts = (
@@ -69,21 +85,20 @@ def _photos(country, language) -> list[dict]:
         .select_related("photo")
         .order_by("photo__order")
     )
-    return [
-        {
-            "file": t.photo.file,
-            "width": t.photo.width,
-            "height": t.photo.height,
-            "focus": t.photo.focus,
-            "alt": t.alt,
-            "caption": t.caption,
-            "credit": t.photo.credit,
-            "license": t.photo.license,
-            "license_url": t.photo.license_url,
-            "source_url": t.photo.source_url,
-        }
-        for t in texts
-    ]
+    return [_photo(t) for t in texts]
+
+
+def _lead_photos(language) -> dict[int, dict]:
+    """Each country's first photo, by the country's id."""
+    texts = (
+        PhotoText.objects.filter(photo__country__isnull=False, language=language)
+        .select_related("photo")
+        .order_by("photo__order")
+    )
+    photos = {}
+    for text in texts:
+        photos.setdefault(text.photo.country_id, text)
+    return {country: _photo(text) for country, text in photos.items()}
 
 
 def _moments(country, language) -> list[dict]:
@@ -145,8 +160,10 @@ def home_photos(request):
 @api_view(["GET"])
 def countries(request):
     """Every country with a name in this language, and its figures, for lists and comparisons."""
+    language = _language(request)
+    photos = _lead_photos(language)
     texts = (
-        CountryText.objects.filter(language=_language(request))
+        CountryText.objects.filter(language=language)
         .select_related("country")
         .prefetch_related("country__figures__source")
         .annotate(
@@ -164,6 +181,7 @@ def countries(request):
                 "headline": text.headline,
                 "finished": text.finished,
                 "has_history_page": text.has_history_page,
+                "photo": photos.get(text.country_id),
                 "figures": [_figure(f) for f in text.country.figures.all()],
             }
             for text in texts
@@ -187,6 +205,7 @@ def country(request, slug):
             "finished": text.finished,
             "figures": [_figure(f) for f in figures],
             "history": _lines(place, language, Entry.Kind.HISTORY),
+            "has_childrens_page": place.childrens_pages.filter(language=language).exists(),
             "has_history_page": place.chapters.filter(language=language).exists(),
             "facts": _lines(place, language, Entry.Kind.FACT),
             "prayers": _prayers(place, language),
@@ -208,6 +227,8 @@ def history(request, slug):
     )
     if not chapters:
         raise Http404
+    photos = _photos(place, language)
+    by_file = {photo["file"]: photo for photo in photos}
     return Response(
         {
             "slug": place.slug,
@@ -218,6 +239,7 @@ def history(request, slug):
                 {
                     "period": c.period,
                     "title": c.title,
+                    "photo": by_file.get(c.photo),
                     "passages": [
                         {
                             "text": p.text,
@@ -233,7 +255,70 @@ def history(request, slug):
                 {"name": p.name, "years": p.years, "text": p.text, "source": _source(p.source)}
                 for p in place.people.filter(language=language).select_related("source")
             ],
-            "photos": _photos(place, language)[:1],
+            "photos": photos[:1],
+        }
+    )
+
+
+@api_view(["GET"])
+def childrens_pages(request):
+    """The countries with a page for children, for a list of them."""
+    language = _language(request)
+    names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
+    photos = _lead_photos(language)
+    pages = ChildrensPage.objects.filter(language=language, country__in=names)
+    return Response(
+        sorted(
+            (
+                {
+                    "slug": page.country.slug,
+                    "name": names[page.country_id],
+                    "finished": page.finished,
+                    "photo": photos.get(page.country_id),
+                }
+                for page in pages.select_related("country")
+            ),
+            key=lambda page: page["name"],
+        )
+    )
+
+
+@api_view(["GET"])
+def childrens_page(request, slug):
+    language = _language(request)
+    text = _text_or_404(slug, language)
+    place = text.country
+    page = place.childrens_pages.filter(language=language).select_related("capital_source").first()
+    if page is None:
+        raise Http404
+    by_file = {photo["file"]: photo for photo in _photos(place, language)}
+    figures = place.figures.filter(
+        measure__in=[Figure.Measure.POPULATION, Figure.Measure.CHILD_SHARE]
+    )
+    return Response(
+        {
+            "slug": place.slug,
+            "name": text.name,
+            "finished": page.finished,
+            "photo": by_file.get(page.photo),
+            "capital": page.capital,
+            "capital_source": _source(page.capital_source),
+            "figures": [_figure(f) for f in figures.select_related("source")],
+            "facts": [
+                {
+                    "topic": f.topic,
+                    "title": f.title,
+                    "text": f.text,
+                    "photo": by_file.get(f.photo),
+                    "source": _source(f.source),
+                    "question": f.question,
+                    "answers": f.answers,
+                    "answer": f.answer,
+                }
+                for f in page.facts.select_related("source")
+            ],
+            "prayer": page.prayer,
+            "talk": page.talk,
         }
     )
 
@@ -273,12 +358,14 @@ def search(request):
 def prayers(request):
     """Each country's week of prayer, for the countries that have one in this language."""
     language = _language(request)
+    photos = _lead_photos(language)
     return Response(
         [
             {
                 "slug": text.country.slug,
                 "name": text.name,
                 "finished": text.finished,
+                "photo": photos.get(text.country_id),
                 "prayers": _prayers(text.country, language),
             }
             for text in emails.praying_countries(language)

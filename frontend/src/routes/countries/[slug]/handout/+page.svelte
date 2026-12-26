@@ -33,7 +33,13 @@
 		<p class="credit">{photo.caption}. <PhotoCredit {photo} /></p>
 	{/if}
 	<h1>{title}</h1>
-	{#if country.summary}<p class="summary">{country.summary}</p>{/if}
+	<!-- The summary carries on from the headline. -->
+	{#if country.headline || country.summary}
+		<p class="summary">
+			{#if country.headline}<b>{country.headline}.</b>{/if}
+			{country.summary}
+		</p>
+	{/if}
 
 	<ul class="numbers">
 		{#each numbers as n (n.label)}

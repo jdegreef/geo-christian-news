@@ -19,6 +19,7 @@
 					<li><a href={localizeHref(section.path)}>{section.label()}</a></li>
 				{/each}
 				<li><a href={localizeHref('/mission-moment')}>{m.moment()}</a></li>
+				<li><a href={localizeHref('/children')}>{m.children_title()}</a></li>
 			</ul>
 		</nav>
 		<nav aria-labelledby="footer-family">
