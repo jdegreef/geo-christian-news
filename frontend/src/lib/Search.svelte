@@ -125,10 +125,16 @@
 
 <svelte:window onkeydown={onshortcut} />
 
-<a class="open" href={localizeHref('/search')} onclick={onbutton} aria-label={m.search()}>
+<a
+	class="open"
+	href={localizeHref('/search')}
+	onclick={onbutton}
+	aria-label={m.search()}
+	aria-keyshortcuts="Meta+K Control+K"
+>
 	<Icon name="search" />
 	<span aria-hidden="true">{m.search()}</span>
-	<kbd aria-hidden="true">{shortcut}</kbd>
+	<kbd data-keys={shortcut}></kbd>
 </a>
 
 <!-- Clicking outside the panel lands on the dialog itself. Esc closes it natively. -->
@@ -172,7 +178,10 @@
 				{:else if found?.corrected}{m.search_corrected({ query: found.corrected })}
 				{:else if found?.partial}{m.search_partial()}{/if}
 			</p>
-			<div id="find-list" role="listbox" aria-label={m.search_title()}>
+			<p class="unseen" role="status">
+				{found && total(found) ? m.search_count({ n: total(found) }) : ''}
+			</p>
+			<div id="find-list" role="listbox" aria-label={m.search_title()} hidden={!links.length}>
 				{#each found?.named ?? [] as country, i (country.slug)}
 					<a
 						id="find-{i}"
@@ -254,6 +263,10 @@
 		text-align: center;
 		font: inherit;
 		font-size: 0.85em;
+	}
+	/* Drawn, not written, so it is not read out as part of the button's name. */
+	kbd::before {
+		content: attr(data-keys) / '';
 	}
 	dialog {
 		width: min(100% - 2rem, 38rem);

@@ -19,6 +19,6 @@
 				<p class="muted">{m.countries_intro()}</p>
 			</div>
 		</div>
-		<CountryCards countries={data.countries} />
+		<CountryCards countries={data.countries} heading="h2" />
 	</div>
 </section>

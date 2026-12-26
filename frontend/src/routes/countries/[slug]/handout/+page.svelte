@@ -103,7 +103,7 @@
 		max-width: none;
 		margin-block: 0.4rem 1.25rem;
 		color: var(--muted);
-		font-size: 0.75rem;
+		font-size: var(--fs-eyebrow);
 	}
 	.summary {
 		max-width: none;
@@ -158,19 +158,19 @@
 	}
 	sup {
 		color: var(--muted);
-		font-size: 0.7em;
+		font-size: 0.8125rem;
 		line-height: 0;
 	}
 	.sources {
 		margin-block-start: 1.5rem;
-		font-size: 0.75rem;
+		font-size: var(--fs-eyebrow);
 	}
 	.sources ol {
 		padding-inline-start: 1.6rem;
 		list-style: decimal;
 	}
 	.sources li {
-		padding-block: 0.1rem;
+		padding-block: 0.25rem;
 	}
 	.sources a {
 		color: inherit;
@@ -180,12 +180,23 @@
 		margin-block-start: 0.5rem;
 		color: var(--muted);
 	}
-	@media (min-width: 640px) {
+	@media (min-width: 40em) {
 		.two:has(.people) {
-			grid-template-columns: 15rem minmax(0, 1fr);
+			grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
 		}
 	}
+	/* Smaller on paper, so that it all fits on two sides. */
 	@media print {
+		.credit,
+		.sources {
+			font-size: 0.75rem;
+		}
+		sup {
+			font-size: 0.7em;
+		}
+		.sources li {
+			padding-block: 0.1rem;
+		}
 		img {
 			height: 76mm;
 		}

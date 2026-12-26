@@ -169,7 +169,10 @@
 		margin-block: 0.75rem 2rem;
 	}
 	.scroll {
+		--names: min(11rem, 45vw);
 		overflow-x: auto;
+		/* A link reached with the keyboard must not hide behind the measures' names. */
+		scroll-padding-inline-start: var(--names);
 	}
 	table {
 		width: 100%;
@@ -191,7 +194,8 @@
 	tr > th:first-child {
 		position: sticky;
 		inset-inline-start: 0;
-		width: 11rem;
+		width: var(--names);
+		min-width: var(--names);
 		background: var(--surface);
 		font-size: var(--fs-small);
 		font-weight: 600;
