@@ -26,9 +26,11 @@ from .models import (
     Entry,
     Figure,
     Lead,
+    Milestone,
     Photo,
     Source,
     Story,
+    WorldFigure,
 )
 from .prayer_year import prayers_from
 
@@ -90,6 +92,19 @@ class ContentTests(TestCase):
         with self.assertRaises(IntegrityError), transaction.atomic():
             Chapter.objects.first().passages.create(order=99, text="Unsourced")
 
+    def test_every_mission_moment_finds_its_prayer_and_photo(self):
+        marked = Entry.objects.filter(moment_prayer__isnull=False)
+        body = self.client.get("/api/moments/").json()
+        self.assertEqual(sum(len(c["moments"]) for c in body), marked.count())
+        for country in body:
+            page = self.client.get(f"/api/countries/{country['slug']}/").json()
+            self.assertEqual(country["moments"], page["moments"])
+            for moment in country["moments"]:
+                self.assertIn(moment["fact"], page["facts"])
+                self.assertIn(moment["prayer"], page["prayers"])
+                self.assertTrue(moment["photo"]["credit"] and moment["photo"]["license"])
+        self.assertEqual(self.client.get("/api/moments/?language=fr").json(), [])
+
     def test_a_history_photo_is_one_of_the_countrys_own(self):
         chosen = {(c.country.slug, c.photo) for c in Chapter.objects.exclude(photo="")}
         theirs = set(Photo.objects.values_list("country__slug", "file"))
@@ -129,6 +144,26 @@ class ContentTests(TestCase):
         self.assertEqual(
             self.client.get("/api/countries/nigeria/history/?language=fr").status_code, 404
         )
+
+    def test_every_moment_on_the_animated_map_has_a_source(self):
+        moments = self.client.get("/api/spread/").json()
+        self.assertGreater(len(moments), 60)
+        self.assertTrue(all(m["sources"] and m["text"] and m["when"] for m in moments))
+        years = [m["year"] for m in moments]
+        self.assertEqual(years, sorted(years))
+        # A church can only fade, or return, where the map has already shown one.
+        shown = set()
+        for m in moments:
+            place = (m["latitude"], m["longitude"])
+            self.assertTrue(place in shown or not m["faded"], m["place"])
+            shown.add(place)
+        self.assertEqual(self.client.get("/api/spread/?language=fr").json(), [])
+        fields = {"language": "en", "year": 1, "when": "1", "place": "x", "text": "x"}
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            Milestone.objects.create(order=998, **fields)
+        source = Source.objects.first()
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            Milestone.objects.create(order=999, latitude=1, source=source, **fields)
 
     def test_photos_come_with_credit_in_the_readers_language_only(self):
         fields = {
@@ -170,6 +205,46 @@ class ContentTests(TestCase):
         self.assertLessEqual(measures, set(Figure.Measure.values))
         shares = Figure.objects.filter(measure__endswith="_share")
         self.assertFalse(shares.exclude(value__range=(0, 100)).exists())
+
+    def test_rankings_run_from_the_top_with_one_source_each(self):
+        found = {r["measure"]: r for r in self.client.get("/api/rankings/").json()}
+        self.assertEqual(
+            list(found), ["christians", "christian_growth", "christian_share", "pressure"]
+        )
+        self.assertEqual(found["christians"]["rows"][0]["slug"], "united-states")
+        for ranking in found.values():
+            values = [row["value"] for row in ranking["rows"]]
+            self.assertEqual(values, sorted(values, reverse=True))
+            self.assertTrue(ranking["source"]["url"].startswith("https://"))
+        # Equal values share a rank, and the next one skips.
+        shares = [row["rank"] for row in found["christian_share"]["rows"]]
+        self.assertEqual(shares[:3], [1, 1, 3])
+        # Open Doors ranks countries with equal scores apart.
+        pressure = found["pressure"]["rows"]
+        self.assertEqual([row["rank"] for row in pressure], list(range(1, 51)))
+        self.assertEqual([row["slug"] for row in pressure[4:6]], ["eritrea", "syria"])
+
+    def test_needs_cover_every_country_and_leave_gaps_open(self):
+        body = self.client.get("/api/needs/").json()
+        places = {p["slug"]: p for p in body["places"]}
+        self.assertEqual(len(places), Country.objects.count())
+        self.assertNotIn("poverty", places["afghanistan"]["figures"])
+        self.assertEqual(places["nigeria"]["name"], "Nigeria")
+        self.assertIsNone(places["afghanistan"]["name"])
+        self.assertEqual(set(body["regions"]), {"africa", "america", "asia", "europe", "oceania"})
+        measures = {m for p in body["places"] for m in p["figures"]} | {"people_per_priest"}
+        self.assertEqual(measures, set(body["sources"]))
+
+    def test_world_figures_agree_with_country_pages(self):
+        """Same measure, source and year: the two files must not drift apart."""
+        checked = 0
+        for world in WorldFigure.objects.filter(country__isnull=False):
+            for figure in Figure.objects.filter(
+                country=world.country, measure=world.measure, source=world.source, year=world.year
+            ):
+                checked += 1
+                self.assertEqual(world.value, figure.value, world)
+        self.assertGreater(checked, 10)
 
     def test_every_source_states_its_terms_and_none_is_wikipedia(self):
         self.assertFalse(Source.objects.filter(url__icontains="wikipedia").exists())

@@ -5,7 +5,9 @@
 @import '@fontsource-variable/fraunces';
 @import '@fontsource-variable/hanken-grotesk';
 
-:root {
+/* `.paper` is a page to print. It names the tokens again, so they follow its own scheme. */
+:root,
+.paper {
 	color-scheme: light dark;
 	--bg: light-dark(#faf6ef, #16130f);
 	--surface: light-dark(#ffffff, #201b15);
@@ -20,6 +22,11 @@
 	/* Bars and picture charts: quiet, with the one in view a step stronger. */
 	--bar: light-dark(#c3c1df, #4a4770);
 	--bar-strong: light-dark(#8b89c0, #7a78b8);
+	/* Shades for a map, from least to most. */
+	--step-1: light-dark(#cfcdea, #3d3a5e);
+	--step-2: light-dark(#aeabd7, #5a5785);
+	--step-3: light-dark(#8b89c0, #7a78b8);
+	--step-4: light-dark(#6462a2, #a3a1e2);
 	--gold: light-dark(#b07d22, #e0b45c);
 	--border: light-dark(#e8dfcf, #2d261d);
 	--border-strong: light-dark(#968462, #7c7060);
@@ -59,6 +66,9 @@
 	/* The faint paper tooth Ochorus lays over its pages. */
 	--grain: image-set(url('/textures/grain-paper.png') 1x, url('/textures/grain-paper@2x.png') 2x);
 	accent-color: var(--accent);
+}
+.paper {
+	color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
 	:root {
@@ -246,5 +256,31 @@ a:hover {
 	*::after {
 		transition-duration: 0.01ms !important;
 		animation-duration: 0.01ms !important;
+	}
+}
+
+/* On paper: the page itself, without the site's menu and footer. */
+@media print {
+	:root {
+		color-scheme: light;
+	}
+	body {
+		background: none;
+	}
+	body > div > nav,
+	body > div > footer,
+	.skip,
+	.no-print {
+		display: none !important;
+	}
+	.card,
+	li,
+	h2,
+	h3 {
+		break-inside: avoid;
+	}
+	h2,
+	h3 {
+		break-after: avoid;
 	}
 }

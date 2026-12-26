@@ -82,6 +82,8 @@ class Figure(models.Model):
         INTERNET_SHARE = "internet_share", "Share of people using the internet (%)"
         LITERACY = "literacy", "Adults who can read and write (%)"
         LIFE_EXPECTANCY = "life_expectancy", "Life expectancy at birth (years)"
+        POVERTY = "poverty", "Share of people living on less than $3.00 a day (%)"
+        PEOPLE_PER_PRIEST = "people_per_priest", "People for each Catholic priest"
 
     country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="figures")
     measure = models.CharField(max_length=30, choices=Measure.choices)
@@ -103,6 +105,57 @@ class Figure(models.Model):
         return f"{self.country} {self.measure} {self.year}"
 
 
+class WorldFigure(models.Model):
+    """One of a set of figures from one source, for every country it covers.
+
+    Rankings and world maps use these, because figures from different sources don't compare.
+    A country's own page shows its ``Figure`` rows instead, where sources may disagree.
+    """
+
+    class Region(models.TextChoices):
+        AFRICA = "africa", "Africa"
+        AMERICA = "america", "America"
+        ASIA = "asia", "Asia"
+        EUROPE = "europe", "Europe"
+        OCEANIA = "oceania", "Oceania"
+
+    country = models.ForeignKey(
+        Country, null=True, blank=True, on_delete=models.CASCADE, related_name="world_figures"
+    )
+    region = models.CharField(
+        max_length=10,
+        choices=Region.choices,
+        blank=True,
+        help_text="For a source that counts by continent. Then there is no country.",
+    )
+    measure = models.CharField(max_length=30, choices=Figure.Measure.choices)
+    year = models.PositiveSmallIntegerField()
+    value = models.DecimalField(max_digits=14, decimal_places=2)
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="world_figures")
+
+    class Meta:
+        # Where a source ranks countries with equal scores, the file keeps its order.
+        ordering = ["measure", "-value", "pk"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["measure", "country"], name="one_world_figure_per_country"
+            ),
+            models.UniqueConstraint(
+                fields=["measure", "region"],
+                condition=Q(country__isnull=True),
+                name="one_world_figure_per_region",
+            ),
+            models.CheckConstraint(
+                condition=Q(country__isnull=False, region="")
+                | (Q(country__isnull=True) & ~Q(region="")),
+                name="world_figure_has_country_or_region",
+            ),
+        ]
+
+    def __str__(self):
+        return f"{self.country or self.region} {self.measure} {self.year}"
+
+
 class Entry(models.Model):
     """A sourced line of text on a country page."""
 
@@ -117,6 +170,14 @@ class Entry(models.Model):
     label = models.CharField(max_length=50, blank=True, help_text="The year, for history.")
     text = models.TextField()
     source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="entries")
+    # A fact with both of these takes its turn as the weekly mission moment, and
+    # gets a slide in its country's pack.
+    moment_prayer = models.PositiveSmallIntegerField(
+        null=True, blank=True, help_text="The weekday of the prayer to show with this fact."
+    )
+    moment_photo = models.SlugField(
+        blank=True, help_text="The file name of the country's photo to show with this fact."
+    )
 
     class Meta:
         ordering = ["order"]
@@ -196,6 +257,52 @@ class Person(models.Model):
 
     def __str__(self):
         return self.name
+
+
+class Milestone(models.Model):
+    """A moment in the spread of Christianity, for the animated map.
+
+    ``source`` is required; ``also`` holds any further ones.
+    """
+
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    year = models.PositiveSmallIntegerField(
+        help_text="Used to divide the map into periods. Readers see `when`, which can be vaguer."
+    )
+    when = models.CharField(max_length=50)
+    place = models.CharField(max_length=80)
+    latitude = models.FloatField(null=True, blank=True)
+    longitude = models.FloatField(
+        null=True, blank=True, help_text="Neither, if this is about the whole world."
+    )
+    faded = models.BooleanField(
+        default=False, help_text="The church here was lost or driven underground."
+    )
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="milestones")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_milestones")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["language", "order"], name="one_milestone_per_place_in_order"
+            ),
+            models.CheckConstraint(
+                condition=Q(latitude__isnull=True, longitude__isnull=True)
+                | Q(
+                    latitude__isnull=False,
+                    longitude__isnull=False,
+                    latitude__range=(-90, 90),
+                    longitude__range=(-180, 180),
+                ),
+                name="milestone_is_on_the_map",
+            ),
+        ]
+
+    def __str__(self):
+        return f"{self.when}: {self.place}"
 
 
 class Prayer(models.Model):

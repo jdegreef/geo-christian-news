@@ -157,7 +157,8 @@
       "fact": [
         {
           "text": "Ethiopia had about 73 million Christians in 2020, the eighth-largest Christian population in the world.",
-          "source": "pew-global-change"
+          "source": "pew-global-change",
+          "moment": { "prayer": 0, "photo": "lalibela-cross-roof" }
         },
         {
           "text": "Estimates differ. Pew counts about 73 million Christians in 2020. Open Doors’ 2026 list, using the World Christian Database, says 81 million.",
@@ -165,7 +166,8 @@
         },
         {
           "text": "At the last census to report religion, in 2007, 44% of Ethiopians were Ethiopian Orthodox, 34% Sunni Muslim and 19% evangelical or Pentecostal.",
-          "source": "irf-ethiopia"
+          "source": "irf-ethiopia",
+          "moment": { "prayer": 3, "photo": "addis-ababa-entoto-maryam" }
         },
         {
           "text": "Ethiopia had about 36 million Orthodox Christians in 2010, up from about 3 million in 1910.",
@@ -201,11 +203,13 @@
         },
         {
           "text": "East Oromo, spoken by about 10.8 million people, received its first full Bible in 2025.",
-          "source": "ubs-listing-2025"
+          "source": "ubs-listing-2025",
+          "moment": { "prayer": 4, "photo": "lalibela-courtyard" }
         },
         {
           "text": "Open Doors ranks Ethiopia 36th on its 2026 World Watch List, with a pressure score of 70 out of 100.",
-          "source": "open-doors-2026"
+          "source": "open-doors-2026",
+          "moment": { "prayer": 5, "photo": "debre-libanos-cross" }
         }
       ],
       "prayers": [

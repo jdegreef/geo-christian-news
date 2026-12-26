@@ -31,6 +31,15 @@ export function parseDay(iso: string | null) {
 }
 export const weekdayOf = (day: number) => (day + 4) % 7;
 
+/** The day number of a date such as 2027-01-03, or nothing if it isn't one. */
+export function dayOf(iso: string | null) {
+	const time = iso && /^\d{4}-\d\d-\d\d$/.test(iso) ? Date.parse(iso) : NaN;
+	return time > 0 ? time / DAY : undefined;
+}
+export const isoOf = (day: number) => new Date(day * DAY).toISOString().slice(0, 10);
+/** This day if it is a Sunday, or else the next one. */
+export const sundayFrom = (day: number) => day + ((7 - weekdayOf(day)) % 7);
+
 /** Today, as a day number. The server guesses in UTC; the reader's own clock corrects it. */
 export function localDay(guess: () => number) {
 	let day = $state<number>();
