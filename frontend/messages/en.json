@@ -156,5 +156,21 @@
 	"row_urban": "People in towns and cities",
 	"row_internet": "People who use the internet",
 	"row_literacy": "Adults who can read and write",
-	"row_life": "Years of life expected at birth"
+	"row_life": "Years of life expected at birth",
+	"email_title": "Get the prayer by email",
+	"email_intro": "One short prayer every day, for one country at a time. Unsubscribe with one click, whenever you like.",
+	"email_label": "Your email address",
+	"email_send": "Sign up",
+	"email_privacy": "We use your address only to send this email. Resend, our email service, keeps it for us.",
+	"email_check": "Check your inbox. We sent a link to {email}. Open it within three days to confirm.",
+	"email_invalid": "That doesn’t look like an email address. Please check it.",
+	"email_busy": "Too many sign-ups just now. Please try again tomorrow.",
+	"email_failed": "We couldn’t do that just now. Please try again in a few minutes.",
+	"email_confirm_title": "Confirm your daily prayer email",
+	"email_confirm_intro": "Press the button and the next daily prayer will come to your inbox.",
+	"email_confirm": "Yes, send me the daily prayer",
+	"email_done_title": "You’re signed up",
+	"email_done": "Your first prayer will arrive with the next daily email. You can pray today’s now.",
+	"email_expired_title": "This link no longer works",
+	"email_expired": "Links last three days. Sign up again and we’ll send you a new one."
 }

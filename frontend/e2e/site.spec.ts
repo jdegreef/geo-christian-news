@@ -102,13 +102,14 @@ test('the prayer of the day follows the reader’s own calendar, and moves on to
 	await page.clock.setFixedTime(new Date('2027-03-05T12:00:00Z'));
 	await page.goto('/pray');
 	await expect(page.getByText('Friday, today').first()).toBeVisible();
-	const first = await country.textContent();
+	// The daily email must agree: the same day is checked in backend/atlas/tests.py.
+	await expect(country).toHaveText('Pray for Ghana');
 	const next = await page.locator('ol.next h3').first().textContent();
 	await page.clock.setFixedTime(new Date('2027-03-06T12:00:00Z'));
 	await page.goto('/pray');
 	await expect(page.getByText('Saturday, today').first()).toBeVisible();
 	await expect(country).toHaveText(`Pray for ${next}`);
-	expect(first).not.toBe(`Pray for ${next}`);
+	expect(next).not.toBe('Ghana');
 });
 
 test('a comparison keeps the chosen countries in its address', async ({ page }) => {
@@ -123,4 +124,14 @@ test('a comparison keeps the chosen countries in its address', async ({ page }) 
 	await expect(columns).toHaveText(['Measure', 'Ghana', 'Kenya', 'Nigeria']);
 	await page.goto('/compare?c=atlantis');
 	await expect(columns).toHaveCount(6);
+});
+
+test('the email sign-up is hidden until the email service is set up', async ({ page }) => {
+	await page.goto('/pray');
+	await expect(page.getByRole('heading', { name: 'The next six days' })).toBeVisible();
+	await expect(page.getByLabel('Your email address')).toHaveCount(0);
+	await page.goto('/pray/confirm?token=nonsense');
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await page.getByRole('button', { name: 'Yes, send me the daily prayer' }).click();
+	await expect(page.getByRole('alert')).toBeVisible();
 });

@@ -1,5 +1,6 @@
 <script lang="ts">
 	import CopyButton from '#lib/CopyButton.svelte';
+	import EmailSignup from '#lib/EmailSignup.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
 	import { dayName, localDay, weekdayOf } from '#lib/dates.svelte.ts';
@@ -7,7 +8,7 @@
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { turnOn } from '#lib/prayer.ts';
 
-	let { data } = $props();
+	let { data, form } = $props();
 	const today = localDay(() => data.day);
 	const turn = $derived(turnOn(data.countries, today.current));
 	const next = $derived(
@@ -40,6 +41,12 @@
 				</a>
 			</div>
 		</div>
+	</section>
+{/if}
+
+{#if data.email.open}
+	<section class="section" id="email">
+		<div class="col"><EmailSignup {form} /></div>
 	</section>
 {/if}
 
