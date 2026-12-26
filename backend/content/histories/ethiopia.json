@@ -22,19 +22,18 @@
             "text": "A letter from the time survives. In about 356 the Roman emperor Constantius wrote to Ezana and Sazana, the rulers of Aksum. He wanted Frumentius sent to Egypt to be examined, because Athanasius was his opponent.",
             "sources": [
               "npnf-constantius",
-              "seland-aksum"
+              "aethiopica-ezana"
             ]
           },
           {
-            "text": "King Ezana’s coins tell the same story. Early ones carry a crescent and disc, and later ones a cross.",
+            "text": "King Ezana’s coins tell the same story. Some carry a crescent and disc, signs of the old religion, and others a cross.",
             "sources": [
-              "seland-aksum"
+              "aethiopica-ezana"
             ]
           },
           {
             "text": "How the change happened is debated. Many scholars accept the account of the Roman writer Rufinus, in which the king came first. A 2025 study argues that he wrote long afterwards and far away, and that evidence from Aksum itself should count for more.",
             "sources": [
-              "seland-aksum",
               "aethiopica-ezana"
             ]
           }
@@ -46,23 +45,22 @@
         "photo": "lalibela-courtyard",
         "passages": [
           {
-            "text": "Ethiopian tradition tells of nine saints who came from abroad in the late 400s and spread the faith.",
+            "text": "Ethiopian tradition tells of nine saints who came from abroad in about 480 and spread the faith.",
             "sources": [
-              "seland-aksum"
+              "eotc-origins"
             ]
           },
           {
             "text": "The Garima Gospels show how early the church had books of its own. Tests date the parchment of these two illustrated Gospel books to between the 300s and the 600s, older than scholars once thought.",
             "sources": [
-              "smarthistory-ethiopia",
               "aethiopica-bible"
             ]
           },
           {
-            "text": "At Lalibela, eleven churches were cut down into solid rock. Tradition says King Lalibela made them as a new Jerusalem, for pilgrims who could no longer reach the old one. Scholars think the work took four or five phases, from the 600s to the 1200s.",
+            "text": "At Lalibela, eleven churches were cut down into solid rock. Tradition says King Lalibela made them as a new Jerusalem, for pilgrims who could no longer reach the old one. Recent research suggests that they grew out of an older local practice of carving into rock.",
             "sources": [
               "unesco-lalibela",
-              "met-lalibela"
+              "antiquity-lalibela"
             ]
           },
           {
@@ -86,21 +84,20 @@
         "title": "War, and a quarrel with Rome",
         "passages": [
           {
-            "text": "From 1529 the Muslim leader Ahmad ibn Ibrahim, known as Gragn, conquered much of the Christian kingdom. Churches, monasteries and their libraries were destroyed.",
+            "text": "From the 1520s the Muslim leader Ahmad ibn Ibrahim, known as Gragn, waged war on the Christian kingdom. Churches and monasteries, where its books were kept, were destroyed in every part of the country.",
             "sources": [
-              "smarthistory-ethiopia",
-              "met-ethiopia",
               "dacb-enbaqom"
             ]
           },
           {
-            "text": "Portuguese soldiers came to help, and Ahmad was killed in 1543.",
+            "text": "The war lasted until Ahmad’s death in 1543.",
             "sources": [
-              "jesuits-africa"
+              "antiquity-medieval",
+              "dacb-enbaqom"
             ]
           },
           {
-            "text": "Jesuit missionaries followed. Emperor Susenyos became a Catholic, in 1621 or 1622 depending on the source, and made it the religion of the state. Rebellions broke out.",
+            "text": "Jesuit missionaries came too. Emperor Susenyos became a Catholic, and in 1622 he made that the religion of the state. Rebellions broke out.",
             "sources": [
               "dacb-susenyos",
               "brill-jesuits-ethiopia"
@@ -147,10 +144,10 @@
             ]
           },
           {
-            "text": "In May 1937 Italian troops killed the community at Debre Libanos. Marshal Graziani reported 297 monks shot. The historian Ian Campbell puts the dead at 1,200 to 1,600 or more, counting pilgrims.",
+            "text": "In May 1937 Italian troops attacked the monastery of Debre Libanos, on Marshal Graziani’s order to execute all its monks. The historian Ian Campbell estimates that 1,200 to 1,600 monks, priests and pilgrims were shot at one place, and hundreds more at another days later.",
             "sources": [
               "lrb-debre-libanos",
-              "cc-debre-libanos"
+              "aethiopica-debre-libanos"
             ]
           },
           {
@@ -160,7 +157,7 @@
             ]
           },
           {
-            "text": "Led by Ethiopians who were beaten and jailed for it, that church grew. Accounts of what the missionaries found on their return give 10,000 or 18,000 believers.",
+            "text": "Led by Ethiopians who were beaten and jailed for it, that church grew. The missionaries had left about 100 baptised believers in Wolaitta. They came back to some 10,000 across the south.",
             "sources": [
               "dacb-wandaro",
               "iirf-overcomers"
@@ -192,9 +189,10 @@
             ]
           },
           {
-            "text": "Many Protestant churches were closed. The Meserete Kristos Church, which is Mennonite, lost all 14 of its congregations in 1982. It met in small groups and grew from 5,000 members to 34,000 by 1991.",
+            "text": "Many Protestant churches were closed. The Meserete Kristos Church, which is Mennonite, had about 5,000 members when all 14 of its churches were closed in 1982. Its leaders spent years in prison.",
             "sources": [
-              "gameo-mkc"
+              "iirf-overcomers",
+              "ct-ethiopia-1985"
             ]
           }
         ]

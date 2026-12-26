@@ -7,30 +7,30 @@
         "title": "The kingdom of Kongo",
         "passages": [
           {
-            "text": "The kingdom of Kongo lay around the lower Congo River, in what is now Angola and the two Congos. In 1491 its king, Nzinga a Nkuwu, was baptised as João I. He soon went back to his old religion.",
+            "text": "The kingdom of Kongo covered parts of what are now Angola and the Congo. In 1491 its king, Nzinga a Nkuwu, was baptised as João I. He soon went back to his old religion.",
             "sources": [
-              "oxford-kongo",
-              "dacb-afonso"
+              "dacb-afonso",
+              "cup-crusade",
+              "dacb-bonaventura"
             ]
           },
           {
             "text": "His son Afonso did not. As king from about 1506 to 1543 he made Christianity the religion of the state and sent young nobles to study. His son Henrique trained in Portugal and became a bishop in 1518.",
             "sources": [
               "dacb-afonso",
-              "oxford-kongo"
+              "cup-crusade"
             ]
           },
           {
-            "text": "Historians stress that this was Kongo’s own choice. Its leaders decided to adopt the faith, and its educated families taught it.",
+            "text": "The historian John Thornton stresses that this was Kongo’s own choice. Because nobody had forced the faith on it, the kingdom could shape a church of its own, and most people came to accept it.",
             "sources": [
-              "met-kongo",
               "thornton-kongo-church"
             ]
           },
           {
-            "text": "A catechism in Kikongo and Portuguese was printed in 1624. Capuchin friars arrived in 1645, and one of them opened schools in the capital, Mbanza Kongo.",
+            "text": "A catechism in Kikongo was in use by 1624. Capuchin friars arrived in 1645, and one of them opened schools in the capital, Mbanza Kongo.",
             "sources": [
-              "met-kongo",
+              "thornton-kongo-church",
               "dacb-bonaventura"
             ]
           },
@@ -56,7 +56,6 @@
           {
             "text": "She taught that Jesus was Kongolese and faulted the Capuchins for having no Black saints. In July 1706 she was burned as a heretic, with missionaries’ support. Accounts differ on whether her baby died with her.",
             "sources": [
-              "met-kimpa",
               "dacb-kimpa",
               "dacb-kimpa-d"
             ]
@@ -94,10 +93,10 @@
             ]
           },
           {
-            "text": "In 1891 two Presbyterians from the American South, William Sheppard, who was Black, and Samuel Lapsley, who was white, opened a station at Luebo. Lapsley died the next year, and Sheppard carried on.",
+            "text": "In 1890 two Presbyterians from the American South, William Sheppard, who was Black, and Samuel Lapsley, who was white, set out for the Congo. They founded a mission at Luebo. Lapsley died in 1892, and Sheppard carried on.",
             "sources": [
-              "phs-congo",
-              "phs-sheppard"
+              "dacb-sheppard",
+              "dacb-lapsley"
             ]
           }
         ]
@@ -107,22 +106,23 @@
         "title": "Speaking up about Leopold’s Congo",
         "passages": [
           {
-            "text": "King Leopold II of Belgium ran the Congo as his own property, and his agents forced villagers to collect rubber. Sheppard reported being shown 81 severed hands, cut off as proof that people had been punished.",
+            "text": "King Leopold II of Belgium held absolute rule over the Congo. Missionaries such as Sheppard spoke out against forced labour and brutal punishments in the rubber trade.",
             "sources": [
-              "liverpool-harris"
+              "autograph-harris",
+              "dacb-sheppard"
             ]
           },
           {
-            "text": "Alice Seeley Harris, a British missionary, photographed the victims. She and her husband showed the pictures at public meetings across Europe and the United States.",
+            "text": "Alice Seeley Harris, a British missionary, photographed the victims. Her pictures were printed in the press and shown at public lectures, and caused an outcry in Europe and America.",
             "sources": [
-              "liverpool-harris",
               "autograph-harris"
             ]
           },
           {
             "text": "In 1909 Sheppard and his colleague William Morrison were tried for libel for criticising a rubber company. They were acquitted.",
             "sources": [
-              "phs-congo"
+              "dacb-sheppard",
+              "dacb-morrison"
             ]
           },
           {
@@ -160,8 +160,7 @@
           {
             "text": "Kimbangu died in prison in 1951, after thirty years. His followers’ church joined the World Council of Churches in 1969, the first independent African church to become a full member.",
             "sources": [
-              "dacb-kimbangu",
-              "wcc-kimbanguist"
+              "dacb-kimbangu"
             ]
           }
         ]
@@ -171,8 +170,9 @@
         "title": "Independence and Mobutu",
         "passages": [
           {
-            "text": "During the rebellion of 1964 a young nun, Anuarite Nengapeta, was killed at Isiro when she refused a rebel officer. Pope John Paul II declared her “Blessed” in Kinshasa in 1985.",
+            "text": "During the rebellion of 1964 a young nun, Anuarite Nengapeta, was killed at Isiro when she refused a rebel officer. She forgave her killers as she died. Pope John Paul II declared her “Blessed” in 1985, on a visit to the country.",
             "sources": [
+              "dacb-anuarite",
               "vn-anuarite"
             ]
           },
@@ -204,16 +204,15 @@
         "photo": "kinshasa-worship",
         "passages": [
           {
-            "text": "On 16 February 1992 Christians marched in Kinshasa to demand that a national conference on democracy reopen. Soldiers fired on them. The government counted 13 dead and Doctors Without Borders 49. The conference reopened that April.",
+            "text": "On 16 February 1992 Christians marched in Kinshasa to demand that a national conference on democracy reopen. Soldiers fired on them. The government counted 13 dead and a Congolese human rights group 35, while other accounts spoke of hundreds. The conference reopened that April.",
             "sources": [
               "okapi-1992",
               "ja-1992"
             ]
           },
           {
-            "text": "Catholic bishops brokered a political agreement on 31 December 2016 that was meant to lead to elections. A year later, security forces fired on Catholic-led protests in Kinshasa.",
+            "text": "In December 2016 the government and opposition signed an agreement that was meant to lead to elections, and the Catholic bishops pressed for it to be kept. A year later, security forces fired on Catholic-led protests in Kinshasa.",
             "sources": [
-              "un-drc-2017",
               "irf-drc-2017"
             ]
           },
@@ -242,9 +241,9 @@
       },
       {
         "name": "William Sheppard",
-        "years": "1865 to 1927",
-        "text": "A Black American Presbyterian who exposed the violence of the rubber trade.",
-        "source": "phs-sheppard"
+        "years": "Born 1865",
+        "text": "A Black American Presbyterian who spoke out against the violence of the rubber trade.",
+        "source": "dacb-sheppard"
       },
       {
         "name": "Simon Kimbangu",
@@ -254,8 +253,8 @@
       },
       {
         "name": "Anuarite Nengapeta",
-        "years": "About 1939 to 1964",
-        "text": "A nun killed in the 1964 rebellion, and the first Congolese woman to be declared “Blessed”.",
+        "years": "1939 to 1964",
+        "text": "A nun killed in the 1964 rebellion. She forgave her killers, and the Catholic Church has declared her “Blessed”.",
         "source": "vn-anuarite"
       },
       {
