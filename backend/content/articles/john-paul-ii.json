@@ -1,0 +1,118 @@
+{
+  "kind": "person",
+  "year": 1920,
+  "countries": [
+    "poland"
+  ],
+  "tradition": "catholic",
+  "photo": "poland/krakow-st-stanislaus-procession",
+  "languages": {
+    "en": {
+      "title": "John Paul II",
+      "names": [
+        "Pope John Paul II",
+        "Karol Wojtyła"
+      ],
+      "summary": "The Polish factory worker who became pope, and made 104 journeys abroad to meet the world’s Catholics.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "18 May 1920, Wadowice, Poland",
+          "sources": [
+            "vatican-jp2-bio"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "2 April 2005, Rome",
+          "sources": [
+            "vatican-jp2-bio"
+          ]
+        },
+        {
+          "label": "Birth name",
+          "text": "Karol Józef Wojtyła",
+          "sources": [
+            "vatican-jp2-bio"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Pope from 1978 to 2005",
+          "sources": [
+            "vatican-jp2-bio"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "War and calling",
+          "passages": [
+            {
+              "text": "Karol Wojtyła lost his mother when he was a boy, then his brother, and then his father. When the Nazis closed his university, he worked in a quarry and a chemical factory.",
+              "sources": [
+                "vatican-jp2-bio"
+              ]
+            },
+            {
+              "text": "In 1942 he began to study for the priesthood in secret. He was ordained in 1946, became archbishop of Kraków in 1964, and took part in the Second Vatican Council.",
+              "sources": [
+                "vatican-jp2-bio"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A pope from the East",
+          "passages": [
+            {
+              "text": "He was elected on 16 October 1978. The next June he went home. In Victory Square in Warsaw, under a communist government, he said that no one could keep Christ out of human history.",
+              "sources": [
+                "vatican-jp2-bio",
+                "vatican-warsaw-1979"
+              ]
+            },
+            {
+              "text": "In 1981 a man tried to kill him in St Peter’s Square. After a long stay in hospital he recovered, and forgave him.",
+              "sources": [
+                "vatican-jp2-bio"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "To every people",
+          "passages": [
+            {
+              "text": "He made 104 journeys outside Italy and began World Youth Day. He named 482 saints. One of them was Juan Diego of Mexico.",
+              "sources": [
+                "vatican-jp2-bio",
+                "vatican-juan-diego-2002"
+              ]
+            },
+            {
+              "text": "He made Cyril and Methodius patrons of Europe, to remind it that it has Christian roots in the East as well as the West. In 1986 he asked leaders of many churches and religions to come to Assisi, the town of Francis of Assisi, for a day of prayer for peace.",
+              "sources": [
+                "vatican-cyril-methodius",
+                "vatican-assisi-1986"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "His last years",
+          "passages": [
+            {
+              "text": "He died on 2 April 2005. He was declared a saint in 2014, on the same day as John XXIII, who had called the Second Vatican Council.",
+              "sources": [
+                "vatican-jp2-bio",
+                "vatican-ii-close"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

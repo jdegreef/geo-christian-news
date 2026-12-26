@@ -1,0 +1,127 @@
+{
+  "kind": "person",
+  "year": 1483,
+  "countries": [
+    "germany"
+  ],
+  "tradition": "lutheran",
+  "photo": "poland/chorzow-martin-luther-church",
+  "languages": {
+    "en": {
+      "title": "Martin Luther",
+      "names": [],
+      "summary": "The German friar whose protest against the sale of forgiveness began the Reformation.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "10 November 1483, Eisleben, Germany",
+          "sources": [
+            "ct-luther"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1546",
+          "sources": [
+            "ct-luther-people"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Friar, professor at Wittenberg and reformer",
+          "sources": [
+            "ct-luther-people"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The 95 Theses and the German Bible",
+          "sources": [
+            "ct-luther-people",
+            "ct-luther-bible"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A troubled friar",
+          "passages": [
+            {
+              "text": "In 1505 a bolt of lightning struck close to a young law student. Luther cried out that he would become a monk, and he kept his word. He prayed, fasted and went without sleep, but found no peace.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "He was made to take a doctorate and teach the Bible at Wittenberg. Studying Paul’s letter to the Romans, he came to see God’s righteousness as a gift received by faith. He wrote that he felt he had been born again.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ninety-five theses",
+          "passages": [
+            {
+              "text": "On 31 October 1517 he challenged the selling of indulgences, papers that promised release from the punishment due to sins. He asked for a debate, and his 95 theses spread across Germany.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "Did he nail them to the church door? Many books say so. But Luther never mentioned it, and the story comes from a colleague, Philip Melanchthon, who was not in Wittenberg that year. Some historians think the theses were only sent by letter.",
+              "sources": [
+                "ct-luther-legends",
+                "ct-luther-theses"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Here I stand",
+          "passages": [
+            {
+              "text": "In 1521 he was called before the emperor at Worms and told to take back what he had written. He refused to go against his conscience and Scripture. Declared a heretic, he was hidden in the Wartburg castle.",
+              "sources": [
+                "ct-luther-people",
+                "ct-luther-bible"
+              ]
+            },
+            {
+              "text": "There he translated the New Testament into German in eleven weeks. It was printed in September 1522 and is thought to have sold about 5,000 copies in two months.",
+              "sources": [
+                "ct-luther-bible"
+              ]
+            },
+            {
+              "text": "He married Katharina von Bora, who had been a nun, and wrote hymns and catechisms that are still used.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A mixed legacy",
+          "passages": [
+            {
+              "text": "Luther could be cruel in print. In the Peasants’ War he urged the princes to crush the revolt, and in his later years he wrote viciously about Jewish people.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "Every Protestant tradition owes something to him, and the Lutheran churches carry his name. In 1999 the Lutheran World Federation and the Catholic Church signed a joint statement on justification by faith, the question at the heart of the quarrel.",
+              "sources": [
+                "ct-luther-people",
+                "vatican-justification"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

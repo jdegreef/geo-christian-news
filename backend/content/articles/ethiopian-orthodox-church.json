@@ -1,0 +1,136 @@
+{
+  "kind": "church",
+  "year": 328,
+  "countries": [
+    "ethiopia"
+  ],
+  "tradition": "oriental-orthodox",
+  "languages": {
+    "en": {
+      "title": "The Ethiopian Orthodox Tewahedo Church",
+      "names": [
+        "Ethiopian Orthodox Tewahedo Church",
+        "Ethiopian Orthodox Church"
+      ],
+      "summary": "One of the oldest churches in Africa, with its own ancient language of prayer, long fasts and a Bible of 81 books.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "4th century, under Frumentius",
+          "sources": [
+            "wcc-ethiopian",
+            "dacb-frumentius"
+          ]
+        },
+        {
+          "label": "Independent since",
+          "text": "1950, with bishops of its own",
+          "sources": [
+            "wcc-ethiopian"
+          ]
+        },
+        {
+          "label": "Language of worship",
+          "text": "Geez, with parts now in Amharic",
+          "sources": [
+            "wcc-ethiopian"
+          ]
+        },
+        {
+          "label": "Led by",
+          "text": "A patriarch and the holy synod",
+          "sources": [
+            "wcc-ethiopian"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "How it began",
+          "passages": [
+            {
+              "text": "The church looks back to the Ethiopian official whom Philip baptised in the book of Acts. Its first bishop was Frumentius, consecrated in Alexandria in the 300s by Athanasius.",
+              "sources": [
+                "wcc-ethiopian",
+                "dacb-frumentius"
+              ]
+            },
+            {
+              "text": "Later, nine monks came from the Middle East and Asia Minor. The church calls them the Nine Saints. They began monasteries and translated many books into Geez.",
+              "sources": [
+                "wcc-ethiopian"
+              ]
+            },
+            {
+              "text": "After the Council of Chalcedon the Ethiopians stood with the Copts of Egypt. Tewahedo is their word for the oneness of Christ, God and human together.",
+              "sources": [
+                "wcc-ethiopian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Prayer and fasting",
+          "passages": [
+            {
+              "text": "Most Wednesdays and Fridays are fast days, and there are long fasts before the great feasts. The church counts seven seasons of fasting in all.",
+              "sources": [
+                "wcc-ethiopian"
+              ]
+            },
+            {
+              "text": "Its Bible has 81 books, more than any Bible used in the West.",
+              "sources": [
+                "wcc-ethiopian"
+              ]
+            },
+            {
+              "text": "In a Pew survey, about three quarters of Ethiopia’s Orthodox Christians said they go to church every week.",
+              "sources": [
+                "pew-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Hard times",
+          "passages": [
+            {
+              "text": "The church remembers a queen, Yodit, whose long reign did it great damage, and a Muslim invasion in the 1500s that was more destructive still.",
+              "sources": [
+                "wcc-ethiopian"
+              ]
+            },
+            {
+              "text": "During the Italian invasion and occupation of the 1930s, bishops, many priests and thousands of believers were killed. More than 2,000 churches were destroyed.",
+              "sources": [
+                "wcc-ethiopian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The church today",
+          "passages": [
+            {
+              "text": "For most of its history the church received its bishops from Alexandria. It has governed itself since 1950.",
+              "sources": [
+                "dacb-frumentius",
+                "wcc-ethiopian"
+              ]
+            },
+            {
+              "text": "In 2018 a division of 27 years between leaders in Ethiopia and in exile was healed. The church has congregations in Africa, Jerusalem, Europe and the Americas.",
+              "sources": [
+                "wcc-ethiopia-schism",
+                "wcc-ethiopian"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "photo": "ethiopia/lalibela-courtyard"
+}

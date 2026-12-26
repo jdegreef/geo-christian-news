@@ -1,0 +1,108 @@
+{
+  "kind": "event",
+  "year": 451,
+  "countries": [
+    "turkey"
+  ],
+  "languages": {
+    "en": {
+      "title": "The Council of Chalcedon",
+      "names": [
+        "Council of Chalcedon"
+      ],
+      "summary": "The council of 451 that described Jesus as one person, fully God and fully human, and left a division that lasts to this day.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "When",
+          "text": "451",
+          "sources": [
+            "ct-chalcedon"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "Chalcedon, near Constantinople",
+          "sources": [
+            "ct-chalcedon"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The teaching that Christ is one person in two natures",
+          "sources": [
+            "ct-chalcedon"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The question",
+          "passages": [
+            {
+              "text": "The Council of Nicaea had said that Jesus is truly God. Christians then asked how he could be truly human as well, and still be one person.",
+              "sources": [
+                "ct-chalcedon"
+              ]
+            },
+            {
+              "text": "The crisis came through Eutyches, an elderly monk in Constantinople. He was condemned for blurring together Christ’s divinity and his humanity. A council at Ephesus in 449 took his side, and Pope Leo of Rome called it a “robber synod”.",
+              "sources": [
+                "ct-chalcedon"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The answer",
+          "passages": [
+            {
+              "text": "A new emperor called another council, at Chalcedon. It read and approved a letter from Leo. The bishops then agreed a statement: Christ is truly God and truly man, one person, known in two natures “without confusion, without change, without division, without separation”.",
+              "sources": [
+                "ct-chalcedon"
+              ]
+            },
+            {
+              "text": "Accounts of how many bishops came differ. Pope Benedict XVI spoke of 350. Pope Pius XII wrote of about 600.",
+              "sources": [
+                "vatican-leo-great",
+                "vatican-chalcedon-1951"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The division",
+          "passages": [
+            {
+              "text": "The emperor hoped the statement would unite his empire. Instead it split the church in the East. Many Christians in Egypt, Syria, Armenia and Ethiopia held to an older phrase from Cyril of Alexandria: “one nature of the Word incarnate”. To them, talk of two natures sounded like dividing Christ.",
+              "sources": [
+                "ct-chalcedon",
+                "wcc-oriental-orthodox"
+              ]
+            },
+            {
+              "text": "Their churches are now called Oriental Orthodox. The Ethiopian Orthodox Tewahedo Church is the largest of them, and the Coptic Orthodox Church is another. They used to be called Monophysite, a name now seen as mistaken.",
+              "sources": [
+                "wcc-oriental-orthodox",
+                "wcc-ethiopia-schism"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Closer together",
+          "passages": [
+            {
+              "text": "Since 1985 the Eastern and Oriental Orthodox have held official talks and reached agreements about Christ. In 1973 the Pope and the Coptic patriarch signed a joint statement of what they both believe about him. The churches are still not in full communion.",
+              "sources": [
+                "wcc-oriental-orthodox",
+                "vatican-coptic-1973"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

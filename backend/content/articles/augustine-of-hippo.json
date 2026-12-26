@@ -1,0 +1,128 @@
+{
+  "kind": "person",
+  "year": 354,
+  "countries": [
+    "algeria"
+  ],
+  "languages": {
+    "en": {
+      "title": "Augustine of Hippo",
+      "names": [
+        "Saint Augustine of Hippo"
+      ],
+      "summary": "A bishop in Roman North Africa who told the story of his own search for God, and shaped the faith of the Western church for more than a thousand years.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "13 November 354, Tagaste, in Roman Numidia",
+          "sources": [
+            "vatican-augustine-1"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "28 August 430, Hippo (now Annaba, Algeria)",
+          "sources": [
+            "vatican-augustine-1"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Confessions and The City of God",
+          "sources": [
+            "vatican-augustine-1",
+            "ct-augustine"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A restless search",
+          "passages": [
+            {
+              "text": "Augustine grew up in a small town in Roman North Africa. His father, Patricius, was a pagan who later prepared for baptism. His mother, Monica, was a fervent Christian, and her prayers followed her son for years.",
+              "sources": [
+                "vatican-augustine-1",
+                "ct-augustine"
+              ]
+            },
+            {
+              "text": "He studied public speaking in Carthage and became a brilliant teacher of it. For a time he joined the Manicheans, who saw the world as a struggle between light and darkness. He had a son, Adeodatus, with a woman he loved but never married.",
+              "sources": [
+                "vatican-augustine-1",
+                "ct-augustine"
+              ]
+            },
+            {
+              "text": "Work took him to Rome and then to Milan. There he went to hear Bishop Ambrose for the quality of his speaking, and found that the message reached him too.",
+              "sources": [
+                "vatican-augustine-1"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Take up and read",
+          "passages": [
+            {
+              "text": "In 386, in a garden, he heard a child’s voice repeating “Take up and read.” He opened Paul’s letter to the Romans and read a call to put on the Lord Jesus Christ. He wrote that the darkness of doubt vanished away.",
+              "sources": [
+                "ct-augustine",
+                "vatican-augustine-1"
+              ]
+            },
+            {
+              "text": "Ambrose baptised him at Easter in 387. Monica died soon afterwards, as they waited at Ostia for a ship back to Africa.",
+              "sources": [
+                "vatican-augustine-1"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bishop of Hippo",
+          "passages": [
+            {
+              "text": "Augustine meant to live quietly with friends, in prayer and study. In 391 the people of Hippo pressed him to become a priest, and by 395 he was a bishop. He preached several times a week, cared for the poor and orphans, and founded monasteries.",
+              "sources": [
+                "ct-augustine",
+                "vatican-augustine-1"
+              ]
+            },
+            {
+              "text": "He argued with other Christians too. The Donatists held that the wider church had been spoiled by leaders who gave way under persecution. Pelagius taught that people could choose to do God’s will without his grace. Augustine answered that everyone depends on grace.",
+              "sources": [
+                "ct-augustine"
+              ]
+            },
+            {
+              "text": "After Rome was sacked in 410, some blamed the Christians for turning people from the old gods. The City of God was his reply, written over about twelve years.",
+              "sources": [
+                "ct-augustine"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "His last days",
+          "passages": [
+            {
+              "text": "In 430 Hippo was besieged by the Vandals. Augustine lay sick with a fever. He asked for the psalms of repentance to be copied in large letters and hung on the wall, so that he could read them from his bed.",
+              "sources": [
+                "vatican-augustine-1",
+                "vatican-augustine-2"
+              ]
+            },
+            {
+              "text": "His writings survived the fall of the city. They became one of the main pillars of the church in the West for the next thousand years.",
+              "sources": [
+                "ct-augustine"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

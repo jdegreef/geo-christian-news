@@ -16,8 +16,10 @@ from django.urls import reverse
 from django.utils import timezone
 
 from . import emails, feeds
+from .links import Linker
 from .management.commands import load_content
 from .models import (
+    Article,
     Chapter,
     ChildrensPage,
     Country,
@@ -243,6 +245,90 @@ class ContentTests(TestCase):
     def test_no_guides_in_a_language_without_them(self):
         self.assertEqual(self.client.get("/api/guides/?language=fr").json(), [])
         self.assertEqual(self.client.get("/api/guides/catholic/?language=fr").status_code, 404)
+
+    def test_every_line_of_an_article_has_a_source(self):
+        cards = self.client.get("/api/articles/").json()
+        self.assertEqual({c["kind"] for c in cards}, set(Article.Kind.values))
+        for card in cards:
+            with self.subTest(article=card["key"]):
+                self.assertIs(card["finished"], False)
+                body = self.client.get(f"/api/articles/{card['key']}/").json()
+                self.assertGreaterEqual(len(body["facts"]), 3)
+                self.assertTrue(body["sections"] and body["countries"])
+                lines = [p for section in body["sections"] for p in section["passages"]]
+                self.assertTrue(all(line["sources"] for line in [*body["facts"], *lines]))
+        found = Article.objects.first()
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            found.sections.first().passages.create(order=99, text="Unsourced")
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            found.facts.create(order=99, label="x", text="Unsourced")
+
+    def test_every_article_is_joined_to_the_rest_of_the_site(self):
+        names = [n for a in Article.objects.all() for n in [a.title, *a.names]]
+        self.assertEqual(len(names), len(set(names)), "One name can't mean two articles")
+        guides = set(Guide.objects.values_list("key", flat=True))
+        for article in Article.objects.all():
+            with self.subTest(article=article.key):
+                self.assertIn(article.tradition, {"", *guides})
+                body = self.client.get(f"/api/articles/{article.key}/").json()
+                self.assertEqual(bool(body["photo"]), bool(article.photo))
+                self.assertTrue(any(body["linked_from"].values()), "Nothing mentions it")
+                runs = [run for s in body["sections"] for p in s["passages"] for run in p["text"]]
+                links = [run["article"] for run in runs if run["article"]]
+                self.assertEqual(len(links), len(set(links)), "Only a first mention is a link")
+                self.assertNotIn(article.key, links)
+
+    def test_mentions_become_links_and_answer_what_links_here(self):
+        body = self.client.get("/api/articles/john-wesley/").json()
+        runs = [r for s in body["sections"] for p in s["passages"] for r in p["text"]]
+        self.assertIn({"text": "Martin Luther", "article": "martin-luther"}, runs)
+        self.assertIn("martin-luther", [p["key"] for p in body["people"]])
+        here = self.client.get("/api/articles/martin-luther/").json()["linked_from"]
+        self.assertIn({"key": "john-wesley", "title": "John Wesley"}, here["articles"])
+        self.assertIn("lutheran", [g["key"] for g in here["guides"]])
+        people = self.client.get("/api/countries/nigeria/history/").json()["people"]
+        self.assertIn(
+            "samuel-ajayi-crowther", [run["article"] for p in people for run in p["name"]]
+        )
+        histories = self.client.get("/api/articles/samuel-ajayi-crowther/").json()["linked_from"]
+        self.assertIn("nigeria", [h["slug"] for h in histories["histories"]])
+        countries = self.client.get("/api/countries/germany/").json()["articles"]
+        self.assertIn("martin-luther", [a["key"] for a in countries])
+
+    def test_a_name_must_match_whole_and_the_longest_name_wins(self):
+        linker = Linker("en")
+        self.assertEqual(
+            linker.keys("Copts, Mosaic law and Nommensens"), {"coptic-orthodox-church"}
+        )
+        self.assertEqual(linker.keys("Pope John Paul II"), {"john-paul-ii"})
+        text = "In 1521 Martin Luther spoke. Martin Luther wrote."
+        runs = linker.runs(text, set())
+        self.assertEqual("".join(run["text"] for run in runs), text)
+        self.assertEqual([run["article"] for run in runs], [None, "martin-luther", None])
+        self.assertEqual(Linker("fr").runs(text, set()), [{"text": text, "article": None}])
+
+    def test_news_and_the_articles_that_explain_it_link_both_ways(self):
+        story = Story.objects.get(key="archbishop-makhulu-dies")
+        chosen = story.articles.get()
+        story.background += " The Council of Nicaea met in 325."
+        story.save()
+        path = "/api/articles/council-of-nicaea/"
+        self.assertEqual(self.client.get(path).json()["stories"], [], "Drafts stay hidden")
+        story.reviewed_by = get_user_model().objects.create(username="checker")
+        story.reviewed_at, story.status = timezone.now(), Story.Status.PUBLISHED
+        story.save()
+        call_command("load_content", stdout=StringIO())
+        self.assertEqual(story.articles.get(), chosen, "A deploy keeps what editors chose")
+        shown = next(s for s in self.client.get("/api/news/").json() if s["key"] == story.key)
+        self.assertEqual(
+            {a["key"] for a in shown["articles"]}, {"desmond-tutu", "council-of-nicaea"}
+        )
+        self.assertEqual(self.client.get(path).json()["stories"][0]["key"], story.key)
+
+    def test_no_articles_in_a_language_without_them(self):
+        self.assertEqual(self.client.get("/api/articles/?language=fr").json(), [])
+        response = self.client.get("/api/articles/martin-luther/?language=fr")
+        self.assertEqual(response.status_code, 404)
 
     def test_no_history_page_in_a_language_without_one(self):
         self.assertEqual(
@@ -570,6 +656,10 @@ class SearchTests(TestCase):
         pages = [hit["page"] for hit in self.search("Azusa", type="guide")["hits"]]
         self.assertEqual(pages, ["guides/pentecostal"])
         self.assertEqual(self.search("nigeria pentecostal", type="guide")["hits"], [])
+
+    def test_an_article_is_found_by_any_of_its_names(self):
+        found = self.search("karol wojtyla", type="article")
+        self.assertEqual(found["hits"][0]["page"], "articles/john-paul-ii")
 
     def test_a_country_with_no_page_leads_to_its_region(self):
         hit = self.search("senegal")["hits"][0]

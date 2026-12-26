@@ -1,0 +1,115 @@
+{
+  "kind": "person",
+  "year": 1889,
+  "countries": [
+    "dr-congo"
+  ],
+  "tradition": "african-instituted",
+  "languages": {
+    "en": {
+      "title": "Simon Kimbangu",
+      "names": [],
+      "summary": "The Congolese preacher whose public work lasted six months and cost him thirty years in prison.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Probably September 1889, Nkamba, DR Congo",
+          "sources": [
+            "dacb-kimbangu-f"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "12 October 1951, in prison at Élisabethville (Lubumbashi)",
+          "sources": [
+            "dacb-kimbangu-f"
+          ]
+        },
+        {
+          "label": "Wife",
+          "text": "Marie Mwilu",
+          "sources": [
+            "dacb-kimbangu-f"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Kimbanguist Church, which bears his name",
+          "sources": [
+            "dacb-kimbangu"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A catechist from Nkamba",
+          "passages": [
+            {
+              "text": "Kimbangu went to a Baptist mission school, was baptised in 1915, and taught the faith in his village. Then he left for Kinshasa to look for work. One source says that he was trying to escape a call from God.",
+              "sources": [
+                "dacb-kimbangu",
+                "dacb-kimbangu-b",
+                "dacb-kimbangu-f"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Six months in 1921",
+          "passages": [
+            {
+              "text": "In March 1921 he had a vision in which a stranger gave him a Bible and told him to preach. He prayed for a sick child, and people said that the child was healed. By May thousands were walking to Nkamba.",
+              "sources": [
+                "dacb-kimbangu-f"
+              ]
+            },
+            {
+              "text": "He preached against witchcraft and told men to have only one wife. Work stopped on some plantations, and hospital beds emptied. The Belgian rulers feared an uprising.",
+              "sources": [
+                "dacb-kimbangu",
+                "dacb-kimbangu-b"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Thirty years",
+          "passages": [
+            {
+              "text": "He was arrested in September and sentenced to death on 3 October 1921. Baptist missionaries and some officials asked for mercy, and the king of Belgium changed the sentence to life in prison, with 120 lashes.",
+              "sources": [
+                "dacb-kimbangu-f",
+                "dacb-kimbangu-b"
+              ]
+            },
+            {
+              "text": "He was held about a thousand miles from home, cut off from his followers, until he died.",
+              "sources": [
+                "dacb-kimbangu-b",
+                "dacb-kimbangu"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "After him",
+          "passages": [
+            {
+              "text": "His followers went on meeting in secret. In the 1950s his youngest son, Joseph Diangienda, brought many of the groups together as the Kimbanguist Church.",
+              "sources": [
+                "dacb-kimbangu"
+              ]
+            },
+            {
+              "text": "Christians differ about him. To many he is a hero of faith and of freedom. Other churches in Congo object to later teaching that gives his family a place beside God.",
+              "sources": [
+                "dacb-kimbangu-f"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,4 +1,4 @@
-"""Search across countries, guides, regions, topics, news, facts, history and prayers.
+"""Search across countries, articles, guides, regions, topics, news, facts, history and prayers.
 
 Every search reads the live rows, so a story appears when it is published and
 is gone the moment it is taken down. Only the slow, pure step (splitting text
@@ -24,6 +24,7 @@ import snowballstemmer
 from django.conf import settings
 
 from .models import (
+    Article,
     Country,
     CountryText,
     DayPrayer,
@@ -37,7 +38,7 @@ from .models import (
     TopicText,
 )
 
-KINDS = ("country", "guide", "topic", "story", "fact", "history", "prayer")
+KINDS = ("country", "article", "guide", "topic", "story", "fact", "history", "prayer")
 MAX_QUERY = 100
 MAX_LIMIT = 500
 MAX_NAMED = 3
@@ -179,6 +180,22 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
         searched.append((BODY, kinds.get("guide", "")))
         items.append(
             Item("guide", None, set(), "", g.title, g.summary, searched, page=f"guides/{g.key}")
+        )
+    articles = Article.objects.filter(language=language).prefetch_related(
+        "facts", "sections__passages"
+    )
+    for a in articles:
+        body = " ".join(
+            [f"{f.label} {f.text}" for f in a.facts.all()]
+            + [p.text for section in a.sections.all() for p in section.passages.all()]
+        )
+        searched = [(TITLE, " ".join([a.title, *a.names])), (COUNTRY, a.summary), (BODY, body)]
+        searched.append((BODY, kinds.get("article", "")))
+        items.append(
+            Item(
+                *("article", None, set(), "", a.title, a.summary, searched),
+                page=f"articles/{a.key}",
+            )
         )
     place, index = None, 0
     entries = Entry.objects.filter(language=language).select_related("source", "country")

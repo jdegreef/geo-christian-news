@@ -1,0 +1,112 @@
+{
+  "kind": "person",
+  "year": 1858,
+  "countries": [
+    "india"
+  ],
+  "languages": {
+    "en": {
+      "title": "Pandita Ramabai",
+      "names": [],
+      "summary": "The Hindu scholar who became a Christian, spoke up for India’s widows, and opened a home that sheltered some 2,000 people.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1858",
+          "sources": [
+            "bu-ramabai"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1922",
+          "sources": [
+            "bu-ramabai"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Mukti mission at Kedgaon and a Bible in Marathi",
+          "sources": [
+            "bu-ramabai",
+            "ct-ramabai-guru"
+          ]
+        },
+        {
+          "label": "Wrote",
+          "text": "The High-Caste Hindu Woman (1887)",
+          "sources": [
+            "bu-ramabai"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A learned daughter",
+          "passages": [
+            {
+              "text": "Ramabai’s father was a wandering reciter of the Hindu epics. Her parents died in the famine of 1874. She and her brother went on with the same work, on the road.",
+              "sources": [
+                "bu-ramabai"
+              ]
+            },
+            {
+              "text": "In Calcutta in 1878 scholars were so struck by her learning that they gave her the titles Pandita and Sarasvati. She married a man of a much lower caste. Within two years he died of cholera, and she was a widow with a baby girl.",
+              "sources": [
+                "bu-ramabai"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Finding Christ",
+          "passages": [
+            {
+              "text": "In 1883 she went to England, hoping to study medicine, and was baptised there. Growing deafness closed the way to being a doctor. She turned to teaching, and to reform.",
+              "sources": [
+                "bu-ramabai"
+              ]
+            },
+            {
+              "text": "Her book The High-Caste Hindu Woman described how women were treated in the India she knew. It carried weight because she wrote from the inside.",
+              "sources": [
+                "bu-ramabai"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mukti",
+          "passages": [
+            {
+              "text": "With help from American supporters she opened a school for young widows in Bombay. It soon moved to Pune. In 1898 she opened a larger home at Kedgaon, called Mukti, which means salvation. By 1905 more than 2,000 people were in her care.",
+              "sources": [
+                "bu-ramabai",
+                "ct-ramabai"
+              ]
+            },
+            {
+              "text": "Later she went through a second conversion, to a more personal faith. A revival broke out at Mukti in 1905, a year before the one at Azusa Street in Los Angeles. When American Pentecostals came to visit, she welcomed them but did not take on all their teaching.",
+              "sources": [
+                "bu-ramabai",
+                "ct-ramabai"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Her last years",
+          "passages": [
+            {
+              "text": "She gave twelve years to translating the whole Bible into everyday Marathi, so that women could carry it from village to village. She finished checking the last pages only hours before she died in April 1922.",
+              "sources": [
+                "ct-ramabai-guru"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

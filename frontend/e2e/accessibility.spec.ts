@@ -5,6 +5,9 @@ import { expect, test, type Page } from '@playwright/test';
 const PAGES = [
 	'/',
 	'/about',
+	'/articles',
+	'/articles/athanasius-of-alexandria',
+	'/articles/council-of-chalcedon',
 	'/children',
 	'/compare',
 	'/countries',

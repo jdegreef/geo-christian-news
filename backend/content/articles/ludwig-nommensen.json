@@ -1,0 +1,125 @@
+{
+  "kind": "person",
+  "year": 1834,
+  "countries": [
+    "indonesia"
+  ],
+  "tradition": "lutheran",
+  "languages": {
+    "en": {
+      "title": "Ludwig Nommensen",
+      "names": [
+        "Ingwer Ludwig Nommensen",
+        "I.L. Nommensen",
+        "Nommensen"
+      ],
+      "summary": "The missionary whose lifetime among the Batak people of Sumatra left behind the largest Protestant church in Indonesia.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1834, Nordstrand, then under Denmark",
+          "sources": [
+            "bu-nommensen"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1918, Sumatra",
+          "sources": [
+            "bu-nommensen",
+            "wcc-batak"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Batak church and the Batak New Testament",
+          "sources": [
+            "bu-nommensen"
+          ]
+        },
+        {
+          "label": "Also called",
+          "text": "The apostle to the Batak",
+          "sources": [
+            "wcc-batak"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Among the Batak",
+          "passages": [
+            {
+              "text": "The Batak of North Sumatra had firmly turned away earlier missionaries. Nommensen, sent by the Rhenish Mission in Germany, settled in the Silindung valley and baptised his first converts in 1865.",
+              "sources": [
+                "wcc-batak",
+                "bu-nommensen"
+              ]
+            },
+            {
+              "text": "Sources give his arrival as 1862 or 1864. The first is when he reached Sumatra, and the second seems to be when he began among the Batak.",
+              "sources": [
+                "bu-nommensen",
+                "wcc-batak"
+              ]
+            },
+            {
+              "text": "A chief, Pontas Lumbantobing, became his friend and protected the mission when the traditional priests opposed it.",
+              "sources": [
+                "bu-nommensen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A church for a people",
+          "passages": [
+            {
+              "text": "Nommensen relied on Batak workers from early on. A school for Batak evangelists opened in 1868, and a church order was in place by 1881.",
+              "sources": [
+                "wcc-batak",
+                "bu-nommensen"
+              ]
+            },
+            {
+              "text": "He translated Luther’s Small Catechism and the New Testament into Batak.",
+              "sources": [
+                "bu-nommensen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it cost",
+          "passages": [
+            {
+              "text": "He and his first wife lost two children in Indonesia, and he outlived both of his wives. A son was murdered in Sumatra in 1901, and another died in the First World War.",
+              "sources": [
+                "bu-nommensen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he left",
+          "passages": [
+            {
+              "text": "When he died in 1918 the church had 180,000 members, 34 pastors and 788 teacher-preachers. It has governed itself fully since 1940.",
+              "sources": [
+                "bu-nommensen",
+                "wcc-batak"
+              ]
+            },
+            {
+              "text": "Today the Protestant Christian Batak Church, known as the HKBP, is the largest Protestant church in Indonesia. A university bears Nommensen’s name.",
+              "sources": [
+                "wcc-batak"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

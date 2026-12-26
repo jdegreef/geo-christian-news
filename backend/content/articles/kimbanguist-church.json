@@ -1,0 +1,112 @@
+{
+  "kind": "church",
+  "year": 1956,
+  "countries": [
+    "dr-congo"
+  ],
+  "tradition": "african-instituted",
+  "languages": {
+    "en": {
+      "title": "The Kimbanguist Church",
+      "names": [
+        "Kimbanguist Church",
+        "Kimbanguists"
+      ],
+      "summary": "A Congolese church, born under a ban, that became one of the largest founded in Africa.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1950s, from the movement of 1921",
+          "sources": [
+            "dacb-kimbangu",
+            "dacb-kimbangu-f"
+          ]
+        },
+        {
+          "label": "Holy city",
+          "text": "Nkamba, called New Jerusalem",
+          "sources": [
+            "dacb-kimbangu-b"
+          ]
+        },
+        {
+          "label": "First leader",
+          "text": "Joseph Diangienda",
+          "sources": [
+            "dacb-kimbangu"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "Claims range from three to five million, in sources of different dates",
+          "sources": [
+            "dacb-kimbangu",
+            "dacb-kimbangu-f"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "An underground church",
+          "passages": [
+            {
+              "text": "Simon Kimbangu preached for six months in 1921 and spent the rest of his life in prison. The Belgian authorities went on punishing his followers, and the movement lived in secret.",
+              "sources": [
+                "dacb-kimbangu"
+              ]
+            },
+            {
+              "text": "In the 1950s his youngest son joined many of the groups into one church. Its full name is the Church of Jesus Christ on Earth by the Prophet Simon Kimbangu. The ban ended as Congo became independent in 1960.",
+              "sources": [
+                "dacb-kimbangu",
+                "dacb-kimbangu-f"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How it lives",
+          "passages": [
+            {
+              "text": "Kimbanguists read the Bible constantly and reject witchcraft and polygamy. They raise their own money, so as not to depend on donors from abroad.",
+              "sources": [
+                "dacb-kimbangu-f",
+                "dacb-kimbangu"
+              ]
+            },
+            {
+              "text": "It was the first of the African independent churches to open a school of theology.",
+              "sources": [
+                "dacb-kimbangu-b"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In and out of the wider church",
+          "passages": [
+            {
+              "text": "In 1969 it became the first church of its kind to be a full member of the World Council of Churches.",
+              "sources": [
+                "dacb-kimbangu"
+              ]
+            },
+            {
+              "text": "Its teaching later moved away from other churches. Official teaching came to say that the Holy Trinity took flesh in Kimbangu’s three sons. The Protestant Church in Congo stopped recognising it as a Christian church in 2002, and the Catholic Church in Congo suspended spiritual ecumenism with it in 2004.",
+              "sources": [
+                "dacb-kimbangu-f"
+              ]
+            },
+            {
+              "text": "In 2021 the World Council of Churches ended its membership for theological reasons, after a process that began in 2016. Older books and web pages may still list it as a member.",
+              "sources": [
+                "wcc-kimbanguist-2021"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

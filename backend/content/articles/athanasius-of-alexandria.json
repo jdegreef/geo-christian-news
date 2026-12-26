@@ -1,0 +1,121 @@
+{
+  "kind": "person",
+  "year": 296,
+  "countries": [
+    "egypt"
+  ],
+  "tradition": "oriental-orthodox",
+  "languages": {
+    "en": {
+      "title": "Athanasius of Alexandria",
+      "names": [
+        "Athanasius"
+      ],
+      "summary": "The bishop of Alexandria who was driven from his city again and again for insisting that Jesus is truly God.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 296 to 300, Alexandria, Egypt",
+          "sources": [
+            "dacb-athanasius",
+            "vatican-athanasius"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "2 May 373",
+          "sources": [
+            "vatican-athanasius"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Bishop of Alexandria from 328",
+          "sources": [
+            "vatican-athanasius"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "On the Incarnation and The Life of Anthony",
+          "sources": [
+            "vatican-athanasius"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A young man at a great council",
+          "passages": [
+            {
+              "text": "Athanasius grew up in Alexandria. Bishop Alexander took him into his household and made him his secretary and deacon. Some of his teachers had been killed in the persecution of 311.",
+              "sources": [
+                "dacb-athanasius"
+              ]
+            },
+            {
+              "text": "He went with his bishop to the Council of Nicaea in 325. The council answered Arius, an Alexandrian priest who taught that the Son of God was a created being. Athanasius probably had no great part in the debate, but he gave the rest of his life to defending its answer.",
+              "sources": [
+                "vatican-athanasius",
+                "dacb-athanasius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Against the world",
+          "passages": [
+            {
+              "text": "He became bishop of Alexandria in 328. The quarrel over Arius had not ended, and emperors took sides in it. Between 336 and 366 Athanasius had to leave his city at least five times, and he spent 17 years in exile.",
+              "sources": [
+                "vatican-athanasius"
+              ]
+            },
+            {
+              "text": "People later summed him up in a Latin phrase, Athanasius contra mundum: Athanasius against the world.",
+              "sources": [
+                "dacb-athanasius"
+              ]
+            },
+            {
+              "text": "He could be hard on opponents. One modern biography says he treated a rival Egyptian group, the Meletians, harshly, and they complained of him to the emperor.",
+              "sources": [
+                "dacb-athanasius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he wrote",
+          "passages": [
+            {
+              "text": "On the Incarnation explains why God became human. In Jesus, he said, God has made himself known and has broken the power of death, like straw in a fire.",
+              "sources": [
+                "vatican-athanasius"
+              ]
+            },
+            {
+              "text": "His Life of Anthony told the story of a hermit in the Egyptian desert. It was soon translated into Latin, and helped to spread the monastic life in East and West. Augustine of Hippo wrote in his Confessions of two officials whose lives it changed.",
+              "sources": [
+                "vatican-athanasius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A bishop for Ethiopia",
+          "passages": [
+            {
+              "text": "When Frumentius came from Aksum to ask for a bishop, Athanasius consecrated Frumentius himself. For some sixteen centuries afterwards, the Ethiopian church received its bishops from Alexandria.",
+              "sources": [
+                "dacb-frumentius"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "photo": "egypt/cairo-st-marks-cathedral"
+}

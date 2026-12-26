@@ -2,6 +2,7 @@
 	import BarChart from '#lib/BarChart.svelte';
 	import Cite from '#lib/Cite.svelte';
 	import Contents from '#lib/Contents.svelte';
+	import Linked from '#lib/Linked.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import QuestionList from '#lib/QuestionList.svelte';
@@ -63,8 +64,8 @@
 		{#each guide.sections as section, i (i)}
 			<section id="part-{i}" class="words">
 				<h2>{section.title}</h2>
-				{#each section.passages as passage (passage.text)}
-					<p>{passage.text}<Cite sources={passage.sources} {references} /></p>
+				{#each section.passages as passage (passage)}
+					<p><Linked words={passage.text} /><Cite sources={passage.sources} {references} /></p>
 				{/each}
 				{#if section.chart}
 					<figure class="card">

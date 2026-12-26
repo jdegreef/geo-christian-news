@@ -43,6 +43,7 @@
 						<li><a href={localizeHref(`/guides/${key}`)}>{title}</a></li>
 					{/each}
 					<li><a class="all" href={localizeHref('/guides')}>{m.guides_all()}</a></li>
+					<li><a class="all" href={localizeHref('/articles')}>{m.articles_all()}</a></li>
 				</ul>
 			</nav>
 		</div>

@@ -1,18 +1,27 @@
 import { api } from '#lib/server/api.ts';
 import { SITE_HOST } from '#lib/site.ts';
-import type { ChildrensCard, CountryCard, GuideCard, RegionCard, TopicCard } from '#lib/types.ts';
+import type {
+	ArticleCard,
+	ChildrensCard,
+	CountryCard,
+	GuideCard,
+	RegionCard,
+	TopicCard
+} from '#lib/types.ts';
 
 /** Lists finished pages only. Unfinished ones also carry a noindex tag. */
 export const GET = async ({ fetch }) => {
-	const [countries, children, guides, regions, topics] = await Promise.all([
+	const [countries, children, guides, articles, regions, topics] = await Promise.all([
 		api<CountryCard[]>(fetch, 'countries/'),
 		api<ChildrensCard[]>(fetch, 'children/'),
 		api<GuideCard[]>(fetch, 'guides/'),
+		api<ArticleCard[]>(fetch, 'articles/'),
 		api<RegionCard[]>(fetch, 'regions/'),
 		api<TopicCard[]>(fetch, 'topics/')
 	]);
 	const finished = children.filter((c) => c.finished);
 	const read = guides.filter((g) => g.finished);
+	const checked = articles.filter((a) => a.finished);
 	const paths = [
 		'/',
 		'/about',
@@ -26,6 +35,8 @@ export const GET = async ({ fetch }) => {
 		...finished.map((c) => `/countries/${c.slug}/children`),
 		...(read.length ? ['/guides'] : []),
 		...read.map((g) => `/guides/${g.key}`),
+		...(checked.length ? ['/articles'] : []),
+		...checked.map((a) => `/articles/${a.key}`),
 		...regions.filter((r) => r.finished).map((r) => `/regions/${r.slug}`),
 		...(topics.some((t) => t.finished) ? ['/topics'] : []),
 		...topics.filter((t) => t.finished).map((t) => `/topics/${t.slug}`)

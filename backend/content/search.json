@@ -8,6 +8,7 @@
       "who", "why", "will", "with"
     ],
     "kinds": {
+      "article": "article articles biography",
       "guide": "guide guides explained",
       "topic": "region regions",
       "story": "news stories",

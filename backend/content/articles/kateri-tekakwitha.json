@@ -1,0 +1,110 @@
+{
+  "kind": "person",
+  "year": 1656,
+  "countries": [
+    "united-states",
+    "canada"
+  ],
+  "tradition": "catholic",
+  "languages": {
+    "en": {
+      "title": "Kateri Tekakwitha",
+      "names": [
+        "Saint Kateri"
+      ],
+      "summary": "A young Mohawk woman who held to her faith alone, and became the first Indigenous woman of North America to be named a saint.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1656, in what is now New York State",
+          "sources": [
+            "vatican-kateri"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1680, near Montreal",
+          "sources": [
+            "vatican-news-canada",
+            "vatican-kateri"
+          ]
+        },
+        {
+          "label": "People",
+          "text": "Mohawk, with an Algonquin mother",
+          "sources": [
+            "vatican-kateri"
+          ]
+        },
+        {
+          "label": "Named a saint",
+          "text": "21 October 2012",
+          "sources": [
+            "vatican-kateri-2012"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Mohawk and Algonquin",
+          "passages": [
+            {
+              "text": "Her father was a Mohawk chief who was not baptised. Her mother was an Algonquin Christian, who taught her to pray and to sing hymns.",
+              "sources": [
+                "vatican-kateri"
+              ]
+            },
+            {
+              "text": "When she was four, smallpox killed her parents and her little brother. She lived, with scars on her face and damaged sight.",
+              "sources": [
+                "vatican-kateri"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Baptised at Easter",
+          "passages": [
+            {
+              "text": "She was baptised on Easter Sunday 1676. Some around her answered with anger, and even threats to kill her. She left for a Jesuit mission near Montreal, where other Mohawk Christians were living.",
+              "sources": [
+                "vatican-kateri"
+              ]
+            },
+            {
+              "text": "There she went to Mass every morning, taught children to pray, and cared for the sick and the old.",
+              "sources": [
+                "vatican-kateri"
+              ]
+            },
+            {
+              "text": "On 25 March 1679 she made a private vow to remain unmarried and give her life to God. She died the next year, aged 24.",
+              "sources": [
+                "vatican-kateri",
+                "vatican-kateri-2012"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How she is remembered",
+          "passages": [
+            {
+              "text": "In 2012 Pope Benedict XVI declared her a saint. He said that in her faith and culture enriched each other.",
+              "sources": [
+                "vatican-kateri-2012"
+              ]
+            },
+            {
+              "text": "Her story also belongs to a painful history. In 2022 Pope Francis went to Canada and asked forgiveness for the harm that many Christians did to Indigenous peoples, above all in residential schools.",
+              "sources": [
+                "vatican-maskwacis"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "kind": "person",
+  "year": 240,
+  "countries": [
+    "armenia"
+  ],
+  "tradition": "oriental-orthodox",
+  "languages": {
+    "en": {
+      "title": "Gregory the Illuminator",
+      "names": [
+        "Saint Gregory the Illuminator",
+        "St Gregory the Illuminator"
+      ],
+      "summary": "The prisoner who, in Armenian tradition, came out of a pit to baptise a king and a nation.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Lived",
+          "text": "3rd and 4th centuries",
+          "sources": [
+            "vatican-armenia"
+          ]
+        },
+        {
+          "label": "Raised in",
+          "text": "Caesarea in Cappadocia",
+          "sources": [
+            "vatican-armenia"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The conversion of Armenia, traditionally in 301",
+          "sources": [
+            "vatican-armenia",
+            "wcc-etchmiadzin"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The story Armenians tell",
+          "passages": [
+            {
+              "text": "What we know of Gregory comes mostly from Agathangelos, an early historian whose account mixes history with symbol and legend.",
+              "sources": [
+                "vatican-armenia"
+              ]
+            },
+            {
+              "text": "It says that King Tiridates III ordered Gregory to sacrifice to the goddess Anahit. He refused, saying there is only one Creator. He was tortured and thrown into a deep pit full of snakes, where he lived for 13 years. A widow secretly brought him food.",
+              "sources": [
+                "vatican-armenia"
+              ]
+            },
+            {
+              "text": "Meanwhile the king had a young Christian woman, Hripsime, and her companions put to death. The story says that he then lost his human form, and was healed when Gregory was set free and prayed for him.",
+              "sources": [
+                "vatican-armenia"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A nation is baptised",
+          "passages": [
+            {
+              "text": "Tiridates became a Christian with his family and army, and made Christianity the religion of his kingdom. Gregory was made a bishop, and travelled the land with the king. They built churches, and they also destroyed the old places of worship.",
+              "sources": [
+                "vatican-armenia"
+              ]
+            },
+            {
+              "text": "Tradition dates this to 301, before the Roman Empire took the same step. It makes Armenia the first officially Christian nation. Christians had been there much earlier: Armenians look back to the apostles Thaddeus and Bartholomew.",
+              "sources": [
+                "vatican-armenia",
+                "wcc-etchmiadzin"
+              ]
+            },
+            {
+              "text": "Gregory saw a vision of Christ, and a church was built on the spot. Its name, Etchmiadzin, means “the place where the Only-begotten came down”. It is still the centre of the Armenian Apostolic Church.",
+              "sources": [
+                "vatican-armenia",
+                "wcc-etchmiadzin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "After Gregory",
+          "passages": [
+            {
+              "text": "Gregory went to live as a hermit in the desert. His youngest son, Aristakes, led the church after him and sat at the Council of Nicaea.",
+              "sources": [
+                "vatican-armenia"
+              ]
+            },
+            {
+              "text": "About a century later the monk Mesrop Mashtots created an alphabet for Armenian, so that the Bible could be read in it. That alphabet is still in use.",
+              "sources": [
+                "vatican-armenia",
+                "wcc-etchmiadzin"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "photo": "armenia/khor-virap-mount-ararat"
+}

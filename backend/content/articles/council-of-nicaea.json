@@ -1,0 +1,139 @@
+{
+  "kind": "event",
+  "year": 325,
+  "countries": [
+    "turkey"
+  ],
+  "languages": {
+    "en": {
+      "title": "The Council of Nicaea",
+      "names": [
+        "Council of Nicaea",
+        "Nicene Creed",
+        "Council of Nicea"
+      ],
+      "summary": "The gathering of bishops in 325 that gave Christians the words “true God from true God”.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "When",
+          "text": "325",
+          "sources": [
+            "vatican-nicaea"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "Nicaea, in what is now Türkiye",
+          "sources": [
+            "vatican-nicaea",
+            "ct-nicaea"
+          ]
+        },
+        {
+          "label": "Called by",
+          "text": "The emperor Constantine",
+          "sources": [
+            "vatican-nicaea"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Nicene Creed",
+          "sources": [
+            "vatican-nicaea"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Why it was called",
+          "passages": [
+            {
+              "text": "Arius, a priest in Alexandria, taught that the Son of God was more than any other creature but less than God, and that there was a time when he did not exist. His bishop, Alexander, disagreed, and the quarrel spread.",
+              "sources": [
+                "vatican-nicaea",
+                "ct-nicaea"
+              ]
+            },
+            {
+              "text": "The emperor Constantine wanted peace in his empire. He called the bishops together, and paid for their journeys.",
+              "sources": [
+                "ct-nicaea",
+                "vatican-nicaea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Who came",
+          "passages": [
+            {
+              "text": "Only a few years before, emperors had been persecuting the church. Some of the bishops still carried the scars.",
+              "sources": [
+                "ct-nicaea",
+                "vatican-nicaea"
+              ]
+            },
+            {
+              "text": "Accounts of the number differ. Tradition speaks of 318 fathers. One modern account says about 220 bishops, and about 300 people when deacons are counted. Nearly all came from the East.",
+              "sources": [
+                "vatican-nicaea",
+                "ct-nicaea"
+              ]
+            },
+            {
+              "text": "Athanasius of Alexandria was there as a young deacon. So was Aristakes, a son of Gregory the Illuminator.",
+              "sources": [
+                "vatican-athanasius",
+                "vatican-armenia"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What they said",
+          "passages": [
+            {
+              "text": "The council confessed that Jesus is “begotten, not made, consubstantial with the Father”. The Greek word behind it, homoousios, means “of the same substance”. It is not in the Bible. The bishops chose it to make plain what they believed the Bible teaches.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            },
+            {
+              "text": "All but two of the bishops agreed to the creed.",
+              "sources": [
+                "ct-nicaea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What came after",
+          "passages": [
+            {
+              "text": "The council did not end the argument. Later emperors often sided with the followers of Arius, and bishops on both sides were sent into exile.",
+              "sources": [
+                "vatican-nicaea",
+                "ct-nicaea"
+              ]
+            },
+            {
+              "text": "A second council, at Constantinople in 381, added the words about the Holy Spirit. That fuller creed is the one most churches say today, and it is shared by Catholics, Orthodox and the churches of the Reformation. The Council of Chalcedon took up the next question in 451: how Jesus can be both God and human.",
+              "sources": [
+                "vatican-nicaea",
+                "ct-chalcedon"
+              ]
+            },
+            {
+              "text": "In 2025 Christians marked 1,700 years since the council. Pope Leo XIV wrote a letter for it as he prepared to visit Türkiye.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

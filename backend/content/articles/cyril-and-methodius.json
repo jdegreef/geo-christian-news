@@ -1,0 +1,115 @@
+{
+  "kind": "person",
+  "year": 815,
+  "countries": [
+    "greece",
+    "bulgaria",
+    "czechia"
+  ],
+  "languages": {
+    "en": {
+      "title": "Cyril and Methodius",
+      "names": [
+        "Saints Cyril and Methodius"
+      ],
+      "summary": "Two brothers from Thessalonica who gave the Slavs the Bible and worship in their own language, and an alphabet to write them in.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 815 (Methodius) and 826 or 827 (Cyril), Thessalonica",
+          "sources": [
+            "vatican-cyril-methodius"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "14 February 869 (Cyril) and 6 April 885 (Methodius)",
+          "sources": [
+            "vatican-cyril-methodius"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The first Slavonic alphabet, Bible and liturgy",
+          "sources": [
+            "vatican-cyril-methodius"
+          ]
+        },
+        {
+          "label": "Also called",
+          "text": "Apostles to the Slavs",
+          "sources": [
+            "vatican-cyril-methodius"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Two brothers",
+          "passages": [
+            {
+              "text": "Their father was an official of the Byzantine empire in Thessalonica. Cyril, the youngest of seven, learned Slavonic as a child. He became such a respected teacher in Constantinople that people called him the Philosopher. Methodius left a career in government to become a monk.",
+              "sources": [
+                "vatican-cyril-methodius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A request from Moravia",
+          "passages": [
+            {
+              "text": "Prince Ratislav of Moravia wrote to the emperor for help. His people had become Christians, he said, but they had no teacher who could explain the faith in their own language. The brothers were sent.",
+              "sources": [
+                "vatican-cyril-methodius"
+              ]
+            },
+            {
+              "text": "They prepared an alphabet for Slavonic, called Glagolitic, and began to translate the Gospels, the Psalms and the liturgy. A later form of the alphabet was named Cyrillic, after Cyril.",
+              "sources": [
+                "vatican-cyril-methodius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Three languages, or every language?",
+          "passages": [
+            {
+              "text": "Frankish clergy were already at work in Moravia and resented the newcomers. In Venice the brothers met people who said that God should be praised in only three languages: Hebrew, Greek and Latin. They strongly disagreed.",
+              "sources": [
+                "vatican-cyril-methodius"
+              ]
+            },
+            {
+              "text": "In Rome Pope Adrian II took their side. Slavonic books were laid on the altar of St Mary Major, and the liturgy was sung in Slavonic in St Peter’s.",
+              "sources": [
+                "vatican-cyril-methodius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A mission that nearly failed",
+          "passages": [
+            {
+              "text": "Cyril died in Rome in 869, asking his brother not to give up the work. Methodius went back as a bishop and was imprisoned by his opponents until 873. When he died, some of his followers were jailed and others were sold as slaves.",
+              "sources": [
+                "vatican-cyril-methodius"
+              ]
+            },
+            {
+              "text": "Those who escaped were welcomed in Bulgaria. From there Slavonic books and worship spread, as far as the land of the Rus, where they served the church after the baptism of Rus in 988. Pope John Paul II, himself a Slav, named the brothers patron saints of Europe in 1980.",
+              "sources": [
+                "vatican-cyril-methodius",
+                "ct-rus"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "photo": "greece/thessaloniki-church-interior"
+}

@@ -1,0 +1,122 @@
+{
+  "kind": "person",
+  "year": 1860,
+  "countries": [
+    "liberia",
+    "ivory-coast",
+    "ghana"
+  ],
+  "tradition": "african-instituted",
+  "languages": {
+    "en": {
+      "title": "William Wadé Harris",
+      "names": [
+        "William Wade Harris",
+        "Prophet Harris",
+        "Wadé Harris"
+      ],
+      "summary": "The prophet who walked along the coast of West Africa with a cross and a Bible, and saw more than 100,000 people baptised.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1860, near Cape Palmas, Liberia",
+          "sources": [
+            "dacb-harris"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "April 1929, Liberia",
+          "sources": [
+            "dacb-harris"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "His journey through Ivory Coast and Ghana, 1913 to 1915",
+          "sources": [
+            "dacb-harris"
+          ]
+        },
+        {
+          "label": "People",
+          "text": "Glebo",
+          "sources": [
+            "dacb-harris"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Teacher and rebel",
+          "passages": [
+            {
+              "text": "Harris grew up in a Glebo village. An uncle who was a Methodist pastor taught him to read. He was converted at about 21, and later worked for the Episcopal church as a teacher and catechist.",
+              "sources": [
+                "dacb-harris"
+              ]
+            },
+            {
+              "text": "He came to side with his own people against the Liberian government. In 1909 he was jailed for treason. In prison in 1910 he had a vision, and believed that God had called him to be a prophet.",
+              "sources": [
+                "dacb-harris"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The long walk",
+          "passages": [
+            {
+              "text": "On 27 July 1913 he crossed the river into Ivory Coast with two women who sang. He wore a white robe and carried a staff topped with a cross, a Bible and a bowl for baptising.",
+              "sources": [
+                "dacb-harris"
+              ]
+            },
+            {
+              "text": "In village after village he called people to burn their religious objects and turn to the one God. He baptised them, and taught them the Ten Commandments and the Lord’s Prayer. They worshipped in their own languages, with their own music.",
+              "sources": [
+                "dacb-harris"
+              ]
+            },
+            {
+              "text": "More than 100,000 people were baptised in about 18 months. Catholic missionaries in the same place had won about 2,000 in more than 15 years.",
+              "sources": [
+                "dacb-harris"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sent away",
+          "passages": [
+            {
+              "text": "The French rulers had first been glad of his influence. When war came in 1914 they grew afraid of a movement they did not control. Harris and his companions were beaten, jailed, and in January 1915 put out of the colony.",
+              "sources": [
+                "dacb-harris"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What grew from it",
+          "passages": [
+            {
+              "text": "He had told people to wait for teachers with the Bible. When British Methodists arrived in 1924, they found congregations already there, and wrote down more than 32,000 names in 16 months. The Catholic church grew quickly too.",
+              "sources": [
+                "dacb-harris"
+              ]
+            },
+            {
+              "text": "Others formed the Harrist Church, which holds its services in local languages and keeps his cross, bowl and white robes. Harris himself died poor. He left almost nothing in writing.",
+              "sources": [
+                "dacb-harris"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

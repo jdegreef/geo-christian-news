@@ -435,6 +435,109 @@ class GuidePassage(models.Model):
         return self.text[:60]
 
 
+class Article(models.Model):
+    """A page about one person, church or event, as in an encyclopedia.
+
+    Its title and ``names`` are looked for in the site's other text, which then links here
+    (see ``links.py``). It keeps its row when content is loaded, because editors may have
+    given it to a story. Its own ``finished`` decides if search engines may list it.
+    """
+
+    class Kind(models.TextChoices):
+        PERSON = "person", "Person"
+        CHURCH = "church", "Church or movement"
+        EVENT = "event", "Event"
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    kind = models.CharField(max_length=10, choices=Kind.choices)
+    year = models.PositiveSmallIntegerField(
+        help_text="Only puts articles in order: roughly when the person was born or it began."
+    )
+    title = models.CharField(max_length=120)
+    names = models.JSONField(
+        default=list, blank=True, help_text="Other names that mean this and nothing else."
+    )
+    summary = models.TextField(help_text="Opens the page. Its facts and sections are sourced.")
+    countries = models.ManyToManyField(Country, blank=True, related_name="articles")
+    tradition = models.SlugField(
+        blank=True, help_text="The guide to its family of churches, such as lutheran."
+    )
+    photo = models.CharField(
+        max_length=100, blank=True, help_text='A photo we hold, as "ghana/kumasi-wesley".'
+    )
+    finished = models.BooleanField(
+        default=False, help_text="Search engines may list this page. Set in its content file."
+    )
+
+    class Meta:
+        ordering = ["year", "title"]
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_article_per_language"),
+        ]
+
+    def __str__(self):
+        return f"{self.title} ({self.language})"
+
+
+class ArticleFact(models.Model):
+    """A line of an article's facts box. ``source`` is required; ``also`` holds further ones."""
+
+    article = models.ForeignKey(Article, on_delete=models.CASCADE, related_name="facts")
+    order = models.PositiveSmallIntegerField()
+    label = models.CharField(max_length=50)
+    text = models.CharField(max_length=200)
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="article_facts")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_article_facts")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["article", "order"], name="one_article_fact_per_place")
+        ]
+
+    def __str__(self):
+        return f"{self.label}: {self.text}"
+
+
+class ArticleSection(models.Model):
+    article = models.ForeignKey(Article, on_delete=models.CASCADE, related_name="sections")
+    order = models.PositiveSmallIntegerField()
+    title = models.CharField(max_length=120)
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["article", "order"], name="one_article_section_per_place"
+            )
+        ]
+
+    def __str__(self):
+        return self.title
+
+
+class ArticlePassage(models.Model):
+    """A paragraph of an article. ``source`` is required; ``also`` holds any further ones."""
+
+    section = models.ForeignKey(ArticleSection, on_delete=models.CASCADE, related_name="passages")
+    order = models.PositiveSmallIntegerField()
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="article_passages")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_article_passages")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["section", "order"], name="one_article_passage_per_place"
+            )
+        ]
+
+    def __str__(self):
+        return self.text[:60]
+
+
 class Milestone(models.Model):
     """A moment in the spread of Christianity, for the animated map.
 
@@ -667,6 +770,12 @@ class Story(models.Model):
     language = models.CharField(max_length=10)
     countries = models.ManyToManyField(Country, related_name="stories")
     topics = models.ManyToManyField(Topic, blank=True, related_name="stories")
+    articles = models.ManyToManyField(
+        Article,
+        blank=True,
+        related_name="stories",
+        help_text="Articles that explain this story. Any it mentions by name are added for you.",
+    )
     date = models.DateField()
     headline = models.CharField(max_length=200)
     summary = models.TextField(help_text="What happened, and who says so.")

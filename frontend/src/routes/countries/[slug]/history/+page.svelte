@@ -1,6 +1,7 @@
 <script lang="ts">
 	import Cite from '#lib/Cite.svelte';
 	import Contents from '#lib/Contents.svelte';
+	import Linked from '#lib/Linked.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
@@ -71,8 +72,8 @@
 						</figcaption>
 					</figure>
 				{/if}
-				{#each chapter.passages as passage (passage.text)}
-					<p>{passage.text}<Cite sources={passage.sources} {references} /></p>
+				{#each chapter.passages as passage (passage)}
+					<p><Linked words={passage.text} /><Cite sources={passage.sources} {references} /></p>
 				{/each}
 			</section>
 		{/each}
@@ -95,11 +96,11 @@
 			<section id="people">
 				<h2>{m.history_people()}</h2>
 				<ul class="people">
-					{#each history.people as person, i (person.name)}
+					{#each history.people as person, i (i)}
 						<li class="card" id="person-{i}">
-							<h3>{person.name}</h3>
+							<h3><Linked words={person.name} /></h3>
 							{#if person.years}<p class="small muted">{person.years}</p>{/if}
-							<p>{person.text}<Cite sources={[person.source]} {references} /></p>
+							<p><Linked words={person.text} /><Cite sources={[person.source]} {references} /></p>
 						</li>
 					{/each}
 				</ul>

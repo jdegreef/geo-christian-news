@@ -1,0 +1,108 @@
+{
+  "kind": "person",
+  "year": 1955,
+  "countries": [
+    "united-states",
+    "peru"
+  ],
+  "tradition": "catholic",
+  "languages": {
+    "en": {
+      "title": "Leo XIV",
+      "names": [
+        "Pope Leo XIV",
+        "Robert Prevost"
+      ],
+      "summary": "The first pope from the United States, who spent much of his life as a missionary in Peru.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "14 September 1955, Chicago",
+          "sources": [
+            "vatican-leo-xiv"
+          ]
+        },
+        {
+          "label": "Birth name",
+          "text": "Robert Francis Prevost",
+          "sources": [
+            "vatican-leo-xiv"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Pope since 8 May 2025",
+          "sources": [
+            "vatican-leo-xiv"
+          ]
+        },
+        {
+          "label": "Religious order",
+          "text": "Order of Saint Augustine",
+          "sources": [
+            "vatican-leo-xiv"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "From Chicago",
+          "passages": [
+            {
+              "text": "He is the youngest of three brothers. His father was a teacher and headmaster, and his mother a librarian. He took a degree in mathematics before joining the Augustinians in 1977, and was ordained a priest in 1982.",
+              "sources": [
+                "vatican-leo-xiv"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Missionary in Peru",
+          "passages": [
+            {
+              "text": "He first went to the mission of Chulucanas, in Peru, in 1985. From 1988 he spent about ten years in Trujillo, where he trained young Augustinians, taught, and served in parishes on the side.",
+              "sources": [
+                "vatican-leo-xiv"
+              ]
+            },
+            {
+              "text": "From 2001 to 2013 he led the Augustinian order around the world. Pope Francis then sent him back to Peru, as bishop of Chiclayo, and he became a citizen of Peru in 2015.",
+              "sources": [
+                "vatican-leo-xiv"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Rome",
+          "passages": [
+            {
+              "text": "In 2023 Pope Francis called him to Rome to lead the office that helps to choose bishops, and made him a cardinal. He was elected pope on 8 May 2025.",
+              "sources": [
+                "vatican-leo-xiv"
+              ]
+            },
+            {
+              "text": "He is the first Augustinian pope. His motto comes from a sermon by Augustine of Hippo: though Christians are many, in the one Christ they are one.",
+              "sources": [
+                "vatican-leo-xiv"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Nicaea",
+          "passages": [
+            {
+              "text": "In November 2025, before travelling to Türkiye, he wrote a letter for the 1,700th anniversary of the Council of Nicaea. He called its creed the common heritage of Christians.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
