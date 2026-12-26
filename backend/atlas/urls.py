@@ -11,5 +11,6 @@ urlpatterns = [
     path("subscribe/confirm/", views.confirm),
     path("facts/", views.facts),
     path("countries/<slug:slug>/", views.country),
+    path("news/", views.news),
     path("search/", views.search),
 ]

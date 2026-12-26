@@ -3,6 +3,7 @@
 	import CountryCards from '#lib/CountryCards.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
+	import StoryList from '#lib/StoryList.svelte';
 	import { localDay } from '#lib/dates.svelte.ts';
 	import { turnOn } from '#lib/prayer.ts';
 	import { m } from '#lib/paraglide/messages.js';
@@ -23,6 +24,18 @@
 		<a class="btn clear" href={localizeHref('/pray')}>{m.home_pray()}</a>
 	</div>
 </PhotoHero>
+
+{#if data.news.length}
+	<section class="section">
+		<div class="col">
+			<div class="section-head">
+				<h2>{m.news_latest()}</h2>
+				<a href={localizeHref('/news')}>{m.news_all()}</a>
+			</div>
+			<StoryList stories={data.news} places />
+		</div>
+	</section>
+{/if}
 
 <section class="section">
 	<div class="col">
