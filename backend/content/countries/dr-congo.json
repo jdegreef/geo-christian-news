@@ -130,6 +130,36 @@
           "text": "Nearly half of DR Congo’s people, 46%, are under 15.",
           "source": "wb-children"
         }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for a country where most people call themselves Christian. Ask that faith would bring honesty, mercy and peace."
+        },
+        {
+          "title": "For peace in the east",
+          "text": "Pray for an end to the violence, and for God’s protection over towns, churches and families."
+        },
+        {
+          "title": "For people far from home",
+          "text": "Millions have had to flee. Pray for food, shelter and safety, and for the day they can return."
+        },
+        {
+          "title": "For the grieving and wounded",
+          "text": "Ask God to comfort those who have lost loved ones and to heal those who have been hurt, in body and mind."
+        },
+        {
+          "title": "For church schools",
+          "text": "Churches run many of the country’s schools. Pray for teachers, for fair pay, and for children who cannot yet attend."
+        },
+        {
+          "title": "For leaders and justice",
+          "text": "Pray for leaders who seek peace, and for the country’s natural wealth to serve its own people."
+        },
+        {
+          "title": "For church hospitals",
+          "text": "Pray for nurses, doctors and chaplains, and for medicine to reach the villages that need it most."
+        }
       ]
     }
   }

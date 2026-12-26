@@ -137,8 +137,16 @@
 		.links {
 			justify-content: end;
 		}
+		.links a {
+			padding-inline: 0.6rem;
+		}
 	}
-	@media (max-width: 767.98px) {
+	@media (min-width: 900px) and (max-width: 1023.98px) {
+		.links :global(svg) {
+			display: none;
+		}
+	}
+	@media (max-width: 899.98px) {
 		.bar {
 			grid-template-columns: 1fr auto;
 		}
