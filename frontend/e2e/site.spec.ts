@@ -239,7 +239,7 @@ test('the mission moment changes every Sunday, and a pastor can plan ahead', asy
 
 test('a reader opens a country from the map on the home page', async ({ page }) => {
 	await page.goto('/countries');
-	const count = await page.locator('main li h3').count();
+	const count = await page.locator('main li h2').count();
 	await page.goto('/');
 	const map = page.getByRole('navigation', { name: 'World map' });
 	// Every country with a page is on the map.
@@ -288,9 +288,10 @@ test('the needs map shows each need, and says where a figure is missing', async 
 	await page.goto('/needs');
 	await expect(page.getByRole('img', { name: /World map/ })).toBeVisible();
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
-	await expect(page.locator('main tbody tr').filter({ hasText: 'Nigeria' })).toHaveCount(1);
+	const allThree = page.getByRole('region', { name: 'Countries with all three needs' });
+	await expect(allThree.getByRole('row').filter({ hasText: 'Nigeria' })).toHaveCount(1);
 	// Nobody has measured poverty in Afghanistan, so its other two needs are a minimum.
-	await expect(page.locator('main tbody tr').filter({ hasText: 'Afghanistan' })).toHaveCount(0);
+	await expect(allThree.getByRole('row').filter({ hasText: 'Afghanistan' })).toHaveCount(0);
 	const readout = page.locator('.readout');
 	await page.locator('g[data-slug=afghanistan] path').first().hover();
 	await expect(readout).toHaveText('Afghanistan at least two needs');

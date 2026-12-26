@@ -34,7 +34,7 @@
 	{#each rows as row (row.slug)}
 		<li class={{ on: row.slug === current }}>
 			<span>{row.name}</span>
-			<span><i style:width="{row.figure?.value ?? 0}%"></i></span>
+			<span><i data-chart style:width="{row.figure?.value ?? 0}%"></i></span>
 			<span>{row.figure ? `${row.figure.value}${measure.unit}` : m.no_score()}</span>
 		</li>
 	{/each}

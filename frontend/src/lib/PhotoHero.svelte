@@ -170,6 +170,9 @@
 		<div class="foot">
 			<p class="credit">{photo.caption}<br /><PhotoCredit {photo} /></p>
 			{#if ready}
+				<p class="unseen" aria-live={playing ? 'off' : 'polite'}>{photo.alt}</p>
+			{/if}
+			{#if ready}
 				<div
 					class="controls"
 					role="group"
@@ -180,7 +183,7 @@
 					<button aria-label={m.photo_previous()} onclick={() => choose(-1)}>
 						<Icon name="previous" />
 					</button>
-					<span aria-live={playing ? 'off' : 'polite'}>
+					<span>
 						{m.photo_count({ n: order.indexOf(showing) + 1, total: photos.length })}
 					</span>
 					<button aria-label={m.photo_next()} onclick={() => choose(1)}>
@@ -228,13 +231,21 @@
 		inset: 0;
 		background:
 			linear-gradient(to top, rgb(18 14 9 / 0.8), rgb(18 14 9 / 0.45) 22%, transparent 50%),
-			linear-gradient(to top right, rgb(18 14 9 / 0.75), rgb(18 14 9 / 0.5) 32%, transparent 58%);
+			linear-gradient(to top right, rgb(18 14 9 / 0.75), rgb(18 14 9 / 0.62) 38%, transparent 66%);
 		pointer-events: none;
 	}
 	.words {
 		position: relative;
 		z-index: 1;
 		padding-block: 3rem 1.25rem;
+		/* Keeps the words readable over the palest photo. */
+		text-shadow:
+			0 0 0.12em rgb(18 14 9 / 0.75),
+			0 0 0.35em rgb(18 14 9 / 0.75),
+			0 0 0.8em rgb(18 14 9 / 0.75);
+	}
+	section :global(.btn) {
+		text-shadow: none;
 	}
 	section :global(h1) {
 		max-width: 24ch;
@@ -272,8 +283,8 @@
 				to top,
 				rgb(18 14 9 / 0.92),
 				rgb(18 14 9 / 0.7) 42%,
-				rgb(18 14 9 / 0.45) 56%,
-				transparent 72%
+				rgb(18 14 9 / 0.54) 58%,
+				transparent 76%
 			);
 		}
 		.credit {

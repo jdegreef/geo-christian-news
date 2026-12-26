@@ -5,7 +5,8 @@
 	import { PHOTOS } from '#lib/site.ts';
 	import { figure, type CountryCard } from '#lib/types.ts';
 
-	let { countries }: { countries: CountryCard[] } = $props();
+	/** `heading`: the level that fits the page. */
+	let { countries, heading = 'h3' }: { countries: CountryCard[]; heading?: 'h2' | 'h3' } = $props();
 </script>
 
 <ul>
@@ -23,11 +24,13 @@
 				/>
 			{/if}
 			<div class="words">
-				<h3><a href={localizeHref(`/countries/${country.slug}`)}>{country.name}</a></h3>
+				<svelte:element this={heading} class="name">
+					<a href={localizeHref(`/countries/${country.slug}`)}>{country.name}</a>
+				</svelte:element>
 				{#if country.headline}<p class="muted">{country.headline}</p>{/if}
 				{#if share}
 					<p class="share small">
-						<span class="track"><span style:width="{share.value}%"></span></span>
+						<span class="track"><span data-chart style:width="{share.value}%"></span></span>
 						{m.christian_share_short({ n: share.value, year: String(share.year) })}
 					</p>
 				{/if}
@@ -73,20 +76,24 @@
 		gap: 0.4rem;
 		padding: 1rem 1.25rem;
 	}
-	h3 a {
+	.name {
+		font-size: var(--fs-h3);
+		line-height: 1.3;
+	}
+	.name a {
 		color: var(--text);
 	}
 	/* The whole card is the link. */
-	h3 a::after {
+	.name a::after {
 		content: '';
 		position: absolute;
 		inset: 0;
 		border-radius: var(--radius-card);
 	}
-	h3 a:focus-visible {
+	.name a:focus-visible {
 		outline: none;
 	}
-	h3 a:focus-visible::after {
+	.name a:focus-visible::after {
 		outline: 2px solid var(--accent);
 		outline-offset: -2px;
 	}

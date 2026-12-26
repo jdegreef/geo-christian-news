@@ -80,7 +80,7 @@
 					{/if}
 				</span>
 				<span class="value">{kind.show(row.value)}</span>
-				<span class="bar"><i style:width="{(row.value / full) * 100}%"></i></span>
+				<span class="bar"><i data-chart style:width="{(row.value / full) * 100}%"></i></span>
 			</li>
 		{/each}
 	</ol>
@@ -106,7 +106,7 @@
 	}
 	li {
 		display: grid;
-		grid-template-columns: 2rem 13rem minmax(0, 1fr) 6.5rem;
+		grid-template-columns: 2rem minmax(0, 13rem) minmax(0, 1fr) minmax(0, 6.5rem);
 		grid-template-areas: 'rank name bar value';
 		gap: 0.3rem 0.75rem;
 		align-items: center;
