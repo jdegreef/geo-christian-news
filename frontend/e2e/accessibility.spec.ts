@@ -49,7 +49,9 @@ for (const colorScheme of ['light', 'dark'] as const) {
 		test.use({ colorScheme });
 		for (const path of PAGES) {
 			test(`${path} can be read by everyone`, async ({ page }) => {
-				await page.goto(path);
+				const response = await page.goto(path);
+				// An error page passes easily, so be sure this is the page itself.
+				expect(response?.status()).toBe(path === '/countries/atlantis' ? 404 : 200);
 				await page.locator('details').evaluateAll((all) => {
 					for (const details of all as HTMLDetailsElement[]) details.open = true;
 				});
