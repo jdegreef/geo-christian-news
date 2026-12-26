@@ -13,6 +13,7 @@ from .models import (
     ChildrensPage,
     Country,
     CountryText,
+    DayPrayer,
     Entry,
     Figure,
     Lead,
@@ -76,6 +77,24 @@ class PersonAdmin(admin.ModelAdmin):
 @admin.register(Prayer)
 class PrayerAdmin(admin.ModelAdmin):
     list_display = ["title", "country", "language", "weekday"]
+
+
+@admin.register(DayPrayer)
+class DayPrayerAdmin(admin.ModelAdmin):
+    """To read them in order. They are changed in content/prayer-year.json."""
+
+    list_display = ["place", "name", "title", "text", "language"]
+    list_display_links = ["title"]
+    search_fields = ["name", "title", "text"]
+
+    def has_add_permission(self, request):
+        return False
+
+    def has_change_permission(self, request, obj=None):
+        return False
+
+    def has_delete_permission(self, request, obj=None):
+        return False
 
 
 class ChildrensFactInline(admin.StackedInline):

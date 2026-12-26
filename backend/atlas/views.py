@@ -1,4 +1,5 @@
 import logging
+from datetime import timedelta
 
 from django.core.exceptions import ValidationError
 from django.core.validators import validate_email
@@ -22,6 +23,7 @@ from .models import (
     Story,
     WorldFigure,
 )
+from .prayer_year import EPOCH, prayers_from
 from .search import KINDS, find
 
 logger = logging.getLogger(__name__)
@@ -475,6 +477,40 @@ def prayers(request):
             for text in emails.praying_countries(language)
         ]
     )
+
+
+@api_view(["GET"])
+def prayer_days(request):
+    """Pray for the world, from the day numbered ``from`` (1 January 1970 is 0; default today).
+
+    Gives ``count`` days, or one whole round of the world.
+    """
+    language = _language(request)
+    first, count = (request.query_params.get(name, "") for name in ("from", "count"))
+    # Up to the year 2243, so that no number is too big for a date.
+    day = EPOCH + timedelta(int(first)) if _is_short_number(first, 5) else emails.today()
+    found = prayers_from(day, int(count) if _is_short_number(count, 2) else None, language)
+    photos = _lead_photos(language)
+    pages = set(CountryText.objects.filter(language=language).values_list("country_id", flat=True))
+    return Response(
+        [
+            {
+                "day": (day - EPOCH).days,
+                "slug": prayer.country.slug,
+                "name": prayer.name,
+                "in_sentence": prayer.in_sentence,
+                "title": prayer.title,
+                "text": prayer.text,
+                "has_page": prayer.country_id in pages,
+                "photo": photos.get(prayer.country_id),
+            }
+            for day, prayer in found
+        ]
+    )
+
+
+def _is_short_number(text: str, digits: int) -> bool:
+    return text.isascii() and text.isdecimal() and len(text) <= digits
 
 
 @api_view(["GET"])
