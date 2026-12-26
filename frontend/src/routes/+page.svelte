@@ -4,13 +4,14 @@
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import StoryList from '#lib/StoryList.svelte';
-	import { localWeekday } from '#lib/dates.svelte.ts';
+	import { localDay } from '#lib/dates.svelte.ts';
+	import { turnOn } from '#lib/prayer.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 
 	let { data } = $props();
-	const weekday = localWeekday(() => data.weekday);
-	const prayer = $derived(data.pray?.prayers.find((p) => p.weekday === weekday.current));
+	const today = localDay(() => data.day);
+	const turn = $derived(turnOn(data.prayers, today.current));
 </script>
 
 <PageHead title={m.tagline()} description={m.home_intro()} />
@@ -49,13 +50,13 @@
 	</div>
 </section>
 
-{#if data.pray && prayer}
+{#if turn}
 	<section class="pray section band">
 		<div class="col">
-			<h2 class="eyebrow">{m.pray_title({ name: data.pray.name })}</h2>
-			<p class="title">{prayer.title}</p>
-			<p class="text">{prayer.text}</p>
-			<a class="btn" href={localizeHref('/pray')}>{m.pray_for({ name: data.pray.name })}</a>
+			<h2 class="eyebrow">{m.pray_title({ name: turn.country.name })}</h2>
+			<p class="title">{turn.prayer.title}</p>
+			<p class="text">{turn.prayer.text}</p>
+			<a class="btn" href={localizeHref('/pray')}>{m.pray_next()}</a>
 		</div>
 	</section>
 {/if}
