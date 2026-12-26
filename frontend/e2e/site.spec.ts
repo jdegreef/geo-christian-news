@@ -1,3 +1,4 @@
+import { stat } from 'node:fs/promises';
 import { expect, test } from '@playwright/test';
 
 test('a reader goes from the home page to a country and compares it', async ({ page }) => {
@@ -152,6 +153,55 @@ test('the email sign-up is hidden until the email service is set up', async ({ p
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
 	await page.getByRole('button', { name: 'Yes, send me the daily prayer' }).click();
 	await expect(page.getByRole('alert')).toBeVisible();
+});
+
+test('a pastor downloads the slides about a country and opens its two sheets', async ({ page }) => {
+	await page.goto('/countries/kenya');
+	await page.getByRole('link', { name: 'Get the country pack' }).click();
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await expect(
+		page.getByRole('img', { name: /If Kenya were 100 people: 86 Christian/ })
+	).toBeVisible();
+	const download = page.waitForEvent('download');
+	await page.getByRole('button', { name: 'Download PowerPoint' }).click();
+	const file = await download;
+	expect(file.suggestedFilename()).toBe('kenya-country-pack.pptx');
+	expect((await stat(await file.path())).size).toBeGreaterThan(100_000);
+
+	await page.getByRole('link', { name: 'Open to print: Handout' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('The church in Kenya');
+	// Every number, fact and date leads to a source in the list.
+	const last = await page.locator('.sources li').count();
+	const refs = (await page.locator('article sup').allTextContents()).map(Number);
+	expect(refs.length).toBeGreaterThan(10);
+	expect(refs.every((n) => n >= 1 && n <= last)).toBe(true);
+
+	await page.goBack();
+	await page.getByRole('link', { name: 'Open to print: Prayer sheet' }).click();
+	await expect(page.locator('article ol li')).toHaveCount(7);
+	await page.emulateMedia({ media: 'print' });
+	await expect(page.getByRole('navigation', { name: 'Main menu' })).toBeHidden();
+	await expect(page.getByRole('button', { name: 'Print or save as PDF' })).toBeHidden();
+});
+
+test('the mission moment changes every Sunday, and a pastor can plan ahead', async ({ page }) => {
+	await page.clock.setFixedTime(new Date('2027-03-03T12:00:00Z'));
+	await page.goto('/mission-moment');
+	await expect(page.getByText('For Sunday, Mar 7, 2027')).toBeVisible();
+	const words = page.getByText('This week we are praying for');
+	const now = await words.textContent();
+	const coming = page.locator('main ol a');
+	const next = await coming.nth(1).locator('b').textContent();
+	await coming.nth(1).click();
+	await expect(page).toHaveURL(/sunday=2027-03-14$/);
+	await expect(page.getByText('For Sunday, Mar 14, 2027')).toBeVisible();
+	await expect(words).toContainText(`praying for ${next}.`);
+	expect(await words.textContent()).not.toBe(now);
+	const download = page.waitForEvent('download');
+	await page.getByRole('button', { name: 'Download as a picture' }).click();
+	expect((await download).suggestedFilename()).toBe('mission-moment-2027-03-14.jpg');
+	await page.goto('/mission-moment?sunday=nonsense');
+	await expect(page.getByText('For Sunday, Mar 7, 2027')).toBeVisible();
 });
 
 test('a reader opens a country from the map on the home page', async ({ page }) => {

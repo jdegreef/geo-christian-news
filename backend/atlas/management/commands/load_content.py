@@ -123,6 +123,8 @@ class Command(BaseCommand):
                         label=line.get("label", ""),
                         text=line["text"],
                         source=self.sources[line["source"]],
+                        moment_prayer=line.get("moment", {}).get("prayer"),
+                        moment_photo=line.get("moment", {}).get("photo", ""),
                     )
                     for order, line in enumerate(text.get(kind, []))
                 )

@@ -89,6 +89,19 @@ class ContentTests(TestCase):
         with self.assertRaises(IntegrityError), transaction.atomic():
             Chapter.objects.first().passages.create(order=99, text="Unsourced")
 
+    def test_every_mission_moment_finds_its_prayer_and_photo(self):
+        marked = Entry.objects.filter(moment_prayer__isnull=False)
+        body = self.client.get("/api/moments/").json()
+        self.assertEqual(sum(len(c["moments"]) for c in body), marked.count())
+        for country in body:
+            page = self.client.get(f"/api/countries/{country['slug']}/").json()
+            self.assertEqual(country["moments"], page["moments"])
+            for moment in country["moments"]:
+                self.assertIn(moment["fact"], page["facts"])
+                self.assertIn(moment["prayer"], page["prayers"])
+                self.assertTrue(moment["photo"]["credit"] and moment["photo"]["license"])
+        self.assertEqual(self.client.get("/api/moments/?language=fr").json(), [])
+
     def test_a_history_photo_is_one_of_the_countrys_own(self):
         chosen = {(c.country.slug, c.photo) for c in Chapter.objects.exclude(photo="")}
         theirs = set(Photo.objects.values_list("country__slug", "file"))

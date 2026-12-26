@@ -118,6 +118,24 @@ def _lead_photos(language) -> dict[int, dict]:
     return {country: _photo(text) for country, text in photos.items()}
 
 
+def _moments(country, language) -> list[dict]:
+    """The country's mission moments: a fact, a prayer and a photo that go together."""
+    prayers = {p["weekday"]: p for p in _prayers(country, language)}
+    photos = {p["file"]: p for p in _photos(country, language)}
+    entries = country.entries.filter(
+        kind=Entry.Kind.FACT, language=language, moment_prayer__isnull=False
+    ).select_related("source")
+    return [
+        {
+            "fact": _line(entry),
+            "prayer": prayers[entry.moment_prayer],
+            "photo": photos[entry.moment_photo],
+        }
+        for entry in entries
+        if entry.moment_prayer in prayers and entry.moment_photo in photos
+    ]
+
+
 def _stories(stories, language) -> list[dict]:
     """The published ones among ``stories``, newest first.
 
@@ -208,6 +226,7 @@ def country(request, slug):
             "has_history_page": place.chapters.filter(language=language).exists(),
             "facts": _lines(place, language, Entry.Kind.FACT),
             "prayers": _prayers(place, language),
+            "moments": _moments(place, language),
             "photos": _photos(place, language),
             "stories": _stories(place.stories, language)[:10],
         }
@@ -454,6 +473,25 @@ def prayers(request):
                 "prayers": _prayers(text.country, language),
             }
             for text in emails.praying_countries(language)
+        ]
+    )
+
+
+@api_view(["GET"])
+def moments(request):
+    """Every country's mission moments, for the countries that have some in this language."""
+    language = _language(request)
+    texts = CountryText.objects.filter(language=language).select_related("country").order_by("name")
+    return Response(
+        [
+            {
+                "slug": text.country.slug,
+                "name": text.name,
+                "finished": text.finished,
+                "moments": found,
+            }
+            for text in texts
+            if (found := _moments(text.country, language))
         ]
     )
 

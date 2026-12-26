@@ -241,6 +241,7 @@
 					<h2>{m.facts()}</h2>
 					<p class="muted">{m.facts_intro()}</p>
 				</div>
+				<a href={localizeHref(`/countries/${country.slug}/pack`)}>{m.pack_get()}</a>
 				<a href={localizeHref('/facts')}>{m.facts_more()}</a>
 			</div>
 			<FactList facts={country.facts} linkable limit={6} />

@@ -30,6 +30,10 @@
 <div class="section col">
 	<h1>{m.facts_title()}</h1>
 	<p class="muted intro">{m.facts_page_intro()}</p>
+	<p class="moment">
+		<a href={localizeHref('/mission-moment')}>{m.moment()}</a>
+		<span class="muted">{m.moment_intro()}</span>
+	</p>
 	<Pills label={m.facts_filter()} items={pills} />
 	{#each chosen ? [chosen] : data.countries as country (country.slug)}
 		<section>
@@ -38,6 +42,9 @@
 					<h2>{country.name}</h2>
 					<a class="small" href={localizeHref(`/countries/${country.slug}`)}>
 						{m.about_country({ name: country.name })}
+					</a>
+					<a class="small pack" href={localizeHref(`/countries/${country.slug}/pack`)}>
+						{m.pack_get()}
 					</a>
 				</div>
 				<div>
@@ -55,6 +62,16 @@
 <style>
 	.intro {
 		margin-block: 0.5rem 1.5rem;
+	}
+	.moment {
+		margin-block-end: 1.5rem;
+	}
+	.moment a {
+		margin-inline-end: 0.4rem;
+		font-weight: 600;
+	}
+	.pack {
+		margin-inline-start: 1rem;
 	}
 	section {
 		margin-block-start: 2.5rem;

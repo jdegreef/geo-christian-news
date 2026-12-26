@@ -42,6 +42,7 @@ Files in `backend/content/` load on every deploy.
 - `sources.json`: every source, with what its publisher lets us do.
 - `countries/<slug>.json`: figures, and the text for each language. The file is the truth: edits made to these in the admin are replaced on the next deploy.
   - **Search engines:** a country page stays out of Google until its language block has `"finished": true`. Until then the page carries a `noindex` tag and is left out of the sitemap. Set it only once a person has reviewed the page and it has a real history to read. Finish pages a few at a time.
+  - **Mission moments:** add `"moment": { "prayer": 4, "photo": "file-name" }` to a fact that a pastor could show in a service. It names the prayer to go with it (0 is Sunday's) and one of the country's own photos. The fact then takes its turn at `/mission-moment`, which gives each Sunday one country, and gets a slide in the country's pack. Mark about four a country. Choose a photo that still makes sense cropped to a tall shape, with no adverts and nobody whose face is the subject.
 - `histories/<slug>.json`: the country's history page at `/countries/<slug>/history`, for each language: a summary, chapters of short passages, and people to know. Every passage lists one or more sources by their key in `sources.json`. The page follows the country's `"finished"` switch. Its timeline is the `history` list in the country file. A chapter may name one of the country’s own photos as `"photo"`: only one that truly belongs to that part of the story.
 - `children/<slug>.json`: the country's page for children at `/countries/<slug>/children`, for each language: the capital, five or six short facts, a prayer and questions to talk about. Each fact has one source and one quiz question that the fact answers; `answer` counts from 0. Write for a child of about eight, keep violence out, and leave no wrong answer that could be right. These pages have their own `"finished"` switch, which works like the country's.
 - `photos/<slug>.json`: a country's photos in order, each with its credit and licence. The first one leads the page. `photos/home.json` is the home page slideshow. The files are `frontend/static/photos/<slug>/<file>-800.webp` and `-1600.webp`. To make them from full-size photos and a `photos.json` list, run `uv run scripts/import_photos.py <folder> <slug>`.
@@ -53,6 +54,10 @@ Files in `backend/content/` load on every deploy.
 - `feeds.json`: the news feeds we look through, each with its publisher and what its `terms` allow. Set `"page": true` for a news page with no RSS whose links carry their date. Leave out `publisher` for a feed that gathers from many sites.
   - Asked for and not used, because their terms or their sites do not allow it without permission: Vatican News, Orthodox Times, UCA News, ACI Africa, Anglican Communion News Service, UM News, Adventist News Network, Sight Magazine.
 - `search.json`: for each language, the words search ignores and the words it treats as alike.
+
+### Packs for churches
+
+`/countries/<slug>/pack` offers slides, a handout and a prayer sheet, all made from the country's own content, so they are never out of date and nothing extra needs writing. Slides are described once, as plain data, in `frontend/src/lib/slides/pack.ts`; the reader's browser draws them on the page and writes the PowerPoint file, so the server does no work. The two sheets are ordinary pages with print styles. Packs always carry `noindex`, because they repeat the country page.
 
 ### The news desk
 
