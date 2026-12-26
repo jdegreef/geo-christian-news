@@ -245,12 +245,6 @@
     "url": "https://dacb.org/stories/nigeria/crowther4-samajayi/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "dacb-dandeson": {
-    "title": "Dandeson Coates Crowther",
-    "publisher": "Dictionary of African Christian Biography",
-    "url": "https://dacb.org/stories/nigeria/crowther-dandesonc/",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "acns-crowther": {
     "title": "Canterbury remembers Crowther (July 2014)",
     "publisher": "Anglican Communion News Service",
@@ -452,7 +446,7 @@
   "dacb-zara": {
     "title": "Zara Yaqob",
     "publisher": "Dictionary of African Christian Biography",
-    "url": "https://dacb.org/stories/ethiopia/zara-yakub/",
+    "url": "https://dacb.org/stories/ethiopia/zara-yakub2/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "met-ethiopia": {
@@ -857,12 +851,6 @@
     "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/resurrecting-the-african-independent-pentecostal-church-land-education-and-the-politics-of-reconciliation-during-kenyas-decolonisation-195269/5180E5AC17068A07F5DE90943B67AC47",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "jacb-2023": {
-    "title": "Journal of African Christian Biography 8:1 (Jan 2023)",
-    "publisher": "Dictionary of African Christian Biography",
-    "url": "https://dacb.org/resources/journal/8-1/8-1-JACB-JAN2023-ejournal.pdf",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "cup-pilgrims": {
     "title": "Introduction: The Pilgrims’ Politics, in Ethnic Patriotism and the East African Revival (Derek Peterson, 2012)",
     "publisher": "Cambridge University Press",
@@ -974,7 +962,7 @@
   "wcc-methodist-ghana": {
     "title": "Methodist Church Ghana",
     "publisher": "World Council of Churches",
-    "url": "https://oikoumene.org/member-churches/methodist-church-ghana",
+    "url": "https://www.oikoumene.org/member-churches/methodist-church-ghana",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "methodist-timeline": {
@@ -1065,6 +1053,30 @@
     "title": "Religion and Sustainable Development in Africa: Neo-Pentecostal Economies in Perspective (2022)",
     "publisher": "Religion and Development",
     "url": "https://brill.com/view/journals/rnd/1/1/article-p73_5.xml?language=en",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-zaire-1972": {
+    "title": "Legislating Ecumenism in Zaire (1972)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1972/03/legislating-ecumenism-in-zaire",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "spu-history": {
+    "title": "Our history",
+    "publisher": "St. Paul’s University, Kenya",
+    "url": "https://spu.ac.ke/about-spu/history",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-otunga": {
+    "title": "Kenya: faithful gather to honour Cardinal Otunga (2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2025-09/kenya-faithful-gather-to-honour-cardinal-otunga-on-his-22nd-ann.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-zara-b": {
+    "title": "Zara Yaqob, another biography",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/ethiopia/zara-yakub/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }

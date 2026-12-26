@@ -13,7 +13,7 @@
             ]
           },
           {
-            "text": "The first Christian we can place in history is Frumentius, from Tyre. He came to the court of Aksum as a young man and later went to Alexandria, where Bishop Athanasius made him the first bishop of Aksum.",
+            "text": "The first Christian we can place in history is Frumentius, from Tyre. He was brought to the court of Aksum as a boy and later went to Alexandria, where Bishop Athanasius made him the first bishop of Aksum.",
             "sources": [
               "dacb-frumentius"
             ]
@@ -72,9 +72,10 @@
             ]
           },
           {
-            "text": "In the 1400s Emperor Zara Yaqob sent out preachers in the largest effort to spread the faith since Tekle Haymanot.",
+            "text": "In the 1400s Emperor Zara Yaqob led the first organised effort to spread the faith since Tekle Haymanot. It was also harsh. He punished idol worship with death, even in his own family.",
             "sources": [
-              "dacb-zara"
+              "dacb-zara",
+              "dacb-zara-b"
             ]
           }
         ]
@@ -105,10 +106,11 @@
             ]
           },
           {
-            "text": "On 24 June 1632 he gave his people freedom to choose, and his son Fasilides took power. Fasilides restored the Orthodox Church and drove the Jesuits out.",
+            "text": "On 24 June 1632 Susenyos gave up the attempt and restored the Orthodox faith. He died that September. His son Fasilides became emperor and drove the Jesuits out.",
             "sources": [
-              "brill-jesuits-ethiopia",
-              "dacb-fasilides"
+              "dacb-susenyos",
+              "dacb-fasilides",
+              "brill-jesuits-ethiopia"
             ]
           }
         ]
@@ -169,9 +171,10 @@
         "title": "A patriarch, then a revolution",
         "passages": [
           {
-            "text": "For some sixteen centuries Ethiopia’s chief bishop was sent from Egypt. The first five Ethiopian bishops were consecrated in 1928. In 1959 Abuna Basilios became the first Ethiopian patriarch.",
+            "text": "For some sixteen centuries Ethiopia’s chief bishop was sent from Egypt. The first Ethiopian bishops were consecrated in the late 1920s, four or five of them by different accounts. In 1959 Abuna Basilios became the first Ethiopian patriarch.",
             "sources": [
-              "eotc-hierarchy"
+              "eotc-hierarchy",
+              "dacb-petros"
             ]
           },
           {
@@ -199,7 +202,7 @@
         "title": "Divided and reconciled",
         "passages": [
           {
-            "text": "When the Derg fell in 1991 the Orthodox patriarch, Abune Merkorios, went into exile and the church split. The two sides were reconciled in July 2018, and he came home.",
+            "text": "When the Derg fell in 1991 the Orthodox patriarch, Abune Merkorios, went into exile and the church split. The two sides were reconciled in July 2018 and agreed that he would return.",
             "sources": [
               "wcc-ethiopia-schism"
             ]
@@ -223,7 +226,7 @@
       {
         "name": "Frumentius",
         "years": "300s",
-        "text": "Brought to Aksum as a young man, he became its first bishop. Ethiopians call him Abba Selama, Father of Peace.",
+        "text": "Brought to Aksum as a boy, he became its first bishop. Ethiopians call him Abba Salama, Revealer of the Light.",
         "source": "dacb-frumentius"
       },
       {
@@ -234,9 +237,9 @@
       },
       {
         "name": "Aster Ganno",
-        "years": "1800s",
-        "text": "An Oromo woman who collected thousands of words and sayings for the first Oromo Bible.",
-        "source": "lwf-pentecostal-dialogue"
+        "years": "1874 to 1964",
+        "text": "An Oromo woman who gathered the words and sayings behind the first Oromo Bible.",
+        "source": "dacb-onesimos"
       },
       {
         "name": "Abuna Petros",

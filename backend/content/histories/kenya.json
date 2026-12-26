@@ -10,7 +10,7 @@
             "text": "The Portuguese built Fort Jesus at Mombasa in the 1590s, and in 1598 Augustinian friars came to serve them and to preach to Africans. By 1626 there were some 2,000 Christians in Mombasa.",
             "sources": [
               "unesco-fort-jesus",
-              "dacb-kenya-survey"
+              "dacb-mombasa-martyrs"
             ]
           },
           {
@@ -52,7 +52,7 @@
             ]
           },
           {
-            "text": "The two men left a deeper mark on language. Both translated parts of the Bible into Swahili, and Krapf had drafted the New Testament within two years.",
+            "text": "The two men left a deeper mark on language. Rebmann translated the Gospels of Luke and John into Swahili, and Krapf’s Swahili dictionary was printed in 1882, the year after he died.",
             "sources": [
               "dacb-krapf",
               "dacb-rebmann"
@@ -71,10 +71,11 @@
             ]
           },
           {
-            "text": "In 1875 William Salter Price founded Freretown, near Mombasa, as a home for people freed from slavery. It had a church and later a school that trained teachers.",
+            "text": "In 1875 William Salter Price founded Freretown, near Mombasa, as a home for people freed from slavery. Life there could be harsh, and one mission superintendent was accused of having people tied up and thrashed. A class to train African church workers began in 1888.",
             "sources": [
               "dacb-price",
-              "dacb-kenya-survey"
+              "dacb-kenya-survey",
+              "spu-history"
             ]
           },
           {
@@ -129,7 +130,7 @@
             ]
           },
           {
-            "text": "In 1929 Scottish missionaries asked Kikuyu Christians to declare publicly that they rejected female circumcision, now widely called female genital mutilation. Many saw an attack on their people as well as on the custom. Church membership halved and took ten years to recover.",
+            "text": "In 1929 Scottish missionaries asked Kikuyu Christians to declare publicly that they rejected female circumcision, now widely called female genital mutilation. Many saw an attack on their people as well as on the custom. The Kikuyu mission lost nine-tenths of its members within a month. By the middle of 1931 it had regained about a third of its earlier membership.",
             "sources": [
               "dacb-watson"
             ]
@@ -147,9 +148,9 @@
         "title": "Revival and Mau Mau",
         "passages": [
           {
-            "text": "The East African Revival, with its public confession of sin, came to Kenya at a nine-day convention at Kabete in 1937. In 1949 a gathering there drew several thousand people.",
+            "text": "The East African Revival, with its public confession of sin, held its first meeting at Kabete in April 1937. In 1949 a gathering there drew several thousand people.",
             "sources": [
-              "jacb-2023",
+              "dacb-kariuki",
               "cup-pilgrims"
             ]
           },
@@ -208,7 +209,7 @@
       {
         "name": "Johann Ludwig Krapf",
         "years": "1810 to 1881",
-        "text": "The German missionary who began again on the coast in 1844 and worked on the first Swahili New Testament.",
+        "text": "The German missionary who began again on the coast in 1844 and compiled a Swahili dictionary.",
         "source": "dacb-krapf"
       },
       {
@@ -219,20 +220,20 @@
       },
       {
         "name": "Obadiah Kariuki",
-        "years": "1902 to 1978",
-        "text": "A leader of the East African Revival and one of Kenya’s first two African Anglican bishops.",
+        "years": "About 1902 to 1978",
+        "text": "He helped to organise the first revival meeting at Kabete and became one of Kenya’s first two African Anglican bishops.",
         "source": "dacb-kariuki"
       },
       {
         "name": "Maurice Otunga",
         "years": "1923 to 2003",
-        "text": "A chief’s son who became Kenya’s first cardinal. The Catholic Church is considering whether to declare him a saint.",
-        "source": "dacb-otunga"
+        "text": "Kenya’s first cardinal. The Catholic Church is considering whether to declare him a saint.",
+        "source": "vn-otunga"
       },
       {
         "name": "Alexander Muge",
         "years": "1948 to 1990",
-        "text": "The Anglican bishop of Eldoret, who spoke against corruption and land grabbing.",
+        "text": "The Anglican bishop of Eldoret, who spoke up for the poor and against injustice.",
         "source": "dacb-muge"
       }
     ]

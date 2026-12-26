@@ -74,7 +74,7 @@
         "title": "Missions on the river",
         "passages": [
           {
-            "text": "Protestant missions came up the Congo from 1878. The Livingstone Inland Mission came first, and Baptists from Britain, Thomas Comber and George Grenfell, a few months after.",
+            "text": "Protestant missions came up the Congo from 1878. The Livingstone Inland Mission began sending people that year, and the British Baptists Thomas Comber and George Grenfell made their first journeys there.",
             "sources": [
               "dacb-grenfell",
               "dacb-sims"
@@ -175,9 +175,10 @@
             ]
           },
           {
-            "text": "Most Protestant churches joined to form the Church of Christ in Congo, led by Jean Bokeleale. In 1971 President Mobutu made it the only Protestant church the state would recognise.",
+            "text": "Most Protestant churches joined to form the Church of Christ in Congo, and Jean Bokeleale became its first leader in 1970. A law signed on 31 December 1971 gave automatic recognition to only three churches: this one, the Catholic Church and the Kimbanguists.",
             "sources": [
-              "dacb-bokeleale"
+              "dacb-bokeleale",
+              "ct-zaire-1972"
             ]
           },
           {
@@ -234,7 +235,7 @@
         "name": "Kimpa Vita",
         "years": "About 1684 to 1706",
         "text": "A young prophet who tried to end Kongo’s civil wars and was burned as a heretic.",
-        "source": "cup-kimpa"
+        "source": "dacb-kimpa-d"
       },
       {
         "name": "William Sheppard",
@@ -244,9 +245,9 @@
       },
       {
         "name": "Simon Kimbangu",
-        "years": "About 1887 to 1951",
+        "years": "1887 or 1889 to 1951",
         "text": "A Baptist preacher and healer who spent thirty years in prison. The Kimbanguist church follows his teaching.",
-        "source": "dacb-kimbangu"
+        "source": "dacb-kimbangu-f"
       },
       {
         "name": "Anuarite Nengapeta",
@@ -258,7 +259,7 @@
         "name": "Joseph Malula",
         "years": "1917 to 1989",
         "text": "The cardinal who worked for a church both Catholic and African.",
-        "source": "dacb-malula"
+        "source": "dacb-malula-d"
       }
     ]
   }
