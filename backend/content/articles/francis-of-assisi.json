@@ -1,0 +1,121 @@
+{
+  "kind": "person",
+  "year": 1181,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "italy/assisi-san-francesco",
+  "languages": {
+    "en": {
+      "title": "Francis of Assisi",
+      "names": [
+        "Saint Francis of Assisi",
+        "St Francis of Assisi"
+      ],
+      "summary": "The merchant’s son who gave away everything he had, and taught the church to love the poor and the whole of creation.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1181 or 1182, Assisi",
+          "sources": [
+            "vatican-francis"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "3 October 1226, near Assisi",
+          "sources": [
+            "vatican-francis"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "The Friars Minor, or Franciscans",
+          "sources": [
+            "vatican-francis"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Canticle of the Creatures",
+          "sources": [
+            "vatican-francis"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Rebuild my church",
+          "passages": [
+            {
+              "text": "Francis was the son of a rich cloth merchant and had an easy youth. At twenty he went to war, was taken prisoner, and fell ill. When he came home he began, slowly, to change.",
+              "sources": [
+                "vatican-francis"
+              ]
+            },
+            {
+              "text": "He got down from his horse to kiss a man with leprosy. In the small church of San Damiano he heard Christ speak from the cross, telling him to repair his ruined church. He began with the building in front of him.",
+              "sources": [
+                "vatican-francis"
+              ]
+            },
+            {
+              "text": "When his father complained that he gave too much to the poor, Francis took off his fine clothes in front of the bishop and gave up his inheritance.",
+              "sources": [
+                "vatican-francis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The brothers",
+          "passages": [
+            {
+              "text": "In 1208 he heard the passage in Matthew where Jesus sends out his disciples with nothing. He decided to live in poverty and preach. Others joined him, and in 1209 they went to Rome, where Pope Innocent III received them kindly.",
+              "sources": [
+                "vatican-francis"
+              ]
+            },
+            {
+              "text": "Clare, a young noblewoman of Assisi, followed the same path. The Poor Clares began with her.",
+              "sources": [
+                "vatican-francis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A visit to the sultan",
+          "passages": [
+            {
+              "text": "In 1219, while Christian and Muslim armies were at war, Francis went to speak with Sultan al-Kamil about the Gospel of Jesus. The chronicles say that he was courteously received. Christians still point to the visit as an example of meeting Muslims with respect.",
+              "sources": [
+                "vatican-francis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Brother of all",
+          "passages": [
+            {
+              "text": "In 1224, at La Verna, he had a vision of Christ on the cross, and received wounds like his. He died two years later, lying on the bare earth, and was named a saint two years after that.",
+              "sources": [
+                "vatican-francis"
+              ]
+            },
+            {
+              "text": "His Canticle of the Creatures praises God for the whole created world. In 1986 Pope John Paul II chose Assisi, his town, for a day of prayer with leaders of many churches and religions.",
+              "sources": [
+                "vatican-francis",
+                "vatican-assisi-1986"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

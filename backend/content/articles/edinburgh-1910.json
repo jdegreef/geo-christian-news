@@ -1,0 +1,117 @@
+{
+  "kind": "event",
+  "year": 1910,
+  "countries": [
+    "united-kingdom"
+  ],
+  "photo": "united-kingdom/edinburgh-calton-hill",
+  "languages": {
+    "en": {
+      "title": "The Edinburgh missionary conference of 1910",
+      "names": [
+        "Edinburgh Missionary Conference",
+        "World Missionary Conference"
+      ],
+      "summary": "The meeting that dreamed of reaching the world in one generation, and set churches on the road to working together.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "When",
+          "text": "1910",
+          "sources": [
+            "wcc-1920",
+            "ct-mott"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "Edinburgh, Scotland",
+          "sources": [
+            "wcc-1920",
+            "ct-mott"
+          ]
+        },
+        {
+          "label": "Led by",
+          "text": "John Mott, with Joseph Oldham as secretary",
+          "sources": [
+            "wcc-1920"
+          ]
+        },
+        {
+          "label": "Delegates",
+          "text": "1,215, of whom 19 were from Asia and Africa",
+          "sources": [
+            "wcc-1920"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Big hopes",
+          "passages": [
+            {
+              "text": "John Mott, an American Methodist, had spent years calling students to be missionaries. His watchword was the evangelisation of the world in this generation. He told the conference that the church had never had such a worldwide opportunity.",
+              "sources": [
+                "ct-mott"
+              ]
+            },
+            {
+              "text": "Earlier meetings had tried to stir up support. This one was for study. Teams had worked for months on eight subjects before anyone arrived.",
+              "sources": [
+                "wcc-1920"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Who was missing",
+          "passages": [
+            {
+              "text": "The delegates came from Protestant and Anglican missionary societies. Missions to Catholic lands, such as those in Latin America, were left out.",
+              "sources": [
+                "wcc-1920"
+              ]
+            },
+            {
+              "text": "Only 18 delegates came from Asia and one from Africa. Yet the two speeches best remembered were by V. S. Azariah of India and Cheng Ching-yi of China.",
+              "sources": [
+                "wcc-1920"
+              ]
+            },
+            {
+              "text": "Azariah thanked the missionaries for giving their goods to the poor and their bodies to be burned. “We also ask for love,” he said. “Give us friends.”",
+              "sources": [
+                "ct-missions-1972"
+              ]
+            },
+            {
+              "text": "Korea was there too, three years after the Pyongyang revival. Samuel Moffett, who worked in that city, represented its Presbyterians.",
+              "sources": [
+                "bu-moffett"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What came of it",
+          "passages": [
+            {
+              "text": "The conference had a committee to carry on its work, and in 1921 that became the International Missionary Council. It joined the World Council of Churches, founded in 1948, in 1961.",
+              "sources": [
+                "wcc-1920",
+                "wcc-history"
+              ]
+            },
+            {
+              "text": "Mott lived to see it. At that first assembly in Amsterdam he was named honorary president.",
+              "sources": [
+                "ct-mott"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

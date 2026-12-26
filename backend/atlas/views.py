@@ -12,7 +12,9 @@ from rest_framework.response import Response
 
 from . import emails
 from .feeds import feeds
+from .links import Linker
 from .models import (
+    Article,
     Chapter,
     ChildrensPage,
     Country,
@@ -155,15 +157,20 @@ def _moments(country, language) -> list[dict]:
     ]
 
 
+def _published(language, stories=Story.objects):
+    return stories.filter(language=language, status=Story.Status.PUBLISHED).prefetch_related(
+        "links", "countries", "articles"
+    )
+
+
 def _stories(stories, language) -> list[dict]:
     """The published ones among ``stories``, newest first.
 
     A country with no page in this language has no name here; the website names
     it from its code.
     """
-    stories = stories.filter(language=language, status=Story.Status.PUBLISHED).prefetch_related(
-        "links", "countries"
-    )
+    stories = _published(language, stories)
+    linker = Linker(language)
     names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
     return [
         {
@@ -177,6 +184,7 @@ def _stories(stories, language) -> list[dict]:
             "countries": [
                 {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)} for c in s.countries.all()
             ],
+            "articles": [{"key": a.key, "title": a.title} for a in linker.for_story(s)],
             "links": [{"publisher": x.publisher, "url": x.url} for x in s.links.all()],
         }
         for s in stories
@@ -232,6 +240,7 @@ def country(request, slug):
     text = _text_or_404(slug, language)
     place = text.country
     figures = place.figures.select_related("source")
+    linker, seen = Linker(language), set()
 
     return Response(
         {
@@ -245,7 +254,10 @@ def country(request, slug):
             .values("name", slug=F("region__slug"))
             .first(),
             "figures": [_figure(f) for f in figures],
-            "history": _lines(place, language, Entry.Kind.HISTORY),
+            "history": [
+                {**line, "words": linker.runs(line["text"], seen)}
+                for line in _lines(place, language, Entry.Kind.HISTORY)
+            ],
             "has_childrens_page": place.childrens_pages.filter(language=language).exists(),
             "has_history_page": place.chapters.filter(language=language).exists(),
             "facts": _lines(place, language, Entry.Kind.FACT),
@@ -253,6 +265,7 @@ def country(request, slug):
             "moments": _moments(place, language),
             "photos": _photos(place, language),
             "stories": _stories(place.stories, language)[:10],
+            "articles": [_article_card(a) for a in place.articles.filter(language=language)],
         }
     )
 
@@ -270,6 +283,7 @@ def history(request, slug):
         raise Http404
     photos = _photos(place, language)
     by_file = {photo["file"]: photo for photo in photos}
+    linker, seen = Linker(language), set()
     return Response(
         {
             "slug": place.slug,
@@ -281,19 +295,18 @@ def history(request, slug):
                     "period": c.period,
                     "title": c.title,
                     "photo": by_file.get(c.photo),
-                    "passages": [
-                        {
-                            "text": p.text,
-                            "sources": [_source(s) for s in [p.source, *p.also.all()]],
-                        }
-                        for p in c.passages.all()
-                    ],
+                    "passages": [_passage(p, linker, seen) for p in c.passages.all()],
                 }
                 for c in chapters
             ],
             "timeline": _lines(place, language, Entry.Kind.HISTORY),
             "people": [
-                {"name": p.name, "years": p.years, "text": p.text, "source": _source(p.source)}
+                {
+                    "name": linker.runs(p.name, set()),
+                    "years": p.years,
+                    "text": linker.runs(p.text, seen),
+                    "source": _source(p.source),
+                }
                 for p in place.people.filter(language=language).select_related("source")
             ],
             "photos": photos[:1],
@@ -447,12 +460,19 @@ def regions(request):
     )
 
 
-def _guide_photo(guide) -> dict | None:
-    """A guide borrows one of our photos. ``folder`` says where its file is."""
-    if not guide.photo:
+def _passage(passage, linker, seen) -> dict:
+    return {
+        "text": linker.runs(passage.text, seen),
+        "sources": [_source(s) for s in [passage.source, *passage.also.all()]],
+    }
+
+
+def _borrowed_photo(page) -> dict | None:
+    """A guide or article borrows one of our photos. ``folder`` says where its file is."""
+    if not page.photo:
         return None
-    folder, file = guide.photo.split("/")
-    texts = PhotoText.objects.filter(language=guide.language, photo__file=file)
+    folder, file = page.photo.split("/")
+    texts = PhotoText.objects.filter(language=page.language, photo__file=file)
     text = (
         texts.filter(photo__country=None)
         if folder == "home"
@@ -469,7 +489,7 @@ def _guide_card(guide) -> dict:
         "title": guide.title,
         "summary": guide.summary,
         "finished": guide.finished,
-        "photo": _guide_photo(guide),
+        "photo": _borrowed_photo(guide),
     }
 
 
@@ -489,16 +509,14 @@ def guide(request, key):
     sections = found.sections.select_related("chart_source").prefetch_related(
         "passages__source", "passages__also"
     )
+    linker, seen = Linker(found.language), set()
     return Response(
         {
             **_guide_card(found),
             "sections": [
                 {
                     "title": s.title,
-                    "passages": [
-                        {"text": p.text, "sources": [_source(x) for x in [p.source, *p.also.all()]]}
-                        for p in s.passages.all()
-                    ],
+                    "passages": [_passage(p, linker, seen) for p in s.passages.all()],
                     "chart": {
                         "title": s.chart_title,
                         "unit": s.chart_unit,
@@ -510,6 +528,90 @@ def guide(request, key):
                 }
                 for s in sections
             ],
+        }
+    )
+
+
+def _article_card(article) -> dict:
+    return {
+        "key": article.key,
+        "kind": article.kind,
+        "title": article.title,
+        "summary": article.summary,
+        "finished": article.finished,
+    }
+
+
+@api_view(["GET"])
+def articles(request):
+    """Every article in this language, the oldest subject first."""
+    found = Article.objects.filter(language=_language(request))
+    return Response([_article_card(article) for article in found])
+
+
+@api_view(["GET"])
+def article(request, key):
+    """One article in full, what it is about, and everything on the site that mentions it."""
+    language = _language(request)
+    found = Article.objects.filter(key=key, language=language).first()
+    if found is None:
+        raise Http404
+    linker, seen = Linker(language), {key}
+    facts = found.facts.select_related("source").prefetch_related("also")
+    sections = found.sections.prefetch_related("passages__source", "passages__also")
+    written = [p.text for s in sections for p in s.passages.all()]
+    named = linker.keys("\n".join(written)) - {key}
+    here = linker.to(key)
+    stories = [s.pk for s in _published(language) if found in linker.for_story(s)]
+    names = _names(language)
+    return Response(
+        {
+            **_article_card(found),
+            "photo": _borrowed_photo(found),
+            "facts": [
+                {
+                    "label": f.label,
+                    "text": f.text,
+                    "sources": [_source(s) for s in [f.source, *f.also.all()]],
+                }
+                for f in facts
+            ],
+            "countries": [
+                {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)}
+                for c in found.countries.all()
+            ],
+            "tradition": Guide.objects.filter(key=found.tradition, language=language)
+            .values("key", "title")
+            .first(),
+            "people": [
+                {"key": a.key, "title": a.title}
+                for a in linker.articles
+                if a.key in named and a.kind == Article.Kind.PERSON
+            ],
+            "sections": [
+                {
+                    "title": s.title,
+                    "passages": [_passage(p, linker, seen) for p in s.passages.all()],
+                }
+                for s in sections
+            ],
+            "linked_from": {
+                "articles": [
+                    {"key": a.key, "title": a.title}
+                    for a in linker.articles
+                    if a.key in here["articles"]
+                ],
+                "guides": Guide.objects.filter(key__in=here["guides"], language=language).values(
+                    "key", "title"
+                ),
+                **{
+                    kind: CountryText.objects.filter(country__in=here[kind], language=language)
+                    .order_by("name")
+                    .values("name", slug=F("country__slug"))
+                    for kind in ("countries", "histories")
+                },
+            },
+            "stories": _stories(Story.objects.filter(pk__in=stories), language)[:5],
         }
     )
 

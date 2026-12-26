@@ -1,0 +1,110 @@
+{
+  "kind": "person",
+  "year": 1474,
+  "countries": [
+    "mexico"
+  ],
+  "tradition": "catholic",
+  "photo": "mexico/mexico-city-guadalupe-church",
+  "languages": {
+    "en": {
+      "title": "Juan Diego",
+      "names": [
+        "Juan Diego Cuauhtlatoatzin"
+      ],
+      "summary": "The Indigenous Mexican whose story is told at Guadalupe, one of the great pilgrim places of the world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1474, near what is now Mexico City",
+          "sources": [
+            "vatican-juan-diego"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1548",
+          "sources": [
+            "vatican-juan-diego"
+          ]
+        },
+        {
+          "label": "Birth name",
+          "text": "Cuauhtlatoatzin, “the talking eagle”",
+          "sources": [
+            "vatican-juan-diego"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Our Lady of Guadalupe",
+          "sources": [
+            "vatican-juan-diego"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "What we know",
+          "passages": [
+            {
+              "text": "Little is known of his early life. He belonged to the Chichimeca people. He was about 50 when a Franciscan missionary baptised him.",
+              "sources": [
+                "vatican-juan-diego"
+              ]
+            },
+            {
+              "text": "The most important early account of what followed is the Nican Mopohua, written in Nahuatl, the language of his people. The Vatican’s biography dates it to 1556.",
+              "sources": [
+                "vatican-juan-diego"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The story of Guadalupe",
+          "passages": [
+            {
+              "text": "In Catholic tradition, Mary appeared to Juan Diego on the hill of Tepeyac on 9 December 1531, when he was walking to Mass. She asked for a church to be built there. The bishop wanted a sign.",
+              "sources": [
+                "vatican-juan-diego"
+              ]
+            },
+            {
+              "text": "Three days later, in winter, Juan Diego found roses in flower on the hill. He carried them to the bishop in his cloak. When he opened it, the flowers fell out, and Mary’s image was on the cloth.",
+              "sources": [
+                "vatican-juan-diego"
+              ]
+            },
+            {
+              "text": "The image shows her with the features and dress of the people of the land. Many Catholics see in it a sign that Christ was coming to be born among the peoples of the Americas.",
+              "sources": [
+                "vatican-juan-diego"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How Christians see it",
+          "passages": [
+            {
+              "text": "The appearances are a matter of Catholic faith and devotion. Mary has a much smaller place in Protestant prayer.",
+              "sources": [
+                "vatican-juan-diego",
+                "vatican-ecumenism"
+              ]
+            },
+            {
+              "text": "Juan Diego spent the rest of his life in a hut beside the chapel, caring for pilgrims. Pope John Paul II beatified him in 1990 and declared him a saint in 2002, in Mexico City.",
+              "sources": [
+                "vatican-juan-diego",
+                "vatican-juan-diego-2002"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

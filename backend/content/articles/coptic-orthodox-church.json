@@ -1,0 +1,119 @@
+{
+  "kind": "church",
+  "year": 60,
+  "countries": [
+    "egypt"
+  ],
+  "tradition": "oriental-orthodox",
+  "languages": {
+    "en": {
+      "title": "The Coptic Orthodox Church",
+      "names": [
+        "Coptic Orthodox Church",
+        "Coptic Church",
+        "Copts"
+      ],
+      "summary": "The ancient church of Egypt, whose deserts gave the world its first monks.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "By tradition, by St Mark in the 1st century",
+          "sources": [
+            "wcc-coptic"
+          ]
+        },
+        {
+          "label": "Centre",
+          "text": "Alexandria and Cairo, Egypt",
+          "sources": [
+            "wcc-coptic"
+          ]
+        },
+        {
+          "label": "Language of worship",
+          "text": "Coptic and Arabic",
+          "sources": [
+            "wcc-coptic"
+          ]
+        },
+        {
+          "label": "Led by",
+          "text": "The Pope of Alexandria, now Tawadros II",
+          "sources": [
+            "wcc-coptic",
+            "vatican-tawadros"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The church of St Mark",
+          "passages": [
+            {
+              "text": "Copts are the native Christians of Egypt. Tradition says that St Mark, who wrote a Gospel, founded their church. Alexandria stood beside Rome and Antioch as one of the great centres of the early church.",
+              "sources": [
+                "wcc-coptic"
+              ]
+            },
+            {
+              "text": "The Coptic language is the last form of the language of the pharaohs. It is written with Greek letters and seven more for sounds that Greek does not have. Today it is used mainly in worship, with Arabic beside it.",
+              "sources": [
+                "wcc-coptic"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Monks and martyrs",
+          "passages": [
+            {
+              "text": "The church suffered greatly when the emperor Diocletian persecuted Christians. At about the same time, men and women began to go into the desert to pray. Anthony of Egypt became the most famous, through the book that Athanasius wrote about him.",
+              "sources": [
+                "wcc-coptic",
+                "dacb-anthony",
+                "vatican-athanasius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "After Chalcedon",
+          "passages": [
+            {
+              "text": "The Copts did not accept the Council of Chalcedon in 451, and Byzantine rulers treated them harshly for it. Egypt came under Arab rule in 642. Long peaceful times were broken by persecution: the caliph al-Hakim is said to have destroyed 3,000 churches in the early 1000s.",
+              "sources": [
+                "wcc-coptic",
+                "wcc-oriental-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Renewal",
+          "passages": [
+            {
+              "text": "From the middle of the 1800s the church opened schools for girls and boys, and later rebuilt its training for priests. Its monasteries have filled again: the World Council of Churches’ page counts more than 1,000 monks and about 600 nuns.",
+              "sources": [
+                "wcc-coptic"
+              ]
+            },
+            {
+              "text": "It is the largest Christian community in the Middle East, and has congregations in Australia, Europe and North America.",
+              "sources": [
+                "wcc-coptic"
+              ]
+            },
+            {
+              "text": "In 1973 Pope Shenouda III and Pope Paul VI signed a joint statement on what both churches believe about Christ. It was a step towards healing a break of fifteen centuries.",
+              "sources": [
+                "vatican-coptic-1973"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "photo": "egypt/cairo-hanging-church"
+}

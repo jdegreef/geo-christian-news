@@ -1,0 +1,126 @@
+{
+  "kind": "event",
+  "year": 988,
+  "countries": [
+    "ukraine",
+    "russia"
+  ],
+  "tradition": "orthodox",
+  "photo": "ukraine/kyiv-st-sophia-winter",
+  "languages": {
+    "en": {
+      "title": "The baptism of Rus",
+      "names": [
+        "baptism of Rus",
+        "baptism of Kyiv",
+        "baptism of Kiev"
+      ],
+      "summary": "The day around 988 when Prince Vladimir sent the people of Kyiv into the river Dnieper to be baptised.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "When",
+          "text": "988, by tradition",
+          "sources": [
+            "ct-rus",
+            "vatican-rus-1979"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "Kyiv, on the river Dnieper",
+          "sources": [
+            "ct-rus",
+            "vatican-rus-1979"
+          ]
+        },
+        {
+          "label": "Led by",
+          "text": "Prince Vladimir of Kyiv",
+          "sources": [
+            "ct-rus"
+          ]
+        },
+        {
+          "label": "Written down in",
+          "text": "The Primary Chronicle, completed in the early 1100s",
+          "sources": [
+            "ct-rus-chronicle"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Before Vladimir",
+          "passages": [
+            {
+              "text": "Christians were in Kyiv before 988. There was a church in the city by the early 900s, and Vladimir’s grandmother, Princess Olga, was baptised in the 950s.",
+              "sources": [
+                "ct-rus",
+                "ct-rus-chronicle"
+              ]
+            },
+            {
+              "text": "Books in Slavonic were ready too. The followers of Cyril and Methodius had carried their work to Bulgaria, and from there it spread to the land of the Rus.",
+              "sources": [
+                "vatican-cyril-methodius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How a prince chose",
+          "passages": [
+            {
+              "text": "Vladimir had built temples to the old gods and was known for cruelty. The Primary Chronicle says that he sent envoys to look at Islam, Judaism and the Christianity of West and East. In the great church of Hagia Sophia in Constantinople, they said, they did not know whether they were in heaven or on earth.",
+              "sources": [
+                "ct-rus"
+              ]
+            },
+            {
+              "text": "Historians think that this story is part legend. There were other reasons to look south. Byzantium was a rich and powerful neighbour, and Vladimir was to marry Anna, the emperors’ sister, on condition that he was baptised.",
+              "sources": [
+                "ct-rus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Into the river",
+          "passages": [
+            {
+              "text": "Vladimir was baptised, and then ordered everyone in Kyiv to come to the Dnieper. Those who stayed away would be treated as his enemies. It was a command, and it took much longer for a whole people to become Christian. Monks did much of that work.",
+              "sources": [
+                "ct-rus"
+              ]
+            },
+            {
+              "text": "The change in Vladimir himself was remembered. He is said to have cared for the poor, opened schools and done away with the death penalty.",
+              "sources": [
+                "ct-rus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Whose story is it?",
+          "passages": [
+            {
+              "text": "The baptism took place before the break between Rome and Constantinople. Orthodox and Greek Catholic Christians both look back to it, and so do Ukrainians and Russians.",
+              "sources": [
+                "ct-rus-chronicle",
+                "vatican-rus-1979"
+              ]
+            },
+            {
+              "text": "Its thousandth birthday, in 1988, was called by many names. Some spoke of the millennium of Christianity in Ukraine, others in Russia, others in the Soviet Union.",
+              "sources": [
+                "ct-rus-chronicle"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

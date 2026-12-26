@@ -1,0 +1,126 @@
+{
+  "kind": "person",
+  "year": 330,
+  "countries": [
+    "ethiopia",
+    "eritrea"
+  ],
+  "tradition": "oriental-orthodox",
+  "languages": {
+    "en": {
+      "title": "Frumentius",
+      "names": [
+        "Abba Salama",
+        "Saint Frumentius"
+      ],
+      "summary": "A boy from Tyre who came to the court of Aksum and grew up to be Ethiopia’s first bishop.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Lived",
+          "text": "4th century",
+          "sources": [
+            "dacb-ezana"
+          ]
+        },
+        {
+          "label": "Born in",
+          "text": "Tyre, in a Christian family",
+          "sources": [
+            "dacb-frumentius"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "First bishop of Aksum",
+          "sources": [
+            "dacb-frumentius",
+            "wcc-ethiopian"
+          ]
+        },
+        {
+          "label": "Also called",
+          "text": "Abba Salama, Revealer of the Light",
+          "sources": [
+            "dacb-frumentius"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "From Tyre to Aksum",
+          "passages": [
+            {
+              "text": "Frumentius and his brother Aedesius were taken as children on a journey down the Red Sea. It ended with the two boys in the service of the king of Aksum, in what is now northern Ethiopia and Eritrea.",
+              "sources": [
+                "dacb-frumentius"
+              ]
+            },
+            {
+              "text": "Frumentius seems to have been trusted with much of the work of government. After some years the brothers were allowed to go home. Aedesius went back to Tyre and became a priest. The church historian Rufinus says he heard the story from Aedesius himself.",
+              "sources": [
+                "dacb-frumentius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sent back as a bishop",
+          "passages": [
+            {
+              "text": "Frumentius went instead to Alexandria, to tell its bishop that Aksum needed someone to lead its Christians. Athanasius chose Frumentius, and consecrated him.",
+              "sources": [
+                "dacb-frumentius"
+              ]
+            },
+            {
+              "text": "Sources differ on the date. The World Council of Churches’ page on the church gives 328 for its founding. The Dictionary of African Christian Biography puts his journey at about 340 in one article, and his consecration at about 331 in another.",
+              "sources": [
+                "wcc-ethiopian",
+                "dacb-frumentius",
+                "dacb-ezana"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A king becomes a Christian",
+          "passages": [
+            {
+              "text": "King Ezana’s early inscriptions honour the old gods. A later one, found in 1969, shows that he had become a Christian, and on his coins the sun and moon slowly give way to the cross. Frumentius probably helped to bring this about.",
+              "sources": [
+                "dacb-ezana",
+                "dacb-frumentius"
+              ]
+            },
+            {
+              "text": "In 356 the emperor Constantius, who opposed Athanasius, wrote to Aksum asking for Frumentius to be sent to Egypt and examined. It seems that he never went.",
+              "sources": [
+                "dacb-ezana"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How he is remembered",
+          "passages": [
+            {
+              "text": "The Ethiopian Orthodox Tewahedo Church honours him as its founder. His name there is Abba Salama, Father of Peace, the Revealer of Light.",
+              "sources": [
+                "dacb-frumentius",
+                "wcc-ethiopian"
+              ]
+            },
+            {
+              "text": "The church also remembers an older link: the Ethiopian official in the book of Acts, whom Philip baptised beside the road.",
+              "sources": [
+                "wcc-ethiopian"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "photo": "ethiopia/wukro-chirkos"
+}

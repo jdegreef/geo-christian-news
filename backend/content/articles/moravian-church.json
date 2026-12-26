@@ -1,0 +1,108 @@
+{
+  "kind": "church",
+  "year": 1457,
+  "countries": [
+    "czechia",
+    "germany",
+    "south-africa"
+  ],
+  "photo": "south-africa/genadendal-church",
+  "languages": {
+    "en": {
+      "title": "The Moravian Church",
+      "names": [
+        "Moravian Church",
+        "Moravians",
+        "Unitas Fratrum"
+      ],
+      "summary": "A small church of refugees that sent missionaries across the world long before most Protestants thought of it.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1457, in Bohemia (now in Czechia)",
+          "sources": [
+            "wcc-moravian-family"
+          ]
+        },
+        {
+          "label": "Renewed",
+          "text": "1727, at Herrnhut in Germany",
+          "sources": [
+            "wcc-moravian-family",
+            "wcc-moravian-africa"
+          ]
+        },
+        {
+          "label": "Also called",
+          "text": "Unitas Fratrum, the Unity of the Brethren",
+          "sources": [
+            "wcc-moravian-family"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Before Luther",
+          "passages": [
+            {
+              "text": "The church grew out of the movement around John Hus, the reformer of Bohemia. It began in 1457, sixty years before Martin Luther’s theses, and cared more about living as Christians than about fine points of doctrine.",
+              "sources": [
+                "wcc-moravian-family"
+              ]
+            },
+            {
+              "text": "In the wars of religion after 1620 it was almost wiped out. A “hidden seed” went on worshipping in secret.",
+              "sources": [
+                "wcc-moravian-family",
+                "wcc-moravian-africa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Herrnhut",
+          "passages": [
+            {
+              "text": "From 1722 families from Moravia found shelter in Saxony, on the land of Count Zinzendorf, and built the village of Herrnhut. They came from different backgrounds and began to quarrel. On 13 August 1727 they had a shared experience of the Holy Spirit that drew them together.",
+              "sources": [
+                "wcc-moravian-family",
+                "wcc-moravian-africa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "To the ends of the earth",
+          "passages": [
+            {
+              "text": "In 1732 they sent missionaries to enslaved people on the island of St Thomas in the Caribbean. Within ten years they had gone to Greenland, Suriname, South Africa and North America.",
+              "sources": [
+                "wcc-moravian-family"
+              ]
+            },
+            {
+              "text": "Georg Schmidt began work among the Khoikhoi in South Africa in 1737. The colony’s church opposed him, and he had to leave in 1744. When missionaries came back almost fifty years later, a small group was still there, with the New Testament he had given them.",
+              "sources": [
+                "dacb-schmidt",
+                "wcc-moravian-africa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Calm in a storm",
+          "passages": [
+            {
+              "text": "In a storm at sea in 1736, John Wesley watched Moravian families singing while the waves broke over the ship. They told him that they were not afraid to die. Their faith stayed in his mind, and helped to lead him to his own turning point.",
+              "sources": [
+                "ct-moravians",
+                "ct-wesley"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

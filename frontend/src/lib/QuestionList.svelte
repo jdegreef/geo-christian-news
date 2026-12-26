@@ -1,15 +1,18 @@
 <script lang="ts">
 	import { localizeHref } from '#lib/paraglide/runtime.js';
-	import type { GuideCard } from '#lib/types.ts';
+	import type { ArticleCard, GuideCard } from '#lib/types.ts';
 
-	/** Big questions, each with its short answer. */
-	let { guides }: { guides: GuideCard[] } = $props();
+	/** Big questions, each with its short answer, or articles, each with its summary. */
+	let {
+		guides,
+		folder = 'guides'
+	}: { guides: (GuideCard | ArticleCard)[]; folder?: 'guides' | 'articles' } = $props();
 </script>
 
 <ul>
 	{#each guides as { key, title, summary } (key)}
 		<li>
-			<h3><a href={localizeHref(`/guides/${key}`)}>{title}</a></h3>
+			<h3><a href={localizeHref(`/${folder}/${key}`)}>{title}</a></h3>
 			<p class="muted">{summary}</p>
 		</li>
 	{/each}

@@ -12,6 +12,10 @@ from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
 from atlas.models import (
+    Article,
+    ArticleFact,
+    ArticlePassage,
+    ArticleSection,
     Chapter,
     ChildrensFact,
     ChildrensPage,
@@ -74,6 +78,7 @@ class Command(BaseCommand):
         self.load_prayer_year(read(CONTENT / "prayer-year.json"))
         self.load_milestones(read(CONTENT / "spread.json"))
         self.load_guides()
+        self.load_articles()
 
         created = sum(
             self.load_story(path.stem, read(path))
@@ -306,6 +311,50 @@ class Command(BaseCommand):
                 section=section, order=place, text=passage["text"], source=first
             ).also.set(also)
 
+    def load_articles(self):
+        """Articles on people, churches and events: one file for each."""
+        countries = {c.slug: c for c in Country.objects.all()}
+        kept = []
+        for path in sorted((CONTENT / "articles").glob("*.json")):
+            data = read(path)
+            for language, fields in data["languages"].items():
+                facts, sections = fields.pop("facts"), fields.pop("sections")
+                # An article keeps its row, because editors may have given it to a story.
+                article, _ = Article.objects.update_or_create(
+                    key=path.stem,
+                    language=language,
+                    defaults={
+                        "kind": data["kind"],
+                        "year": data["year"],
+                        "tradition": data.get("tradition", ""),
+                        "photo": data.get("photo", ""),
+                        **fields,
+                    },
+                )
+                kept.append(article.pk)
+                article.countries.set(countries[slug] for slug in data["countries"])
+                article.facts.all().delete()
+                article.sections.all().delete()
+                for order, fact in enumerate(facts):
+                    first, *also = [self.sources[key] for key in fact["sources"]]
+                    ArticleFact.objects.create(
+                        article=article,
+                        order=order,
+                        label=fact["label"],
+                        text=fact["text"],
+                        source=first,
+                    ).also.set(also)
+                for order, section in enumerate(sections):
+                    part = ArticleSection.objects.create(
+                        article=article, order=order, title=section["title"]
+                    )
+                    for place, passage in enumerate(section["passages"]):
+                        first, *also = [self.sources[key] for key in passage["sources"]]
+                        ArticlePassage.objects.create(
+                            section=part, order=place, text=passage["text"], source=first
+                        ).also.set(also)
+        Article.objects.exclude(pk__in=kept).delete()
+
     def load_childrens_page(self, name, country):
         """The country's page for children, in each language that has one."""
         path = CONTENT / "children" / f"{name}.json"
@@ -335,4 +384,10 @@ class Command(BaseCommand):
         # A draft with no topics yet takes them from its file, even if it was loaded before.
         if story.status == Story.Status.DRAFT and not story.topics.exists():
             story.topics.set(Topic.objects.get(slug=slug) for slug in data.get("topics", []))
+        # The same goes for the articles that explain it.
+        if story.status == Story.Status.DRAFT and not story.articles.exists():
+            story.articles.set(
+                Article.objects.get(key=name, language=story.language)
+                for name in data.get("articles", [])
+            )
         return created

@@ -26,6 +26,15 @@ export interface CountryCard {
 	photo?: Photo | null;
 }
 
+/** A text in runs, each with the article its words lead to, if any. */
+export type Words = { text: string; article: string | null }[];
+
+/** Words and what they rest on. */
+export interface Passage {
+	text: Words;
+	sources: Source[];
+}
+
 export interface Line {
 	/** Its place in its country's own list, counted from 0. */
 	place: number;
@@ -204,12 +213,13 @@ export interface Country extends CountryCard {
 	/** There is a page at /countries/<slug>/children. */
 	has_childrens_page: boolean;
 	summary: string;
-	history: Line[];
+	history: (Line & { words: Words })[];
 	facts: Line[];
 	prayers: Prayer[];
 	moments: Moment[];
 	/** The first is the lead photo, at the top of the page. */
 	photos: Photo[];
+	articles: ArticleCard[];
 	stories: Story[];
 }
 
@@ -224,10 +234,10 @@ export interface History {
 		title: string;
 		/** One of the country's photos that goes with this part of the story. */
 		photo: Photo | null;
-		passages: { text: string; sources: Source[] }[];
+		passages: Passage[];
 	}[];
 	timeline: Line[];
-	people: { name: string; years: string; text: string; source: Source }[];
+	people: { name: Words; years: string; text: Words; source: Source }[];
 	photos: Photo[];
 }
 
@@ -283,6 +293,14 @@ export interface Story {
 	correction: string;
 	countries: Place[];
 	links: { publisher: string; url: string }[];
+	/** The articles that explain it. */
+	articles: Titled[];
+}
+
+/** A guide or an article, as a link to it. */
+export interface Titled {
+	key: string;
+	title: string;
 }
 
 /** A page that explains the world church, as a list of guides shows it. */
@@ -308,9 +326,36 @@ export interface GuideChart {
 export interface Guide extends GuideCard {
 	sections: {
 		title: string;
-		passages: { text: string; sources: Source[] }[];
+		passages: Passage[];
 		chart: GuideChart | null;
 	}[];
+}
+
+/** An article on a person, a church or an event, as a list of articles shows it. */
+export interface ArticleCard extends Titled {
+	kind: 'person' | 'church' | 'event';
+	summary: string;
+	/** Search engines may list the page. */
+	finished: boolean;
+}
+
+export interface Article extends ArticleCard {
+	photo: GuideCard['photo'];
+	facts: { label: string; text: string; sources: Source[] }[];
+	countries: Place[];
+	/** The guide to its family of churches. */
+	tradition: Titled | null;
+	/** Those it names who have an article of their own. */
+	people: Titled[];
+	sections: { title: string; passages: Passage[] }[];
+	/** Every page that mentions it. */
+	linked_from: {
+		articles: Titled[];
+		guides: Titled[];
+		countries: Named[];
+		histories: Named[];
+	};
+	stories: Story[];
 }
 
 /** Somewhere the news desk looks for headlines. An index gathers from many publishers. */

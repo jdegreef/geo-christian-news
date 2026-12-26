@@ -156,6 +156,12 @@
           "source": "dacb-naude"
         },
         {
+          "label": "1984",
+          "text": "Desmond Tutu, soon to be archbishop of Cape Town, is awarded the Nobel Peace Prize for his stand against apartheid.",
+          "topics": ["peace"],
+          "source": "wcc-tutu-tribute"
+        },
+        {
           "label": "1986",
           "text": "The Dutch Reformed Church rejects racism and opens its membership to all.",
           "topics": ["peace"],

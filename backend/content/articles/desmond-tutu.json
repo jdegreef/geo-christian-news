@@ -1,0 +1,116 @@
+{
+  "kind": "person",
+  "year": 1931,
+  "countries": [
+    "south-africa",
+    "lesotho"
+  ],
+  "tradition": "anglican",
+  "photo": "south-africa/cape-town-st-georges-cathedral",
+  "languages": {
+    "en": {
+      "title": "Desmond Tutu",
+      "names": [
+        "Archbishop Tutu"
+      ],
+      "summary": "The archbishop who fought apartheid with courage and laughter, and then asked a wounded country to try to forgive.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Died",
+          "text": "2021, aged 90",
+          "sources": [
+            "wcc-tutu"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Archbishop of Cape Town, the first Black person to hold the post",
+          "sources": [
+            "wcc-tutu"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Nobel Peace Prize, 1984",
+          "sources": [
+            "wcc-tutu-tribute"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Truth and Reconciliation Commission",
+          "sources": [
+            "wcc-tutu",
+            "wcc-tutu-tribute"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Finding his voice",
+          "passages": [
+            {
+              "text": "From 1972 to 1975 Tutu worked in London for a fund that trained church leaders. Colleagues from Taiwan and Brazil helped him to see injustice more clearly.",
+              "sources": [
+                "wcc-tutu"
+              ]
+            },
+            {
+              "text": "In 1975 he went home as dean of Johannesburg. He was bishop of Lesotho, then led the South African Council of Churches, and later became archbishop of Cape Town.",
+              "sources": [
+                "wcc-tutu"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Against apartheid",
+          "passages": [
+            {
+              "text": "Many Black leaders were in prison or in hiding, and often the only gatherings allowed were in churches. Tutu preached there with courage and humour. In 1980 he said that Nelson Mandela would almost certainly be the country’s first Black leader.",
+              "sources": [
+                "wcc-tutu-tribute"
+              ]
+            },
+            {
+              "text": "“If you are neutral in situations of injustice,” he said, “you have chosen the side of the oppressor.”",
+              "sources": [
+                "wcc-tutu-funeral"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "No future without forgiveness",
+          "passages": [
+            {
+              "text": "After apartheid Mandela asked him to lead the Truth and Reconciliation Commission. For months he listened to people who had suffered. A friend remembered how deeply it moved him.",
+              "sources": [
+                "wcc-tutu-tribute"
+              ]
+            },
+            {
+              "text": "He believed that hatred harms the one who hates. Not everyone agreed. Some said that forgiveness was too much to ask of people who had been so badly hurt.",
+              "sources": [
+                "wcc-tutu-tribute"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bound together",
+          "passages": [
+            {
+              "text": "He often spoke of ubuntu: that a person is a person through other people. He went on criticising those in power after 1994, including the new government.",
+              "sources": [
+                "wcc-tutu-tribute",
+                "wcc-tutu-funeral"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

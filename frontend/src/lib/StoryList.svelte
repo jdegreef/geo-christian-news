@@ -32,6 +32,16 @@
 			{#if story.background}
 				<p><b>{m.news_background()}</b> {story.background}</p>
 			{/if}
+			{#if story.articles.length}
+				<p>
+					<b>{m.news_articles()}</b>
+					{#each story.articles as { key, title }, i (key)}{i ? ', ' : ''}<a
+							href={localizeHref(`/articles/${key}`)}
+						>
+							{title}
+						</a>{/each}
+				</p>
+			{/if}
 			{#if story.prayer}
 				<p><b>{m.news_prayer()}</b> {story.prayer}</p>
 			{/if}

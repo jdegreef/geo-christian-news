@@ -1,0 +1,110 @@
+{
+  "kind": "person",
+  "year": 1922,
+  "countries": [
+    "uganda"
+  ],
+  "tradition": "anglican",
+  "photo": "uganda/gulu-st-philips-cathedral",
+  "languages": {
+    "en": {
+      "title": "Janani Luwum",
+      "names": [
+        "Archbishop Luwum"
+      ],
+      "summary": "The Ugandan archbishop who told a dictator the truth, and was killed for it.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Died",
+          "text": "1977",
+          "sources": [
+            "dacb-uganda"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Archbishop of Uganda, Rwanda, Burundi and Boga-Zaïre from 1974",
+          "sources": [
+            "dacb-luwum"
+          ]
+        },
+        {
+          "label": "People",
+          "text": "Acholi",
+          "sources": [
+            "dacb-uganda"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Speaking out against Idi Amin",
+          "sources": [
+            "dacb-luwum"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Priest and archbishop",
+          "passages": [
+            {
+              "text": "Luwum was an Acholi. He became a parish priest in 1956, bishop of northern Uganda in 1969, and archbishop in 1974.",
+              "sources": [
+                "dacb-luwum",
+                "dacb-uganda"
+              ]
+            },
+            {
+              "text": "He was a leader in the East African Revival, and at the same time loyal to the Anglican church, which the revival often criticised.",
+              "sources": [
+                "dacb-uganda"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Speaking to power",
+          "passages": [
+            {
+              "text": "Idi Amin had taken power in 1971, and his soldiers were killing people. Luwum went to him in private at first. Then, at Christmas 1976, he spoke on the radio. The broadcast was cut off before he had finished.",
+              "sources": [
+                "dacb-luwum",
+                "dacb-uganda"
+              ]
+            },
+            {
+              "text": "He drew Catholics and Protestants together against the abuses, which was rare in Uganda. Soldiers searched his home, and the Anglican bishops answered with a strong letter of protest.",
+              "sources": [
+                "dacb-luwum"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "His death",
+          "passages": [
+            {
+              "text": "He was accused of plotting against the government at a large public meeting in Kampala, and arrested. By the end of the day he was dead. The government spoke of a car crash. It later became known that he and two government ministers had been shot on Amin’s orders.",
+              "sources": [
+                "dacb-luwum"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How he is remembered",
+          "passages": [
+            {
+              "text": "People honoured him at once as a hero and a martyr. Another bishop, Festo Kivengere, escaped with his family. He later wrote of forgiving Amin, because Jesus forgave from the cross.",
+              "sources": [
+                "dacb-luwum",
+                "dacb-kivengere"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

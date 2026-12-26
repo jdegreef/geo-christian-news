@@ -1,0 +1,216 @@
+<script lang="ts">
+	import Cite from '#lib/Cite.svelte';
+	import Contents from '#lib/Contents.svelte';
+	import Linked from '#lib/Linked.svelte';
+	import PageHead from '#lib/PageHead.svelte';
+	import PhotoHero from '#lib/PhotoHero.svelte';
+	import References from '#lib/References.svelte';
+	import StoryList from '#lib/StoryList.svelte';
+	import { m } from '#lib/paraglide/messages.js';
+	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
+	import { numbered } from '#lib/references.ts';
+	import { PHOTOS } from '#lib/site.ts';
+	import { placeName } from '#lib/types.ts';
+
+	let { data } = $props();
+	const article = $derived(data.article);
+	const label = $derived(
+		{ person: m.articles_people, church: m.articles_churches, event: m.articles_events }[
+			article.kind
+		]()
+	);
+	const references = $derived(
+		numbered([
+			...article.facts.flatMap((fact) => fact.sources),
+			...article.sections.flatMap((s) => s.passages.flatMap((p) => p.sources))
+		])
+	);
+	const mentions = $derived(
+		[
+			{
+				title: m.articles_links_articles(),
+				links: article.linked_from.articles.map((a) => [`/articles/${a.key}`, a.title])
+			},
+			{
+				title: m.articles_links_guides(),
+				links: article.linked_from.guides.map((g) => [`/guides/${g.key}`, g.title])
+			},
+			{
+				title: m.articles_links_countries(),
+				links: article.linked_from.countries.map((c) => [`/countries/${c.slug}`, c.name])
+			},
+			{
+				title: m.articles_links_histories(),
+				links: article.linked_from.histories.map((c) => [`/countries/${c.slug}/history`, c.name])
+			}
+		].filter((group) => group.links.length)
+	);
+	const parts = $derived([
+		{ id: 'facts', title: m.articles_facts() },
+		...article.sections.map(({ title }, i) => ({ id: `part-${i}`, title })),
+		...(article.stories.length ? [{ id: 'news', title: m.articles_news() }] : []),
+		{ id: 'references', title: m.history_references() },
+		...(mentions.length ? [{ id: 'links', title: m.articles_links() }] : [])
+	]);
+</script>
+
+{#snippet words()}
+	<p class="eyebrow">{label}</p>
+	<h1>{article.title}</h1>
+	<p class="lead">{article.summary}</p>
+{/snippet}
+
+<PageHead title={article.title} description={article.summary} listed={article.finished} />
+
+{#if article.photo}
+	<PhotoHero photos={[article.photo]} folder="{PHOTOS}/{article.photo.folder}" children={words} />
+{:else}
+	<section class="section band"><div class="col plain">{@render words()}</div></section>
+{/if}
+
+<div class="section col layout">
+	<Contents {parts} />
+
+	<article>
+		<section id="facts" class="card">
+			<h2>{m.articles_facts()}</h2>
+			<dl>
+				{#each article.facts as fact (fact.label)}
+					<div>
+						<dt>{fact.label}</dt>
+						<dd>{fact.text}<Cite sources={fact.sources} {references} /></dd>
+					</div>
+				{/each}
+				{#if article.countries.length}
+					<div>
+						<dt>{m.articles_countries()}</dt>
+						<dd>
+							{#each article.countries as place, i (place.slug)}{i ? ', ' : ''}{#if place.name}<a
+										href={localizeHref(`/countries/${place.slug}`)}
+									>
+										{place.name}
+									</a>{:else}{placeName(place, getLocale())}{/if}{/each}
+						</dd>
+					</div>
+				{/if}
+				{#if article.tradition}
+					<div>
+						<dt>{m.articles_tradition()}</dt>
+						<dd>
+							<a href={localizeHref(`/guides/${article.tradition.key}`)}>
+								{article.tradition.title}
+							</a>
+						</dd>
+					</div>
+				{/if}
+				{#if article.people.length}
+					<div>
+						<dt>{m.articles_related()}</dt>
+						<dd>
+							{#each article.people as { key, title }, i (key)}{i ? ', ' : ''}<a
+									href={localizeHref(`/articles/${key}`)}
+								>
+									{title}
+								</a>{/each}
+						</dd>
+					</div>
+				{/if}
+			</dl>
+		</section>
+
+		{#each article.sections as section, i (i)}
+			<section id="part-{i}" class="words">
+				<h2>{section.title}</h2>
+				{#each section.passages as passage (passage)}
+					<p><Linked words={passage.text} /><Cite sources={passage.sources} {references} /></p>
+				{/each}
+			</section>
+		{/each}
+
+		{#if article.stories.length}
+			<section id="news" class="spaced">
+				<h2>{m.articles_news()}</h2>
+				<StoryList stories={article.stories} places />
+			</section>
+		{/if}
+
+		<References {references} />
+
+		{#if mentions.length}
+			<section id="links">
+				<h2>{m.articles_links()}</h2>
+				<p class="small muted">{m.articles_links_note({ title: article.title })}</p>
+				<dl>
+					{#each mentions as { title, links } (title)}
+						<div>
+							<dt>{title}</dt>
+							<dd>
+								{#each links as [path, name], i (path)}{i ? ', ' : ''}<a href={localizeHref(path)}>
+										{name}
+									</a>{/each}
+							</dd>
+						</div>
+					{/each}
+				</dl>
+			</section>
+		{/if}
+		<p><a href={localizeHref('/articles')}>{m.articles_all()}</a></p>
+	</article>
+</div>
+
+<style>
+	.plain .lead {
+		margin-block-start: 0.75rem;
+		font-size: 1.125rem;
+	}
+	.layout {
+		display: grid;
+		gap: 2.5rem;
+	}
+	@media (min-width: 900px) {
+		.layout {
+			grid-template-columns: 14rem minmax(0, 44rem);
+			gap: 4rem;
+		}
+	}
+	article > :global(* + *) {
+		margin-block-start: 3.25rem;
+	}
+	.card {
+		padding: 1.5rem;
+	}
+	.words p {
+		margin-block-start: 1rem;
+		font-size: 1.0625rem;
+		line-height: 1.75;
+	}
+	.spaced h2 {
+		margin-block-end: 1.25rem;
+	}
+	dl {
+		margin-block: 1rem 0;
+	}
+	dl > div {
+		display: grid;
+		gap: 0.15rem 1.25rem;
+		padding-block: 0.7rem;
+		border-block-start: 1px solid var(--border);
+	}
+	@media (min-width: 600px) {
+		dl > div {
+			grid-template-columns: 9rem minmax(0, 1fr);
+		}
+	}
+	dt {
+		color: var(--muted);
+		font-size: var(--fs-small);
+		line-height: 1.6;
+	}
+	dd {
+		margin: 0;
+	}
+	dd > a {
+		text-decoration: underline;
+		text-underline-offset: 0.15em;
+	}
+</style>

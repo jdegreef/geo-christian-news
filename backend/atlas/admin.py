@@ -8,6 +8,10 @@ from django.utils.html import format_html
 
 from . import feeds
 from .models import (
+    Article,
+    ArticleFact,
+    ArticlePassage,
+    ArticleSection,
     Chapter,
     ChildrensFact,
     ChildrensPage,
@@ -140,6 +144,38 @@ class GuideSectionAdmin(admin.ModelAdmin):
     inlines = [GuidePassageInline]
 
 
+class ArticleFactInline(admin.TabularInline):
+    model = ArticleFact
+    extra = 0
+
+
+class ArticleSectionInline(admin.TabularInline):
+    model = ArticleSection
+    extra = 0
+    show_change_link = True
+
+
+@admin.register(Article)
+class ArticleAdmin(admin.ModelAdmin):
+    list_display = ["title", "kind", "language", "finished"]
+    list_filter = ["kind", "language", "finished"]
+    # A deploy would undo a change made here; the content file is where to set it.
+    readonly_fields = ["finished"]
+    autocomplete_fields = ["countries"]
+    inlines = [ArticleFactInline, ArticleSectionInline]
+
+
+class ArticlePassageInline(admin.StackedInline):
+    model = ArticlePassage
+    extra = 0
+
+
+@admin.register(ArticleSection)
+class ArticleSectionAdmin(admin.ModelAdmin):
+    list_display = ["title", "article"]
+    inlines = [ArticlePassageInline]
+
+
 class StoryLinkInline(admin.TabularInline):
     model = StoryLink
     extra = 1
@@ -152,7 +188,7 @@ class StoryAdmin(admin.ModelAdmin):
     list_display = ["headline", "language", "date", "status", "sources", "reviewed_by"]
     list_filter = ["status", "language", ("countries", admin.RelatedOnlyFieldListFilter)]
     autocomplete_fields = ["countries"]
-    filter_horizontal = ["topics"]
+    filter_horizontal = ["topics", "articles"]
     readonly_fields = ["status", "reviewed_by", "reviewed_at"]
     inlines = [StoryLinkInline]
     actions = ["publish", "unpublish"]

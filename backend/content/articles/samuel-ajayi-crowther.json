@@ -1,0 +1,119 @@
+{
+  "kind": "person",
+  "year": 1807,
+  "countries": [
+    "nigeria",
+    "sierra-leone"
+  ],
+  "tradition": "anglican",
+  "photo": "nigeria/abeokuta-st-peters",
+  "languages": {
+    "en": {
+      "title": "Samuel Ajayi Crowther",
+      "names": [
+        "Bishop Crowther",
+        "Samuel Crowther",
+        "Ajayi Crowther"
+      ],
+      "summary": "Sold as a slave when he was a boy, he became the first African bishop of the Anglican church and helped to give his people the Bible in Yoruba.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1807, Osogun, in what is now Nigeria",
+          "sources": [
+            "bu-crowther"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1891",
+          "sources": [
+            "bu-crowther"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Bishop from 1864",
+          "sources": [
+            "bu-crowther",
+            "dacb-crowther-e"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Yoruba Bible and the Niger Mission",
+          "sources": [
+            "bu-crowther"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Captured and freed",
+          "passages": [
+            {
+              "text": "Ajayi was about 13 when raiders took him from his town. He was sold several times and put on a Portuguese slave ship. The British navy stopped the ship and set the captives free in Sierra Leone.",
+              "sources": [
+                "bu-crowther"
+              ]
+            },
+            {
+              "text": "There he went to school, became a Christian, and took the name of an English clergyman, Samuel Crowther. He was one of the first students at Fourah Bay, and was ordained in 1843.",
+              "sources": [
+                "bu-crowther"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Going home",
+          "passages": [
+            {
+              "text": "He helped to begin a mission at Abeokuta, among his own people. He found relatives he had lost, and his mother and sister became Christians through him.",
+              "sources": [
+                "bu-crowther"
+              ]
+            },
+            {
+              "text": "His part in making the Yoruba Bible was crucial. It set a new standard for African translations.",
+              "sources": [
+                "bu-crowther"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bishop on the Niger",
+          "passages": [
+            {
+              "text": "From 1857 he led a mission along the river Niger in which every worker was African. In 1864 he was made a bishop. He looked for friendly ways to talk with Muslims about faith, at a time when few missionaries did.",
+              "sources": [
+                "bu-crowther"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "An unjust ending",
+          "passages": [
+            {
+              "text": "In the 1880s young European missionaries took over. They accused his staff, suspended several of them, and pulled the mission apart. Some of the charges had substance, but one of the men involved later called what was done to the bishop a cruel but unavoidable wrong.",
+              "sources": [
+                "bu-crowther",
+                "dacb-crowther-e"
+              ]
+            },
+            {
+              "text": "Crowther died in 1891, and a European took his place. Part of his mission in the Niger Delta carried on under his son. Even his critics never doubted his sincerity.",
+              "sources": [
+                "bu-crowther",
+                "dacb-crowther-e"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "kind": "event",
+  "year": 1906,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "pentecostal",
+  "languages": {
+    "en": {
+      "title": "The Azusa Street revival",
+      "names": [
+        "Azusa Street"
+      ],
+      "summary": "Three years of meetings in a run-down building in Los Angeles that helped to begin the worldwide Pentecostal movement.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "When",
+          "text": "From April 1906, for about three years",
+          "sources": [
+            "ct-seymour",
+            "ct-azusa-ends"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "312 Azusa Street, Los Angeles",
+          "sources": [
+            "wcc-pentecostal"
+          ]
+        },
+        {
+          "label": "Led by",
+          "text": "William Seymour",
+          "sources": [
+            "ct-seymour"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Spreading the Pentecostal movement",
+          "sources": [
+            "wcc-pentecostal"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The pastor at the door",
+          "passages": [
+            {
+              "text": "William Seymour was the son of parents who had been enslaved in Louisiana. In Houston he wanted to study with Charles Parham, who taught that speaking in tongues is the sign of baptism in the Holy Spirit. Texas law kept Black and white students apart, so Seymour listened from the hallway.",
+              "sources": [
+                "ct-seymour"
+              ]
+            },
+            {
+              "text": "In early 1906 he went to help a church in Los Angeles. Its leader disagreed with his teaching and locked him out. He held prayer meetings in a house instead, and on 9 April people there began to speak in tongues.",
+              "sources": [
+                "ct-seymour"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "An old stable",
+          "passages": [
+            {
+              "text": "The crowds outgrew the house. Seymour’s friends cleaned out an old church that had been used as a stable. It was only 40 by 60 feet, but as many as 600 people pressed inside.",
+              "sources": [
+                "ct-seymour"
+              ]
+            },
+            {
+              "text": "There was no fixed order of service and no collection. Newspapers mocked the “weird babel of tongues”.",
+              "sources": [
+                "ct-seymour",
+                "ct-american-pentecost"
+              ]
+            },
+            {
+              "text": "Black, white, Hispanic and Armenian Christians prayed side by side, which was rare in a divided country. Seymour told people not to go out talking about tongues, but about Jesus.",
+              "sources": [
+                "ct-azusa-ends",
+                "ct-seymour"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Out to the world",
+          "passages": [
+            {
+              "text": "The mission’s free newspaper reached about 50,000 subscribers. By 1910 more than 200 Pentecostal missionaries had gone abroad from Azusa and other centres, and most of them were women.",
+              "sources": [
+                "ct-seymour",
+                "ct-azusa-ends"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "One beginning among several",
+          "passages": [
+            {
+              "text": "Azusa Street was not the only starting point. Similar revivals had begun in other places, among them Wales in 1904 and Pandita Ramabai’s mission in India in 1905. The Pyongyang revival followed in 1907.",
+              "sources": [
+                "ct-ramabai",
+                "ct-pyongyang"
+              ]
+            },
+            {
+              "text": "Yet many Pentecostal churches trace their story back to this street, in Latin America, Africa and Asia as well as North America.",
+              "sources": [
+                "ct-azusa-ends"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

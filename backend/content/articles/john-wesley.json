@@ -1,0 +1,116 @@
+{
+  "kind": "person",
+  "year": 1703,
+  "countries": [
+    "united-kingdom",
+    "united-states"
+  ],
+  "tradition": "methodist",
+  "photo": "ghana/accra-wesley",
+  "languages": {
+    "en": {
+      "title": "John Wesley",
+      "names": [],
+      "summary": "The Church of England priest who took the gospel out of doors, and never meant to start a new church.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "17 June 1703",
+          "sources": [
+            "ct-wesley-1972"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "2 March 1791",
+          "sources": [
+            "ct-wesley-1972"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Founding Methodism, with his brother Charles",
+          "sources": [
+            "wcc-methodist-family"
+          ]
+        },
+        {
+          "label": "Said",
+          "text": "“The world is my parish”",
+          "sources": [
+            "ct-wesley"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Methodical young men",
+          "passages": [
+            {
+              "text": "Wesley was the son of a priest, and his mother Susanna taught her many children the faith. At Oxford he joined a small group begun by his brother Charles. Its members prayed, studied and visited prisons so regularly that others mocked them as the Holy Club.",
+              "sources": [
+                "ct-wesley"
+              ]
+            },
+            {
+              "text": "In 1735 he sailed to Georgia as a pastor. It went badly, and he came home discouraged. On the way out he had seen Moravians singing calmly through a storm, and it troubled him that he did not have their faith.",
+              "sources": [
+                "ct-wesley",
+                "ct-moravians"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A heart strangely warmed",
+          "passages": [
+            {
+              "text": "On 24 May 1738 he went, unwillingly, to a meeting in Aldersgate Street in London. Someone was reading Martin Luther’s preface to Romans. Wesley wrote that he felt his heart “strangely warmed”, and knew that Christ had taken away his sins.",
+              "sources": [
+                "ct-wesley",
+                "ct-moravians"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In the open air",
+          "passages": [
+            {
+              "text": "George Whitefield was preaching out of doors to working people in Bristol and asked for his help. Wesley disliked the idea, but went. He is said to have travelled about 4,000 miles a year and preached some 40,000 sermons.",
+              "sources": [
+                "ct-wesley"
+              ]
+            },
+            {
+              "text": "He gathered his followers in societies, and then in classes of about a dozen, who met each week to pray and ask after one another. Men or women could lead a class. Hired gangs sometimes broke up the meetings.",
+              "sources": [
+                "ct-wesley"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A church he did not plan",
+          "passages": [
+            {
+              "text": "Wesley stayed in the Church of England until he died. But after the American Revolution he ordained men for America himself, and in 1784 the Methodists there formed a church of their own.",
+              "sources": [
+                "ct-wesley",
+                "wcc-methodist-family"
+              ]
+            },
+            {
+              "text": "When he died there were more than 100,000 Methodists in Britain and America. Today they are found in over 130 countries.",
+              "sources": [
+                "ct-wesley",
+                "wcc-methodist-family"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

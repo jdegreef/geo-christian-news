@@ -1,0 +1,119 @@
+{
+  "kind": "event",
+  "year": 1907,
+  "countries": [
+    "north-korea",
+    "south-korea"
+  ],
+  "photo": "south-korea/seoul-myungsung-church",
+  "languages": {
+    "en": {
+      "title": "The Pyongyang revival",
+      "names": [
+        "Pyongyang revival",
+        "Pyongyang Revival",
+        "Great Pyongyang Revival"
+      ],
+      "summary": "The winter Bible meetings of 1907 that shaped how Korean Christians pray to this day.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "When",
+          "text": "January 1907",
+          "sources": [
+            "ct-pyongyang"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "Pyongyang, now the capital of North Korea",
+          "sources": [
+            "ct-pyongyang"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Everyone praying aloud together",
+          "sources": [
+            "ct-pyongyang",
+            "ct-pyongyang-kil"
+          ]
+        },
+        {
+          "label": "Leader",
+          "text": "Kil Sun-ju",
+          "sources": [
+            "ct-korea"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A country in crisis",
+          "passages": [
+            {
+              "text": "Protestant missionaries had settled in Korea only in the 1880s. By 1905 war between Russia and Japan had left the country under Japan’s power, and in 1910 it was annexed. The revival came as people felt that they were losing their nation.",
+              "sources": [
+                "ct-pyongyang-kil",
+                "ct-korea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What happened",
+          "passages": [
+            {
+              "text": "In January 1907 about 960 men came to a Bible study course at the largest church in Pyongyang. In the evenings the doors were open to all, and up to 2,000 came.",
+              "sources": [
+                "ct-pyongyang"
+              ]
+            },
+            {
+              "text": "On 14 January the leader asked two or three people to pray. When many began at once, he told them to pray together out loud. A missionary who was there compared the sound to the falling of many waters.",
+              "sources": [
+                "ct-pyongyang"
+              ]
+            },
+            {
+              "text": "More than a third stayed late into the night, weeping and confessing their sins. The next day a church elder, Kil Sun-ju, preached. He became the central leader of the revival.",
+              "sources": [
+                "ct-pyongyang",
+                "ct-korea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it left behind",
+          "passages": [
+            {
+              "text": "The revival spread across the country. That same year the Korean Presbyterian Church was organised, and Kil was one of its first ministers. Three years later Samuel Moffett, a missionary in Pyongyang, represented it at the World Missionary Conference in Edinburgh.",
+              "sources": [
+                "ct-korea",
+                "bu-moffett"
+              ]
+            },
+            {
+              "text": "In 1913 Korean Christians told missionaries that some went back to Calvin and some to Wesley, but they themselves went back to 1907.",
+              "sources": [
+                "ct-korea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Pyongyang and Seoul",
+          "passages": [
+            {
+              "text": "After the Second World War many Christians fled from the communist north, and Seoul became the centre of Korean church life. Some Christians stayed in the north and went underground.",
+              "sources": [
+                "ct-pyongyang"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

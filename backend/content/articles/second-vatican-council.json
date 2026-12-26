@@ -1,0 +1,124 @@
+{
+  "kind": "event",
+  "year": 1962,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "italy/rome-st-paul-outside-the-walls",
+  "languages": {
+    "en": {
+      "title": "The Second Vatican Council",
+      "names": [
+        "Second Vatican Council",
+        "Vatican II"
+      ],
+      "summary": "The meeting of the world’s Catholic bishops in the 1960s that changed how Catholics worship and how they see other Christians.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "When",
+          "text": "11 October 1962 to 8 December 1965",
+          "sources": [
+            "vatican-ii-close"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "St Peter’s Basilica, Rome",
+          "sources": [
+            "ct-vatican-ii"
+          ]
+        },
+        {
+          "label": "Popes",
+          "text": "John XXIII, then Paul VI",
+          "sources": [
+            "ct-vatican-ii",
+            "vatican-ii-close"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Sixteen documents on worship, the Bible and the modern world",
+          "sources": [
+            "ct-vatican-ii"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A surprise",
+          "passages": [
+            {
+              "text": "Pope John XXIII announced the council in January 1959. There was no great crisis to settle. He wanted to renew the church, and to help Christians towards unity.",
+              "sources": [
+                "ct-vatican-ii"
+              ]
+            },
+            {
+              "text": "Opening it, he said that he disagreed with prophets of doom who saw only ruin in the modern world. The faith does not change, he said, but the way it is presented can.",
+              "sources": [
+                "ct-vatican-ii"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The whole world in one room",
+          "passages": [
+            {
+              "text": "About 2,400 bishops came, from every part of the world. It was the largest council the church had known. Christians of other churches were invited to watch.",
+              "sources": [
+                "ct-vatican-ii",
+                "vatican-ii-close"
+              ]
+            },
+            {
+              "text": "In the first weeks the bishops turned down drafts that they thought too defensive. John XXIII saw only the beginning. After he died, Paul VI carried the council on to its end.",
+              "sources": [
+                "ct-vatican-ii"
+              ]
+            },
+            {
+              "text": "One of the bishops was Karol Wojtyła of Kraków. He helped to write the document on the church in the modern world, and later became Pope John Paul II.",
+              "sources": [
+                "vatican-jp2-bio"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What changed",
+          "passages": [
+            {
+              "text": "The council called for a thorough reform of worship, and urged Catholics to know the Bible better.",
+              "sources": [
+                "ct-vatican-ii"
+              ]
+            },
+            {
+              "text": "It called other Christians separated brethren, and admitted that people on both sides had been to blame for the divisions. It also taught that conscience must be free, and it made progress against hatred of Jewish people.",
+              "sources": [
+                "vatican-ecumenism",
+                "ct-vatican-ii"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What followed",
+          "passages": [
+            {
+              "text": "Talks began with many churches. In 1973 Pope Paul VI signed a statement about Christ with the head of the Coptic Orthodox Church, and in 1999 Catholics and Lutherans agreed a joint declaration on justification by faith.",
+              "sources": [
+                "vatican-coptic-1973",
+                "vatican-justification"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

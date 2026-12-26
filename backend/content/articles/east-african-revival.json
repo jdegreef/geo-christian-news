@@ -1,0 +1,117 @@
+{
+  "kind": "church",
+  "year": 1933,
+  "countries": [
+    "rwanda",
+    "uganda",
+    "kenya"
+  ],
+  "tradition": "anglican",
+  "photo": "uganda/kabale-church-morning-mist",
+  "languages": {
+    "en": {
+      "title": "The East African Revival",
+      "names": [
+        "East African Revival",
+        "Balokole"
+      ],
+      "summary": "A movement of confession and friendship that began in a hospital in Rwanda and changed the churches of East Africa.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "Gahini, Rwanda, at the end of 1933",
+          "sources": [
+            "dacb-balokole"
+          ]
+        },
+        {
+          "label": "Also called",
+          "text": "Balokole, “the saved people” in Luganda",
+          "sources": [
+            "dacb-balokole"
+          ]
+        },
+        {
+          "label": "Early leaders",
+          "text": "Simeoni Nsibambi, Blasio Kigozi, Joe Church and William Nagenda",
+          "sources": [
+            "dacb-balokole"
+          ]
+        },
+        {
+          "label": "Theme song",
+          "text": "Tukutendereza Yesu, “We praise you, Jesus”",
+          "sources": [
+            "dacb-balokole"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Two friends",
+          "passages": [
+            {
+              "text": "In 1929 Simeoni Nsibambi, who had given up a government job to preach, met Joe Church, a tired young missionary doctor. They read the Bible and prayed together in Kampala. The doctor went back to his hospital at Gahini with new heart, and Nsibambi began to send helpers.",
+              "sources": [
+                "dacb-balokole"
+              ]
+            },
+            {
+              "text": "One was his younger brother, Blasio Kigozi. At a convention at Gahini over Christmas and New Year 1933, he preached and many people repented. Teams went out into the hills.",
+              "sources": [
+                "dacb-balokole"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Walking in the light",
+          "passages": [
+            {
+              "text": "People confessed their sins openly and put wrongs right. They learned to treat one another as equals across tribe and race, African and European alike.",
+              "sources": [
+                "dacb-balokole"
+              ]
+            },
+            {
+              "text": "The revival came to Uganda in force at a convention in Kabale in 1935. Kigozi urged the church to wake up, and died a few days later. The word Zukuka, “awake”, was cut on his grave.",
+              "sources": [
+                "dacb-balokole"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Trouble with the church",
+          "passages": [
+            {
+              "text": "The revivalists were often sharp critics of church leaders, and they were not always welcome. In 1941 a theological college sent 26 of them away, William Nagenda among them. A split seemed close, but it did not come.",
+              "sources": [
+                "dacb-uganda",
+                "dacb-balokole"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it left",
+          "passages": [
+            {
+              "text": "By the 1950s the revival had become part of ordinary church life in much of Uganda. The first Ugandan Anglican archbishop, Erica Sabiti, was one of its pioneers, and Janani Luwum was one of its leaders.",
+              "sources": [
+                "dacb-uganda"
+              ]
+            },
+            {
+              "text": "Bishop Festo Kivengere was converted at a revival meeting, and carried its message of forgiveness around the world. He wrote a book called I Love Idi Amin.",
+              "sources": [
+                "dacb-kivengere"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

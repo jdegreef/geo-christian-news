@@ -1,0 +1,112 @@
+{
+  "kind": "church",
+  "year": 1902,
+  "countries": [
+    "philippines"
+  ],
+  "languages": {
+    "en": {
+      "title": "The Philippine Independent Church",
+      "names": [
+        "Philippine Independent Church",
+        "Iglesia Filipina Independiente"
+      ],
+      "summary": "The church that Filipinos founded for themselves in 1902, as their hopes of independence were being crushed.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1902",
+          "sources": [
+            "wcc-ifi"
+          ]
+        },
+        {
+          "label": "Also called",
+          "text": "Iglesia Filipina Independiente, or IFI",
+          "sources": [
+            "wcc-ifi"
+          ]
+        },
+        {
+          "label": "Early leader",
+          "text": "Bishop Gregorio Aglipay",
+          "sources": [
+            "wcc-ifi"
+          ]
+        },
+        {
+          "label": "In communion with",
+          "text": "The Anglican Communion and the Old Catholic churches",
+          "sources": [
+            "wcc-ifi"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Friars and Filipinos",
+          "passages": [
+            {
+              "text": "Catholic missionaries came to the Philippines with the Spanish army in 1565, and the church became part of the colonial government. By the 1800s Filipinos in the church were organising to be heard.",
+              "sources": [
+                "wcc-ifi"
+              ]
+            },
+            {
+              "text": "In 1872 three of them were put to death. Many Filipinos saw them as martyrs. Revolution followed in 1896, and independence was declared in 1898.",
+              "sources": [
+                "wcc-ifi"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A church of our own",
+          "passages": [
+            {
+              "text": "The United States took the islands that same year, and by 1902 it had defeated the Filipino army. In that year the new church was born, separate from Rome. About two million Catholics joined it.",
+              "sources": [
+                "wcc-ifi"
+              ]
+            },
+            {
+              "text": "In 1906 the supreme court ordered it to give back the church buildings to the Catholic Church. This weakened it badly.",
+              "sources": [
+                "wcc-ifi"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Changing its mind",
+          "passages": [
+            {
+              "text": "Under Bishop Aglipay the church moved towards Unitarian belief, which does not hold that God is a Trinity. After he died the church turned back towards Catholic teaching.",
+              "sources": [
+                "wcc-ifi"
+              ]
+            },
+            {
+              "text": "In 1961 it entered into communion with the Episcopal Church in the Philippines, and later with the whole Anglican Communion.",
+              "sources": [
+                "wcc-ifi"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The church runs colleges, seminaries and schools. It speaks up for workers, for the poor and for peace, and says that this comes from the way it was born.",
+              "sources": [
+                "wcc-ifi"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

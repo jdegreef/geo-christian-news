@@ -4,9 +4,11 @@
 	import Gallery from '#lib/Gallery.svelte';
 	import HundredPeople from '#lib/HundredPeople.svelte';
 	import JumpNav from '#lib/JumpNav.svelte';
+	import Linked from '#lib/Linked.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
+	import QuestionList from '#lib/QuestionList.svelte';
 	import StoryList from '#lib/StoryList.svelte';
 	import WhereNext from '#lib/WhereNext.svelte';
 	import { localDay } from '#lib/dates.svelte.ts';
@@ -120,6 +122,7 @@
 			{ id: 'news', text: m.nav_news(), show: country.stories.length },
 			{ id: 'pray', text: m.nav_pray(), show: country.prayers.length },
 			{ id: 'history', text: m.search_history(), show: country.history.length },
+			{ id: 'articles', text: m.articles(), show: country.articles.length },
 			{ id: 'facts', text: m.nav_facts(), show: country.facts.length },
 			{ id: 'compare', text: m.nav_compare(), show: true },
 			{ id: 'sources', text: m.sources(), show: true }
@@ -226,11 +229,24 @@
 					<li id="history-{i}">
 						<b>{line.label}</b>
 						<p>
-							{line.text} <a class="source" href={line.source.url}>{line.source.publisher}</a>
+							<Linked words={line.words} />
+							<a class="source" href={line.source.url}>{line.source.publisher}</a>
 						</p>
 					</li>
 				{/each}
 			</ol>
+		</div>
+	</section>
+{/if}
+
+{#if country.articles.length}
+	<section id="articles" class="section">
+		<div class="col">
+			<div class="section-head">
+				<h2>{m.articles_country({ name: country.name })}</h2>
+				<a href={localizeHref('/articles')}>{m.articles_all()}</a>
+			</div>
+			<QuestionList guides={country.articles} folder="articles" />
 		</div>
 	</section>
 {/if}
