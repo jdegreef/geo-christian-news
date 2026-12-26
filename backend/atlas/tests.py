@@ -151,7 +151,7 @@ class ContentTests(TestCase):
     def test_every_line_of_a_history_page_has_a_source(self):
         countries = self.client.get("/api/countries/").json()
         written = [c for c in countries if c["has_history_page"]]
-        self.assertEqual(len(written), 5)
+        self.assertEqual(len(written), 15)
         for country in written:
             body = self.client.get(f"/api/countries/{country['slug']}/history/").json()
             self.assertIs(body["finished"], False)
@@ -301,6 +301,7 @@ class ContentTests(TestCase):
             linker.keys("Copts, Mosaic law and Nommensens"), {"coptic-orthodox-church"}
         )
         self.assertEqual(linker.keys("Pope John Paul II"), {"john-paul-ii"})
+        self.assertEqual(linker.keys("Martin Luther King Jr. led the boycott."), set())
         text = "In 1521 Martin Luther spoke. Martin Luther wrote."
         runs = linker.runs(text, set())
         self.assertEqual("".join(run["text"] for run in runs), text)

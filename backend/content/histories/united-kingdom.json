@@ -1,0 +1,223 @@
+{
+  "en": {
+    "summary": "An old faith, planted from Ireland, Rome and Britain itself. The Reformation split it, revival renewed it, and its missionaries went out to the world. Now churches from Africa and the Caribbean are part of its life.",
+    "chapters": [
+      {
+        "period": "300s to 664",
+        "title": "Before and after Augustine",
+        "photo": "durham-cathedral",
+        "passages": [
+          {
+            "text": "Christianity was here long before any mission from Rome. Three British bishops, from York, London and Lincoln, were at the Council of Arles in 314. In Wales the faith probably dates from the 2nd century.",
+            "sources": [
+              "ct-celtic",
+              "wcc-wales"
+            ]
+          },
+          {
+            "text": "Patrick, a Briton, had been taken to Ireland as a slave when he was a boy. He went back as a missionary. By 444 he had founded a church at Armagh, in what is now Northern Ireland.",
+            "sources": [
+              "ct-celtic"
+            ]
+          },
+          {
+            "text": "In the next century Columba crossed from Ireland with twelve companions and built a monastery on Iona. Scotland’s national church counts him and Ninian among its founders.",
+            "sources": [
+              "ct-celtic",
+              "wcc-scotland"
+            ]
+          },
+          {
+            "text": "Augustine came from Rome and became the first archbishop of Canterbury in 597. In the north, Aidan of Iona walked from place to place to preach, and bought slaves in order to train them as priests. The two traditions kept Easter on different dates. In 664 a meeting at Whitby settled the deeper question of who should lead, and chose Rome.",
+            "sources": [
+              "wcc-england",
+              "ct-celtic"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1370s to 1539",
+        "title": "The Bible in English",
+        "passages": [
+          {
+            "text": "John Wycliffe taught at Oxford that the pope stood below Scripture. He believed that everyone should be able to read the Bible, and began to put it into English. Church leaders fought it, and 43 years after his death his bones were dug up and burned.",
+            "sources": [
+              "ct-wycliffe"
+            ]
+          },
+          {
+            "text": "William Tyndale could not get leave to translate the Bible in England. His New Testament was printed in Worms in 1525 and smuggled home. He was betrayed, and put to death in the Low Countries in 1536.",
+            "sources": [
+              "ct-tyndale"
+            ]
+          },
+          {
+            "text": "Two years later King Henry VIII ordered an English Bible for every church. Large parts of it were Tyndale’s work.",
+            "sources": [
+              "ct-cranmer"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1530s to 1690",
+        "title": "A divided Reformation",
+        "passages": [
+          {
+            "text": "In the 1530s the English church rejected the authority of the pope. Henry VIII wanted Catholic teaching without a pope. He had both Protestants and Catholics put to death for denying that he was head of the church.",
+            "sources": [
+              "wcc-england",
+              "ct-cranmer"
+            ]
+          },
+          {
+            "text": "Thomas Cranmer gave the church its Book of Common Prayer, in English. Thousands of people rebelled against it. Under Queen Mary, a Catholic, he was put to death, and so were the bishops Hugh Latimer and Nicholas Ridley.",
+            "sources": [
+              "ct-cranmer",
+              "ct-ridley-latimer"
+            ]
+          },
+          {
+            "text": "John Knox came home to Scotland in 1559 after years in exile. His preaching at Perth set off a riot in which altars were smashed. Parliament then had Knox and five others write a new confession of faith. After a long struggle, the Church of Scotland was settled as Presbyterian in 1690.",
+            "sources": [
+              "ct-knox",
+              "wcc-scotland"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1611 to 1791",
+        "title": "Free churches and revival",
+        "passages": [
+          {
+            "text": "Some believed that the state should not rule the church. The General Baptists grew from a group that came home in 1611 from the Netherlands, where it had looked for religious freedom.",
+            "sources": [
+              "wcc-baptist-gb"
+            ]
+          },
+          {
+            "text": "John Wesley, a Church of England priest, travelled across the British Isles to preach that salvation is for all. His brother Charles gave the movement its hymns. The Methodist Church grew from their work.",
+            "sources": [
+              "wcc-methodist-gb"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1787 to 1910",
+        "title": "Slavery and world mission",
+        "photo": "edinburgh-calton-hill",
+        "passages": [
+          {
+            "text": "English traders shipped tens of thousands of Africans a year into slavery. William Wilberforce, a member of Parliament who had found a living faith, brought in one bill after another against the trade. Parliament ended it in 1807. Some historians say that Thomas Clarkson and others did as much.",
+            "sources": [
+              "ct-wilberforce"
+            ]
+          },
+          {
+            "text": "The Baptist Missionary Society was founded in 1792, and soon sent William Carey to India.",
+            "sources": [
+              "wcc-baptist-gb",
+              "bu-carey"
+            ]
+          },
+          {
+            "text": "In 1910 the World Missionary Conference met in Edinburgh. Of 1,215 delegates, only 18 came from Asia and one from Africa. It helped to lead to the World Council of Churches.",
+            "sources": [
+              "wcc-1920",
+              "wcc-history"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1920 to 1998",
+        "title": "New shapes, old wounds",
+        "photo": "brecon-cathedral-choir",
+        "passages": [
+          {
+            "text": "The Church in Wales became separate from the Church of England in 1920. The main Methodist churches united in 1932.",
+            "sources": [
+              "wcc-wales",
+              "wcc-methodist-gb"
+            ]
+          },
+          {
+            "text": "In Northern Ireland, most of those who wanted a united Ireland were Catholic, and most who wanted to stay in the United Kingdom were Protestant. Violence from the late 1960s to the 1990s killed several thousand people.",
+            "sources": [
+              "ct-northern-ireland"
+            ]
+          },
+          {
+            "text": "In 1976 a report by Protestants and Catholics together admitted the churches’ own part in the bitterness. Clergy on both sides helped to arrange ceasefires, and the Corrymeela centre gave people a safe place to talk. A peace agreement was signed on 10 April 1998.",
+            "sources": [
+              "cup-northern-ireland",
+              "vn-good-friday"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1948 to today",
+        "title": "Churches from everywhere",
+        "photo": "bristol-first-born-church",
+        "passages": [
+          {
+            "text": "Many Christians came from the Caribbean from 1948 onwards. White churches often turned them away at first, so they formed their own.",
+            "sources": [
+              "ct-uk-churches"
+            ]
+          },
+          {
+            "text": "Churches from West Africa followed. The Redeemed Christian Church of God, from Nigeria, had about 1,000 congregations in the United Kingdom by 2020. Churchgoing in London rose from 620,000 people in 2005 to 720,000 in 2012.",
+            "sources": [
+              "ef-world-christians",
+              "ct-uk-churches"
+            ]
+          },
+          {
+            "text": "Elsewhere the older churches have shrunk. In 2021, for the first time in a census of England and Wales, fewer than half the people (46.2%) called themselves Christian.",
+            "sources": [
+              "ct-uk-churches",
+              "census-ew-2021"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Columba",
+        "years": "About 521 to 597",
+        "text": "The Irish monk who founded the monastery on Iona.",
+        "source": "ct-celtic"
+      },
+      {
+        "name": "William Tyndale",
+        "years": "1494 to 1536",
+        "text": "The first to translate the New Testament from Greek into English.",
+        "source": "ct-tyndale"
+      },
+      {
+        "name": "John Knox",
+        "years": "About 1514 to 1572",
+        "text": "The preacher who led the Reformation in Scotland.",
+        "source": "ct-knox"
+      },
+      {
+        "name": "John Wesley",
+        "years": "1703 to 1791",
+        "text": "The travelling preacher whose work became the Methodist Church.",
+        "source": "wcc-methodist-gb"
+      },
+      {
+        "name": "William Wilberforce",
+        "years": "1759 to 1833",
+        "text": "The member of Parliament who fought the slave trade for almost twenty years.",
+        "source": "ct-wilberforce"
+      }
+    ]
+  }
+}
