@@ -63,6 +63,21 @@ export interface CountryPrayers {
 	prayers: Prayer[];
 }
 
+/** A day in "Pray for the world", which gives every country a day in turn. */
+export interface DayPrayer {
+	/** Counted from 1 January 1970, as in dates.svelte.ts. */
+	day: number;
+	slug: string;
+	name: string;
+	/** The name after "Pray for", such as "the Netherlands". */
+	in_sentence: string;
+	title: string;
+	text: string;
+	/** There is a page at /countries/<slug>. */
+	has_page: boolean;
+	photo: Photo | null;
+}
+
 export interface CountryFacts {
 	slug: string;
 	name: string;

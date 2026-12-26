@@ -3,55 +3,66 @@
 	import EmailSignup from '#lib/EmailSignup.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
+	import PlaceMap from '#lib/PlaceMap.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
-	import { dayName, localDay, weekdayOf } from '#lib/dates.svelte.ts';
+	import { dayName, isoDay, localDay, longDay, weekdayOf } from '#lib/dates.svelte.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
-	import { turnOn } from '#lib/prayer.ts';
+	import { prayerOn } from '#lib/prayer.ts';
 
 	let { data, form } = $props();
-	const today = localDay(() => data.day);
-	const turn = $derived(turnOn(data.countries, today.current));
+	const today = localDay(() => data.today);
+	const turn = $derived(prayerOn(data.days, data.chosen ?? today.current, data.today));
 	const next = $derived(
-		[1, 2, 3, 4, 5, 6].flatMap((ahead) => {
-			const found = turnOn(data.countries, today.current + ahead);
-			return found ? { ...found, ahead, weekday: weekdayOf(today.current + ahead) } : [];
-		})
+		turn ? data.days.filter(({ day }) => day > turn.day && day <= turn.day + 6) : []
 	);
+	const isToday = $derived(data.chosen === undefined || data.chosen === today.current);
 </script>
 
 <PageHead
 	title={m.nav_pray()}
 	description={m.pray_intro()}
-	listed={data.countries.some((c) => c.finished)}
+	listed={data.chosen === undefined && data.countries.some((c) => c.finished)}
 />
 {#snippet prayer()}
 	{#if turn}
-		<p class="eyebrow">{dayName(today.weekday)}, {m.today()}</p>
-		<h1>{m.pray_today_for({ name: turn.country.name })}</h1>
-		<h2>{turn.prayer.title}</h2>
-		<p class="text">{turn.prayer.text}</p>
+		<p class="eyebrow">
+			{isToday ? `${dayName(weekdayOf(turn.day))}, ${m.today()}` : longDay(turn.day)}
+		</p>
+		<h1>{m.pray_today_for({ name: turn.in_sentence })}</h1>
+		<h2>{turn.title}</h2>
+		<p class="text">{turn.text}</p>
 		<div class="actions">
 			<CopyButton
-				text={`${m.pray_today_for({ name: turn.country.name })}\n${turn.prayer.title}\n${turn.prayer.text}`}
+				text={`${m.pray_today_for({ name: turn.in_sentence })}\n${turn.title}\n${turn.text}`}
 				label={m.pray_copy()}
 			/>
-			<a class="btn" href={localizeHref(`/countries/${turn.country.slug}`)}>
-				{m.about_country({ name: turn.country.name })}
-			</a>
+			{#if turn.has_page}
+				<a class="btn" href={localizeHref(`/countries/${turn.slug}`)}>
+					{m.about_country({ name: turn.in_sentence })}
+				</a>
+			{/if}
+			{#if !isToday}
+				<a class="btn" href={localizeHref('/pray')}>{m.pray_todays()}</a>
+			{/if}
 		</div>
 	{/if}
 {/snippet}
 
 {#if turn}
-	{const { photo, slug } = $derived(turn.country)}
+	{const { photo, slug } = $derived(turn)}
 	{#if photo}
 		<!-- A new country is a new photo, so it starts afresh. -->
 		{#key slug}
 			<PhotoHero photos={[photo]} folder="/photos/{slug}" children={prayer} tall />
 		{/key}
 	{:else}
-		<section class="section band"><div class="col">{@render prayer()}</div></section>
+		<section class="section band">
+			<div class="placed col">
+				<div>{@render prayer()}</div>
+				<PlaceMap {slug} />
+			</div>
+		</section>
 	{/if}
 {/if}
 
@@ -68,18 +79,19 @@
 			<div class="section-head">
 				<div>
 					<h2>{m.pray_next()}</h2>
-					<p class="muted">{m.pray_intro()}</p>
+					<p class="muted">{m.pray_world_intro()}</p>
 				</div>
+				<a href={localizeHref('/pray/calendar')}>{m.pray_calendar_see()}</a>
 			</div>
 			<ol class="next">
-				{#each next as day (day.ahead)}
+				{#each next as day (day.day)}
 					<li class="card">
 						<p class="eyebrow muted">
-							{dayName(day.weekday)}{day.ahead === 1 ? `, ${m.tomorrow()}` : ''}
+							{longDay(day.day)}{day.day === today.current + 1 ? `, ${m.tomorrow()}` : ''}
 						</p>
-						<h3>{day.country.name}</h3>
-						<p class="about">{day.prayer.title}</p>
-						<p>{day.prayer.text}</p>
+						<h3><a href="?day={isoDay(day.day)}">{day.name}</a></h3>
+						<p class="about">{day.title}</p>
+						<p>{day.text}</p>
 					</li>
 				{/each}
 			</ol>
@@ -102,6 +114,20 @@
 </div>
 
 <style>
+	.placed {
+		display: grid;
+		align-items: center;
+		gap: 2.5rem;
+	}
+	@media (min-width: 768px) {
+		.placed {
+			grid-template-columns: 1fr 1fr;
+			min-height: min(60svh, 36rem);
+		}
+	}
+	h3 a {
+		color: inherit;
+	}
 	.eyebrow {
 		margin-block-end: 0.6rem;
 	}

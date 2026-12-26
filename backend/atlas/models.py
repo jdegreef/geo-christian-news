@@ -218,6 +218,35 @@ class Prayer(models.Model):
         return self.title
 
 
+class DayPrayer(models.Model):
+    """A country's prayer in "Pray for the world", which gives every country a day in turn.
+
+    It is for every country in the world, so it carries the name itself: most have no page yet.
+    """
+
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="day_prayers")
+    language = models.CharField(max_length=10)
+    place = models.PositiveSmallIntegerField(help_text="Its turn, counted from 0.")
+    name = models.CharField(max_length=100)
+    in_sentence = models.CharField(
+        max_length=100, help_text='The name after "Pray for", such as "the Netherlands".'
+    )
+    title = models.CharField(max_length=120)
+    text = models.TextField()
+
+    class Meta:
+        ordering = ["place"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["country", "language"], name="one_day_prayer_per_country"
+            ),
+            models.UniqueConstraint(fields=["language", "place"], name="one_day_prayer_per_place"),
+        ]
+
+    def __str__(self):
+        return f"{self.name}: {self.title}"
+
+
 class Photo(models.Model):
     """A photo on a country page, or on the home page if it has no country.
 

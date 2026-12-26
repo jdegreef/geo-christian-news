@@ -1,9 +1,5 @@
-import { weekdayOf } from '#lib/dates.svelte.ts';
-import type { CountryPrayers } from '#lib/types.ts';
+import type { DayPrayer } from '#lib/types.ts';
 
-/** The country whose turn it is on this day, and its prayer. The countries take a day each. */
-export function turnOn(countries: CountryPrayers[], day: number) {
-	const country = countries.at(day % countries.length);
-	const prayer = country?.prayers.find((p) => p.weekday === weekdayOf(day));
-	return country && prayer ? { country, prayer } : undefined;
-}
+/** The prayer for this day. A clock that is far off gets the server's own day instead. */
+export const prayerOn = (days: DayPrayer[], day: number, serverDay: number) =>
+	days.find((d) => d.day === day) ?? days.find((d) => d.day === serverDay);

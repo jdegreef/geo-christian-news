@@ -17,7 +17,19 @@ from django.utils import timezone
 
 from . import emails
 from .management.commands import load_content
-from .models import Chapter, Country, Entry, Figure, Lead, Photo, Source, Story
+from .models import (
+    Chapter,
+    Country,
+    CountryText,
+    DayPrayer,
+    Entry,
+    Figure,
+    Lead,
+    Photo,
+    Source,
+    Story,
+)
+from .prayer_year import prayers_from
 
 
 class ContentTests(TestCase):
@@ -336,6 +348,47 @@ class SearchTests(TestCase):
         self.assertEqual(self.search("nigeria", language="fr")["hits"], [])
 
 
+class PrayerYearTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("load_content", verbosity=0)
+
+    def days(self, **params):
+        return self.client.get("/api/prayers/days/", params).json()
+
+    def test_every_country_in_the_world_has_one_day_in_a_round(self):
+        slugs = [d["slug"] for d in self.days()]
+        self.assertEqual(len(slugs), Country.objects.count())
+        self.assertEqual(set(slugs), set(Country.objects.values_list("slug", flat=True)))
+
+    def test_the_round_starts_on_new_years_day_and_starts_again(self):
+        first = DayPrayer.objects.get(place=0).country.slug
+        last = DayPrayer.objects.last().country.slug
+        start = (date(2027, 1, 1) - date(1970, 1, 1)).days
+        round_ = DayPrayer.objects.count()
+        for day in (start, start + round_, start - round_):
+            before, on = self.days(**{"from": day - 1, "count": 2})
+            self.assertEqual((before["slug"], on["slug"], on["day"]), (last, first, day))
+
+    def test_a_country_with_a_page_has_the_same_name_there(self):
+        for text in CountryText.objects.filter(language="en"):
+            prayer = DayPrayer.objects.get(country=text.country, language="en")
+            self.assertEqual(prayer.name, text.name)
+
+    def test_each_prayer_is_short_and_its_own(self):
+        prayers = DayPrayer.objects.all()
+        for field in ("name", "title", "text"):
+            self.assertEqual(len({getattr(p, field) for p in prayers}), len(prayers))
+        for prayer in prayers:
+            self.assertLessEqual(len(prayer.text.split()), 50, prayer.name)
+
+    def test_odd_numbers_and_other_languages(self):
+        for odd in ("-1", "x", "999999999", "²", ""):
+            self.assertEqual(self.days(**{"from": odd, "count": 1}), self.days(count=1))
+        self.assertEqual(len(self.days(**{"from": "99999", "count": 1})), 1)
+        self.assertEqual(self.days(language="fr"), [])
+
+
 @override_settings(RESEND_API_KEY="key", RESEND_SEGMENT_ID="list")
 class EmailTests(TestCase):
     @classmethod
@@ -417,9 +470,17 @@ class EmailTests(TestCase):
         self.assertEqual(self.sent(), [("GET", "broadcasts")])
 
     def test_the_email_and_the_pray_page_agree_on_the_day(self):
-        # The same day and country are checked against the page in e2e/site.spec.ts.
-        text, prayer = emails.prayer_on(date(2027, 3, 5))
-        self.assertEqual((text.name, prayer.weekday), ("Ghana", 5))
+        page = self.client.get("/api/prayers/days/", {"count": 1}).json()[0]
+        email = emails.daily_prayer(emails.today(), "https://x.example")
+        self.assertEqual(email["subject"], f"Pray for {page['in_sentence']}: {page['title']}")
+        self.assertIn(page["text"], email["text"])
+
+    def test_the_email_links_only_to_a_country_page_that_exists(self):
+        with_page = set(CountryText.objects.values_list("country__slug", flat=True))
+        for day, prayer in prayers_from(date(2027, 1, 1), None, "en"):
+            email = emails.daily_prayer(day, "https://x.example")
+            for part in ("html", "text"):
+                self.assertEqual("/countries/" in email[part], prayer.country.slug in with_page)
 
 
 def feed(*items):

@@ -114,18 +114,39 @@ test('a pastor filters the facts to one country and copies one with its source',
 test('the prayer of the day follows the reader’s own calendar, and moves on tomorrow', async ({
 	page
 }) => {
-	const country = page.getByRole('heading', { level: 1 });
-	await page.clock.setFixedTime(new Date('2027-03-05T12:00:00Z'));
+	const title = page.locator('h1 + h2');
 	await page.goto('/pray');
-	await expect(page.getByText('Friday, today').first()).toBeVisible();
-	// The daily email must agree: the same day is checked in backend/atlas/tests.py.
-	await expect(country).toHaveText('Pray for Ghana');
-	const next = await page.locator('ol.next h3').first().textContent();
-	await page.clock.setFixedTime(new Date('2027-03-06T12:00:00Z'));
+	const before = await title.textContent();
+	const next = await page.locator('ol.next .about').first().textContent();
+	expect(next).not.toBe(before);
+	const tomorrow = new Date(Date.now() + 24 * 60 * 60 * 1000);
+	const weekday = tomorrow.toLocaleDateString('en', { weekday: 'long' });
+	await page.clock.setFixedTime(tomorrow);
 	await page.goto('/pray');
-	await expect(page.getByText('Saturday, today').first()).toBeVisible();
-	await expect(country).toHaveText(`Pray for ${next}`);
-	expect(next).not.toBe('Ghana');
+	await expect(page.getByText(`${weekday}, today`).first()).toBeVisible();
+	await expect(title).toHaveText(next!);
+});
+
+test('a reader finds a country in the prayer calendar and opens its day', async ({ page }) => {
+	await page.goto('/pray');
+	await page.getByText('More prayers').click();
+	await page.getByRole('link', { name: 'See every country’s day' }).click();
+	await expect(page.locator('main li')).toHaveCount(199);
+	// Unfinished lists and single days stay out of Google.
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await page.getByRole('link', { name: 'Netherlands' }).click();
+	await expect(page).toHaveURL(/\/pray\?day=20\d\d-\d\d-\d\d$/);
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pray for the Netherlands');
+	await expect(page.getByRole('link', { name: 'About the Netherlands' })).toHaveCount(0);
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	// Kiribati is the hardest to place: tiny islands on both edges of the map.
+	await page.goto('/pray/calendar');
+	await page.getByRole('link', { name: 'Kiribati' }).click();
+	await expect(page.locator('main svg .dot')).toBeInViewport();
+	await page.goto('/pray?day=2027-01-01');
+	await expect(page.getByText('Friday, January 1')).toBeVisible();
+	await page.goto('/pray?day=2027-02-31');
+	await expect(page.getByText(', today').first()).toBeVisible();
 });
 
 test('a comparison keeps the chosen countries in its address', async ({ page }) => {

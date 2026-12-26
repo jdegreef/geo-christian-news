@@ -12,9 +12,23 @@ export const shortDate = (iso: string) =>
 		new Date(iso)
 	);
 
+const dayFormat = (options: Intl.DateTimeFormatOptions) => (day: number) =>
+	new Intl.DateTimeFormat(getLocale(), { ...options, timeZone: 'UTC' }).format(day * DAY);
+/** From a day number: "Friday, March 5", "Mar 5" and "March 2027". */
+export const longDay = dayFormat({ weekday: 'long', month: 'long', day: 'numeric' });
+export const dayAndMonth = dayFormat({ month: 'short', day: 'numeric' });
+export const monthName = dayFormat({ month: 'long', year: 'numeric' });
+
 /** Days are counted from 1 January 1970, so a day has the same number everywhere. */
 const DAY = 24 * 60 * 60 * 1000;
 export const utcDay = () => Math.floor(Date.now() / DAY);
+/** A day number as an address writes it, 2027-03-05, and back. */
+export const isoDay = (day: number) => new Date(day * DAY).toISOString().slice(0, 10);
+export function parseDay(iso: string | null) {
+	if (!iso || !/^20\d\d-\d\d-\d\d$/.test(iso)) return undefined;
+	const day = Date.parse(`${iso}T00:00:00Z`) / DAY;
+	return Number.isInteger(day) && isoDay(day) === iso ? day : undefined;
+}
 export const weekdayOf = (day: number) => (day + 4) % 7;
 
 /** Today, as a day number. The server guesses in UTC; the reader's own clock corrects it. */

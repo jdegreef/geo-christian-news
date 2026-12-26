@@ -15,6 +15,7 @@ from atlas.models import (
     Chapter,
     Country,
     CountryText,
+    DayPrayer,
     Entry,
     Figure,
     Passage,
@@ -54,6 +55,7 @@ class Command(BaseCommand):
             self.load_photos(path.stem, country)
             self.load_history(path.stem, country)
         self.load_photos("home", None)
+        self.load_prayer_year(read(CONTENT / "prayer-year.json"))
 
         created = sum(
             self.load_story(path.stem, read(path))
@@ -97,6 +99,22 @@ class Command(BaseCommand):
             Prayer.objects.bulk_create(
                 Prayer(country=country, language=language, weekday=day, **prayer)
                 for day, prayer in enumerate(text.get("prayers", []))
+            )
+
+    def load_prayer_year(self, data):
+        """A prayer for each country in turn. A language may cover only some of them so far."""
+        countries = {c.slug: c for c in Country.objects.all()}
+        DayPrayer.objects.all().delete()
+        for language, prayers in data["languages"].items():
+            written = [slug for slug in data["order"] if slug in prayers]
+            DayPrayer.objects.bulk_create(
+                DayPrayer(
+                    country=countries[slug],
+                    language=language,
+                    place=place,
+                    **{"in_sentence": prayers[slug]["name"], **prayers[slug]},
+                )
+                for place, slug in enumerate(written)
             )
 
     def load_photos(self, name, country):

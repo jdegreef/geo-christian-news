@@ -62,6 +62,12 @@ Give each country `"other_names"` in its file ("Kenyan", "DRC"), so search recog
 
 To add a language: add it to `frontend/project.inlang/settings.json`, translate `frontend/messages/en.json`, and add its text to the country files and `search.json`. A country with no text in a language does not appear in that language.
 
+### Pray for the world
+
+`backend/content/prayer-year.json` gives every country in the world a day in turn, on the Pray page, the home page and in the daily email. `order` is the round, which began on 1 January 2027 and starts again after the last country. `/pray/calendar` lists every country's day, and `/pray?day=2027-03-05` opens one.
+
+Each prayer is read again months later, so it asks and gives thanks, and leaves out numbers, dates and news. Name no person or place at risk. `in_sentence` is for names that need "the": "Pray for the Netherlands". A country's own page keeps its week of seven prayers, from its country file.
+
 ## Daily prayer by email
 
 Readers sign up on the Pray page and confirm from a link we email them. [Resend](https://resend.com) keeps the list, sends the prayer and handles unsubscribing; our database holds no addresses. The sign-up form stays hidden until both of the first two settings are on the API service:

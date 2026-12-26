@@ -1,14 +1,20 @@
 import { fail } from '@sveltejs/kit';
-import { utcDay } from '#lib/dates.svelte.ts';
+import { parseDay, utcDay } from '#lib/dates.svelte.ts';
 import { api, post } from '#lib/server/api.ts';
-import type { CountryPrayers } from '#lib/types.ts';
+import type { CountryPrayers, DayPrayer } from '#lib/types.ts';
 
-export const load = async ({ fetch }) => {
-	const [countries, email] = await Promise.all([
+export const load = async ({ fetch, url }) => {
+	const today = utcDay();
+	/** A day someone picked in the calendar, or was sent a link to. */
+	const chosen = parseDay(url.searchParams.get('day'));
+	// The reader's day may be the one before or after the server's, and the page shows six more.
+	const from = (chosen ?? today) - 1;
+	const [days, countries, email] = await Promise.all([
+		api<DayPrayer[]>(fetch, 'prayers/days/', { from: String(from), count: '9' }),
 		api<CountryPrayers[]>(fetch, 'prayers/'),
 		api<{ open: boolean }>(fetch, 'subscribe/')
 	]);
-	return { countries, email, day: utcDay() };
+	return { days, countries, email, today, chosen };
 };
 
 export const actions = {
