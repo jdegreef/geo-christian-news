@@ -1,0 +1,106 @@
+{
+  "kind": "bible",
+  "year": 1871,
+  "countries": [
+    "ghana"
+  ],
+  "tradition": "reformed",
+  "photo": "ghana/aburi-presbyterian",
+  "languages": {
+    "en": {
+      "title": "The Twi Bible",
+      "names": [
+        "Twi Bible",
+        "Bible into Twi",
+        "Johann Gottlieb Christaller",
+        "J.G. Christaller",
+        "Christaller"
+      ],
+      "summary": "The Bible that helped to make Twi a written language, the work of a German scholar and two ministers from the Gold Coast.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Language",
+          "text": "Twi, of the Akan people of Ghana",
+          "sources": [
+            "dacb-christaller"
+          ]
+        },
+        {
+          "label": "Translators",
+          "text": "J.G. Christaller, David Asante and Theophilus Opoku",
+          "sources": [
+            "dacb-christaller"
+          ]
+        },
+        {
+          "label": "Gospels",
+          "text": "1864",
+          "sources": [
+            "dacb-christaller"
+          ]
+        },
+        {
+          "label": "Whole Bible",
+          "text": "1871",
+          "sources": [
+            "dacb-christaller"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A tailor’s son",
+          "passages": [
+            {
+              "text": "Johann Gottlieb Christaller was the son of a German tailor who owned 2,000 books. In 1853 the Basel Mission sent him to the Gold Coast, now Ghana, to work on one thing only: the Twi language.",
+              "sources": [
+                "dacb-christaller"
+              ]
+            },
+            {
+              "text": "Within a year he had produced Bible stories in Twi.",
+              "sources": [
+                "dacb-christaller"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Which Twi?",
+          "passages": [
+            {
+              "text": "Twi has several forms. Christaller chose that of Akuapem, where the mission had its centre, because it stood midway between the others and could borrow from them all. David Asante, who spoke two of the forms, agreed that this was right.",
+              "sources": [
+                "dacb-christaller"
+              ]
+            },
+            {
+              "text": "Christaller finished most of the New Testament between 1859 and 1864. He then worked with Asante and Theophilus Opoku at Akropong on the whole Bible, which was printed in Basel in 1871.",
+              "sources": [
+                "dacb-christaller"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "More than a Bible",
+          "passages": [
+            {
+              "text": "He went on to write a grammar in 1875 and a dictionary in 1881 that were still the standard works a century later. In 1879 he also published 3,600 Twi proverbs.",
+              "sources": [
+                "dacb-christaller"
+              ]
+            },
+            {
+              "text": "Christaller pointed out that a British peace offer to the king of Asante could have been sent in Twi, if the British had known that it was a written language. The war of 1873 to 1874 might then have been avoided.",
+              "sources": [
+                "dacb-christaller"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

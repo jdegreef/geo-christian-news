@@ -1,0 +1,119 @@
+{
+  "kind": "person",
+  "year": 1494,
+  "countries": [
+    "united-kingdom",
+    "belgium"
+  ],
+  "tradition": "protestant",
+  "languages": {
+    "en": {
+      "title": "William Tyndale",
+      "names": [
+        "Tyndale"
+      ],
+      "summary": "The scholar who gave the English a New Testament from the Greek, and was put to death for his work.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Gloucestershire, England",
+          "sources": [
+            "ct-tyndale"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "6 October 1536, Vilvoorde, now in Belgium",
+          "sources": [
+            "ct-tyndale"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The first English New Testament made from the Greek",
+          "sources": [
+            "ct-tyndale"
+          ]
+        },
+        {
+          "label": "Published",
+          "text": "1525, Worms",
+          "sources": [
+            "ct-tyndale"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A door that would not open",
+          "passages": [
+            {
+              "text": "The Bible of the western church was the Vulgate, in Latin, which most people no longer understood.",
+              "sources": [
+                "ct-vulgate"
+              ]
+            },
+            {
+              "text": "Tyndale was a priest who knew seven languages. Reading the New Testament in Greek had convinced him that people are made right with God by faith, and he wanted everyone in England to be able to read it.",
+              "sources": [
+                "ct-tyndale"
+              ]
+            },
+            {
+              "text": "In 1523 he asked the bishop of London for help with a translation. The bishop refused. Tyndale came to see that he could not do the work anywhere in England, and left for the continent.",
+              "sources": [
+                "ct-tyndale"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Smuggled home",
+          "passages": [
+            {
+              "text": "He finished the New Testament at Worms in 1525, and copies were smuggled into England. King Henry VIII and Thomas More were furious. The authorities bought up copies to get rid of them, and the money paid for more of Tyndale’s work.",
+              "sources": [
+                "ct-tyndale"
+              ]
+            },
+            {
+              "text": "He was impressed by the Luther Bible, and took over its order of the New Testament books. English Bibles still use it.",
+              "sources": [
+                "ct-luther-bible"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Betrayed",
+          "passages": [
+            {
+              "text": "For nine years he lived in Antwerp, translating the Old Testament, visiting refugees and helping the poor. In 1535 a man who had made friends with him, Henry Phillips, led him into the hands of soldiers.",
+              "sources": [
+                "ct-tyndale"
+              ]
+            },
+            {
+              "text": "He was held in the castle of Vilvoorde for more than a year, condemned as a heretic, strangled and burned. His last words are reported as “Lord, open the King of England’s eyes!”",
+              "sources": [
+                "ct-tyndale"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In every English Bible",
+          "passages": [
+            {
+              "text": "Much of his wording lived on. When the makers of the King James Version debated how to translate, one account says that they agreed with him eight times out of ten.",
+              "sources": [
+                "ct-tyndale"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

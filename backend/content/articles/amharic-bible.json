@@ -1,0 +1,104 @@
+{
+  "kind": "bible",
+  "year": 1840,
+  "countries": [
+    "ethiopia",
+    "egypt"
+  ],
+  "tradition": "oriental-orthodox",
+  "languages": {
+    "en": {
+      "title": "The Amharic Bible",
+      "names": [
+        "Amharic Bible",
+        "Bible into Amharic",
+        "Abu Rumi"
+      ],
+      "summary": "A Bible in Ethiopia’s everyday language, made in Cairo by a man about whom almost nothing else is known.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Language",
+          "text": "Amharic",
+          "sources": [
+            "dacb-abu-rumi"
+          ]
+        },
+        {
+          "label": "Translator",
+          "text": "Abu Rumi, an Ethiopian",
+          "sources": [
+            "dacb-abu-rumi"
+          ]
+        },
+        {
+          "label": "Whole Bible",
+          "text": "Published 1840",
+          "sources": [
+            "dacb-abu-rumi"
+          ]
+        },
+        {
+          "label": "Pages by hand",
+          "text": "9,539",
+          "sources": [
+            "dacb-abu-rumi"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Tuesdays and Saturdays",
+          "passages": [
+            {
+              "text": "For centuries the Ethiopian Orthodox Church had read the Bible in Ge’ez, the ancient language of its worship. Its people spoke Amharic.",
+              "sources": [
+                "dacb-abu-rumi"
+              ]
+            },
+            {
+              "text": "In Cairo in the early 1800s, a French official named Asselin de Cherville met an Ethiopian who knew Arabic very well. He paid Abu Rumi to translate the whole Bible from Arabic into Amharic, and the work was done on Tuesdays and Saturdays.",
+              "sources": [
+                "dacb-abu-rumi"
+              ]
+            },
+            {
+              "text": "Nobody knows why the Frenchman wanted it, and very little is recorded about Abu Rumi himself.",
+              "sources": [
+                "dacb-abu-rumi"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "From Cairo to the printer",
+          "passages": [
+            {
+              "text": "William Jowett of the Church Missionary Society bought the finished manuscript for £1,250. The British and Foreign Bible Society repaid him and printed it: the Gospels in 1824, the New Testament in 1829 and the whole Bible in 1840.",
+              "sources": [
+                "dacb-abu-rumi"
+              ]
+            },
+            {
+              "text": "Johann Ludwig Krapf found that Ethiopian Christians still preferred the Ge’ez that they knew from church. He spent years pressing for an edition with both languages together, and a New Testament like that appeared in 1876.",
+              "sources": [
+                "dacb-krapf"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A long life",
+          "passages": [
+            {
+              "text": "With small changes, Abu Rumi’s version stayed in use until Emperor Haile Selassie ordered a new translation, which came out in 1960 and 1961.",
+              "sources": [
+                "dacb-abu-rumi"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

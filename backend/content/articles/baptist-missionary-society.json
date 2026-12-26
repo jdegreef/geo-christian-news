@@ -1,0 +1,120 @@
+{
+  "kind": "society",
+  "year": 1792,
+  "countries": [
+    "united-kingdom",
+    "india",
+    "dr-congo"
+  ],
+  "tradition": "baptist",
+  "languages": {
+    "en": {
+      "title": "The Baptist Missionary Society",
+      "names": [
+        "Baptist Missionary Society",
+        "BMS"
+      ],
+      "summary": "The society that a shoemaker turned pastor talked his fellow ministers into founding, and which helped to start the modern mission movement.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1792, in the English Midlands",
+          "sources": [
+            "bu-carey"
+          ]
+        },
+        {
+          "label": "First missionaries",
+          "text": "William Carey and John Thomas",
+          "sources": [
+            "ct-carey"
+          ]
+        },
+        {
+          "label": "First field",
+          "text": "Bengal, India",
+          "sources": [
+            "bu-carey"
+          ]
+        },
+        {
+          "label": "Reached the Congo",
+          "text": "1878",
+          "sources": [
+            "dacb-grenfell"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "An argument and a sermon",
+          "passages": [
+            {
+              "text": "Many British Baptists believed that God would bring the nations to Christ without human help. William Carey, a young pastor who had been a shoemaker, wrote a short book in 1792 to show that they were wrong.",
+              "sources": [
+                "bu-carey",
+                "ct-carey"
+              ]
+            },
+            {
+              "text": "“Expect great things from God,” he told his fellow ministers, “attempt great things for God.” They formed the society that same year, and in 1793 he reached India.",
+              "sources": [
+                "ct-carey",
+                "bu-carey"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Serampore",
+          "passages": [
+            {
+              "text": "Carey’s work was illegal in the parts of India that the British controlled, so the mission settled in Serampore, a small Danish colony near Calcutta. Joshua and Hannah Marshman ran schools there, and William Ward ran the press.",
+              "sources": [
+                "ct-carey",
+                "bu-carey"
+              ]
+            },
+            {
+              "text": "The partnership did not stay happy. Quarrels between older and younger missionaries led to a costly split between Serampore and the society in 1827.",
+              "sources": [
+                "bu-carey"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Up the Congo",
+          "passages": [
+            {
+              "text": "In 1878 George Grenfell and Thomas Comber, who were working in Cameroon, were sent to the mouth of the Congo. They left a letter for the king of the old Kongo kingdom to say that they would return.",
+              "sources": [
+                "dacb-grenfell"
+              ]
+            },
+            {
+              "text": "In 1884 the society launched a steamer, the Peace, which had been carried out from London in pieces. Grenfell used it to explore the upper Congo and the rivers that feed it.",
+              "sources": [
+                "dacb-grenfell"
+              ]
+            },
+            {
+              "text": "As an explorer of central Africa in those years, one biographer writes, Grenfell stood second only to David Livingstone.",
+              "sources": [
+                "dacb-grenfell"
+              ]
+            },
+            {
+              "text": "Simon Kimbangu, whose preaching drew great crowds in 1921, had been to one of the society’s schools in Congo and was baptised there.",
+              "sources": [
+                "dacb-kimbangu",
+                "dacb-kimbangu-f"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

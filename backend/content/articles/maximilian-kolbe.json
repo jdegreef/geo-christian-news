@@ -1,0 +1,98 @@
+{
+  "kind": "person",
+  "year": 1894,
+  "countries": [
+    "poland"
+  ],
+  "tradition": "catholic",
+  "languages": {
+    "en": {
+      "title": "Maximilian Kolbe",
+      "names": [
+        "Maximilian Mary Kolbe",
+        "Father Kolbe"
+      ],
+      "summary": "The Franciscan priest at Auschwitz who offered to die in the place of a man with a family.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Family",
+          "text": "Weavers, from near Łódź, Poland",
+          "sources": [
+            "vatican-auschwitz-1979"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "14 August 1941, Auschwitz",
+          "sources": [
+            "vatican-kolbe"
+          ]
+        },
+        {
+          "label": "Order",
+          "text": "Franciscans",
+          "sources": [
+            "vatican-auschwitz-1979"
+          ]
+        },
+        {
+          "label": "Named a saint",
+          "text": "10 October 1982",
+          "sources": [
+            "vatican-kolbe"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A volunteer",
+          "passages": [
+            {
+              "text": "Kolbe was a son of devout weavers, and followed Francis of Assisi as a Franciscan priest. During the Second World War he became a prisoner at Auschwitz, the camp that Nazi Germany built in occupied Poland.",
+              "sources": [
+                "vatican-auschwitz-1979",
+                "vatican-kolbe"
+              ]
+            },
+            {
+              "text": "At the end of July 1941 the commander lined up prisoners who were to die of hunger. Kolbe stepped forward and asked to take the place of one of them, Franciszek Gajowniczek, because he was the father of a family. The offer was accepted.",
+              "sources": [
+                "vatican-kolbe"
+              ]
+            },
+            {
+              "text": "After more than two weeks without food he was still alive, and was killed by injection on 14 August.",
+              "sources": [
+                "vatican-kolbe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The man who lived",
+          "passages": [
+            {
+              "text": "Gajowniczek survived. He was there when John Paul II said Mass at the camp in 1979, and again in Rome in 1982, when the pope declared Kolbe a saint and a martyr.",
+              "sources": [
+                "vatican-auschwitz-1979",
+                "vatican-kolbe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Not the only one",
+          "passages": [
+            {
+              "text": "At Auschwitz John Paul II asked whether Kolbe had been the only one, and answered that there had been many such victories, won by people of different faiths and of none. He named another, the Carmelite nun Edith Stein, who came from a Jewish family and died in the gas chamber.",
+              "sources": [
+                "vatican-auschwitz-1979"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

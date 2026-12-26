@@ -61,13 +61,25 @@
           "title": "Missionary in Peru",
           "passages": [
             {
-              "text": "He first went to the mission of Chulucanas, in Peru, in 1985. From 1988 he spent about ten years in Trujillo, where he trained young Augustinians, taught, and served in parishes on the side.",
+              "text": "He first went to the mission of Chulucanas, in Peru, in 1985. From 1988 he spent about ten years in Trujillo, where he trained young Augustinians and taught.",
+              "sources": [
+                "vatican-leo-xiv"
+              ]
+            },
+            {
+              "text": "He was also a parish priest in Trujillo for eleven years, on top of teaching church law, moral theology and the early Christian writers in the seminary.",
               "sources": [
                 "vatican-leo-xiv"
               ]
             },
             {
               "text": "From 2001 to 2013 he led the Augustinian order around the world. Pope Francis then sent him back to Peru, as bishop of Chiclayo, and he became a citizen of Peru in 2015.",
+              "sources": [
+                "vatican-leo-xiv"
+              ]
+            },
+            {
+              "text": "In 2018 the bishops of Peru chose him as one of their vice-presidents. For a time in 2020 he was also put in charge of the diocese of Callao.",
               "sources": [
                 "vatican-leo-xiv"
               ]
@@ -88,6 +100,12 @@
               "sources": [
                 "vatican-leo-xiv"
               ]
+            },
+            {
+              "text": "He is also the first pope from the United States. He speaks English, Spanish, Portuguese, French and Italian.",
+              "sources": [
+                "vatican-leo-xiv"
+              ]
             }
           ]
         },
@@ -96,6 +114,12 @@
           "passages": [
             {
               "text": "In November 2025, before travelling to Türkiye, he wrote a letter for the 1,700th anniversary of the Council of Nicaea. He called its creed the common heritage of Christians.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            },
+            {
+              "text": "The council, he wrote, met when the wounds of persecution were still fresh and the church was quarrelling over who Jesus is. He said that in a time of war, injustice and hunger its creed still gives hope.",
               "sources": [
                 "vatican-nicaea"
               ]

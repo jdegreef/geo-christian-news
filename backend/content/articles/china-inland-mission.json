@@ -1,0 +1,120 @@
+{
+  "kind": "society",
+  "year": 1865,
+  "countries": [
+    "china",
+    "united-kingdom"
+  ],
+  "tradition": "evangelical",
+  "languages": {
+    "en": {
+      "title": "The China Inland Mission",
+      "names": [
+        "China Inland Mission",
+        "Hudson Taylor"
+      ],
+      "summary": "The mission that Hudson Taylor founded in 1865, whose workers wore Chinese dress and were promised no salary.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1865, England",
+          "sources": [
+            "ct-taylor"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Hudson Taylor",
+          "sources": [
+            "ct-taylor"
+          ]
+        },
+        {
+          "label": "In 1876",
+          "text": "52 missionaries, a fifth of all those in China",
+          "sources": [
+            "ct-taylor"
+          ]
+        },
+        {
+          "label": "Later name",
+          "text": "Overseas Missionary Fellowship",
+          "sources": [
+            "ct-taylor"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A young man in Chinese clothes",
+          "passages": [
+            {
+              "text": "Hudson Taylor sailed from Liverpool in 1853, aged 21, and landed at Shanghai. He soon put on Chinese clothes and wore his hair as Chinese men did. Other Protestant missionaries were critical.",
+              "sources": [
+                "ct-taylor"
+              ]
+            },
+            {
+              "text": "He thought that too many of them spent their time with foreign merchants and officials. He wanted to take the faith inland.",
+              "sources": [
+                "ct-taylor"
+              ]
+            },
+            {
+              "text": "Like many others, Taylor had been impressed by the example of William Carey in India.",
+              "sources": [
+                "ct-carey"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A walk on the beach",
+          "passages": [
+            {
+              "text": "Illness sent him home in 1861. He longed to send workers into every inland province, but was afraid of what might happen to them. On the beach at Brighton in 1865 he decided that the outcome was God’s to carry, and that his own part was to obey.",
+              "sources": [
+                "ct-taylor"
+              ]
+            },
+            {
+              "text": "The new mission had unusual rules. Its workers got no fixed salary and were not allowed to appeal for money. They wore Chinese dress. Unmarried women were sent inland too, which many older missionaries criticised.",
+              "sources": [
+                "ct-taylor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it cost",
+          "passages": [
+            {
+              "text": "Taylor asked a great deal of himself and of others, and some workers left. His council in London thought that he ruled too much alone. His wife Maria died at 33, and four of their eight children died before they were ten.",
+              "sources": [
+                "ct-taylor"
+              ]
+            },
+            {
+              "text": "In 1900 he broke down completely, in body and mind. By the time of his death, thousands of people were offering to serve in China each year.",
+              "sources": [
+                "ct-taylor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Afterwards",
+          "passages": [
+            {
+              "text": "Foreign mission work in China was cut short after the communists took power in 1949. The mission carried on under a new name.",
+              "sources": [
+                "ct-taylor"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

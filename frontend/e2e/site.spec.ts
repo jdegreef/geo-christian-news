@@ -78,10 +78,12 @@ test('a reader follows links from a history to an article, and on to others', as
 	await expect(links.getByRole('link', { name: 'Ethiopia' }).first()).toBeVisible();
 	await page.locator('#part-0, #part-1, #part-2').getByRole('link', { name: 'Athanasius' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Athanasius of Alexandria');
-	await page.locator('#facts').getByRole('link', { name: 'Egypt' }).click();
+	await page.locator('#facts').getByRole('link', { name: 'Egypt', exact: true }).click();
 	await page.locator('#articles').getByRole('link', { name: 'Athanasius of Alexandria' }).click();
 	await page.getByRole('main').getByRole('link', { name: 'All articles' }).click();
 	await expect(page.getByRole('heading', { name: 'Churches and movements' })).toBeVisible();
+	await page.getByRole('link', { name: 'Mission societies' }).click();
+	await expect(page.getByRole('link', { name: 'The Basel Mission' })).toBeInViewport();
 	expect((await page.goto('/articles/atlantis'))?.status()).toBe(404);
 });
 

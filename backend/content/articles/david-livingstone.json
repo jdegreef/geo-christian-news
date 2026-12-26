@@ -1,0 +1,131 @@
+{
+  "kind": "person",
+  "year": 1813,
+  "countries": [
+    "zambia",
+    "malawi",
+    "south-africa",
+    "united-kingdom"
+  ],
+  "tradition": "protestant",
+  "languages": {
+    "en": {
+      "title": "David Livingstone",
+      "names": [
+        "Dr Livingstone"
+      ],
+      "summary": "The Scottish mill boy who crossed Africa, and made Europe look at the slave trade there.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1813, Scotland",
+          "sources": [
+            "bu-livingstone"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1 May 1873, Chitambo’s village, Zambia",
+          "sources": [
+            "bu-livingstone"
+          ]
+        },
+        {
+          "label": "Sent by",
+          "text": "The London Missionary Society",
+          "sources": [
+            "bu-livingstone"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Crossing Africa, and his attacks on the slave trade",
+          "sources": [
+            "bu-livingstone",
+            "ct-livingstone"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "From the mill to the Cape",
+          "passages": [
+            {
+              "text": "At ten Livingstone was working in a cotton mill, and going to school from eight to ten at night. He trained as a doctor, and reached Cape Town in 1841.",
+              "sources": [
+                "bu-livingstone"
+              ]
+            },
+            {
+              "text": "He soon spoke Tswana well. In 1845 he married Mary Moffat, the daughter of missionaries. He spoke out against racism, and white settlers wrecked his station.",
+              "sources": [
+                "bu-livingstone",
+                "ct-livingstone"
+              ]
+            },
+            {
+              "text": "He was one of the many missionaries of his century who were inspired by William Carey.",
+              "sources": [
+                "ct-carey"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Across the continent",
+          "passages": [
+            {
+              "text": "In the 1850s he walked with Kololo companions to the Atlantic coast, and then right across Africa to the Indian Ocean. He came home a national hero.",
+              "sources": [
+                "bu-livingstone"
+              ]
+            },
+            {
+              "text": "A government expedition to the Zambezi from 1858 was a failure in almost everything but map-making. Mary died on the river in 1862.",
+              "sources": [
+                "bu-livingstone"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The last journey",
+          "passages": [
+            {
+              "text": "From 1866 he looked for the source of the Nile, and grew more and more troubled by the slave trade that he saw. In 1871 the journalist Henry Stanley found him and is said to have asked, “Dr. Livingstone, I presume?”",
+              "sources": [
+                "bu-livingstone",
+                "ct-livingstone"
+              ]
+            },
+            {
+              "text": "He died in prayer beside his bed. His African companions, among them Susi and Chuma, buried his heart there and carried his body to the coast. He lies in Westminster Abbey.",
+              "sources": [
+                "bu-livingstone",
+                "ct-livingstone"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Whose hero?",
+          "passages": [
+            {
+              "text": "As a missionary in the usual sense he did little. One account counts a single convert, who later turned back.",
+              "sources": [
+                "ct-livingstone"
+              ]
+            },
+            {
+              "text": "Later writers used his name to justify Europe’s seizure of Africa. The historian Andrew Ross points out that Livingstone attacked British policy, defended the right of Africans to fight for their land, and always said that he owed his journeys to his African companions.",
+              "sources": [
+                "bu-livingstone"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

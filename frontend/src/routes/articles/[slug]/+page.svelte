@@ -15,9 +15,14 @@
 	let { data } = $props();
 	const article = $derived(data.article);
 	const label = $derived(
-		{ person: m.articles_people, church: m.articles_churches, event: m.articles_events }[
-			article.kind
-		]()
+		{
+			person: m.articles_people,
+			church: m.articles_churches,
+			event: m.articles_events,
+			place: m.articles_places,
+			bible: m.articles_bibles,
+			society: m.articles_societies
+		}[article.kind]()
 	);
 	const references = $derived(
 		numbered([

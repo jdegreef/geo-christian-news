@@ -1,0 +1,109 @@
+{
+  "kind": "event",
+  "year": 1934,
+  "countries": [
+    "germany"
+  ],
+  "tradition": "protestant",
+  "languages": {
+    "en": {
+      "title": "The Barmen Declaration",
+      "names": [
+        "Barmen Declaration",
+        "Confessing Church"
+      ],
+      "summary": "The statement of May 1934 in which German Protestants told the Nazi state that the church answers to Jesus Christ alone.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Date",
+          "text": "29 to 31 May 1934",
+          "sources": [
+            "wcc-barmen"
+          ]
+        },
+        {
+          "label": "Place",
+          "text": "Barmen, in Wuppertal, Germany",
+          "sources": [
+            "wcc-barmen"
+          ]
+        },
+        {
+          "label": "Made by",
+          "text": "The Confessing Church",
+          "sources": [
+            "wcc-barmen"
+          ]
+        },
+        {
+          "label": "Brought together",
+          "text": "Lutheran, Reformed and United churches",
+          "sources": [
+            "wcc-barmen"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A church under pressure",
+          "passages": [
+            {
+              "text": "After Hitler came to power in 1933, a movement known as the German Christians wanted Protestant churches to follow Nazi policy. Some pastors said that Christ had come to Germany through Hitler.",
+              "sources": [
+                "wcc-barmen",
+                "ct-bonhoeffer"
+              ]
+            },
+            {
+              "text": "Others refused. Among them were Karl Barth, Martin Niemöller and Dietrich Bonhoeffer. They formed the Confessing Church.",
+              "sources": [
+                "ct-bonhoeffer"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it said",
+          "passages": [
+            {
+              "text": "Delegates met at Barmen for three days. Their declaration said that Jesus Christ is the one Word of God, and that the church must not treat any other power or person as if it spoke for God.",
+              "sources": [
+                "wcc-barmen",
+                "ct-bonhoeffer"
+              ]
+            },
+            {
+              "text": "It was the first statement that German Lutheran, Reformed and United churches had made together since the Reformation.",
+              "sources": [
+                "wcc-barmen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it did not do",
+          "passages": [
+            {
+              "text": "The Confessing Church grew more and more cautious about speaking out against Hitler. Bonhoeffer came to believe that words were not enough.",
+              "sources": [
+                "ct-bonhoeffer"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Afterwards",
+          "passages": [
+            {
+              "text": "In South Africa the declaration helped Christians who opposed apartheid, and it lay behind their Kairos Document of 1985. In 2024, on its 90th anniversary, the World Council of Churches called it an inspiration to Christians facing tyranny.",
+              "sources": [
+                "wcc-barmen"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

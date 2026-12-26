@@ -436,7 +436,7 @@ class GuidePassage(models.Model):
 
 
 class Article(models.Model):
-    """A page about one person, church or event, as in an encyclopedia.
+    """A page about one person, church, event or other subject, as in an encyclopedia.
 
     Its title and ``names`` are looked for in the site's other text, which then links here
     (see ``links.py``). It keeps its row when content is loaded, because editors may have
@@ -447,6 +447,9 @@ class Article(models.Model):
         PERSON = "person", "Person"
         CHURCH = "church", "Church or movement"
         EVENT = "event", "Event"
+        PLACE = "place", "Place"
+        BIBLE = "bible", "Bible translation"
+        SOCIETY = "society", "Mission society"
 
     key = models.SlugField()
     language = models.CharField(max_length=10)

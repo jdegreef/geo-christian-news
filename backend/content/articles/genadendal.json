@@ -1,0 +1,115 @@
+{
+  "kind": "place",
+  "year": 1738,
+  "countries": [
+    "south-africa"
+  ],
+  "tradition": "protestant",
+  "photo": "south-africa/genadendal-church",
+  "languages": {
+    "en": {
+      "title": "Genadendal",
+      "names": [
+        "Gnadendal"
+      ],
+      "summary": "A mission station in the Cape where a Khoi woman kept a church alive for fifty years, under a pear tree.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Western Cape, South Africa",
+          "sources": [
+            "dacb-tikhuie",
+            "wcc-moravian-africa"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "April 1738",
+          "sources": [
+            "dacb-schmidt",
+            "dacb-tikhuie"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "The Moravian Church",
+          "sources": [
+            "wcc-moravian-africa"
+          ]
+        },
+        {
+          "label": "First name",
+          "text": "Baviaanskloof",
+          "sources": [
+            "dacb-tikhuie"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A butcher and a pear tree",
+          "passages": [
+            {
+              "text": "Georg Schmidt, a butcher by trade, had been through prison and years of forced labour before the Moravian Church sent him to the Cape. He arrived in 1737, and in April 1738 he settled at Baviaanskloof with a small group of Khoi people.",
+              "sources": [
+                "dacb-schmidt",
+                "dacb-tikhuie"
+              ]
+            },
+            {
+              "text": "He opened a school and taught in Dutch, because he could not master the clicks of the Khoi language. He also planted a pear tree.",
+              "sources": [
+                "dacb-tikhuie"
+              ]
+            },
+            {
+              "text": "In 1742 he baptised his first converts. The colony’s official church and government opposed him, and in 1744 he went back to Europe. He was never allowed to return.",
+              "sources": [
+                "dacb-tikhuie",
+                "dacb-schmidt",
+                "wcc-moravian-africa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Magdalena keeps the faith",
+          "passages": [
+            {
+              "text": "One of those he baptised was Vehettge Tikhuie, whom he named Magdalena. She gathered the people under the pear tree, prayed with them, and read to them from the New Testament.",
+              "sources": [
+                "dacb-tikhuie"
+              ]
+            },
+            {
+              "text": "When three Moravian missionaries came in 1792, nearly fifty years after Schmidt had left, she was old and almost blind. She showed them her worn Dutch New Testament, kept safe in sheepskin. She died in January 1800.",
+              "sources": [
+                "dacb-tikhuie",
+                "dacb-schmidt"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What grew from it",
+          "passages": [
+            {
+              "text": "The new mission was officially recognised in 1793, and people from different tribes came to join it. Hans Peter Hallbeck, a Swede who arrived in 1817 and later became bishop, was a gifted organiser and teacher.",
+              "sources": [
+                "wcc-moravian-africa",
+                "dacb-hallbeck"
+              ]
+            },
+            {
+              "text": "The Moravians went on to work across the Western and Eastern Cape. In the 1860s they divided the work in two, and under apartheid the division ran largely along racial lines. In 1991 the two halves agreed to be one church again.",
+              "sources": [
+                "wcc-moravian-africa"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
