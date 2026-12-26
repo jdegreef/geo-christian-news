@@ -9,6 +9,9 @@ import re
 
 from .models import Article, ArticlePassage, Entry, GuidePassage, Passage, Person, Story
 
+# Other people whose names begin with an article's title. They are never linked.
+SOMEONE_ELSE = ["Martin Luther King"]
+
 
 class Linker:
     """Finds the articles that a language's text mentions."""
@@ -18,11 +21,11 @@ class Linker:
         self.articles = list(Article.objects.filter(language=language))
         self.by_name = {name: a for a in self.articles for name in [a.title, *a.names]}
         # The longest name first, so that "Francis of Assisi" is never read as "Francis".
-        names = sorted(self.by_name, key=len, reverse=True)
+        names = sorted([*self.by_name, *SOMEONE_ELSE], key=len, reverse=True)
         self.pattern = re.compile(rf"(?<!\w)(?:{'|'.join(map(re.escape, names))})(?!\w)")
 
     def _mentions(self, text: str):
-        return self.pattern.finditer(text) if self.by_name else ()
+        return (m for m in self.pattern.finditer(text) if m.group() in self.by_name)
 
     def keys(self, text: str) -> set[str]:
         return {self.by_name[found.group()].key for found in self._mentions(text)}
