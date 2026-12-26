@@ -19,6 +19,7 @@ const PAGES = [
 	'/needs',
 	'/needs?show=poverty',
 	'/news',
+	'/news/how-we-check',
 	'/pray',
 	'/pray/calendar',
 	'/pray/confirm?token=nonsense',
