@@ -9,6 +9,7 @@
 	import { turnOn } from '#lib/prayer.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { PHOTOS } from '#lib/site.ts';
 
 	let { data } = $props();
 	const today = localDay(() => data.day);
@@ -17,7 +18,7 @@
 
 <PageHead title={m.tagline()} description={m.home_intro()} />
 
-<PhotoHero photos={data.photos} folder="/photos/home">
+<PhotoHero photos={data.photos} folder="{PHOTOS}/home">
 	<h1>{m.tagline()}</h1>
 	<p class="lead">{m.home_intro()}</p>
 	<div class="actions">

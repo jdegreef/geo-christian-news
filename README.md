@@ -64,6 +64,25 @@ Give each country `"other_names"` in its file ("Kenyan", "DRC"), so search recog
 
 To add a language: add it to `frontend/project.inlang/settings.json`, translate `frontend/messages/en.json`, and add its text to the country files and `search.json`. A country with no text in a language does not appear in that language.
 
+## Photos on Cloudflare R2
+
+Not switched on yet. The site serves its photos from `frontend/static/photos/`. R2 will hold them once there are too many for the repository. The plan is two buckets:
+
+- `church-observer-photos`: the web sizes the site shows, readable by anyone at `https://photos.church.observer`.
+- `church-observer-library`: the full photo library, private. Do not connect a public address to it: a photo shown without its credit breaks its licence.
+
+`uv run scripts/upload_photos.py <folder> <bucket>` copies a folder, skips what is already there and never deletes. `--preview` sends nothing. It reads `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY` from the environment; keep them out of this repository.
+
+To switch the site over:
+
+1. Run `uv run scripts/upload_photos.py frontend/static/photos church-observer-photos`, and open one photo at its new address.
+2. Set `PHOTOS` in `frontend/src/lib/site.ts` to `https://photos.church.observer`. The build then allows that address in the security policy. To go back, set it to `/photos`.
+3. Once that has been live for a while, new photos can stay out of the repository. `test_every_photo_has_its_files` looks for them here, so change it then.
+
+Any script in the browser that reads a photo's bytes, rather than showing it, also needs a CORS rule on the bucket for `https://church.observer`.
+
+To take a photo down, remove it from the page, delete both sizes from the bucket, and purge their addresses in Cloudflare's cache. Browsers keep a copy for up to a day.
+
 ## Daily prayer by email
 
 Readers sign up on the Pray page and confirm from a link we email them. [Resend](https://resend.com) keeps the list, sends the prayer and handles unsubscribing; our database holds no addresses. The sign-up form stays hidden until both of the first two settings are on the API service:

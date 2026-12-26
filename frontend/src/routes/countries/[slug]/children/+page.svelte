@@ -6,6 +6,7 @@
 	import Quiz from '#lib/Quiz.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
+	import { PHOTOS } from '#lib/site.ts';
 	import { figure, type Source } from '#lib/types.ts';
 
 	let { data } = $props();
@@ -66,7 +67,7 @@
 <div class="childrens-page">
 	<p class="print-title">{m.children_hello({ name })}</p>
 	{#if country.photo}
-		<PhotoHero photos={[country.photo]} folder="/photos/{country.slug}" children={title} />
+		<PhotoHero photos={[country.photo]} folder="{PHOTOS}/{country.slug}" children={title} />
 	{:else}
 		<section class="section band"><div class="col">{@render title()}</div></section>
 	{/if}
@@ -124,7 +125,7 @@
 						{#if fact.photo}
 							<figure>
 								<img
-									src="/photos/{country.slug}/{fact.photo.file}-800.webp"
+									src="{PHOTOS}/{country.slug}/{fact.photo.file}-800.webp"
 									width={fact.photo.width}
 									height={fact.photo.height}
 									alt={fact.photo.alt}
