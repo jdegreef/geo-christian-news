@@ -7,18 +7,28 @@
 
 	/**
 	 * A full-width photo with words over its lower half. With more than one photo it is a
-	 * slideshow that works like the ones on Snow North and Mountain Bike West: a cross-fade
-	 * every 2 seconds, back, next and pause buttons, a count, and a swipe on a phone.
+	 * slideshow that works like the ones on Snow North and Mountain Bike West, only slower:
+	 * a cross-fade every 6 seconds, back, next and pause buttons, a count, and a swipe on a phone.
 	 *
 	 * Only the first photo is in the page the server sends. Each later one is fetched just
 	 * before its turn, and the picture changes only once it has arrived. The slideshow does
 	 * not start by itself for a reader who asks for less motion or to save data, and on a
 	 * phone it rests after a few photos, so an open page does not go on downloading.
 	 */
-	let { photos, folder, children }: { photos: Photo[]; folder: string; children: Snippet } =
-		$props();
+	let {
+		photos,
+		folder,
+		children,
+		tall = false
+	}: {
+		photos: Photo[];
+		folder: string;
+		children: Snippet;
+		/** Fill the screen under the menu bar. */
+		tall?: boolean;
+	} = $props();
 
-	const SECONDS = 2;
+	const SECONDS = 6;
 	const PHONE_CHANGES = 6;
 
 	// The order photos are shown in, as places in `photos`. Shuffled in the browser, first one kept.
@@ -131,6 +141,7 @@
 <!-- The swipe is an extra: the buttons do the same. -->
 <!-- svelte-ignore a11y_no_static_element_interactions -->
 <section
+	class={{ tall }}
 	bind:this={section}
 	onloadcapture={loaded}
 	onerrorcapture={failed}
@@ -195,6 +206,9 @@
 		overflow: hidden;
 		touch-action: pan-y pinch-zoom;
 	}
+	section.tall {
+		min-height: calc(100svh - 4.1rem - 1px);
+	}
 	.photo {
 		position: absolute;
 		inset: 0;
@@ -202,7 +216,7 @@
 		height: 100%;
 		object-fit: cover;
 		opacity: 0;
-		transition: opacity 700ms ease;
+		transition: opacity 1400ms ease;
 	}
 	.photo.on {
 		opacity: 1;

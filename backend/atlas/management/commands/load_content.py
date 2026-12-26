@@ -13,6 +13,8 @@ from django.db import transaction
 
 from atlas.models import (
     Chapter,
+    ChildrensFact,
+    ChildrensPage,
     Country,
     CountryText,
     Entry,
@@ -53,6 +55,7 @@ class Command(BaseCommand):
             country = Country.objects.get(slug=path.stem)
             self.load_photos(path.stem, country)
             self.load_history(path.stem, country)
+            self.load_childrens_page(path.stem, country)
         self.load_photos("home", None)
 
         created = sum(
@@ -137,6 +140,21 @@ class Command(BaseCommand):
                     **{**person, "source": self.sources[person["source"]]},
                 )
                 for order, person in enumerate(history["people"])
+            )
+
+    def load_childrens_page(self, name, country):
+        """The country's page for children, in each language that has one."""
+        path = CONTENT / "children" / f"{name}.json"
+        country.childrens_pages.all().delete()
+        for language, fields in (read(path) if path.exists() else {}).items():
+            facts = fields.pop("facts")
+            fields["capital_source"] = self.sources[fields["capital_source"]]
+            page = ChildrensPage.objects.create(country=country, language=language, **fields)
+            ChildrensFact.objects.bulk_create(
+                ChildrensFact(
+                    page=page, order=order, **{**fact, "source": self.sources[fact["source"]]}
+                )
+                for order, fact in enumerate(facts)
             )
 
     def load_story(self, key, data):

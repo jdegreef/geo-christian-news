@@ -4,6 +4,7 @@
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import StoryList from '#lib/StoryList.svelte';
+	import WorldMap from '#lib/WorldMap.svelte';
 	import { localDay } from '#lib/dates.svelte.ts';
 	import { turnOn } from '#lib/prayer.ts';
 	import { m } from '#lib/paraglide/messages.js';
@@ -46,6 +47,7 @@
 			</div>
 			<a href={localizeHref('/countries')}>{m.see_countries()}</a>
 		</div>
+		<div class="map"><WorldMap countries={data.countries} /></div>
 		<CountryCards countries={data.countries} />
 	</div>
 </section>
@@ -56,7 +58,7 @@
 			<h2 class="eyebrow">{m.pray_title({ name: turn.country.name })}</h2>
 			<p class="title">{turn.prayer.title}</p>
 			<p class="text">{turn.prayer.text}</p>
-			<a class="btn" href={localizeHref('/pray')}>{m.pray_next()}</a>
+			<a class="btn" href={localizeHref('/pray')}>{m.home_pray()}</a>
 		</div>
 	</section>
 {/if}
@@ -75,6 +77,9 @@
 </section>
 
 <style>
+	.map {
+		margin-block-end: 2rem;
+	}
 	.actions {
 		display: flex;
 		flex-wrap: wrap;

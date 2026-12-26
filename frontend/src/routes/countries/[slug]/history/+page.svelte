@@ -1,5 +1,7 @@
 <script lang="ts">
+	import { onMount } from 'svelte';
 	import PageHead from '#lib/PageHead.svelte';
+	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
@@ -20,6 +22,21 @@
 		).values()
 	]);
 	const place = $derived(new Map(references.map((source, i) => [source.key, i + 1])));
+
+	/** The part in view, to mark on the list beside the text. */
+	let reading = $state('');
+	let article: HTMLElement;
+	onMount(() => {
+		const watcher = new IntersectionObserver(
+			(parts) => {
+				for (const part of parts) if (part.isIntersecting) reading = part.target.id;
+			},
+			// A thin line, a third of the way down the screen.
+			{ rootMargin: '-33% 0px -66% 0px' }
+		);
+		for (const part of article.querySelectorAll('section[id]')) watcher.observe(part);
+		return () => watcher.disconnect();
+	});
 </script>
 
 {#snippet cite(sources: Source[])}
@@ -38,6 +55,10 @@
 			</a>
 		{/each}
 	</sup>
+{/snippet}
+
+{#snippet jump(id: string, text: string)}
+	<li><a href="#{id}" aria-current={reading === id ? 'location' : undefined}>{text}</a></li>
 {/snippet}
 
 {#snippet words()}
@@ -59,19 +80,38 @@
 		<h2 class="eyebrow">{m.history_contents()}</h2>
 		<ol>
 			{#each history.chapters as chapter, i (i)}
-				<li><a href="#chapter-{i}">{chapter.title}</a></li>
+				{@render jump(`chapter-${i}`, chapter.title)}
 			{/each}
-			{#if history.timeline.length}<li><a href="#timeline">{m.history_timeline()}</a></li>{/if}
-			{#if history.people.length}<li><a href="#people">{m.history_people()}</a></li>{/if}
-			<li><a href="#references">{m.history_references()}</a></li>
+			{#if history.timeline.length}{@render jump('timeline', m.history_timeline())}{/if}
+			{#if history.people.length}{@render jump('people', m.history_people())}{/if}
+			{@render jump('references', m.history_references())}
 		</ol>
 	</nav>
 
-	<article>
+	<article bind:this={article}>
 		{#each history.chapters as chapter, i (i)}
-			<section id="chapter-{i}">
-				<p class="eyebrow period">{chapter.period}</p>
+			<section id="chapter-{i}" class="chapter">
+				<p class="period">{chapter.period}</p>
 				<h2>{chapter.title}</h2>
+				{#if chapter.photo}
+					{const photo = $derived(chapter.photo)}
+					<figure>
+						<img
+							src="/photos/{history.slug}/{photo.file}-800.webp"
+							srcset="/photos/{history.slug}/{photo.file}-800.webp 800w, /photos/{history.slug}/{photo.file}-1600.webp 1600w"
+							sizes="(min-width: 900px) 44rem, 90vw"
+							width={photo.width}
+							height={photo.height}
+							alt={photo.alt}
+							style:object-position={photo.focus}
+							loading="lazy"
+						/>
+						<figcaption>
+							{photo.caption}
+							<small class="muted"><PhotoCredit {photo} /></small>
+						</figcaption>
+					</figure>
+				{/if}
 				{#each chapter.passages as passage (passage.text)}
 					<p>{passage.text}{@render cite(passage.sources)}</p>
 				{/each}
@@ -140,6 +180,10 @@
 		font-size: var(--fs-small);
 		line-height: 1.4;
 	}
+	nav a[aria-current] {
+		color: var(--text);
+		font-weight: 600;
+	}
 	nav h2 {
 		color: var(--muted);
 	}
@@ -154,18 +198,60 @@
 			align-self: start;
 		}
 	}
-	article {
-		display: grid;
-		gap: 3rem;
+	article > :not(.chapter) + :not(.chapter) {
+		margin-block-start: 3.5rem;
 	}
-	article section > p:not(.eyebrow, .small) {
+	/* One line runs down the story, with a mark where each part of it begins. */
+	.chapter {
+		position: relative;
+		padding-inline-start: clamp(1.5rem, 4vw, 3rem);
+		padding-block-end: clamp(3.5rem, 7vw, 5.5rem);
+		border-inline-start: 1px solid var(--gold);
+	}
+	.chapter::before {
+		content: '';
+		position: absolute;
+		inset-block-start: 0.55rem;
+		inset-inline-start: -6px;
+		width: 11px;
+		height: 11px;
+		border: 2px solid var(--gold);
+		border-radius: 50%;
+		background: var(--bg);
+	}
+	.chapter + :not(.chapter) {
+		margin-block-start: 3.5rem;
+	}
+	figure {
+		margin-block: 1.5rem;
+	}
+	img {
+		display: block;
+		width: 100%;
+		height: auto;
+		aspect-ratio: 16 / 10;
+		object-fit: cover;
+		border-radius: var(--radius-card);
+		background: var(--surface-2);
+	}
+	figcaption {
+		padding-block-start: 0.6rem;
+		font-size: var(--fs-small);
+		line-height: 1.45;
+	}
+	figcaption small {
+		display: block;
+		font-size: var(--fs-eyebrow);
+	}
+	article section > p:not(.period, .small) {
 		margin-block-start: 1rem;
 		font-size: 1.0625rem;
 		line-height: 1.75;
 	}
 	.period {
-		margin-block-end: 0.4rem;
+		margin-block-end: 0.35rem;
 		color: var(--hue-ochre);
+		font: 600 clamp(1.5rem, 3.4vw, 2.125rem) / 1.2 var(--font-display);
 	}
 	sup {
 		margin-inline-start: 0.15em;
