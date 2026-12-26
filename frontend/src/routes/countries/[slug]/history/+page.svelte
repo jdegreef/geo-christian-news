@@ -259,7 +259,7 @@
 	}
 	sup {
 		margin-inline-start: 0.15em;
-		font-size: 0.7em;
+		font-size: 0.75em;
 		line-height: 0;
 		white-space: nowrap;
 	}

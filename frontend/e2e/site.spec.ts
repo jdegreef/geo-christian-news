@@ -239,7 +239,7 @@ test('the mission moment changes every Sunday, and a pastor can plan ahead', asy
 
 test('a reader opens a country from the map on the home page', async ({ page }) => {
 	await page.goto('/countries');
-	const count = await page.locator('main li h3').count();
+	const count = await page.locator('main li h2').count();
 	await page.goto('/');
 	const map = page.getByRole('navigation', { name: 'World map' });
 	// Every country with a page is on the map.
@@ -288,9 +288,10 @@ test('the needs map shows each need, and says where a figure is missing', async 
 	await page.goto('/needs');
 	await expect(page.getByRole('img', { name: /World map/ })).toBeVisible();
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
-	await expect(page.locator('main tbody tr').filter({ hasText: 'Nigeria' })).toHaveCount(1);
+	const allThree = page.getByRole('region', { name: 'Countries with all three needs' });
+	await expect(allThree.getByRole('row').filter({ hasText: 'Nigeria' })).toHaveCount(1);
 	// Nobody has measured poverty in Afghanistan, so its other two needs are a minimum.
-	await expect(page.locator('main tbody tr').filter({ hasText: 'Afghanistan' })).toHaveCount(0);
+	await expect(allThree.getByRole('row').filter({ hasText: 'Afghanistan' })).toHaveCount(0);
 	const readout = page.locator('.readout');
 	await page.locator('g[data-slug=afghanistan] path').first().hover();
 	await expect(readout).toHaveText('Afghanistan at least two needs');
@@ -347,7 +348,7 @@ test('a reader browses by region, opens one, and goes on to a country and the ne
 	await page.getByRole('link', { name: 'West Africa' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('West Africa');
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
-	await expect(page.getByRole('img', { name: 'Map of West Africa' })).toBeVisible();
+	await expect(page.getByRole('group', { name: 'Map of West Africa' })).toBeVisible();
 	await page.getByRole('heading', { name: 'Ghana' }).getByRole('link').click();
 	const next = page.locator('#next');
 	await expect(next.getByRole('link', { name: 'More of West Africa' })).toBeVisible();
@@ -372,7 +373,7 @@ test('countries can be grouped by tradition, size and need, and the last leads t
 	await ways.getByRole('link', { name: 'Need' }).click();
 	await expect(group('All three').getByRole('link', { name: 'Nigeria' })).toBeVisible();
 	await page.goto('/countries?by=nonsense');
-	await expect(page.locator('main li h3').first()).toHaveText('Brazil');
+	await expect(page.locator('main li h2').first()).toHaveText('Brazil');
 	await page.goto('/countries/united-states');
 	await expect(page.getByRole('link', { name: 'Next: Brazil' })).toBeVisible();
 	await page.goto('/countries/nigeria/history');

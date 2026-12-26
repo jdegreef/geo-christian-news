@@ -35,6 +35,8 @@ cd frontend && npm run lint && npm run check
 cd frontend && npx playwright install chromium && npm run test:e2e   # with the API running
 ```
 
+`e2e/accessibility.spec.ts` checks every kind of page, in light and dark, against the WCAG 2.2 AA rules a program can judge. Add each new kind of page to its list. It can't judge words over a photo, so look at those yourself.
+
 ## Content
 
 Files in `backend/content/` load on every deploy.

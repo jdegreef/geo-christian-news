@@ -1,10 +1,18 @@
 <script lang="ts">
 	import { drawSlide } from '#lib/slides/canvas.ts';
-	import type { Slide } from '#lib/slides/slide.ts';
+	import { plain, type Slide } from '#lib/slides/slide.ts';
 
 	let { slide, width = 1600 }: { slide: Slide; width?: number } = $props();
 	let canvas: HTMLCanvasElement;
 	let turn = 0;
+
+	/** Every word on the slide, for a reader who can't see it. */
+	const words = $derived([
+		slide.title,
+		...slide.parts.flatMap((part) =>
+			part.kind === 'text' && !slide.title.includes(plain(part)) ? [plain(part)] : []
+		)
+	]);
 
 	$effect(() => {
 		// If the slide changes while one is being drawn, only the newer one may be shown.
@@ -21,7 +29,7 @@
 	});
 </script>
 
-<div role="img" aria-label={slide.title}><canvas bind:this={canvas}></canvas></div>
+<div role="img" aria-label={words.join('. ')}><canvas bind:this={canvas}></canvas></div>
 
 <style>
 	canvas {

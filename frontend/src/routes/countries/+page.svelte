@@ -107,7 +107,7 @@
 				<p class="small muted">{m.region_borders()}</p>
 			{/if}
 		{:else}
-			<div class="cards"><CountryCards countries={data.countries} /></div>
+			<div class="cards"><CountryCards countries={data.countries} heading="h2" /></div>
 		{/if}
 	</div>
 </section>

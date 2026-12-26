@@ -41,20 +41,19 @@
 	});
 </script>
 
-<!-- The list of countries on the page has the same links, so this is one picture to a screen reader. -->
-<svg viewBox={view.join(' ')} role="img" aria-label={m.region_map({ name: region.name })}>
+<svg viewBox={view.join(' ')} role="group" aria-label={m.region_map({ name: region.name })}>
 	<path class="land" d={land} />
 	<path class="inside" d={others.map((place) => place.d).join('')} />
 	<path class="dot" d={others.map((place) => place.dot).join('')} />
 	{#each pages as place (place.slug)}
-		<a href={localizeHref(`/countries/${place.slug}`)} tabindex="-1">
+		<a href={localizeHref(`/countries/${place.slug}`)} aria-label={place.name}>
 			<path class="page" d={place.d} />
 			{#if place.dot}<path class="dot page" d={place.dot} />{/if}
 		</a>
 	{/each}
 </svg>
 <p class="small muted">
-	{#if pages.length}<span class="key"></span> {m.region_map_key()}{/if}
+	{#if pages.length}<span class="key" data-chart></span> {m.region_map_key()}{/if}
 	<a class="source" href="https://www.naturalearthdata.com/">{m.map_credit()}</a>
 </p>
 
@@ -88,7 +87,8 @@
 	.dot.page {
 		stroke: var(--bar-strong);
 	}
-	a:hover .page {
+	a:hover .page,
+	a:focus-visible .page {
 		fill: var(--accent);
 	}
 	p {
