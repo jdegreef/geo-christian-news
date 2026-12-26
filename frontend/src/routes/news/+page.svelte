@@ -11,7 +11,10 @@
 <PageHead title={m.news_title()} description={m.news_intro()} listed={false} />
 <div class="section col">
 	<h1>{m.news_title()}</h1>
-	<p class="muted">{m.news_intro()}</p>
+	<p class="muted">
+		{m.news_intro()}
+		<a href={localizeHref('/news/how-we-check')}>{m.check_link()}</a>
+	</p>
 	<div class="stories">
 		{#if data.stories.length}
 			<StoryList stories={data.stories} places heading="h2" />

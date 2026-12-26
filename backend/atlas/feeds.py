@@ -1,8 +1,9 @@
 """Read the news feeds in content/feeds.json.
 
 Most are RSS. One with ``"page": true`` is an ordinary web page whose links carry
-their date in the address, for a publisher with no RSS. One with no ``publisher``
-gathers from many, and each headline is credited to the site it links to.
+their date in the address, for a publisher with no RSS. One with an
+``index`` in place of a ``publisher`` gathers from many, and each headline is
+credited to the site it links to.
 
 Only the headline, link and date are taken. The article itself stays with its
 publisher: an editor opens it there.
