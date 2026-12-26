@@ -48,7 +48,8 @@ Files in `backend/content/` load on every deploy.
 - `places.json`: every country in the world, so news can be about a place that has no page yet.
   The home page map is `frontend/src/lib/map.json`, drawn by `scripts/build_map.py`. It shades each country as soon as it has a page. After adding a place, draw the map again.
 - `world/`: figures for every country a source covers, behind `/rankings` and `/needs`. One file for each measure, always from a single source, because figures from different sources don't compare. `regions.json` holds figures counted by continent. Run `uv run scripts/update_world_bank.py` for the latest World Bank figures. Pew's come from the table named in `sources.json`: where Pew prints no count of Christians, ours is its population times its share, and growth compares 2010 with 2020 where Christians were at least a million people and 5% of the population in both years.
-- `feeds.json`: the news feeds we look through, each with its publisher and what its `terms` allow.
+- `feeds.json`: the news feeds we look through, each with its publisher and what its `terms` allow. Set `"page": true` for a news page with no RSS whose links carry their date. Leave out `publisher` for a feed that gathers from many sites.
+  - Asked for and not used, because their terms or their sites do not allow it without permission: Vatican News, Orthodox Times, UCA News, ACI Africa, Anglican Communion News Service, UM News, Adventist News Network, Sight Magazine.
 - `search.json`: for each language, the words search ignores and the words it treats as alike.
 
 ### The news desk

@@ -8,5 +8,35 @@
     "publisher": "Religion Unplugged",
     "url": "https://religionunplugged.com/news?format=rss",
     "terms": "Whole stories may be republished one at a time, unedited, with credit and links. No photos, and no automatic republishing. We link, and write our own summaries. (Steal Our Stories, read December 2026)"
+  },
+  {
+    "publisher": "Agenzia Fides",
+    "url": "https://www.fides.va/content/fides/en/news.html",
+    "page": true,
+    "terms": "Creative Commons Attribution 4.0: free to share and adapt with credit. (Site footer, read December 2026)"
+  },
+  {
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/news/rss",
+    "terms": "Quotes allowed with credit. Copying in full only unchanged and for non-commercial use. We link, and write our own summaries. (Terms of Use, read December 2026)"
+  },
+  {
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/rss.xml",
+    "terms": "Headlines and our own summaries are allowed with a link back to the article. (Permissions Policy, read December 2026)"
+  },
+  {
+    "publisher": "Morning Star News",
+    "url": "https://morningstarnews.org/feed/",
+    "terms": "Copyright; no terms published. It offers its feed openly. We link, and write our own summaries. (Checked December 2026)"
+  },
+  {
+    "publisher": "Evangelical Focus",
+    "url": "https://evangelicalfocus.com/rss/europe",
+    "terms": "No terms published. It offers its feeds openly. We link, and write our own summaries. (Checked December 2026)"
+  },
+  {
+    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22bishops%20conference%22%20OR%20%22council%20of%20churches%22%20OR%20%22church%20leaders%22%20OR%20%22orthodox%20church%22%20OR%20%22evangelical%20alliance%22)%20sourcelang:english&mode=artlist&format=rss&maxrecords=75&timespan=2d&sort=hybridrel",
+    "terms": "The GDELT Project (https://www.gdeltproject.org/): free for any use, with credit and a link. It finds local press; each article keeps its own publisher's terms. (About page, read December 2026)"
   }
 ]
