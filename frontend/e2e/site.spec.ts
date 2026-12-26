@@ -19,6 +19,18 @@ test('draft news stays off the page', async ({ page }) => {
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
 });
 
+test('a reader finds out how stories are chosen, checked and corrected', async ({ page }) => {
+	const name = 'How we choose, check and correct stories';
+	for (const from of ['/about', '/news']) {
+		await page.goto(from);
+		await page.getByRole('main').getByRole('link', { name }).click();
+		await expect(page.getByRole('heading', { level: 1 })).toHaveText(name);
+	}
+	await expect(page.getByText('drafted by Claude')).toBeVisible();
+	await expect(page.getByRole('link', { name: 'Agenzia Fides' })).toBeVisible();
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+});
+
 test('search engines are kept away from unfinished country pages', async ({ page, request }) => {
 	await page.goto('/countries/ghana');
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');

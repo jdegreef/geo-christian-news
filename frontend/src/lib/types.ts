@@ -195,6 +195,8 @@ export interface Story {
 	/** Why it matters. May be empty, and so may the prayer. */
 	background: string;
 	prayer: string;
+	/** What we got wrong and put right. Usually empty. */
+	correction: string;
 	countries: Place[];
 	links: { publisher: string; url: string }[];
 }
@@ -225,6 +227,13 @@ export interface Guide extends GuideCard {
 		passages: { text: string; sources: Source[] }[];
 		chart: GuideChart | null;
 	}[];
+}
+
+/** Somewhere the news desk looks for headlines. An index gathers from many publishers. */
+export interface NewsSource {
+	name: string;
+	url: string;
+	is_index: boolean;
 }
 
 /** The leading countries by one measure. Equal values can share a rank. */

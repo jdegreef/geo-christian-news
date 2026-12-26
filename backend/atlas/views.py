@@ -1,5 +1,6 @@
 import logging
 from datetime import timedelta
+from urllib.parse import urljoin
 
 from django.core.exceptions import ValidationError
 from django.core.validators import validate_email
@@ -10,6 +11,7 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
 from . import emails
+from .feeds import feeds
 from .models import (
     Chapter,
     ChildrensPage,
@@ -157,6 +159,7 @@ def _stories(stories, language) -> list[dict]:
             "summary": s.summary,
             "background": s.background,
             "prayer": s.prayer,
+            "correction": s.correction,
             "countries": [
                 {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)} for c in s.countries.all()
             ],
@@ -439,6 +442,21 @@ def guide(request, key):
 def news(request):
     """Published news from the whole world, newest first."""
     return Response(_stories(Story.objects, _language(request)))
+
+
+@api_view(["GET"])
+def news_sources(request):
+    """Where the news desk looks for headlines, for the page on how stories are checked."""
+    return Response(
+        [
+            {
+                "name": feed.get("publisher") or feed["index"],
+                "url": feed.get("home") or urljoin(feed["url"], "/"),
+                "is_index": "index" in feed,
+            }
+            for feed in feeds()
+        ]
+    )
 
 
 def _names(language) -> dict[int, str]:

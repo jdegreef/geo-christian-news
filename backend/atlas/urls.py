@@ -20,6 +20,7 @@ urlpatterns = [
     path("guides/", views.guides),
     path("guides/<slug:key>/", views.guide),
     path("news/", views.news),
+    path("news/sources/", views.news_sources),
     path("rankings/", views.rankings),
     path("needs/", views.needs),
     path("search/", views.search),
