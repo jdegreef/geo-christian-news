@@ -2,14 +2,15 @@
 	import { m } from '#lib/paraglide/messages.js';
 	import type { Line } from '#lib/types.ts';
 
-	export const withSource = ({ text, source }: Line) =>
-		`${text}\n${m.source()}: ${source.publisher}, ${source.title}, ${source.url}`;
+	export const withSource = ({ text, source, country }: Line) =>
+		`${country ? `${country.name}: ` : ''}${text}\n${m.source()}: ${source.publisher}, ${source.title}, ${source.url}`;
 </script>
 
 <script lang="ts">
 	import { tick } from 'svelte';
 	import { afterNavigate } from '$app/navigation';
 	import CopyButton from '#lib/CopyButton.svelte';
+	import { localizeHref } from '#lib/paraglide/runtime.js';
 
 	let {
 		facts,
@@ -50,6 +51,11 @@
 			hidden={!all && i >= limit}
 			tabindex="-1"
 		>
+			{#if fact.country}
+				<a class="eyebrow" href={localizeHref(`/countries/${fact.country.slug}`)}>
+					{fact.country.name}
+				</a>
+			{/if}
 			<p>{fact.text}</p>
 			<a class="source" href={fact.source.url}>{fact.source.publisher}, {fact.source.title}</a>
 			<div><CopyButton text={withSource(fact)} label={m.copy()} /></div>

@@ -8,6 +8,10 @@ const PAGES = [
 	'/children',
 	'/compare',
 	'/countries',
+	'/countries?by=region',
+	'/countries?by=tradition',
+	'/countries?by=size',
+	'/countries?by=need',
 	'/countries/kenya',
 	'/countries/kenya/children',
 	'/countries/kenya/handout',
@@ -28,8 +32,11 @@ const PAGES = [
 	'/pray/calendar',
 	'/pray/confirm?token=nonsense',
 	'/rankings',
+	'/regions/west-africa',
 	'/search?q=kenya',
 	'/spread',
+	'/topics',
+	'/topics/persecution',
 	'/countries/atlantis'
 ];
 

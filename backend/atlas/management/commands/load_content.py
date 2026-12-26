@@ -8,7 +8,7 @@ belong to the editors, and a deploy must never undo or publish their work.
 import json
 
 from django.conf import settings
-from django.core.management.base import BaseCommand
+from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
 from atlas.models import (
@@ -29,9 +29,13 @@ from atlas.models import (
     Photo,
     PhotoText,
     Prayer,
+    Region,
+    RegionText,
     Source,
     Story,
     StoryLink,
+    Topic,
+    TopicText,
     WorldFigure,
 )
 
@@ -55,6 +59,8 @@ class Command(BaseCommand):
         for slug, iso2 in read(CONTENT / "places.json").items():
             Country.objects.update_or_create(slug=slug, defaults={"iso2": iso2})
 
+        self.load_regions(read(CONTENT / "regions.json"))
+        self.load_topics(read(CONTENT / "topics.json"))
         self.load_world()
 
         country_files = sorted((CONTENT / "countries").glob("*.json"))
@@ -73,7 +79,51 @@ class Command(BaseCommand):
             self.load_story(path.stem, read(path))
             for path in sorted((CONTENT / "news").glob("*.json"))
         )
+        self.check_topics()
         self.stdout.write(f"{len(country_files)} countries, {created} new draft stories")
+
+    def load_regions(self, regions):
+        """The parts of the world, in the order we list them, and the countries in each."""
+        Region.objects.exclude(slug__in=regions).delete()
+        Country.objects.update(region=None)
+        for order, (slug, data) in enumerate(regions.items()):
+            region, _ = Region.objects.update_or_create(
+                slug=slug, defaults={"order": order, "view": data["view"]}
+            )
+            Country.objects.filter(slug__in=data["countries"]).update(region=region)
+            region.texts.all().delete()
+            RegionText.objects.bulk_create(
+                RegionText(
+                    region=region, language=language, **{"in_sentence": text["name"], **text}
+                )
+                for language, text in data["languages"].items()
+            )
+
+    def load_topics(self, topics):
+        # A topic keeps its row, because editors may have given it to a story.
+        Topic.objects.exclude(slug__in=topics).delete()
+        for order, (slug, data) in enumerate(topics.items()):
+            topic, _ = Topic.objects.update_or_create(
+                slug=slug,
+                defaults={
+                    "order": order,
+                    "photo": data["photo"],
+                    "measure": data.get("measure", ""),
+                },
+            )
+            topic.texts.all().delete()
+            TopicText.objects.bulk_create(
+                TopicText(topic=topic, language=language, **text)
+                for language, text in data["languages"].items()
+            )
+
+    def check_topics(self):
+        """A misspelt topic would quietly leave a line off its page."""
+        known = set(Topic.objects.values_list("slug", flat=True))
+        for model in (Entry, Prayer, Milestone):
+            for line in model.objects.exclude(topics=[]):
+                if unknown := set(line.topics) - known:
+                    raise CommandError(f"No such topic: {', '.join(unknown)}, in “{line}”")
 
     def load_world(self):
         """The figures behind the rankings and the needs map: one file for each measure."""
@@ -131,6 +181,7 @@ class Command(BaseCommand):
                         source=self.sources[line["source"]],
                         moment_prayer=line.get("moment", {}).get("prayer"),
                         moment_photo=line.get("moment", {}).get("photo", ""),
+                        topics=line.get("topics", []),
                     )
                     for order, line in enumerate(text.get(kind, []))
                 )
@@ -198,6 +249,7 @@ class Command(BaseCommand):
     def load_milestones(self, milestones):
         """The animated map of how Christianity spread, in the order it is told."""
         Milestone.objects.all().delete()
+        regions = {r.slug: r for r in Region.objects.all()}
         for order, fields in enumerate(milestones):
             latitude, longitude = fields["at"] or (None, None)
             first, *also = [self.sources[key] for key in fields["sources"]]
@@ -209,6 +261,8 @@ class Command(BaseCommand):
                     latitude=latitude,
                     longitude=longitude,
                     faded=fields.get("faded", False),
+                    region=regions[fields["region"]] if "region" in fields else None,
+                    topics=fields.get("topics", []),
                     source=first,
                     **text,
                 ).also.set(also)
@@ -278,4 +332,7 @@ class Command(BaseCommand):
         if created:
             story.countries.set(Country.objects.get(slug=slug) for slug in data["countries"])
             StoryLink.objects.bulk_create(StoryLink(story=story, **link) for link in data["links"])
+        # A draft with no topics yet takes them from its file, even if it was loaded before.
+        if story.status == Story.Status.DRAFT and not story.topics.exists():
+            story.topics.set(Topic.objects.get(slug=slug) for slug in data.get("topics", []))
         return created

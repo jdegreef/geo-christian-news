@@ -5,6 +5,7 @@
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import References from '#lib/References.svelte';
+	import WhereNext from '#lib/WhereNext.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { numbered } from '#lib/references.ts';
@@ -113,6 +114,8 @@
 		</p>
 	</article>
 </div>
+
+<WhereNext {...data.where} page="/history" />
 
 <style>
 	.layout {

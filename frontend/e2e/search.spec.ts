@@ -41,6 +41,15 @@ test('typing on the search page updates the results and the address', async ({ p
 	await expect(box).toBeFocused();
 });
 
+test('a country with no page yet leads to its region', async ({ page }) => {
+	await page.goto('/search?q=senegal');
+	await page
+		.locator('.hits')
+		.getByRole('link', { name: /West Africa/ })
+		.click();
+	await expect(page).toHaveURL(/\/regions\/west-africa$/);
+});
+
 test('draft news is not in the results', async ({ page }) => {
 	await page.goto('/search?q=plateau');
 	await expect(page.getByText('Nothing found for “plateau”.')).toBeVisible();

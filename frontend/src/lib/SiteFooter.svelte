@@ -14,13 +14,14 @@
 		</div>
 		<nav aria-labelledby="footer-explore">
 			<h2 id="footer-explore">{m.footer_explore()}</h2>
-			<ul>
+			<ul class="long">
 				{#each [...SECTIONS, ...MORE] as section (section.path)}
 					<li><a href={localizeHref(section.path)}>{section.label()}</a></li>
 				{/each}
 				<li><a href={localizeHref('/guides')}>{m.guides_title()}</a></li>
 				<li><a href={localizeHref('/mission-moment')}>{m.moment()}</a></li>
 				<li><a href={localizeHref('/children')}>{m.children_title()}</a></li>
+				<li><a href={localizeHref('/news/how-we-check')}>{m.check_link()}</a></li>
 			</ul>
 		</nav>
 		<nav aria-labelledby="footer-family">
@@ -62,7 +63,11 @@
 		text-transform: uppercase;
 		letter-spacing: 0.05em;
 	}
+	.long {
+		columns: 2 8rem;
+	}
 	li {
+		break-inside: avoid;
 		font-size: var(--fs-small);
 		line-height: 1.5;
 		color: var(--muted);
@@ -75,7 +80,7 @@
 	}
 	@media (min-width: 768px) {
 		.grid {
-			grid-template-columns: 1.4fr 0.8fr 1.1fr;
+			grid-template-columns: 1.2fr 1.2fr 1fr;
 		}
 	}
 </style>

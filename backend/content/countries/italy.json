@@ -90,16 +90,19 @@
         {
           "label": "529",
           "text": "Benedict settles at Monte Cassino. His way of life goes on to shape Europe’s monasteries.",
+          "topics": ["worship"],
           "source": "vatican-benedict"
         },
         {
           "label": "1184",
           "text": "The Waldensians, who preach the gospel among the poor, are excommunicated. They spread to Piedmont, where most of their churches still are.",
+          "topics": ["persecution"],
           "source": "wcc-waldensian"
         },
         {
           "label": "1208",
           "text": "Francis of Assisi hears a Gospel reading that sends him out to preach in poverty.",
+          "topics": ["care"],
           "source": "vatican-francis"
         },
         {
@@ -110,6 +113,7 @@
         {
           "label": "1848",
           "text": "Waldensians gain political and religious freedom.",
+          "topics": ["peace"],
           "source": "wcc-waldensian"
         },
         {
@@ -125,11 +129,13 @@
         {
           "label": "1946",
           "text": "Italy’s two Methodist churches unite.",
+          "topics": ["unity"],
           "source": "wcc-methodist-italy"
         },
         {
           "label": "1975",
           "text": "Waldensians and Methodists join as one church.",
+          "topics": ["unity"],
           "source": "wcc-waldensian"
         },
         {
@@ -140,6 +146,7 @@
         {
           "label": "2015",
           "text": "Pope Francis visits the Waldensians in Turin and asks their forgiveness.",
+          "topics": ["unity"],
           "source": "vatican-waldensians"
         }
       ],
@@ -150,26 +157,32 @@
         },
         {
           "text": "The Christian share of Italy’s people fell from 88.5% in 2010 to 80.5% in 2020.",
+          "topics": ["growth"],
           "source": "pew-composition"
         },
         {
           "text": "13% of people in Italy had no religion in 2020, up from 7% in 2010.",
+          "topics": ["growth"],
           "source": "pew-composition"
         },
         {
           "text": "Italy and Russia are projected to drop out of the ten countries with the most Christians by 2070.",
+          "topics": ["growth"],
           "source": "pew-future-christians"
         },
         {
           "text": "43% of adults in Italy went to services at least once a month in a 2017 survey, the highest share in Western Europe.",
+          "topics": ["worship"],
           "source": "pew-western-europe-practice"
         },
         {
           "text": "Italy was the only one of the Western European countries surveyed in 2017 where churchgoing Christians outnumbered those who seldom go.",
+          "topics": ["worship"],
           "source": "pew-western-europe"
         },
         {
           "text": "74% of churchgoing Christians in Italy said churches play an important part in helping the poor (2017).",
+          "topics": ["care"],
           "source": "pew-western-europe"
         },
         {
@@ -182,6 +195,7 @@
         },
         {
           "text": "Christians are projected to be 58% of the population by 2070.",
+          "topics": ["growth"],
           "source": "pew-projections"
         }
       ],
@@ -192,7 +206,8 @@
         },
         {
           "title": "For those who no longer go",
-          "text": "Many were baptised but seldom come to church. Pray that they would hear the good news as if for the first time."
+          "text": "Many were baptised but seldom come to church. Pray that they would hear the good news as if for the first time.",
+          "topics": ["growth"]
         },
         {
           "title": "For priests and pastors",
@@ -200,11 +215,13 @@
         },
         {
           "title": "For unity",
-          "text": "Pray for Catholics, Waldensians, Pentecostals, Orthodox and others to serve Christ together."
+          "text": "Pray for Catholics, Waldensians, Pentecostals, Orthodox and others to serve Christ together.",
+          "topics": ["unity"]
         },
         {
           "title": "For people arriving by sea",
-          "text": "Pray for those who cross the Mediterranean, for those who have died on the way, and for all who give a welcome."
+          "text": "Pray for those who cross the Mediterranean, for those who have died on the way, and for all who give a welcome.",
+          "topics": ["care"]
         },
         {
           "title": "For families and the young",

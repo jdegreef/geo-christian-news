@@ -29,8 +29,10 @@ from .models import (
     Lead,
     Milestone,
     Photo,
+    Prayer,
     Source,
     Story,
+    Topic,
     WorldFigure,
 )
 from .prayer_year import prayers_from
@@ -78,6 +80,71 @@ class ContentTests(TestCase):
         self.assertEqual({slug for slug, done in finished.items() if done}, {"testland"})
         french = self.client.get("/api/countries/testland/?language=fr").json()
         self.assertIs(french["finished"], False)
+
+    def test_every_country_is_in_one_region_and_a_region_page_adds_up(self):
+        self.assertFalse(Country.objects.filter(region=None).exists())
+        listed = self.client.get("/api/regions/").json()
+        self.assertFalse(any(r["finished"] for r in listed))
+        pages = [self.client.get(f"/api/regions/{r['slug']}/").json() for r in listed]
+        places = [p["slug"] for page in pages for p in page["places"]]
+        self.assertEqual(len(places), len(set(places)))
+        self.assertEqual(len(places), Country.objects.count())
+        self.assertTrue(all(page["prayer"] and page["population"] for page in pages))
+
+        africa = next(page for page in pages if page["slug"] == "west-africa")
+        inside = {p["slug"] for p in africa["places"]}
+        figures = WorldFigure.objects.filter(measure="christians", country__slug__in=inside)
+        self.assertEqual(africa["christians"]["value"], float(sum(f.value for f in figures)))
+        self.assertEqual(africa["christians"]["countries"], figures.count())
+        self.assertEqual([p["slug"] for p in africa["largest"]][:2], ["nigeria", "ghana"])
+        ranks = {r["measure"]: r["rows"] for r in self.client.get("/api/rankings/").json()}
+        world = {row["slug"]: row["rank"] for row in ranks["pressure"]}
+        self.assertEqual({p["slug"]: p["rank"] for p in africa["pressure"]}["nigeria"], 7)
+        self.assertTrue(all(world[p["slug"]] == p["rank"] for p in africa["pressure"]))
+        self.assertEqual({f["country"]["slug"] for f in africa["facts"]}, {"nigeria", "ghana"})
+        self.assertEqual(self.client.get("/api/regions/atlantis/").status_code, 404)
+        self.assertEqual(self.client.get("/api/regions/west-africa/?language=fr").status_code, 404)
+
+    def test_a_topic_gathers_sourced_lines_and_only_published_news(self):
+        for listed in self.client.get("/api/topics/").json():
+            with self.subTest(topic=listed["slug"]):
+                self.assertIs(listed["finished"], False)
+                self.assertTrue(listed["photo"]["credit"] and listed["photo"]["license"])
+                body = self.client.get(f"/api/topics/{listed['slug']}/").json()
+                lines = body["facts"] + body["history"]
+                # A page with little on it is not worth a reader's visit.
+                self.assertGreaterEqual(len(lines) + len(body["prayers"]), 15)
+                self.assertTrue(all(x["source"]["url"].startswith("https://") for x in lines))
+                self.assertTrue(all(x["country"]["name"] for x in lines))
+                self.assertEqual(body["stories"], [])
+        self.publish(key="plateau-arrests")
+        body = self.client.get("/api/topics/persecution/").json()
+        self.assertEqual([s["key"] for s in body["stories"]], ["plateau-arrests"])
+        self.assertEqual(body["ranking"]["rows"][0]["slug"], "north-korea")
+        self.assertEqual(self.client.get("/api/topics/persecution/?language=fr").status_code, 404)
+
+    def test_an_editors_choice_of_topics_outlives_a_deploy(self):
+        story = Story.objects.get(key="plateau-arrests")
+        story.topics.set(Topic.objects.filter(slug="care"))
+        call_command("load_content", verbosity=0)
+        self.assertEqual([t.slug for t in story.topics.all()], ["care"])
+
+    def test_a_misspelt_topic_stops_the_load(self):
+        Prayer.objects.filter(pk=Prayer.objects.first().pk).update(topics=["bibel"])
+        with self.assertRaisesMessage(CommandError, "bibel"):
+            load_content.Command().check_topics()
+
+    def test_places_can_be_browsed_by_tradition_size_and_need(self):
+        body = self.client.get("/api/places/").json()
+        places = {p["slug"]: p for p in body["places"]}
+        self.assertEqual(len(places), Country.objects.count())
+        self.assertEqual(places["ethiopia"]["tradition"], "orthodox")
+        self.assertIsNone(places["somalia"]["tradition"])
+        self.assertTrue(places["kenya"]["has_page"])
+        self.assertFalse(places["senegal"]["has_page"])
+        self.assertEqual(places["senegal"]["name"], "Senegal")
+        self.assertTrue(all(p["day"] for p in places.values()))
+        self.assertTrue(all(s["url"].startswith("https://") for s in body["sources"].values()))
 
     def test_every_line_of_a_history_page_has_a_source(self):
         countries = self.client.get("/api/countries/").json()
@@ -498,11 +565,18 @@ class SearchTests(TestCase):
 
     def test_a_guide_is_found_by_its_title_or_any_word_in_it_and_is_listed_once(self):
         found = self.search("is christianity growing", type="guide")
-        self.assertEqual(found["hits"][0]["page"], "is-christianity-growing")
+        self.assertEqual(found["hits"][0]["page"], "guides/is-christianity-growing")
         self.assertIsNone(found["hits"][0]["country"])
         pages = [hit["page"] for hit in self.search("Azusa", type="guide")["hits"]]
-        self.assertEqual(pages, ["pentecostal"])
+        self.assertEqual(pages, ["guides/pentecostal"])
         self.assertEqual(self.search("nigeria pentecostal", type="guide")["hits"], [])
+
+    def test_a_country_with_no_page_leads_to_its_region(self):
+        hit = self.search("senegal")["hits"][0]
+        self.assertEqual((hit["type"], hit["page"]), ("topic", "regions/west-africa"))
+        self.assertIsNone(hit["country"])
+        pages = [h["page"] for h in self.search("bible", type="topic")["hits"]]
+        self.assertEqual(pages, ["topics/bible"])
 
     def test_type_and_limit(self):
         found = self.search("nigeria", type="prayer", limit="6")

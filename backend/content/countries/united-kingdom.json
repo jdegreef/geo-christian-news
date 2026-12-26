@@ -78,6 +78,7 @@
         {
           "label": "597",
           "text": "Augustine becomes the first archbishop of Canterbury.",
+          "topics": ["mission"],
           "source": "wcc-england"
         },
         {
@@ -103,11 +104,13 @@
         {
           "label": "1792",
           "text": "The Baptist Missionary Society is founded.",
+          "topics": ["mission"],
           "source": "wcc-baptist-gb"
         },
         {
           "label": "1910",
           "text": "A world missionary conference meets in Edinburgh. It is one of the roots of the World Council of Churches.",
+          "topics": ["unity", "mission"],
           "source": "wcc-history"
         },
         {
@@ -118,6 +121,7 @@
         {
           "label": "1932",
           "text": "The main Methodist churches unite.",
+          "topics": ["unity"],
           "source": "wcc-methodist-gb"
         },
         {
@@ -128,6 +132,7 @@
         {
           "label": "2021",
           "text": "For the first time in a census of England and Wales, fewer than half the people say they are Christian.",
+          "topics": ["growth"],
           "source": "census-ew-2021"
         }
       ],
@@ -138,6 +143,7 @@
         },
         {
           "text": "The Christian share in the England and Wales census fell from 59.3% in 2011 to 46.2% in 2021. The question is voluntary, and 94% of people answered it.",
+          "topics": ["growth"],
           "source": "census-ew-2021"
         },
         {
@@ -150,6 +156,7 @@
         },
         {
           "text": "The United Kingdom is one of the countries that lost its Christian majority between 2010 and 2020.",
+          "topics": ["growth"],
           "source": "pew-global-change"
         },
         {
@@ -158,14 +165,17 @@
         },
         {
           "text": "Christians are projected to be 25% of the population by 2070.",
+          "topics": ["growth"],
           "source": "pew-projections"
         },
         {
           "text": "If nobody changed religion, that 2070 figure would be 40% instead of 25%.",
+          "topics": ["growth"],
           "source": "pew-future-christians"
         },
         {
           "text": "In a 2017 survey, Christians who seldom go to church were a larger group in the United Kingdom than Christians who go at least once a month.",
+          "topics": ["worship"],
           "source": "pew-western-europe"
         },
         {
@@ -180,7 +190,8 @@
         },
         {
           "title": "For those with no religion",
-          "text": "Millions say they have no religion. Pray for Christians to be good neighbours, ready to listen and to speak of their hope."
+          "text": "Millions say they have no religion. Pray for Christians to be good neighbours, ready to listen and to speak of their hope.",
+          "topics": ["growth"]
         },
         {
           "title": "For ministers and small congregations",
@@ -192,15 +203,18 @@
         },
         {
           "title": "For churches from around the world",
-          "text": "Thank God for Christians who have come from other countries to worship and serve here. Pray for real friendship between old churches and new."
+          "text": "Thank God for Christians who have come from other countries to worship and serve here. Pray for real friendship between old churches and new.",
+          "topics": ["unity"]
         },
         {
           "title": "For the four nations",
-          "text": "Pray for England, Scotland, Wales and Northern Ireland, for good government, and for lasting peace."
+          "text": "Pray for England, Scotland, Wales and Northern Ireland, for good government, and for lasting peace.",
+          "topics": ["peace"]
         },
         {
           "title": "For those in need",
-          "text": "Pray for people who are lonely, cold or hungry, and for the churches that open their doors to them."
+          "text": "Pray for people who are lonely, cold or hungry, and for the churches that open their doors to them.",
+          "topics": ["care"]
         }
       ]
     }

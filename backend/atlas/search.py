@@ -1,4 +1,4 @@
-"""Search across countries, guides, news, facts, history and prayers.
+"""Search across countries, guides, regions, topics, news, facts, history and prayers.
 
 Every search reads the live rows, so a story appears when it is published and
 is gone the moment it is taken down. Only the slow, pure step (splitting text
@@ -23,9 +23,21 @@ from functools import lru_cache
 import snowballstemmer
 from django.conf import settings
 
-from .models import Country, CountryText, Entry, Guide, Passage, Person, Prayer, Story
+from .models import (
+    Country,
+    CountryText,
+    DayPrayer,
+    Entry,
+    Guide,
+    Passage,
+    Person,
+    Prayer,
+    RegionText,
+    Story,
+    TopicText,
+)
 
-KINDS = ("country", "guide", "story", "fact", "history", "prayer")
+KINDS = ("country", "guide", "topic", "story", "fact", "history", "prayer")
 MAX_QUERY = 100
 MAX_LIMIT = 500
 MAX_NAMED = 3
@@ -73,7 +85,7 @@ def _vocabulary() -> dict:
 @dataclass
 class Item:
     kind: str
-    country: dict | None  # A guide is about no one country.
+    country: dict | None  # Guides, regions and topics are about no single one.
     slugs: set[str]
     anchor: str
     title: str
@@ -81,7 +93,8 @@ class Item:
     searched: list[tuple[int, str]]
     date: object = None
     publisher: str = ""
-    # The page under the country's that holds it; empty for the country page. For a guide, its key.
+    # The page under the country's that holds it; empty for the country page. With no country,
+    # the page's whole address.
     page: str = ""
 
 
@@ -105,6 +118,28 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
         )
         for text in texts.values()
     ]
+
+    # A region answers to all its countries, so a country with no page yet still leads somewhere.
+    names = dict(DayPrayer.objects.filter(language=language).values_list("country__slug", "name"))
+    regions = RegionText.objects.filter(language=language).select_related("region")
+    for r in regions.prefetch_related("region__countries").order_by("region__order"):
+        slugs = {c.slug for c in r.region.countries.all()}
+        inside = ", ".join(sorted(names[slug] for slug in slugs if slug in names))
+        searched = [(TITLE, r.name), (BODY, inside), (BODY, kinds.get("topic", ""))]
+        items.append(
+            Item(
+                *("topic", None, slugs, "", r.name, inside, searched),
+                page=f"regions/{r.region.slug}",
+            )
+        )
+    for t in TopicText.objects.filter(language=language).select_related("topic"):
+        searched = [(TITLE, t.name), (BODY, f"{t.headline} {t.summary}")]
+        items.append(
+            Item(
+                *("topic", None, set(), "", t.name, t.headline, searched),
+                page=f"topics/{t.topic.slug}",
+            )
+        )
 
     def add(kind, places, anchor, title, text, extra="", **fields):
         # News has its own page; any other line is on its country's page, if there is one.
@@ -142,7 +177,9 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
         )
         searched = [(TITLE, g.title), (COUNTRY, g.summary), (BODY, body)]
         searched.append((BODY, kinds.get("guide", "")))
-        items.append(Item("guide", None, set(), "", g.title, g.summary, searched, page=g.key))
+        items.append(
+            Item("guide", None, set(), "", g.title, g.summary, searched, page=f"guides/{g.key}")
+        )
     place, index = None, 0
     entries = Entry.objects.filter(language=language).select_related("source", "country")
     for e in entries.order_by("country__slug", "kind", "order"):

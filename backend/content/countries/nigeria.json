@@ -108,11 +108,13 @@
         {
           "label": "1842",
           "text": "Thomas Birch Freeman and William de Graft open a Methodist mission at Badagry.",
+          "topics": ["mission"],
           "source": "dacb-freeman"
         },
         {
           "label": "1846",
           "text": "Presbyterians from Jamaica and Scotland reach Calabar.",
+          "topics": ["mission"],
           "source": "dacb-slessor"
         },
         {
@@ -123,16 +125,19 @@
         {
           "label": "1864",
           "text": "Samuel Ajayi Crowther, once sold into slavery as a boy, is appointed an Anglican bishop.",
+          "topics": ["mission"],
           "source": "bu-crowther"
         },
         {
           "label": "1884",
           "text": "The whole Bible is published in Yoruba.",
+          "topics": ["bible"],
           "source": "wycliffe-crowther"
         },
         {
           "label": "1885",
           "text": "Catholic missionaries reach Onitsha.",
+          "topics": ["mission"],
           "source": "dacb-okosi"
         },
         {
@@ -143,21 +148,25 @@
         {
           "label": "1902",
           "text": "The Sudan Interior Mission opens its first lasting station, at Patigi.",
+          "topics": ["mission"],
           "source": "sim-history"
         },
         {
           "label": "1930",
           "text": "Joseph Babalola leads a revival at Ilesa that spreads across the south-west.",
+          "topics": ["growth"],
           "source": "dacb-babalola-d"
         },
         {
           "label": "1976",
           "text": "The Christian Association of Nigeria is formed.",
+          "topics": ["unity"],
           "source": "pew-pentecostal-nigeria"
         },
         {
           "label": "1982",
           "text": "Nigerian mission agencies form a national network, NEMA. It now has 159 member agencies.",
+          "topics": ["mission"],
           "source": "missio-nexus"
         },
         {
@@ -169,25 +178,30 @@
       "fact": [
         {
           "text": "Nigeria is the only country in the world’s top ten for both Christian and Muslim population.",
+          "topics": ["neighbours"],
           "source": "pew-nigeria"
         },
         {
           "text": "Nigeria had about 93 million Christians in 2020, up 25% in ten years.",
+          "topics": ["growth"],
           "source": "pew-nigeria",
           "moment": { "prayer": 0, "photo": "lagos-cathedral-choir" }
         },
         {
           "text": "Nigerian mission agencies count about 15,600 missionaries. Nigeria sends as well as receives.",
+          "topics": ["mission"],
           "source": "missio-nexus",
           "moment": { "prayer": 4, "photo": "lagos-holy-cross" }
         },
         {
           "text": "Of the 4,849 Christians that Open Doors recorded as killed for their faith worldwide in a year, 3,490 were in Nigeria (October 2024 to September 2025).",
+          "topics": ["persecution"],
           "source": "open-doors-2026",
           "moment": { "prayer": 1, "photo": "lagos-maryland" }
         },
         {
           "text": "The whole Bible has been available in Yoruba since 1884.",
+          "topics": ["bible"],
           "source": "wycliffe-crowther"
         },
         {
@@ -209,6 +223,7 @@
         },
         {
           "text": "In a 2023–24 national health survey, 42% of women aged 15 to 49 were Christian: 8% Catholic and 34% other Christian. 58% were Muslim.",
+          "topics": ["neighbours"],
           "source": "dhs-nigeria-2023"
         },
         {
@@ -217,23 +232,28 @@
         },
         {
           "text": "83% of Nigerians would like, or would not mind, having a neighbour of a different religion.",
+          "topics": ["neighbours"],
           "source": "afrobarometer-nigeria",
           "moment": { "prayer": 2, "photo": "osogbo-st-benedict" }
         },
         {
           "text": "The Christian Health Association of Nigeria’s network counts 690 health facilities and institutions, 209 of them hospitals.",
+          "topics": ["care"],
           "source": "ccih-assets"
         },
         {
           "text": "Bena, a language of about 95,000 speakers, received its first New Testament in 2025.",
+          "topics": ["bible"],
           "source": "ubs-listing-2025"
         },
         {
           "text": "The first Scripture portions in Nigerian Sign Language, Matthew and 1 Peter, came out in 2025. About 800,000 people use the language.",
+          "topics": ["bible"],
           "source": "ubs-listing-2025"
         },
         {
           "text": "About 3.5 million people were displaced inside Nigeria in 2025, one of the ten highest totals in the world.",
+          "topics": ["peace"],
           "source": "unhcr-global-2025"
         }
       ],
@@ -244,23 +264,28 @@
         },
         {
           "title": "For the bereaved",
-          "text": "Ask God to comfort families who have lost loved ones and homes to violence, and to bring them safely back."
+          "text": "Ask God to comfort families who have lost loved ones and homes to violence, and to bring them safely back.",
+          "topics": ["persecution", "peace"]
         },
         {
           "title": "For Muslim and Christian neighbours",
-          "text": "Pray for friendship, fairness and courage in towns where both live side by side."
+          "text": "Pray for friendship, fairness and courage in towns where both live side by side.",
+          "topics": ["neighbours"]
         },
         {
           "title": "For those who have not heard",
-          "text": "Pray for communities with few Christians of their own, and for workers who will love them well."
+          "text": "Pray for communities with few Christians of their own, and for workers who will love them well.",
+          "topics": ["mission"]
         },
         {
           "title": "For Nigerian missionaries",
-          "text": "Nigeria’s mission network counts about 15,600 workers. Pray for their safety, support and families."
+          "text": "Nigeria’s mission network counts about 15,600 workers. Pray for their safety, support and families.",
+          "topics": ["mission"]
         },
         {
           "title": "For leaders and justice",
-          "text": "Pray for honest government, peaceful elections and fair trials for those accused of violence."
+          "text": "Pray for honest government, peaceful elections and fair trials for those accused of violence.",
+          "topics": ["peace"]
         },
         {
           "title": "For the young",

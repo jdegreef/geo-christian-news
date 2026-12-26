@@ -9,6 +9,7 @@
     ],
     "kinds": {
       "guide": "guide guides explained",
+      "topic": "region regions",
       "story": "news stories",
       "fact": "facts statistics sermon",
       "history": "history timeline",
