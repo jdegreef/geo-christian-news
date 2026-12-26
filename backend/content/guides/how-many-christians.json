@@ -1,0 +1,68 @@
+{
+  "kind": "question",
+  "photo": "home/mexico-palm-sunday",
+  "languages": {
+    "en": {
+      "title": "How many Christians are there?",
+      "summary": "About 2.3 billion in 2020, or 29% of the world. Good counts differ, because they do not all count the same thing.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "The best recent figure",
+          "passages": [
+            {
+              "text": "Pew Research Center counted about 2.3 billion Christians in 2020. It drew on more than 2,700 censuses, surveys and other sources.",
+              "sources": [
+                "pew-landscape-2020"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why other figures differ",
+          "passages": [
+            {
+              "text": "Some researchers also gather the membership figures that churches report. For 2010 the Center for the Study of Global Christianity gave 2.27 billion, while Pew gave 2.18 billion.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            },
+            {
+              "text": "The gap can be wider in a single country. For Nigeria, Pew counts about 93 million Christians in 2020. Open Doors, which uses the World Christian Database, says 107 million.",
+              "sources": [
+                "pew-composition",
+                "open-doors-2026"
+              ]
+            },
+            {
+              "text": "Pew’s newer work puts its own 2010 figure at about 2.1 billion. So older and newer reports should not be mixed to show a trend.",
+              "sources": [
+                "pew-christian-change",
+                "pew-christianity-2011"
+              ]
+            },
+            {
+              "text": "Churches count in their own ways as well. The Catholic Church counts everyone who has been baptised. The Baptist World Alliance counts baptised believers, and not their children.",
+              "sources": [
+                "fides-2026",
+                "cd-bwa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The hardest place to count",
+          "passages": [
+            {
+              "text": "China shows the problem best. Surveys that ask people their religion suggest about 25 million Christians. Pew’s earlier study, which also drew on reports from churches, put China among the ten countries with the most Christians.",
+              "sources": [
+                "pew-christian-change",
+                "pew-christianity-2011"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

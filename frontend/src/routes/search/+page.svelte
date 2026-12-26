@@ -157,7 +157,7 @@
 				<section>
 					<h2>{group.label()}</h2>
 					<ul class="hits">
-						{#each group.hits as hit (`${hit.country.slug}#${hit.anchor}`)}
+						{#each group.hits as hit (hitHref(hit))}
 							<li>
 								<a href={hitHref(hit)} onclick={remember}>
 									<SearchHit {hit} />

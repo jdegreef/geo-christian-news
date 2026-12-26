@@ -1,0 +1,104 @@
+{
+  "kind": "question",
+  "photo": "home/norway-sami-communion",
+  "languages": {
+    "en": {
+      "title": "How do Catholics and Protestants differ?",
+      "summary": "They share the same creed and much of the same faith. They differ mainly over authority, the sacraments and the saints.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What they share",
+          "passages": [
+            {
+              "text": "Both confess one God, Father, Son and Holy Spirit, and Jesus Christ as Lord and Saviour. The creed of Nicaea belongs to both.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Authority",
+          "passages": [
+            {
+              "text": "Protestants hold that the Bible is the final authority. Catholics receive God’s word in Scripture and Tradition together, taught by the bishops in union with the Pope.",
+              "sources": [
+                "pew-traditions-2011",
+                "wcc-catholic-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How people are saved",
+          "passages": [
+            {
+              "text": "This was the great dispute of the 1500s. In 1999 Catholics and Lutherans said together that we are accepted by God by grace alone, in faith, and not because of any merit on our part. The differences that remain, they said, are no longer a reason to condemn one another. Methodist, Anglican and Reformed world bodies have since joined them, but not every Protestant church has.",
+              "sources": [
+                "lwf-jddj-2019"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The sacraments",
+          "passages": [
+            {
+              "text": "Catholics have seven sacraments. Many Protestants speak of two, baptism and holy communion.",
+              "sources": [
+                "catechism-sacraments",
+                "wcc-lutheran-family",
+                "wcc-anglican-family"
+              ]
+            },
+            {
+              "text": "Catholics believe the bread and wine become the body and blood of Christ, and celebrate Mass at least every Sunday. Many Reformed churches have communion once a month.",
+              "sources": [
+                "catechism-eucharist",
+                "vatican-nicaea",
+                "wcc-reformed-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mary and the saints",
+          "passages": [
+            {
+              "text": "Catholics ask Mary and the saints to pray for them, and distinguish this from the worship that belongs to God.",
+              "sources": [
+                "catechism-mary",
+                "catechism-saints"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ministers",
+          "passages": [
+            {
+              "text": "Catholic priests are ordained by bishops in a line believed to go back to the apostles. In the Latin church they are as a rule unmarried. Most Protestants stress the priesthood of all believers.",
+              "sources": [
+                "wcc-catholic-family",
+                "pew-orthodox-2017",
+                "pew-traditions-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "In 2016 the Pope and the leaders of the Lutheran World Federation prayed together and said that what unites them is greater than what divides them. Catholics and Lutherans still do not share communion.",
+              "sources": [
+                "vatican-lund"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

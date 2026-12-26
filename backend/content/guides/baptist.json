@@ -1,0 +1,81 @@
+{
+  "kind": "tradition",
+  "photo": "home/romania-baptist-choir",
+  "languages": {
+    "en": {
+      "title": "Baptist churches",
+      "summary": "Local churches of believers, who baptise people when they can profess faith for themselves.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What Baptists believe",
+          "passages": [
+            {
+              "text": "The church, for Baptists, is a fellowship of people who have each made a free and personal decision for Christ. Baptism follows that decision, so they do not baptise infants.",
+              "sources": [
+                "wcc-baptist-family"
+              ]
+            },
+            {
+              "text": "The Bible alone is binding. Baptists do not require a creed. Each church, guided by the Holy Spirit, may interpret Scripture and order its own life.",
+              "sources": [
+                "wcc-baptist-family"
+              ]
+            },
+            {
+              "text": "Freedom of conscience has marked them from the start. Thomas Helwys, who led a Baptist church in London in 1612, called for religious freedom for everyone, whatever their belief.",
+              "sources": [
+                "wcc-baptist-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they came from",
+          "passages": [
+            {
+              "text": "John Smyth, a former minister of the Church of England, founded the first modern Baptist church in the Netherlands in 1609. Revivals in the next two centuries spread the movement.",
+              "sources": [
+                "wcc-baptist-family"
+              ]
+            },
+            {
+              "text": "In Jamaica the first Baptist missionary was a man freed from slavery in the United States. Baptists there later helped to bring slavery to an end.",
+              "sources": [
+                "wcc-jamaica"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they live today",
+          "passages": [
+            {
+              "text": "The Baptist World Alliance represents 53 million baptised believers in 178,000 churches. Children are not included, because only baptised believers are counted.",
+              "sources": [
+                "cd-bwa"
+              ]
+            },
+            {
+              "text": "Baptists are strong in the United States, India, Myanmar, Brazil and Nigeria, and also in Romania and Ukraine.",
+              "sources": [
+                "wcc-baptist-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "Local churches join together in unions and conventions for mission and mutual help, but these do not rule them. Some Baptist unions belong to the World Council of Churches and many do not.",
+              "sources": [
+                "wcc-baptist-family"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

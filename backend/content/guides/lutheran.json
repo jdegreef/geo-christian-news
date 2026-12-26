@@ -1,0 +1,95 @@
+{
+  "kind": "tradition",
+  "photo": "home/norway-sami-communion",
+  "languages": {
+    "en": {
+      "title": "Lutheran churches",
+      "summary": "The first churches of the Reformation, built on one message: God accepts us by grace, through faith.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What Lutherans believe",
+          "passages": [
+            {
+              "text": "At the heart is justification by faith. God, through the cross of Christ, frees people from sin and gives them his own righteousness. It is a gift received in faith, not something earned.",
+              "sources": [
+                "wcc-lutheran-family"
+              ]
+            },
+            {
+              "text": "The Bible is the only rule of faith, and creeds and traditions are judged by it. Lutherans also hold to writings from the 1500s, such as the Augsburg Confession and Martin Luther’s Small Catechism.",
+              "sources": [
+                "wcc-lutheran-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How they worship",
+          "passages": [
+            {
+              "text": "Lutheran worship tries to keep continuity with the ancient church. It centres on the reading and preaching of the Bible and on two sacraments, baptism and holy communion. Its forms vary with local culture.",
+              "sources": [
+                "wcc-lutheran-family"
+              ]
+            },
+            {
+              "text": "Teaching the faith to children and adults has always mattered greatly to Lutherans.",
+              "sources": [
+                "wcc-lutheran-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they came from",
+          "passages": [
+            {
+              "text": "The movement began within the Catholic Church in Europe in the 1500s, in debates that Martin Luther set in motion. For centuries most Lutherans lived in Germany, the Nordic and Baltic countries and, later, the United States.",
+              "sources": [
+                "wcc-lutheran-family",
+                "pew-traditions-2011",
+                "wcc-lwf"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they live today",
+          "passages": [
+            {
+              "text": "The Lutheran World Federation has 153 member churches in 99 countries, with more than 78 million people.",
+              "sources": [
+                "lwf-who"
+              ]
+            },
+            {
+              "text": "The centre of the family has moved south. There are now sizeable Lutheran churches in Africa, Asia and Latin America, among them churches in Ethiopia, Tanzania and Indonesia.",
+              "sources": [
+                "wcc-lwf",
+                "wcc-lutheran-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "In 1999 the federation and the Catholic Church signed a joint declaration that they agree on the basic truths of justification. Methodists joined it in 2006, Anglicans affirmed it in 2016 and Reformed churches joined in 2017.",
+              "sources": [
+                "lwf-jddj-2019"
+              ]
+            },
+            {
+              "text": "In 2016 the Pope joined Lutheran leaders at Lund, in Sweden, to mark 500 years since the Reformation. They said that what unites us is greater than what divides us. They also spoke of the pain of not yet sharing communion.",
+              "sources": [
+                "vatican-lund"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

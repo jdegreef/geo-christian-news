@@ -1,0 +1,91 @@
+{
+  "kind": "tradition",
+  "photo": "ghana/kumasi-wesley",
+  "languages": {
+    "en": {
+      "title": "Methodist churches",
+      "summary": "A revival movement that became a world family, with a belief that grace is for everyone and that faith should change how we live.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What Methodists believe",
+          "passages": [
+            {
+              "text": "Methodists teach that salvation, by God’s grace, is open to everyone. This set them apart from Christians who held that God had chosen only some.",
+              "sources": [
+                "wcc-methodist-family"
+              ]
+            },
+            {
+              "text": "Faith should change a person’s character. John Wesley taught that Christians can grow towards perfect love for God and neighbour in this life. Methodists speak of both personal and social holiness.",
+              "sources": [
+                "wcc-methodist-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How they worship",
+          "passages": [
+            {
+              "text": "From the beginning Methodists met in small weekly classes to share their experience and to encourage one another.",
+              "sources": [
+                "wcc-methodist-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they came from",
+          "passages": [
+            {
+              "text": "In the 1700s two brothers, John and Charles Wesley, set out to renew the Church of England. Their movement outgrew it and became a separate church.",
+              "sources": [
+                "wcc-methodist-family"
+              ]
+            },
+            {
+              "text": "American Methodists formed their own church in 1784. In Sierra Leone, Black settlers from Nova Scotia arrived in 1792 with their classes already formed, and asked for missionaries to join them.",
+              "sources": [
+                "wcc-methodist-family",
+                "wcc-sierra-leone"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they live today",
+          "passages": [
+            {
+              "text": "Methodists live in more than 130 countries. The World Methodist Council gives a figure of 40 million believers in 76 member churches.",
+              "sources": [
+                "wcc-methodist-family",
+                "wcc-wmc"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "Methodists have been active in the movement for Christian unity from its early days. They have joined united churches in several countries, and in 2006 joined the Catholic and Lutheran statement on justification.",
+              "sources": [
+                "wcc-wmc",
+                "wcc-united-family",
+                "lwf-jddj-2019"
+              ]
+            },
+            {
+              "text": "The Holiness movement, which grew out of American Methodism in the 1800s, led in turn to the Church of the Nazarene, the Salvation Army and, in part, Pentecostalism.",
+              "sources": [
+                "wcc-holiness-family",
+                "wcc-pentecostal"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

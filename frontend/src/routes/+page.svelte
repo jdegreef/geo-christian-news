@@ -27,6 +27,28 @@
 	</div>
 </PhotoHero>
 
+{#if data.start}
+	<section class="start section band">
+		<div class="col">
+			<div>
+				<p class="eyebrow">{m.guides_start()}</p>
+				<h2>{data.start.title}</h2>
+				<p>{data.start.summary}</p>
+				<a class="btn" href={localizeHref(`/guides/${data.start.key}`)}>{m.guides_read()}</a>
+			</div>
+			<nav aria-labelledby="home-questions">
+				<h2 class="eyebrow" id="home-questions">{m.guides_questions()}</h2>
+				<ul>
+					{#each data.questions as { key, title } (key)}
+						<li><a href={localizeHref(`/guides/${key}`)}>{title}</a></li>
+					{/each}
+					<li><a class="all" href={localizeHref('/guides')}>{m.guides_all()}</a></li>
+				</ul>
+			</nav>
+		</div>
+	</section>
+{/if}
+
 {#if data.news.length}
 	<section class="section">
 		<div class="col">
@@ -105,6 +127,40 @@
 	}
 	.clear:hover {
 		background: rgb(18 14 9 / 0.75);
+	}
+	.start .col {
+		display: grid;
+		gap: 2.5rem;
+	}
+	@media (min-width: 800px) {
+		.start .col {
+			grid-template-columns: 1.3fr 1fr;
+			gap: 4rem;
+		}
+	}
+	.start .eyebrow {
+		color: var(--muted);
+	}
+	.start h2:not(.eyebrow) {
+		margin-block: 0.5rem 0.75rem;
+	}
+	.start .btn {
+		margin-block-start: 1.25rem;
+	}
+	.start ul {
+		margin-block-start: 0.4rem;
+	}
+	.start li a {
+		display: block;
+		padding-block: 0.7rem;
+		border-block-end: 1px solid var(--border);
+		color: var(--text);
+		font: 600 1.0625rem / 1.4 var(--font-display);
+	}
+	.start li a.all {
+		border: 0;
+		color: var(--accent);
+		font: 600 var(--fs-small) / 1.5 var(--font-sans);
 	}
 	.pray .eyebrow {
 		color: var(--accent);

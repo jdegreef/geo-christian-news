@@ -1,0 +1,114 @@
+{
+  "kind": "tradition",
+  "photo": "home/nigeria-cathedral-choir",
+  "languages": {
+    "en": {
+      "title": "Anglican churches",
+      "summary": "A worldwide family that grew from the Church of England, joining Catholic order with the ideas of the Reformation.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What Anglicans believe",
+          "passages": [
+            {
+              "text": "Four things mark the family: the Bible as the rule of faith, the ancient creeds, the two sacraments of baptism and holy communion, and bishops who stand in a historic line.",
+              "sources": [
+                "wcc-anglican-family"
+              ]
+            },
+            {
+              "text": "Anglicans read Scripture in the light of tradition and reason. They have often described their path as a middle way among Christian traditions.",
+              "sources": [
+                "wcc-anglican-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How they worship",
+          "passages": [
+            {
+              "text": "Common prayer is at the heart of it. The Book of Common Prayer, adapted in many countries, gives Anglicans shared words for Sunday, for daily prayer and for the turning points of life.",
+              "sources": [
+                "wcc-anglican-family"
+              ]
+            },
+            {
+              "text": "Holy communion is the central service. The family is broad, and evangelicals are a sizeable part of it. The prayer books help to hold it together.",
+              "sources": [
+                "wcc-anglican-family",
+                "wcc-evangelical-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they came from",
+          "passages": [
+            {
+              "text": "There were Christians in Britain long before Augustine arrived from Rome in 597. The Church of England became separate from Rome in the 1500s, under King Henry VIII.",
+              "sources": [
+                "wcc-england",
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "text": "Settlers and missionaries carried it across the world in the 1700s and 1800s, and its daughter churches became independent. In the United States and Scotland they are called Episcopal.",
+              "sources": [
+                "wcc-anglican-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they live today",
+          "passages": [
+            {
+              "text": "The communion is usually put at about 85 million people in some 165 countries.",
+              "sources": [
+                "ru-gafcon"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A family under strain",
+          "passages": [
+            {
+              "text": "Anglicans disagree over marriage and sexuality, and over who speaks for the family. In October 2025 a movement called Gafcon rejected the authority of the Archbishop of Canterbury and called itself the Global Anglican Communion. In March 2026 it formed its own council, led by Archbishop Laurent Mbanda of Rwanda.",
+              "sources": [
+                "cd-gafcon",
+                "ru-gafcon"
+              ]
+            },
+            {
+              "text": "Gafcon says it has not left, but has called Anglicans back to the Bible. It says it speaks for about 85% of practising Anglicans. Independent research puts the figure at 45% to 50%.",
+              "sources": [
+                "cd-gafcon",
+                "ru-gafcon"
+              ]
+            },
+            {
+              "text": "Sarah Mullally became the 106th Archbishop of Canterbury in March 2026, the first woman to hold the office.",
+              "sources": [
+                "cd-mullally"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "In South Asia, Anglicans joined with other Protestants to form united churches, which also belong to the communion.",
+              "sources": [
+                "wcc-anglican-family",
+                "wcc-united-family"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

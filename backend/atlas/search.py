@@ -1,4 +1,4 @@
-"""Search across countries, news, facts, history and prayers.
+"""Search across countries, guides, news, facts, history and prayers.
 
 Every search reads the live rows, so a story appears when it is published and
 is gone the moment it is taken down. Only the slow, pure step (splitting text
@@ -23,9 +23,9 @@ from functools import lru_cache
 import snowballstemmer
 from django.conf import settings
 
-from .models import Country, CountryText, Entry, Passage, Person, Prayer, Story
+from .models import Country, CountryText, Entry, Guide, Passage, Person, Prayer, Story
 
-KINDS = ("country", "story", "fact", "history", "prayer")
+KINDS = ("country", "guide", "story", "fact", "history", "prayer")
 MAX_QUERY = 100
 MAX_LIMIT = 500
 MAX_NAMED = 3
@@ -73,7 +73,7 @@ def _vocabulary() -> dict:
 @dataclass
 class Item:
     kind: str
-    country: dict
+    country: dict | None  # A guide is about no one country.
     slugs: set[str]
     anchor: str
     title: str
@@ -81,7 +81,8 @@ class Item:
     searched: list[tuple[int, str]]
     date: object = None
     publisher: str = ""
-    page: str = ""  # The page under the country's that holds it; empty for the country page.
+    # The page under the country's that holds it; empty for the country page. For a guide, its key.
+    page: str = ""
 
 
 def _place(country: Country, text: CountryText | None) -> dict:
@@ -131,6 +132,17 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
             date=s.date,
             publisher=publishers,
         )
+    # A guide is found by any of its words, but listed once.
+    guides = Guide.objects.filter(language=language).prefetch_related("sections__passages")
+    for g in guides:
+        body = " ".join(
+            line
+            for section in g.sections.all()
+            for line in [section.title, *(p.text for p in section.passages.all())]
+        )
+        searched = [(TITLE, g.title), (COUNTRY, g.summary), (BODY, body)]
+        searched.append((BODY, kinds.get("guide", "")))
+        items.append(Item("guide", None, set(), "", g.title, g.summary, searched, page=g.key))
     place, index = None, 0
     entries = Entry.objects.filter(language=language).select_related("source", "country")
     for e in entries.order_by("country__slug", "kind", "order"):

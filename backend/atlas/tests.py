@@ -25,6 +25,7 @@ from .models import (
     DayPrayer,
     Entry,
     Figure,
+    Guide,
     Lead,
     Milestone,
     Photo,
@@ -141,6 +142,40 @@ class ContentTests(TestCase):
         self.assertEqual(self.client.get("/api/children/?language=fr").json(), [])
         response = self.client.get("/api/countries/nigeria/children/?language=fr")
         self.assertEqual(response.status_code, 404)
+
+    def test_every_line_and_chart_of_a_guide_has_a_source(self):
+        cards = self.client.get("/api/guides/").json()
+        self.assertEqual({c["kind"] for c in cards}, set(Guide.Kind.values))
+        for card in cards:
+            with self.subTest(guide=card["key"]):
+                self.assertIs(card["finished"], False)
+                body = self.client.get(f"/api/guides/{card['key']}/").json()
+                self.assertTrue(body["title"] and body["summary"] and body["sections"])
+                for section in body["sections"]:
+                    self.assertTrue(section["passages"])
+                    self.assertTrue(all(p["sources"] for p in section["passages"]))
+                    if section["chart"]:
+                        self.assertTrue(section["chart"]["source"]["url"].startswith("https://"))
+        section = Guide.objects.first().sections.first()
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            section.passages.create(order=99, text="Unsourced")
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            section.guide.sections.create(order=99, title="x", chart_rows=[["Unsourced", 1]])
+
+    def test_every_guide_file_is_listed_and_finds_its_photo(self):
+        folder = settings.BASE_DIR / "content" / "guides"
+        listed = load_content.read(folder.with_suffix(".json"))
+        self.assertEqual(sorted(listed), sorted(path.stem for path in folder.glob("*.json")))
+        cards = {card["key"]: card for card in self.client.get("/api/guides/").json()}
+        self.assertEqual(list(cards), listed)
+        for guide in Guide.objects.exclude(photo=""):
+            photo = cards[guide.key]["photo"]
+            self.assertEqual(f"{photo['folder']}/{photo['file']}", guide.photo)
+            self.assertTrue(photo["credit"] and photo["license"])
+
+    def test_no_guides_in_a_language_without_them(self):
+        self.assertEqual(self.client.get("/api/guides/?language=fr").json(), [])
+        self.assertEqual(self.client.get("/api/guides/catholic/?language=fr").status_code, 404)
 
     def test_no_history_page_in_a_language_without_one(self):
         self.assertEqual(
@@ -437,6 +472,14 @@ class SearchTests(TestCase):
         )
         hit = self.search("plateau")["hits"][0]
         self.assertEqual(hit["country"], {"slug": "syria", "iso2": "SY", "name": None})
+
+    def test_a_guide_is_found_by_its_title_or_any_word_in_it_and_is_listed_once(self):
+        found = self.search("is christianity growing", type="guide")
+        self.assertEqual(found["hits"][0]["page"], "is-christianity-growing")
+        self.assertIsNone(found["hits"][0]["country"])
+        pages = [hit["page"] for hit in self.search("Azusa", type="guide")["hits"]]
+        self.assertEqual(pages, ["pentecostal"])
+        self.assertEqual(self.search("nigeria pentecostal", type="guide")["hits"], [])
 
     def test_type_and_limit(self):
         found = self.search("nigeria", type="prayer", limit="6")

@@ -1,0 +1,78 @@
+{
+  "kind": "question",
+  "photo": "home/malaysia-palm-sunday",
+  "languages": {
+    "en": {
+      "title": "Will Muslims outnumber Christians?",
+      "summary": "Probably, by about 2035, if present trends go on. Both groups are growing, but the Muslim population is younger and growing faster.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What the projection says",
+          "passages": [
+            {
+              "text": "Pew expects Muslims to outnumber Christians by 2035. By 2070 it expects more than 3.6 billion Muslims, 36% of the world, and just under 3 billion Christians, 29%.",
+              "sources": [
+                "pew-future-religions"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Share of the world’s people, 2020 and 2070",
+            "unit": "%",
+            "source": "pew-future-religions",
+            "rows": [
+              [
+                "Christians 2020",
+                29
+              ],
+              [
+                "Christians 2070",
+                29
+              ],
+              [
+                "Muslims 2020",
+                26
+              ],
+              [
+                "Muslims 2070",
+                36
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Why",
+          "passages": [
+            {
+              "text": "Muslim women have 3.1 children each on average, and Christian women 2.5. Six in ten Muslims are under 30, against about half of Christians.",
+              "sources": [
+                "pew-future-religions",
+                "pew-future-muslims",
+                "pew-future-christians"
+              ]
+            },
+            {
+              "text": "Change of religion matters too. About 15% of people raised as Christians no longer say they are. Most of them now have no religion. Among people raised as Muslims it is about 1%.",
+              "sources": [
+                "pew-future-christians",
+                "pew-future-muslims"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How sure is it?",
+          "passages": [
+            {
+              "text": "It is a projection, not a prediction. It assumes that births, migration and changes of religion follow recent patterns. Pew says its last projections were right about most groups, but that the number of people with no religion grew faster than it expected.",
+              "sources": [
+                "pew-future-religions"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

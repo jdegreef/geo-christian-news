@@ -2,7 +2,7 @@ import { m } from '#lib/paraglide/messages.js';
 import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 import type { CountryCard, Figure, Place } from '#lib/types.ts';
 
-export type Kind = 'country' | 'story' | 'fact' | 'history' | 'prayer';
+export type Kind = 'country' | 'guide' | 'story' | 'fact' | 'history' | 'prayer';
 
 /** A piece of text; `mark` says it matched the search. */
 export interface Run {
@@ -12,8 +12,9 @@ export interface Run {
 
 export interface Hit {
 	type: Kind;
-	country: Place;
-	/** A page under the country's own, or '' for its own. */
+	/** Null for a guide, which is about no one country. */
+	country: Place | null;
+	/** A page under the country's own, or '' for its own. For a guide, its key. */
 	page: string;
 	anchor: string;
 	title: Run[];
@@ -36,6 +37,7 @@ export interface Found {
 
 export const kinds: { type: Kind; label: () => string }[] = [
 	{ type: 'country', label: m.search_country },
+	{ type: 'guide', label: m.search_guide },
 	{ type: 'story', label: m.search_story },
 	{ type: 'fact', label: m.search_fact },
 	{ type: 'history', label: m.search_history },
@@ -48,11 +50,12 @@ export const total = (found: Found) =>
 export const countryHref = (slug: string, anchor = '', page = '') =>
 	localizeHref(`/countries/${slug}${page && `/${page}`}`) + (anchor && `#${anchor}`);
 
-/** News is read on its own page, everything else on its country's. */
-export const hitHref = (hit: Hit) =>
-	hit.type === 'story'
-		? `${localizeHref('/news')}#${hit.anchor}`
-		: countryHref(hit.country.slug, hit.anchor, hit.page);
+/** News and guides have pages of their own; everything else is on its country's. */
+export function hitHref(hit: Hit) {
+	if (!hit.country) return localizeHref(`/guides/${hit.page}`);
+	if (hit.type === 'story') return `${localizeHref('/news')}#${hit.anchor}`;
+	return countryHref(hit.country.slug, hit.anchor, hit.page);
+}
 
 export function searchHref(q: string, type?: Kind, limit?: number) {
 	const params = new URLSearchParams({ q });

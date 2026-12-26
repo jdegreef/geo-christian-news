@@ -1,0 +1,104 @@
+{
+  "kind": "tradition",
+  "photo": "brazil/aracaju-baptism",
+  "languages": {
+    "en": {
+      "title": "Pentecostal and charismatic Christians",
+      "summary": "Christians who seek the power and gifts of the Holy Spirit today, and one of the largest movements in the modern church.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What they believe",
+          "passages": [
+            {
+              "text": "Pentecostals teach that all Christians should seek an experience called baptism in the Holy Spirit, which comes after conversion. With it may come gifts such as prophecy, healing and speaking in tongues, as in the book of Acts.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            },
+            {
+              "text": "Charismatic Christians share many of these beliefs and practices but belong to other churches, among them Catholic, Orthodox and Protestant ones.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            },
+            {
+              "text": "Most Pentecostals believe in the Trinity. A smaller group, known as Oneness Pentecostals, baptises in the name of Jesus only and understands God differently.",
+              "sources": [
+                "wcc-pentecostal"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How they worship",
+          "passages": [
+            {
+              "text": "Services make room for testimony, prayer for healing, and gifts of the Spirit. People are encouraged to tell others what God has done for them.",
+              "sources": [
+                "wcc-pentecostal"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they came from",
+          "passages": [
+            {
+              "text": "The movement grew out of Holiness churches in North America. In April 1906 a revival began at a mission in Azusa Street, Los Angeles, led by William Seymour, an African American pastor. Within 18 months it had sent missionaries to Europe, Africa, Asia and Mexico.",
+              "sources": [
+                "wcc-pentecostal"
+              ]
+            },
+            {
+              "text": "It had other beginnings too. In Chile and elsewhere in Latin America, Pentecostal churches arose with little or no contact with North American missions.",
+              "sources": [
+                "wcc-pentecostal"
+              ]
+            },
+            {
+              "text": "From 1960 the charismatic movement spread through older Protestant churches in the United States, and by 1967 it had reached Catholics.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they live today",
+          "passages": [
+            {
+              "text": "Estimates for 2010 gave 279 million Pentecostals and 305 million charismatics, together about 27% of all Christians. These rest mainly on figures from churches themselves, so treat them with care.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            },
+            {
+              "text": "About 44% of Pentecostals lived in sub-Saharan Africa and 37% in the Americas.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "Many Pentecostals have kept apart from bodies that link churches, partly because older churches had rejected them. That is changing. Pentecostals and Catholics have held formal talks since 1972.",
+              "sources": [
+                "wcc-pentecostal"
+              ]
+            },
+            {
+              "text": "Teaching that God wills his people to be wealthy as well as healthy, often called prosperity teaching, is disputed among Pentecostals themselves.",
+              "sources": [
+                "wcc-pentecostal"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

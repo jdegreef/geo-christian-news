@@ -8,6 +8,7 @@
       "who", "why", "will", "with"
     ],
     "kinds": {
+      "guide": "guide guides explained",
       "story": "news stories",
       "fact": "facts statistics sermon",
       "history": "history timeline",

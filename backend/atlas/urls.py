@@ -17,6 +17,8 @@ urlpatterns = [
     path("spread/", views.spread),
     path("countries/<slug:slug>/children/", views.childrens_page),
     path("children/", views.childrens_pages),
+    path("guides/", views.guides),
+    path("guides/<slug:key>/", views.guide),
     path("news/", views.news),
     path("rankings/", views.rankings),
     path("needs/", views.needs),

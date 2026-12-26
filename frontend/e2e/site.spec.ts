@@ -40,6 +40,29 @@ test('a reader opens the full history and checks a source', async ({ page }) => 
 	expect((await page.goto('/countries/atlantis/history'))?.status()).toBe(404);
 });
 
+test('a newcomer reads the first guide, checks a source and goes on to a tradition', async ({
+	page
+}) => {
+	await page.goto('/');
+	await page.getByRole('link', { name: 'Read the guide' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText(/New here/);
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await page.locator('#part-0 sup a').first().click();
+	await expect(page).toHaveURL(/#ref-1$/);
+	await expect(page.locator('#ref-1 a')).toHaveAttribute('href', /^https:/);
+	await page.getByRole('main').getByRole('link', { name: 'The Orthodox Church' }).click();
+	await expect(page).toHaveURL(/\/guides\/orthodox$/);
+	await page.getByRole('main').getByRole('link', { name: 'All guides' }).click();
+	await expect(page.getByRole('heading', { name: 'Big questions' })).toBeVisible();
+	expect((await page.goto('/guides/atlantis'))?.status()).toBe(404);
+});
+
+test('search answers a big question with its guide', async ({ page }) => {
+	await page.goto('/search?q=is+christianity+growing');
+	await page.getByRole('link', { name: /^Is Christianity growing/ }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Is Christianity growing?');
+});
+
 test('a country page shows its words and figures, and an unknown one is a 404', async ({
 	page
 }) => {

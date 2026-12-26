@@ -1,0 +1,93 @@
+{
+  "kind": "tradition",
+  "languages": {
+    "en": {
+      "title": "The Church of the East",
+      "summary": "A small church with an immense history. Its people pray in Aramaic, and its missionaries reached China in the 600s.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What it believes",
+          "passages": [
+            {
+              "text": "The Church of the East holds the Nicene Creed as its faith. It teaches that Christ is truly Son of God and Son of Man, united in one Sonship.",
+              "sources": [
+                "wcc-assyrian"
+              ]
+            },
+            {
+              "text": "Others long called it Nestorian, after a teacher whose views were condemned in the 400s. In 1994 its Patriarch and Pope John Paul II declared that they confess the same faith in Christ, and that the old divisions came in large part from misunderstandings.",
+              "sources": [
+                "vatican-assyrian-1994"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How it worships",
+          "passages": [
+            {
+              "text": "All its books are in Aramaic. One of its eucharistic prayers, named after Addai and Mari, is older than the council of 431.",
+              "sources": [
+                "wcc-assyrian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where it came from",
+          "passages": [
+            {
+              "text": "The church grew up outside the Roman empire, in what is now Iraq and western Iran. It looks back to the apostles Thomas, Thaddeus and Bartholomew. It was organised under its own leader in 280.",
+              "sources": [
+                "wcc-assyrian"
+              ]
+            },
+            {
+              "text": "For centuries it was one of the great missionary churches. It spread along the trade routes into Central Asia and had close ties with Christians in India. A stone tablet at Xi’an tells of its arrival in China in the 600s.",
+              "sources": [
+                "wcc-assyrian",
+                "wcc-china"
+              ]
+            },
+            {
+              "text": "Persecution and conquest later pushed it back into the mountains of today’s northern Iraq and eastern Turkey. In the 1500s part of it joined with Rome, and became the Chaldean Catholic Church.",
+              "sources": [
+                "wcc-assyrian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where it is today",
+          "passages": [
+            {
+              "text": "The Assyrian Church of the East reports about 323,000 members. They live in Iraq, Iran, Syria, Lebanon and India, and in communities across North America, Europe and Australia.",
+              "sources": [
+                "wcc-assyrian"
+              ]
+            },
+            {
+              "text": "A smaller group, the Ancient Church of the East, separated in the second half of the 1900s and has its own patriarch in Baghdad.",
+              "sources": [
+                "wcc-assyrian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "It joined the World Council of Churches in 1948, the year the council began.",
+              "sources": [
+                "wcc-assyrian",
+                "wcc-history"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "kind": "question",
+  "photo": "home/ethiopia-epiphany-choirs",
+  "languages": {
+    "en": {
+      "title": "Where do most Christians live?",
+      "summary": "More live in sub-Saharan Africa than in any other region. The United States has more than any other country.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "By region",
+          "passages": [
+            {
+              "text": "In 2020 sub-Saharan Africa had 697 million Christians, 31% of the total. Europe had 505 million, or 22%. In 2010 Europe was still ahead.",
+              "sources": [
+                "pew-christian-change"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Where the world’s Christians live, 2020",
+            "unit": "%",
+            "source": "pew-christian-change",
+            "rows": [
+              [
+                "Sub-Saharan Africa",
+                31
+              ],
+              [
+                "Latin America and Caribbean",
+                24
+              ],
+              [
+                "Europe",
+                22
+              ],
+              [
+                "North America",
+                10
+              ],
+              [
+                "Everywhere else",
+                13
+              ]
+            ]
+          }
+        },
+        {
+          "title": "By country",
+          "passages": [
+            {
+              "text": "The United States had about 217 million Christians in 2020. Brazil had 168 million, Mexico 113 million, the Philippines 103 million and Russia 102 million. Nigeria, DR Congo and Ethiopia are also in the first ten.",
+              "sources": [
+                "pew-future-christians",
+                "pew-composition"
+              ]
+            },
+            {
+              "text": "The ten countries with the most Christians hold 47% of the total. The rest are spread more widely than the followers of any other religion.",
+              "sources": [
+                "pew-christian-change",
+                "pew-landscape-2020"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Countries with the most Christians, 2020",
+            "unit": "million",
+            "source": "pew-composition",
+            "rows": [
+              [
+                "United States",
+                217
+              ],
+              [
+                "Brazil",
+                168
+              ],
+              [
+                "Mexico",
+                113
+              ],
+              [
+                "Philippines",
+                103
+              ],
+              [
+                "Russia",
+                102
+              ],
+              [
+                "Nigeria",
+                93
+              ],
+              [
+                "DR Congo",
+                92
+              ],
+              [
+                "Ethiopia",
+                73
+              ]
+            ]
+          }
+        },
+        {
+          "title": "By share of the people",
+          "passages": [
+            {
+              "text": "Latin America and the Caribbean is the most Christian region, with 85% of its people. In Asia and the Pacific, and in the Middle East and North Africa, Christians are fewer than one person in ten.",
+              "sources": [
+                "pew-christian-change"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How it is changing",
+          "passages": [
+            {
+              "text": "In the early 1900s two thirds of Christians lived in Europe. By 2070, if trends go on, 54% will live in sub-Saharan Africa and 11% in Europe. DR Congo may then have more Christians than any other country.",
+              "sources": [
+                "pew-landscape-2020",
+                "pew-future-christians"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

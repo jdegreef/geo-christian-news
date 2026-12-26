@@ -1,0 +1,94 @@
+{
+  "kind": "tradition",
+  "photo": "home/ghana-church-members",
+  "languages": {
+    "en": {
+      "title": "African Instituted Churches",
+      "summary": "Churches founded in Africa, by Africans, where faith speaks in African ways.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What they believe",
+          "passages": [
+            {
+              "text": "These churches differ widely, but the Holy Spirit is at the centre of faith for many of them. They look to the Spirit’s power for healing, deliverance, prophecy and guidance, including through dreams.",
+              "sources": [
+                "wcc-aic-dictionary"
+              ]
+            },
+            {
+              "text": "They hold strongly to the Bible, and read it closely in the light of African life. In southern Africa the story of Israel’s slavery and freedom spoke with special force.",
+              "sources": [
+                "wcc-aic-dictionary"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How they worship",
+          "passages": [
+            {
+              "text": "Worship uses African music, dance and symbols, and engages the whole person. The scholar John Pobee, writing for the World Council of Churches, called these churches a place to feel at home.",
+              "sources": [
+                "wcc-aic-dictionary"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they came from",
+          "passages": [
+            {
+              "text": "By the end of the 1800s many African Christians had formed churches of their own. Some left mission churches because of the racism of the colonial age, and wanted leaders of their own choosing.",
+              "sources": [
+                "wcc-aic-family"
+              ]
+            },
+            {
+              "text": "Others gathered around African prophets and preachers. In 1913 the Liberian William Wadé Harris walked along the coast of Ivory Coast, and more than 100,000 people were baptised in 18 months.",
+              "sources": [
+                "dacb-harris"
+              ]
+            },
+            {
+              "text": "In what is now DR Congo, Simon Kimbangu began preaching in 1921 and was imprisoned within months. The church that bears his name joined the World Council of Churches in 1969.",
+              "sources": [
+                "dacb-kimbangu",
+                "wcc-kimbanguist"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they live today",
+          "passages": [
+            {
+              "text": "In 1981 these churches made up about 15% of the Christians of sub-Saharan Africa. An estimate from about 2002 put them at more than 83 million people. No firm recent count is known to us.",
+              "sources": [
+                "wcc-aic-dictionary"
+              ]
+            },
+            {
+              "text": "The World Council of Churches credits them with most of the growth of Christianity in Africa in the later 1900s.",
+              "sources": [
+                "wcc-aic-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "With other Christians",
+          "passages": [
+            {
+              "text": "Older churches long looked on them with suspicion, and few were invited into church councils. In 1978 African Instituted Churches formed an organisation of their own, in Cairo. Several now belong to the World Council of Churches.",
+              "sources": [
+                "wcc-aic-dictionary",
+                "wcc-aic-family"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

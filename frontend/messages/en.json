@@ -110,6 +110,7 @@
 	"search_all": "All",
 	"search_filter": "Filter by kind",
 	"search_country": "Countries",
+	"search_guide": "Guides",
 	"search_story": "News",
 	"search_fact": "Facts",
 	"search_history": "History",
@@ -334,5 +335,16 @@
 	"children_pray": "A prayer for {name}",
 	"children_talk": "Talk about it together",
 	"children_grown_ups": "For grown-ups: where the facts come from",
-	"children_more": "Meet another country"
+	"children_more": "Meet another country",
+	"guides_title": "Guides to the world church",
+	"guides_intro": "Who Christians are, what each tradition believes, and the big questions people ask. Every line leads to its source.",
+	"guides_all": "All guides",
+	"guides_start": "Start here",
+	"guides_read": "Read the guide",
+	"guides_traditions": "Traditions",
+	"guides_traditions_intro": "What each family of churches believes, how it worships and where it lives, in words its own members would know.",
+	"guides_questions": "Big questions",
+	"guides_questions_intro": "A short answer, then the evidence. Where good sources disagree, we show both.",
+	"guides_more_traditions": "Other traditions",
+	"guides_more_questions": "More big questions"
 }

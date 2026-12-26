@@ -1,0 +1,81 @@
+{
+  "kind": "question",
+  "photo": "ethiopia/lalibela-priest",
+  "languages": {
+    "en": {
+      "title": "Is Christianity a Western religion?",
+      "summary": "No. It began in Asia, reached Africa early, and today most Christians live outside Europe and North America.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "It began in the East",
+          "passages": [
+            {
+              "text": "The first church gathered in Jerusalem, and the first people called Christians lived in Antioch, a city now in Turkey.",
+              "sources": [
+                "acts-2",
+                "acts-11"
+              ]
+            },
+            {
+              "text": "Armenia was, by tradition, the first nation to become Christian, in 301. Ethiopia had its own bishop in the 300s. Christians in India trace their church to the apostle Thomas.",
+              "sources": [
+                "vatican-armenia",
+                "dacb-frumentius",
+                "wcc-malankara"
+              ]
+            },
+            {
+              "text": "By the 600s Christians from Persia were in China. Poland and Norway became Christian about three centuries after that.",
+              "sources": [
+                "wcc-china",
+                "vatican-slavs",
+                "wcc-norway"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "For a time it was mostly European",
+          "passages": [
+            {
+              "text": "Christianity lost much ground in Asia and North Africa over the centuries. By 1910, 93% of Christians lived in Europe and the Americas.",
+              "sources": [
+                "vatican-asia",
+                "vatican-libya",
+                "pew-christianity-2011"
+              ]
+            },
+            {
+              "text": "Missions in the colonial age often presented the faith in European form, which kept many Africans at a distance. In the Caribbean, Christianity arrived with a conquest that wiped out the island people of Hispaniola.",
+              "sources": [
+                "wcc-aic-dictionary",
+                "vatican-america",
+                "wcc-haiti"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today it is worldwide",
+          "passages": [
+            {
+              "text": "By 2010, 61% of Christians lived in Africa, Asia, Latin America and the rest of the global South. In 2020 only about a third lived in Europe and North America.",
+              "sources": [
+                "pew-christianity-2011",
+                "pew-christian-change"
+              ]
+            },
+            {
+              "text": "Local believers carried it. The Pacific’s first missionaries to Fiji were from Tahiti, and lay Koreans founded the church in Korea.",
+              "sources": [
+                "wcc-fiji",
+                "vatican-korea-1984"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

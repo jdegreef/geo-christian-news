@@ -1,0 +1,90 @@
+{
+  "kind": "question",
+  "photo": "home/united-kingdom-easter",
+  "languages": {
+    "en": {
+      "title": "Is the church dying in the West?",
+      "summary": "It is shrinking, but far from gone. Two in three Europeans still call themselves Christian, and in the United States the fall has slowed.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "Europe",
+          "passages": [
+            {
+              "text": "The number of Christians in Europe fell by 9% between 2010 and 2020. Even so, 67% of people there are Christians, about 505 million. In the United Kingdom the share slipped below half, to 49%.",
+              "sources": [
+                "pew-christian-change",
+                "pew-landscape-2020"
+              ]
+            },
+            {
+              "text": "Far fewer go to church. In a 2017 survey of Western Europe, Christians who seldom attend outnumbered churchgoers in every country but Italy.",
+              "sources": [
+                "pew-western-europe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "North America",
+          "passages": [
+            {
+              "text": "In the United States 78% of adults said they were Christians in 2007, and 62% in 2023 and 2024. From 2019 to 2024 the figure held steady at between 60% and 64%.",
+              "sources": [
+                "pew-us-decline-2025"
+              ]
+            },
+            {
+              "text": "Further decline is likely, because only 46% of the youngest adults say they are Christian, against 80% of the oldest.",
+              "sources": [
+                "pew-us-decline-2025"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "American adults who say they are Christian",
+            "unit": "%",
+            "source": "pew-us-decline-2025",
+            "rows": [
+              [
+                "2007",
+                78
+              ],
+              [
+                "2014",
+                71
+              ],
+              [
+                "2023 to 2024",
+                62
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Why people leave",
+          "passages": [
+            {
+              "text": "Most who leave were raised as Christians and now say they have no religion. In Sweden that is true of 29% of all adults. Asked why, many in Western Europe said they had drifted away gradually, stopped believing, or were put off by scandals or by the church’s positions.",
+              "sources": [
+                "pew-switching",
+                "pew-western-europe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The other side",
+          "passages": [
+            {
+              "text": "Not all traffic is one way. In Singapore about three people become Christian for each one who leaves.",
+              "sources": [
+                "pew-switching"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

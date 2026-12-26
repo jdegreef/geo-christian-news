@@ -1,0 +1,363 @@
+{
+  "kind": "start",
+  "photo": "home/uganda-church",
+  "languages": {
+    "en": {
+      "title": "New here? The world church in ten minutes",
+      "summary": "Who Christians are, where they live, how the great church families differ and what is changing. No background needed.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What Christians share",
+          "passages": [
+            {
+              "text": "Christianity begins with a person. Its earliest summaries say that Jesus Christ died for our sins, was buried, and was raised on the third day. Paul wrote those words to the church in Corinth as something already handed down to him.",
+              "sources": [
+                "1cor-15"
+              ]
+            },
+            {
+              "text": "In 325, bishops met at Nicaea, in today’s Turkey, and put their faith in Jesus as the Son of God into a creed. With additions made in 381 it is still said in churches around the world every Sunday. The Eastern churches, the Catholic Church and the churches of the Reformation hold it in common.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            },
+            {
+              "text": "Christians believe in one God, who is Father, Son and Holy Spirit. The World Council of Churches, a fellowship of 356 churches in more than 120 countries, names that faith as what its members hold together.",
+              "sources": [
+                "wcc-about"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How many, and where",
+          "passages": [
+            {
+              "text": "About 2.3 billion people were Christians in 2020. That is 29% of everyone alive, and more than any other religion.",
+              "sources": [
+                "pew-christian-change"
+              ]
+            },
+            {
+              "text": "They live almost everywhere. Sub-Saharan Africa has the most, with 31% of the world’s Christians. Latin America and the Caribbean have 24%, Europe 22% and North America 10%.",
+              "sources": [
+                "pew-christian-change"
+              ]
+            },
+            {
+              "text": "The United States has more Christians than any other country, about one in ten of the world’s total. Brazil, Mexico, the Philippines and Russia come next.",
+              "sources": [
+                "pew-christian-change",
+                "pew-future-christians"
+              ]
+            },
+            {
+              "text": "This is a new map. In the early 1900s about two thirds of all Christians lived in Europe, and only about one in a hundred in sub-Saharan Africa.",
+              "sources": [
+                "pew-landscape-2020"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Where the world’s Christians live, 2020",
+            "unit": "%",
+            "source": "pew-christian-change",
+            "rows": [
+              [
+                "Sub-Saharan Africa",
+                31
+              ],
+              [
+                "Latin America and Caribbean",
+                24
+              ],
+              [
+                "Europe",
+                22
+              ],
+              [
+                "North America",
+                10
+              ],
+              [
+                "Everywhere else",
+                13
+              ]
+            ]
+          }
+        },
+        {
+          "title": "A quick tour",
+          "passages": [
+            {
+              "text": "Africa. South of the Sahara 62% of people are Christian. Nigeria, DR Congo and Ethiopia have the most. Churches here are young: half of all Christians in the region are under 20.",
+              "sources": [
+                "pew-christian-change",
+                "pew-future-christians",
+                "pew-composition"
+              ]
+            },
+            {
+              "text": "Latin America and the Caribbean. This is the most Christian region, at 85% of the people. In 2010 it was home to almost four in ten of the world’s Catholics, and Pentecostals are now the largest group after them.",
+              "sources": [
+                "pew-christian-change",
+                "pew-traditions-2011",
+                "wcc-pentecostal"
+              ]
+            },
+            {
+              "text": "Europe. Two people in three are Christian, broadly Protestant in the north, Catholic in the south and Orthodox in the east. Many seldom go to church.",
+              "sources": [
+                "pew-christian-change",
+                "pew-western-europe",
+                "pew-orthodox-2017"
+              ]
+            },
+            {
+              "text": "North America. About 63% of people are Christian, down from 77% in 2010. In the United States the fall has slowed since 2019.",
+              "sources": [
+                "pew-christian-change",
+                "pew-us-decline-2025"
+              ]
+            },
+            {
+              "text": "Asia and the Pacific. Christians are fewer than one in ten, but that is still a great many people. The Philippines has more than 100 million. In Pacific nations such as Samoa nearly everyone became Christian in the 1800s.",
+              "sources": [
+                "pew-christian-change",
+                "pew-composition",
+                "wcc-samoa"
+              ]
+            },
+            {
+              "text": "The Middle East and North Africa. The faith began here, but less than 1% of the world’s Christians live here now. Egypt’s Coptic Church is the largest Christian community in the Middle East.",
+              "sources": [
+                "pew-future-christians",
+                "wcc-coptic"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The great families",
+          "passages": [
+            {
+              "text": "Most Christians belong to one of three large groups. The best worldwide breakdown is for 2010, when about half of all Christians were Catholic, 37% were Protestant in a broad sense, and 12% were Orthodox.",
+              "sources": [
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "text": "The Catholic Church is one worldwide church, led by its bishops together with the Pope, the bishop of Rome.",
+              "sources": [
+                "wcc-catholic-family"
+              ]
+            },
+            {
+              "text": "Orthodox churches govern themselves but share one faith and one way of worship. There are two Orthodox families, the Eastern and the Oriental, which parted in the year 451.",
+              "sources": [
+                "wcc-eastern-orthodox",
+                "wcc-oriental-orthodox"
+              ]
+            },
+            {
+              "text": "Protestant is a name for many churches, not one. Most trace their beginnings to the Reformation in Europe in the 1500s, or to later movements that grew out of it. Lutherans, Presbyterians, Anglicans, Baptists and Methodists are often counted here.",
+              "sources": [
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "text": "Pentecostals emphasise the gifts of the Holy Spirit. With charismatic Christians, who share that emphasis inside other churches, they were estimated at about 27% of all Christians in 2010. They are counted within the families above, not as a fourth group.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "The largest Christian families, 2010",
+            "unit": "%",
+            "source": "pew-traditions-2011",
+            "rows": [
+              [
+                "Catholic",
+                50
+              ],
+              [
+                "Protestant, broadly",
+                37
+              ],
+              [
+                "Orthodox",
+                12
+              ],
+              [
+                "Others",
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "title": "Two thousand years in two minutes",
+          "passages": [
+            {
+              "text": "The story starts in Jerusalem, where the first believers spoke at Pentecost to pilgrims from as far away as Persia, Egypt and Rome. It soon crossed to Antioch, where they were first called Christians.",
+              "sources": [
+                "acts-2",
+                "acts-11"
+              ]
+            },
+            {
+              "text": "Within a few centuries there were churches from Ireland to Persia and from Armenia to Ethiopia. By the 600s Christians from Persia had carried the gospel to China.",
+              "sources": [
+                "vatican-armenia",
+                "dacb-frumentius",
+                "wcc-ireland",
+                "wcc-assyrian"
+              ]
+            },
+            {
+              "text": "The church also divided. The first lasting splits came in the 400s, over how to speak of Christ as both God and human. Greek-speaking East and Latin West drifted apart over centuries, and 1054 is the date usually given for that break. In the 1500s the Reformation divided the West.",
+              "sources": [
+                "wcc-oriental-orthodox",
+                "wcc-orthodoxy-dictionary",
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "text": "From the 1500s Christianity reached the Americas, much of Africa, Asia and the Pacific, carried by missionaries, settlers and, very often, by local believers. In some places it came with conquest. In Korea, lay people founded the church themselves.",
+              "sources": [
+                "vatican-america",
+                "vatican-korea-1984",
+                "wcc-fiji"
+              ]
+            },
+            {
+              "text": "Africa’s growth is recent. Between 1910 and 2010 the share of people in sub-Saharan Africa who are Christian rose from 9% to 63%.",
+              "sources": [
+                "pew-christianity-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The book they share",
+          "passages": [
+            {
+              "text": "Christians read the Bible as God’s word. Protestants hold it to be the final authority. Catholics receive it together with the Tradition handed down in the church.",
+              "sources": [
+                "pew-traditions-2011",
+                "wcc-catholic-family"
+              ]
+            },
+            {
+              "text": "About 99% of people now have at least part of the Bible in their own language. Translators were at work in 3,526 languages in 2024.",
+              "sources": [
+                "cd-bible-access"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What happens in church",
+          "passages": [
+            {
+              "text": "Two actions are shared very widely. Baptism, with water, marks the start of Christian life. Communion is the meal of bread and wine that Jesus gave his followers.",
+              "sources": [
+                "wcc-anglican-family",
+                "wcc-lutheran-family",
+                "wcc-catholic-family"
+              ]
+            },
+            {
+              "text": "Catholic and Orthodox worship centres on communion, which they call the Eucharist. An Orthodox church is filled with icons, which believers see as windows between heaven and earth.",
+              "sources": [
+                "wcc-catholic-family",
+                "orthodox-visit"
+              ]
+            },
+            {
+              "text": "In Reformed churches worship is often plain, with the sermon at its heart. Pentecostals expect God to act during the service, through healing, prophecy and prayer in tongues.",
+              "sources": [
+                "wcc-reformed-family",
+                "pew-movements-2011"
+              ]
+            },
+            {
+              "text": "In African Instituted Churches, founded by Africans, worship is full of music and dance. One scholar called them a place to feel at home.",
+              "sources": [
+                "wcc-aic-dictionary"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Serving, and suffering",
+          "passages": [
+            {
+              "text": "Churches run schools and hospitals across the world. The Catholic Church alone counts more than 100,000 primary schools and about 5,400 hospitals.",
+              "sources": [
+                "fides-2026"
+              ]
+            },
+            {
+              "text": "In many places being a Christian is costly. Open Doors, a charity that supports persecuted Christians, estimates that more than 388 million face high levels of persecution and discrimination. That is one in seven.",
+              "sources": [
+                "open-doors-list-2026"
+              ]
+            },
+            {
+              "text": "Pew Research Center, which measures it differently, found that Christians were harassed by governments, groups or individuals in 165 countries in 2023. Muslims were harassed in 143.",
+              "sources": [
+                "pew-harassment-2023"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Words you will meet",
+          "passages": [
+            {
+              "text": "Denomination: a family of churches under one name, such as Baptist or Lutheran. Communion can mean the shared meal, and also a bond between churches that recognise one another. Ecumenical describes work to bring divided churches together.",
+              "sources": [
+                "wcc-united-family",
+                "wcc-lwf"
+              ]
+            },
+            {
+              "text": "Evangelical describes Christians in many churches who stress personal conversion, the Bible and sharing the faith. Charismatic describes those who seek gifts of the Spirit, such as healing. Both words cross the lines between churches.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where it is heading",
+          "passages": [
+            {
+              "text": "Christianity is growing in numbers but not as a share of the world. Between 2010 and 2020 it gained 122 million people, a rise of 6%. The number of people who are not Christians rose by 15%.",
+              "sources": [
+                "pew-christian-change",
+                "pew-landscape-2020"
+              ]
+            },
+            {
+              "text": "Two things pull in opposite directions. Christian families in sub-Saharan Africa are young and large, so churches there grow. In Europe, the Americas and Australia, many people raised as Christians now say they have no religion.",
+              "sources": [
+                "pew-christian-change",
+                "pew-future-christians"
+              ]
+            },
+            {
+              "text": "If present trends go on, more than half of all Christians will live in sub-Saharan Africa by 2070. The researchers are clear that this is a projection, not a prediction.",
+              "sources": [
+                "pew-future-christians"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

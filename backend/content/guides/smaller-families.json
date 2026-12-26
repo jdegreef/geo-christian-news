@@ -1,0 +1,103 @@
+{
+  "kind": "tradition",
+  "photo": "united-kingdom/sheringham-salvation-army-band",
+  "languages": {
+    "en": {
+      "title": "Peace churches, Adventists and other families",
+      "summary": "Moravians, Mennonites, Quakers, Adventists and the Salvation Army: smaller families with a wide influence.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "Moravians",
+          "passages": [
+            {
+              "text": "The Moravian Church began in Bohemia, now in the Czech Republic, in 1457, sixty years before Luther. Its people were inspired by the reformer Jan Hus. Nearly crushed in the 1600s, they were renewed in Germany in 1727.",
+              "sources": [
+                "wcc-moravian-family"
+              ]
+            },
+            {
+              "text": "In 1732 they began sending missionaries, first to enslaved people in the Caribbean. Within ten years they had reached Greenland and South Africa.",
+              "sources": [
+                "wcc-moravian-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mennonites",
+          "passages": [
+            {
+              "text": "Mennonites come from the Anabaptists of the 1500s, who baptised believers rather than infants and kept the church free of the state. They are named after the Dutch leader Menno Simons.",
+              "sources": [
+                "wcc-moravian-family"
+              ]
+            },
+            {
+              "text": "Jesus is both their Saviour and their model for daily life. They hold that love of enemies and the refusal of violence are commands of the New Testament. More than 70% now live in Africa, Asia and Latin America.",
+              "sources": [
+                "wcc-moravian-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quakers",
+          "passages": [
+            {
+              "text": "Quakers, or Friends, date from 1652, when George Fox was preaching in the north-west of England. He taught that every person can know God directly. Some Quakers worship in silence, and others have pastors.",
+              "sources": [
+                "wcc-moravian-family"
+              ]
+            },
+            {
+              "text": "Quakers are known for their work for peace. The largest group today is in East Africa.",
+              "sources": [
+                "wcc-moravian-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Seventh-day Adventists",
+          "passages": [
+            {
+              "text": "Adventists were organised as a church in 1863. They keep the Sabbath on Saturday, look for the soon return of Christ and baptise believers. They value healthy living, and run thousands of schools and hundreds of hospitals and clinics.",
+              "sources": [
+                "wcc-adventist-family"
+              ]
+            },
+            {
+              "text": "They work in more than 200 countries, and fewer than one in twelve members live in North America.",
+              "sources": [
+                "wcc-adventist-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Salvation Army",
+          "passages": [
+            {
+              "text": "William and Catherine Booth began their mission in London in 1865. It took the name Salvation Army, with uniforms and ranks, in 1878. Preaching and practical help for people in poverty go together, and women have been able to hold every rank from the earliest days.",
+              "sources": [
+                "wcc-salvation-army-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Others you may meet",
+          "passages": [
+            {
+              "text": "Latter-day Saints, Jehovah’s Witnesses and Christian Scientists began in the United States. They see themselves as Christian. Older churches often regard them as distinct, because they differ on such things as the Trinity or have further scriptures. Pew counted about 28 million people in such groups in 2010, about 1% of Christians.",
+              "sources": [
+                "pew-traditions-2011"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

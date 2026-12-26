@@ -2158,5 +2158,335 @@
     "publisher": "INEGI",
     "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2021/EstSociodemo/ResultCenso2020_Nal.pdf",
     "terms": "Copyright. Single figures quoted with credit to INEGI and a link."
+  },
+  "1cor-15": {
+    "title": "First Letter to the Corinthians, chapter 15",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__PZK.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-nicaea": {
+    "title": "Leo XIV, In Unitate Fidei, on the Council of Nicaea (23 Nov 2025)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/leo-xiv/en/apost_letters/documents/20251123-in-unitate-fidei.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-ecumenism": {
+    "title": "Second Vatican Council, Decree on Ecumenism (21 Nov 1964)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-1054": {
+    "title": "Joint Catholic-Orthodox declaration (7 Dec 1965)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-coptic-1973": {
+    "title": "Common declaration of Pope Paul VI and Pope Shenouda III (10 May 1973)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/paul-vi/en/speeches/1973/may/documents/hf_p-vi_spe_19730510_dichiarazione-comune.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-assyrian-1994": {
+    "title": "Common Christological Declaration, Catholic Church and Assyrian Church of the East (11 Nov 1994)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-armenian-1996": {
+    "title": "Common declaration of Pope John Paul II and Catholicos Karekin I (13 Dec 1996)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1996/december/documents/hf_jp-ii_spe_19961213_dichiarazione-comune.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-lund": {
+    "title": "Joint statement at Lund, Catholic Church and Lutheran World Federation (31 Oct 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/events/event.dir.html/content/vaticanevents/en/2016/10/31/dichiarazione-congiunta.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-bishops": {
+    "title": "Catechism of the Catholic Church, on bishops and the Pope (871 to 896)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P2A.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-saints": {
+    "title": "Catechism of the Catholic Church, on the communion of saints (946 to 962)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P2B.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-mary": {
+    "title": "Catechism of the Catholic Church, on Mary (963 to 975)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P2C.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-sacraments": {
+    "title": "Catechism of the Catholic Church, on the seven sacraments (1210 to 1211)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P3E.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-eucharist": {
+    "title": "Catechism of the Catholic Church, on the Eucharist (1356 to 1381)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P41.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-about": {
+    "title": "What is the World Council of Churches?",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/about-the-wcc",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-eastern-orthodox": {
+    "title": "Orthodox churches (Eastern)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/orthodox-churches-eastern",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-oriental-orthodox": {
+    "title": "Orthodox churches (Oriental)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/orthodox-churches-oriental",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-catholic-family": {
+    "title": "The Roman Catholic Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/the-roman-catholic-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-lutheran-family": {
+    "title": "Lutheran churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/lutheran-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-reformed-family": {
+    "title": "Reformed churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/reformed-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-anglican-family": {
+    "title": "Anglican churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/anglican-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-baptist-family": {
+    "title": "Baptist churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/baptist-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-methodist-family": {
+    "title": "Methodist churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/methodist-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-holiness-family": {
+    "title": "Holiness churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/holiness-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-evangelical-family": {
+    "title": "Evangelical churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/evangelical-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-aic-family": {
+    "title": "African Instituted Churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/african-instituted-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-united-family": {
+    "title": "United and uniting churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/united-and-uniting-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-adventist-family": {
+    "title": "Seventh-day Adventist Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/seventh-day-adventist-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-salvation-army-family": {
+    "title": "The Salvation Army",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/the-salvation-army",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-aic-dictionary": {
+    "title": "John Pobee, African Instituted (Independent) Churches, in the Dictionary of the Ecumenical Movement (2002)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/item-3",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-orthodoxy-dictionary": {
+    "title": "Nicholas Lossky, Orthodoxy, in the Dictionary of the Ecumenical Movement (2002)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/documents/dictionary-of-the-ecumenical-movement-orthodoxy",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-lwf": {
+    "title": "Lutheran World Federation",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/organization/lutheran-world-federation",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-wcrc": {
+    "title": "World Communion of Reformed Churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/organization/world-communion-of-reformed-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-wmc": {
+    "title": "World Methodist Council",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/organization/world-methodist-council",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-wea": {
+    "title": "World Evangelical Alliance",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/organization/world-evangelical-alliance",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "lwf-who": {
+    "title": "Who we are",
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/who-we-are",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "lwf-jddj-2019": {
+    "title": "Joint Declaration on the Doctrine of Justification, 20th anniversary edition (2019)",
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/sites/default/files/2022-02/joint_declaration_2019_en.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "orthodox-visit": {
+    "title": "What to Expect When Visiting an Orthodox Christian Church (5 Dec 2018)",
+    "publisher": "Orthodox Times",
+    "url": "https://orthodoxtimes.com/what-to-expect-when-visiting-an-orthodox-christian-church/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "pew-traditions-2011": {
+    "title": "Global Christianity: Christian Traditions (Dec 2011)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2011/12/19/global-christianity-traditions/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-movements-2011": {
+    "title": "Global Christianity: Christian Movements and Denominations (Dec 2011)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-orthodox-2017": {
+    "title": "Orthodox Christianity in the 21st Century (Nov 2017)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2017/11/08/orthodox-christianity-in-the-21st-century/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-landscape-2020": {
+    "title": "How the Global Religious Landscape Changed From 2010 to 2020, overview (June 2025)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-christian-change": {
+    "title": "Christian population change, 2010 to 2020 (June 2025)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2025/06/09/christian-population-change/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-future-religions": {
+    "title": "The Future of World Religions: Population Growth Projections, 2020 to 2070 (Nov 2026)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2026/11/18/the-future-of-world-religions-population-growth-projections-2020-2070/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-future-muslims": {
+    "title": "The Future of the Global Muslim Population (Nov 2026)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2026/11/18/the-future-of-the-global-muslim-population/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-harassment-2023": {
+    "title": "Harassment of religious groups around the world in 2023 (June 2026)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2026/06/15/harassment-of-religious-groups-around-the-world-in-2023/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-us-decline-2025": {
+    "title": "Decline of Christianity in the U.S. Has Slowed, May Have Leveled Off (Feb 2025)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2025/02/26/decline-of-christianity-in-the-us-has-slowed-may-have-leveled-off/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "open-doors-list-2026": {
+    "title": "World Watch List 2026, the list and the numbers",
+    "publisher": "Open Doors",
+    "url": "https://www.opendoors.org/en/persecution/countries/",
+    "terms": "Free to distribute with credit to Open Doors International."
+  },
+  "vn-open-doors-2026": {
+    "title": "Open Doors: Number of Christians persecuted worldwide rises to 388 million (15 Jan 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-01/open-doors-world-watch-list-2026-report-christians-persecuted.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ru-open-doors-2026": {
+    "title": "Violence Against Christians Reaches All-Time High In 15 Nations (15 Jan 2026)",
+    "publisher": "Religion Unplugged",
+    "url": "https://religionunplugged.com/news/2026/1/15/violence-against-christians-reaches-all-time-high-in-15-nations",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ru-gafcon": {
+    "title": "Global Conservative Anglicans Reshape Church Leadership At Historic Nigeria Gathering (11 March 2026)",
+    "publisher": "Religion Unplugged",
+    "url": "https://religionunplugged.com/news/global-conservative-anglicans-reshape-church-leadership-at-historic-nigeria-gathering",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cd-gafcon": {
+    "title": "Gafcon rejects the authority of the Archbishop of Canterbury (Oct 2025)",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/we-are-the-anglican-communion-gafcon-rejects-authority-of-archbishop-of-canterbury",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cd-mullally": {
+    "title": "Thousands gather for installation of Sarah Mullally as 106th Archbishop of Canterbury (March 2026)",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/thousands-gather-for-installation-of-sarah-mullally-as-106th-archbishop-of-canterbury",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cd-bwa": {
+    "title": "Baptist World Alliance launches global Acts 2 Movement (2025)",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/baptist-world-alliance-launches-global-acts-2-movement-in-the-lead-up-to-2033",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cd-bible-access": {
+    "title": "Global Scripture access in 2024, from Wycliffe Global Alliance",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/brazil-leads-global-bible-distribution-as-translation-reaches-new-milestone",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cd-bible-societies": {
+    "title": "United Bible Societies’ distribution report for 2025",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/united-bible-societies-reports-148-million-printed-scriptures-distributed-in-2025",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }

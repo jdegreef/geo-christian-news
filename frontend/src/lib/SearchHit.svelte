@@ -12,8 +12,8 @@
 	{#each runs as run, i (i)}{#if run.mark}<mark>{run.text}</mark>{:else}{run.text}{/if}{/each}
 {/snippet}
 
-<!-- A country is its own title; everything else says which country it is about. -->
-{#if hit.type !== 'country'}
+<!-- A country or a guide is its own title; everything else says which country it is about. -->
+{#if hit.country && hit.type !== 'country'}
 	<small>
 		{placeName(hit.country, getLocale())}{#if hit.date}, {shortDate(
 				hit.date
