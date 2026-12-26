@@ -66,6 +66,12 @@
 	li {
 		margin-block-end: 0.3rem;
 	}
+	/* Some are followed by other words, where colour alone would not show a link. */
+	li a {
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-underline-offset: 3px;
+	}
 	.back {
 		margin-block-start: 2.25rem;
 	}

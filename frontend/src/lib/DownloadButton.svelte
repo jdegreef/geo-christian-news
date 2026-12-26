@@ -16,6 +16,7 @@
 
 	let state = $state<'busy' | 'failed'>();
 	async function download() {
+		if (state === 'busy') return;
 		state = 'busy';
 		try {
 			const link = document.createElement('a');
@@ -34,7 +35,7 @@
 
 <button
 	class={['btn', solid ? 'btn-solid' : 'btn-primary']}
-	disabled={state === 'busy'}
+	aria-disabled={state === 'busy'}
 	onclick={download}
 >
 	{state === 'busy' ? m.download_busy() : label}
@@ -42,9 +43,8 @@
 <span class="small" role="status">{state === 'failed' ? m.download_failed() : ''}</span>
 
 <style>
-	button:disabled {
+	button[aria-disabled='true'] {
 		cursor: progress;
-		opacity: 0.7;
 	}
 	span:empty {
 		position: absolute;

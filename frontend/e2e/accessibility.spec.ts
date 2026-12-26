@@ -1,0 +1,132 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test, type Page } from '@playwright/test';
+
+// One of each kind of page. Add any new kind here.
+const PAGES = [
+	'/',
+	'/about',
+	'/children',
+	'/compare',
+	'/countries',
+	'/countries/kenya',
+	'/countries/kenya/children',
+	'/countries/kenya/handout',
+	'/countries/kenya/history',
+	'/countries/kenya/pack',
+	'/countries/kenya/prayer-sheet',
+	'/facts',
+	'/guides',
+	'/guides/church-of-the-east',
+	'/guides/new-here',
+	'/guides/church-in-the-west',
+	'/mission-moment',
+	'/needs',
+	'/needs?show=poverty',
+	'/news',
+	'/news/how-we-check',
+	'/pray',
+	'/pray/calendar',
+	'/pray/confirm?token=nonsense',
+	'/rankings',
+	'/search?q=kenya',
+	'/spread',
+	'/countries/atlantis'
+];
+
+async function problems(page: Page) {
+	// The checker can't judge words over a picture, so take away the paper grain and the thin
+	// drawn lines. What is left is each page's plain colours.
+	await page.addStyleTag({
+		content: '* { --grain: none !important } footer::before { display: none !important }'
+	});
+	const { violations } = await new AxeBuilder({ page }).analyze();
+	return violations.flatMap(({ id, nodes }) =>
+		nodes.map((node) => `${id}: ${node.html.slice(0, 150)} ${node.failureSummary}`)
+	);
+}
+
+// The security policy keeps added styles out of the page, so the checks step around it.
+test.use({ bypassCSP: true, contextOptions: { reducedMotion: 'reduce' } });
+
+for (const colorScheme of ['light', 'dark'] as const) {
+	test.describe(`in ${colorScheme} colours`, () => {
+		test.use({ colorScheme });
+		for (const path of PAGES) {
+			test(`${path} can be read by everyone`, async ({ page }) => {
+				const response = await page.goto(path);
+				// An error page passes easily, so be sure this is the page itself.
+				expect(response?.status()).toBe(path === '/countries/atlantis' ? 404 : 200);
+				await page.locator('details').evaluateAll((all) => {
+					for (const details of all as HTMLDetailsElement[]) details.open = true;
+				});
+				expect(await problems(page)).toEqual([]);
+			});
+		}
+	});
+}
+
+test('no page needs sideways scrolling on a small screen or at 400% zoom', async ({ page }) => {
+	await page.setViewportSize({ width: 320, height: 640 });
+	for (const path of PAGES) {
+		await page.goto(path);
+		const width = await page.evaluate(() => document.documentElement.scrollWidth);
+		expect(width, path).toBeLessThanOrEqual(320);
+	}
+});
+
+test('the open search is announced, and passes the same checks', async ({ page }) => {
+	await page.goto('/');
+	await page.waitForLoadState('networkidle');
+	const button = page.getByRole('link', { name: 'Search', exact: true });
+	await button.focus();
+	await page.keyboard.press('Enter');
+	const dialog = page.getByRole('dialog', { name: 'Search Church Observer' });
+	await dialog.getByRole('combobox').fill('kenya');
+	await expect(dialog.getByRole('status').filter({ hasText: /Results: \d+/ })).toHaveCount(1);
+	expect(await problems(page)).toEqual([]);
+	await page.keyboard.press('Escape');
+	await expect(button).toBeFocused();
+});
+
+test('a screen reader hears each photo the reader moves to', async ({ page }) => {
+	await page.goto('/');
+	await page.getByRole('button', { name: 'Next photo' }).click();
+	const showing = page.locator('main img[aria-hidden=false]');
+	// The picture changes once the next photo has arrived.
+	await expect(showing).not.toHaveAttribute('data-place', '0');
+	const alt = await showing.getAttribute('alt');
+	await expect(page.locator('main [aria-live=polite]').first()).toHaveText(alt!);
+});
+
+test('the keyboard keeps its place at the end of the spread map', async ({ page }) => {
+	await page.goto('/spread');
+	await page.waitForLoadState('networkidle');
+	const map = page.locator('#map');
+	await map.getByRole('slider').press('End');
+	await map.getByRole('slider').press('ArrowLeft');
+	const next = map.getByRole('button', { name: 'Next' });
+	await next.focus();
+	await next.press('Enter');
+	await expect(next).toHaveAttribute('aria-disabled', 'true');
+	await expect(next).toBeFocused();
+});
+
+test('every country on the needs map is also in a table', async ({ page }) => {
+	await page.goto('/needs');
+	await page.getByText('Every country on the map').click();
+	const row = page.getByRole('row').filter({ hasText: 'Afghanistan' });
+	await expect(row).toContainText('at least two needs');
+});
+
+test('the comparison’s links stay in view when reached with the keyboard', async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 700 });
+	await page.goto('/compare');
+	const table = page.getByRole('region', { name: 'Side by side' });
+	const links = table.locator('thead a');
+	await links.last().focus();
+	for (let i = await links.count(); i > 1; i--) await page.keyboard.press('Shift+Tab');
+	await expect(links.first()).toBeFocused();
+	const names = (await table.locator('thead th').first().boundingBox())!;
+	const link = (await links.first().boundingBox())!;
+	expect(link.x).toBeGreaterThanOrEqual(names.x + names.width);
+});

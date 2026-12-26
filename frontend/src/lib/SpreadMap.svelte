@@ -164,7 +164,7 @@
 		<button
 			class="btn"
 			aria-label={m.spread_back()}
-			disabled={step === 0}
+			aria-disabled={step === 0}
 			onclick={() => go(step - 1)}
 		>
 			<Icon name="previous" />
@@ -172,7 +172,7 @@
 		<button
 			class="btn"
 			aria-label={m.spread_next()}
-			disabled={step === last}
+			aria-disabled={step === last}
 			onclick={() => go(step + 1)}
 		>
 			<Icon name="next" />
@@ -210,8 +210,8 @@
 	</div>
 </div>
 <p class="small muted key">
-	<span><i></i>{m.spread_key_church()}</span>
-	<span><i class="faded"></i>{m.spread_key_faded()}</span>
+	<span><i data-chart></i>{m.spread_key_church()}</span>
+	<span><i class="faded" data-chart></i>{m.spread_key_faded()}</span>
 	<a class="source" href="https://www.naturalearthdata.com/">{m.map_credit()}</a>
 </p>
 
@@ -328,10 +328,6 @@
 		width: 44px;
 		padding: 0;
 		flex: none;
-	}
-	.btn:disabled {
-		opacity: 0.45;
-		cursor: default;
 	}
 	input {
 		flex: 1;

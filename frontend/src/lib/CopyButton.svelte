@@ -18,10 +18,6 @@
 </script>
 
 <button class="btn btn-primary" onclick={copy}>{state === 'copied' ? m.copied() : label}</button>
-<span class="small" role="status">{state === 'blocked' ? m.copy_blocked() : ''}</span>
-
-<style>
-	span:empty {
-		position: absolute;
-	}
-</style>
+<span class={['small', { unseen: state !== 'blocked' }]} role="status">
+	{state === 'blocked' ? m.copy_blocked() : state === 'copied' ? m.copied() : ''}
+</span>

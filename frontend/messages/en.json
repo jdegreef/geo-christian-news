@@ -297,6 +297,7 @@
 	"needs_unknown": "Not enough figures",
 	"needs_people": "{n} people",
 	"needs_all_three": "Countries with all three needs",
+	"needs_every": "Every country on the map",
 	"needs_highest": "Where the need is greatest",
 	"needs_rest": "Every other country with a figure ({n})",
 	"needs_by_continent": "By continent",

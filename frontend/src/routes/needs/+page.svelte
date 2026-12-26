@@ -132,9 +132,9 @@
 	<NeedsMap places={onMap} label="{m.map_title()}: {texts[layer].name()}" hint={m.needs_hint()} />
 	<ul class="legend small">
 		{#each legend as text, i (i)}
-			<li><i style:background="var(--step-{i + 1})"></i>{text}</li>
+			<li><i data-chart style:background="var(--step-{i + 1})"></i>{text}</li>
 		{/each}
-		<li><i style:background="var(--border)"></i>{m.needs_unknown()}</li>
+		<li><i data-chart style:background="var(--border)"></i>{m.needs_unknown()}</li>
 	</ul>
 	<p class="small muted">
 		{m.source()}:
@@ -172,6 +172,25 @@
 				</tbody>
 			</table>
 		</div>
+		<details>
+			<summary>{m.needs_every()}</summary>
+			<table>
+				<thead>
+					<tr>
+						<th scope="col">{m.country()}</th>
+						<th scope="col">{texts.together.name()}</th>
+					</tr>
+				</thead>
+				<tbody>
+					{#each onMap as row (row.slug)}
+						<tr>
+							<th scope="row">{row.name}</th>
+							<td>{row.text}</td>
+						</tr>
+					{/each}
+				</tbody>
+			</table>
+		</details>
 	{:else if layer === 'people_per_priest'}
 		<h2>{m.needs_by_continent()}</h2>
 		<table>

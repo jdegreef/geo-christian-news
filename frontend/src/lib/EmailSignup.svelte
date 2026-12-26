@@ -29,7 +29,8 @@
 		<form
 			method="POST"
 			action="#email"
-			{@attach enhance(() => {
+			{@attach enhance(({ cancel }) => {
+				if (sending) return cancel();
 				sending = true;
 				return async ({ update }) => {
 					await update({ reset: false });
@@ -50,7 +51,7 @@
 					aria-invalid={form?.status === 400}
 					aria-describedby={problem ? 'email-problem' : 'email-privacy'}
 				/>
-				<button class="btn btn-solid" disabled={sending}>{m.email_send()}</button>
+				<button class="btn btn-solid" aria-disabled={sending}>{m.email_send()}</button>
 			</div>
 			<!-- People never see this field. Programs that fill in every field give themselves away. -->
 			<input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />

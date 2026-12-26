@@ -122,7 +122,7 @@
 	</svg>
 </nav>
 <p class="small muted">
-	<span class="key"></span>
+	<span class="key" data-chart></span>
 	{m.map_key()}
 	<a class="source" href="https://www.naturalearthdata.com/">{m.map_credit()}</a>
 </p>
@@ -149,8 +149,9 @@
 	}
 	.open {
 		fill: var(--bar);
-		stroke: var(--bg);
-		stroke-width: 0.75px;
+		/* An edge that stands out from the countries with no page yet. */
+		stroke: var(--step-4);
+		stroke-width: 1px;
 		transition: fill var(--duration-fast);
 	}
 	.dot {
@@ -197,6 +198,7 @@
 		display: inline-block;
 		width: 0.8rem;
 		height: 0.8rem;
+		border: 1px solid var(--step-4);
 		border-radius: 3px;
 		background: var(--bar);
 		vertical-align: -0.05rem;
