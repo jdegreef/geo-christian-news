@@ -248,6 +248,52 @@ class Person(models.Model):
         return self.name
 
 
+class Milestone(models.Model):
+    """A moment in the spread of Christianity, for the animated map.
+
+    ``source`` is required; ``also`` holds any further ones.
+    """
+
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    year = models.PositiveSmallIntegerField(
+        help_text="Used to divide the map into periods. Readers see `when`, which can be vaguer."
+    )
+    when = models.CharField(max_length=50)
+    place = models.CharField(max_length=80)
+    latitude = models.FloatField(null=True, blank=True)
+    longitude = models.FloatField(
+        null=True, blank=True, help_text="Neither, if this is about the whole world."
+    )
+    faded = models.BooleanField(
+        default=False, help_text="The church here was lost or driven underground."
+    )
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="milestones")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_milestones")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["language", "order"], name="one_milestone_per_place_in_order"
+            ),
+            models.CheckConstraint(
+                condition=Q(latitude__isnull=True, longitude__isnull=True)
+                | Q(
+                    latitude__isnull=False,
+                    longitude__isnull=False,
+                    latitude__range=(-90, 90),
+                    longitude__range=(-180, 180),
+                ),
+                name="milestone_is_on_the_map",
+            ),
+        ]
+
+    def __str__(self):
+        return f"{self.when}: {self.place}"
+
+
 class Prayer(models.Model):
     country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="prayers")
     language = models.CharField(max_length=10)

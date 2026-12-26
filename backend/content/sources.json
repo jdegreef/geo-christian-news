@@ -1096,5 +1096,407 @@
     "publisher": "Agenzia Fides",
     "url": "https://www.fides.va/content/dam/fides/archive/en/attachments/view/file/Catholic_Church_Statistics_2026-ENG.pdf",
     "terms": "CC BY 4.0: reuse allowed with credit to Agenzia Fides."
+  },
+  "acts-2": {
+    "title": "Acts of the Apostles, chapter 2",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__PXW.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "acts-11": {
+    "title": "Acts of the Apostles, chapter 11",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__PY5.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "acts-16": {
+    "title": "Acts of the Apostles, chapter 16",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__PYA.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "acts-28": {
+    "title": "Acts of the Apostles, chapter 28",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__PYM.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-cyprus": {
+    "title": "Church of Cyprus",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-cyprus",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-coptic": {
+    "title": "Coptic Orthodox Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/coptic-orthodox-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-malankara": {
+    "title": "Malankara Orthodox Syrian Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/malankara-orthodox-syrian-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-assyrian": {
+    "title": "Holy Apostolic Catholic Assyrian Church of the East",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/holy-apostolic-catholic-assyrian-church-of-the-east",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-ireland": {
+    "title": "Church of Ireland",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-ireland",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-england": {
+    "title": "Church of England",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-england",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-china": {
+    "title": "China Christian Council",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/china-christian-council",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-denmark": {
+    "title": "Evangelical Lutheran Church in Denmark",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-lutheran-church-in-denmark",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-russia": {
+    "title": "Russian Orthodox Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/russian-orthodox-church-moscow-patriarchate",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-norway": {
+    "title": "Church of Norway",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-norway",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-iceland": {
+    "title": "Evangelical Lutheran Church of Iceland",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-lutheran-church-of-iceland",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-philippines": {
+    "title": "Philippine Independent Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/philippine-independent-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-episcopal-usa": {
+    "title": "The Episcopal Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/the-episcopal-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-india-lutheran": {
+    "title": "United Evangelical Lutheran Churches in India",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/united-evangelical-lutheran-churches-in-india",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-moravian-africa": {
+    "title": "Moravian Church in South Africa",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/moravian-church-in-south-africa",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-jamaica": {
+    "title": "Jamaica Baptist Union",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/jamaica-baptist-union",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-australia": {
+    "title": "Anglican Church of Australia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/anglican-church-of-australia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-sierra-leone": {
+    "title": "Methodist Church Sierra Leone",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/methodist-church-sierra-leone",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-orthodox-america": {
+    "title": "Orthodox Church in America",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/orthodox-church-in-america",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-tahiti": {
+    "title": "Maòhi Protestant Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/maohi-protestant-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-myanmar": {
+    "title": "Myanmar Baptist Convention",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/myanmar-baptist-convention",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-new-zealand": {
+    "title": "Anglican Church in Aotearoa, New Zealand and Polynesia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/anglican-church-in-aotearoa-new-zealand-and-polynesia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-madagascar": {
+    "title": "Church of Jesus Christ in Madagascar",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-jesus-christ-in-madagascar-fjkm",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-samoa": {
+    "title": "Congregational Christian Church in Samoa",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/congregational-christian-church-in-samoa",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-fiji": {
+    "title": "Methodist Church in Fiji and Rotuma",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/methodist-church-in-fiji-and-rotuma",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-batak": {
+    "title": "Protestant Christian Batak Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/protestant-christian-batak-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-papua": {
+    "title": "United Church in Papua New Guinea",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/united-church-in-papua-new-guinea",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-haiti": {
+    "title": "Haiti",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/haiti",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-moravian-family": {
+    "title": "Moravian and historic peace churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/moravian-and-historic-peace-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-pentecostal": {
+    "title": "Pentecostal churches",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/church-families/pentecostal-churches",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-irenaeus": {
+    "title": "Saint Irenaeus of Lyons (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070328.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-tertullian": {
+    "title": "Tertullian (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070530.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-armenia": {
+    "title": "Letter for the 1,700th anniversary of the baptism of the Armenian people (John Paul II, 2001)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/2001/documents/hf_jp-ii_apl_20010217_battesimo-armenia.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-georgia": {
+    "title": "Address to the Catholicos-Patriarch of Georgia (John Paul II, 1999)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/travels/1999/documents/hf_jp-ii_spe_08111999_tbilisi-patriarch.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-gregory": {
+    "title": "Saint Gregory the Great (Benedict XVI, 2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080528.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-boniface": {
+    "title": "Saint Boniface (Benedict XVI, 2009)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090311.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-slavs": {
+    "title": "Slavorum Apostoli, on Cyril and Methodius (John Paul II, 1985)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_19850602_slavorum-apostoli.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-gniezno": {
+    "title": "Homily at Gniezno, on the baptism of the Slavs (John Paul II, 1979)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/1979/documents/hf_jp-ii_hom_19790603_polonia-gniezno-cattedrale.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-asia": {
+    "title": "Ecclesia in Asia (John Paul II, 1999)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_06111999_ecclesia-in-asia.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-africa": {
+    "title": "Ecclesia in Africa (John Paul II, 1995)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_14091995_ecclesia-in-africa.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-hungary": {
+    "title": "Letter for the Hungarian Millennium (John Paul II, 2001)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/2001/documents/hf_jp-ii_apl_20010725_millennio-hungarico.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-montecorvino": {
+    "title": "Letter on John of Montecorvino’s arrival in Beijing (John Paul II, 1994)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/letters/1994/documents/hf_jp-ii_let_26091994_vii-cent-miss-beijing.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-taiwan": {
+    "title": "Address to the bishops of Taiwan (John Paul II, 1995)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1995/august/documents/hf_jp-ii_spe_19950819_cina-ad-limina.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-lithuania": {
+    "title": "Letter for 600 years since the baptism of Lithuania (John Paul II, 1987)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1987/documents/hf_jp-ii_apl_05061987_sescentesima-anniversaria.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-luanda": {
+    "title": "Homily in Luanda, on the kingdom of Kongo (Benedict XVI, 2009)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2009/documents/hf_ben-xvi_hom_20090321_sao-paolo.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-america": {
+    "title": "Ecclesia in America (John Paul II, 1999)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_22011999_ecclesia-in-america.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-mexico": {
+    "title": "Address on arrival in Mexico (John Paul II, 1999)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1999/january/documents/hf_jp-ii_spe_22011999_mexico-arrival.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-ricci": {
+    "title": "Message on Matteo Ricci (John Paul II, 2001)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/2001/october/documents/hf_jp-ii_spe_20011024_matteo-ricci.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-korea-1984": {
+    "title": "Homily for the Korean martyrs (John Paul II, 1984)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/1984/documents/hf_jp-ii_hom_19840506_martiri-coreani.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-korea-2014": {
+    "title": "Homily for Paul Yun Ji-chung and companions (Francis, 2014)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2014/documents/papa-francesco_20140816_corea-omelia-beatificazione.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-synod-2008": {
+    "title": "Synod on the Word of God, bulletin 11 (2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/news_services/press/sinodo/documents/bollettino_22_xii-ordinaria-2008/02_inglese/b11_02.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-libya": {
+    "title": "Pilgrims and migrants in Libya, on the church in North Africa (2009)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/roman_curia/pontifical_councils/migrants/pom2009_109-suppl/rc_pc_migrants_pom109-suppl_pilgrim%20martinelli.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-tlaxcala": {
+    "title": "Canonisation booklet, on the child martyrs of Tlaxcala (2017, in Italian and Spanish)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/news_services/liturgy/libretti/2017/20171015-libretto-canonizzazione.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-japan": {
+    "title": "Hidden Christians in Japan (2019)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2019-11/japan-descendent-hidden-christians-pope-francis.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-philippines": {
+    "title": "500 years since the first Mass in the Philippines (2021)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2021-03/philippines-500th-anniversary-first-mass-jubilee-celebrations.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-anchieta": {
+    "title": "José de Anchieta, apostle of Brazil (2024, in Portuguese)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/pt/igreja/news/2024-06/sao-jose-de-anchieta-apostolo-brasil.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-turibius": {
+    "title": "Turibius of Mogrovejo (2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-12/saint-turibius-mogrovejo-gregorian-university-conference.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-quebec": {
+    "title": "350 years of the diocese of Quebec (2023, in French)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/fr/eglise/news/2023-12/jubile-diocese-quebec-histoire-cardinal-lacroix.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ot-georgia": {
+    "title": "Georgia celebrates 1,700 years of Christianity (2026)",
+    "publisher": "Orthodox Times",
+    "url": "https://orthodoxtimes.com/georgia-celebrates-1700-years-of-christianity-as-state-religion-with-solemn-divine-liturgy-live/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cd-morrison": {
+    "title": "China’s 220-year Protestant mission legacy (2026)",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/global-evangelical-leaders-mark-weas-180th-anniversary-look-ahead-to-chinas-220-year-protestant-mission-legacy",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-sudan": {
+    "title": "Christianity in Sudan",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/histories/sudan-christianity/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-uganda": {
+    "title": "A History of Christianity in Uganda",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/histories/uganda-history-christianity/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "pew-christianity-2011": {
+    "title": "Global Christianity (Dec 2011)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
   }
 }

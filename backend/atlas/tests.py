@@ -17,7 +17,18 @@ from django.utils import timezone
 
 from . import emails, feeds
 from .management.commands import load_content
-from .models import Chapter, Country, Entry, Figure, Lead, Photo, Source, Story, WorldFigure
+from .models import (
+    Chapter,
+    Country,
+    Entry,
+    Figure,
+    Lead,
+    Milestone,
+    Photo,
+    Source,
+    Story,
+    WorldFigure,
+)
 
 
 class ContentTests(TestCase):
@@ -73,6 +84,26 @@ class ContentTests(TestCase):
         self.assertEqual(
             self.client.get("/api/countries/nigeria/history/?language=fr").status_code, 404
         )
+
+    def test_every_moment_on_the_animated_map_has_a_source(self):
+        moments = self.client.get("/api/spread/").json()
+        self.assertGreater(len(moments), 60)
+        self.assertTrue(all(m["sources"] and m["text"] and m["when"] for m in moments))
+        years = [m["year"] for m in moments]
+        self.assertEqual(years, sorted(years))
+        # A church can only fade, or return, where the map has already shown one.
+        shown = set()
+        for m in moments:
+            place = (m["latitude"], m["longitude"])
+            self.assertTrue(place in shown or not m["faded"], m["place"])
+            shown.add(place)
+        self.assertEqual(self.client.get("/api/spread/?language=fr").json(), [])
+        fields = {"language": "en", "year": 1, "when": "1", "place": "x", "text": "x"}
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            Milestone.objects.create(order=998, **fields)
+        source = Source.objects.first()
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            Milestone.objects.create(order=999, latitude=1, source=source, **fields)
 
     def test_photos_come_with_credit_in_the_readers_language_only(self):
         fields = {

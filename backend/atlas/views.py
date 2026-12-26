@@ -9,7 +9,17 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
 from . import emails
-from .models import Chapter, Country, CountryText, Entry, Photo, PhotoText, Story, WorldFigure
+from .models import (
+    Chapter,
+    Country,
+    CountryText,
+    Entry,
+    Milestone,
+    Photo,
+    PhotoText,
+    Story,
+    WorldFigure,
+)
 from .search import KINDS, find
 
 logger = logging.getLogger(__name__)
@@ -221,6 +231,31 @@ def history(request, slug):
             ],
             "photos": _photos(place, language)[:1],
         }
+    )
+
+
+@api_view(["GET"])
+def spread(request):
+    """How Christianity spread, place by place, for the animated map."""
+    milestones = (
+        Milestone.objects.filter(language=_language(request))
+        .select_related("source")
+        .prefetch_related("also")
+    )
+    return Response(
+        [
+            {
+                "year": e.year,
+                "when": e.when,
+                "place": e.place,
+                "latitude": e.latitude,
+                "longitude": e.longitude,
+                "faded": e.faded,
+                "text": e.text,
+                "sources": [_source(s) for s in [e.source, *e.also.all()]],
+            }
+            for e in milestones
+        ]
     )
 
 
