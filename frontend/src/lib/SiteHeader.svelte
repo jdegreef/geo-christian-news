@@ -130,7 +130,7 @@
 		cursor: pointer;
 	}
 	/* Not enough room to centre the links without squeezing the logo. */
-	@media (max-width: 1023.98px) {
+	@media (max-width: 1199.98px) {
 		.bar {
 			grid-template-columns: auto 1fr auto;
 		}

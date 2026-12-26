@@ -29,6 +29,8 @@ class Source(models.Model):
 
 
 class Country(models.Model):
+    """A place in the world. It has a page in each language it has a CountryText for."""
+
     slug = models.SlugField(unique=True)
     iso2 = models.CharField(max_length=2, unique=True)
 
@@ -215,7 +217,15 @@ class Story(models.Model):
     countries = models.ManyToManyField(Country, related_name="stories")
     date = models.DateField()
     headline = models.CharField(max_length=200)
-    summary = models.TextField()
+    summary = models.TextField(help_text="What happened, and who says so.")
+    background = models.TextField(
+        blank=True,
+        help_text="Why it matters: the history and numbers behind it, all from the links.",
+    )
+    prayer = models.TextField(blank=True, help_text="One sentence on how to pray.")
+    reviewer_note = models.TextField(
+        blank=True, help_text="What to check before publishing. Readers never see this."
+    )
     status = models.CharField(max_length=10, choices=Status.choices, default=Status.DRAFT)
     reviewed_by = models.ForeignKey(
         settings.AUTH_USER_MODEL,
@@ -243,7 +253,7 @@ class Story(models.Model):
 
 
 class StoryLink(models.Model):
-    """The report a story summarises. We link to it and never copy it."""
+    """A report a story rests on. We link to it and never copy it."""
 
     story = models.ForeignKey(Story, on_delete=models.CASCADE, related_name="links")
     publisher = models.CharField(max_length=200)
@@ -251,3 +261,27 @@ class StoryLink(models.Model):
 
     def __str__(self):
         return self.publisher
+
+
+class Lead(models.Model):
+    """A headline found by ``find_news``: something an editor might look into.
+
+    Never public. It holds the headline and the link, and none of the article.
+    """
+
+    class Status(models.TextChoices):
+        NEW = "new", "New"
+        CHOSEN = "chosen", "Chosen"
+        DISMISSED = "dismissed", "Not for us"
+
+    url = models.URLField(max_length=500, unique=True)
+    title = models.CharField(max_length=300)
+    publisher = models.CharField(max_length=200)
+    published_at = models.DateTimeField()
+    status = models.CharField(max_length=10, choices=Status.choices, default=Status.NEW)
+
+    class Meta:
+        ordering = ["-published_at"]
+
+    def __str__(self):
+        return self.title

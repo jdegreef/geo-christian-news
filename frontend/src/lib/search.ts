@@ -1,6 +1,6 @@
 import { m } from '#lib/paraglide/messages.js';
 import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
-import type { CountryCard, Figure } from '#lib/types.ts';
+import type { CountryCard, Figure, Place } from '#lib/types.ts';
 
 export type Kind = 'country' | 'story' | 'fact' | 'history' | 'prayer';
 
@@ -12,7 +12,7 @@ export interface Run {
 
 export interface Hit {
 	type: Kind;
-	country: { slug: string; name: string };
+	country: Place;
 	anchor: string;
 	title: Run[];
 	text: Run[];
@@ -45,6 +45,12 @@ export const total = (found: Found) =>
 
 export const countryHref = (slug: string, anchor = '') =>
 	localizeHref(`/countries/${slug}`) + (anchor && `#${anchor}`);
+
+/** News is read on its own page, everything else on its country's. */
+export const hitHref = (hit: Hit) =>
+	hit.type === 'story'
+		? `${localizeHref('/news')}#${hit.anchor}`
+		: countryHref(hit.country.slug, hit.anchor);
 
 export function searchHref(q: string, type?: Kind, limit?: number) {
 	const params = new URLSearchParams({ q });
