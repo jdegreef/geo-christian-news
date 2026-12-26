@@ -8,6 +8,7 @@
 	import SearchHit from '#lib/SearchHit.svelte';
 	import {
 		countryHref,
+		hitHref,
 		forgetSearches,
 		keyFigures,
 		kinds,
@@ -158,7 +159,7 @@
 					<ul class="hits">
 						{#each group.hits as hit (`${hit.country.slug}#${hit.anchor}`)}
 							<li>
-								<a href={countryHref(hit.country.slug, hit.anchor, hit.page)} onclick={remember}>
+								<a href={hitHref(hit)} onclick={remember}>
 									<SearchHit {hit} />
 								</a>
 							</li>

@@ -45,7 +45,17 @@ Files in `backend/content/` load on every deploy.
 - `histories/<slug>.json`: the country's history page at `/countries/<slug>/history`, for each language: a summary, chapters of short passages, and people to know. Every passage lists one or more sources by their key in `sources.json`. The page follows the country's `"finished"` switch. Its timeline is the `history` list in the country file.
 - `photos/<slug>.json`: a country's photos in order, each with its credit and licence. The first one leads the page. `photos/home.json` is the home page slideshow. The files are `frontend/static/photos/<slug>/<file>-800.webp` and `-1600.webp`. To make them from full-size photos and a `photos.json` list, run `uv run scripts/import_photos.py <folder> <slug>`.
 - `news/<key>.json`: draft stories. Each is loaded once and then belongs to the editors. To publish, select it in the admin and choose "I have reviewed these: publish them".
+- `places.json`: every country in the world, so news can be about a place that has no page yet.
+- `feeds.json`: the news feeds we look through, each with its publisher and what its `terms` allow.
 - `search.json`: for each language, the words search ignores and the words it treats as alike.
+
+### The news desk
+
+1. **Find.** In the admin, open Leads and choose "Look for news now", or run `uv run python manage.py find_news`. It saves headlines and links from `feeds.json`, never article text. Mark each one "Chosen" or "Not for us"; the rest are deleted after 30 days.
+2. **Draft.** Open and read every report you use. Write what happened (`summary`), why it matters (`background`) and how to pray (`prayer`) in our own words, with a link for every fact. A serious claim needs two independent reports; if there is only one, the story says who claims it. Put anything the reviewer should check in `reviewer_note`: readers never see it, but this repository is public, so nothing sensitive belongs there.
+3. **Review.** A person publishes it in the admin. It then shows at `/news`, on the home page, in search, and on the page of each country it names.
+
+`/news` carries a `noindex` tag until the owner decides there is enough news for Google.
 
 Give each country `"other_names"` in its file ("Kenyan", "DRC"), so search recognises them.
 

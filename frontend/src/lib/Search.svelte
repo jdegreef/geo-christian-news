@@ -10,6 +10,7 @@
 	import SearchHit from '#lib/SearchHit.svelte';
 	import {
 		countryHref,
+		hitHref,
 		keyFigures,
 		recentSearches,
 		rememberSearch,
@@ -32,10 +33,7 @@
 	const typed = $derived(q.trim().length > 1);
 	const links = $derived(
 		found
-			? [
-					...found.named.map((c) => countryHref(c.slug)),
-					...found.hits.map((h) => countryHref(h.country.slug, h.anchor, h.page))
-				]
+			? [...found.named.map((c) => countryHref(c.slug)), ...found.hits.map((h) => hitHref(h))]
 			: []
 	);
 

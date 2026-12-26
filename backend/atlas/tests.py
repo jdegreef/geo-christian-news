@@ -1,3 +1,7 @@
+from datetime import timedelta
+from email.utils import format_datetime
+from unittest.mock import patch
+
 from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core.management import call_command
@@ -7,7 +11,7 @@ from django.urls import reverse
 from django.utils import timezone
 
 from .management.commands import load_content
-from .models import Chapter, Country, Entry, Figure, Photo, Source, Story
+from .models import Chapter, Country, Entry, Figure, Lead, Photo, Source, Story
 
 
 class ContentTests(TestCase):
@@ -95,7 +99,7 @@ class ContentTests(TestCase):
                 self.assertTrue((folder / name / f"{photo.file}-{size}.webp").exists(), photo)
 
     def test_every_country_has_sourced_facts_and_valid_figures(self):
-        for country in Country.objects.all():
+        for country in Country.objects.filter(texts__language="en"):
             with self.subTest(country=country.slug):
                 facts = country.entries.filter(kind=Entry.Kind.FACT, language="en")
                 self.assertGreaterEqual(facts.count(), 10)
@@ -195,6 +199,20 @@ class ContentTests(TestCase):
             self.assertEqual([p["weekday"] for p in country["prayers"]], list(range(7)))
         self.assertEqual(self.client.get("/api/prayers/?language=fr").json(), [])
 
+    def test_world_news_holds_only_published_stories_even_from_places_with_no_page(self):
+        self.assertEqual(self.client.get("/api/news/").json(), [])
+        story = Story.objects.get(key="plateau-arrests")
+        story.countries.set(Country.objects.filter(slug__in=["nigeria", "syria"]))
+        self.publish(pk=story.pk)
+        body = self.client.get("/api/news/").json()
+        self.assertEqual([s["key"] for s in body], ["plateau-arrests"])
+        self.assertEqual(
+            {c["slug"]: c["name"] for c in body[0]["countries"]},
+            {"nigeria": "Nigeria", "syria": None},
+        )
+        self.assertNotIn("reviewer_note", body[0])
+        self.assertEqual(self.client.get("/api/news/?language=fr").json(), [])
+
     def test_facts_come_from_every_country_with_their_sources(self):
         body = self.client.get("/api/facts/").json()
         self.assertEqual(len(body), 5)
@@ -272,6 +290,15 @@ class SearchTests(TestCase):
         hits = self.search("Lalibela pilgrims", type="history")["hits"]
         self.assertEqual((hits[0]["page"], hits[0]["anchor"]), ("history", "chapter-1"))
 
+    def test_news_from_a_place_with_no_page_is_found(self):
+        story = Story.objects.get(key="plateau-arrests")
+        story.countries.set(Country.objects.filter(slug="syria"))
+        Story.objects.filter(pk=story.pk).update(
+            status="published", reviewed_by=self.editor, reviewed_at=timezone.now()
+        )
+        hit = self.search("plateau")["hits"][0]
+        self.assertEqual(hit["country"], {"slug": "syria", "iso2": "SY", "name": None})
+
     def test_type_and_limit(self):
         found = self.search("nigeria", type="prayer", limit="6")
         self.assertEqual({h["type"] for h in found["hits"]}, {"prayer"})
@@ -284,3 +311,70 @@ class SearchTests(TestCase):
     def test_no_silent_english(self):
         self.assertEqual(self.search("nigeria", language="fr")["named"], [])
         self.assertEqual(self.search("nigeria", language="fr")["hits"], [])
+
+
+def feed(*items):
+    entries = "".join(
+        f"<item><title>{title}</title><link>{link}</link><pubDate>{format_datetime(when)}</pubDate>"
+        "<description>The whole article.</description></item>"
+        for title, link, when in items
+    )
+    return f"<rss version='2.0'><channel>{entries}</channel></rss>".encode()
+
+
+class FindNewsTests(TestCase):
+    def setUp(self):
+        self.now = timezone.now() - timedelta(minutes=1)
+        self.feeds = {
+            "https://a.example/rss": feed(
+                ("Church &amp;amp; state", "https://a.example/1", self.now),
+                ("Old", "https://a.example/2", self.now - timedelta(days=40)),
+                ("Bad link", "javascript:alert(1)", self.now),
+            ),
+            "https://b.example/rss": OSError("down"),
+        }
+        listed = [{"publisher": url[8], "url": url} for url in self.feeds]
+        for name, value in (("feeds", lambda: listed), ("fetch", self.fetch)):
+            patcher = patch(f"atlas.feeds.{name}", value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def fetch(self, url):
+        if isinstance(self.feeds[url], Exception):
+            raise self.feeds[url]
+        return self.feeds[url]
+
+    def look(self):
+        self.client.force_login(
+            get_user_model().objects.get_or_create(
+                username="editor", is_staff=True, is_superuser=True
+            )[0]
+        )
+        return self.client.post(reverse("admin:atlas_lead_find"), follow=True)
+
+    def test_an_editor_looks_for_news_and_a_broken_feed_does_not_stop_it(self):
+        page = self.look()
+        self.assertContains(page, "New headlines: 1.")
+        self.assertContains(page, "Could not read b: down")
+        lead = Lead.objects.get()
+        self.assertEqual((lead.title, lead.url), ("Church & state", "https://a.example/1"))
+        self.assertContains(page, "Read it")
+
+    def test_looking_again_keeps_what_editors_decided(self):
+        self.look()
+        Lead.objects.update(status="dismissed")
+        self.assertContains(self.look(), "New headlines: 0.")
+        self.assertEqual(Lead.objects.get().status, "dismissed")
+
+    def test_a_date_inside_the_description_counts(self):
+        self.feeds["https://b.example/rss"] = (
+            b"<rss version='2.0'><channel><item><title>T</title><link>https://b.example/1</link>"
+            b"<description>&lt;time datetime=&quot;%b&quot;&gt;Today&lt;/time&gt;</description>"
+            b"</item></channel></rss>" % self.now.isoformat().encode()
+        )
+        self.look()
+        self.assertEqual(Lead.objects.get(publisher="b").published_at, self.now)
+
+    def test_only_an_editor_can_look(self):
+        self.client.post(reverse("admin:atlas_lead_find"))
+        self.assertFalse(Lead.objects.exists())

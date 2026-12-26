@@ -10,5 +10,6 @@ urlpatterns = [
     path("facts/", views.facts),
     path("countries/<slug:slug>/", views.country),
     path("countries/<slug:slug>/history/", views.history),
+    path("news/", views.news),
     path("search/", views.search),
 ]
