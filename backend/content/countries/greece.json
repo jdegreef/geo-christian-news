@@ -1,0 +1,251 @@
+{
+  "iso2": "GR",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 9600000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 89.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 74.9,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 91.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 4.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 5.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 10369461,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 12.9,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 79.2,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 89.2,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 81.8,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Greece",
+      "other_names": ["Greek", "Greeks", "Hellas"],
+      "headline": "Where Paul first preached the gospel in Europe",
+      "summary": "Nine in ten people in Greece were Christian in 2020, nearly all of them Orthodox. The Greek church traces its beginnings to the apostle Paul.",
+      "history": [
+        {
+          "label": "1st century",
+          "text": "Paul crosses to Macedonia. At Philippi, Lydia believes and is baptised with her household.",
+          "topics": ["mission"],
+          "source": "acts-16"
+        },
+        {
+          "label": "About 66",
+          "text": "By tradition, the apostle Andrew dies as a martyr at Patras.",
+          "topics": ["persecution"],
+          "source": "wcc-church-of-greece"
+        },
+        {
+          "label": "732",
+          "text": "The church in Greece is placed under the Patriarch of Constantinople.",
+          "topics": ["unity"],
+          "source": "wcc-church-of-greece"
+        },
+        {
+          "label": "1453",
+          "text": "Constantinople falls to the Ottomans. The church lives on under their rule.",
+          "topics": ["neighbours"],
+          "source": "wcc-church-of-greece"
+        },
+        {
+          "label": "1821",
+          "text": "Greeks rise for their freedom.",
+          "source": "wcc-greece"
+        },
+        {
+          "label": "1850",
+          "text": "The Church of Greece is recognised as self-governing.",
+          "source": "wcc-church-of-greece"
+        },
+        {
+          "label": "1858",
+          "text": "Evangelical work begins with a magazine, Star of the East.",
+          "topics": ["mission"],
+          "source": "wcc-greece-evangelical"
+        },
+        {
+          "label": "1922",
+          "text": "More than a million Greeks are driven out of Turkey, and half a million Turks leave Greece.",
+          "topics": ["peace"],
+          "source": "wcc-greece"
+        },
+        {
+          "label": "2001",
+          "text": "Pope John Paul II visits Athens and asks God’s forgiveness for wrongs done by Catholics to Orthodox Christians.",
+          "topics": ["unity"],
+          "source": "vatican-athens-2001"
+        },
+        {
+          "label": "2005",
+          "text": "Athens hosts a world conference on mission, the first of its kind in a mostly Orthodox country.",
+          "topics": ["mission", "unity"],
+          "source": "wcc-church-of-greece"
+        },
+        {
+          "label": "2016",
+          "text": "Orthodox leaders and Pope Francis visit refugees on Lesvos together.",
+          "topics": ["care", "unity"],
+          "source": "vatican-lesvos"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Greece had about 9.6 million Christians in 2020: 89.5% of the population.",
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 0,
+            "photo": "meteora-rousanou-monastery"
+          }
+        },
+        {
+          "text": "Christians are projected to be 74.9% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Muslims were 5.1% of Greece’s people in 2020.",
+          "topics": ["neighbours"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Greece was the first part of Europe to receive the gospel.",
+          "topics": ["mission"],
+          "source": "wcc-church-of-greece",
+          "moment": {
+            "prayer": 1,
+            "photo": "athens-holy-apostles-church"
+          }
+        },
+        {
+          "text": "76% of adults in Greece say that being Orthodox is important to being truly Greek.",
+          "source": "pew-eastern-europe"
+        },
+        {
+          "text": "By the end of the 2nd century there were important churches with bishops at Thessaloniki, Corinth, Nicopolis, Philippi and Athens.",
+          "source": "wcc-church-of-greece"
+        },
+        {
+          "text": "By tradition, John received the Revelation, the last book of the Bible, on the island of Patmos.",
+          "topics": ["bible"],
+          "source": "wcc-church-of-greece",
+          "moment": {
+            "prayer": 2,
+            "photo": "kallithea-easter-night"
+          }
+        },
+        {
+          "text": "Catholics, Protestants and Pentecostals together are about 1.5% of the people.",
+          "topics": ["unity"],
+          "source": "wcc-greece"
+        },
+        {
+          "text": "The Evangelical Church of Greece runs a centre for people addicted to drugs, a home for the elderly and a place that feeds immigrants.",
+          "topics": ["care"],
+          "source": "wcc-greece-evangelical",
+          "moment": {
+            "prayer": 4,
+            "photo": "zografou-st-george-church"
+          }
+        },
+        {
+          "text": "Lydia, who sold purple cloth in Philippi, opened her home to Paul and his friends after she was baptised.",
+          "topics": ["mission"],
+          "source": "acts-16"
+        },
+        {
+          "text": "In 2016 the Ecumenical Patriarch, the Archbishop of Athens and the pope asked the world to respond to refugees with courage.",
+          "topics": ["care", "unity"],
+          "source": "vatican-lesvos"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for the first believers in Philippi, Thessalonica and Corinth. Pray that the Greek church would shine today."
+        },
+        {
+          "title": "For living faith",
+          "text": "For many, faith is part of being Greek. Pray that it would also be a daily walk with Christ.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "For monks, nuns and priests",
+          "text": "Pray for those who keep a life of prayer, and for priests in island and mountain parishes.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "For refugees",
+          "text": "Pray for people who reach Greece by sea, for those who have died, and for all who help.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For those in need",
+          "text": "Pray for the poor, the elderly and people caught in addiction, and for churches that serve them.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For unity",
+          "text": "Pray for respect between Orthodox, Catholic and Protestant Christians.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "For young people",
+          "text": "Pray for work, homes and hope, so that young people can stay and raise families."
+        }
+      ]
+    }
+  }
+}

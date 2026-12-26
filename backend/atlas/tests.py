@@ -458,7 +458,7 @@ class ContentTests(TestCase):
 
     def test_prayers_list_only_countries_that_have_them(self):
         body = self.client.get("/api/prayers/").json()
-        self.assertEqual(len(body), 15)
+        self.assertEqual(len(body), 25)
         for country in body:
             self.assertEqual([p["weekday"] for p in country["prayers"]], list(range(7)))
         self.assertEqual(self.client.get("/api/prayers/?language=fr").json(), [])
@@ -479,7 +479,7 @@ class ContentTests(TestCase):
 
     def test_facts_come_from_every_country_with_their_sources(self):
         body = self.client.get("/api/facts/").json()
-        self.assertEqual(len(body), 15)
+        self.assertEqual(len(body), 25)
         for country in body:
             page = self.client.get(f"/api/countries/{country['slug']}/").json()
             self.assertEqual(country["facts"], page["facts"])
@@ -487,7 +487,7 @@ class ContentTests(TestCase):
         self.assertEqual(self.client.get("/api/facts/?language=fr").json(), [])
 
     def test_countries_list_and_health(self):
-        self.assertEqual(len(self.client.get("/api/countries/").json()), 15)
+        self.assertEqual(len(self.client.get("/api/countries/").json()), 25)
         self.assertEqual(self.client.get("/api/health/").status_code, 200)
 
 
@@ -515,9 +515,9 @@ class SearchTests(TestCase):
 
     def test_half_typed_words_other_forms_and_synonyms(self):
         self.assertEqual(self.search("ethi")["hits"][0]["country"]["slug"], "ethiopia")
-        self.assertTrue(any("missionaries" in t for t in self.texts("missionary")))
+        self.assertTrue(any("missionaries" in t for t in self.texts("missionary", limit="99")))
         self.assertFalse(any("evangelical" in t for t in self.texts("missionaries", limit="99")))
-        self.assertTrue(any("killed" in t for t in self.texts("persecution")))
+        self.assertTrue(any("killed" in t for t in self.texts("persecution", limit="99")))
         self.assertTrue(self.texts("4849"))
 
     def test_typos_are_corrected_and_said(self):
