@@ -42,15 +42,22 @@ Files in `backend/content/` load on every deploy.
 - `sources.json`: every source, with what its publisher lets us do.
 - `countries/<slug>.json`: figures, and the text for each language. The file is the truth: edits made to these in the admin are replaced on the next deploy.
   - **Search engines:** a country page stays out of Google until its language block has `"finished": true`. Until then the page carries a `noindex` tag and is left out of the sitemap. Set it only once a person has reviewed the page and it has a real history to read. Finish pages a few at a time.
+  - **Mission moments:** add `"moment": { "prayer": 4, "photo": "file-name" }` to a fact that a pastor could show in a service. It names the prayer to go with it (0 is Sunday's) and one of the country's own photos. The fact then takes its turn at `/mission-moment`, which gives each Sunday one country, and gets a slide in the country's pack. Mark about four a country. Choose a photo that still makes sense cropped to a tall shape, with no adverts and nobody whose face is the subject.
 - `histories/<slug>.json`: the country's history page at `/countries/<slug>/history`, for each language: a summary, chapters of short passages, and people to know. Every passage lists one or more sources by their key in `sources.json`. The page follows the country's `"finished"` switch. Its timeline is the `history` list in the country file. A chapter may name one of the country’s own photos as `"photo"`: only one that truly belongs to that part of the story.
 - `children/<slug>.json`: the country's page for children at `/countries/<slug>/children`, for each language: the capital, five or six short facts, a prayer and questions to talk about. Each fact has one source and one quiz question that the fact answers; `answer` counts from 0. Write for a child of about eight, keep violence out, and leave no wrong answer that could be right. These pages have their own `"finished"` switch, which works like the country's.
 - `photos/<slug>.json`: a country's photos in order, each with its credit and licence. The first one leads the page. `photos/home.json` is the home page slideshow. The files are `frontend/static/photos/<slug>/<file>-800.webp` and `-1600.webp`. To make them from full-size photos and a `photos.json` list, run `uv run scripts/import_photos.py <folder> <slug>`.
+- `spread.json`: the animated map at `/spread`, in the order it is told. Each moment has a year (for sorting and for the period buttons), the date as readers see it (`when`), where it happened (`at`: latitude, longitude, or `null` for the whole world), one or more sources, and its text in each language. `"faded": true` marks a church that was lost or driven underground; it must use the same `at` as the earlier moment it ends. The page carries a `noindex` tag until a person has reviewed it.
 - `news/<key>.json`: draft stories. Each is loaded once and then belongs to the editors. To publish, select it in the admin and choose "I have reviewed these: publish them".
 - `places.json`: every country in the world, so news can be about a place that has no page yet.
   The home page map is `frontend/src/lib/map.json`, drawn by `scripts/build_map.py`. It shades each country as soon as it has a page. After adding a place, draw the map again.
+- `world/`: figures for every country a source covers, behind `/rankings` and `/needs`. One file for each measure, always from a single source, because figures from different sources don't compare. `regions.json` holds figures counted by continent. Run `uv run scripts/update_world_bank.py` for the latest World Bank figures. Pew's come from the table named in `sources.json`: where Pew prints no count of Christians, ours is its population times its share, and growth compares 2010 with 2020 where Christians were at least a million people and 5% of the population in both years.
 - `feeds.json`: the news feeds we look through, each with its publisher and what its `terms` allow. Set `"page": true` for a news page with no RSS whose links carry their date. Leave out `publisher` for a feed that gathers from many sites.
   - Asked for and not used, because their terms or their sites do not allow it without permission: Vatican News, Orthodox Times, UCA News, ACI Africa, Anglican Communion News Service, UM News, Adventist News Network, Sight Magazine.
 - `search.json`: for each language, the words search ignores and the words it treats as alike.
+
+### Packs for churches
+
+`/countries/<slug>/pack` offers slides, a handout and a prayer sheet, all made from the country's own content, so they are never out of date and nothing extra needs writing. Slides are described once, as plain data, in `frontend/src/lib/slides/pack.ts`; the reader's browser draws them on the page and writes the PowerPoint file, so the server does no work. The two sheets are ordinary pages with print styles. Packs always carry `noindex`, because they repeat the country page.
 
 ### The news desk
 
@@ -58,11 +65,36 @@ Files in `backend/content/` load on every deploy.
 2. **Draft.** Open and read every report you use. Write what happened (`summary`), why it matters (`background`) and how to pray (`prayer`) in our own words, with a link for every fact. A serious claim needs two independent reports; if there is only one, the story says who claims it. Put anything the reviewer should check in `reviewer_note`: readers never see it, but this repository is public, so nothing sensitive belongs there.
 3. **Review.** A person publishes it in the admin. It then shows at `/news`, on the home page, in search, and on the page of each country it names.
 
-`/news` carries a `noindex` tag until the owner decides there is enough news for Google.
+`/news` carries a `noindex` tag until the owner decides there is enough news for Google. So do `/rankings` and `/needs`, until the owner has seen them.
 
 Give each country `"other_names"` in its file ("Kenyan", "DRC"), so search recognises them.
 
 To add a language: add it to `frontend/project.inlang/settings.json`, translate `frontend/messages/en.json`, and add its text to the country files and `search.json`. A country with no text in a language does not appear in that language.
+
+### Pray for the world
+
+`backend/content/prayer-year.json` gives every country in the world a day in turn, on the Pray page, the home page and in the daily email. `order` is the round, which began on 1 January 2027 and starts again after the last country. `/pray/calendar` lists every country's day, and `/pray?day=2027-03-05` opens one.
+
+Each prayer is read again months later, so it asks and gives thanks, and leaves out numbers, dates and news. Name no person or place at risk. `in_sentence` is for names that need "the": "Pray for the Netherlands". A country's own page keeps its week of seven prayers, from its country file.
+
+## Photos on Cloudflare R2
+
+Not switched on yet. The site serves its photos from `frontend/static/photos/`. R2 will hold them once there are too many for the repository. The plan is two buckets:
+
+- `church-observer-photos`: the web sizes the site shows, readable by anyone at `https://photos.church.observer`.
+- `church-observer-library`: the full photo library, private. Do not connect a public address to it: a photo shown without its credit breaks its licence.
+
+`uv run scripts/upload_photos.py <folder> <bucket>` copies a folder, skips what is already there and never deletes. `--preview` sends nothing. It reads `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY` from the environment; keep them out of this repository.
+
+To switch the site over:
+
+1. Run `uv run scripts/upload_photos.py frontend/static/photos church-observer-photos`, and open one photo at its new address.
+2. Set `PHOTOS` in `frontend/src/lib/site.ts` to `https://photos.church.observer`. The build then allows that address in the security policy. To go back, set it to `/photos`.
+3. Once that has been live for a while, new photos can stay out of the repository. `test_every_photo_has_its_files` looks for them here, so change it then.
+
+Any script in the browser that reads a photo's bytes, rather than showing it, also needs a CORS rule on the bucket for `https://church.observer`.
+
+To take a photo down, remove it from the page, delete both sizes from the bucket, and purge their addresses in Cloudflare's cache. Browsers keep a copy for up to a day.
 
 ## Daily prayer by email
 

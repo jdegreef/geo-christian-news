@@ -1,3 +1,4 @@
+import { stat } from 'node:fs/promises';
 import { expect, test } from '@playwright/test';
 
 test('a reader goes from the home page to a country and compares it', async ({ page }) => {
@@ -114,18 +115,39 @@ test('a pastor filters the facts to one country and copies one with its source',
 test('the prayer of the day follows the reader’s own calendar, and moves on tomorrow', async ({
 	page
 }) => {
-	const country = page.getByRole('heading', { level: 1 });
-	await page.clock.setFixedTime(new Date('2027-03-05T12:00:00Z'));
+	const title = page.locator('h1 + h2');
 	await page.goto('/pray');
-	await expect(page.getByText('Friday, today').first()).toBeVisible();
-	// The daily email must agree: the same day is checked in backend/atlas/tests.py.
-	await expect(country).toHaveText('Pray for Egypt');
-	const next = await page.locator('ol.next h3').first().textContent();
-	await page.clock.setFixedTime(new Date('2027-03-06T12:00:00Z'));
+	const before = await title.textContent();
+	const next = await page.locator('ol.next .about').first().textContent();
+	expect(next).not.toBe(before);
+	const tomorrow = new Date(Date.now() + 24 * 60 * 60 * 1000);
+	const weekday = tomorrow.toLocaleDateString('en', { weekday: 'long' });
+	await page.clock.setFixedTime(tomorrow);
 	await page.goto('/pray');
-	await expect(page.getByText('Saturday, today').first()).toBeVisible();
-	await expect(country).toHaveText(`Pray for ${next}`);
-	expect(next).not.toBe('Egypt');
+	await expect(page.getByText(`${weekday}, today`).first()).toBeVisible();
+	await expect(title).toHaveText(next!);
+});
+
+test('a reader finds a country in the prayer calendar and opens its day', async ({ page }) => {
+	await page.goto('/pray');
+	await page.getByText('More prayers').click();
+	await page.getByRole('link', { name: 'See every country’s day' }).click();
+	await expect(page.locator('main li')).toHaveCount(199);
+	// Unfinished lists and single days stay out of Google.
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await page.getByRole('link', { name: 'Netherlands' }).click();
+	await expect(page).toHaveURL(/\/pray\?day=20\d\d-\d\d-\d\d$/);
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pray for the Netherlands');
+	await expect(page.getByRole('link', { name: 'About the Netherlands' })).toHaveCount(0);
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	// Kiribati is the hardest to place: tiny islands on both edges of the map.
+	await page.goto('/pray/calendar');
+	await page.getByRole('link', { name: 'Kiribati' }).click();
+	await expect(page.locator('main svg .dot')).toBeInViewport();
+	await page.goto('/pray?day=2027-01-01');
+	await expect(page.getByText('Friday, January 1')).toBeVisible();
+	await page.goto('/pray?day=2027-02-31');
+	await expect(page.getByText(', today').first()).toBeVisible();
 });
 
 test('a comparison keeps the chosen countries in its address', async ({ page }) => {
@@ -152,6 +174,55 @@ test('the email sign-up is hidden until the email service is set up', async ({ p
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
 	await page.getByRole('button', { name: 'Yes, send me the daily prayer' }).click();
 	await expect(page.getByRole('alert')).toBeVisible();
+});
+
+test('a pastor downloads the slides about a country and opens its two sheets', async ({ page }) => {
+	await page.goto('/countries/kenya');
+	await page.getByRole('link', { name: 'Get the country pack' }).click();
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await expect(
+		page.getByRole('img', { name: /If Kenya were 100 people: 86 Christian/ })
+	).toBeVisible();
+	const download = page.waitForEvent('download');
+	await page.getByRole('button', { name: 'Download PowerPoint' }).click();
+	const file = await download;
+	expect(file.suggestedFilename()).toBe('kenya-country-pack.pptx');
+	expect((await stat(await file.path())).size).toBeGreaterThan(100_000);
+
+	await page.getByRole('link', { name: 'Open to print: Handout' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('The church in Kenya');
+	// Every number, fact and date leads to a source in the list.
+	const last = await page.locator('.sources li').count();
+	const refs = (await page.locator('article sup').allTextContents()).map(Number);
+	expect(refs.length).toBeGreaterThan(10);
+	expect(refs.every((n) => n >= 1 && n <= last)).toBe(true);
+
+	await page.goBack();
+	await page.getByRole('link', { name: 'Open to print: Prayer sheet' }).click();
+	await expect(page.locator('article ol li')).toHaveCount(7);
+	await page.emulateMedia({ media: 'print' });
+	await expect(page.getByRole('navigation', { name: 'Main menu' })).toBeHidden();
+	await expect(page.getByRole('button', { name: 'Print or save as PDF' })).toBeHidden();
+});
+
+test('the mission moment changes every Sunday, and a pastor can plan ahead', async ({ page }) => {
+	await page.clock.setFixedTime(new Date('2027-03-03T12:00:00Z'));
+	await page.goto('/mission-moment');
+	await expect(page.getByText('For Sunday, Mar 7, 2027')).toBeVisible();
+	const words = page.getByText('This week we are praying for');
+	const now = await words.textContent();
+	const coming = page.locator('main ol a');
+	const next = await coming.nth(1).locator('b').textContent();
+	await coming.nth(1).click();
+	await expect(page).toHaveURL(/sunday=2027-03-14$/);
+	await expect(page.getByText('For Sunday, Mar 14, 2027')).toBeVisible();
+	await expect(words).toContainText(`praying for ${next}.`);
+	expect(await words.textContent()).not.toBe(now);
+	const download = page.waitForEvent('download');
+	await page.getByRole('button', { name: 'Download as a picture' }).click();
+	expect((await download).suggestedFilename()).toBe('mission-moment-2027-03-14.jpg');
+	await page.goto('/mission-moment?sunday=nonsense');
+	await expect(page.getByText('For Sunday, Mar 7, 2027')).toBeVisible();
 });
 
 test('a reader opens a country from the map on the home page', async ({ page }) => {
@@ -183,6 +254,72 @@ test.describe('on a phone', () => {
 		await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height + 6);
 		await expect(page).toHaveURL(/\/countries\/ghana$/);
 	});
+});
+
+test('a reader changes the ranking and opens a country from it', async ({ page }) => {
+	await page.goto('/compare');
+	await page.getByRole('main').getByRole('link', { name: 'Country rankings' }).click();
+	const rows = page.locator('main ol li');
+	await expect(rows.first()).toContainText('United States');
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await page.getByRole('link', { name: 'Most pressured' }).click();
+	await expect(page).toHaveURL(/by=pressure/);
+	await expect(rows).toHaveCount(50);
+	await expect(rows.first()).toContainText('North Korea');
+	await rows.getByRole('link', { name: 'Nigeria' }).click();
+	await expect(page).toHaveURL(/\/countries\/nigeria$/);
+	await page.goto('/rankings?by=nonsense');
+	await expect(rows.first()).toContainText('United States');
+});
+
+test('the needs map shows each need, and says where a figure is missing', async ({ page }) => {
+	await page.goto('/needs');
+	await expect(page.getByRole('img', { name: /World map/ })).toBeVisible();
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await expect(page.locator('main tbody tr').filter({ hasText: 'Nigeria' })).toHaveCount(1);
+	// Nobody has measured poverty in Afghanistan, so its other two needs are a minimum.
+	await expect(page.locator('main tbody tr').filter({ hasText: 'Afghanistan' })).toHaveCount(0);
+	const readout = page.locator('.readout');
+	await page.locator('g[data-slug=afghanistan] path').first().hover();
+	await expect(readout).toHaveText('Afghanistan at least two needs');
+	await page.getByRole('link', { name: 'Poverty', exact: true }).click();
+	await expect(page).toHaveURL(/show=poverty/);
+	await page.locator('g[data-slug=afghanistan] path').first().hover();
+	await expect(readout).toHaveText('Afghanistan Not enough figures');
+	await page.getByRole('link', { name: 'Church workers' }).click();
+	await expect(page.locator('main tbody tr')).toHaveCount(5);
+});
+
+test('a reader watches Christianity spread, takes over, and checks a source', async ({ page }) => {
+	await page.clock.install();
+	await page.goto('/');
+	await page.getByRole('link', { name: 'Watch how Christianity spread' }).click();
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	const map = page.locator('#map');
+	const place = map.getByRole('heading', { level: 2 });
+	await expect(place).toHaveText('Jerusalem');
+	await map.getByRole('button', { name: 'Play' }).click();
+	await page.clock.runFor(4000);
+	await expect(place).toHaveText('Antioch');
+	await map.getByRole('button', { name: 'Next' }).click();
+	await expect(place).toHaveText('Cyprus');
+	await page.clock.runFor(8000);
+	await expect(place).toHaveText('Cyprus');
+
+	// A church that was lost shows as a hollow dot.
+	await page
+		.getByRole('listitem')
+		.filter({ hasText: 'By 1000' })
+		.getByRole('link', { name: 'Show on the map' })
+		.click();
+	await expect(place).toHaveText('Xi’an, China');
+	await expect(map.locator('.hole.now')).toHaveCount(1);
+	await expect(map.locator('.words .source')).toHaveAttribute('href', /^https:/);
+
+	await map.getByRole('slider', { name: 'Move through time' }).press('End');
+	await expect(place).toHaveText('The whole world');
+	await map.getByRole('button', { name: 'Play again' }).click();
+	await expect(place).toHaveText('Jerusalem');
 });
 
 test('every country card has a photo with its credit', async ({ page }) => {

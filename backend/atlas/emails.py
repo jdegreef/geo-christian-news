@@ -16,6 +16,7 @@ from django.core import signing
 from django.core.cache import cache
 
 from .models import CountryText
+from .prayer_year import prayers_from
 
 # The emails are written in English, and their list holds English readers. Another language
 # needs its own wording here and its own list at Resend.
@@ -131,40 +132,40 @@ def praying_countries(language: str):
 
 
 def prayer_on(day: date):
-    """The country and prayer the Pray page shows on this day. Its rule is in prayer.ts."""
-    countries = list(praying_countries(LANGUAGE))
-    if not countries:
-        return None
-    text = countries[(day - date(1970, 1, 1)).days % len(countries)]
-    prayer = text.country.prayers.filter(language=LANGUAGE, weekday=day.isoweekday() % 7).first()
-    return prayer and (text, prayer)
+    """The country and prayer the Pray page shows on this day."""
+    return next((prayer for _, prayer in prayers_from(day, 1, LANGUAGE)), None)
 
 
 def daily_prayer(day: date, unsubscribe: str) -> dict | None:
     """The day's email, without who it goes to."""
-    found = prayer_on(day)
-    if not found:
+    prayer = prayer_on(day)
+    if not prayer:
         return None
-    text, prayer = found
-    country = f"{settings.SITE_URL}/countries/{text.country.slug}"
+    name = prayer.in_sentence
     pray = f"{settings.SITE_URL}/pray"
+    links = [("More prayers", pray)]
+    if prayer.country.texts.filter(language=LANGUAGE).exists():
+        page = f"{settings.SITE_URL}/countries/{prayer.country.slug}"
+        links.insert(0, (f"About {name}", page))
     why = "You get this because you asked for one prayer a day from Church Observer."
     postal = settings.EMAIL_POSTAL_ADDRESS
     footer = f'{why}<br><a href="{unsubscribe}" style="color:#6e6358">Unsubscribe</a>'
     return {
         "from": settings.EMAIL_FROM,
-        "subject": f"Pray for {text.name}: {prayer.title}",
+        "subject": f"Pray for {name}: {prayer.title}",
         "html": _page(
             [
-                f"<strong>Pray for {escape(text.name)}</strong><br>{escape(prayer.title)}",
+                f"<strong>Pray for {escape(name)}</strong><br>{escape(prayer.title)}",
                 escape(prayer.text),
-                f"{_link(country, f'About {text.name}')} &nbsp; {_link(pray, 'More prayers')}",
+                " &nbsp; ".join(_link(url, label) for label, url in links),
             ],
             footer + (f"<br>{escape(postal)}" if postal else ""),
         ),
-        "text": f"Pray for {text.name}\n{prayer.title}\n\n{prayer.text}\n\n"
-        f"About {text.name}: {country}\nMore prayers: {pray}\n\n"
-        f"{why}\nUnsubscribe: {unsubscribe}" + (f"\n{postal}" if postal else ""),
+        "text": f"Pray for {name}\n{prayer.title}\n\n{prayer.text}\n\n"
+        + "".join(f"{label}: {url}\n" for label, url in links)
+        + "\n"
+        + f"{why}\nUnsubscribe: {unsubscribe}"
+        + (f"\n{postal}" if postal else ""),
     }
 
 

@@ -6,18 +6,19 @@
 	import StoryList from '#lib/StoryList.svelte';
 	import WorldMap from '#lib/WorldMap.svelte';
 	import { localDay } from '#lib/dates.svelte.ts';
-	import { turnOn } from '#lib/prayer.ts';
+	import { prayerOn } from '#lib/prayer.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { PHOTOS } from '#lib/site.ts';
 
 	let { data } = $props();
 	const today = localDay(() => data.day);
-	const turn = $derived(turnOn(data.prayers, today.current));
+	const turn = $derived(prayerOn(data.prayers, today.current, data.day));
 </script>
 
 <PageHead title={m.tagline()} description={m.home_intro()} />
 
-<PhotoHero photos={data.photos} folder="/photos/home">
+<PhotoHero photos={data.photos} folder="{PHOTOS}/home">
 	<h1>{m.tagline()}</h1>
 	<p class="lead">{m.home_intro()}</p>
 	<div class="actions">
@@ -47,7 +48,10 @@
 			</div>
 			<a href={localizeHref('/countries')}>{m.see_countries()}</a>
 		</div>
-		<div class="map"><WorldMap countries={data.countries} /></div>
+		<div class="map">
+			<WorldMap countries={data.countries} />
+			<a href={localizeHref('/spread')}>{m.spread_link()}</a>
+		</div>
 		<CountryCards countries={data.countries} />
 	</div>
 </section>
@@ -55,9 +59,9 @@
 {#if turn}
 	<section class="pray section band">
 		<div class="col">
-			<h2 class="eyebrow">{m.pray_title({ name: turn.country.name })}</h2>
-			<p class="title">{turn.prayer.title}</p>
-			<p class="text">{turn.prayer.text}</p>
+			<h2 class="eyebrow">{m.pray_title({ name: turn.in_sentence })}</h2>
+			<p class="title">{turn.title}</p>
+			<p class="text">{turn.text}</p>
 			<a class="btn" href={localizeHref('/pray')}>{m.home_pray()}</a>
 		</div>
 	</section>

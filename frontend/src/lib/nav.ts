@@ -10,3 +10,9 @@ export const SECTIONS: { path: string; label: () => string; icon: IconName; hue:
 	{ path: '/facts', label: m.nav_facts, icon: 'quote', hue: 'ochre' },
 	{ path: '/about', label: m.nav_about, icon: 'info', hue: 'slate' }
 ];
+
+/** Pages the menu bar has no room for. The footer and the Compare page link to them. */
+export const MORE: { path: string; label: () => string; intro: () => string }[] = [
+	{ path: '/rankings', label: m.rank_title, intro: m.rank_intro },
+	{ path: '/needs', label: m.needs_title, intro: m.needs_intro }
+];

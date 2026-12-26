@@ -32,6 +32,21 @@ export interface Line {
 	source: Source;
 }
 
+/** A moment in the spread of Christianity, for the animated map. */
+export interface Milestone {
+	/** For sorting and dividing into periods. Readers see `when`. */
+	year: number;
+	when: string;
+	place: string;
+	/** Null, with `longitude`, if this is about the whole world. */
+	latitude: number | null;
+	longitude: number | null;
+	/** The church here was lost or driven underground. */
+	faded: boolean;
+	text: string;
+	sources: Source[];
+}
+
 export interface Prayer {
 	weekday: number;
 	title: string;
@@ -53,6 +68,21 @@ export interface Photo {
 	source_url: string;
 }
 
+/** A fact, a prayer and a photo that go together, for one slide in a service. */
+export interface Moment {
+	fact: Line;
+	prayer: Prayer;
+	photo: Photo;
+}
+
+export interface CountryMoments {
+	slug: string;
+	name: string;
+	/** Search engines may list the country. */
+	finished: boolean;
+	moments: Moment[];
+}
+
 export interface CountryPrayers {
 	slug: string;
 	name: string;
@@ -61,6 +91,21 @@ export interface CountryPrayers {
 	/** The country's lead photo, if it has one. */
 	photo: Photo | null;
 	prayers: Prayer[];
+}
+
+/** A day in "Pray for the world", which gives every country a day in turn. */
+export interface DayPrayer {
+	/** Counted from 1 January 1970, as in dates.svelte.ts. */
+	day: number;
+	slug: string;
+	name: string;
+	/** The name after "Pray for", such as "the Netherlands". */
+	in_sentence: string;
+	title: string;
+	text: string;
+	/** There is a page at /countries/<slug>. */
+	has_page: boolean;
+	photo: Photo | null;
 }
 
 export interface CountryFacts {
@@ -78,6 +123,7 @@ export interface Country extends CountryCard {
 	history: Line[];
 	facts: Line[];
 	prayers: Prayer[];
+	moments: Moment[];
 	/** The first is the lead photo, at the top of the page. */
 	photos: Photo[];
 	stories: Story[];
@@ -153,8 +199,34 @@ export interface Story {
 	links: { publisher: string; url: string }[];
 }
 
+/** The leading countries by one measure. Equal values can share a rank. */
+export interface Ranking {
+	measure: 'christians' | 'christian_growth' | 'christian_share' | 'pressure';
+	source: Source;
+	rows: (Place & { rank: number; year: number; value: number })[];
+}
+
+export interface YearValue {
+	year: number;
+	value: number;
+}
+
+/** What the needs map shows. A country's figures leave out what nobody has measured. */
+export interface Needs {
+	places: (Place & { figures: Record<string, YearValue | undefined> })[];
+	/** People for each Catholic priest, by continent. */
+	regions: Record<string, YearValue>;
+	/** Where each measure comes from. */
+	sources: Record<string, Source>;
+}
+
 export const placeName = (place: Place, locale: string) =>
 	place.name ?? new Intl.DisplayNames(locale, { type: 'region' }).of(place.iso2);
 
 export const figure = (figures: Figure[], measure: string, year?: number) =>
 	figures.find((f) => f.measure === measure && (year === undefined || f.year === year));
+
+/** What these figures and lines rest on, each source once, in order. */
+export const sourcesOf = (...groups: { source: Source }[][]): Source[] => [
+	...new Map(groups.flat().map(({ source }) => [source.key, source])).values()
+];

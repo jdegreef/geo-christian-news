@@ -9,4 +9,6 @@ RUN uv sync --frozen --no-dev
 COPY --chown=app . .
 RUN DJANGO_SECRET_KEY=build-only .venv/bin/python manage.py collectstatic --noinput
 ENV PATH=/app/.venv/bin:$PATH
-CMD ["sh", "-c", "exec gunicorn config.wsgi --bind 0.0.0.0:${PORT:-8000} --workers 1 --threads 4"]
+# The website reuses a connection for up to 4 seconds. Gunicorn must not close it first (it would
+# after 2), or a page that uses it at that moment fails.
+CMD ["sh", "-c", "exec gunicorn config.wsgi --bind 0.0.0.0:${PORT:-8000} --workers 1 --threads 4 --keep-alive 65"]

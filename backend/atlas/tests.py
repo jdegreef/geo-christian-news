@@ -17,7 +17,22 @@ from django.utils import timezone
 
 from . import emails, feeds
 from .management.commands import load_content
-from .models import Chapter, ChildrensPage, Country, Entry, Figure, Lead, Photo, Source, Story
+from .models import (
+    Chapter,
+    ChildrensPage,
+    Country,
+    CountryText,
+    DayPrayer,
+    Entry,
+    Figure,
+    Lead,
+    Milestone,
+    Photo,
+    Source,
+    Story,
+    WorldFigure,
+)
+from .prayer_year import prayers_from
 
 
 class ContentTests(TestCase):
@@ -79,6 +94,19 @@ class ContentTests(TestCase):
         with self.assertRaises(IntegrityError), transaction.atomic():
             Chapter.objects.first().passages.create(order=99, text="Unsourced")
 
+    def test_every_mission_moment_finds_its_prayer_and_photo(self):
+        marked = Entry.objects.filter(moment_prayer__isnull=False)
+        body = self.client.get("/api/moments/").json()
+        self.assertEqual(sum(len(c["moments"]) for c in body), marked.count())
+        for country in body:
+            page = self.client.get(f"/api/countries/{country['slug']}/").json()
+            self.assertEqual(country["moments"], page["moments"])
+            for moment in country["moments"]:
+                self.assertIn(moment["fact"], page["facts"])
+                self.assertIn(moment["prayer"], page["prayers"])
+                self.assertTrue(moment["photo"]["credit"] and moment["photo"]["license"])
+        self.assertEqual(self.client.get("/api/moments/?language=fr").json(), [])
+
     def test_a_history_photo_is_one_of_the_countrys_own(self):
         chosen = {(c.country.slug, c.photo) for c in Chapter.objects.exclude(photo="")}
         theirs = set(Photo.objects.values_list("country__slug", "file"))
@@ -118,6 +146,26 @@ class ContentTests(TestCase):
         self.assertEqual(
             self.client.get("/api/countries/nigeria/history/?language=fr").status_code, 404
         )
+
+    def test_every_moment_on_the_animated_map_has_a_source(self):
+        moments = self.client.get("/api/spread/").json()
+        self.assertGreater(len(moments), 60)
+        self.assertTrue(all(m["sources"] and m["text"] and m["when"] for m in moments))
+        years = [m["year"] for m in moments]
+        self.assertEqual(years, sorted(years))
+        # A church can only fade, or return, where the map has already shown one.
+        shown = set()
+        for m in moments:
+            place = (m["latitude"], m["longitude"])
+            self.assertTrue(place in shown or not m["faded"], m["place"])
+            shown.add(place)
+        self.assertEqual(self.client.get("/api/spread/?language=fr").json(), [])
+        fields = {"language": "en", "year": 1, "when": "1", "place": "x", "text": "x"}
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            Milestone.objects.create(order=998, **fields)
+        source = Source.objects.first()
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            Milestone.objects.create(order=999, latitude=1, source=source, **fields)
 
     def test_photos_come_with_credit_in_the_readers_language_only(self):
         fields = {
@@ -159,6 +207,46 @@ class ContentTests(TestCase):
         self.assertLessEqual(measures, set(Figure.Measure.values))
         shares = Figure.objects.filter(measure__endswith="_share")
         self.assertFalse(shares.exclude(value__range=(0, 100)).exists())
+
+    def test_rankings_run_from_the_top_with_one_source_each(self):
+        found = {r["measure"]: r for r in self.client.get("/api/rankings/").json()}
+        self.assertEqual(
+            list(found), ["christians", "christian_growth", "christian_share", "pressure"]
+        )
+        self.assertEqual(found["christians"]["rows"][0]["slug"], "united-states")
+        for ranking in found.values():
+            values = [row["value"] for row in ranking["rows"]]
+            self.assertEqual(values, sorted(values, reverse=True))
+            self.assertTrue(ranking["source"]["url"].startswith("https://"))
+        # Equal values share a rank, and the next one skips.
+        shares = [row["rank"] for row in found["christian_share"]["rows"]]
+        self.assertEqual(shares[:3], [1, 1, 3])
+        # Open Doors ranks countries with equal scores apart.
+        pressure = found["pressure"]["rows"]
+        self.assertEqual([row["rank"] for row in pressure], list(range(1, 51)))
+        self.assertEqual([row["slug"] for row in pressure[4:6]], ["eritrea", "syria"])
+
+    def test_needs_cover_every_country_and_leave_gaps_open(self):
+        body = self.client.get("/api/needs/").json()
+        places = {p["slug"]: p for p in body["places"]}
+        self.assertEqual(len(places), Country.objects.count())
+        self.assertNotIn("poverty", places["afghanistan"]["figures"])
+        self.assertEqual(places["nigeria"]["name"], "Nigeria")
+        self.assertIsNone(places["afghanistan"]["name"])
+        self.assertEqual(set(body["regions"]), {"africa", "america", "asia", "europe", "oceania"})
+        measures = {m for p in body["places"] for m in p["figures"]} | {"people_per_priest"}
+        self.assertEqual(measures, set(body["sources"]))
+
+    def test_world_figures_agree_with_country_pages(self):
+        """Same measure, source and year: the two files must not drift apart."""
+        checked = 0
+        for world in WorldFigure.objects.filter(country__isnull=False):
+            for figure in Figure.objects.filter(
+                country=world.country, measure=world.measure, source=world.source, year=world.year
+            ):
+                checked += 1
+                self.assertEqual(world.value, figure.value, world)
+        self.assertGreater(checked, 10)
 
     def test_every_source_states_its_terms_and_none_is_wikipedia(self):
         self.assertFalse(Source.objects.filter(url__icontains="wikipedia").exists())
@@ -364,6 +452,47 @@ class SearchTests(TestCase):
         self.assertEqual(self.search("nigeria", language="fr")["hits"], [])
 
 
+class PrayerYearTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("load_content", verbosity=0)
+
+    def days(self, **params):
+        return self.client.get("/api/prayers/days/", params).json()
+
+    def test_every_country_in_the_world_has_one_day_in_a_round(self):
+        slugs = [d["slug"] for d in self.days()]
+        self.assertEqual(len(slugs), Country.objects.count())
+        self.assertEqual(set(slugs), set(Country.objects.values_list("slug", flat=True)))
+
+    def test_the_round_starts_on_new_years_day_and_starts_again(self):
+        first = DayPrayer.objects.get(place=0).country.slug
+        last = DayPrayer.objects.last().country.slug
+        start = (date(2027, 1, 1) - date(1970, 1, 1)).days
+        round_ = DayPrayer.objects.count()
+        for day in (start, start + round_, start - round_):
+            before, on = self.days(**{"from": day - 1, "count": 2})
+            self.assertEqual((before["slug"], on["slug"], on["day"]), (last, first, day))
+
+    def test_a_country_with_a_page_has_the_same_name_there(self):
+        for text in CountryText.objects.filter(language="en"):
+            prayer = DayPrayer.objects.get(country=text.country, language="en")
+            self.assertEqual(prayer.name, text.name)
+
+    def test_each_prayer_is_short_and_its_own(self):
+        prayers = DayPrayer.objects.all()
+        for field in ("name", "title", "text"):
+            self.assertEqual(len({getattr(p, field) for p in prayers}), len(prayers))
+        for prayer in prayers:
+            self.assertLessEqual(len(prayer.text.split()), 50, prayer.name)
+
+    def test_odd_numbers_and_other_languages(self):
+        for odd in ("-1", "x", "999999999", "²", ""):
+            self.assertEqual(self.days(**{"from": odd, "count": 1}), self.days(count=1))
+        self.assertEqual(len(self.days(**{"from": "99999", "count": 1})), 1)
+        self.assertEqual(self.days(language="fr"), [])
+
+
 @override_settings(RESEND_API_KEY="key", RESEND_SEGMENT_ID="list")
 class EmailTests(TestCase):
     @classmethod
@@ -445,9 +574,17 @@ class EmailTests(TestCase):
         self.assertEqual(self.sent(), [("GET", "broadcasts")])
 
     def test_the_email_and_the_pray_page_agree_on_the_day(self):
-        # The same day and country are checked against the page in e2e/site.spec.ts.
-        text, prayer = emails.prayer_on(date(2027, 3, 5))
-        self.assertEqual((text.name, prayer.weekday), ("Egypt", 5))
+        page = self.client.get("/api/prayers/days/", {"count": 1}).json()[0]
+        email = emails.daily_prayer(emails.today(), "https://x.example")
+        self.assertEqual(email["subject"], f"Pray for {page['in_sentence']}: {page['title']}")
+        self.assertIn(page["text"], email["text"])
+
+    def test_the_email_links_only_to_a_country_page_that_exists(self):
+        with_page = set(CountryText.objects.values_list("country__slug", flat=True))
+        for day, prayer in prayers_from(date(2027, 1, 1), None, "en"):
+            email = emails.daily_prayer(day, "https://x.example")
+            for part in ("html", "text"):
+                self.assertEqual("/countries/" in email[part], prayer.country.slug in with_page)
 
 
 def feed(*items):

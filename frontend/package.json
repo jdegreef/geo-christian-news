@@ -19,6 +19,9 @@
 		"lint": "prettier --check .",
 		"test:e2e": "playwright test"
 	},
+	"overrides": {
+		"image-size": "^2.4.0"
+	},
 	"devDependencies": {
 		"@fontsource-variable/fraunces": "^6.0.0",
 		"@fontsource-variable/hanken-grotesk": "^6.0.0",
@@ -28,6 +31,7 @@
 		"@sveltejs/kit": "^3.7.0",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@types/node": "^22.0.0",
+		"pptxgenjs": "^4.0.1",
 		"prettier": "^3.10.2",
 		"prettier-plugin-svelte": "^4.2.0",
 		"svelte": "^5.60.2",

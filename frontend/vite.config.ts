@@ -2,6 +2,12 @@ import { paraglideVitePlugin } from '@inlang/paraglide-js';
 import adapter from '@sveltejs/adapter-node';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
+import { PHOTOS } from './src/lib/site.ts';
+
+// Set only when the photos are at another address, which the security policy must then allow.
+const photoHost = PHOTOS.startsWith('https://')
+	? [new URL(PHOTOS).host as `${string}.${string}`]
+	: [];
 
 export default defineConfig({
 	plugins: [
@@ -17,7 +23,7 @@ export default defineConfig({
 					'default-src': ['self'],
 					'script-src': ['self'],
 					'style-src': ['self', 'unsafe-inline'],
-					'img-src': ['self', 'data:'],
+					'img-src': ['self', 'data:', ...photoHost],
 					'font-src': ['self', 'data:'],
 					'object-src': ['none'],
 					'base-uri': ['self'],

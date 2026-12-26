@@ -11,11 +11,12 @@
 	import { localDay } from '#lib/dates.svelte.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
+	import { PHOTOS } from '#lib/site.ts';
 	import { figure, type Source } from '#lib/types.ts';
 
 	let { data } = $props();
 	const country = $derived(data.country);
-	const folder = $derived(`/photos/${country.slug}`);
+	const folder = $derived(`${PHOTOS}/${country.slug}`);
 	const lead = $derived(country.photos.at(0));
 	const gallery = $derived(country.photos.slice(1));
 	const share = $derived(figure(country.figures, 'christian_share', 2020));
@@ -241,6 +242,7 @@
 					<h2>{m.facts()}</h2>
 					<p class="muted">{m.facts_intro()}</p>
 				</div>
+				<a href={localizeHref(`/countries/${country.slug}/pack`)}>{m.pack_get()}</a>
 				<a href={localizeHref('/facts')}>{m.facts_more()}</a>
 			</div>
 			<FactList facts={country.facts} linkable limit={6} />
