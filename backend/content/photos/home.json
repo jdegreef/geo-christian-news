@@ -429,5 +429,21 @@
       }
     },
     "focus": "48% 45%"
+  },
+  {
+    "file": "japan-oura-church",
+    "width": 1600,
+    "height": 996,
+    "focus": "48% 0%",
+    "credit": "Masoud Akbari (cropped)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oura_Church_-_panoramio.jpg",
+    "languages": {
+      "en": {
+        "alt": "A white church with a green spire rises above trees and palms, at the top of steep steps",
+        "caption": "Oura Church in Nagasaki, Japan"
+      }
+    }
   }
 ]
