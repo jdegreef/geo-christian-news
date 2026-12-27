@@ -7,7 +7,7 @@ test('a reader goes from the home page to a country and compares it', async ({ p
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
 	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
 	await page.getByRole('button', { name: 'Pressure on Christians' }).click();
-	await expect(page.getByText('No score', { exact: true })).toHaveCount(18);
+	await expect(page.getByText('No score', { exact: true })).toHaveCount(27);
 });
 
 test('draft news stays off the page', async ({ page }) => {
@@ -383,7 +383,7 @@ test('a reader browses by region, opens one, and goes on to a country and the ne
 	await expect(groups).toHaveCount(19);
 	// Every country is in a group. One with no page yet opens its day of prayer.
 	await expect(groups.locator('li a')).toHaveCount(199);
-	await expect(page.getByRole('link', { name: 'Senegal' })).toHaveAttribute('href', /\/pray\?day=/);
+	await expect(page.getByRole('link', { name: 'Benin' })).toHaveAttribute('href', /\/pray\?day=/);
 	await page.getByRole('link', { name: 'West Africa' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('West Africa');
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
@@ -413,7 +413,7 @@ test('countries can be grouped by tradition, size and need, and the last leads t
 	await expect(group('All three').getByRole('link', { name: 'Nigeria' })).toBeVisible();
 	await page.goto('/countries?by=nonsense');
 	await expect(page.locator('main li h2').first()).toHaveText('Armenia');
-	await page.goto('/countries/united-states');
+	await page.goto('/countries/zimbabwe');
 	await expect(page.getByRole('link', { name: 'Next: Armenia' })).toBeVisible();
 	await page.goto('/countries/nigeria/history');
 	await page.getByRole('link', { name: /^Next:/ }).click();

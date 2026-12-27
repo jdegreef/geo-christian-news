@@ -1,0 +1,251 @@
+{
+  "iso2": "SN",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 400000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 2.4,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 1.1,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 3.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 96.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 97.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 18931966,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 37.7,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 55.8,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 62.3,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2023,
+      "value": 50.4,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 68.9,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Senegal",
+      "other_names": ["Senegalese"],
+      "headline": "A small church among friends",
+      "summary": "Christians are a small minority in Senegal, where almost everyone is Muslim. Families often include both faiths, and neighbours share each other’s feasts.",
+      "history": [
+        {
+          "label": "15th century",
+          "text": "Portuguese sailors reach the coast, and the first chapels are built.",
+          "topics": ["mission"],
+          "source": "vatican-popenguine"
+        },
+        {
+          "label": "1763",
+          "text": "The island of Gorée has its own parish priest.",
+          "source": "vatican-popenguine"
+        },
+        {
+          "label": "1819",
+          "text": "The Sisters of St Joseph of Cluny come to Senegal and open hospitals.",
+          "topics": ["care", "mission"],
+          "source": "dacb-javouhey"
+        },
+        {
+          "label": "About 1840",
+          "text": "Three young Senegalese men are ordained as Catholic priests in France.",
+          "topics": ["mission"],
+          "source": "dacb-javouhey"
+        },
+        {
+          "label": "1841",
+          "text": "Teaching brothers from France take charge of the public schools.",
+          "topics": ["care"],
+          "source": "dacb-moy"
+        },
+        {
+          "label": "1846",
+          "text": "Missionaries from Gorée found the mission at Dakar.",
+          "topics": ["mission"],
+          "source": "vatican-goree"
+        },
+        {
+          "label": "1888",
+          "text": "The pilgrimage to Popenguine begins.",
+          "topics": ["worship"],
+          "source": "vatican-popenguine"
+        },
+        {
+          "label": "1962",
+          "text": "Hyacinthe Thiandoum becomes the first Senegalese archbishop of Dakar. He becomes a cardinal in 1976.",
+          "source": "dacb-thiandoum"
+        },
+        {
+          "label": "1992",
+          "text": "Pope John Paul II visits. On Gorée he asks heaven’s pardon for the slave trade.",
+          "topics": ["peace"],
+          "source": "vatican-goree"
+        },
+        {
+          "label": "2025",
+          "text": "At Popenguine, the bishop greets Muslim guests and reads to the crowd from the Quran.",
+          "topics": ["neighbours", "worship"],
+          "source": "religion-unplugged-senegal"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Senegal had about 400,000 Christians in 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 2.4% of Senegal’s people in 2020, and Muslims were 97.6%.",
+          "topics": ["neighbours"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 1.1% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Léopold Sédar Senghor, the first president of Senegal, was a Christian.",
+          "topics": ["neighbours"],
+          "source": "religion-unplugged-senegal"
+        },
+        {
+          "text": "Christians and Muslims in Senegal often go to each other’s celebrations.",
+          "topics": ["neighbours"],
+          "source": "religion-unplugged-senegal",
+          "moment": {
+            "prayer": 1,
+            "photo": "gathering-before-the-cross"
+          }
+        },
+        {
+          "text": "Hyacinthe Thiandoum was born in Popenguine, the village of the great pilgrimage.",
+          "source": "dacb-thiandoum"
+        },
+        {
+          "text": "The shrine at Popenguine honours Mary, the mother of Jesus. Catholics have walked there for more than a hundred years.",
+          "topics": ["worship"],
+          "source": "vatican-popenguine",
+          "moment": {
+            "prayer": 0,
+            "photo": "thies-cathedral-inside"
+          }
+        },
+        {
+          "text": "Jesuits in Senegal are setting up a centre for the study of religion and for dialogue between Christians and Muslims.",
+          "topics": ["neighbours"],
+          "source": "vatican-news-senegal",
+          "moment": {
+            "prayer": 1,
+            "photo": "dakar-cathedral-front"
+          }
+        },
+        {
+          "text": "Pierre Boilat, a Senegalese priest, wrote a book about the peoples of Senegal in 1853 and drew the pictures himself.",
+          "source": "dacb-boilat"
+        },
+        {
+          "text": "In 1991, Senegal’s Catholic bishops wrote of real efforts by Christians and Muslims to understand each other.",
+          "topics": ["neighbours"],
+          "source": "vatican-dakar-muslims",
+          "moment": {
+            "prayer": 2,
+            "photo": "dakar-cathedral-inside"
+          }
+        },
+        {
+          "text": "More than a third of Senegal’s people are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Pray for a small church to be joyful, generous and faithful."
+        },
+        {
+          "title": "For friendship",
+          "text": "Thank God for peace between Christians and Muslims. Pray that it would last.",
+          "topics": ["neighbours", "peace"]
+        },
+        {
+          "title": "For families of two faiths",
+          "text": "Pray for love and respect in homes where some are Christian and some are Muslim.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "For the south",
+          "text": "Pray for full and lasting peace in Casamance.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For those at sea",
+          "text": "Pray for fishing families, and for young people who risk dangerous journeys to reach Europe.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For schools and clinics",
+          "text": "Pray for church schools and clinics, which serve people of every faith.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For new believers",
+          "text": "Pray for wisdom, courage and good friends in the faith.",
+          "topics": ["mission"]
+        }
+      ]
+    }
+  }
+}

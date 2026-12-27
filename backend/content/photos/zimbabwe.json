@@ -1,0 +1,153 @@
+[
+  {
+    "file": "epworth-outdoor-worship",
+    "width": 1600,
+    "height": 1200,
+    "focus": "55% 40%",
+    "credit": "René Edward Knupfer-Müller",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Epworth,_KwaChiremba_(Zimbabwe)_-_1.jpg",
+    "languages": {
+      "en": {
+        "alt": "Worshippers in white gathered below large boulders",
+        "caption": "Worship in the open air at Epworth"
+      }
+    }
+  },
+  {
+    "file": "christmas-carol-choir",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Mawakhiwe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_Carol_choir_singing.jpg",
+    "languages": {
+      "en": {
+        "alt": "Women singing Christmas carols on a church stage",
+        "caption": "A choir sings Christmas carols"
+      }
+    }
+  },
+  {
+    "file": "bulawayo-communion",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Mawakhiwe",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Holy_communion_Bread.jpg",
+    "languages": {
+      "en": {
+        "alt": "Deacon carrying a plate of communion bread in a church service",
+        "caption": "Communion bread is shared at a church in Bulawayo"
+      }
+    }
+  },
+  {
+    "file": "mutare-cathedral",
+    "width": 1600,
+    "height": 900,
+    "credit": "Seabifar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mutare_catholic_church.jpg",
+    "languages": {
+      "en": {
+        "alt": "Modern brick church with a cross on the wall",
+        "caption": "The Catholic cathedral in Mutare"
+      }
+    }
+  },
+  {
+    "file": "bulawayo-communion-prayer",
+    "width": 1600,
+    "height": 1276,
+    "credit": "Mawakhiwe",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Church_members_as_they_pray.jpg",
+    "languages": {
+      "en": {
+        "alt": "Rows of worshippers in white hats and collars with heads bowed in prayer",
+        "caption": "Members of a Brethren in Christ church pray during Holy Communion in Bulawayo"
+      }
+    }
+  },
+  {
+    "file": "harare-convention-singers",
+    "width": 1600,
+    "height": 1195,
+    "credit": "FirenziZim",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Her-Chit_worship_team.jpeg",
+    "languages": {
+      "en": {
+        "alt": "A choir in white tops and bright beaded skirts sings and claps on a stage",
+        "caption": "Singers lead worship at a church convention in Harare"
+      }
+    }
+  },
+  {
+    "file": "bulawayo-communion-table",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Mawakhiwe",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Holy_communion_for_Easter_Rituals.jpg",
+    "languages": {
+      "en": {
+        "alt": "Trays of small cups and plates of bread on a white cloth",
+        "caption": "Bread and wine ready for Holy Communion at Easter in Bulawayo"
+      }
+    }
+  },
+  {
+    "file": "serima-mission-church",
+    "width": 1600,
+    "height": 1071,
+    "credit": "Bcm1",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Church,_Serima_Mission.jpg",
+    "languages": {
+      "en": {
+        "alt": "A wide pale church with a round bell tower seen between pine trees",
+        "caption": "Saint Mary’s Church at Serima Mission"
+      }
+    }
+  },
+  {
+    "file": "mutare-methodist-church",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Fritz Joubert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mutare_St_Andrews_Methodist_church.jpg",
+    "languages": {
+      "en": {
+        "alt": "A pale green church with a domed tower on a town street",
+        "caption": "Saint Andrew’s Methodist Church in Mutare"
+      }
+    }
+  },
+  {
+    "file": "harare-our-lady-wayside",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Runopanwarudo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_the_Wayside_Mt_Pleasant_Front.jpg",
+    "languages": {
+      "en": {
+        "alt": "A long red-brick church beside a lawn",
+        "caption": "Our Lady of the Wayside, a Catholic church in Harare"
+      }
+    }
+  }
+]
