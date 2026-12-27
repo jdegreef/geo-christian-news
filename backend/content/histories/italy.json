@@ -1,0 +1,202 @@
+{
+  "en": {
+    "summary": "Rome has been a centre of the church since the days of Peter and Paul. Italy’s story is about popes, monks and reformers, and also about a small minority that kept its faith in the mountains.",
+    "chapters": [
+      {
+        "period": "1st century",
+        "title": "Peter and Paul in Rome",
+        "photo": "rome-st-paul-outside-the-walls",
+        "passages": [
+          {
+            "text": "Paul wrote to the Christians of Rome, and later came there as a prisoner. Ancient tradition agrees that he died there as a martyr, and that Peter did too, under the emperor Nero. The New Testament does not describe their deaths.",
+            "sources": [
+              "vatican-paul"
+            ]
+          },
+          {
+            "text": "The first clear witness is a letter from the church in Rome, written about 30 years later. An early Roman priest named Gaius could point to their tombs, at the Vatican and on the road to Ostia.",
+            "sources": [
+              "vatican-paul"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "374 to 604",
+        "title": "Bishops in a falling empire",
+        "passages": [
+          {
+            "text": "Ambrose governed northern Italy for the emperor. The people of Milan called for him as their bishop before he had even been baptised. His church’s faith and singing helped to lead Augustine of Hippo to Christ.",
+            "sources": [
+              "vatican-ambrose"
+            ]
+          },
+          {
+            "text": "Leo the Great met Attila the Hun in 452 and persuaded him to turn back. In 455 he could not keep the Vandals out of Rome, but the city was not burned. His teaching on Christ shaped the Council of Chalcedon.",
+            "sources": [
+              "vatican-leo-great",
+              "ct-chalcedon"
+            ]
+          },
+          {
+            "text": "Gregory the Great became pope in 590, in a time of flood, famine and plague. He made peace with the Lombards, who had invaded Italy, and sent missionaries to England.",
+            "sources": [
+              "vatican-gregory"
+            ]
+          },
+          {
+            "text": "Benedict of Norcia left his studies in Rome to live alone in a cave at Subiaco. In 529 he settled at Monte Cassino. The Rule he wrote for monks spread across Europe.",
+            "sources": [
+              "vatican-benedict"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1179 to 1380",
+        "title": "Poverty and reform",
+        "photo": "assisi-san-francesco",
+        "passages": [
+          {
+            "text": "The Waldensians began with Valdes, a merchant of Lyon who gave up his wealth to preach to the poor. The church told them not to preach without permission. They refused, and were banned in 1184. They spread into Piedmont and Lombardy.",
+            "sources": [
+              "wcc-waldensian"
+            ]
+          },
+          {
+            "text": "Francis of Assisi, a cloth merchant’s son, also chose poverty and preaching. He took his plan to Pope Innocent III in 1209 and was welcomed. Clare of Assisi followed the same path, and the Poor Clares began with her.",
+            "sources": [
+              "vatican-francis"
+            ]
+          },
+          {
+            "text": "In 1219, at a time of war between Christians and Muslims, Francis went to speak with the sultan Malik al-Kamil. The chronicles say that he was received kindly.",
+            "sources": [
+              "vatican-francis"
+            ]
+          },
+          {
+            "text": "Catherine of Siena learned to write only as an adult, yet she advised rulers and popes. She urged Pope Gregory XI to leave Avignon and come back to Rome. In 1970 she was named a Doctor of the Church.",
+            "sources": [
+              "vatican-catherine"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1655 to 1848",
+        "title": "The Waldensian valleys",
+        "passages": [
+          {
+            "text": "By the 1600s the Waldensians lived in a few Alpine valleys in Piedmont. At Easter 1655 the Duke of Savoy’s forces, with French troops, attacked them. One history counts 1,712 dead. The news shocked Protestant Europe.",
+            "sources": [
+              "ct-waldensians"
+            ]
+          },
+          {
+            "text": "In 1686 the duke ordered their churches burned and their worship ended. Thousands died in fighting or in prison, and the survivors went into exile. In 1689 they fought their way home, an event they call the Glorious Return.",
+            "sources": [
+              "ct-waldensians"
+            ]
+          },
+          {
+            "text": "They were kept within their valleys until 1848, when they were given civil and religious freedom.",
+            "sources": [
+              "wcc-waldensian"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1861 to 1945",
+        "title": "One nation, one state church",
+        "photo": "messina-cathedral-choir",
+        "passages": [
+          {
+            "text": "Italy became one kingdom in 1861 and took Rome from the pope in 1870. The quarrel lasted until 1929, when the Lateran Pacts created Vatican City. They also confirmed Catholicism as the only religion of the state.",
+            "sources": [
+              "wcc-italy",
+              "vatican-lateran"
+            ]
+          },
+          {
+            "text": "Baptist and Methodist missions had grown up in the new Italy. Under Fascism these churches met great difficulty. The Baptist theological school was closed in 1932, and in 1935 the government issued an order against Pentecostals.",
+            "sources": [
+              "wcc-baptist-italy",
+              "wcc-methodist-italy",
+              "ef-italy-freedom"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1958 to today",
+        "title": "Council, pardon and new neighbours",
+        "photo": "venice-grand-canal",
+        "passages": [
+          {
+            "text": "Pope John XXIII, a sharecropper’s son, was 76 when he was elected. He surprised the church by calling the Second Vatican Council. It met in Rome from 1962 to 1965 and opened the way to worship in people’s own languages.",
+            "sources": [
+              "vatican-john-xxiii",
+              "vn-vatican-ii"
+            ]
+          },
+          {
+            "text": "Waldensians and Methodists joined in 1975. Catholicism stopped being the state religion in 1984. In 2015 Pope Francis visited the Waldensians in Turin and asked them to forgive what Catholics had done to them.",
+            "sources": [
+              "wcc-waldensian",
+              "wcc-italy",
+              "vatican-waldensians"
+            ]
+          },
+          {
+            "text": "Immigrants from Africa, Asia and Latin America are changing the churches. Minority churches still ask for a general law on religious freedom.",
+            "sources": [
+              "wcc-waldensian",
+              "wcc-baptist-italy",
+              "ef-italy-freedom"
+            ]
+          },
+          {
+            "text": "The Christian share of the population fell from 88.5% in 2010 to 80.5% in 2020.",
+            "sources": [
+              "pew-composition"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Ambrose of Milan",
+        "years": "About 340 to 397",
+        "text": "Governor turned bishop, whose preaching and example touched Augustine of Hippo.",
+        "source": "vatican-ambrose"
+      },
+      {
+        "name": "Francis of Assisi",
+        "years": "1181 or 1182 to 1226",
+        "text": "Gave up wealth to live and preach in poverty, and drew many others to do the same.",
+        "source": "vatican-francis"
+      },
+      {
+        "name": "Catherine of Siena",
+        "years": "1347 to 1380",
+        "text": "A lay Dominican who called church leaders to reform.",
+        "source": "vatican-catherine"
+      },
+      {
+        "name": "Joshua Gianavello",
+        "years": "",
+        "text": "Led the Waldensian defence of the valleys in 1655, and was later forced into exile.",
+        "source": "ct-waldensians"
+      },
+      {
+        "name": "John XXIII",
+        "years": "1881 to 1963",
+        "text": "The pope who called the Second Vatican Council.",
+        "source": "vatican-john-xxiii"
+      }
+    ]
+  }
+}

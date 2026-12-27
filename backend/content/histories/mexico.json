@@ -1,0 +1,173 @@
+{
+  "en": {
+    "summary": "Christianity came to Mexico with conquest. Indigenous Christians made it their own, and faith later survived a bitter struggle between church and state. Today the country has one of the largest Christian populations in the world.",
+    "chapters": [
+      {
+        "period": "1519 to 1540s",
+        "title": "Conquest and mass baptism",
+        "photo": "mexico-city-santiago-tlatelolco",
+        "passages": [
+          {
+            "text": "Four clergy came with Hernán Cortés in 1519. In 1524 twelve Franciscans arrived to preach, led by Martín de Valencia. They were few, and at first they did not know the languages.",
+            "sources": [
+              "mx-lengua"
+            ]
+          },
+          {
+            "text": "Millions of Indigenous people were baptised in the years after the conquest. The friars called it a great turning to God. The historian Ryan Crewe says the causes were mixed: alliances with rulers, the violent destruction of the old religion, and the hope that the missions would protect people from slavery and from Spanish settlers.",
+            "sources": [
+              "mx-colon"
+            ]
+          },
+          {
+            "text": "Indigenous Christians did much of the teaching, as interpreters and helpers. Some confessed their sins with painted pictures. Picture catechisms made for teaching still survive.",
+            "sources": [
+              "mx-lengua"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1531",
+        "title": "Juan Diego and Guadalupe",
+        "photo": "mexico-city-guadalupe-church",
+        "passages": [
+          {
+            "text": "By tradition, Mary appeared in December 1531 to Juan Diego, a Christian of the Chichimeca people, at Tepeyac near Mexico City. The oldest Indigenous account, the Nican Mopohua, was written in Nahuatl in 1556.",
+            "sources": [
+              "vatican-juan-diego"
+            ]
+          },
+          {
+            "text": "The image kept at the shrine shows a woman with Indigenous features and dress. Little is known about Juan Diego’s life before his conversion. He was made a saint in 2002.",
+            "sources": [
+              "vatican-juan-diego"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1524 to 1585",
+        "title": "Whose language?",
+        "photo": "puebla-chapel-of-the-rosary",
+        "passages": [
+          {
+            "text": "Church leaders had to choose which language to teach in. Martín de Valencia first wanted everyone to learn Spanish. By 1532 he was praising friars who preached in the people’s own languages.",
+            "sources": [
+              "mx-lengua"
+            ]
+          },
+          {
+            "text": "Three councils of bishops, in 1555, 1565 and 1585, told priests to learn local languages, and allowed for Spanish too. So both lived side by side in the church. They also wanted trusted Indigenous Christians to teach where there was no priest.",
+            "sources": [
+              "mx-lengua"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1821 to 1930",
+        "title": "New nation, new churches",
+        "photo": "mexico-city-methodist-church",
+        "passages": [
+          {
+            "text": "Mexico became independent in 1821. Protestant missions came later in the 19th century.",
+            "sources": [
+              "wcc-mexico"
+            ]
+          },
+          {
+            "text": "A Mexican began the Methodist work. He was converted in the United States and came home in 1871 to share his faith. Missionaries followed in 1873. The Methodist Church of Mexico has governed itself since 1930.",
+            "sources": [
+              "wcc-methodist-mexico"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1926 to 1938",
+        "title": "Church and state at war",
+        "passages": [
+          {
+            "text": "Governments after the Mexican Revolution set out to break the power of the Catholic Church. Priests were arrested or expelled, churches were closed and images were burned.",
+            "sources": [
+              "mx-martyrs"
+            ]
+          },
+          {
+            "text": "Many Catholics rose up in arms in the Cristero War of 1926 to 1929. Historians still disagree about what drove it. Some point to faith, and others to material and political interests.",
+            "sources": [
+              "mx-martyrs",
+              "mx-cris"
+            ]
+          },
+          {
+            "text": "Violence came from both sides. In the 1930s one priest was killed in front of children who had come for a catechism lesson. Catholic militants, for their part, lynched people and killed rural teachers.",
+            "sources": [
+              "mx-martyrs"
+            ]
+          },
+          {
+            "text": "After 1929 the bishops openly rejected violence. Many priests and lay people had always chosen other ways, such as secret Masses, petitions, and campaigns by women and young people.",
+            "sources": [
+              "mx-martyrs"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1979 to today",
+        "title": "A changing Christian country",
+        "photo": "oaxaca-santo-domingo",
+        "passages": [
+          {
+            "text": "John Paul II celebrated Mass at the Basilica of Guadalupe in 1979. In 2000 he declared Cristóbal Magallanes and 24 companions saints. They were 22 priests and three lay men, killed in the persecutions of the early 20th century.",
+            "sources": [
+              "vatican-guadalupe",
+              "vatican-mexico-martyrs"
+            ]
+          },
+          {
+            "text": "Mexico had about 113 million Christians in 2020, the third-largest number in the world.",
+            "sources": [
+              "pew-global-change"
+            ]
+          },
+          {
+            "text": "In the 2020 census 77.7% of people were Catholic and 11.2% were Protestant or evangelical. The Presbyterian Church is the largest Protestant church, and there is a Union of Evangelical Indigenous Churches.",
+            "sources": [
+              "census-mexico-2020",
+              "wcc-mexico"
+            ]
+          },
+          {
+            "text": "In 2016 Pope Francis was expected to authorise the use of Indigenous languages in the Mass, nearly 500 years after the first friars began to learn them.",
+            "sources": [
+              "mx-pew"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Martín de Valencia",
+        "years": "",
+        "text": "Led the first twelve Franciscans to Mexico in 1524.",
+        "source": "mx-lengua"
+      },
+      {
+        "name": "Juan Diego",
+        "years": "1474 to 1548",
+        "text": "An Indigenous Christian whose story is at the heart of the shrine of Guadalupe.",
+        "source": "vatican-juan-diego"
+      },
+      {
+        "name": "Cristóbal Magallanes",
+        "years": "",
+        "text": "A priest killed in the persecutions of the early 20th century, and made a saint in 2000 with 24 others.",
+        "source": "vatican-mexico-martyrs"
+      }
+    ]
+  }
+}
