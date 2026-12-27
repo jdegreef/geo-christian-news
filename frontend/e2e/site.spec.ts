@@ -434,6 +434,9 @@ test('a topic gathers facts, history and prayer from many countries', async ({ p
 	await expect(page).toHaveURL(/\/countries\/india#pray$/);
 	await page.goto('/topics/persecution');
 	await expect(page.locator('#ranking li').first()).toContainText('North Korea');
+	const dates = await page.locator('#history li > b').allTextContents();
+	expect(dates.indexOf('Soviet years')).toBeGreaterThan(dates.indexOf('1915'));
+	expect(dates.indexOf('Soviet years')).toBeLessThan(dates.indexOf('1921'));
 	expect((await page.goto('/topics/nonsense'))?.status()).toBe(404);
 	const sitemap = await (await request.get('/sitemap.xml')).text();
 	expect(sitemap).not.toMatch(/\/(topics|regions)/);
