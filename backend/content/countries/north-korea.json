@@ -1,0 +1,284 @@
+{
+  "iso2": "KP",
+  "figures": [
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 0.4,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 0.4,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 97,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 0.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 26571036,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 18.9,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 64.2,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 73.7,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "North Korea",
+      "other_names": [
+        "North Korean",
+        "North Koreans",
+        "DPRK",
+        "Pyongyang"
+      ],
+      "headline": "A hidden church in a land once known for revival",
+      "summary": "Pyongyang was once a centre of Christian life in Asia. Today believers can worship only in secret, and being found with a Bible can mean prison or worse. Nobody knows how many there are.",
+      "history": [
+        {
+          "label": "1887",
+          "text": "The first Korean New Testament is completed under the missionary John Ross. A church begins to grow before missionaries can travel widely in the country.",
+          "topics": [
+            "bible",
+            "mission"
+          ],
+          "source": "bu-ross"
+        },
+        {
+          "label": "1893",
+          "text": "Missionaries open a station in Pyongyang. By October they report a growing church.",
+          "topics": [
+            "mission"
+          ],
+          "source": "bu-moffett"
+        },
+        {
+          "label": "1900",
+          "text": "A church building is finished in Pyongyang, and a Christian academy opens.",
+          "topics": [
+            "growth"
+          ],
+          "source": "bu-moffett"
+        },
+        {
+          "label": "1907",
+          "text": "Revival begins at a Bible study course in Pyongyang and spreads across Korea.",
+          "topics": [
+            "worship",
+            "growth"
+          ],
+          "source": "ct-pyongyang"
+        },
+        {
+          "label": "1938",
+          "text": "Mission schools in Pyongyang close after a dispute over ceremonies at shrines, under Japanese rule.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "bu-moffett"
+        },
+        {
+          "label": "1945",
+          "text": "About 500,000 Christians live in the North.",
+          "source": "ct-north-korea"
+        },
+        {
+          "label": "1950–1953",
+          "text": "During the Korean War many Christians flee south. Afterwards the government campaigns against Christians, and the church goes underground.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-north-korea"
+        },
+        {
+          "label": "1990s",
+          "text": "In a time of famine, many North Koreans find help in churches in China. Some take their new faith home.",
+          "topics": [
+            "care",
+            "mission"
+          ],
+          "source": "od-north-korea"
+        },
+        {
+          "label": "2020",
+          "text": "A new law against “reactionary thought” bans the Bible.",
+          "topics": [
+            "persecution",
+            "bible"
+          ],
+          "source": "od-north-korea"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Open Doors places North Korea first on its 2026 list of countries where Christians face the most persecution, with 97 points out of 100.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "open-doors-2026",
+          "moment": {
+            "prayer": 0,
+            "photo": "pyongyang-river-morning"
+          }
+        },
+        {
+          "text": "Nobody can count the Christians of North Korea. United Nations estimates run from 200,000 to 400,000. One research centre says 100,000.",
+          "source": "irf-north-korea"
+        },
+        {
+          "text": "Pew puts Christians at 0.4% of North Korea’s people in 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Pyongyang had so many Christians in the early 1900s that it was called the “Jerusalem of the East”.",
+          "topics": [
+            "growth"
+          ],
+          "source": "od-north-korea"
+        },
+        {
+          "text": "Worshippers in Pyongyang prayed aloud all together in 1907. A missionary compared the sound to the falling of many waters.",
+          "topics": [
+            "worship"
+          ],
+          "source": "ct-pyongyang",
+          "moment": {
+            "prayer": 6,
+            "photo": "pyongyang-taedong-bridges"
+          }
+        },
+        {
+          "text": "Meeting for worship is almost impossible today, Open Doors reports. It can happen only in secret.",
+          "topics": [
+            "persecution",
+            "worship"
+          ],
+          "source": "od-north-korea"
+        },
+        {
+          "text": "Pyongyang has a few churches under state control: three Protestant, one Catholic and one Russian Orthodox.",
+          "topics": [
+            "worship"
+          ],
+          "source": "irf-north-korea",
+          "moment": {
+            "prayer": 0,
+            "photo": "pyongyang-chilgol-church"
+          }
+        },
+        {
+          "text": "Officials have repeatedly warned people not to read the Bible.",
+          "topics": [
+            "bible",
+            "persecution"
+          ],
+          "source": "irf-north-korea",
+          "moment": {
+            "prayer": 4,
+            "photo": "pyongyang-korean-bible"
+          }
+        },
+        {
+          "text": "Christians and their descendants are placed in a “hostile” class, Open Doors reports.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-north-korea"
+        },
+        {
+          "text": "An estimated 80,000 to 120,000 people are held in North Korea’s prisons and labour camps. Many are Christians.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "uscirf-north-korea-2026"
+        },
+        {
+          "text": "Of about 15,000 people who escaped and were interviewed, nearly all said that religious activity is not tolerated.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "uscirf-north-korea-2025"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the hidden church",
+          "text": "Pray for believers who can only whisper their prayers. Ask God to let them know they are not forgotten.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For prisoners",
+          "text": "Pray for all who are held in prisons and labour camps. Ask God to keep them alive, and to set them free.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For families",
+          "text": "Pray for families divided by the border, who have waited many years to meet.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For daily bread",
+          "text": "Pray for those who are hungry, above all children and the old.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For the Bible",
+          "text": "Pray that people would hear the words of Jesus, even where his book is banned.",
+          "topics": [
+            "bible"
+          ]
+        },
+        {
+          "title": "For those who escape",
+          "text": "Pray for people who have fled, and for the churches that welcome them.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray that those who rule would turn from fear and cruelty, and that Korea would find peace.",
+          "topics": [
+            "peace"
+          ]
+        }
+      ]
+    }
+  }
+}

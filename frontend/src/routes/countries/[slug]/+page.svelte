@@ -15,15 +15,15 @@
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
-	import { figure, type Source } from '#lib/types.ts';
+	import { hundred } from '#lib/slides/pack.ts';
+	import type { Source } from '#lib/types.ts';
 
 	let { data } = $props();
 	const country = $derived(data.country);
 	const folder = $derived(`${PHOTOS}/${country.slug}`);
 	const lead = $derived(country.photos.at(0));
 	const gallery = $derived(country.photos.slice(1));
-	const share = $derived(figure(country.figures, 'christian_share', 2020));
-	const muslims = $derived(figure(country.figures, 'muslim_share', 2020));
+	const people = $derived(hundred(country));
 
 	const number = $derived(new Intl.NumberFormat(getLocale(), { notation: 'compact' }));
 	const order = ['christians', 'christian_share', 'christian_growth', 'muslim_growth'];
@@ -174,9 +174,9 @@
 	<div class="col">
 		<div class="section-head"><h2>{m.numbers()}</h2></div>
 		<div class="numbers">
-			{#if share && muslims}
+			{#if people}
 				<div class="card people">
-					<HundredPeople name={country.name} christian={share.value} muslim={muslims.value} />
+					<HundredPeople name={country.name} christian={people[0].value} muslim={people[1].value} />
 				</div>
 			{/if}
 			{@render tiles(numbers)}

@@ -1,0 +1,309 @@
+{
+  "iso2": "ER",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 1500000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 46.7,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 46.1,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 90,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 47.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 51.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 51.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 3607003,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 37.6,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 34.5,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2020,
+      "value": 14.3,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 68.9,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Eritrea",
+      "other_names": [
+        "Eritrean",
+        "Eritreans",
+        "Asmara"
+      ],
+      "headline": "An ancient church, and many believers in prison",
+      "summary": "The faith came to Eritrea through its Red Sea port in the fourth century. Nearly half its people are Christian, most of them Orthodox. Since 2002 only four faith groups have been allowed, and many other Christians have been jailed.",
+      "history": [
+        {
+          "label": "329",
+          "text": "By tradition the church is founded under Frumentius, its first bishop. Traders had already brought the faith to the port of Adulis.",
+          "topics": [
+            "mission"
+          ],
+          "source": "wcc-eritrea-orthodox"
+        },
+        {
+          "label": "1866",
+          "text": "Three Swedish Lutheran missionaries land at Massawa.",
+          "topics": [
+            "mission"
+          ],
+          "source": "sweden-eritrea"
+        },
+        {
+          "label": "1886",
+          "text": "The Swedish mission starts to print. It makes parts of the Bible and hymn books in Tigre, Tigrinya and Kunama.",
+          "topics": [
+            "bible"
+          ],
+          "source": "sweden-eritrea"
+        },
+        {
+          "label": "1993",
+          "text": "Eritrea becomes independent. The Coptic Church agrees that its Orthodox church should be too.",
+          "source": "cnewa-eritrea"
+        },
+        {
+          "label": "1998",
+          "text": "Philippos becomes the first patriarch of the Eritrean Orthodox Church.",
+          "source": "cnewa-eritrea"
+        },
+        {
+          "label": "2002",
+          "text": "The government closes evangelical churches.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "cdi-eritrea"
+        },
+        {
+          "label": "2007",
+          "text": "A new patriarch replaces Antonios, who had been in dispute with the government.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "cnewa-eritrea"
+        },
+        {
+          "label": "2019",
+          "text": "The government takes over 22 Catholic health centres.",
+          "topics": [
+            "care",
+            "persecution"
+          ],
+          "source": "vn-eritrea-clinics"
+        },
+        {
+          "label": "2023",
+          "text": "Thirteen Christian prisoners are set free after ten years.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "cdi-eritrea"
+        },
+        {
+          "label": "2025",
+          "text": "The Eritrean Orthodox Church enthrones its sixth patriarch.",
+          "source": "wcc-eritrea"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Eritrea is almost evenly divided. In 2020, 46.7% of its people were Christian and 51.7% Muslim.",
+          "topics": [
+            "neighbours"
+          ],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 4,
+            "photo": "asmara-enda-mariam-cathedral"
+          }
+        },
+        {
+          "text": "Open Doors counts about 1.7 million Christians in Eritrea, 44% of the people (2026).",
+          "source": "od-eritrea"
+        },
+        {
+          "text": "The Eritrean Orthodox Church reports 2 million members and 1,500 congregations.",
+          "topics": [
+            "growth"
+          ],
+          "source": "wcc-eritrea-orthodox"
+        },
+        {
+          "text": "Four groups are recognised in Eritrea: the Orthodox, Catholic and Lutheran churches, and Sunni Islam.",
+          "topics": [
+            "neighbours"
+          ],
+          "source": "od-eritrea"
+        },
+        {
+          "text": "Evangelical, Pentecostal and Baptist churches face the harshest treatment in Eritrea, Open Doors reports.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-eritrea"
+        },
+        {
+          "text": "About 350 Christians were in prison in Eritrea in 2024, by one estimate. Others say up to 1,000.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "cdi-eritrea",
+          "moment": {
+            "prayer": 0,
+            "photo": "qohaito-canyon"
+          }
+        },
+        {
+          "text": "Two Eritrean pastors arrested in 2004 were still in prison twenty years later. They had not been given a trial.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "cdi-eritrea"
+        },
+        {
+          "text": "Open Doors places Eritrea fifth on its 2026 list of countries where Christians face the most persecution. Its score, 90, is its highest so far.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Eritrea has 22 Orthodox monasteries.",
+          "topics": [
+            "worship"
+          ],
+          "source": "cnewa-eritrea",
+          "moment": {
+            "prayer": 2,
+            "photo": "massawa-orthodox-cathedral"
+          }
+        },
+        {
+          "text": "The Catholic health centres taken over in 2019 had cared for people of every faith.",
+          "topics": [
+            "care",
+            "neighbours"
+          ],
+          "source": "vn-eritrea-clinics",
+          "moment": {
+            "prayer": 5,
+            "photo": "asmara-catholic-cathedral"
+          }
+        },
+        {
+          "text": "The first Eritrean Orthodox church in Europe was consecrated in London in 1997.",
+          "topics": [
+            "mission"
+          ],
+          "source": "cnewa-eritrea"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For those in prison",
+          "text": "Remember Christians who are held without trial, as if you were there with them. Pray that the doors would open.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For their families",
+          "text": "Pray for husbands, wives and children who have waited for many years.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For the Orthodox Church",
+          "text": "Thank God for an old church that still prays and fasts. Pray for its patriarch, priests and monks.",
+          "topics": [
+            "worship"
+          ]
+        },
+        {
+          "title": "For young people",
+          "text": "Many young Eritreans must give years of national service, and many leave. Pray for their safety and hope.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For unity",
+          "text": "Pray that Christians of every church would stand by one another.",
+          "topics": [
+            "unity"
+          ]
+        },
+        {
+          "title": "For the sick",
+          "text": "Pray for good care for all who are ill, and for those who once served in church clinics.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For freedom",
+          "text": "Pray for a government that is just and unafraid, and for freedom to worship.",
+          "topics": [
+            "peace",
+            "persecution"
+          ]
+        }
+      ]
+    }
+  }
+}

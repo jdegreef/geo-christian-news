@@ -1,0 +1,92 @@
+[
+  {
+    "file": "karachi-st-patricks-cathedral",
+    "width": 1600,
+    "height": 978,
+    "credit": "Mohammad Osama Anwer",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St._Patrick%27s_Cathedral_by_M.Osama_Anwer_@shutterupphotography.jpg",
+    "languages": {
+      "en": {
+        "alt": "Cathedral with two spires behind a white marble monument and steps",
+        "caption": "St. Patrick’s Cathedral in Karachi"
+      }
+    }
+  },
+  {
+    "file": "lahore-sacred-heart-cathedral",
+    "width": 1600,
+    "height": 1166,
+    "credit": "Sarajil",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_Sacred_Heart.jpg",
+    "languages": {
+      "en": {
+        "alt": "Red-brick cathedral with two pointed towers",
+        "caption": "The Sacred Heart Cathedral in Lahore"
+      }
+    }
+  },
+  {
+    "file": "rawalpindi-christ-church",
+    "width": 1280,
+    "height": 729,
+    "credit": "G mustafa",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Beautiful_Christ_Church,_Rawalpindi.jpg",
+    "languages": {
+      "en": {
+        "alt": "Bright red church among green trees, seen from above",
+        "caption": "Christ Church in Rawalpindi"
+      }
+    }
+  },
+  {
+    "file": "lahore-cathedral-of-the-resurrection",
+    "width": 1280,
+    "height": 853,
+    "credit": "Horizan123",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Spring_begins_-_Cathedral_Church_of_the_Resurrection,_Lahore.jpg",
+    "languages": {
+      "en": {
+        "alt": "Two square brick towers seen through bare branches",
+        "caption": "The Cathedral Church of the Resurrection in Lahore"
+      }
+    }
+  },
+  {
+    "file": "karachi-holy-trinity-window",
+    "width": 1280,
+    "height": 853,
+    "credit": "Marizz16",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brightening_the_faith_-_Holy_Trinity_Cathedral.jpg",
+    "languages": {
+      "en": {
+        "alt": "Three stained glass windows shining in a dark church",
+        "caption": "A window in Holy Trinity Cathedral, Karachi"
+      }
+    }
+  },
+  {
+    "file": "karachi-holy-trinity-door",
+    "width": 1280,
+    "height": 853,
+    "credit": "Marizz16",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_door_of_faith_-_Holy_Trinity_Cathedral.jpg",
+    "languages": {
+      "en": {
+        "alt": "Wooden door under carved stone arches with plants beside it",
+        "caption": "The door of Holy Trinity Cathedral, Karachi"
+      }
+    }
+  }
+]

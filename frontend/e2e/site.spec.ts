@@ -460,7 +460,7 @@ test('countries can be grouped by tradition, size and need, and the last leads t
 	await expect(group('All three').getByRole('link', { name: 'Nigeria' })).toBeVisible();
 	await page.goto('/countries?by=nonsense');
 	await expect(page.locator('main li h2').first()).toHaveText('Armenia');
-	await page.goto('/countries/united-states');
+	await page.goto('/countries/yemen');
 	await expect(page.getByRole('link', { name: 'Next: Armenia' })).toBeVisible();
 	await page.goto('/countries/nigeria/history');
 	await page.getByRole('link', { name: /^Next:/ }).click();
