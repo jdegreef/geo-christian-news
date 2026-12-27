@@ -1,0 +1,81 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "cape-town-table-mountain",
+    "capital": "Pretoria",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "A country with a hole in it",
+        "text": "South Africa is at the very bottom of Africa. Another whole country, called Lesotho, is inside it!",
+        "source": "natural-earth",
+        "question": "Which country is inside South Africa?",
+        "answers": [
+          "Brazil",
+          "Lesotho",
+          "Canada"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "nature",
+        "title": "Thousands of flowers",
+        "text": "Near the Cape there are about 9,000 kinds of plant. Most of them grow nowhere else in the world.",
+        "source": "unesco-cape-floral",
+        "question": "Where else do most of these plants grow?",
+        "answers": [
+          "Nowhere else",
+          "In every garden",
+          "Under the sea"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "bible",
+        "title": "The book in the sheepskin",
+        "text": "Magdalena Tikhuie was one of the Khoi people. She read the New Testament with her friends under a pear tree. She kept it safe, wrapped in sheepskin, until new teachers came many years later.",
+        "source": "dacb-tikhuie",
+        "photo": "genadendal-church",
+        "question": "What did Magdalena wrap in sheepskin?",
+        "answers": [
+          "Apples",
+          "A kitten",
+          "Her New Testament"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "Ntsikana’s hymns",
+        "text": "Ntsikana was a Xhosa man who loved God. He made the first hymns in the Xhosa language. He told people about God using words they knew well.",
+        "source": "dacb-ntsikana",
+        "question": "What did Ntsikana make?",
+        "answers": [
+          "Shoes",
+          "Hymns",
+          "Ships"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "person",
+        "title": "A prize for peace",
+        "text": "Albert Luthuli was a Zulu chief who served in his church. In his day the law in South Africa was unfair to Black people. He worked to change it, and he won a famous prize for peace.",
+        "source": "dacb-luthuli",
+        "question": "What was Albert Luthuli’s prize for?",
+        "answers": [
+          "Swimming",
+          "Cooking",
+          "Peace"
+        ],
+        "answer": 2
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of South Africa, and for all its flowers. Thank you for people who worked to make the law fair. Help us to treat everyone as your child. Amen.",
+    "talk": [
+      "Magdalena kept her book safe because she loved it. What do you keep safe?",
+      "Have you ever seen something unfair? What could you do about it?"
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "seoul-bukchon",
+    "capital": "Seoul",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Sea on three sides",
+        "text": "South Korea is in Asia. It has the sea on three sides. Its only neighbour by land is North Korea.",
+        "source": "natural-earth",
+        "question": "Which country is South Korea’s neighbour by land?",
+        "answers": [
+          "North Korea",
+          "Spain",
+          "Mexico"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "nature",
+        "title": "A volcano island",
+        "text": "Jeju is an island made by a volcano. Hot, runny rock once poured through it and left long caves behind. The highest mountain in South Korea is there too.",
+        "source": "unesco-jeju",
+        "question": "What made the island of Jeju?",
+        "answers": [
+          "A volcano",
+          "A giant whale",
+          "A storm of snow"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "church",
+        "title": "It began with books",
+        "text": "People in Korea read about Jesus in books before any missionaries came to live there. In 1784 a man called Yi Seung-hun was baptised. He came home and baptised his friends.",
+        "source": "ct-korea",
+        "question": "How did people in Korea first learn about Jesus?",
+        "answers": [
+          "From the radio",
+          "From books",
+          "From a parrot"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "bible",
+        "title": "Carrying Luke home",
+        "text": "Suh Sang-ryun had the Gospel of Luke in Korean. He carried it to his home town, so that people there could read it.",
+        "source": "ct-korea",
+        "question": "What did Suh Sang-ryun carry home?",
+        "answers": [
+          "A piano",
+          "A big fish",
+          "The Gospel of Luke"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "A new name",
+        "text": "Some Korean women travelled a long way to teach the Bible. One of them was Kim Gang. When she was baptised she got a new name, Dorcas. She travelled through the mountains to teach.",
+        "source": "ct-korea",
+        "question": "What was Kim Gang’s new name?",
+        "answers": [
+          "Dorcas",
+          "Goliath",
+          "Moses"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "church",
+        "title": "From a tent",
+        "text": "In 1958 a church in Seoul began in a tent. Thirty years later more than 500,000 people belonged to it!",
+        "source": "pew-pentecostal-korea",
+        "photo": "seoul-yoido-cross",
+        "question": "Where did the church begin?",
+        "answers": [
+          "In a palace",
+          "In a tent",
+          "On a boat"
+        ],
+        "answer": 1
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of South Korea. Please bring peace between North Korea and South Korea. Be with people in the North who love you in secret. Help children who are tired from hard work at school. Amen.",
+    "talk": [
+      "Suh Sang-ryun took a Gospel to his friends. Which story of Jesus would you share?",
+      "A big church began in a tent. What else starts small and grows?"
+    ]
+  }
+}
