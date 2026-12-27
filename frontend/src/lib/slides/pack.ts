@@ -168,11 +168,14 @@ function numbersSlide(country: Country): Slide {
 	};
 }
 
-/** The two figures behind "if it were 100 people", or nothing if either is missing. */
+/**
+ * The two figures behind "if it were 100 people". Nothing if either is missing, or if Christians
+ * are so few that they would round to none: a small church is not no church.
+ */
 export function hundred({ figures }: Country): [share: Figure, muslims: Figure] | undefined {
 	const share = figure(figures, 'christian_share', 2020);
 	const muslims = figure(figures, 'muslim_share', 2020);
-	return share && muslims && [share, muslims];
+	return share && muslims && Math.round(share.value) > 0 ? [share, muslims] : undefined;
 }
 
 function hundredSlide(country: Country): Slide[] {

@@ -1,0 +1,331 @@
+{
+  "iso2": "PK",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 3100000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 1.3,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 1.0,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 87,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 1.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 96.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 96.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 255219554,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 36.2,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 39.5,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 57.3,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2025,
+      "value": 60.9,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 67.8,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Pakistan",
+      "other_names": [
+        "Pakistani",
+        "Pakistanis",
+        "Punjab",
+        "Lahore",
+        "Karachi"
+      ],
+      "headline": "A singing church among the poorest of the poor",
+      "summary": "More than three million Christians live in Pakistan. Most come from families who were at the bottom of society when they turned to Christ in the 1800s. They are known for singing the Psalms in Punjabi, and they live with real danger.",
+      "history": [
+        {
+          "label": "1595",
+          "text": "Jesuits at the court of the Mughal emperor Akbar in Lahore baptise their first converts.",
+          "topics": [
+            "mission"
+          ],
+          "source": "webster-punjab"
+        },
+        {
+          "label": "1855",
+          "text": "Andrew Gordon begins a mission at Sialkot.",
+          "topics": [
+            "mission"
+          ],
+          "source": "calvin-psalms"
+        },
+        {
+          "label": "1873",
+          "text": "Ditt, a poor dealer in hides, becomes a Christian near Sialkot. Many others of his people follow.",
+          "topics": [
+            "growth",
+            "mission"
+          ],
+          "source": "webster-punjab"
+        },
+        {
+          "label": "1904",
+          "text": "Revival begins at the first Sialkot Convention.",
+          "topics": [
+            "worship"
+          ],
+          "source": "calvin-psalms"
+        },
+        {
+          "label": "1905",
+          "text": "Psalms in Punjabi, set to folk tunes, are printed for the convention. They sell out quickly.",
+          "topics": [
+            "bible",
+            "worship"
+          ],
+          "source": "calvin-psalms"
+        },
+        {
+          "label": "1947",
+          "text": "British India is divided. Churches in Pakistan and India become separate.",
+          "source": "webster-punjab"
+        },
+        {
+          "label": "1970",
+          "text": "Anglicans, Methodists, Lutherans and some Presbyterians join to form the Church of Pakistan.",
+          "topics": [
+            "unity"
+          ],
+          "source": "wcc-church-pakistan"
+        },
+        {
+          "label": "2011",
+          "text": "Shahbaz Bhatti, the minister for minorities and a Catholic, is murdered in Islamabad.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "vn-bhatti"
+        },
+        {
+          "label": "2015",
+          "text": "Akash Bashir, aged 20, dies stopping a suicide bomber at the gate of his church in Lahore.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "vn-bashir"
+        },
+        {
+          "label": "2023",
+          "text": "Mobs attack a Christian community in Punjab. More than 25 churches are damaged.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-pakistan"
+        },
+        {
+          "label": "2026",
+          "text": "Punjab raises the lowest age for marriage to 18 for girls as well as boys. Catholic bishops welcome the law.",
+          "topics": [
+            "peace"
+          ],
+          "source": "ewtn-punjab-marriage"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Pakistan’s census of 2023 counted 3.3 million Christians, 1.4% of the people.",
+          "topics": [
+            "growth"
+          ],
+          "source": "census-pakistan-2023"
+        },
+        {
+          "text": "Open Doors uses a higher figure for Pakistan: about 4.8 million Christians.",
+          "source": "od-pakistan"
+        },
+        {
+          "text": "Most of Pakistan’s Christians live in towns and cities: 2.1 million of the 3.3 million in the census.",
+          "source": "census-pakistan-2023",
+          "moment": {
+            "prayer": 3,
+            "photo": "karachi-st-patricks-cathedral"
+          }
+        },
+        {
+          "text": "In the Punjab, before it was divided, Indian Christians grew from about 4,000 in 1881 to 395,000 in 1931.",
+          "topics": [
+            "growth"
+          ],
+          "source": "webster-punjab"
+        },
+        {
+          "text": "Imam-ud-Din Shahbaz lost his sight while putting the Psalms into Punjabi verse. A helper read them to him so he could finish.",
+          "topics": [
+            "bible",
+            "worship"
+          ],
+          "source": "calvin-psalms",
+          "moment": {
+            "prayer": 3,
+            "photo": "lahore-sacred-heart-cathedral"
+          }
+        },
+        {
+          "text": "Many Christians in Pakistan clean streets and drains, Open Doors reports.",
+          "topics": [
+            "care"
+          ],
+          "source": "od-pakistan",
+          "moment": {
+            "prayer": 2,
+            "photo": "rawalpindi-christ-church"
+          }
+        },
+        {
+          "text": "Some Christian families are trapped by debt, working in brick kilns.",
+          "topics": [
+            "care",
+            "peace"
+          ],
+          "source": "od-pakistan"
+        },
+        {
+          "text": "Accusations of blasphemy are often false, and are used to settle quarrels or take land, Open Doors says. The penalty can be death.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-pakistan"
+        },
+        {
+          "text": "Asia Bibi, a Christian sentenced to death for blasphemy in 2010, was found not guilty by the Supreme Court in 2018.",
+          "topics": [
+            "persecution",
+            "peace"
+          ],
+          "source": "vn-bhatti"
+        },
+        {
+          "text": "The Presbyterian Church of Pakistan runs two hospitals.",
+          "topics": [
+            "care"
+          ],
+          "source": "wcc-presbyterian-pakistan",
+          "moment": {
+            "prayer": 5,
+            "photo": "lahore-cathedral-of-the-resurrection"
+          }
+        },
+        {
+          "text": "Open Doors places Pakistan eighth on its 2026 list of countries where Christians face the most persecution.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "open-doors-2026"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For those accused",
+          "text": "Pray for people falsely accused of blasphemy, and for lawyers and judges who need courage.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For women and girls",
+          "text": "Pray for girls at risk of being taken and forced to marry. Pray that the law would protect them.",
+          "topics": [
+            "persecution",
+            "peace"
+          ]
+        },
+        {
+          "title": "For the poor",
+          "text": "Pray for Christians who sweep streets and make bricks. Ask God for fair pay and freedom from debt.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For worship",
+          "text": "Thank God for a church that loves to sing the Psalms. Pray for joy and safety as they gather.",
+          "topics": [
+            "worship"
+          ]
+        },
+        {
+          "title": "For neighbours",
+          "text": "Thank God for Muslims who have stood beside Christians in hard times. Pray for more such friendships.",
+          "topics": [
+            "neighbours"
+          ]
+        },
+        {
+          "title": "For schools and hospitals",
+          "text": "Pray for Christian teachers, nurses and doctors, who serve people of every faith.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For those who grieve",
+          "text": "Pray for families who have lost loved ones to violence, and for those rebuilding homes and churches.",
+          "topics": [
+            "persecution"
+          ]
+        }
+      ]
+    }
+  }
+}

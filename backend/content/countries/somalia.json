@@ -1,0 +1,293 @@
+{
+  "iso2": "SO",
+  "figures": [
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 94,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 99.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 99.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 19654739,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 46.6,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 55.1,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 27.9,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2022,
+      "value": 54.1,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 59.0,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Somalia",
+      "other_names": [
+        "Somali",
+        "Somalis",
+        "Mogadishu",
+        "Somaliland"
+      ],
+      "headline": "Very few believers, and most must stay hidden",
+      "summary": "Almost everyone in Somalia is Muslim. The churches that once stood in its cities are gone, and Somalis who follow Jesus must keep their faith secret. Drought and war press on everyone.",
+      "history": [
+        {
+          "label": "10th century",
+          "text": "Early Arab writers suggest that there are Christians in Somalia.",
+          "source": "zwemer-somalia"
+        },
+        {
+          "label": "1881",
+          "text": "Catholic missionaries open an orphanage near Berbera, on the northern coast.",
+          "topics": [
+            "mission",
+            "care"
+          ],
+          "source": "zwemer-somalia"
+        },
+        {
+          "label": "1896",
+          "text": "Swedish Lutherans begin work at Kismayo in the south.",
+          "topics": [
+            "mission"
+          ],
+          "source": "somali-bible-history"
+        },
+        {
+          "label": "1928",
+          "text": "A cathedral is built in Mogadishu.",
+          "topics": [
+            "worship"
+          ],
+          "source": "somali-bible-history"
+        },
+        {
+          "label": "1953",
+          "text": "Mennonites begin work in Mogadishu.",
+          "topics": [
+            "mission"
+          ],
+          "source": "zwemer-somalia"
+        },
+        {
+          "label": "1962",
+          "text": "The Mennonite missionary Merlin Grove is killed in Mogadishu.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "somali-bible-history"
+        },
+        {
+          "label": "1972",
+          "text": "The government takes over the country’s 15 Catholic schools.",
+          "topics": [
+            "care"
+          ],
+          "source": "encyclopedia-somalia"
+        },
+        {
+          "label": "1989",
+          "text": "Salvatore Colombo, the Catholic bishop of Mogadishu, is murdered.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "encyclopedia-somalia"
+        },
+        {
+          "label": "1991",
+          "text": "The government falls and civil war spreads. The cathedral has been burned, and mission work comes to a halt.",
+          "topics": [
+            "peace"
+          ],
+          "source": "encyclopedia-somalia"
+        },
+        {
+          "label": "2006",
+          "text": "Sister Leonella Sgorbati, who trained nurses in Mogadishu, is killed. As she dies she says “pardon” three times.",
+          "topics": [
+            "care",
+            "persecution"
+          ],
+          "source": "vn-sgorbati"
+        },
+        {
+          "label": "2018",
+          "text": "The Catholic Church declares Sister Leonella blessed.",
+          "source": "vn-sgorbati"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Open Doors places Somalia second on its 2026 list of countries where Christians face the most persecution.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Christians are fewer than one in a thousand of Somalia’s people, Pew estimates.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Open Doors speaks of hundreds of Christians in Somalia. For their safety it gives no exact number.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-somalia",
+          "moment": {
+            "prayer": 0,
+            "photo": "somali-dry-hills"
+          }
+        },
+        {
+          "text": "All of Somalia’s registered churches have been closed or destroyed, Open Doors reports.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-somalia"
+        },
+        {
+          "text": "Sister Leonella set up a training centre for nurses and midwives in Mogadishu.",
+          "topics": [
+            "care"
+          ],
+          "source": "vn-sgorbati"
+        },
+        {
+          "text": "In the 1980s Mogadishu’s cathedral had a library shared between faiths, and the Catholic service was put into Somali.",
+          "topics": [
+            "neighbours",
+            "worship"
+          ],
+          "source": "encyclopedia-somalia"
+        },
+        {
+          "text": "Mogadishu’s cathedral, built in the 1920s, is now a ruin.",
+          "topics": [
+            "worship"
+          ],
+          "source": "nwcatholic-somalia",
+          "moment": {
+            "prayer": 2,
+            "photo": "mogadishu-cathedral-inside"
+          }
+        },
+        {
+          "text": "Nearly 6.5 million people in Somalia faced severe hunger in the drought of 2026.",
+          "topics": [
+            "care"
+          ],
+          "source": "nwcatholic-somalia",
+          "moment": {
+            "prayer": 1,
+            "photo": "mogadishu-from-the-air"
+          }
+        },
+        {
+          "text": "Caritas, a Catholic charity, warned in 2026 that women, children and old people were suffering most from the drought.",
+          "topics": [
+            "care"
+          ],
+          "source": "nwcatholic-somalia"
+        },
+        {
+          "text": "Nearly half of Somalia’s people are under 15.",
+          "source": "wb-children",
+          "moment": {
+            "prayer": 3,
+            "photo": "berbera-boats"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For hidden believers",
+          "text": "Pray for Somalis who follow Jesus in secret. Ask God to guard them and give them one friend in the faith.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For rain and food",
+          "text": "Pray for families who have lost crops and animals. Ask God for rain, and for help that arrives in time.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For peace",
+          "text": "Pray for an end to a war that has lasted for more than thirty years.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For children",
+          "text": "Nearly half of Somalis are children. Pray that they would have food, school and safety.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For Somalis abroad",
+          "text": "Pray for Somalis who live far from home. Ask that they would meet Christians who are true friends.",
+          "topics": [
+            "neighbours"
+          ]
+        },
+        {
+          "title": "For those who help",
+          "text": "Pray for nurses, teachers and aid workers. Ask God to protect them.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For those who hate",
+          "text": "Remember the nun who died forgiving her killers. Pray for a change of heart in all who do violence.",
+          "topics": [
+            "peace",
+            "persecution"
+          ]
+        }
+      ]
+    }
+  }
+}

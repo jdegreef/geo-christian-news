@@ -1,0 +1,107 @@
+[
+  {
+    "file": "khartoum-st-matthews-cathedral",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Shmyg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Matthews_Cathedral_Khartoum.jpg",
+    "languages": {
+      "en": {
+        "alt": "Sandy-coloured cathedral with thin spires and a round window",
+        "caption": "St. Matthew’s Catholic Cathedral in Khartoum, in 2013, before the war"
+      }
+    }
+  },
+  {
+    "file": "faras-nativity",
+    "width": 1600,
+    "height": 1066,
+    "credit": "Isma'il Kushkush",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nativity_of_Jesus_Christ_from_Faras_Cathedral.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old wall painting of Mary lying beside the manger, with angels around her",
+        "caption": "The birth of Jesus, painted in the cathedral at Faras about a thousand years ago"
+      }
+    }
+  },
+  {
+    "file": "old-dongola-throne-hall",
+    "width": 1280,
+    "height": 748,
+    "credit": "LeGabrie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dongola_Throne_Hall.jpg",
+    "languages": {
+      "en": {
+        "alt": "Square mud-brick building on a bare sandy hill",
+        "caption": "The throne hall at Old Dongola, once capital of a Christian kingdom"
+      }
+    }
+  },
+  {
+    "file": "khartoum-greek-church",
+    "width": 1600,
+    "height": 1200,
+    "credit": "RomanDeckert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:GreekChurchKhartoumSudan_RomanDeckert-23022015.jpg",
+    "languages": {
+      "en": {
+        "alt": "Cream church with two brick bell towers and a dome",
+        "caption": "The Greek Orthodox church in Khartoum, in 2015, before the war"
+      }
+    }
+  },
+  {
+    "file": "khartoum-greek-church-inside",
+    "width": 1280,
+    "height": 960,
+    "credit": "RomanDeckert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:GreekChurch_KhartoumSudan_RomanDeckert_23022015.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church with rows of dark chairs, a red carpet and icons",
+        "caption": "Inside the Greek Orthodox church in Khartoum, in 2015, before the war"
+      }
+    }
+  },
+  {
+    "file": "faras-wise-man",
+    "width": 1109,
+    "height": 1600,
+    "credit": "Unknown photographer",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Magi,_Faras.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old painting of a wise man in a tall hat on a decorated horse",
+        "caption": "One of the wise men riding to Bethlehem, from the cathedral at Faras"
+      }
+    }
+  },
+  {
+    "file": "khartoum-old-cathedral-windows",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Thomas Reuben James",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stained_Glass_in_the_Republican_Palace_Museum,_Khartoum,_Sudan_-_2.jpg",
+    "languages": {
+      "en": {
+        "alt": "Three narrow stained glass windows glowing in a dark stone wall",
+        "caption": "Windows of Khartoum’s old Anglican cathedral, later a museum"
+      }
+    }
+  }
+]

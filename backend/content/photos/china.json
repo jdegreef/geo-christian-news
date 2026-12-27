@@ -1,0 +1,107 @@
+[
+  {
+    "file": "beijing-church-of-the-saviour",
+    "width": 1280,
+    "height": 960,
+    "credit": "EditQ",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_the_Saviour,_Beijing_5.jpg",
+    "languages": {
+      "en": {
+        "alt": "White and grey Gothic church between two Chinese pavilions",
+        "caption": "The Catholic Church of the Saviour in Beijing"
+      }
+    }
+  },
+  {
+    "file": "xian-church-stone",
+    "width": 1067,
+    "height": 1600,
+    "credit": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nestorian_Stone,_781_AD_(9913335056).jpg",
+    "languages": {
+      "en": {
+        "alt": "Tall dark stone tablet with carved dragons, on a stone tortoise",
+        "caption": "The stone at Xi’an, set up in 781, that tells of China’s first Christians"
+      }
+    }
+  },
+  {
+    "file": "yunnan-village-church",
+    "width": 1600,
+    "height": 1270,
+    "credit": "Løken (cropped)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Church_in_a_Miao_Village,_Yunnan.JPG",
+    "languages": {
+      "en": {
+        "alt": "Small white church with a red door and a red cross",
+        "caption": "A village church among the Miao people of Yunnan"
+      }
+    }
+  },
+  {
+    "file": "zhujiajiao-church-river",
+    "width": 1600,
+    "height": 1150,
+    "credit": "Bjoertvedt",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Qingpu_-_Zhujiajiao_IMG_8290_Dianpu_River_-_Catholic_Church_of_Ascension.jpg",
+    "languages": {
+      "en": {
+        "alt": "Brick church tower above old houses beside a river",
+        "caption": "The Catholic church at Zhujiajiao, near Shanghai"
+      }
+    }
+  },
+  {
+    "file": "hangzhou-cathedral-inside",
+    "width": 1280,
+    "height": 960,
+    "credit": "Peter Potrowl",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cathedral_of_the_Immaculate_Conception_of_Hangzhou_-_2.jpg",
+    "languages": {
+      "en": {
+        "alt": "White church with tall columns, dark pews and a red carpet",
+        "caption": "Inside the Catholic cathedral in Hangzhou"
+      }
+    }
+  },
+  {
+    "file": "shanghai-holy-trinity-cathedral",
+    "width": 1280,
+    "height": 834,
+    "credit": "Lindsey82",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:N3RTMGVFR1A2N1BaTUR0VkdRenpuelI2eXh6c3Q3N3RIeTZGQ3BKSzdzc1NKU3c4OHhnQU9BPT0.jpg",
+    "languages": {
+      "en": {
+        "alt": "Red-brick church with round arches beside yellow autumn trees",
+        "caption": "Holy Trinity Cathedral in Shanghai"
+      }
+    }
+  },
+  {
+    "file": "hangzhou-sigong-church",
+    "width": 1600,
+    "height": 1063,
+    "credit": "猫猫的日记本",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sigong_Church_05_2015-05.JPG",
+    "languages": {
+      "en": {
+        "alt": "Small church built of rough grey stone with a red cross",
+        "caption": "Sigong Church in Fuyang, Hangzhou"
+      }
+    }
+  }
+]
