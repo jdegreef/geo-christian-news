@@ -798,6 +798,15 @@ def news(request):
 
 
 @api_view(["GET"])
+def story(request, key):
+    """One published story. A draft is not found, like a story that doesn't exist."""
+    found = _stories(Story.objects.filter(key=key), _language(request))
+    if not found:
+        raise Http404
+    return Response(found[0])
+
+
+@api_view(["GET"])
 def news_sources(request):
     """Where the news desk looks for headlines, for the page on how stories are checked."""
     return Response(

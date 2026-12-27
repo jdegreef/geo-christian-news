@@ -17,6 +17,7 @@ test('draft news stays off the page', async ({ page }) => {
 	await expect(page.getByText('waiting for a person to check them')).toBeVisible();
 	await expect(page.locator('main li')).toHaveCount(0);
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	expect((await page.goto('/news/plateau-arrests'))?.status()).toBe(404);
 });
 
 test('a reader finds out how stories are chosen, checked and corrected', async ({ page }) => {
