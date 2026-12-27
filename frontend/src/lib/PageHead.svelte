@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { m } from '#lib/paraglide/messages.js';
+	import { SITE_URL } from '#lib/site.ts';
 
 	/** `listed`: may search engines list this page? Not until it has finished content to show.
 	 *  `published`: the date of a news story. */
@@ -12,7 +13,7 @@
 	}: { title?: string; description?: string; listed?: boolean; published?: string } = $props();
 
 	const heading = $derived(title ?? m.site_name());
-	const address = $derived(page.url.origin + page.url.pathname);
+	const address = $derived(SITE_URL + page.url.pathname);
 </script>
 
 <svelte:head>
@@ -30,7 +31,7 @@
 	<meta property="og:title" content={heading} />
 	{#if description}<meta property="og:description" content={description} />{/if}
 	<meta property="og:url" content={address} />
-	<meta property="og:image" content="{page.url.origin}/share.png" />
+	<meta property="og:image" content="{SITE_URL}/share.png" />
 	<meta property="og:image:width" content="1200" />
 	<meta property="og:image:height" content="630" />
 	<meta property="og:image:alt" content="{m.site_name()}. {m.tagline()}" />

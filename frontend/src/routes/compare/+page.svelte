@@ -79,11 +79,7 @@
 	}
 </script>
 
-<PageHead
-	title={m.compare()}
-	description={m.compare_intro()}
-	listed={data.countries.some((c) => c.finished)}
-/>
+<PageHead title={m.compare()} description={m.compare_intro()} listed={false} />
 <section class="section">
 	<div class="col">
 		<h1>{m.compare()}</h1>

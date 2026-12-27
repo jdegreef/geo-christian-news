@@ -1,4 +1,6 @@
 export const SITE_HOST = 'church.observer';
+/** The address search engines and shared links use, whichever address the page was opened at. */
+export const SITE_URL = `https://${SITE_HOST}`;
 
 /**
  * Where the photos are: a folder on this site, or the full address of the Cloudflare R2

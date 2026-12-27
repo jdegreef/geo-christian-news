@@ -40,7 +40,7 @@
 	});
 </script>
 
-<PageHead title={m.facts_title()} description={m.facts_page_intro()} listed={data.listed} />
+<PageHead title={m.facts_title()} description={m.facts_page_intro()} listed={false} />
 <div class="section col">
 	<h1>{m.facts_title()}</h1>
 	<p class="muted intro">{m.facts_page_intro()}</p>

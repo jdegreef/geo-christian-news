@@ -72,6 +72,7 @@
   "languages": {
     "en": {
       "name": "United States",
+      "finished": true,
       "other_names": ["USA", "America", "American", "Americans"],
       "headline": "217 million Christians, more than any other country",
       "summary": "The share is falling, from 78% of the population in 2010 to 64% in 2020. In a 2023-24 survey, 40% of adults were Protestant and 19% Catholic.",
