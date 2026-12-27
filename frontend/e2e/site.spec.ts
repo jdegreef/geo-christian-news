@@ -7,7 +7,7 @@ test('a reader goes from the home page to a country and compares it', async ({ p
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
 	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
 	await page.getByRole('button', { name: 'Pressure on Christians' }).click();
-	await expect(page.getByText('No score', { exact: true })).toHaveCount(37);
+	await expect(page.getByText('No score', { exact: true })).toHaveCount(47);
 });
 
 test('draft news stays off the page', async ({ page }) => {
@@ -186,10 +186,10 @@ test('a reader finds a country in the prayer calendar and opens its day', async 
 	await expect(page.locator('main li')).toHaveCount(199);
 	// Unfinished lists and single days stay out of Google.
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
-	await page.getByRole('link', { name: 'Netherlands' }).click();
+	await page.getByRole('link', { name: 'Bahamas' }).click();
 	await expect(page).toHaveURL(/\/pray\?day=20\d\d-\d\d-\d\d$/);
-	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pray for the Netherlands');
-	await expect(page.getByRole('link', { name: 'About the Netherlands' })).toHaveCount(0);
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pray for the Bahamas');
+	await expect(page.getByRole('link', { name: 'About the Bahamas' })).toHaveCount(0);
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
 	// Kiribati is the hardest to place: tiny islands on both edges of the map.
 	await page.goto('/pray/calendar');

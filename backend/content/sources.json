@@ -4522,5 +4522,431 @@
     "publisher": "World Council of Churches",
     "url": "https://www.oikoumene.org/countries/aotearoa-new-zealand",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-france": {
+    "title": "France",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/france",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-france-protestant": {
+    "title": "United Protestant Church of France",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/united-protestant-church-of-france",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-france-council": {
+    "title": "Council of Christian Churches in France",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/council-of-christian-churches-in-france",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-paris-2026": {
+    "title": "Mass in Paris (26 September 2026)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20260926-francia-messa-parigi.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-france-authorities": {
+    "title": "Meeting with authorities in Paris (25 September 2026)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/leo-xiv/en/speeches/2026/september/documents/20260925-francia-autorita.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-france-bishops": {
+    "title": "Meeting with the bishops of France, Lourdes (27 September 2026)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/leo-xiv/en/speeches/2026/september/documents/20260927-francia-vescovi-cef.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-notre-dame": {
+    "title": "Vespers in Paris (25 September 2026)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20260925-francia-vespri.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-news-france-baptisms": {
+    "title": "Number of adult baptisms has tripled since 2022 (September 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2026-09/french-academic-number-of-adult-baptisms-has-tripled.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-news-france-newly-baptised": {
+    "title": "France moving from inherited to a chosen Christianity (September 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-09/paris-catechumens-newly-baptized-share-faith-journey-pope-leo.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-spain": {
+    "title": "Spain",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/spain",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-spain-episcopal": {
+    "title": "Spanish Reformed Episcopal Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/spanish-reformed-episcopal-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-spain-authorities": {
+    "title": "Meeting with authorities in Madrid (6 June 2026)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/leo-xiv/en/speeches/2026/giugno/documents/20260606-spagna-autorita.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-madrid-2026": {
+    "title": "Mass in Madrid (7 June 2026)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20260607-spagna-messa-madrid.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-sagrada-familia": {
+    "title": "Mass in the Sagrada Família (10 June 2026)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20260610-spagna-messa-sagrada-familia.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-barcelona-2010": {
+    "title": "Dedication of the Sagrada Família (7 November 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2010/documents/hf_ben-xvi_hom_20101107_barcelona.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-gran-canaria": {
+    "title": "Mass in Gran Canaria (11 June 2026)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20260611-spagna-messa-gran-canaria.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-santiago-1989": {
+    "title": "The rite of the pilgrim, Santiago de Compostela (19 August 1989)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1989/august/documents/hf_jp_spe_19890819_santiago-pilgrim-rite.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-portugal": {
+    "title": "Portugal",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/portugal",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-portugal-lusitanian": {
+    "title": "Lusitanian Church of Portugal",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/lusitanian-church-of-portugal",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-portugal-presbyterian": {
+    "title": "Evangelical Presbyterian Church of Portugal",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-presbyterian-church-of-portugal",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-news-lucia": {
+    "title": "Fatima visionary Sr Lucia declared Venerable (June 2023)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2023-06/fatima-visionary-sr-lucia-declared-venerable.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-news-lisbon": {
+    "title": "Portuguese authorities see Pope off after World Youth Day (August 2023)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2023-08/pope-lisbon-departure-world-youth-day.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-fatima-2017": {
+    "title": "Canonisation Mass at Fátima (13 May 2017)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2017/documents/papa-francesco_20170513_omelia-pellegrinaggio-fatima.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-lisbon-2023": {
+    "title": "Vespers in Lisbon (2 August 2023)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2023/documents/20230802-portogallo-omelia.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-netherlands": {
+    "title": "Netherlands",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/netherlands",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-netherlands-protestant": {
+    "title": "Protestant Church in the Netherlands",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/protestant-church-in-the-netherlands",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-netherlands-old-catholic": {
+    "title": "Old-Catholic Church in the Netherlands",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/old-catholic-church-in-the-netherlands",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-netherlands-mennonite": {
+    "title": "Mennonite Church in the Netherlands",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/mennonite-church-in-the-netherlands",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-skin": {
+    "title": "SKIN, Together Church in the Netherlands",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/skin-together-church-in-the-netherlands",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-willibrord": {
+    "title": "Address to the bishops of the Netherlands, in Italian (14 May 1985)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/it/speeches/1985/may/documents/hf_jp-ii_spe_19850514_conferenza-episcopale.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-ireland-methodist": {
+    "title": "Methodist Church in Ireland",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/methodist-church-in-ireland",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-ireland-letter": {
+    "title": "Letter to the Catholics of Ireland (19 March 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/letters/2010/documents/hf_ben-xvi_let_20100319_church-ireland.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-dublin-2018": {
+    "title": "Meeting with authorities in Dublin (25 August 2018)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2018/august/documents/papa-francesco_20180825_dublino-irlanda-autorita.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-news-knock": {
+    "title": "Knock Shrine: a place of peace and faith renewal (August 2018)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2018-08/apostolic-journey-ireland-knock-shrine0.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-sweden": {
+    "title": "Sweden",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/sweden",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-church-of-sweden": {
+    "title": "Church of Sweden",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/church-of-sweden",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-sweden-uniting": {
+    "title": "Uniting Church in Sweden",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/uniting-church-in-sweden",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-sweden-council": {
+    "title": "Christian Council of Sweden",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/christian-council-of-sweden",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-romania": {
+    "title": "Romania",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/romania",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-romania-orthodox": {
+    "title": "Romanian Orthodox Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/romanian-orthodox-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-romania-reformed": {
+    "title": "Reformed Church in Romania",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/reformed-church-in-romania",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-romania-lutheran": {
+    "title": "Evangelical Church of the Augsburg Confession in Romania",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-church-of-the-augsburg-confession-in-romania",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-blaj": {
+    "title": "Beatification of seven Greek Catholic bishops, Blaj (2 June 2019)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2019/documents/papa-francesco_20190602_omelia-blaj-romania.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-romania-orthodox": {
+    "title": "Meeting with the Romanian Orthodox synod (31 May 2019)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2019/may/documents/papa-francesco_20190531_romania-chiesa-ortodossaromena.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-romania-roma": {
+    "title": "Meeting with the Roma community of Blaj (2 June 2019)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2019/june/documents/papa-francesco_20190602_romania-comunita-rom.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "pew-eastern-europe-affiliation": {
+    "title": "Religious affiliation in Central and Eastern Europe (May 2017)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2017/05/10/religious-affiliation/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "vatican-georgia-audience": {
+    "title": "General audience on the journey to India and Georgia (17 November 1999)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/audiences/1999/documents/hf_jp-ii_aud_17111999.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-tbilisi-1999": {
+    "title": "Meeting with Patriarch Ilia II, Tbilisi (8 November 1999)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1999/november/documents/hf_jp-ii_spe_19991108_tbilisi-patriarch.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-tbilisi-2016": {
+    "title": "Meeting with Patriarch Ilia II, Tbilisi (30 September 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2016/september/documents/papa-francesco_20160930_georgia-patriarca-tbilisi.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-georgia-mass": {
+    "title": "Mass in Tbilisi (1 October 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20161001_omelia-georgia.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-georgia-profile": {
+    "title": "Country profile: Georgia (2004)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/documents/country-profile-georgia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-georgia-2004": {
+    "title": "Georgian Orthodox leader willing to resume collaboration with WCC (June 2004)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/georgian-orthodox-leader-willing-to-resume-collaboration-with-wcc",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-news-ilia": {
+    "title": "Death of Patriarch Ilia II, in Italian (March 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/it/chiesa/news/2026-03/morto-il-primate-della-chiesa-ortodossa-autocefala-ilia-ii.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-japan": {
+    "title": "Japan",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/japan",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-japan-anglican": {
+    "title": "Anglican Church in Japan",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/anglican-church-in-japan",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-japan-united": {
+    "title": "United Church of Christ in Japan",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/united-church-of-christ-in-japan",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-japan-orthodox": {
+    "title": "Orthodox Church in Japan",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/orthodox-church-in-japan",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-japan-korean": {
+    "title": "Korean Christian Church in Japan",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/korean-christian-church-in-japan",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-news-japan": {
+    "title": "The Catholic Church in Japan, in Portuguese (November 2019)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/pt/papa/news/2019-11/papa-francisco-viagem-apostolica-japao-igreja-catolica-dados.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-nagasaki-2019": {
+    "title": "Address on nuclear weapons, Nagasaki (24 November 2019)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/messages/pont-messages/2019/documents/papa-francesco_20191124_messaggio-arminucleari-nagasaki.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "pew-east-asia": {
+    "title": "Religion and Spirituality in East Asian Societies (June 2024)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2024/06/17/religion-and-spirituality-in-east-asian-societies/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "wcc-singapore": {
+    "title": "Singapore",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/singapore",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-singapore-methodist": {
+    "title": "Methodist Church in Singapore",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/methodist-church-in-singapore",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-singapore-council": {
+    "title": "National Council of Churches of Singapore",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/national-council-of-churches-of-singapore",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-singapore-1986": {
+    "title": "Homily in Singapore (20 November 1986)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/1986/documents/hf_jp-ii_hom_19861120_stadio-singapore.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-singapore-2024": {
+    "title": "Mass in Singapore (12 September 2024)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2024/documents/20240912-singapore-messa.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-singapore-authorities": {
+    "title": "Meeting with authorities in Singapore (12 September 2024)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2024/september/documents/20240912-singapore-autorita.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "pew-southeast-asia": {
+    "title": "Buddhism, Islam and Religious Pluralism in South and Southeast Asia (September 2023)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2023/09/12/buddhism-islam-and-religious-pluralism-in-south-and-southeast-asia/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "vatican-uppsala-1989": {
+    "title": "Ecumenical prayer in Uppsala cathedral (9 June 1989)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1989/june/documents/hf_jp-ii_spe_19890609_uppsala.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-ireland-country": {
+    "title": "Ireland",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/ireland",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-lund-country": {
+    "title": "Joint prayer in Lund cathedral (31 October 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20161031_omelia-svezia-lund.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
   }
 }

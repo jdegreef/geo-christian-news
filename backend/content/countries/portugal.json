@@ -1,0 +1,258 @@
+{
+  "iso2": "PT",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 8800000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 85.1,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 76.4,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 91.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 0.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 0.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 11405627,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 12.7,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 61.5,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 89.5,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2021,
+      "value": 96.8,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 82.4,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Portugal",
+      "other_names": ["Portuguese"],
+      "headline": "A seafaring people who still gather to pray",
+      "summary": "More than eight in ten people in Portugal are Christian, most of them Catholic. Pew found it to be the most religious country in western Europe.",
+      "history": [
+        {
+          "label": "1100s",
+          "text": "Portugal becomes a united kingdom.",
+          "source": "wcc-portugal"
+        },
+        {
+          "label": "1400s",
+          "text": "Portuguese ships open new sea routes. Trade, empire and Christian missions spread with them.",
+          "topics": ["mission"],
+          "source": "wcc-portugal"
+        },
+        {
+          "label": "1600s",
+          "text": "John de Brito, from Lisbon, goes to India as a missionary and shares the dress and speech of the people.",
+          "topics": ["mission"],
+          "source": "vatican-lisbon-2023"
+        },
+        {
+          "label": "1688",
+          "text": "A Portuguese pastor on Java translates the Bible into Portuguese.",
+          "topics": ["bible"],
+          "source": "wcc-portugal-presbyterian"
+        },
+        {
+          "label": "1845",
+          "text": "The first Presbyterian church is founded on Madeira. Most members flee when they are persecuted.",
+          "topics": ["persecution"],
+          "source": "wcc-portugal-presbyterian"
+        },
+        {
+          "label": "1871",
+          "text": "The first Presbyterian church in Lisbon is founded.",
+          "topics": ["mission"],
+          "source": "wcc-portugal-presbyterian"
+        },
+        {
+          "label": "1880",
+          "text": "Anglican-style congregations agree a constitution for the Lusitanian Church.",
+          "topics": ["unity"],
+          "source": "wcc-portugal-lusitanian"
+        },
+        {
+          "label": "1917",
+          "text": "Three shepherd children at Fátima say they have seen Mary. It becomes a great place of pilgrimage.",
+          "topics": ["worship"],
+          "source": "vatican-news-lucia"
+        },
+        {
+          "label": "1974",
+          "text": "A long dictatorship ends. Democracy and independence for the African colonies follow.",
+          "topics": ["peace"],
+          "source": "wcc-portugal"
+        },
+        {
+          "label": "2017",
+          "text": "Francisco and Jacinta, two of the children of Fátima, are declared saints.",
+          "topics": ["worship"],
+          "source": "vatican-fatima-2017"
+        },
+        {
+          "label": "2023",
+          "text": "Lisbon hosts World Youth Day. More than a million young people join the final Mass.",
+          "topics": ["worship"],
+          "source": "vatican-news-lisbon"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Portugal had about 8.8 million Christians in 2020, down from about 9.7 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians fell from 91.8% of Portugal’s people in 2010 to 85.1% in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 76.4% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "In a 2017 survey of 15 countries, Portugal was the most religious in western Europe, with 37% of adults highly observant.",
+          "topics": ["worship"],
+          "source": "pew-western-europe-practice",
+          "moment": {
+            "prayer": 0,
+            "photo": "lisbon-fatima-mass"
+          }
+        },
+        {
+          "text": "Even among people with no religion in Portugal, 47% believe in God or some other spiritual force.",
+          "topics": ["growth"],
+          "source": "pew-western-europe-practice"
+        },
+        {
+          "text": "Portugal was hardly touched by the Reformation, and its Protestant churches are small.",
+          "topics": ["growth"],
+          "source": "wcc-portugal-presbyterian",
+          "moment": {
+            "prayer": 0,
+            "photo": "santo-andre-church"
+          }
+        },
+        {
+          "text": "Presbyterians, Methodists and Anglicans work together in the Portuguese Council of Christian Churches.",
+          "topics": ["unity"],
+          "source": "wcc-portugal"
+        },
+        {
+          "text": "The Lusitanian Church runs a day centre near Lisbon for older people in need.",
+          "topics": ["care"],
+          "source": "wcc-portugal-lusitanian",
+          "moment": {
+            "prayer": 6,
+            "photo": "porto-tiled-chapel"
+          }
+        },
+        {
+          "text": "The Presbyterian Church has a clinic, a home for older people and an ecumenical centre.",
+          "topics": ["care", "unity"],
+          "source": "wcc-portugal-presbyterian"
+        },
+        {
+          "text": "Large newer churches have come from Brazil and southern Africa.",
+          "topics": ["growth"],
+          "source": "wcc-portugal",
+          "moment": {
+            "prayer": 5,
+            "photo": "guimaraes-church-garden"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "A living tradition",
+          "text": "Thank God for a people who still pray. Pray that faith is passed on to children.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Young people",
+          "text": "Pray for the young people who came to Lisbon in 2023, that what they found there grows.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Pilgrims to Fátima",
+          "text": "Pray for those who come in pain or need, that they find hope in Christ.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Families far away",
+          "text": "Pray for Portuguese families scattered by work, and for churches that serve them abroad.",
+          "topics": ["care"]
+        },
+        {
+          "title": "People hurt by abuse",
+          "text": "Pray for survivors of abuse in the church, for honesty and healing.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Newcomers",
+          "text": "Pray for people from Brazil, Africa and Asia who build a new life here, and for the faith they bring.",
+          "topics": ["care", "growth"]
+        },
+        {
+          "title": "Older people alone",
+          "text": "Pray for older people in quiet villages, and for Christians who visit them.",
+          "topics": ["care"]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "iso2": "GE",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 3400000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 88.2,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 87.5,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 88.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 10.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 10.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 3935766,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 20.5,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 61.2,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 83.8,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2024,
+      "value": 99.7,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 74.7,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Georgia",
+      "other_names": ["Georgian", "Georgians"],
+      "headline": "The cross of Saint Nino and a faith that outlived empires",
+      "summary": "Almost nine in ten Georgians are Christian, and most are Orthodox. About one in ten is Muslim. The church here goes back to the fourth century and to a woman, Saint Nino.",
+      "history": [
+        {
+          "label": "300s",
+          "text": "Nino, a woman remembered as equal to the apostles, leads King Mirian and his people to Christ.",
+          "topics": ["mission"],
+          "source": "vatican-georgia-audience"
+        },
+        {
+          "label": "400s–1600s",
+          "text": "Many are killed for their faith, among them Shushanik, Abo of Tbilisi and Queen Ketevan.",
+          "topics": ["persecution"],
+          "source": "vatican-tbilisi-1999"
+        },
+        {
+          "label": "1900s",
+          "text": "Under about 70 years of communist rule, Orthodox and Catholic Christians die for their faith.",
+          "topics": ["persecution"],
+          "source": "vatican-georgia-audience"
+        },
+        {
+          "label": "1961",
+          "text": "The Georgian Orthodox Church joins the World Council of Churches.",
+          "topics": ["unity"],
+          "source": "wcc-georgia-2004"
+        },
+        {
+          "label": "1977",
+          "text": "Ilia II becomes patriarch. He leads the church for almost 50 years.",
+          "source": "vatican-news-ilia"
+        },
+        {
+          "label": "1980",
+          "text": "Ilia II visits the Vatican, the first Georgian patriarch to do so.",
+          "topics": ["unity"],
+          "source": "vatican-news-ilia"
+        },
+        {
+          "label": "1991",
+          "text": "Georgia declares its independence. Conflicts follow, and churches help people forced from their homes.",
+          "topics": ["peace", "care"],
+          "source": "wcc-georgia-profile"
+        },
+        {
+          "label": "1997",
+          "text": "After pressure from some of its members, the Orthodox Church leaves the World Council of Churches.",
+          "topics": ["unity"],
+          "source": "wcc-georgia-profile"
+        },
+        {
+          "label": "1999",
+          "text": "John Paul II visits Tbilisi and meets Ilia II.",
+          "topics": ["unity"],
+          "source": "vatican-tbilisi-1999"
+        },
+        {
+          "label": "2016",
+          "text": "Pope Francis visits and speaks of Saint Nino and her cross of vine branches.",
+          "topics": ["unity"],
+          "source": "vatican-tbilisi-2016"
+        },
+        {
+          "label": "2026",
+          "text": "Ilia II dies on 17 March.",
+          "source": "vatican-news-ilia"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Georgia had about 3.4 million Christians in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 88.2% of Georgia’s people in 2020, about the same share as in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 87.5% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "About 10% of Georgia’s people are Muslim.",
+          "topics": ["neighbours"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "A Pew survey found that 89% of Georgian adults were Orthodox.",
+          "topics": ["growth"],
+          "source": "pew-eastern-europe-affiliation"
+        },
+        {
+          "text": "In the same survey, 99% of Georgian adults said they believed in God.",
+          "topics": ["worship"],
+          "source": "pew-eastern-europe",
+          "moment": {
+            "prayer": 6,
+            "photo": "tbilisi-trinity-prayer"
+          }
+        },
+        {
+          "text": "Only 19% of Orthodox Christians in Georgia wanted their church to reunite with the Catholic Church.",
+          "topics": ["unity"],
+          "source": "pew-orthodox"
+        },
+        {
+          "text": "Saint Nino spread the faith with a cross made of vine branches.",
+          "topics": ["mission"],
+          "source": "vatican-tbilisi-2016",
+          "moment": {
+            "prayer": 4,
+            "photo": "mtskheta-svetitskhoveli-inside"
+          }
+        },
+        {
+          "text": "Pope Francis praised the grandmothers and mothers of Georgia who keep passing on the faith.",
+          "topics": ["worship"],
+          "source": "vatican-georgia-mass",
+          "moment": {
+            "prayer": 4,
+            "photo": "tbilisi-kashveti-candles"
+          }
+        },
+        {
+          "text": "Patriarch Ilia II was one of the presidents of the World Council of Churches from 1983 to 1991.",
+          "topics": ["unity"],
+          "source": "wcc-georgia-2004"
+        },
+        {
+          "text": "A small Catholic community has begun to grow stronger again after communist rule.",
+          "topics": ["growth"],
+          "source": "vatican-georgia-audience",
+          "moment": {
+            "prayer": 2,
+            "photo": "tbilisi-brick-church"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "A new chapter",
+          "text": "Pray for the Orthodox Church and its leaders after the death of Patriarch Ilia II.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Peace and homes",
+          "text": "Pray for people forced from their homes by past conflicts, and for a just peace.",
+          "topics": ["peace", "care"]
+        },
+        {
+          "title": "Unity",
+          "text": "Pray for trust between Orthodox, Catholic, Armenian and Baptist Christians.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Muslim neighbours",
+          "text": "Pray for respect between Christians and Georgia’s Muslim communities.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Grandmothers and mothers",
+          "text": "Thank God for women who kept the faith alive. Pray for those who teach children today.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "A divided society",
+          "text": "Pray for calm, truth and justice in public life.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "The young",
+          "text": "Pray that young Georgians make this ancient faith their own.",
+          "topics": ["growth"]
+        }
+      ]
+    }
+  }
+}
