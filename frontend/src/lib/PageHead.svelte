@@ -3,12 +3,14 @@
 	import { m } from '#lib/paraglide/messages.js';
 	import { SITE_URL } from '#lib/site.ts';
 
-	/** `listed`: may search engines list this page? Not until it has finished content to show. */
+	/** `listed`: may search engines list this page? Not until it has finished content to show.
+	 *  `published`: the date of a news story. */
 	let {
 		title,
 		description,
-		listed = true
-	}: { title?: string; description?: string; listed?: boolean } = $props();
+		listed = true,
+		published
+	}: { title?: string; description?: string; listed?: boolean; published?: string } = $props();
 
 	const heading = $derived(title ?? m.site_name());
 	const address = $derived(SITE_URL + page.url.pathname);
@@ -23,7 +25,8 @@
 		<meta name="robots" content="noindex" />
 	{/if}
 	<!-- What a messaging app or social site shows when someone shares the page. -->
-	<meta property="og:type" content="website" />
+	<meta property="og:type" content={published ? 'article' : 'website'} />
+	{#if published}<meta property="article:published_time" content={published} />{/if}
 	<meta property="og:site_name" content={m.site_name()} />
 	<meta property="og:title" content={heading} />
 	{#if description}<meta property="og:description" content={description} />{/if}

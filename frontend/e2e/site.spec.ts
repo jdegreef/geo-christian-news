@@ -3,6 +3,9 @@ import { expect, test } from '@playwright/test';
 
 test('a reader goes from the home page to a country and compares it', async ({ page }) => {
 	await page.goto('/');
+	// The home page shows a few countries, and leads to the rest.
+	await expect(page.locator('main li h3')).toHaveCount(6);
+	await page.getByRole('link', { name: /^See all \d+ countries$/ }).click();
 	await page.getByRole('main').getByRole('listitem').getByRole('link', { name: 'Nigeria' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
 	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
@@ -17,6 +20,7 @@ test('draft news stays off the page', async ({ page }) => {
 	await expect(page.getByText('waiting for a person to check them')).toBeVisible();
 	await expect(page.locator('main li')).toHaveCount(0);
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	expect((await page.goto('/news/plateau-arrests'))?.status()).toBe(404);
 });
 
 test('a reader finds out how stories are chosen, checked and corrected', async ({ page }) => {
@@ -477,6 +481,9 @@ test('a topic gathers facts, history and prayer from many countries', async ({ p
 	await expect(page).toHaveURL(/\/countries\/india#pray$/);
 	await page.goto('/topics/persecution');
 	await expect(page.locator('#ranking li').first()).toContainText('North Korea');
+	const dates = await page.locator('#history li > b').allTextContents();
+	expect(dates.indexOf('Soviet years')).toBeGreaterThan(dates.indexOf('1915'));
+	expect(dates.indexOf('Soviet years')).toBeLessThan(dates.indexOf('1921'));
 	expect((await page.goto('/topics/nonsense'))?.status()).toBe(404);
 	const sitemap = await (await request.get('/sitemap.xml')).text();
 	expect(sitemap).not.toMatch(/\/(topics|regions)/);
