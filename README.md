@@ -85,6 +85,8 @@ Every fact has a "Make a picture" button, which opens `/countries/<slug>/share`.
 
 `/news` and `/news/how-we-check` carry a `noindex` tag until the owner decides there is enough news for Google. So do `/rankings` and `/needs`, until the owner has seen them.
 
+**What Google may list (the owner's choice, December 2026: in stages).** The home page, About, and the first 15 countries with their histories. The country list, Compare, Pray, Facts and Mission moment carry `noindex` by rule, whatever the countries' switches say. Guides and articles come next, when the owner says so. Tests in both halves of the code hold this list, so change them with it.
+
 Give each country `"other_names"` in its file ("Kenyan", "DRC"), so search recognises them.
 
 To add a language: add it to `frontend/project.inlang/settings.json`, translate `frontend/messages/en.json`, and add its text to the country files and `search.json`. A country with no text in a language does not appear in that language.

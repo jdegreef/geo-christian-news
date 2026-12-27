@@ -69,8 +69,17 @@ class ContentTests(TestCase):
         Photo.objects.all().delete()
         self.assertIsNone(self.client.get("/api/countries/").json()[0]["photo"])
 
+    def finished_countries(self):
+        listed = self.client.get("/api/countries/").json()
+        return {c["slug"] for c in listed if c["finished"]}
+
+    def test_search_engines_may_list_only_the_countries_the_owner_opened(self):
+        first = "nigeria ethiopia dr-congo kenya ghana united-states united-kingdom brazil"
+        then = "philippines india south-korea mexico egypt italy south-africa"
+        self.assertEqual(self.finished_countries(), {*first.split(), *then.split()})
+
     def test_a_page_is_unfinished_until_its_file_says_otherwise(self):
-        self.assertIs(self.nigeria().json()["finished"], False)
+        before = self.finished_countries()
         command = load_content.Command()
         command.sources = {}
         text = {"name": "Testland", "finished": True}
@@ -78,8 +87,7 @@ class ContentTests(TestCase):
             "testland",
             {"iso2": "XX", "figures": [], "languages": {"en": text, "fr": {"name": "T"}}},
         )
-        finished = {c["slug"]: c["finished"] for c in self.client.get("/api/countries/").json()}
-        self.assertEqual({slug for slug, done in finished.items() if done}, {"testland"})
+        self.assertEqual(self.finished_countries() - before, {"testland"})
         french = self.client.get("/api/countries/testland/?language=fr").json()
         self.assertIs(french["finished"], False)
 
@@ -154,7 +162,7 @@ class ContentTests(TestCase):
         self.assertEqual(len(written), 25)
         for country in written:
             body = self.client.get(f"/api/countries/{country['slug']}/history/").json()
-            self.assertIs(body["finished"], False)
+            self.assertIs(body["finished"], country["finished"])
             passages = [p for c in body["chapters"] for p in c["passages"]]
             sources = [s for p in passages for s in p["sources"]]
             sources += [line["source"] for line in body["timeline"] + body["people"]]

@@ -50,11 +50,7 @@
 	]);
 </script>
 
-<PageHead
-	title={m.nav_countries()}
-	description={m.countries_intro()}
-	listed={data.countries.some((c) => c.finished)}
-/>
+<PageHead title={m.nav_countries()} description={m.countries_intro()} listed={false} />
 <section class="section">
 	<div class="col">
 		<h1>{m.nav_countries()}</h1>
