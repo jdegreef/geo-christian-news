@@ -1,0 +1,257 @@
+{
+  "iso2": "PG",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 9700000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 99.1,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 98.9,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 99.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 10762817,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 33.1,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 15.8,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 18.8,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2017,
+      "value": 70.1,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 66.3,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Papua New Guinea",
+      "other_names": ["Papua New Guinean", "Papua New Guineans", "PNG"],
+      "headline": "One Lord, praised in more than 800 languages",
+      "summary": "Almost everyone in Papua New Guinea is Christian. The gospel came with missionaries from Europe and the Pacific islands, and was carried inland by local teachers and evangelists.",
+      "history": [
+        {
+          "label": "1844",
+          "text": "The Catholic Church sets up a mission district for Melanesia.",
+          "topics": ["mission"],
+          "source": "vatican-news-png"
+        },
+        {
+          "label": "1872",
+          "text": "The London Missionary Society begins its work, with Christians from other Pacific islands.",
+          "topics": ["mission"],
+          "source": "wcc-papua"
+        },
+        {
+          "label": "1882",
+          "text": "Catholic missionaries reach the island of New Britain.",
+          "topics": ["mission"],
+          "source": "vatican-news-to-rot"
+        },
+        {
+          "label": "1886",
+          "text": "Lutheran missionaries from Germany begin their work. A second group follows in 1887.",
+          "topics": ["mission"],
+          "source": "wcc-png-lutheran"
+        },
+        {
+          "label": "1942",
+          "text": "Japan invades in the Second World War. Missionaries are imprisoned or leave, and local Christians keep the church alive.",
+          "topics": ["persecution"],
+          "source": "vatican-news-to-rot"
+        },
+        {
+          "label": "1945",
+          "text": "Peter To Rot, a village catechist, is killed for teaching the faith and defending marriage.",
+          "topics": ["persecution"],
+          "source": "vatican-news-to-rot"
+        },
+        {
+          "label": "1956",
+          "text": "Missionaries and local leaders form the Lutheran church of New Guinea.",
+          "topics": ["unity"],
+          "source": "wcc-png-lutheran"
+        },
+        {
+          "label": "1965",
+          "text": "Churches form a national council. Catholics, Lutherans, Anglicans, Baptists and others belong to it.",
+          "topics": ["unity"],
+          "source": "vatican-news-png"
+        },
+        {
+          "label": "1968",
+          "text": "Several Protestant churches join to form the United Church.",
+          "topics": ["unity"],
+          "source": "wcc-papua"
+        },
+        {
+          "label": "1973",
+          "text": "The Lutheran church elects its first local bishop.",
+          "topics": ["mission"],
+          "source": "wcc-png-lutheran"
+        },
+        {
+          "label": "1975",
+          "text": "Papua New Guinea becomes independent.",
+          "source": "wcc-png-lutheran"
+        },
+        {
+          "label": "2025",
+          "text": "Peter To Rot is declared the country’s first saint, on 19 October.",
+          "topics": ["worship"],
+          "source": "vatican-news-to-rot-october"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Papua New Guinea had about 9.7 million Christians in 2020, up from about 7.6 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 99.1% of the people in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 98.9% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "The Catholic Church is the largest single church, but Protestants together are the majority.",
+          "topics": ["unity"],
+          "source": "wcc-png"
+        },
+        {
+          "text": "The people of Papua New Guinea speak more than 800 languages.",
+          "topics": ["bible"],
+          "source": "vatican-png-audience",
+          "moment": {
+            "prayer": 1,
+            "photo": "eastern-highlands-church"
+          }
+        },
+        {
+          "text": "Peter To Rot was a husband, a father and a teacher of the faith, not a priest.",
+          "topics": ["persecution"],
+          "source": "vatican-news-to-rot-october",
+          "moment": {
+            "prayer": 0,
+            "photo": "port-moresby-catholic-cathedral"
+          }
+        },
+        {
+          "text": "Peter To Rot’s parents were among the first people baptised in his village. His father gave the land for the church.",
+          "topics": ["mission"],
+          "source": "vatican-news-to-rot"
+        },
+        {
+          "text": "The Lutheran church runs health centres, about 170 primary schools and a nursing college.",
+          "topics": ["care"],
+          "source": "wcc-png-lutheran",
+          "moment": {
+            "prayer": 4,
+            "photo": "ampo-lutheran-church"
+          }
+        },
+        {
+          "text": "The United Church helped to seek peace in the conflict on Bougainville.",
+          "topics": ["peace"],
+          "source": "wcc-papua",
+          "moment": {
+            "prayer": 2,
+            "photo": "mendi-united-church"
+          }
+        },
+        {
+          "text": "The World Council of Churches notes that crime is a major challenge in a country where nearly everyone is Christian.",
+          "topics": ["peace"],
+          "source": "wcc-papua"
+        },
+        {
+          "text": "In 2024 Pope Francis prayed for a future for Papua New Guinea without tribal violence.",
+          "topics": ["peace"],
+          "source": "vatican-png-audience"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Deep roots",
+          "text": "Pray that faith is more than a name, and that people know and follow Jesus.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "The Bible in every language",
+          "text": "Pray for those who translate the Bible, and for the many people who still wait for it in their own language.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "Peace between tribes",
+          "text": "Pray for an end to fighting between clans, and for Christians who stand between them as peacemakers.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Women and girls",
+          "text": "Pray for safety for women and girls, and for churches that protect people accused of sorcery.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Remote communities",
+          "text": "Pray for pastors, nurses and teachers who serve villages reached only on foot or by small plane.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Families",
+          "text": "Thank God for the witness of Peter To Rot. Pray for faithful marriages and loving homes.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Those who lead",
+          "text": "Pray for honest leaders, and for the wealth of the land to serve all its people.",
+          "topics": ["peace"]
+        }
+      ]
+    }
+  }
+}

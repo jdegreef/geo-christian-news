@@ -547,7 +547,7 @@ class ContentTests(TestCase):
 
     def test_prayers_list_only_countries_that_have_them(self):
         body = self.client.get("/api/prayers/").json()
-        self.assertEqual(len(body), 35)
+        self.assertEqual(len(body), 45)
         for country in body:
             self.assertEqual([p["weekday"] for p in country["prayers"]], list(range(7)))
         self.assertEqual(self.client.get("/api/prayers/?language=fr").json(), [])
@@ -568,7 +568,7 @@ class ContentTests(TestCase):
 
     def test_facts_come_from_every_country_with_their_sources(self):
         body = self.client.get("/api/facts/").json()
-        self.assertEqual(len(body), 35)
+        self.assertEqual(len(body), 45)
         for country in body:
             page = self.client.get(f"/api/countries/{country['slug']}/").json()
             self.assertEqual(country["facts"], page["facts"])
@@ -576,7 +576,7 @@ class ContentTests(TestCase):
         self.assertEqual(self.client.get("/api/facts/?language=fr").json(), [])
 
     def test_countries_list_and_health(self):
-        self.assertEqual(len(self.client.get("/api/countries/").json()), 35)
+        self.assertEqual(len(self.client.get("/api/countries/").json()), 45)
         self.assertEqual(self.client.get("/api/health/").status_code, 200)
 
 
@@ -627,17 +627,19 @@ class SearchTests(TestCase):
 
     def test_drafts_are_found_only_while_published(self):
         story = Story.objects.get(key="plateau-arrests")
-        self.assertEqual(self.search("plateau")["hits"], [])
-        self.assertEqual(self.search("plateu")["corrected"], "")
+
+        def stories():  # "plateau" also finds the River Plate, on Argentina's page
+            hits = self.search("plateau")["hits"]
+            return [h["anchor"] for h in hits if h["type"] == "story"]
+
+        self.assertEqual(stories(), [])
+        self.assertNotIn("plateau", self.search("plateu")["corrected"])
         Story.objects.filter(pk=story.pk).update(
             status="published", reviewed_by=self.editor, reviewed_at=timezone.now()
         )
-        self.assertEqual(
-            [(h["type"], h["anchor"]) for h in self.search("plateau")["hits"]],
-            [("story", "news-plateau-arrests")],
-        )
+        self.assertEqual(stories(), ["news-plateau-arrests"])
         Story.objects.filter(pk=story.pk).update(status="draft")
-        self.assertEqual(self.search("plateau")["hits"], [])
+        self.assertEqual(stories(), [])
 
     def test_a_history_page_match_opens_its_chapter(self):
         hits = self.search("Lalibela pilgrims", type="history")["hits"]

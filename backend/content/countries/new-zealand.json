@@ -1,0 +1,261 @@
+{
+  "iso2": "NZ",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 2000000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 40.3,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 29.0,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 49.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 1.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 1.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 5324700,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 17.9,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 84.0,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 93.5,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 82.0,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "New Zealand",
+      "other_names": ["Aotearoa", "New Zealander", "New Zealanders", "Kiwi", "Māori"],
+      "headline": "From a Christmas sermon to a church of many peoples",
+      "summary": "About four in ten New Zealanders are Christian, and about half have no religion. Māori helped to spread the faith, and churches have worked to share power between peoples.",
+      "history": [
+        {
+          "label": "1814",
+          "text": "On Christmas Day, under the protection of a Ngāpuhi chief, the first Anglican sermon is preached in the Bay of Islands.",
+          "topics": ["mission"],
+          "source": "wcc-new-zealand"
+        },
+        {
+          "label": "1822",
+          "text": "Methodist missionaries begin their work, first among Māori.",
+          "topics": ["mission"],
+          "source": "wcc-new-zealand-methodist"
+        },
+        {
+          "label": "1840",
+          "text": "Māori tribes and the British Crown sign the Treaty of Waitangi.",
+          "topics": ["peace"],
+          "source": "wcc-new-zealand"
+        },
+        {
+          "label": "1840",
+          "text": "Scottish Presbyterians and their pastors land where Wellington now stands.",
+          "topics": ["mission"],
+          "source": "wcc-new-zealand-presbyterian"
+        },
+        {
+          "label": "1840s–1872",
+          "text": "Settlers break the treaty and take land. Māori lose several wars.",
+          "topics": ["peace"],
+          "source": "wcc-new-zealand-country"
+        },
+        {
+          "label": "1851",
+          "text": "The first Baptist church is formed.",
+          "source": "wcc-new-zealand-baptist"
+        },
+        {
+          "label": "1901",
+          "text": "Two Presbyterian churches, north and south, become one.",
+          "topics": ["unity"],
+          "source": "wcc-new-zealand-presbyterian"
+        },
+        {
+          "label": "1977",
+          "text": "Anglican women are ordained as priests for the first time.",
+          "source": "wcc-new-zealand"
+        },
+        {
+          "label": "1983",
+          "text": "The Methodist Church decides to become a church of two cultures, in the spirit of the treaty.",
+          "topics": ["peace"],
+          "source": "wcc-new-zealand-methodist"
+        },
+        {
+          "label": "1990",
+          "text": "Penny Jamieson becomes bishop of Dunedin, the first woman to lead an Anglican diocese.",
+          "source": "wcc-new-zealand"
+        },
+        {
+          "label": "1992",
+          "text": "The Anglican Church agrees that its Māori, European and Pacific parts will be equal partners.",
+          "topics": ["unity", "peace"],
+          "source": "wcc-new-zealand"
+        },
+        {
+          "label": "2019",
+          "text": "A gunman attacks two mosques in Christchurch. Christian leaders stand with the Muslim community.",
+          "topics": ["neighbours", "peace"],
+          "source": "vatican-news-christchurch"
+        }
+      ],
+      "fact": [
+        {
+          "text": "New Zealand had about 2 million Christians in 2020, slightly fewer than in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians fell from 49.1% of New Zealand’s people in 2010 to 40.3% in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 29% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "About 51% of New Zealanders had no religion in 2020, up from about 44% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Early missionaries taught the faith in the Māori language, and it spread quickly through the country.",
+          "topics": ["mission"],
+          "source": "wcc-new-zealand",
+          "moment": {
+            "prayer": 1,
+            "photo": "raukokore-church-inside"
+          }
+        },
+        {
+          "text": "The Anglican Church is one body with three partners: Māori, Pākehā (people of European descent) and Pasifika.",
+          "topics": ["unity"],
+          "source": "wcc-new-zealand",
+          "moment": {
+            "prayer": 2,
+            "photo": "raukokore-church-inside"
+          }
+        },
+        {
+          "text": "Churches were the first to add Aotearoa, the Māori name, to New Zealand in their own names.",
+          "topics": ["peace"],
+          "source": "wcc-new-zealand-country"
+        },
+        {
+          "text": "In 2005, 85 of the 158 Methodist parishes worked together with churches of other traditions.",
+          "topics": ["unity"],
+          "source": "wcc-new-zealand-methodist"
+        },
+        {
+          "text": "Samoan, Fijian and Tongan members have become a large and lively part of the Methodist Church.",
+          "topics": ["growth", "worship"],
+          "source": "wcc-new-zealand-methodist",
+          "moment": {
+            "prayer": 3,
+            "photo": "easter-camp-worship"
+          }
+        },
+        {
+          "text": "In Auckland in 1986, John Paul II told Māori: “It is as Maoris that the Lord calls you.”",
+          "topics": ["peace"],
+          "source": "vatican-auckland-1986"
+        },
+        {
+          "text": "After the 2019 mosque attacks, all five Catholic bishops wrote to the Muslim community and closed with “Peace, Salaam”.",
+          "topics": ["neighbours"],
+          "source": "vatican-news-christchurch",
+          "moment": {
+            "prayer": 4,
+            "photo": "mangatoki-church"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "A land with less faith",
+          "text": "Pray for New Zealanders who have never heard the story of Jesus in a way they understand.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "Māori Christians",
+          "text": "Thank God for Māori leaders past and present. Pray for churches where Māori faith and language flourish.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Keeping promises",
+          "text": "Pray for justice and trust between peoples, and for leaders who honour the treaty.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pacific churches",
+          "text": "Thank God for Samoan, Tongan and Fijian congregations. Pray for their young people.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Muslim neighbours",
+          "text": "Pray for the families of those killed in Christchurch, and for friendship between faiths.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "People hurt by abuse",
+          "text": "Pray for all who were abused in the care of churches or the state, for truth, justice and healing.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Small churches",
+          "text": "Pray for small congregations, that they find courage and new ways to serve.",
+          "topics": ["growth"]
+        }
+      ]
+    }
+  }
+}

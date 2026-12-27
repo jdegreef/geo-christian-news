@@ -1,0 +1,258 @@
+{
+  "iso2": "GT",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 16000000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 92.0,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 90.3,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 93.0,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 18687881,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 31.0,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 56.3,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 60.2,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2025,
+      "value": 84.2,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 72.7,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Guatemala",
+      "other_names": ["Guatemalan", "Guatemalans"],
+      "headline": "Mayan villages, city churches and a faith tested by war",
+      "summary": "More than nine in ten Guatemalans are Christian. A Pew survey found about half were Catholic and about four in ten Protestant, one of the highest Protestant shares in Latin America.",
+      "history": [
+        {
+          "label": "1600s",
+          "text": "Pedro de Betancurt comes from Tenerife and gives his life to the sick and homeless. His followers become the Bethlehemite order.",
+          "topics": ["care"],
+          "source": "vatican-pedro-guatemala"
+        },
+        {
+          "label": "1882",
+          "text": "The first Presbyterian minister arrives from the United States, invited by the president.",
+          "topics": ["mission"],
+          "source": "pew-pentecostal-guatemala"
+        },
+        {
+          "label": "1916",
+          "text": "Pentecostal missionaries arrive.",
+          "topics": ["mission", "growth"],
+          "source": "pew-pentecostal-guatemala"
+        },
+        {
+          "label": "1937",
+          "text": "A study estimates that Protestants are almost 2% of the people.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-guatemala"
+        },
+        {
+          "label": "1955",
+          "text": "Guatemalans begin the Church of the Prince of Peace. Elim, another church with local leaders, follows in 1962.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-guatemala"
+        },
+        {
+          "label": "1960–1996",
+          "text": "War between the state and armed groups kills more than 200,000 people.",
+          "topics": ["peace"],
+          "source": "vatican-news-quiche"
+        },
+        {
+          "label": "1976",
+          "text": "A severe earthquake strikes. Aid and new churches follow, and Pentecostal faith grows.",
+          "topics": ["growth", "care"],
+          "source": "pew-pentecostal-guatemala"
+        },
+        {
+          "label": "1980–1991",
+          "text": "Three priests and seven lay people are killed for their faith in Quiché, one of them a boy of 12.",
+          "topics": ["persecution"],
+          "source": "vatican-news-quiche"
+        },
+        {
+          "label": "1982",
+          "text": "About 250,000 Protestants gather in the capital to mark 100 years of their churches.",
+          "topics": ["worship"],
+          "source": "pew-pentecostal-guatemala"
+        },
+        {
+          "label": "1998",
+          "text": "Bishop Juan Gerardi is murdered two days after presenting a church report on abuses in the war.",
+          "topics": ["persecution", "peace"],
+          "source": "vatican-news-gerardi"
+        },
+        {
+          "label": "2002",
+          "text": "John Paul II declares Pedro de Betancurt a saint, in Guatemala City.",
+          "topics": ["care"],
+          "source": "vatican-pedro-guatemala"
+        },
+        {
+          "label": "2021",
+          "text": "The ten martyrs of Quiché are beatified, a step towards being named saints.",
+          "topics": ["persecution"],
+          "source": "vatican-news-quiche"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Guatemala had about 16 million Christians in 2020, up from about 13.5 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 92% of Guatemala’s people in 2020, a slightly smaller share than in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 90.3% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "In a Pew survey published in 2014, about half of Guatemalan adults were Catholic and about four in ten were Protestant.",
+          "topics": ["growth", "unity"],
+          "source": "pew-latin-america-2014"
+        },
+        {
+          "text": "Protestants were almost 2% of the people in 1937 and nearly 3% in 1960, by scholars’ estimates.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-guatemala"
+        },
+        {
+          "text": "More than eight in ten Guatemalan Protestants belonged to Pentecostal or charismatic churches in a 2006 survey.",
+          "topics": ["growth", "worship"],
+          "source": "pew-pentecostal-guatemala",
+          "moment": {
+            "prayer": 0,
+            "photo": "antigua-procession-volcano"
+          }
+        },
+        {
+          "text": "Many of the martyrs of Quiché were farmers who also taught the faith, visited the sick and helped neighbours recover their land.",
+          "topics": ["persecution", "care"],
+          "source": "vatican-news-quiche",
+          "moment": {
+            "prayer": 2,
+            "photo": "chajul-church-candles"
+          }
+        },
+        {
+          "text": "Churches with local founders, such as Elim and Christian Brotherhood, stand beside those begun by missionaries.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-guatemala"
+        },
+        {
+          "text": "Saint Pedro de Betancurt opened a small hospital for the poor, Our Lady of Bethlehem.",
+          "topics": ["care"],
+          "source": "vatican-pedro-guatemala",
+          "moment": {
+            "prayer": 4,
+            "photo": "san-miguel-petapa-church"
+          }
+        },
+        {
+          "text": "Encarnación Rosal, who renewed the Bethlehemite Sisters, was the first Guatemalan to be beatified.",
+          "topics": ["care"],
+          "source": "vatican-pedro-guatemala",
+          "moment": {
+            "prayer": 3,
+            "photo": "antigua-flower-carpet"
+          }
+        },
+        {
+          "text": "In 1998 the Catholic Church published “Guatemala: Never Again”, a report on the human rights abuses of the war.",
+          "topics": ["peace"],
+          "source": "vatican-news-gerardi"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "A growing church",
+          "text": "Thank God for the faith of Guatemala’s people. Pray that new believers grow deep roots.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Mayan Christians",
+          "text": "Pray for Mayan churches, that they may worship freely in their own languages and be treated justly.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Healing after war",
+          "text": "Pray for families who still grieve those lost in the war, and for truth, forgiveness and peace.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Catholics and Protestants",
+          "text": "Pray for respect and friendship between Guatemala’s large Catholic and Protestant communities.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "People in poverty",
+          "text": "Ask God to bless Christians who feed the hungry and care for the sick, as Pedro de Betancurt did.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Honest leaders",
+          "text": "Pray for leaders who serve the common good, and for church leaders who speak truthfully to them.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Families apart",
+          "text": "Pray for families separated when someone leaves to find work, and for churches that support them.",
+          "topics": ["care"]
+        }
+      ]
+    }
+  }
+}

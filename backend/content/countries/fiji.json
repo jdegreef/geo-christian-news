@@ -1,0 +1,260 @@
+{
+  "iso2": "FJ",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 630000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 69.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 75.4,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 65.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 6.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 5.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 933154,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 26.8,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 59.5,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 74.7,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 67.5,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Fiji",
+      "other_names": ["Fijian", "Fijians"],
+      "headline": "Islands of song, where churches face a rising sea",
+      "summary": "About seven in ten people in Fiji are Christian and about a quarter are Hindu. The Methodist Church is the largest, and churches here help lead the Pacific’s work on climate and peace.",
+      "history": [
+        {
+          "label": "1830",
+          "text": "Three teachers from Tahiti become the first Christian missionaries in Fiji.",
+          "topics": ["mission"],
+          "source": "wcc-fiji"
+        },
+        {
+          "label": "1835",
+          "text": "Methodist missionaries begin their work.",
+          "topics": ["mission"],
+          "source": "wcc-fiji"
+        },
+        {
+          "label": "1844",
+          "text": "Catholic missionaries from France arrive.",
+          "topics": ["mission"],
+          "source": "vatican-suva-1986"
+        },
+        {
+          "label": "1854",
+          "text": "Many leading chiefs become Christian, and many of their people follow.",
+          "topics": ["growth"],
+          "source": "wcc-fiji"
+        },
+        {
+          "label": "1874",
+          "text": "Fiji becomes a British colony.",
+          "source": "wcc-fiji-country"
+        },
+        {
+          "label": "1879",
+          "text": "Britain begins to bring large numbers of workers from India to the sugar fields. They bring their own faiths.",
+          "topics": ["neighbours"],
+          "source": "wcc-fiji"
+        },
+        {
+          "label": "1892",
+          "text": "Methodists open a mission among Indian Fijians.",
+          "topics": ["mission", "neighbours"],
+          "source": "wcc-fiji"
+        },
+        {
+          "label": "1964",
+          "text": "The Methodist Church in Fiji begins to govern itself.",
+          "source": "wcc-fiji"
+        },
+        {
+          "label": "1966",
+          "text": "The Catholic archdiocese of Suva is formed.",
+          "source": "vatican-suva-1986"
+        },
+        {
+          "label": "1970",
+          "text": "Fiji becomes independent.",
+          "source": "wcc-fiji-country"
+        },
+        {
+          "label": "1987",
+          "text": "Two military coups divide the country and the Methodist Church. The church is later reunited.",
+          "topics": ["peace", "unity"],
+          "source": "wcc-fiji"
+        },
+        {
+          "label": "2026",
+          "text": "Pacific churches gather in the village of Togoru, where the sea is taking the land, to begin ten years of work on climate justice.",
+          "topics": ["peace", "care"],
+          "source": "wcc-togoru"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Fiji had about 630,000 Christians in 2020, up from about 600,000 in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 69.5% of Fiji’s people in 2020, up from 65.5% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 75.4% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "About 24% of Fiji’s people were Hindu in 2020 and about 6% were Muslim.",
+          "topics": ["neighbours"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "The Methodist Church is the largest church in Fiji.",
+          "topics": ["growth"],
+          "source": "wcc-fiji-country"
+        },
+        {
+          "text": "In 1986, close to 75% of Indigenous Fijians belonged to the Methodist Church.",
+          "topics": ["growth"],
+          "source": "wcc-fiji",
+          "moment": {
+            "prayer": 3,
+            "photo": "lautoka-methodist-church"
+          }
+        },
+        {
+          "text": "Fijian missionaries went to the Solomon Islands, Papua New Guinea and northern Australia.",
+          "topics": ["mission"],
+          "source": "wcc-fiji",
+          "moment": {
+            "prayer": 5,
+            "photo": "taveuni-wairiki-mission"
+          }
+        },
+        {
+          "text": "Pentecostal and charismatic groups are about a quarter of Fiji’s Protestants.",
+          "topics": ["growth"],
+          "source": "wcc-fiji-country"
+        },
+        {
+          "text": "The Pacific Conference of Churches, which links churches across the ocean, is based in Suva.",
+          "topics": ["unity"],
+          "source": "wcc-fiji-country",
+          "moment": {
+            "prayer": 5,
+            "photo": "suva-anglican-cathedral"
+          }
+        },
+        {
+          "text": "Some villages have already moved because of the rising sea. Many of their people are Methodists.",
+          "topics": ["care"],
+          "source": "wcc-fiji-sea",
+          "moment": {
+            "prayer": 0,
+            "photo": "vanua-balavu-church"
+          }
+        },
+        {
+          "text": "Some people do not want to move, because their ancestors are buried where they live.",
+          "topics": ["care"],
+          "source": "wcc-fiji-sea"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Villages by the sea",
+          "text": "Pray for people who must leave their homes and the graves of their families as the sea rises.",
+          "topics": ["care"]
+        },
+        {
+          "title": "One nation",
+          "text": "Pray for trust between Indigenous and Indian Fijians, and for Christians who build friendship.",
+          "topics": ["peace", "neighbours"]
+        },
+        {
+          "title": "Good neighbours",
+          "text": "Pray that Christians, Hindus and Muslims live together with respect and kindness.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "The Methodist Church",
+          "text": "Pray for wisdom for its leaders, and for churches to be instruments of peace.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Worship and song",
+          "text": "Thank God for the singing of Fiji’s churches. Pray that worship leads to lives of service.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Missionaries from the Pacific",
+          "text": "Thank God for islanders who first carried the gospel across the ocean. Pray for those who go today.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "Leaders and government",
+          "text": "Pray for just and stable government that serves every community.",
+          "topics": ["peace"]
+        }
+      ]
+    }
+  }
+}
