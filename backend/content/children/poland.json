@@ -1,0 +1,81 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "lyse-palm-sunday",
+    "capital": "Warsaw",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Seven neighbours",
+        "text": "Poland is in Europe. It has beaches on the Baltic Sea, and it has seven neighbours. One of them is Ukraine.",
+        "source": "natural-earth",
+        "question": "Which sea can you visit in Poland?",
+        "answers": [
+          "The Red Sea",
+          "The Coral Sea",
+          "The Baltic Sea"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "place",
+        "title": "A chapel made of salt",
+        "text": "At Wieliczka there is an old salt mine, deep under the ground. Miners carved statues out of the salt. They even made chapels, where they could pray!",
+        "source": "unesco-wieliczka",
+        "question": "What are the statues in the mine made of?",
+        "answers": [
+          "Salt",
+          "Chocolate",
+          "Paper"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "person",
+        "title": "Faustina",
+        "text": "Faustina Kowalska came from a poor family with ten children. She went to school for only three years. She became a nun, and she cooked and looked after the garden. She wrote about how kind God is, and people all over the world read her diary.",
+        "source": "vatican-faustina",
+        "question": "What did Faustina write about?",
+        "answers": [
+          "How to fix cars",
+          "How kind God is",
+          "The moon"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "church",
+        "title": "Open doors",
+        "text": "In 2022 there was a war in Ukraine, and many families had to run away. Christians in Poland opened their homes and churches to them.",
+        "source": "vn-poland-refugees",
+        "question": "What did Christians in Poland do?",
+        "answers": [
+          "They went on holiday",
+          "They closed their doors",
+          "They opened their homes"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "church",
+        "title": "Helping at Christmas",
+        "text": "Catholic, Orthodox and Lutheran Christians in Poland collect money together at Christmas. It helps children.",
+        "source": "wcc-poland-lutheran",
+        "photo": "warsaw-orthodox-palm-sunday",
+        "question": "Who does the Christmas money help?",
+        "answers": [
+          "Children",
+          "Pirates",
+          "Snowmen"
+        ],
+        "answer": 0
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Poland. Thank you for people who opened their doors to families in trouble. Help different churches to be friends and to help together. Amen.",
+    "talk": [
+      "What would you say to a child who has just come to your town?",
+      "Faustina did ordinary jobs for God. Which job could you do today?"
+    ]
+  }
+}

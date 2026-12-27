@@ -346,6 +346,7 @@ def childrens_page(request, slug):
     if page is None:
         raise Http404
     by_file = {photo["file"]: photo for photo in _photos(place, language)}
+    prayer = place.day_prayers.filter(language=language).first()
     figures = place.figures.filter(
         measure__in=[Figure.Measure.POPULATION, Figure.Measure.CHILD_SHARE]
     )
@@ -353,6 +354,7 @@ def childrens_page(request, slug):
         {
             "slug": place.slug,
             "name": text.name,
+            "in_sentence": prayer.in_sentence if prayer else text.name,
             "finished": page.finished,
             "photo": by_file.get(page.photo),
             "capital": page.capital,

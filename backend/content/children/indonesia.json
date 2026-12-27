@@ -1,0 +1,81 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "rantepao-church",
+    "capital": "Jakarta",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Islands and more islands",
+        "text": "Indonesia is made of thousands of islands in the warm sea between Asia and Australia. To visit another island you need a boat or a plane!",
+        "source": "natural-earth",
+        "question": "What is Indonesia made of?",
+        "answers": [
+          "One big desert",
+          "Lots of islands",
+          "Ice"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "nature",
+        "title": "A real-life dragon",
+        "text": "The Komodo dragon is the biggest lizard alive. It can be three metres long. That is longer than a bed! In the wild it lives only in Indonesia.",
+        "source": "unesco-komodo",
+        "question": "What is a Komodo dragon?",
+        "answers": [
+          "A bird",
+          "A fish",
+          "A very big lizard"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "church",
+        "title": "A church for every island",
+        "text": "Indonesia has many different peoples. More than 80 churches work together there. Many of them belong to one people or one island.",
+        "source": "wcc-indonesia",
+        "question": "How many churches work together in Indonesia?",
+        "answers": [
+          "More than 80",
+          "Two",
+          "None"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "bible",
+        "title": "A Bible for the Toraja people",
+        "text": "The Toraja people live in the hills of an island called Sulawesi. Since 1960 they have had the whole Bible in their own language. Different churches there share it.",
+        "source": "wcc-toraja",
+        "photo": "makale-toraja-church",
+        "question": "Where do the Toraja people live?",
+        "answers": [
+          "At the North Pole",
+          "In the hills of Sulawesi",
+          "In Paris"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "people",
+        "title": "A tunnel between neighbours",
+        "text": "Most people in Indonesia are Muslims. In Jakarta a great mosque and a church stand near each other. A Christian drew the plans for the mosque! A tunnel joins the two buildings.",
+        "source": "vatican-indonesia-2024",
+        "question": "What joins the mosque and the church?",
+        "answers": [
+          "A train",
+          "A river",
+          "A tunnel"
+        ],
+        "answer": 2
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Indonesia, on all its islands. Help Christians and Muslims there to be good neighbours. Keep everyone safe from storms and earthquakes. Amen.",
+    "talk": [
+      "A tunnel joins two buildings in Jakarta. How can you be a good neighbour to someone who is different from you?",
+      "What would you take with you to an island?"
+    ]
+  }
+}

@@ -264,6 +264,8 @@ export interface ChildrensFact {
 
 /** A country's page for children. */
 export interface ChildrensPage extends ChildrensCard {
+	/** The name inside a sentence, such as "the Philippines". */
+	in_sentence: string;
 	capital: string;
 	capital_source: Source;
 	/** Its population, and its share of children. */

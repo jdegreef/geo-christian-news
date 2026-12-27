@@ -1,0 +1,175 @@
+{
+  "en": {
+    "summary": "French Catholics and British Protestants brought their churches to a land where Indigenous peoples already lived. Canadian Christians founded schools, held revivals and joined churches together. They have also had to confess the harm done in residential schools.",
+    "chapters": [
+      {
+        "period": "1534 to 1680",
+        "title": "New France",
+        "photo": "tadoussac-old-chapel",
+        "passages": [
+          {
+            "text": "A French priest who sailed with Jacques Cartier said the first Mass on the Gaspé coast in July 1534. Quebec was founded in 1608, and Montreal, first called Ville Marie, in 1642.",
+            "sources": [
+              "vatican-news-canada"
+            ]
+          },
+          {
+            "text": "Marie de l’Incarnation, a widow who had become a nun, landed at Quebec in 1639 and opened its first school for girls. She wrote dictionaries of Algonquin and Iroquois. Her school tried to make Indigenous girls French, and in 1668 she admitted that this had failed.",
+            "sources": [
+              "ce-marie"
+            ]
+          },
+          {
+            "text": "Kateri Tekakwitha, the daughter of a Mohawk chief and a Christian Algonquin mother, lost her family to smallpox when she was four. She was baptised at Easter 1676. Threatened at home, she fled to a mission near Montreal, where she taught children and cared for the sick.",
+            "sources": [
+              "vatican-kateri"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1763 to 1840",
+        "title": "British rule and new preachers",
+        "passages": [
+          {
+            "text": "Britain won Canada in the war of 1756 to 1763. It was a hard time for the Catholic Church, but it was able to go on growing.",
+            "sources": [
+              "vatican-news-canada"
+            ]
+          },
+          {
+            "text": "Henry Alline’s preaching began a great awakening in Nova Scotia in 1776. Through the next century Baptists and Methodists grew most of all.",
+            "sources": [
+              "ce-evangelicals"
+            ]
+          },
+          {
+            "text": "David George, born in slavery in Virginia, taught himself to read from the Bible. He came to Nova Scotia with other Black people freed in the American war, and preached at Shelburne and Birchtown. When white people joined his church a mob beat him and drove him out. He later sailed to Sierra Leone and began again.",
+            "sources": [
+              "black-loyalist-george"
+            ]
+          },
+          {
+            "text": "The first Anglican bishop was consecrated in 1787.",
+            "sources": [
+              "wcc-canada-anglican"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1840 to 1925",
+        "title": "Across the plains, and together",
+        "passages": [
+          {
+            "text": "James Evans, a Methodist at Norway House in the north, made a way of writing Cree. It was used to print the first hymn book in western Canada. Henry Bird Steinhauer, an Ojibwa minister, founded a mission at Whitefish Lake and stayed for the rest of his life.",
+            "sources": [
+              "egp-methodism"
+            ]
+          },
+          {
+            "text": "The Pentecostal movement reached Canada in 1907. Aimee Semple McPherson, a Canadian, founded the Foursquare church and drew crowds in Los Angeles.",
+            "sources": [
+              "ce-evangelicals"
+            ]
+          },
+          {
+            "text": "In 1925 Methodists, Congregationalists and most Presbyterians became one, the United Church of Canada. It was one of the first unions of its kind.",
+            "sources": [
+              "wcc-canada-united",
+              "wcc-canada"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1831 to 1997",
+        "title": "The residential schools",
+        "passages": [
+          {
+            "text": "From the 19th century the government paid for boarding schools that were meant to make Indigenous children give up their own ways. Churches ran them. About three in five were Catholic and a quarter Anglican, and most of the rest were Methodist, Presbyterian or United. About 150,000 children were sent.",
+            "sources": [
+              "ce-residential",
+              "wcc-canada"
+            ]
+          },
+          {
+            "text": "Languages were put down, and many children were abused. Canada’s Truth and Reconciliation Commission found that at least 3,200 children died. Its chair said that the true number could be more than 6,000.",
+            "sources": [
+              "ce-residential",
+              "vatican-maskwacis"
+            ]
+          },
+          {
+            "text": "Phyllis Webstad was six when her new orange shirt was taken away on her first day at one of these schools. Her story began the orange shirt movement.",
+            "sources": [
+              "wcc-canada"
+            ]
+          },
+          {
+            "text": "The last school closed in the 1990s. The churches have paid towards reparation. In 2022 Pope Francis met Indigenous peoples at Maskwacis and asked them to forgive the evil done by so many Christians.",
+            "sources": [
+              "ce-residential",
+              "wcc-canada",
+              "vatican-maskwacis"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1960s to today",
+        "title": "Emptier pews, many peoples",
+        "photo": "toronto-orthodox-easter-candles",
+        "passages": [
+          {
+            "text": "In 1971 only 4% of Canadians had no religion. By 2020 it was 35%. In Quebec many people have left the Catholic Church since the 1960s.",
+            "sources": [
+              "pew-canada-landscape",
+              "pew-composition",
+              "vatican-news-canada"
+            ]
+          },
+          {
+            "text": "People from elsewhere have changed the churches too. Presbyterians in Canada have worshipped in Hungarian, Chinese and Gaelic, and Ukrainian Catholics are the largest Eastern church in the country.",
+            "sources": [
+              "wcc-canada-presbyterian",
+              "vatican-news-canada"
+            ]
+          },
+          {
+            "text": "Indigenous Anglicans are working to have more say over their own life within the church.",
+            "sources": [
+              "wcc-canada-anglican"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Marie de l’Incarnation",
+        "years": "Born 1599",
+        "text": "Widow, nun and writer who opened the first school for girls in Quebec.",
+        "source": "ce-marie"
+      },
+      {
+        "name": "Kateri Tekakwitha",
+        "years": "About 1656 to 1680",
+        "text": "A young Mohawk Christian, and the first Indigenous saint of North America.",
+        "source": "vatican-news-canada"
+      },
+      {
+        "name": "David George",
+        "years": "18th century",
+        "text": "A preacher born in slavery, who led Black Baptists in Nova Scotia and Sierra Leone.",
+        "source": "black-loyalist-george"
+      },
+      {
+        "name": "Henry Bird Steinhauer",
+        "years": "About 1820 to 1884",
+        "text": "An Ojibwa minister who gave his life to Whitefish Lake.",
+        "source": "egp-methodism"
+      }
+    ]
+  }
+}

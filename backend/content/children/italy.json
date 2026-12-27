@@ -1,0 +1,82 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "assisi-san-francesco",
+    "capital": "Rome",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "A country like a boot",
+        "text": "Look at Italy on the map. It is shaped like a tall boot, with its toe in the sea!",
+        "source": "natural-earth",
+        "question": "What shape is Italy?",
+        "answers": [
+          "A star",
+          "A boot",
+          "A banana"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "place",
+        "title": "A city on the water",
+        "text": "Venice is spread over 118 small islands. Boats go up and down its canals, just as buses go along a road.",
+        "source": "unesco-venice",
+        "photo": "venice-grand-canal",
+        "question": "How many small islands is Venice on?",
+        "answers": [
+          "Two",
+          "A million",
+          "118"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "bible",
+        "title": "A letter to Rome",
+        "text": "Paul wrote a letter to the Christians who lived in Rome. It is in our Bible, and it is called Romans. Later Paul went to Rome himself.",
+        "source": "vatican-paul",
+        "photo": "rome-st-paul-outside-the-walls",
+        "question": "What is Paul’s letter to Rome called?",
+        "answers": [
+          "Romans",
+          "Genesis",
+          "Psalms"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "person",
+        "title": "Francis gives it away",
+        "text": "Francis was the son of a rich man who sold cloth. He gave up his money so that he could live like Jesus and tell people about him. Many others wanted to live that way too.",
+        "source": "vatican-francis",
+        "question": "What did Francis give up?",
+        "answers": [
+          "Singing",
+          "Walking",
+          "His money"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "Catherine learns to write",
+        "text": "Catherine of Siena could not write when she was a child. She learned when she was grown up. Then she gave advice to rulers, and even to the pope!",
+        "source": "vatican-catherine",
+        "question": "When did Catherine learn to write?",
+        "answers": [
+          "When she was a baby",
+          "When she was grown up",
+          "Never"
+        ],
+        "answer": 1
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Italy. Thank you for Francis, who gave his money away, and for Catherine, who was brave. Help us to live like Jesus. Amen.",
+    "talk": [
+      "Francis gave away what he had. What could you give away?",
+      "Catherine learned something new as a grown-up. What would you like to learn?"
+    ]
+  }
+}
