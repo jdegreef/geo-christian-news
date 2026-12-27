@@ -20,11 +20,7 @@
 	const isToday = $derived(data.chosen === undefined || data.chosen === today.current);
 </script>
 
-<PageHead
-	title={m.nav_pray()}
-	description={m.pray_intro()}
-	listed={data.chosen === undefined && data.countries.some((c) => c.finished)}
-/>
+<PageHead title={m.nav_pray()} description={m.pray_intro()} listed={false} />
 {#snippet prayer()}
 	{#if turn}
 		<p class="eyebrow">

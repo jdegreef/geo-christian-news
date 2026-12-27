@@ -66,6 +66,7 @@
   "languages": {
     "en": {
       "name": "United Kingdom",
+      "finished": true,
       "other_names": ["UK", "Britain", "Great Britain", "British", "England", "Scotland", "Wales", "Northern Ireland"],
       "headline": "Christians are no longer a majority in the United Kingdom",
       "summary": "About 49% of people were Christian in 2020, down from 62% in 2010, and 40% had no religion. The church here goes back to Roman times.",

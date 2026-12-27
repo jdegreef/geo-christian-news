@@ -54,7 +54,7 @@ test('draft news is not in the results', async ({ page }) => {
 	await page.goto('/search?q=plateau');
 	// The word is close to Argentina's River Plate, so the page has results, but no news.
 	await expect(page.locator('main a[href*="/argentina"]').first()).toBeVisible();
-	await expect(page.locator('main a[href*="#news-"]')).toHaveCount(0);
+	await expect(page.locator('main a[href*="/news/"]')).toHaveCount(0);
 });
 
 test.describe('without scripts', () => {

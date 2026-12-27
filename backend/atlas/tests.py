@@ -2,6 +2,7 @@ import re
 from datetime import date, timedelta
 from email.utils import format_datetime
 from io import StringIO
+from itertools import pairwise
 from unittest.mock import patch
 from urllib.parse import unquote
 
@@ -38,6 +39,7 @@ from .models import (
     WorldFigure,
 )
 from .prayer_year import prayers_from
+from .timeline import years_of
 
 
 class ContentTests(TestCase):
@@ -69,8 +71,17 @@ class ContentTests(TestCase):
         Photo.objects.all().delete()
         self.assertIsNone(self.client.get("/api/countries/").json()[0]["photo"])
 
+    def finished_countries(self):
+        listed = self.client.get("/api/countries/").json()
+        return {c["slug"] for c in listed if c["finished"]}
+
+    def test_search_engines_may_list_only_the_countries_the_owner_opened(self):
+        first = "nigeria ethiopia dr-congo kenya ghana united-states united-kingdom brazil"
+        then = "philippines india south-korea mexico egypt italy south-africa"
+        self.assertEqual(self.finished_countries(), {*first.split(), *then.split()})
+
     def test_a_page_is_unfinished_until_its_file_says_otherwise(self):
-        self.assertIs(self.nigeria().json()["finished"], False)
+        before = self.finished_countries()
         command = load_content.Command()
         command.sources = {}
         text = {"name": "Testland", "finished": True}
@@ -78,8 +89,7 @@ class ContentTests(TestCase):
             "testland",
             {"iso2": "XX", "figures": [], "languages": {"en": text, "fr": {"name": "T"}}},
         )
-        finished = {c["slug"]: c["finished"] for c in self.client.get("/api/countries/").json()}
-        self.assertEqual({slug for slug, done in finished.items() if done}, {"testland"})
+        self.assertEqual(self.finished_countries() - before, {"testland"})
         french = self.client.get("/api/countries/testland/?language=fr").json()
         self.assertIs(french["finished"], False)
 
@@ -127,6 +137,26 @@ class ContentTests(TestCase):
         self.assertEqual(body["ranking"]["rows"][0]["slug"], "north-korea")
         self.assertEqual(self.client.get("/api/topics/persecution/?language=fr").status_code, 404)
 
+    def test_every_history_line_can_be_placed_on_a_timeline(self):
+        self.assertEqual(
+            years_of(
+                ["1st century", "About 66", "3rd–12th centuries", "1917–1918", "Soviet years"]
+            ),
+            [0, 66, 200, 1917, 1917],
+        )
+        self.assertEqual(years_of(["Middle Ages", "1500s"]), [1500, 1500])
+        # A line with no number in its date borrows its neighbour's, so each country's
+        # lines must be in order. "16th century" may still follow "1517".
+        for country in Country.objects.all():
+            for language in country.texts.values_list("language", flat=True):
+                with self.subTest(country=country.slug, language=language):
+                    lines = country.entries.filter(kind=Entry.Kind.HISTORY, language=language)
+                    years = years_of([line.label for line in lines])
+                    self.assertTrue(all(b > a - 100 for a, b in pairwise(years)), years)
+        history = self.client.get("/api/topics/persecution/").json()["history"]
+        soviet = next(line for line in history if line["label"] == "Soviet years")
+        self.assertEqual(soviet["year"], 1917)
+
     def test_an_editors_choice_of_topics_outlives_a_deploy(self):
         story = Story.objects.get(key="plateau-arrests")
         story.topics.set(Topic.objects.filter(slug="care"))
@@ -156,7 +186,7 @@ class ContentTests(TestCase):
         self.assertEqual(len(written), 25)
         for country in written:
             body = self.client.get(f"/api/countries/{country['slug']}/history/").json()
-            self.assertIs(body["finished"], False)
+            self.assertIs(body["finished"], country["finished"])
             passages = [p for c in body["chapters"] for p in c["passages"]]
             sources = [s for p in passages for s in p["sources"]]
             sources += [line["source"] for line in body["timeline"] + body["people"]]
@@ -573,6 +603,16 @@ class ContentTests(TestCase):
         self.assertNotIn("reviewer_note", body[0])
         self.assertEqual(self.client.get("/api/news/?language=fr").json(), [])
 
+    def test_a_story_has_its_own_page_only_while_published(self):
+        path = "/api/news/plateau-arrests/"
+        self.assertEqual(self.client.get(path).status_code, 404)
+        self.publish(key="plateau-arrests")
+        self.assertEqual(self.client.get(path).json(), self.client.get("/api/news/").json()[0])
+        self.assertEqual(self.client.get(f"{path}?language=fr").status_code, 404)
+        self.assertEqual(self.client.get("/api/news/no-such-story/").status_code, 404)
+        Story.objects.filter(key="plateau-arrests").update(status="draft")
+        self.assertEqual(self.client.get(path).status_code, 404)
+
     def test_facts_come_from_every_country_with_their_sources(self):
         body = self.client.get("/api/facts/").json()
         self.assertEqual(len(body), 55)
@@ -637,14 +677,14 @@ class SearchTests(TestCase):
 
         def stories():  # "plateau" also finds the River Plate, on Argentina's page
             hits = self.search("plateau")["hits"]
-            return [h["anchor"] for h in hits if h["type"] == "story"]
+            return [h["page"] for h in hits if h["type"] == "story"]
 
         self.assertEqual(stories(), [])
         self.assertNotIn("plateau", self.search("plateu")["corrected"])
         Story.objects.filter(pk=story.pk).update(
             status="published", reviewed_by=self.editor, reviewed_at=timezone.now()
         )
-        self.assertEqual(stories(), ["news-plateau-arrests"])
+        self.assertEqual(stories(), ["news/plateau-arrests"])
         Story.objects.filter(pk=story.pk).update(status="draft")
         self.assertEqual(stories(), [])
 

@@ -70,13 +70,15 @@
 				<p class="muted">{m.countries_intro()}</p>
 			</div>
 			<a href={localizeHref('/countries?by=region')}>{m.browse_by_region()}</a>
-			<a href={localizeHref('/countries')}>{m.see_countries()}</a>
 		</div>
 		<div class="map">
 			<WorldMap countries={data.countries} />
 			<a href={localizeHref('/spread')}>{m.spread_link()}</a>
 		</div>
-		<CountryCards countries={data.countries} />
+		<div class="cards"><CountryCards countries={data.shown} /></div>
+		<a class="btn" href={localizeHref('/countries')}>
+			{m.home_all_countries({ n: data.countries.length })}
+		</a>
 	</div>
 </section>
 
@@ -117,7 +119,7 @@
 			</div>
 			<a href={localizeHref('/compare')}>{m.see_compare()}</a>
 		</div>
-		<Compare countries={data.countries} />
+		<Compare countries={data.shown} />
 	</div>
 </section>
 
@@ -129,6 +131,11 @@
 	}
 	.map {
 		margin-block-end: 2rem;
+	}
+	/* Wide enough for two rows of three. */
+	.cards {
+		--card-width: 18rem;
+		margin-block-end: 1.5rem;
 	}
 	.actions {
 		display: flex;

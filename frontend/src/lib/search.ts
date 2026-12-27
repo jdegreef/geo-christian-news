@@ -15,7 +15,7 @@ export interface Hit {
 	type: Kind;
 	/** Null for a guide, an article, a region or a topic, which are about no single country. */
 	country: Place | null;
-	/** A page under the country's own, or '' for its own. With no country, the whole address. */
+	/** A page under the country's own, or '' for its own. For a story, or with no country, the whole address. */
 	page: string;
 	anchor: string;
 	title: Run[];
@@ -53,13 +53,11 @@ export const total = (found: Found) =>
 export const countryHref = (slug: string, anchor = '', page = '') =>
 	localizeHref(`/countries/${slug}${page && `/${page}`}`) + (anchor && `#${anchor}`);
 
-/** News is read on its own page, everything else on its country's. */
+/** A story is read on its own page, everything else about a country on the country's. */
 export const hitHref = (hit: Hit) =>
-	hit.type === 'story'
-		? `${localizeHref('/news')}#${hit.anchor}`
-		: hit.country
-			? countryHref(hit.country.slug, hit.anchor, hit.page)
-			: localizeHref(`/${hit.page}`);
+	hit.country && hit.type !== 'story'
+		? countryHref(hit.country.slug, hit.anchor, hit.page)
+		: localizeHref(`/${hit.page}`);
 
 export function searchHref(q: string, type?: Kind, limit?: number) {
 	const params = new URLSearchParams({ q });
