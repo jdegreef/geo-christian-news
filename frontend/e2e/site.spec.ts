@@ -3,6 +3,9 @@ import { expect, test } from '@playwright/test';
 
 test('a reader goes from the home page to a country and compares it', async ({ page }) => {
 	await page.goto('/');
+	// The home page shows a few countries, and leads to the rest.
+	await expect(page.locator('main li h3')).toHaveCount(6);
+	await page.getByRole('link', { name: /^See all \d+ countries$/ }).click();
 	await page.getByRole('main').getByRole('listitem').getByRole('link', { name: 'Nigeria' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
 	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
