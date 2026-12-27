@@ -45,6 +45,12 @@ export interface Line {
 	country?: Named;
 }
 
+/** A line from a country's history, on a timeline shared with other countries. */
+export interface HistoryLine extends Line {
+	/** The year to sort by; readers see the label. */
+	year: number;
+}
+
 export interface Named {
 	slug: string;
 	name: string;
@@ -118,7 +124,7 @@ export interface RegionPage extends RegionCard {
 export interface TopicPage extends TopicCard {
 	ranking: Ranking | null;
 	facts: Line[];
-	history: Line[];
+	history: HistoryLine[];
 	milestones: Milestone[];
 	prayers: { country: Named; title: string; text: string }[];
 	stories: Story[];

@@ -6,7 +6,7 @@ from django.db import migrations, models
 class Migration(migrations.Migration):
 
     dependencies = [
-        ("atlas", "0019_replace_outdated_drafts"),
+        ("atlas", "0020_publish_first_stories"),
     ]
 
     operations = [

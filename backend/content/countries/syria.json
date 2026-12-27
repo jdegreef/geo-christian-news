@@ -1,0 +1,314 @@
+{
+  "iso2": "SY",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 800000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 3.8,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 3.9,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 90,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 8.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 89.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 94.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 25731836,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 28.4,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 72.1,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2018,
+      "value": 33.8,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2021,
+      "value": 94.4,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 72.6,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Syria",
+      "other_names": [
+        "Syrian",
+        "Syrians",
+        "Damascus",
+        "Aleppo",
+        "Antioch"
+      ],
+      "headline": "Where Paul met Jesus, and where many Christians have had to leave",
+      "summary": "Christians have lived in Syria since the days of the apostles. War has driven away most of them in our own time. Those who remain keep many ancient churches alive, and look for safety under a new government.",
+      "history": [
+        {
+          "label": "1st century",
+          "text": "Saul meets the risen Jesus on the road to Damascus. A believer named Ananias finds him in the street called Straight.",
+          "topics": [
+            "mission"
+          ],
+          "source": "acts-9"
+        },
+        {
+          "label": "About 390–459",
+          "text": "Simeon Stylites lives for some forty years on top of a pillar, in prayer. A great church is later built around it.",
+          "topics": [
+            "worship"
+          ],
+          "source": "french-simeon"
+        },
+        {
+          "label": "6th century",
+          "text": "The church of Antioch, which leads the Christians of the region, has more than 150 bishops.",
+          "topics": [
+            "growth"
+          ],
+          "source": "wcc-antioch"
+        },
+        {
+          "label": "7th century",
+          "text": "Muslim armies advance, and the church of Antioch grows smaller.",
+          "topics": [
+            "neighbours"
+          ],
+          "source": "wcc-antioch"
+        },
+        {
+          "label": "1848",
+          "text": "The Ottoman rulers recognise Protestants, and their first churches in the region are founded.",
+          "source": "wcc-syria-synod"
+        },
+        {
+          "label": "1957",
+          "text": "The Syriac Orthodox patriarch makes his home in Damascus.",
+          "source": "wcc-syriac"
+        },
+        {
+          "label": "2011",
+          "text": "Civil war begins. Christians had been about 10% of the people.",
+          "topics": [
+            "peace"
+          ],
+          "source": "syriacpress-numbers"
+        },
+        {
+          "label": "2024",
+          "text": "The government of Bashar al-Assad falls in December.",
+          "topics": [
+            "peace"
+          ],
+          "source": "od-syria"
+        },
+        {
+          "label": "2025",
+          "text": "A suicide bomber attacks a Greek Orthodox church in Damascus during Sunday worship, killing 22 people.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-syria"
+        },
+        {
+          "label": "2026",
+          "text": "In eastern Syria a damaged Syriac Orthodox church opens for prayers again.",
+          "topics": [
+            "worship"
+          ],
+          "source": "euronews-syria"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Christians were 8.6% of Syria’s people in 2010 and 3.8% in 2020, Pew estimates.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 2,
+            "photo": "saidnaya-convent"
+          }
+        },
+        {
+          "text": "Counts of Syria’s Christians differ. Open Doors estimates 300,000 in 2026, about 1.2% of the people.",
+          "source": "od-syria"
+        },
+        {
+          "text": "A British government report in 2026 gave a range of 300,000 to 579,000 Christians in Syria.",
+          "source": "syriacpress-numbers"
+        },
+        {
+          "text": "Syria has two Orthodox patriarchates, Greek and Syriac, and Christians of six Catholic traditions.",
+          "topics": [
+            "unity"
+          ],
+          "source": "wcc-syria",
+          "moment": {
+            "prayer": 5,
+            "photo": "damascus-mariamite-cathedral"
+          }
+        },
+        {
+          "text": "The street called Straight, named in the Book of Acts, was in Damascus.",
+          "topics": [
+            "bible"
+          ],
+          "source": "acts-9",
+          "moment": {
+            "prayer": 5,
+            "photo": "damascus-house-of-ananias"
+          }
+        },
+        {
+          "text": "The Greek Orthodox Church of Antioch, based in Syria, has 4.3 million members around the world.",
+          "topics": [
+            "growth"
+          ],
+          "source": "wcc-antioch"
+        },
+        {
+          "text": "Syria rose from 18th to 6th on the Open Doors list in one year, mainly because of violence.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-syria"
+        },
+        {
+          "text": "The Syriac Orthodox Church traces its line back to the apostle Peter at Antioch, in the year 37.",
+          "source": "wcc-syriac"
+        },
+        {
+          "text": "For Christmas 2026 some Christians in Damascus kept their celebrations small, because of threats.",
+          "topics": [
+            "persecution",
+            "worship"
+          ],
+          "source": "euronews-syria",
+          "moment": {
+            "prayer": 0,
+            "photo": "st-simeon-church-arches"
+          }
+        },
+        {
+          "text": "A foundation linked to the Vatican is paying for 25 homes in the countryside of Idlib.",
+          "topics": [
+            "care"
+          ],
+          "source": "euronews-syria"
+        },
+        {
+          "text": "The old villages of northern Syria, with the church of Saint Simeon, are a World Heritage Site.",
+          "topics": [
+            "worship"
+          ],
+          "source": "french-simeon"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For safety",
+          "text": "Pray for Christians who are afraid to gather. Ask God to protect every community in Syria.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For those who grieve",
+          "text": "Pray for families who lost loved ones at worship, and for all who have been wounded by war.",
+          "topics": [
+            "persecution",
+            "peace"
+          ]
+        },
+        {
+          "title": "For those who stay",
+          "text": "Pray for courage, work and good homes for Christians who choose to stay.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For those who left",
+          "text": "Pray for Syrians who have made new lives in other lands, and for the churches they have joined.",
+          "topics": [
+            "mission"
+          ]
+        },
+        {
+          "title": "For trust",
+          "text": "Pray for trust between Christians, Sunnis, Alawites, Druze and Kurds.",
+          "topics": [
+            "neighbours",
+            "peace"
+          ]
+        },
+        {
+          "title": "For the churches",
+          "text": "Thank God for Syria’s many ancient churches. Pray that they would serve together.",
+          "topics": [
+            "unity"
+          ]
+        },
+        {
+          "title": "For the government",
+          "text": "Pray for leaders who protect all their people and treat them equally under the law.",
+          "topics": [
+            "peace"
+          ]
+        }
+      ]
+    }
+  }
+}

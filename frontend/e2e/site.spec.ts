@@ -3,6 +3,9 @@ import { expect, test } from '@playwright/test';
 
 test('a reader goes from the home page to a country and compares it', async ({ page }) => {
 	await page.goto('/');
+	// The home page shows a few countries, and leads to the rest.
+	await expect(page.locator('main li h3')).toHaveCount(6);
+	await page.getByRole('link', { name: /^See all \d+ countries$/ }).click();
 	await page.getByRole('main').getByRole('listitem').getByRole('link', { name: 'Nigeria' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
 	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
@@ -17,6 +20,7 @@ test('draft news stays off the page', async ({ page }) => {
 	await expect(page.getByText('waiting for a person to check them')).toBeVisible();
 	await expect(page.locator('main li')).toHaveCount(0);
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	expect((await page.goto('/news/plateau-arrests'))?.status()).toBe(404);
 });
 
 test('a reader finds out how stories are chosen, checked and corrected', async ({ page }) => {
@@ -31,21 +35,36 @@ test('a reader finds out how stories are chosen, checked and corrected', async (
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
 });
 
-test('search engines are kept away from unfinished country pages', async ({ page, request }) => {
-	await page.goto('/countries/ghana');
-	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
-	await page.goto('/');
-	await expect(page.locator('meta[name=robots]')).toHaveCount(0);
+test('search engines may list the finished countries and nothing else', async ({
+	page,
+	request
+}) => {
+	const site = 'https://church.observer';
 	const sitemap = await (await request.get('/sitemap.xml')).text();
-	expect(sitemap).toContain('<loc>https://church.observer/</loc>');
-	expect(sitemap).not.toContain('/countries/ghana');
+	const listed = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((found) => found[1]);
+	// The home page, About, and two pages for each of the first 15 countries.
+	expect(listed).toHaveLength(32);
+	expect(listed).toEqual(expect.arrayContaining([`${site}/`, `${site}/about`]));
+	for (const address of listed) {
+		const html = await (await request.get(new URL(address).pathname)).text();
+		expect(html, address).not.toContain('name="robots"');
+		expect(html, address).toContain(`rel="canonical" href="${address}"`);
+	}
+	const hidden = ['uganda', 'uganda/history', 'kenya/children', 'kenya/pack', 'kenya/share'];
+	const lists = ['countries', 'compare', 'pray', 'facts', 'mission-moment', 'children', 'news'];
+	const read = ['guides', 'guides/orthodox', 'articles', 'articles/frumentius', 'topics'];
+	for (const path of [...hidden.map((name) => `countries/${name}`), ...lists, ...read]) {
+		await page.goto(`/${path}`);
+		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
+	}
+	// The site also answers at its Render address, which must never be listed.
+	expect((await request.get('/countries/kenya')).headers()['x-robots-tag']).toBe('noindex');
 });
 
 test('a reader opens the full history and checks a source', async ({ page }) => {
 	await page.goto('/countries/kenya');
 	await page.getByRole('link', { name: 'Read the full history' }).click();
 	await expect(page).toHaveTitle(/Christian history of Kenya/);
-	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
 	await page.locator('#chapter-0 sup a').first().click();
 	await expect(page).toHaveURL(/#ref-1$/);
 	await expect(page.locator('#ref-1 a')).toHaveAttribute('href', /^https:/);
@@ -443,7 +462,7 @@ test('countries can be grouped by tradition, size and need, and the last leads t
 	await expect(group('All three').getByRole('link', { name: 'Nigeria' })).toBeVisible();
 	await page.goto('/countries?by=nonsense');
 	await expect(page.locator('main li h2').first()).toHaveText('Armenia');
-	await page.goto('/countries/united-states');
+	await page.goto('/countries/yemen');
 	await expect(page.getByRole('link', { name: 'Next: Armenia' })).toBeVisible();
 	await page.goto('/countries/nigeria/history');
 	await page.getByRole('link', { name: /^Next:/ }).click();
@@ -464,6 +483,9 @@ test('a topic gathers facts, history and prayer from many countries', async ({ p
 	await expect(page).toHaveURL(/\/countries\/india#pray$/);
 	await page.goto('/topics/persecution');
 	await expect(page.locator('#ranking li').first()).toContainText('North Korea');
+	const dates = await page.locator('#history li > b').allTextContents();
+	expect(dates.indexOf('Soviet years')).toBeGreaterThan(dates.indexOf('1915'));
+	expect(dates.indexOf('Soviet years')).toBeLessThan(dates.indexOf('1921'));
 	expect((await page.goto('/topics/nonsense'))?.status()).toBe(404);
 	const sitemap = await (await request.get('/sitemap.xml')).text();
 	expect(sitemap).not.toMatch(/\/(topics|regions)/);
@@ -499,10 +521,11 @@ test('a shared link carries a title, a description and a picture', async ({ page
 		page.locator(`meta[property="og:${name}"]`).getAttribute('content');
 	expect(await content('title')).toBe('Kenya');
 	expect(await content('description')).toContain('86%');
-	expect(await content('url')).toMatch(/\/countries\/kenya$/);
+	expect(await content('url')).toBe('https://church.observer/countries/kenya');
 	const picture = await request.get(new URL((await content('image'))!).pathname);
 	expect(picture.headers()['content-type']).toBe('image/png');
 	// An unfinished page has noindex, and no canonical address to contradict it.
+	await page.goto('/countries/uganda');
 	await expect(page.locator('link[rel=canonical]')).toHaveCount(0);
 	await page.goto('/about?from=email');
 	await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', /\/about$/);

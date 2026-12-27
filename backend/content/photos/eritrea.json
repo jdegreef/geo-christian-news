@@ -1,0 +1,92 @@
+[
+  {
+    "file": "asmara-catholic-cathedral",
+    "width": 1600,
+    "height": 1115,
+    "credit": "sailko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Asmara,_cattedrale_cattolica,_02.JPG",
+    "languages": {
+      "en": {
+        "alt": "Red-brick church with a tall bell tower beside palm trees",
+        "caption": "The Catholic cathedral in Asmara"
+      }
+    }
+  },
+  {
+    "file": "asmara-enda-mariam-cathedral",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Codas",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Enda_Mariam_Cathedral,_Asmara_04.jpg",
+    "languages": {
+      "en": {
+        "alt": "Pale walls and towers with thatch-shaped roofs around a square",
+        "caption": "Enda Mariam, the Orthodox cathedral in Asmara"
+      }
+    }
+  },
+  {
+    "file": "massawa-orthodox-cathedral",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Reinhard Dietrich",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coptic_Cathedral_Massawa.JPG",
+    "languages": {
+      "en": {
+        "alt": "White cathedral with a large dome and towers beyond a shore",
+        "caption": "The Orthodox cathedral in the port of Massawa"
+      }
+    }
+  },
+  {
+    "file": "qohaito-ruins",
+    "width": 1280,
+    "height": 853,
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kohaito,_paesaggio_resti_di_un_palazzo_axumita_con_quattro_pilastri_02.JPG",
+    "languages": {
+      "en": {
+        "alt": "Stone pillars standing on a mound of ruins with aloes and cactus",
+        "caption": "Ruins at Qohaito, a city of the old kingdom of Aksum"
+      }
+    }
+  },
+  {
+    "file": "qohaito-canyon",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kohaito,_il_canyon_10.JPG",
+    "languages": {
+      "en": {
+        "alt": "Deep green canyon with a flat rocky edge",
+        "caption": "The canyon at Qohaito, in the highlands"
+      }
+    }
+  },
+  {
+    "file": "asmara-greek-church-tower",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Codas",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Greek_orthodox_church_(Asmara)_08.jpg",
+    "languages": {
+      "en": {
+        "alt": "Blue and white bell tower with a cross in a round badge",
+        "caption": "The bell tower of the Greek Orthodox church in Asmara"
+      }
+    }
+  }
+]

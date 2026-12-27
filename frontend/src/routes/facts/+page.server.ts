@@ -29,7 +29,6 @@ export const load = async ({ fetch, url }) => {
 			? (await api<TopicPage>(fetch, `topics/${topic.slug}/`)).facts
 			: factsOn(utcDay(), countries);
 	return {
-		listed: countries.some((c) => c.finished),
 		countries: countries.map(({ slug, name }) => ({ slug, name })),
 		topics: topics.map(({ slug, name }) => ({ slug, name })),
 		country: country && { slug: country.slug, name: country.name },

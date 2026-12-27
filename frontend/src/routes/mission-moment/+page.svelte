@@ -32,11 +32,7 @@
 	);
 </script>
 
-<PageHead
-	title={m.moment_title()}
-	description={m.moment_intro()}
-	listed={data.countries.some((c) => c.finished) && asked === undefined}
-/>
+<PageHead title={m.moment_title()} description={m.moment_intro()} listed={false} />
 
 <section class="section band">
 	<div class="col">

@@ -78,6 +78,7 @@
   "languages": {
     "en": {
       "name": "Philippines",
+      "finished": true,
       "other_names": ["Filipino", "Filipinos", "Pilipinas"],
       "headline": "Nine in ten Filipinos are Christian",
       "summary": "The Philippines has the fourth-largest Christian population in the world, about 103 million in 2020. Three in four adults are Catholic.",
