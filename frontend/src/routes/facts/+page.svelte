@@ -1,32 +1,46 @@
 <script lang="ts">
-	import { page } from '$app/state';
+	import { tick } from 'svelte';
+	import { afterNavigate } from '$app/navigation';
 	import CopyButton from '#lib/CopyButton.svelte';
 	import FactList, { withSource } from '#lib/FactList.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import Pills from '#lib/Pills.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import type { Named } from '#lib/types.ts';
+
+	/** A topic can have over a hundred facts, so it shows this many at a time. */
+	const STEP = 12;
 
 	let { data } = $props();
-	const chosen = $derived(
-		data.countries.find((c) => c.slug === page.url.searchParams.get('country'))
+	const chosen = $derived(data.country ?? data.topic);
+	const choices = $derived(
+		[
+			{ key: 'country', label: m.facts_filter(), all: data.countries, now: data.country },
+			{ key: 'topic', label: m.facts_topics(), all: data.topics, now: data.topic }
+		].filter(({ all }) => all.length)
 	);
-	const pills = $derived([
-		{ key: '', text: m.facts_all(), href: localizeHref('/facts'), on: !chosen },
-		...data.countries.map((c) => ({
-			key: c.slug,
-			text: c.name,
-			href: localizeHref(`/facts?country=${c.slug}`),
-			on: c === chosen
-		}))
-	]);
+	const pills = (key: string, all: Named[], now?: Named) =>
+		all.map(({ slug, name }) => ({
+			key: slug,
+			text: name,
+			href: localizeHref(`/facts?${key}=${slug}`),
+			on: slug === now?.slug
+		}));
+
+	let open = $state<Record<string, boolean>>({});
+	let heading = $state<HTMLElement>();
+	// A choice folds the lists away again and takes the reader to its facts.
+	afterNavigate(async ({ from, to }) => {
+		if (from?.route.id !== to?.route.id || !Object.values(open).includes(true)) return;
+		open = {};
+		await tick();
+		heading?.scrollIntoView();
+		heading?.focus({ preventScroll: true });
+	});
 </script>
 
-<PageHead
-	title={m.facts_title()}
-	description={m.facts_page_intro()}
-	listed={data.countries.some((c) => c.finished)}
-/>
+<PageHead title={m.facts_title()} description={m.facts_page_intro()} listed={data.listed} />
 <div class="section col">
 	<h1>{m.facts_title()}</h1>
 	<p class="muted intro">{m.facts_page_intro()}</p>
@@ -34,29 +48,54 @@
 		<a href={localizeHref('/mission-moment')}>{m.moment()}</a>
 		<span class="muted">{m.moment_intro()}</span>
 	</p>
-	<Pills label={m.facts_filter()} items={pills} />
-	{#each chosen ? [chosen] : data.countries as country (country.slug)}
+	<div class="choices">
+		{#each choices as { key, label, all, now } (key)}
+			<details class="card" bind:open={open[key]}>
+				<summary>{label}</summary>
+				<div class="list"><Pills {label} items={pills(key, all, now)} /></div>
+			</details>
+		{/each}
+	</div>
+	{#if data.facts.length}
 		<section>
 			<div class="section-head">
 				<div>
-					<h2>{country.name}</h2>
-					<a class="small" href={localizeHref(`/countries/${country.slug}`)}>
-						{m.about_country({ name: country.name })}
-					</a>
-					<a class="small pack" href={localizeHref(`/countries/${country.slug}/pack`)}>
-						{m.pack_get()}
-					</a>
+					<h2 bind:this={heading} tabindex="-1">{chosen?.name ?? m.facts_today()}</h2>
+					{#if data.country}
+						{const { slug, name } = $derived(data.country)}
+						<p class="small links">
+							<a href={localizeHref(`/countries/${slug}`)}>{m.about_country({ name })}</a>
+							<a href={localizeHref(`/countries/${slug}/pack`)}>{m.pack_get()}</a>
+							<a href={localizeHref('/facts')}>{m.facts_today()}</a>
+						</p>
+					{:else if data.topic}
+						<p class="small links">
+							<a href={localizeHref(`/topics/${data.topic.slug}`)}>{m.facts_topic_page()}</a>
+							<a href={localizeHref('/facts')}>{m.facts_today()}</a>
+						</p>
+					{:else}
+						<p class="muted">{m.facts_today_note()}</p>
+					{/if}
 				</div>
-				<div>
-					<CopyButton
-						text={country.facts.map(withSource).join('\n\n')}
-						label={m.facts_copy_all({ n: country.facts.length })}
-					/>
-				</div>
+				{#if chosen}
+					<div>
+						<CopyButton
+							text={data.facts.map(withSource).join('\n\n')}
+							label={m.facts_copy_all({ n: data.facts.length })}
+						/>
+					</div>
+				{/if}
 			</div>
-			<FactList facts={country.facts} slug={country.slug} />
+			{#key chosen?.slug}
+				<FactList
+					facts={data.facts}
+					slug={data.country?.slug}
+					limit={data.topic ? STEP : undefined}
+					step={STEP}
+				/>
+			{/key}
 		</section>
-	{/each}
+	{/if}
 </div>
 
 <style>
@@ -70,8 +109,22 @@
 		margin-inline-end: 0.4rem;
 		font-weight: 600;
 	}
-	.pack {
-		margin-inline-start: 1rem;
+	.choices {
+		display: grid;
+		gap: 0.75rem;
+	}
+	summary {
+		padding: 0.75rem 1.25rem;
+		font-weight: 600;
+		cursor: pointer;
+	}
+	.list {
+		padding: 0.25rem 1.25rem 1.25rem;
+	}
+	.links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.25rem 1rem;
 	}
 	section {
 		margin-block-start: 2.5rem;

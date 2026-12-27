@@ -22,6 +22,8 @@ const PAGES = [
 	'/countries/kenya/pack',
 	'/countries/kenya/prayer-sheet',
 	'/facts',
+	'/facts?country=kenya',
+	'/facts?topic=growth',
 	'/guides',
 	'/guides/church-of-the-east',
 	'/guides/new-here',
