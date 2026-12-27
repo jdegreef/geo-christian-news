@@ -146,18 +146,46 @@ test('the home page photos stay still for a reader who asks for less motion', as
 	await expect(page.locator('main section:first-of-type img')).toHaveCount(1);
 });
 
+test('the facts page opens with a few facts, and shows one topic a step at a time', async ({
+	page
+}) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto('/facts');
+	const facts = page.locator('main li.card');
+	await expect(page.locator('main h2')).toHaveText('Today’s facts');
+	await expect(facts).toHaveCount(6);
+	const countries = await facts.locator('.eyebrow').allTextContents();
+	expect(new Set(countries).size).toBe(6);
+
+	await page.getByText('Choose a topic').click();
+	await page.getByRole('link', { name: 'Where the church is growing' }).click();
+	await expect(page).toHaveURL(/topic=growth/);
+	const heading = page.getByRole('heading', { level: 2, name: 'Where the church is growing' });
+	await expect(heading).toBeFocused();
+	await expect(heading).toBeInViewport();
+	await expect(facts.filter({ visible: true })).toHaveCount(12);
+	await page.getByRole('button', { name: 'Show 12 more' }).click();
+	await expect(facts.filter({ visible: true })).toHaveCount(24);
+	await expect(facts.nth(12)).toBeFocused();
+
+	await page.goto('/facts?country=atlantis');
+	await expect(page.locator('main h2')).toHaveText('Today’s facts');
+});
+
 test('a pastor filters the facts to one country and copies one with its source', async ({
 	page,
 	context
 }) => {
 	await context.grantPermissions(['clipboard-read', 'clipboard-write']);
 	await page.goto('/facts');
+	await page.getByText('Choose a country').click();
 	await page
 		.getByRole('navigation', { name: 'Choose a country' })
 		.getByRole('link', { name: 'Kenya' })
 		.click();
 	await expect(page).toHaveURL(/country=kenya/);
-	await expect(page.getByRole('heading', { level: 2, name: 'Ghana' })).toHaveCount(0);
+	await expect(page.locator('main h2')).toHaveText('Kenya');
+	await expect(page.getByRole('link', { name: 'Ghana', exact: true })).toBeHidden();
 	const copy = page.getByRole('button', { name: 'Copy with source' });
 	await copy.first().click();
 	await expect(page.getByRole('button', { name: 'Copied' })).toHaveCount(1);

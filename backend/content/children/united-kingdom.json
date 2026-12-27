@@ -1,0 +1,94 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "carrick-a-rede",
+    "capital": "London",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Four in one",
+        "text": "The United Kingdom has four parts. They are England, Scotland, Wales and Northern Ireland.",
+        "source": "natural-earth",
+        "question": "How many parts does the United Kingdom have?",
+        "answers": [
+          "One",
+          "Twelve",
+          "Four"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "nature",
+        "title": "The Giant’s Causeway",
+        "text": "On the coast of Northern Ireland about 40,000 dark stone columns stand by the sea. They came from volcanoes long ago. Old stories say that giants used them to walk to Scotland!",
+        "source": "unesco-giants-causeway",
+        "question": "Who used the stones in the old stories?",
+        "answers": [
+          "Fairies",
+          "Giants",
+          "Mermaids"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "bible",
+        "title": "A Bible in English",
+        "text": "Long ago in England the Bible was in Latin, and most people could not understand it. William Tyndale put the New Testament into English, straight from the Greek. He wanted everyone to be able to read it.",
+        "source": "ct-tyndale",
+        "question": "Which language did William Tyndale put the New Testament into?",
+        "answers": [
+          "English",
+          "Japanese",
+          "Zulu"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "church",
+        "title": "Two brothers",
+        "text": "John Wesley travelled all over Britain to tell people about God’s love. His brother Charles wrote hymns for people to sing. The Methodist Church grew from their work.",
+        "source": "wcc-methodist-gb",
+        "photo": "sheringham-salvation-army-band",
+        "question": "What did Charles Wesley write?",
+        "answers": [
+          "Comics",
+          "Hymns",
+          "Maps"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "person",
+        "title": "He did not give up",
+        "text": "William Wilberforce knew that it was wrong to buy and sell people. He worked in Parliament for almost twenty years to stop the slave trade. In the end he and his friends won.",
+        "source": "ct-wilberforce",
+        "question": "How long did William Wilberforce work to stop the slave trade?",
+        "answers": [
+          "One day",
+          "One week",
+          "Almost twenty years"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "Columba’s island",
+        "text": "Columba was a monk from Ireland. He sailed to a small Scottish island called Iona and started a monastery there.",
+        "source": "ct-celtic",
+        "question": "What was Columba’s island called?",
+        "answers": [
+          "Iona",
+          "Hawaii",
+          "Cuba"
+        ],
+        "answer": 0
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of England, Scotland, Wales and Northern Ireland. Thank you for hymns, and for people who did not give up. Help us to stand up for what is fair. Amen.",
+    "talk": [
+      "William Wilberforce kept trying for almost twenty years. What is worth trying again and again?",
+      "Which hymn or song do you like best in church?"
+    ]
+  }
+}

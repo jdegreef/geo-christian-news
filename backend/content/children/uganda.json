@@ -1,0 +1,81 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "adungu-harp-choir",
+    "capital": "Kampala",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "A country with a great lake",
+        "text": "Uganda is in East Africa. It has no seaside. But it shares a huge lake, Lake Victoria, with Kenya and Tanzania.",
+        "source": "natural-earth",
+        "question": "What does Uganda share with Kenya and Tanzania?",
+        "answers": [
+          "A desert island",
+          "An ice rink",
+          "A huge lake"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "nature",
+        "title": "Gorillas in the forest",
+        "text": "Mountain gorillas are very rare. Many of them live in Uganda, in a forest called Bwindi. More than 300 kinds of bird live there too.",
+        "source": "unesco-bwindi",
+        "question": "Which rare animals live in Bwindi?",
+        "answers": [
+          "Mountain gorillas",
+          "Polar bears",
+          "Kangaroos"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "people",
+        "title": "The readers",
+        "text": "About 150 years ago teachers came to Uganda to tell people about Jesus. People came to them to learn to read. So the first Christians there were called “readers”!",
+        "source": "dacb-uganda",
+        "question": "What were the first Christians in Uganda called?",
+        "answers": [
+          "Runners",
+          "Readers",
+          "Bakers"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "person",
+        "title": "Festo and the calves",
+        "text": "When Festo Kivengere was a boy he looked after calves. He read little books about Jesus while he watched them. When he grew up he became a bishop, and he taught people to forgive.",
+        "source": "dacb-kivengere",
+        "question": "What did Festo look after when he was a boy?",
+        "answers": [
+          "Calves",
+          "Lions",
+          "Parrots"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "church",
+        "title": "A song of praise",
+        "text": "Many Christians in East Africa know a chorus called “Tukutendereza Yesu”. It is in the Luganda language, and it praises Jesus.",
+        "source": "dacb-balokole",
+        "photo": "watoto-church-choir",
+        "question": "Who does the song praise?",
+        "answers": [
+          "A football team",
+          "The president",
+          "Jesus"
+        ],
+        "answer": 2
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Uganda, and for gorillas in the forest. Thank you for people who learned to read so that they could know you. Give every child a school and a doctor. Amen.",
+    "talk": [
+      "Festo taught people to forgive. When is it hard to forgive?",
+      "The first Christians in Uganda were called readers. What are Christians like where you live?"
+    ]
+  }
+}

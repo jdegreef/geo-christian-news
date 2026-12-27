@@ -1,0 +1,80 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "san-francisco-alamo-square",
+    "capital": "Washington, D.C.",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Far-away parts",
+        "text": "The United States is in North America, between Canada and Mexico. Two parts of it are far from the rest: snowy Alaska, and the islands of Hawaii.",
+        "source": "natural-earth",
+        "question": "Which part of the United States is made of islands?",
+        "answers": [
+          "Alaska",
+          "Hawaii",
+          "Washington, D.C."
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "nature",
+        "title": "Hot water that jumps",
+        "text": "At Yellowstone hot water shoots up out of the ground. This is called a geyser. The park has more than 300 of them. Wild bison, bears and wolves live there too.",
+        "source": "unesco-yellowstone",
+        "question": "What is a geyser?",
+        "answers": [
+          "A kind of bear",
+          "A tall hat",
+          "Hot water shooting up"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "Richard Allen",
+        "text": "Richard Allen was a slave when he was young. Later he was free. In his church, Black people were treated unfairly. So he helped to start a new church where everyone could kneel and pray.",
+        "source": "pew-black-history",
+        "question": "Why did Richard Allen start a new church?",
+        "answers": [
+          "Black people were treated unfairly",
+          "He was bored",
+          "The old one was too warm"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "person",
+        "title": "Elizabeth Seton",
+        "text": "Elizabeth Ann Seton started a family of sisters who serve God. She was the first person born in the United States to be named a saint by the Catholic Church.",
+        "source": "vatican-seton",
+        "question": "Where was Elizabeth Ann Seton born?",
+        "answers": [
+          "In Russia",
+          "In the United States",
+          "In Uganda"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "church",
+        "title": "Praying together",
+        "text": "In 1906 many people came to pray at a small church on Azusa Street in Los Angeles. William Seymour led them. In those days Black and white people were often kept apart. But here they prayed together.",
+        "source": "ct-seymour",
+        "question": "What was special about Azusa Street?",
+        "answers": [
+          "It had a swimming pool",
+          "It was made of gold",
+          "Black and white people prayed together"
+        ],
+        "answer": 2
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of the United States. Thank you for people who prayed together when others stayed apart. Help us to be fair to everyone. Give a home to each child who needs one. Amen.",
+    "talk": [
+      "Is there someone who gets left out where you are? How could you ask them to join in?",
+      "What do you like about praying with other people?"
+    ]
+  }
+}

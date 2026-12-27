@@ -1,0 +1,80 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "meteora-rousanou-monastery",
+    "capital": "Athens",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "A country of islands",
+        "text": "Greece is in the south of Europe. The sea is on three sides of it, and there are islands everywhere.",
+        "source": "natural-earth",
+        "question": "What can you find in the sea around Greece?",
+        "answers": [
+          "Icebergs",
+          "Lots of islands",
+          "Nothing at all"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "bible",
+        "title": "The language of the New Testament",
+        "text": "The New Testament was first written in Greek. That is the part of the Bible that tells us about Jesus. In church, Greek Christians still hear those very old words.",
+        "source": "ernie-greek-bible",
+        "question": "Which language was the New Testament first written in?",
+        "answers": [
+          "English",
+          "Chinese",
+          "Greek"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "bible",
+        "title": "Lydia opens her door",
+        "text": "Lydia lived in Philippi, in the north of Greece. She sold purple cloth. When Paul told her about Jesus she believed. Then she asked Paul and his friends to stay at her house.",
+        "source": "acts-16",
+        "question": "What did Lydia sell?",
+        "answers": [
+          "Purple cloth",
+          "Fish",
+          "Wooden toys"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "bible",
+        "title": "People who checked",
+        "text": "In a town called Beroea, Paul told people about Jesus. They did not just say yes or no. Every day they looked in the Scriptures to see if it was true.",
+        "source": "acts-17",
+        "question": "What did the people of Beroea do every day?",
+        "answers": [
+          "They flew kites",
+          "They looked in the Scriptures",
+          "They painted boats"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "church",
+        "title": "Houses in the sky",
+        "text": "At Meteora there are monasteries on top of tall towers of rock. The name means “hanging in the air”. Long ago visitors were pulled up in a net!",
+        "source": "unesco-meteora",
+        "question": "How did visitors get up long ago?",
+        "answers": [
+          "By lift",
+          "On an elephant",
+          "In a net"
+        ],
+        "answer": 2
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Greece, and for the first Christians there. Thank you for people who wrote the New Testament. Help us to open our doors, as Lydia did. Amen.",
+    "talk": [
+      "Lydia shared her house. What could you share with a visitor?",
+      "The people of Beroea asked good questions. What would you like to ask about God?"
+    ]
+  }
+}

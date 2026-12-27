@@ -1,0 +1,82 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "khor-virap-mount-ararat",
+    "capital": "Yerevan",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Mountains and no seaside",
+        "text": "Armenia is a small country in Asia, full of mountains. It has no sea. Its four neighbours are Georgia, Azerbaijan, Iran and Turkey.",
+        "source": "natural-earth",
+        "question": "How many neighbours does Armenia have?",
+        "answers": [
+          "One",
+          "Four",
+          "Twenty"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "church",
+        "title": "One of the first",
+        "text": "About 1,700 years ago a king of Armenia became a Christian. Armenia was a Christian country even before the great Roman Empire was.",
+        "source": "vatican-armenia",
+        "photo": "echmiadzin-cathedral-choir",
+        "question": "Who became a Christian about 1,700 years ago?",
+        "answers": [
+          "A king of Armenia",
+          "A sailor from Spain",
+          "A farmer from China"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "bible",
+        "title": "A man who made an alphabet",
+        "text": "Long ago nobody could write in Armenian, because it had no letters. Mesrop Mashtots made some! Soon people could read the Bible in their own language.",
+        "source": "vatican-armenia",
+        "question": "What did Mesrop Mashtots make?",
+        "answers": [
+          "A ship",
+          "A clock",
+          "An alphabet"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "church",
+        "title": "Crosses made of stone",
+        "text": "Artists in Armenia carve beautiful crosses into tall stones. There are more than 50,000 of them. No two have the same pattern.",
+        "source": "unesco-khachkar",
+        "question": "What is special about the stone crosses?",
+        "answers": [
+          "They are all blue",
+          "Every one is different",
+          "They can float"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "church",
+        "title": "A church inside a cliff",
+        "text": "At Geghard there is a very old monastery. Some of its churches are cut right into the rock. People still light candles and pray there.",
+        "source": "unesco-geghard",
+        "photo": "geghard-monastery-candles",
+        "question": "What are some of Geghard’s churches cut into?",
+        "answers": [
+          "Rock",
+          "Ice",
+          "A tree"
+        ],
+        "answer": 0
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Armenia, and for people who have loved you there for so long. Please comfort families who had to leave their homes. Bring peace. Amen.",
+    "talk": [
+      "Mesrop made letters so that people could read the Bible. What is your favourite Bible story?",
+      "No two stone crosses are the same. What pattern would you put on yours?"
+    ]
+  }
+}
