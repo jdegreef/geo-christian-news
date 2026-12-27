@@ -2,6 +2,12 @@
   "iso2": "RU",
   "figures": [
     {
+      "measure": "weekly_orthodox",
+      "year": 2015,
+      "value": 6,
+      "source": "pew-eastern-europe"
+    },
+    {
       "measure": "christians",
       "year": 2020,
       "value": 102350000,

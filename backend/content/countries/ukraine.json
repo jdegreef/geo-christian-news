@@ -2,6 +2,18 @@
   "iso2": "UA",
   "figures": [
     {
+      "measure": "weekly_orthodox",
+      "year": 2015,
+      "value": 12,
+      "source": "pew-eastern-europe"
+    },
+    {
+      "measure": "weekly_catholics",
+      "year": 2015,
+      "value": 43,
+      "source": "pew-eastern-europe"
+    },
+    {
       "measure": "christians",
       "year": 2020,
       "value": 37300000,

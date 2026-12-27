@@ -155,6 +155,9 @@ class CountryText(models.Model):
 class Figure(models.Model):
     class Measure(models.TextChoices):
         CHRISTIANS = "christians", "Number of Christians"
+        WEEKLY_CHURCHGOERS = "weekly_churchgoers", "Christians who go to church every week (%)"
+        WEEKLY_CATHOLICS = "weekly_catholics", "Catholics who go to church every week (%)"
+        WEEKLY_ORTHODOX = "weekly_orthodox", "Orthodox who go to church every week (%)"
         CHRISTIAN_SHARE = "christian_share", "Christian share of population (%)"
         CATHOLIC_SHARE = "catholic_share", "Catholic share of population (%)"
         PROTESTANT_SHARE = "protestant_share", "Protestant share of population (%)"
