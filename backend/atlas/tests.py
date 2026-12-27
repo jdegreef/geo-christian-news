@@ -2,6 +2,7 @@ import re
 from datetime import date, timedelta
 from email.utils import format_datetime
 from io import StringIO
+from itertools import pairwise
 from unittest.mock import patch
 from urllib.parse import unquote
 
@@ -38,6 +39,7 @@ from .models import (
     WorldFigure,
 )
 from .prayer_year import prayers_from
+from .timeline import years_of
 
 
 class ContentTests(TestCase):
@@ -124,6 +126,26 @@ class ContentTests(TestCase):
         self.assertEqual([s["key"] for s in body["stories"]], ["plateau-arrests"])
         self.assertEqual(body["ranking"]["rows"][0]["slug"], "north-korea")
         self.assertEqual(self.client.get("/api/topics/persecution/?language=fr").status_code, 404)
+
+    def test_every_history_line_can_be_placed_on_a_timeline(self):
+        self.assertEqual(
+            years_of(
+                ["1st century", "About 66", "3rd–12th centuries", "1917–1918", "Soviet years"]
+            ),
+            [0, 66, 200, 1917, 1917],
+        )
+        self.assertEqual(years_of(["Middle Ages", "1500s"]), [1500, 1500])
+        # A line with no number in its date borrows its neighbour's, so each country's
+        # lines must be in order. "16th century" may still follow "1517".
+        for country in Country.objects.all():
+            for language in country.texts.values_list("language", flat=True):
+                with self.subTest(country=country.slug, language=language):
+                    lines = country.entries.filter(kind=Entry.Kind.HISTORY, language=language)
+                    years = years_of([line.label for line in lines])
+                    self.assertTrue(all(b > a - 100 for a, b in pairwise(years)), years)
+        history = self.client.get("/api/topics/persecution/").json()["history"]
+        soviet = next(line for line in history if line["label"] == "Soviet years")
+        self.assertEqual(soviet["year"], 1917)
 
     def test_an_editors_choice_of_topics_outlives_a_deploy(self):
         story = Story.objects.get(key="plateau-arrests")

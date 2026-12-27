@@ -1,5 +1,6 @@
 import logging
 from datetime import timedelta
+from itertools import groupby
 from urllib.parse import urljoin
 
 from django.core.exceptions import ValidationError
@@ -34,6 +35,7 @@ from .models import (
 )
 from .prayer_year import EPOCH, prayers_from
 from .search import KINDS, find
+from .timeline import years_of
 
 logger = logging.getLogger(__name__)
 
@@ -83,6 +85,17 @@ def _line(entry) -> dict:
 def _lines(country, language, kind) -> list[dict]:
     entries = country.entries.filter(language=language, kind=kind).select_related("source")
     return [_line(e) for e in entries]
+
+
+def _history_years(language) -> dict[int, int]:
+    """The year to sort each history line by, by the line's id."""
+    lines = Entry.objects.filter(kind=Entry.Kind.HISTORY, language=language)
+    rows = lines.order_by("country_id", "order").values_list("country_id", "pk", "label")
+    years = {}
+    for _, group in groupby(rows, key=lambda row: row[0]):
+        _, ids, labels = zip(*group, strict=True)
+        years.update(zip(ids, years_of(labels), strict=True))
+    return years
 
 
 def _text_or_404(slug, language) -> CountryText:
@@ -775,12 +788,16 @@ def topic(request, slug):
         return [{"country": places[row.country_id], **show(row)} for row in rows]
 
     entries = Entry.objects.select_related("source")
+    years = _history_years(language)
     return Response(
         _topic(text, language)
         | {
             "ranking": next(iter(_rankings([text.topic.measure], language)), None),
             "facts": by_country(entries.filter(kind=Entry.Kind.FACT), _line),
-            "history": by_country(entries.filter(kind=Entry.Kind.HISTORY), _line),
+            "history": by_country(
+                entries.filter(kind=Entry.Kind.HISTORY),
+                lambda e: _line(e) | {"year": years[e.pk]},
+            ),
             "milestones": [
                 _milestone(e)
                 for e in about(Milestone.objects.select_related("source").prefetch_related("also"))
