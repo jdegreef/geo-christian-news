@@ -12,6 +12,7 @@
 	let { data } = $props();
 	const country = $derived(data.country);
 	const name = $derived(country.name);
+	const inSentence = $derived(country.in_sentence);
 	const map = $derived(data.map);
 
 	const people = $derived(figure(country.figures, 'population'));
@@ -55,7 +56,7 @@
 
 {#snippet title()}
 	<p class="eyebrow">{m.children_eyebrow()}</p>
-	<h1>{m.children_hello({ name })}</h1>
+	<h1>{m.children_hello({ name: inSentence })}</h1>
 {/snippet}
 
 <PageHead
@@ -65,7 +66,7 @@
 />
 
 <div class="childrens-page">
-	<p class="print-title">{m.children_hello({ name })}</p>
+	<p class="print-title">{m.children_hello({ name: inSentence })}</p>
 	{#if country.photo}
 		<PhotoHero photos={[country.photo]} folder="{PHOTOS}/{country.slug}" children={title} />
 	{:else}
@@ -74,14 +75,14 @@
 
 	<section class="section">
 		<div class="col">
-			<div class="section-head"><h2>{m.children_where({ name })}</h2></div>
+			<div class="section-head"><h2>{m.children_where({ name: inSentence })}</h2></div>
 			<div class="where">
 				{#if map}
 					<svg
 						class="map"
 						viewBox={map.view.join(' ')}
 						role="img"
-						aria-label={m.children_map({ place: regions[map.region](), name })}
+						aria-label={m.children_map({ place: regions[map.region](), name: inSentence })}
 					>
 						<path class="others" d={map.others} />
 						<path class="here" d={map.country} />
@@ -167,7 +168,7 @@
 	<section class="section band">
 		<div class="col pray">
 			<div>
-				<h2>{m.children_pray({ name })}</h2>
+				<h2>{m.children_pray({ name: inSentence })}</h2>
 				<p class="prayer">{country.prayer}</p>
 			</div>
 			{#if country.talk.length}
@@ -186,7 +187,7 @@
 			<div class="col">
 				<div class="section-head">
 					<div>
-						<h2>{m.children_colour({ name })}</h2>
+						<h2>{m.children_colour({ name: inSentence })}</h2>
 						<p class="muted note">{m.children_colour_note()}</p>
 					</div>
 					<button class="btn" onclick={() => print()}>{m.children_print()}</button>
@@ -195,7 +196,7 @@
 					class="outline"
 					viewBox={map.box.join(' ')}
 					role="img"
-					aria-label={m.children_outline({ name })}
+					aria-label={m.children_outline({ name: inSentence })}
 				>
 					<path d={map.country} />
 				</svg>
@@ -208,7 +209,9 @@
 			<div class="col">
 				<div class="section-head">
 					<h2>{m.children_more()}</h2>
-					<a href={localizeHref(`/countries/${country.slug}`)}>{m.history_back({ name })}</a>
+					<a href={localizeHref(`/countries/${country.slug}`)}>
+						{m.history_back({ name: inSentence })}
+					</a>
 				</div>
 				<ChildrensCards countries={data.others} />
 			</div>

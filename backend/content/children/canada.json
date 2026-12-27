@@ -1,0 +1,93 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "tadoussac-old-chapel",
+    "capital": "Ottawa",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Three oceans",
+        "text": "Canada is a huge country in North America. It touches three oceans: the Atlantic, the Pacific and the icy Arctic.",
+        "source": "natural-earth",
+        "question": "How many oceans does Canada touch?",
+        "answers": [
+          "None",
+          "One",
+          "Three"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "nature",
+        "title": "Bison and a rare white bird",
+        "text": "Wood Buffalo is a park in the north of Canada. More wild bison live there than anywhere else in North America. A tall, rare bird called the whooping crane makes its nest there.",
+        "source": "unesco-wood-buffalo",
+        "question": "Which big animals live in Wood Buffalo park?",
+        "answers": [
+          "Zebras",
+          "Bison",
+          "Camels"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "bible",
+        "title": "Learning to read from the Bible",
+        "text": "David George was born a slave. He taught himself to read, using the Bible. Later he was free, and he became a preacher in Canada.",
+        "source": "black-loyalist-george",
+        "question": "Which book did David George learn to read from?",
+        "answers": [
+          "The Bible",
+          "A cookery book",
+          "A book of maps"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "bible",
+        "title": "New letters for Cree",
+        "text": "The Cree people are one of the first peoples of Canada. A minister called James Evans worked out a way to write their language. Soon there were hymns printed in Cree.",
+        "source": "egp-methodism",
+        "question": "What was printed in the Cree language?",
+        "answers": [
+          "Train tickets",
+          "Hymns",
+          "Birthday cards"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "people",
+        "title": "The orange shirt",
+        "text": "When Phyllis Webstad was six she wore a new orange shirt on her first day at school. The school took it away. It was a place that tried to make Indigenous children give up their own ways. That was wrong, and the churches that ran such schools have said so. Phyllis told her story to help people remember.",
+        "source": "wcc-canada",
+        "question": "What colour was the shirt that Phyllis wore?",
+        "answers": [
+          "Green",
+          "Orange",
+          "Purple"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "person",
+        "title": "Kateri",
+        "text": "Kateri Tekakwitha was a young Mohawk woman who loved Jesus. She taught children and looked after people who were ill.",
+        "source": "vatican-kateri",
+        "question": "What did Kateri do?",
+        "answers": [
+          "She built bridges",
+          "She sailed to Africa",
+          "She taught children and cared for the sick"
+        ],
+        "answer": 2
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Canada, and for its big forests and cold seas. Be close to Indigenous families who still feel sad about the schools. Help us to be kind and fair. Amen.",
+    "talk": [
+      "How do you think Phyllis felt when her shirt was taken? What could a friend have said?",
+      "David George worked hard to read the Bible. Who helps you to read?"
+    ]
+  }
+}

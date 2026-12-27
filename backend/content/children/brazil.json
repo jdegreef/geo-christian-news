@@ -1,0 +1,81 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "olinda-church-of-carmel",
+    "capital": "Brasília",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "The giant of South America",
+        "text": "Brazil is the biggest country in South America. It touches almost every other country there. Only Chile and Ecuador do not have a border with it.",
+        "source": "natural-earth",
+        "question": "Where is Brazil?",
+        "answers": [
+          "Europe",
+          "South America",
+          "Asia"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "nature",
+        "title": "Dolphins in a river",
+        "text": "Part of the great Amazon rainforest is in Brazil. River dolphins and manatees swim there. So do 64 kinds of electric fish!",
+        "source": "unesco-amazon",
+        "question": "Which fish live in the Amazon?",
+        "answers": [
+          "Fish that can fly to the moon",
+          "Fish made of gold",
+          "Electric fish"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "A teacher who learned",
+        "text": "José de Anchieta was only 19 when he sailed to Brazil. He learned the Tupi language, which people there spoke. He even wrote a book about how it works!",
+        "source": "vn-anchieta",
+        "question": "How old was José when he came to Brazil?",
+        "answers": [
+          "Three",
+          "Ninety",
+          "Nineteen"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "Better together",
+        "text": "Erasmo Braga was a minister. He saw that there were many different churches in Brazil. He helped them to work side by side, to teach people and to print books.",
+        "source": "bu-braga",
+        "question": "What did Erasmo Braga help churches to do?",
+        "answers": [
+          "Work together",
+          "Win a race",
+          "Hide"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "church",
+        "title": "So many Christians",
+        "text": "About 168 million people in Brazil are Christians. Only one country in the world has more. It is the United States.",
+        "source": "pew-global-change",
+        "photo": "brasilia-baptist-choir",
+        "question": "Which country has more Christians than Brazil?",
+        "answers": [
+          "Iceland",
+          "The United States",
+          "Egypt"
+        ],
+        "answer": 1
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Brazil, and for the river and the rainforest. Help people to look after the animals and trees that you made. Give every child a home and a school. Amen.",
+    "talk": [
+      "José listened and learned before he taught. Who could you listen to today?",
+      "What can you do better with other people than on your own?"
+    ]
+  }
+}

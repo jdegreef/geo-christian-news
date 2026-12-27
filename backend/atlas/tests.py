@@ -151,7 +151,7 @@ class ContentTests(TestCase):
     def test_every_line_of_a_history_page_has_a_source(self):
         countries = self.client.get("/api/countries/").json()
         written = [c for c in countries if c["has_history_page"]]
-        self.assertEqual(len(written), 15)
+        self.assertEqual(len(written), 25)
         for country in written:
             body = self.client.get(f"/api/countries/{country['slug']}/history/").json()
             self.assertIs(body["finished"], False)
@@ -206,6 +206,13 @@ class ContentTests(TestCase):
         for page in ChildrensPage.objects.select_related("country"):
             chosen = {page.photo, *page.facts.exclude(photo="").values_list("photo", flat=True)}
             self.assertLessEqual({(page.country.slug, file) for file in chosen}, own)
+
+    def test_childrens_pages_name_the_country_as_a_sentence_does(self):
+        names = {
+            slug: self.client.get(f"/api/countries/{slug}/children/").json()["in_sentence"]
+            for slug in ("philippines", "kenya")
+        }
+        self.assertEqual(names, {"philippines": "the Philippines", "kenya": "Kenya"})
 
     def test_no_childrens_page_in_a_language_without_one(self):
         self.assertEqual(self.client.get("/api/children/?language=fr").json(), [])

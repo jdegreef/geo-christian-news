@@ -1,0 +1,82 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "bohol-chocolate-hills",
+    "capital": "Manila",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "All islands",
+        "text": "The Philippines is in Asia. It is made of thousands of islands. No other country touches it, because there is sea all the way round!",
+        "source": "natural-earth",
+        "question": "What is all the way round the Philippines?",
+        "answers": [
+          "Sea",
+          "Desert",
+          "Snow"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "nature",
+        "title": "Steps made for rice",
+        "text": "In the mountains the Ifugao people cut giant steps into the hills to grow rice. Water runs down from the forest to fill them. They have farmed this way for about 2,000 years.",
+        "source": "unesco-cordilleras",
+        "photo": "batad-rice-terraces",
+        "question": "What grows on the giant steps?",
+        "answers": [
+          "Rice",
+          "Apples",
+          "Christmas trees"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "church",
+        "title": "The first Easter",
+        "text": "The first Mass in the Philippines was on Easter Sunday in the year 1521. That is more than 500 years ago.",
+        "source": "vn-philippines",
+        "photo": "paoay-church",
+        "question": "On which special day was the first Mass?",
+        "answers": [
+          "New Year’s Day",
+          "Easter Sunday",
+          "A Monday in May"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "people",
+        "title": "Singing a long story",
+        "text": "In the weeks before Easter, people in the Philippines have long sung the Pasyon. It is a song that tells the story of how Jesus suffered.",
+        "source": "ct-philippines",
+        "question": "What is the Pasyon?",
+        "answers": [
+          "A kind of soup",
+          "A boat",
+          "A song about Jesus"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "church",
+        "title": "Women who lead",
+        "text": "In one family of Baptist churches in the Philippines, almost half of the churches are led by women.",
+        "source": "wcc-cpbc",
+        "question": "Who leads almost half of these churches?",
+        "answers": [
+          "Women",
+          "Kings",
+          "Nobody"
+        ],
+        "answer": 0
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of the Philippines, and for their songs. Please keep them safe when big storms come. Be with mums and dads who work far from home. Amen.",
+    "talk": [
+      "People sing the story of Jesus in the Philippines. Which songs help you to remember a story?",
+      "What do you do at Easter?"
+    ]
+  }
+}

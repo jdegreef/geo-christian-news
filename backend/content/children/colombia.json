@@ -1,0 +1,81 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "barichara-santa-barbara-church",
+    "capital": "Bogotá",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Two seas",
+        "text": "Colombia is in South America. It has beaches on two sides. One side meets the Caribbean Sea, and the other meets the Pacific Ocean.",
+        "source": "natural-earth",
+        "question": "Where in the world is Colombia?",
+        "answers": [
+          "South America",
+          "Europe",
+          "Australia"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "nature",
+        "title": "Coffee on the hills",
+        "text": "Farmers in Colombia grow coffee high up on steep hills. Many of the farms are small, and the whole family works together. They have done this for more than 100 years.",
+        "source": "unesco-coffee",
+        "question": "What do these families grow on the hills?",
+        "answers": [
+          "Seaweed",
+          "Coffee",
+          "Pencils"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "person",
+        "title": "Laura the teacher",
+        "text": "Laura Montoya was poor when she was little. She grew up and became a teacher. She went into the forest with her mother and some friends, to live with Indigenous people and share God’s love.",
+        "source": "vatican-laura",
+        "question": "Who went to the forest with Laura?",
+        "answers": [
+          "A circus",
+          "Her mother and some friends",
+          "A king and his army"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "person",
+        "title": "Speaking with your hands",
+        "text": "Peter Claver met the ships that brought enslaved people from Africa. For about forty years he went to help them. He said that we must speak with our hands and our works, and not only with words.",
+        "source": "vatican-cartagena",
+        "question": "What did Peter Claver mean?",
+        "answers": [
+          "Show love by what you do",
+          "Always whisper",
+          "Learn to draw"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "church",
+        "title": "Take the first step",
+        "text": "When people have been fighting, it is hard to be friends again. Pope Francis visited Colombia in 2017. He said that people make peace when they meet one another and take the first step.",
+        "source": "vatican-cartagena",
+        "photo": "chiquinquira-basilica-christmas",
+        "question": "How do people start to make peace?",
+        "answers": [
+          "By running away",
+          "By building a wall",
+          "By taking the first step"
+        ],
+        "answer": 2
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Colombia. Please give a safe home to every family that had to move because of fighting. Help people there to be friends again, and help me to make peace too. Amen.",
+    "talk": [
+      "Have you ever taken the first step to make up with someone? What did you do?",
+      "Peter Claver spoke with his hands. How could your hands show love today?"
+    ]
+  }
+}

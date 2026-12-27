@@ -3526,5 +3526,401 @@
     "publisher": "Dictionary of African Christian Biography",
     "url": "https://dacb.org/stories/southafrica/legacy-philip/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "unesco-echmiatsin": {
+    "title": "Cathedral and Churches of Echmiatsin",
+    "publisher": "UNESCO",
+    "url": "https://whc.unesco.org/en/list/1011/",
+    "terms": "CC BY-SA IGO 3.0 for the description. We state facts in our own words with a link."
+  },
+  "unesco-kyiv": {
+    "title": "Saint-Sophia Cathedral and Kyiv-Pechersk Lavra",
+    "publisher": "UNESCO",
+    "url": "https://whc.unesco.org/en/list/527/",
+    "terms": "CC BY-SA IGO 3.0 for the description. We state facts in our own words with a link."
+  },
+  "ct-bonhoeffer": {
+    "title": "Dietrich Bonhoeffer",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/martyrs/dietrich-bonhoeffer.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-lebanon-armenian-evangelical": {
+    "title": "Union of the Armenian Evangelical Churches in the Near East",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/union-of-the-armenian-evangelical-churches-in-the-near-east",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-armenia": {
+    "title": "How Armenia Invented Christendom (2005)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/issues/issue-85/how-armenia-invented-christendom.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-armenia-2001": {
+    "title": "Armenian Church Faces Up to Post-Communist Challenges (2001)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2001/03/armenian-church-faces-up-to-post-communist-challenges/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-artsakh": {
+    "title": "Artsakh Exodus: Armenians Mourn as 100,000 Flee Christian Homeland (2023)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2023/09/artsakh-armenian-christians-nagorno-karabakh-exodus/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "unesco-geghard": {
+    "title": "Monastery of Geghard and the Upper Azat Valley",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/960",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-khachkar": {
+    "title": "Armenian cross-stones art: symbolism and craftsmanship of khachkars",
+    "publisher": "UNESCO Intangible Cultural Heritage",
+    "url": "https://ich.unesco.org/en/RL/armenian-cross-stone-art-symbolism-and-craftsmanship-00434",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "dacb-kivebulaya-f": {
+    "title": "Apolo Kivebulaya (F)",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/uganda/kivebulaya-apolo6/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kiwanuka": {
+    "title": "Joseph Kiwanuka",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/uganda/kiwanuka-joseph/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-luwum-c": {
+    "title": "Janani Luwum (C)",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/uganda/luwum-3janani/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-hildegard": {
+    "title": "Saint Hildegard of Bingen (Benedict XVI, 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100901.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-burning-concern": {
+    "title": "Mit brennender Sorge, to the bishops of Germany (Pius XI, 14 March 1937)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_14031937_mit-brennender-sorge.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-luther-jews": {
+    "title": "Was Luther Anti-Semitic? (1993)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1993/07/was-luther-anti-semitic/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-spener": {
+    "title": "Philipp Jakob Spener and early Pietism (2019)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2019/04/philipp-jakob-spener/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-bach": {
+    "title": "Johann Sebastian Bach: Christian History Timeline (2007)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2007/07/johann-sebastion-bach/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-stuttgart": {
+    "title": "German church commemorates 1945 declaration that opened the door to reconciliation (2020)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/german-church-commemorates-1945-declaration-that-opened-the-door-to-reconciliation-with-former-enemies",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "acts-17": {
+    "title": "Acts of the Apostles, chapter 17",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__PYB.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "unesco-athos": {
+    "title": "Mount Athos",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/454",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-meteora": {
+    "title": "Meteora",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/455",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "oca-greece": {
+    "title": "Nineteenth Century: Eastern Europe and Greece, in The Orthodox Faith",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/nineteenth-century/eastern-europe-and-greece",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-russia": {
+    "title": "Twentieth Century: The Orthodox Church in Russia, in The Orthodox Faith",
+    "publisher": "Orthodox Church in America",
+    "url": "https://oca.org/orthodoxy/the-orthodox-faith/church-history/twentieth-century/the-orthodox-church-in-russia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ernie-greek-bible": {
+    "title": "Bible translations: Greek (Alexandra Sfoini, 2022)",
+    "publisher": "Encyclopedia of Romantic Nationalism in Europe",
+    "url": "https://ernie.uva.nl/viewer.p/21/56/object/122-160316",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "greece-20c": {
+    "title": "History of the Church of Greece in the 20th century",
+    "publisher": "Apostoliki Diakonia of the Church of Greece",
+    "url": "https://apostoliki-diakonia.gr/en/history-of-the-church-of-greece-in-the-20th-century/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "yad-vashem-zakynthos": {
+    "title": "Under the Wings of the Church: Dimitrios Chrysostomos",
+    "publisher": "Yad Vashem",
+    "url": "https://www.yadvashem.org/yv/en/exhibitions/righteous/chrysostomos.asp",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-russia-timeline": {
+    "title": "History of Russian Christianity: Christian History Timeline (1988)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1988/04/history-of-russian-christianity-christian-history-timeline",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "chi-russia-timeline": {
+    "title": "Christ and culture in Russia: timeline (2023)",
+    "publisher": "Christian History Institute",
+    "url": "https://christianhistoryinstitute.org/magazine/article/ch-146-timeline-russian-orthodoxy",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "chi-russia-persecution": {
+    "title": "Persecution and resilience (Scott M. Kenworthy, 2023)",
+    "publisher": "Christian History Institute",
+    "url": "https://christianhistoryinstitute.org/magazine/article/ch-146-persecution-and-resilience",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bhhs-ukraine": {
+    "title": "Baptist Beginnings in Russia and Ukraine (Heather J. Coleman, 2007)",
+    "publisher": "Baptist History and Heritage Society",
+    "url": "https://thebhhs.org/wp-content/uploads/2025/03/Ukraine.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-russia-law": {
+    "title": "Russian evangelicals fined under the anti-missionary law (May 2019)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2019/05/russian-evangelicals-anti-missionary-fined-yarovaya-law",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "irf-russia-2023": {
+    "title": "2023 Report on International Religious Freedom: Russia",
+    "publisher": "U.S. Department of State",
+    "url": "https://www.ecoi.net/en/document/2111573.html",
+    "terms": "U.S. government work; quoted with credit."
+  },
+  "deseret-ukraine": {
+    "title": "Damage to Ukraine’s churches, with figures from Religion on Fire (March 2026)",
+    "publisher": "Deseret News",
+    "url": "https://www.deseret.com/faith/2026/03/24/ukraine-war-churches-damaged/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ipn-popieluszko": {
+    "title": "The 10th anniversary of the beatification of Father Jerzy Popiełuszko (2020)",
+    "publisher": "Institute of National Remembrance, Poland",
+    "url": "https://eng.ipn.gov.pl/en/news/4212,The-10th-anniversary-of-the-beatification-of-Father-Jerzy-Popieluszko.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-poland-refugees": {
+    "title": "Church in Poland aids refugees, one year into the war in Ukraine (February 2023)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2023-02/ukraine-war-anniversary-church-poland-aid-refugees.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ce-marie": {
+    "title": "Marie de l’Incarnation",
+    "publisher": "The Canadian Encyclopedia",
+    "url": "https://thecanadianencyclopedia.ca/en/article/marie-de-lincarnation",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ce-evangelicals": {
+    "title": "Evangelism and Evangelicals (Irving Hexham)",
+    "publisher": "The Canadian Encyclopedia",
+    "url": "https://thecanadianencyclopedia.ca/en/article/evangelism-and-evangelicals",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ce-residential": {
+    "title": "Residential Schools in Canada",
+    "publisher": "The Canadian Encyclopedia",
+    "url": "https://www.thecanadianencyclopedia.ca/en/article/residential-schools",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "black-loyalist-george": {
+    "title": "David George",
+    "publisher": "Black Loyalists: Our History, Our People",
+    "url": "https://blackloyalist.com/cdc/people/religious/george.htm",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "egp-methodism": {
+    "title": "Canadian Wesleyan Methodism (Earle H. Waugh)",
+    "publisher": "Encyclopedia of the Great Plains",
+    "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.rel.009.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cobo-muisca": {
+    "title": "The Coming of the Kingdom: The Muisca, Catholic Reform, and Spanish Colonialism (Juan F. Cobo Betancourt, 2024)",
+    "publisher": "Cambridge University Press",
+    "url": "https://www.cambridge.org/core/product/0B5C8D3A4E7D9AAE87D759ACD1B58C8F/core-reader",
+    "terms": "CC BY-NC 4.0. We state facts in our own words with a link, and copy no text."
+  },
+  "iclrs-colombia": {
+    "title": "Religion in Colombia",
+    "publisher": "International Center for Law and Religion Studies",
+    "url": "https://www.iclrs.org/?p=9208",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-colombia-1957": {
+    "title": "The Fate of Protestants in Colombia, part II (Clyde W. Taylor, 1957)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1957/11/fate-of-protestants-in-colombia-part-ii/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-colombia-2016": {
+    "title": "Why Protestants voted no on Colombia’s peace deal with the FARC (December 2016)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2016/december/why-protestants-voted-no-catholic-colombia-farc-peace-deal.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-colombia-2020": {
+    "title": "Colombian evangelicals and the conflict (Christopher M. Hays, October 2020)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/ct/2020/october-web-only/colombia-us-evangelicals-conflict-report-farc-peace-polariz.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "america-colombia-martyrs": {
+    "title": "Pope Francis to beatify Colombian martyrs (July 2017)",
+    "publisher": "America Magazine",
+    "url": "https://www.americamagazine.org/faith/2017/07/21/pope-francis-beatify-colombian-martyrs-who-were-witnesses-point-death/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "fides-indonesia": {
+    "title": "The history of Catholic missions in the Indonesian archipelago",
+    "publisher": "Agenzia Fides",
+    "url": "https://fides.org/en/news/75368",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-surabaya": {
+    "title": "Three churches in Surabaya attacked by a family of suicide bombers (May 2018)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2018/may/indonesian-churches-family-suicide-bombers-terrorist-attack.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "unesco-komodo": {
+    "title": "Komodo National Park",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/609",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-bwindi": {
+    "title": "Bwindi Impenetrable National Park",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/682",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-wieliczka": {
+    "title": "Wieliczka and Bochnia Royal Salt Mines",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/32",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-whale-valley": {
+    "title": "Wadi Al-Hitan (Whale Valley)",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1186",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-monarch": {
+    "title": "Monarch Butterfly Biosphere Reserve",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1290",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-kaziranga": {
+    "title": "Kaziranga National Park",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/337",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-baikal": {
+    "title": "Lake Baikal",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/754",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-wadden": {
+    "title": "Wadden Sea",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1314",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-wood-buffalo": {
+    "title": "Wood Buffalo National Park",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/256",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-cordilleras": {
+    "title": "Rice Terraces of the Philippine Cordilleras",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/722",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-yellowstone": {
+    "title": "Yellowstone National Park",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/28",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-giants-causeway": {
+    "title": "Giant’s Causeway and Causeway Coast",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/369",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-amazon": {
+    "title": "Central Amazon Conservation Complex",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/998",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-venice": {
+    "title": "Venice and its Lagoon",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/394",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-jeju": {
+    "title": "Jeju Volcanic Island and Lava Tubes",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1264",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-cape-floral": {
+    "title": "Cape Floral Region Protected Areas",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1007",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-tserkvas": {
+    "title": "Wooden Tserkvas of the Carpathian Region in Poland and Ukraine",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1424",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-coffee": {
+    "title": "Coffee Cultural Landscape of Colombia",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1121",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
   }
 }

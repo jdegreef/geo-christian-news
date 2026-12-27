@@ -1,0 +1,80 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "mumbai-marine-lines-night",
+    "capital": "New Delhi",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Pointing at the sea",
+        "text": "India is a very big country in Asia. On the map it comes to a point at the bottom, with the sea on both sides.",
+        "source": "natural-earth",
+        "question": "Where in the world is India?",
+        "answers": [
+          "Africa",
+          "South America",
+          "Asia"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "nature",
+        "title": "The home of the rhinos",
+        "text": "In a park called Kaziranga there are more than 2,000 rhinos. Each one has just one horn! No other place has so many of this kind. Tigers and elephants live there too.",
+        "source": "unesco-kaziranga",
+        "question": "How many horns does a Kaziranga rhino have?",
+        "answers": [
+          "One",
+          "Four",
+          "Ten"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "bible",
+        "title": "A Bible for everyone",
+        "text": "People in India speak many languages. William Carey and scholars from India worked for years to put the Bible into dozens of them.",
+        "source": "bu-carey",
+        "question": "Why did they need so many Bibles?",
+        "answers": [
+          "The books were very small",
+          "People speak many languages",
+          "They kept getting lost"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "person",
+        "title": "Ramabai opens a home",
+        "text": "Pandita Ramabai was a scholar, which means that she studied a lot. She made a home for girls and women who needed somewhere safe to live.",
+        "source": "bu-ramabai",
+        "question": "Who did Ramabai make a home for?",
+        "answers": [
+          "Kings",
+          "Football players",
+          "Girls and women in need"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "Mother Teresa",
+        "text": "Mother Teresa was a nun in the city of Calcutta, which is now called Kolkata. She began a group of sisters who care for very poor people.",
+        "source": "vatican-teresa",
+        "question": "Who do Mother Teresa’s sisters care for?",
+        "answers": [
+          "Very poor people",
+          "Only film stars",
+          "Racing drivers"
+        ],
+        "answer": 0
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of India, and for rhinos, tigers and elephants. Please keep Christians there safe, and help neighbours to be kind to each other. Give every child enough to eat. Amen.",
+    "talk": [
+      "Ramabai made a safe home. What makes a place feel safe to you?",
+      "If you could learn another language, which would you choose? What would you say first?"
+    ]
+  }
+}

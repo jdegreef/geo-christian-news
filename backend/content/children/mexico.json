@@ -1,0 +1,82 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "guanajuato-houses",
+    "capital": "Mexico City",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "In between",
+        "text": "Mexico is in North America. The United States is to the north. Guatemala and Belize are to the south.",
+        "source": "natural-earth",
+        "question": "Which country is to the north of Mexico?",
+        "answers": [
+          "The United States",
+          "Egypt",
+          "Japan"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "nature",
+        "title": "Orange trees that fly away",
+        "text": "Every autumn millions of monarch butterflies fly to Mexico. Some come all the way from Canada. They sit so close together that the trees look orange and the branches bend!",
+        "source": "unesco-monarch",
+        "question": "Why do the trees look orange?",
+        "answers": [
+          "They are full of oranges",
+          "They are full of butterflies",
+          "Someone painted them"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "church",
+        "title": "Learning with pictures",
+        "text": "About 500 years ago some teachers came to Mexico to tell people about Jesus. At first they did not know the languages. So people learned with pictures. Some of the picture books are still here today.",
+        "source": "mx-lengua",
+        "question": "What helped people to learn about Jesus?",
+        "answers": [
+          "Robots",
+          "Pictures",
+          "Telephones"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "church",
+        "title": "Good news from a friend",
+        "text": "In 1871 a Mexican man who had learned to follow Jesus in another country came home. He wanted to tell people about it. That is how the Methodist Church in Mexico began.",
+        "source": "wcc-methodist-mexico",
+        "photo": "mexico-city-methodist-church",
+        "question": "Why did the man tell people about Jesus?",
+        "answers": [
+          "He was lost",
+          "He was selling hats",
+          "He wanted to share his faith"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "church",
+        "title": "Lots of Christians",
+        "text": "Only two countries in the world have more Christians than Mexico. They are the United States and Brazil.",
+        "source": "pew-global-change",
+        "photo": "tuxtepec-palm-sunday",
+        "question": "How many countries have more Christians than Mexico?",
+        "answers": [
+          "Two",
+          "Fifty",
+          "A hundred"
+        ],
+        "answer": 0
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Mexico, and for butterflies that fly such a long way. Please keep families safe from people who do harm. Help church leaders who work for peace. Amen.",
+    "talk": [
+      "If you had to tell the story of Jesus in pictures, what would you draw first?",
+      "Who first told you about Jesus?"
+    ]
+  }
+}

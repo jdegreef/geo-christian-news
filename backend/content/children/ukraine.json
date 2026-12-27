@@ -1,0 +1,82 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "kyiv-st-michaels-monastery",
+    "capital": "Kyiv",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "By the Black Sea",
+        "text": "Ukraine is a big country in Europe. Its beaches are on the Black Sea. Poland and Romania are two of its neighbours.",
+        "source": "natural-earth",
+        "question": "Which sea are Ukraine’s beaches on?",
+        "answers": [
+          "The Black Sea",
+          "The Red Sea",
+          "The North Sea"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "church",
+        "title": "Baptised in the river",
+        "text": "More than 1,000 years ago Prince Volodymyr was baptised. Then the people of Kyiv went down to the river Dnieper and were baptised too.",
+        "source": "ct-rus",
+        "question": "Where were the people of Kyiv baptised?",
+        "answers": [
+          "In a bath",
+          "In the river",
+          "In the snow"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "church",
+        "title": "A church under the ground",
+        "text": "In Kyiv there is a very old monastery with tunnels and caves. Long ago monks went down there to pray. Visitors still go down to see them.",
+        "source": "unesco-kyiv",
+        "photo": "kyiv-monastery-of-the-caves",
+        "question": "Where did the monks go to pray?",
+        "answers": [
+          "Up a tree",
+          "On an island",
+          "Down in caves"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "church",
+        "title": "Built from logs",
+        "text": "In the mountains of Ukraine and Poland there are old churches made of wooden logs. Village people built them hundreds of years ago.",
+        "source": "unesco-tserkvas",
+        "photo": "yaremche-wooden-church",
+        "question": "What are the mountain churches made of?",
+        "answers": [
+          "Glass",
+          "Logs",
+          "Straw"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "person",
+        "title": "Andrey and his schools",
+        "text": "Andrey Sheptytsky was a church leader who loved learning and art. He started schools for people in the west of Ukraine.",
+        "source": "vatican-brest",
+        "question": "What did Andrey Sheptytsky start?",
+        "answers": [
+          "Schools",
+          "A zoo",
+          "A railway"
+        ],
+        "answer": 0
+      }
+    ],
+    "prayer": "Dear God, please bring peace to Ukraine. Keep the children safe tonight. Be with families who had to leave home and with everyone who misses someone. Thank you for people who help them. Amen.",
+    "talk": [
+      "What helps you when you feel afraid?",
+      "Some children had to leave Ukraine because of the war. How could you help a child feel welcome?"
+    ]
+  }
+}

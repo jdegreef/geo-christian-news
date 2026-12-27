@@ -1,0 +1,82 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "luxor-nile",
+    "capital": "Cairo",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "On two continents",
+        "text": "Most of Egypt is in Africa. One corner of it, called Sinai, is in Asia. It has sea to the north and sea to the east.",
+        "source": "natural-earth",
+        "question": "Egypt is on two continents. Which are they?",
+        "answers": [
+          "Europe and Australia",
+          "Africa and Asia",
+          "North America and Africa"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "nature",
+        "title": "Whales in the desert",
+        "text": "There is a valley in the desert of Egypt that is full of whale bones! They are very, very old and have turned to stone. They show that whales once had back legs.",
+        "source": "unesco-whale-valley",
+        "question": "What was found in the desert?",
+        "answers": [
+          "A frozen lake",
+          "A ship",
+          "Whale bones"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "church",
+        "title": "A very old language",
+        "text": "Christians in Egypt are often called Copts. In church they still pray in Coptic. It comes from the language that the pharaohs spoke!",
+        "source": "wcc-coptic",
+        "photo": "coptic-cairo-church-interior",
+        "question": "Who spoke the old language that Coptic comes from?",
+        "answers": [
+          "The pharaohs",
+          "The Vikings",
+          "The Aztecs"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "person",
+        "title": "Anthony in the desert",
+        "text": "Anthony’s family had plenty of money. He gave away what he had and went to live in the desert, to pray. Others wanted to live like him. They are called monks.",
+        "source": "dacb-anthony",
+        "photo": "wadi-natrun-st-bishoy",
+        "question": "Why did Anthony go to the desert?",
+        "answers": [
+          "To find gold",
+          "To ride camels",
+          "To pray"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "person",
+        "title": "A home for children",
+        "text": "In 1911 Lillian Trasher began to look after babies and children in Egypt who had nobody to care for them. Over the years thousands of children grew up in her home.",
+        "source": "dacb-trasher",
+        "question": "Who did Lillian Trasher look after?",
+        "answers": [
+          "Lost dogs",
+          "Children with nobody to care for them",
+          "Sailors"
+        ],
+        "answer": 1
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Egypt, and for the river Nile. Keep Christians there safe when they go to church. Help neighbours of every faith to be good friends. Amen.",
+    "talk": [
+      "Anthony went somewhere quiet to pray. Where is a quiet place for you?",
+      "Lillian made a home for children. How can we make someone feel at home?"
+    ]
+  }
+}
