@@ -1,5 +1,21 @@
 [
   {
+    "file": "windhoek-christ-church",
+    "width": 1600,
+    "height": 1029,
+    "focus": "68% 40%",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Cristo,_Windhoek,_Namibia,_2018-08-04,_DD_02.jpg",
+    "languages": {
+      "en": {
+        "alt": "A stone church with a red roof and tall spire beside a palm tree",
+        "caption": "Christ Church, the Lutheran church in the middle of Windhoek"
+      }
+    }
+  },
+  {
     "file": "luderitz-catholic-church",
     "width": 1600,
     "height": 1080,
@@ -131,22 +147,6 @@
       "en": {
         "alt": "Two bishops in red robes standing with their wives",
         "caption": "Two bishops and their wives greet the church"
-      }
-    }
-  },
-  {
-    "file": "windhoek-christ-church",
-    "width": 1600,
-    "height": 1029,
-    "focus": "68% 40%",
-    "credit": "Diego Delso",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Cristo,_Windhoek,_Namibia,_2018-08-04,_DD_02.jpg",
-    "languages": {
-      "en": {
-        "alt": "A stone church with a red roof and tall spire beside a palm tree",
-        "caption": "Christ Church, the Lutheran church in the middle of Windhoek"
       }
     }
   },

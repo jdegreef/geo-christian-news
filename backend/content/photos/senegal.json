@@ -1,5 +1,21 @@
 [
   {
+    "file": "goree-saint-charles",
+    "width": 1600,
+    "height": 1200,
+    "focus": "50% 45%",
+    "credit": "HaguardDuNord",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gor%C3%A9e_-_%C3%89glise_Saint-Charles-Borrom%C3%A9e_(2).JPG",
+    "languages": {
+      "en": {
+        "alt": "A golden-yellow church with square columns and a clock tower between trees",
+        "caption": "Saint Charles Borromeo Church on Gorée Island"
+      }
+    }
+  },
+  {
     "file": "ziguinchor-cathedral",
     "width": 1600,
     "height": 1200,
@@ -86,22 +102,6 @@
       "en": {
         "alt": "Person praying before rows of candles in a side chapel",
         "caption": "Candles in a side chapel of the cathedral in Dakar"
-      }
-    }
-  },
-  {
-    "file": "goree-saint-charles",
-    "width": 1600,
-    "height": 1200,
-    "focus": "50% 45%",
-    "credit": "HaguardDuNord",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Gor%C3%A9e_-_%C3%89glise_Saint-Charles-Borrom%C3%A9e_(2).JPG",
-    "languages": {
-      "en": {
-        "alt": "A golden-yellow church with square columns and a clock tower between trees",
-        "caption": "Saint Charles Borromeo Church on Gorée Island"
       }
     }
   },
