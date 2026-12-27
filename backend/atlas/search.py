@@ -143,7 +143,7 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
         )
 
     def add(kind, places, anchor, title, text, extra="", **fields):
-        # News has its own page; any other line is on its country's page, if there is one.
+        # A story has its own page; any other line is on its country's page, if there is one.
         if not places or (kind != "story" and places[0].pk not in texts):
             return
         named = [texts[p.pk] for p in places if p.pk in texts]
@@ -164,9 +164,10 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
         publishers = ", ".join(link.publisher for link in s.links.all())
         extra = " ".join([publishers, s.background, s.prayer])
         add(
-            *("story", list(s.countries.all()), f"news-{s.key}", s.headline, s.summary, extra),
+            *("story", list(s.countries.all()), "", s.headline, s.summary, extra),
             date=s.date,
             publisher=publishers,
+            page=f"news/{s.key}",
         )
     # A guide is found by any of its words, but listed once.
     guides = Guide.objects.filter(language=language).prefetch_related("sections__passages")

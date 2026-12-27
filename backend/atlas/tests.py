@@ -564,6 +564,16 @@ class ContentTests(TestCase):
         self.assertNotIn("reviewer_note", body[0])
         self.assertEqual(self.client.get("/api/news/?language=fr").json(), [])
 
+    def test_a_story_has_its_own_page_only_while_published(self):
+        path = "/api/news/plateau-arrests/"
+        self.assertEqual(self.client.get(path).status_code, 404)
+        self.publish(key="plateau-arrests")
+        self.assertEqual(self.client.get(path).json(), self.client.get("/api/news/").json()[0])
+        self.assertEqual(self.client.get(f"{path}?language=fr").status_code, 404)
+        self.assertEqual(self.client.get("/api/news/no-such-story/").status_code, 404)
+        Story.objects.filter(key="plateau-arrests").update(status="draft")
+        self.assertEqual(self.client.get(path).status_code, 404)
+
     def test_facts_come_from_every_country_with_their_sources(self):
         body = self.client.get("/api/facts/").json()
         self.assertEqual(len(body), 25)
@@ -631,8 +641,8 @@ class SearchTests(TestCase):
             status="published", reviewed_by=self.editor, reviewed_at=timezone.now()
         )
         self.assertEqual(
-            [(h["type"], h["anchor"]) for h in self.search("plateau")["hits"]],
-            [("story", "news-plateau-arrests")],
+            [(h["type"], h["page"]) for h in self.search("plateau")["hits"]],
+            [("story", "news/plateau-arrests")],
         )
         Story.objects.filter(pk=story.pk).update(status="draft")
         self.assertEqual(self.search("plateau")["hits"], [])

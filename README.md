@@ -77,13 +77,12 @@ Every fact has a "Make a picture" button, which opens `/countries/<slug>/share`.
 
 1. **Find.** In the admin, open Leads and choose "Look for news now", or run `uv run python manage.py find_news`. It saves headlines and links from `feeds.json`, never article text. Mark each one "Chosen" or "Not for us"; the rest are deleted after 30 days.
 2. **Draft.** Open and read every report you use. Write what happened (`summary`), why it matters (`background`) and how to pray (`prayer`) in our own words, with a link for every fact. A serious claim needs two independent reports; if there is only one, the story says who claims it. Put anything the reviewer should check in `reviewer_note`: readers never see it, but this repository is public, so nothing sensitive belongs there.
-3. **Review.** A person publishes it in the admin. It then shows at `/news`, on the home page, in search, and on the page of each country it names.
-
-4. **Correct.** Change the story in the admin and say what was wrong in `correction`, which readers see. Any change to a published story takes it off the site until a person publishes it again.
+3. **Review.** A person publishes it in the admin. It then shows at `/news`, on the home page, in search, and on the page of each country it names. It also gets a page of its own to share, at `/news/<key>`.
+4. **Correct.** Change the story in the admin and say what was wrong in `correction`, which readers see. Any change to a published story takes it off the site, and its shared link stops working, until a person publishes it again.
 
 `/news/how-we-check` tells readers all this. Change it whenever the way we work changes, or when a new source fills a gap it names.
 
-`/news` and `/news/how-we-check` carry a `noindex` tag until the owner decides there is enough news for Google. So do `/rankings` and `/needs`, until the owner has seen them.
+`/news`, each story's page and `/news/how-we-check` carry a `noindex` tag until the owner decides there is enough news for Google. So do `/rankings` and `/needs`, until the owner has seen them.
 
 Give each country `"other_names"` in its file ("Kenyan", "DRC"), so search recognises them.
 
