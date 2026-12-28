@@ -3,7 +3,7 @@
 	import type { Line, Photo } from '#lib/types.ts';
 
 	export const withSource = ({ text, source, country }: Line) =>
-		`${country ? `${country.name}: ` : ''}${text}\n${m.source()}: ${source.publisher}, ${source.title}, ${source.url}`;
+		`${country ? `${country.name}: ` : ''}${text}\n${m.source()} ${source.publisher}, ${source.title}, ${source.url}`;
 </script>
 
 <script lang="ts">

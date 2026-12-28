@@ -10,6 +10,7 @@ export const load = async ({ fetch, params }) => {
 		api<{ open: boolean }>(fetch, 'follow/')
 	]);
 	return {
+		languages: country.languages,
 		country,
 		countries,
 		where: whereNext(country.slug, countries),

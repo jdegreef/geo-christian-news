@@ -293,6 +293,206 @@
           "text": "Pray for good schools, honest work and a living faith for Nigeria’s young people."
         }
       ]
+    },
+    "fr": {
+      "name": "Nigeria",
+      "finished": false,
+      "other_names": ["Nigérian", "Nigériane", "Nigérians", "Nigéria"],
+      "headline": "Le Nigeria compte 93 millions de chrétiens, et encore plus de musulmans",
+      "summary": "Il a la sixième population chrétienne et la cinquième population musulmane du monde. Aucun autre pays ne figure parmi les dix premiers pour les deux.",
+      "history": [
+        {
+          "label": "1515",
+          "text": "Des prêtres portugais atteignent le royaume du Bénin, les premiers dont on sache qu’ils y sont venus.",
+          "source": "kenny-tropical-africa"
+        },
+        {
+          "label": "1842",
+          "text": "Thomas Birch Freeman et William de Graft ouvrent une mission méthodiste à Badagry.",
+          "topics": ["mission"],
+          "source": "dacb-freeman"
+        },
+        {
+          "label": "1846",
+          "text": "Des presbytériens de Jamaïque et d’Écosse atteignent Calabar.",
+          "topics": ["mission"],
+          "source": "dacb-slessor"
+        },
+        {
+          "label": "1859",
+          "text": "Le missionnaire Henry Townsend lance Iwe Irohin, considéré comme le premier journal du Nigeria.",
+          "source": "dacb-townsend"
+        },
+        {
+          "label": "1864",
+          "text": "Samuel Ajayi Crowther, vendu comme esclave dans son enfance, est nommé évêque anglican.",
+          "topics": ["mission"],
+          "source": "bu-crowther"
+        },
+        {
+          "label": "1884",
+          "text": "La Bible entière est publiée en yoruba.",
+          "topics": ["bible"],
+          "source": "wycliffe-crowther"
+        },
+        {
+          "label": "1885",
+          "text": "Des missionnaires catholiques atteignent Onitsha.",
+          "topics": ["mission"],
+          "source": "dacb-okosi"
+        },
+        {
+          "label": "1888",
+          "text": "La Native Baptist Church est fondée à Lagos. Elle est souvent considérée comme la première Église indépendante du Nigeria.",
+          "source": "bu-agbebi"
+        },
+        {
+          "label": "1902",
+          "text": "La Sudan Interior Mission ouvre sa première station durable, à Patigi.",
+          "topics": ["mission"],
+          "source": "sim-history"
+        },
+        {
+          "label": "1930",
+          "text": "Joseph Babalola mène à Ilesa un réveil qui se répand dans le sud-ouest.",
+          "topics": ["growth"],
+          "source": "dacb-babalola-d"
+        },
+        {
+          "label": "1976",
+          "text": "L’Association chrétienne du Nigeria est formée.",
+          "topics": ["unity"],
+          "source": "pew-pentecostal-nigeria"
+        },
+        {
+          "label": "1982",
+          "text": "Des agences missionnaires nigérianes forment un réseau national, la NEMA. Il compte aujourd’hui 159 agences membres.",
+          "topics": ["mission"],
+          "source": "missio-nexus"
+        },
+        {
+          "label": "1998",
+          "text": "Le pape Jean-Paul II béatifie Cyprian Iwene Tansi, le premier Nigérian à recevoir cet honneur.",
+          "source": "vatican-tansi"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Le Nigeria est le seul pays à figurer parmi les dix premiers du monde à la fois pour sa population chrétienne et pour sa population musulmane.",
+          "topics": ["neighbours"],
+          "source": "pew-nigeria"
+        },
+        {
+          "text": "Le Nigeria comptait environ 93 millions de chrétiens en 2020, soit 25 % de plus en dix ans.",
+          "topics": ["growth"],
+          "source": "pew-nigeria",
+          "moment": { "prayer": 0, "photo": "lagos-cathedral-choir" }
+        },
+        {
+          "text": "Les agences missionnaires nigérianes comptent environ 15 600 missionnaires. Le Nigeria en envoie, et il en reçoit aussi.",
+          "topics": ["mission"],
+          "source": "missio-nexus",
+          "moment": { "prayer": 4, "photo": "lagos-holy-cross" }
+        },
+        {
+          "text": "Sur les 4 849 chrétiens que Portes Ouvertes a recensés comme tués pour leur foi dans le monde en un an, 3 490 l’ont été au Nigeria (d’octobre 2024 à septembre 2025).",
+          "topics": ["persecution"],
+          "source": "open-doors-2026",
+          "moment": { "prayer": 1, "photo": "lagos-maryland" }
+        },
+        {
+          "text": "La Bible entière existe en yoruba depuis 1884.",
+          "topics": ["bible"],
+          "source": "wycliffe-crowther"
+        },
+        {
+          "text": "La moitié des habitants du Nigeria ont moins de 18 ans.",
+          "source": "pew-nigeria",
+          "moment": { "prayer": 6, "photo": "lagos-assumption" }
+        },
+        {
+          "text": "Environ sept adultes nigérians sur dix croient que les sorts, les malédictions ou d’autres formes de magie peuvent influencer la vie des gens.",
+          "source": "pew-nigeria"
+        },
+        {
+          "text": "Le Nigeria n’a pas compté la religion dans un recensement publié depuis 1963 : tous les chiffres actuels sont donc des estimations.",
+          "source": "pew-nigeria"
+        },
+        {
+          "text": "Les estimations diffèrent. Pew compte environ 93 millions de chrétiens en 2020. L’Index 2026 de Portes Ouvertes, qui s’appuie sur la World Christian Database, donne 107 millions.",
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Dans une enquête nationale de santé de 2023-2024, 42 % des femmes de 15 à 49 ans étaient chrétiennes : 8 % catholiques et 34 % d’autres Églises. 58 % étaient musulmanes.",
+          "topics": ["neighbours"],
+          "source": "dhs-nigeria-2023"
+        },
+        {
+          "text": "60 % des Nigérians disent faire assez ou très confiance aux chefs religieux. Pour le président, ce chiffre est de 27 %.",
+          "source": "afrobarometer-nigeria"
+        },
+        {
+          "text": "83 % des Nigérians aimeraient avoir un voisin d’une autre religion, ou n’y verraient pas d’inconvénient.",
+          "topics": ["neighbours"],
+          "source": "afrobarometer-nigeria",
+          "moment": { "prayer": 2, "photo": "osogbo-st-benedict" }
+        },
+        {
+          "text": "Le réseau de la Christian Health Association of Nigeria compte 690 établissements et institutions de santé, dont 209 hôpitaux.",
+          "topics": ["care"],
+          "source": "ccih-assets"
+        },
+        {
+          "text": "Le bena, une langue d’environ 95 000 locuteurs, a reçu son premier Nouveau Testament en 2025.",
+          "topics": ["bible"],
+          "source": "ubs-listing-2025"
+        },
+        {
+          "text": "Les premiers livres de l’Écriture en langue des signes nigériane, Matthieu et 1 Pierre, sont parus en 2025. Environ 800 000 personnes utilisent cette langue.",
+          "topics": ["bible"],
+          "source": "ubs-listing-2025"
+        },
+        {
+          "text": "Environ 3,5 millions de personnes étaient déplacées à l’intérieur du Nigeria en 2025, l’un des dix totaux les plus élevés du monde.",
+          "topics": ["peace"],
+          "source": "unhcr-global-2025"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour des dizaines de millions de croyants nigérians. Demandez que les églises grandissent en profondeur autant qu’en nombre."
+        },
+        {
+          "title": "Pour les endeuillés",
+          "text": "Demandez à Dieu de consoler les familles qui ont perdu des êtres chers et leur maison à cause de la violence, et de les ramener chez elles en sécurité.",
+          "topics": ["persecution", "peace"]
+        },
+        {
+          "title": "Pour les voisins musulmans et chrétiens",
+          "text": "Priez pour l’amitié, l’équité et le courage dans les villes où les uns et les autres vivent côte à côte.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Pour ceux qui n’ont pas entendu",
+          "text": "Priez pour les communautés qui comptent peu de chrétiens, et pour des ouvriers qui les aimeront vraiment.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "Pour les missionnaires nigérians",
+          "text": "Le réseau missionnaire du Nigeria compte environ 15 600 ouvriers. Priez pour leur sécurité, leur soutien et leurs familles.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "Pour les dirigeants et la justice",
+          "text": "Priez pour un gouvernement honnête, des élections paisibles et des procès équitables pour les personnes accusées de violences.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pour les jeunes",
+          "text": "Priez pour de bonnes écoles, un travail honnête et une foi vivante pour les jeunes du Nigeria."
+        }
+      ]
     }
   }
 }

@@ -3,12 +3,22 @@
 import re
 
 CENTURY = re.compile(r"(\d+)(?:st|nd|rd|th)\b")
+# French writes centuries in Roman numerals: "XVIe siècle", "IIIe–XIIe siècles".
+ROMAN = re.compile(r"\b([IVX]+)(?:er|e)\b")
+
+
+def _from_roman(numeral: str) -> int:
+    values = [{"I": 1, "V": 5, "X": 10}[letter] for letter in numeral]
+    # A smaller letter before a larger one is taken away: IX is nine.
+    return sum(-a if a < b else a for a, b in zip(values, [*values[1:], 0], strict=True))
 
 
 def year_of(label: str) -> int | None:
-    """The first year in "About 356", "1500s", "1791 to 1866" or "3rd–12th centuries"."""
+    """The first year in "About 356", "1500s", "3rd–12th centuries" or "XVIe siècle"."""
     if century := CENTURY.search(label):
         return (int(century[1]) - 1) * 100
+    if century := ROMAN.search(label):
+        return (_from_roman(century[1]) - 1) * 100
     number = re.search(r"\d+", label)
     return int(number[0]) if number else None
 

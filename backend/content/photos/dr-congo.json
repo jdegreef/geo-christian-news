@@ -11,6 +11,10 @@
       "en": {
         "alt": "An orange and purple sky over a lake and a dark hillside town",
         "caption": "Sunrise over Bukavu, on Lake Kivu"
+      },
+      "fr": {
+        "alt": "Un ciel orange et violet au-dessus d’un lac et d’une ville sombre à flanc de colline",
+        "caption": "Lever de soleil sur Bukavu, au bord du lac Kivu"
       }
     },
     "focus": "50% 80%"
@@ -27,6 +31,10 @@
       "en": {
         "alt": "A white cathedral with steep green roofs and a green dome",
         "caption": "The Catholic cathedral in Bukavu"
+      },
+      "fr": {
+        "alt": "Une cathédrale blanche aux toits verts très pentus et au dôme vert",
+        "caption": "La cathédrale catholique de Bukavu"
       }
     }
   },
@@ -42,6 +50,10 @@
       "en": {
         "alt": "A preacher on a blue stage faces a hall filled with people on two levels",
         "caption": "A packed church in Kinshasa"
+      },
+      "fr": {
+        "alt": "Un prédicateur sur une scène bleue, face à une salle remplie de monde sur deux niveaux",
+        "caption": "Une église comble à Kinshasa"
       }
     }
   },
@@ -57,6 +69,10 @@
       "en": {
         "alt": "A brick church with a dome, arches and a tall bell tower",
         "caption": "St George’s Orthodox Church in Lubumbashi"
+      },
+      "fr": {
+        "alt": "Une église en briques avec un dôme, des arcs et un haut clocher",
+        "caption": "L’église orthodoxe Saint-Georges de Lubumbashi"
       }
     }
   },
@@ -72,6 +88,10 @@
       "en": {
         "alt": "People sit on orange chairs facing a preacher, seen from behind",
         "caption": "A Sunday service in Lingwala, Kinshasa"
+      },
+      "fr": {
+        "alt": "Des personnes assises sur des chaises orange face à un prédicateur, vues de dos",
+        "caption": "Un culte du dimanche à Lingwala, Kinshasa"
       }
     }
   },
@@ -87,6 +107,10 @@
       "en": {
         "alt": "People gather outside a simple white church with a cross on its roof",
         "caption": "A Catholic parish in Kinshasa"
+      },
+      "fr": {
+        "alt": "Des personnes rassemblées devant une simple église blanche surmontée d’une croix",
+        "caption": "Une paroisse catholique à Kinshasa"
       }
     }
   },
@@ -102,6 +126,10 @@
       "en": {
         "alt": "A yellow church with a cross and coloured glass windows",
         "caption": "A Baptist church in Kintambo, Kinshasa"
+      },
+      "fr": {
+        "alt": "Une église jaune avec une croix et des vitraux colorés",
+        "caption": "Une église baptiste à Kintambo, Kinshasa"
       }
     }
   },
@@ -117,6 +145,10 @@
       "en": {
         "alt": "Hundreds of colourful metal roofs cover a hillside",
         "caption": "Rooftops in the north of Bukavu"
+      },
+      "fr": {
+        "alt": "Des centaines de toits de tôle colorés couvrent une colline",
+        "caption": "Les toits du nord de Bukavu"
       }
     }
   },
@@ -132,6 +164,10 @@
       "en": {
         "alt": "A low brick and white church beside a wide earth yard",
         "caption": "The Anglican cathedral in Bukavu"
+      },
+      "fr": {
+        "alt": "Une église basse en briques et blanche au bord d’une grande cour de terre",
+        "caption": "La cathédrale anglicane de Bukavu"
       }
     }
   },
@@ -147,6 +183,10 @@
       "en": {
         "alt": "A bent tree in tall green grass under a wide cloudy sky",
         "caption": "Grassland at Bombo-Lumene, near Kinshasa"
+      },
+      "fr": {
+        "alt": "Un arbre penché dans de hautes herbes vertes sous un vaste ciel nuageux",
+        "caption": "Prairie à Bombo-Lumene, près de Kinshasa"
       }
     }
   }

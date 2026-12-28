@@ -11,6 +11,7 @@ export const load = async ({ fetch, params }) => {
 	const locale = getLocale();
 	const inside = new Set(region.places.map((place) => place.slug));
 	return {
+		languages: region.languages,
 		region,
 		regions,
 		countries: countries.filter((c) => inside.has(c.slug)),

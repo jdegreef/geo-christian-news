@@ -265,5 +265,271 @@
         "source": "dacb-malula-d"
       }
     ]
+  },
+  "fr": {
+    "summary": "Ici, le christianisme remonte à un royaume qui l’a choisi en 1491. Il a survécu à la traite des esclaves, à une colonisation brutale et à la dictature, et plus de neuf habitants sur dix se disent aujourd’hui chrétiens.",
+    "chapters": [
+      {
+        "period": "De 1491 aux années 1600",
+        "title": "Le royaume du Kongo",
+        "passages": [
+          {
+            "text": "Le royaume du Kongo couvrait une partie de l’Angola et du Congo actuels. En 1491, son roi, Nzinga a Nkuwu, fut baptisé sous le nom de João Ier. Il revint bientôt à son ancienne religion.",
+            "sources": [
+              "dacb-afonso",
+              "cup-crusade",
+              "dacb-bonaventura"
+            ]
+          },
+          {
+            "text": "Son fils Afonso, lui, resta chrétien. Roi d’environ 1506 à 1543, il fit du christianisme la religion de l’État et envoya de jeunes nobles étudier. Son fils Henrique se forma au Portugal et devint évêque en 1518.",
+            "sources": [
+              "dacb-afonso",
+              "cup-crusade"
+            ]
+          },
+          {
+            "text": "L’historien John Thornton souligne que ce fut le choix du Kongo lui-même. Comme personne ne lui avait imposé la foi, le royaume put façonner sa propre Église, et la plupart des habitants finirent par l’accepter.",
+            "sources": [
+              "thornton-kongo-church"
+            ]
+          },
+          {
+            "text": "Un catéchisme en kikongo était en usage dès 1624. Des frères capucins arrivèrent en 1645, et l’un d’eux ouvrit des écoles dans la capitale, Mbanza Kongo.",
+            "sources": [
+              "thornton-kongo-church",
+              "dacb-bonaventura"
+            ]
+          },
+          {
+            "text": "Mbanza Kongo, aujourd’hui en Angola, est inscrite au patrimoine mondial.",
+            "sources": [
+              "unesco-mbanza"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1704 à 1709",
+        "title": "Kimpa Vita",
+        "passages": [
+          {
+            "text": "En 1700, la guerre civile avait déchiré le royaume, et sa capitale était en ruines. En 1704, une jeune femme nommée Kimpa Vita, ou Dona Beatriz, déclara que saint Antoine parlait par elle. Elle appela le peuple à revenir dans la capitale et les rivaux à faire la paix.",
+            "sources": [
+              "cup-kimpa",
+              "dacb-kimpa"
+            ]
+          },
+          {
+            "text": "Elle enseignait que Jésus était kongolais et reprochait aux capucins de n’avoir aucun saint noir. En juillet 1706, elle fut brûlée comme hérétique, avec le soutien de missionnaires. Les récits divergent sur la question de savoir si son bébé mourut avec elle.",
+            "sources": [
+              "dacb-kimpa",
+              "dacb-kimpa-d"
+            ]
+          },
+          {
+            "text": "Son mouvement dura jusqu’à ce que l’armée du roi reprenne la capitale en 1709. Certaines Églises congolaises voient aujourd’hui en elle une fondatrice.",
+            "sources": [
+              "dacb-kimpa-d"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1878 à 1891",
+        "title": "Les missions sur le fleuve",
+        "photo": "kinshasa-cbco",
+        "passages": [
+          {
+            "text": "Des missions protestantes remontèrent le Congo à partir de 1878. La Livingstone Inland Mission commença à y envoyer des missionnaires cette année-là, et les baptistes britanniques Thomas Comber et George Grenfell y firent leurs premiers voyages.",
+            "sources": [
+              "dacb-grenfell",
+              "dacb-sims"
+            ]
+          },
+          {
+            "text": "Mantantu Dundulu, connu sous le nom de Nlemvo, est considéré comme le premier chrétien protestant du Congo. Il travailla en étroite collaboration avec les missionnaires baptistes.",
+            "sources": [
+              "dacb-mantantu"
+            ]
+          },
+          {
+            "text": "Des missionnaires catholiques de Scheut arrivèrent de Belgique en 1888.",
+            "sources": [
+              "cup-cicm"
+            ]
+          },
+          {
+            "text": "En 1890, deux presbytériens du sud des États-Unis, William Sheppard, qui était noir, et Samuel Lapsley, qui était blanc, partirent pour le Congo. Ils fondèrent une mission à Luebo. Lapsley mourut en 1892, et Sheppard poursuivit l’œuvre.",
+            "sources": [
+              "dacb-sheppard",
+              "dacb-lapsley"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Des années 1890 à 1909",
+        "title": "Dénoncer le Congo de Léopold",
+        "passages": [
+          {
+            "text": "Le roi Léopold II de Belgique exerçait un pouvoir absolu sur le Congo. Des missionnaires comme Sheppard dénoncèrent le travail forcé et les châtiments brutaux liés au commerce du caoutchouc.",
+            "sources": [
+              "autograph-harris",
+              "dacb-sheppard"
+            ]
+          },
+          {
+            "text": "Alice Seeley Harris, une missionnaire britannique, photographia les victimes. Ses images, publiées dans la presse et montrées lors de conférences publiques, provoquèrent l’indignation en Europe et en Amérique.",
+            "sources": [
+              "autograph-harris"
+            ]
+          },
+          {
+            "text": "En 1909, Sheppard et son collègue William Morrison furent jugés pour diffamation, pour avoir critiqué une compagnie de caoutchouc. Ils furent acquittés.",
+            "sources": [
+              "dacb-sheppard",
+              "dacb-morrison"
+            ]
+          },
+          {
+            "text": "Léopold avait alors déjà perdu le Congo. Sous la pression internationale, il l’avait cédé à l’État belge en 1908.",
+            "sources": [
+              "autograph-harris"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1906 à 1959",
+        "title": "Une Église coloniale, et un prophète",
+        "photo": "kinshasa-parish",
+        "passages": [
+          {
+            "text": "En 1906, Léopold conclut un accord avec le pape. Les missions catholiques reçurent des terres gratuites et, en échange, tinrent des écoles.",
+            "sources": [
+              "loc-congo-handbook"
+            ]
+          },
+          {
+            "text": "Stefano Kaoze devint le premier prêtre catholique congolais en 1917.",
+            "sources": [
+              "dacb-roelens"
+            ]
+          },
+          {
+            "text": "En avril 1921, Simon Kimbangu, un baptiste, commença à prêcher et à guérir autour de son village, Nkamba, et de grandes foules accoururent. Un tribunal militaire le condamna à mort en octobre. Le roi des Belges commua cette peine en prison à vie, après que des missionnaires baptistes et des fonctionnaires eurent demandé sa grâce.",
+            "sources": [
+              "dacb-kimbangu",
+              "dacb-kimbangu-f"
+            ]
+          },
+          {
+            "text": "Kimbangu mourut en prison en 1951, après trente ans. L’Église de ses disciples entra au Conseil œcuménique des Églises en 1969 : elle fut la première Église africaine indépendante à en devenir membre à part entière.",
+            "sources": [
+              "dacb-kimbangu"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1960 à 1990",
+        "title": "L’indépendance et Mobutu",
+        "passages": [
+          {
+            "text": "Pendant la rébellion de 1964, une jeune religieuse, Anuarite Nengapeta, fut tuée à Isiro pour avoir refusé de céder à un officier rebelle. En mourant, elle pardonna à ses meurtriers. Le pape Jean-Paul II la béatifia en 1985, lors d’une visite dans le pays.",
+            "sources": [
+              "dacb-anuarite",
+              "vn-anuarite"
+            ]
+          },
+          {
+            "text": "La plupart des Églises protestantes s’unirent pour former l’Église du Christ au Congo, et Jean Bokeleale en devint le premier dirigeant en 1970. Une loi signée le 31 décembre 1971 n’accorda une reconnaissance automatique qu’à trois Églises : celle-ci, l’Église catholique et les kimbanguistes.",
+            "sources": [
+              "dacb-bokeleale",
+              "ct-zaire-1972"
+            ]
+          },
+          {
+            "text": "Mobutu ordonna aussi aux citoyens d’abandonner leurs prénoms chrétiens. Le cardinal Joseph Malula s’opposa à lui et passa les premiers mois de 1972 en exil.",
+            "sources": [
+              "dacb-malula",
+              "dacb-malula-d"
+            ]
+          },
+          {
+            "text": "Malula souhaitait depuis longtemps un culte pleinement africain. En 1988, Rome approuva une forme de la messe pour les diocèses du pays, connue sous le nom de rite zaïrois.",
+            "sources": [
+              "vn-zaire-rite"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1992 à aujourd’hui",
+        "title": "Les Églises dans la vie publique",
+        "photo": "kinshasa-worship",
+        "passages": [
+          {
+            "text": "Le 16 février 1992, des chrétiens marchèrent à Kinshasa pour exiger la réouverture d’une conférence nationale sur la démocratie. Des soldats tirèrent sur eux. Le gouvernement compta 13 morts et une organisation congolaise de défense des droits humains 35, tandis que d’autres récits parlaient de centaines. La conférence rouvrit en avril.",
+            "sources": [
+              "okapi-1992",
+              "ja-1992"
+            ]
+          },
+          {
+            "text": "En décembre 2016, le gouvernement et l’opposition signèrent un accord censé mener à des élections, et les évêques catholiques insistèrent pour qu’il soit respecté. Un an plus tard, les forces de sécurité tirèrent sur des manifestations menées par des catholiques à Kinshasa.",
+            "sources": [
+              "irf-drc-2017"
+            ]
+          },
+          {
+            "text": "L’Église du Christ au Congo rassemble aujourd’hui plus de 70 dénominations protestantes. La RD Congo comptait environ 92 millions de chrétiens en 2020, soit le septième nombre le plus élevé du monde.",
+            "sources": [
+              "irf-drc-2019",
+              "pew-global-change"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Afonso Ier",
+        "years": "Roi d’environ 1506 à 1543",
+        "text": "Le roi du Kongo qui fit du christianisme la religion de son État.",
+        "source": "dacb-afonso"
+      },
+      {
+        "name": "Kimpa Vita",
+        "years": "Vers 1684 – 1706",
+        "text": "Une jeune prophétesse qui tenta de mettre fin aux guerres civiles du Kongo et fut brûlée comme hérétique.",
+        "source": "dacb-kimpa-d"
+      },
+      {
+        "name": "William Sheppard",
+        "years": "Né en 1865",
+        "text": "Un presbytérien noir américain qui dénonça les violences du commerce du caoutchouc.",
+        "source": "dacb-sheppard"
+      },
+      {
+        "name": "Simon Kimbangu",
+        "years": "1887 ou 1889 – 1951",
+        "text": "Un prédicateur et guérisseur baptiste qui passa trente ans en prison. L’Église kimbanguiste suit son enseignement.",
+        "source": "dacb-kimbangu-f"
+      },
+      {
+        "name": "Anuarite Nengapeta",
+        "years": "1939 – 1964",
+        "text": "Une religieuse tuée pendant la rébellion de 1964. Elle pardonna à ses meurtriers, et l’Église catholique l’a béatifiée.",
+        "source": "vn-anuarite"
+      },
+      {
+        "name": "Joseph Malula",
+        "years": "1917 – 1989",
+        "text": "Le cardinal qui travailla pour une Église à la fois catholique et africaine.",
+        "source": "dacb-malula-d"
+      }
+    ]
   }
 }

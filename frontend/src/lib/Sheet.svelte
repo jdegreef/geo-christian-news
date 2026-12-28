@@ -28,7 +28,7 @@
 	{@render children()}
 	<div class="foot">
 		<img src="/logo/logo-one-line-on-light.svg" alt={m.site_name()} width="190" height="26" />
-		<p>{m.pack_more({ address: SITE_HOST + more })}</p>
+		<p>{m.pack_more({ address: SITE_HOST + localizeHref(more) })}</p>
 	</div>
 </article>
 

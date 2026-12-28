@@ -65,6 +65,7 @@
       {
         "period": "1774 to 1791",
         "title": "Freedom of religion, step by step",
+        "photo": "archive/bruton-parish-church",
         "passages": [
           {
             "text": "Baptists asked the First Continental Congress in 1774 to protect their religious liberty. Virginia ended the official place of the Anglican church in 1776, and passed Thomas Jefferson’s law on religious liberty in 1786.",
@@ -229,6 +230,236 @@
         "name": "William Seymour",
         "years": "1870 to 1922",
         "text": "The pastor of the Azusa Street mission in Los Angeles.",
+        "source": "ct-seymour"
+      }
+    ]
+  },
+  "fr": {
+    "summary": "Les chrétiens sont venus comme colons, comme missionnaires et comme esclaves. Ils se sont divisés sur la race et l’esclavage, ont prié au cours de grands réveils et ont envoyé dans le monde de nouvelles formes d’Églises.",
+    "chapters": [
+      {
+        "period": "Des années 1500 à 1776",
+        "title": "Beaucoup d’Églises sur un même rivage",
+        "photo": "taos-san-francisco-de-asis",
+        "passages": [
+          {
+            "text": "Le christianisme arriva avec les colons européens à partir du XVIe siècle. Des huguenots français, qui étaient protestants, firent en 1562 la première visite attestée de chrétiens réformés. Des catholiques espagnols établirent des missions en Floride et au Nouveau-Mexique.",
+            "sources": [
+              "wcc-us",
+              "wcc-pcusa",
+              "ct-columbus"
+            ]
+          },
+          {
+            "text": "Kateri Tekakwitha, une femme mohawk née dans l’actuel État de New York, fut baptisée à Pâques 1676. Elle se heurta à la colère et aux menaces, et partit pour un village chrétien près de Montréal.",
+            "sources": [
+              "vatican-kateri"
+            ]
+          },
+          {
+            "text": "Dans certaines colonies britanniques, l’Église d’Angleterre était établie par la loi et financée par l’impôt. Des presbytériens vinrent pour échapper à la persécution et formèrent leur premier presbytère à Philadelphie dès 1709.",
+            "sources": [
+              "wcc-episcopal",
+              "wcc-pcusa"
+            ]
+          },
+          {
+            "text": "En Californie, des franciscains conduits par Junípero Serra fondèrent une chaîne de 21 missions à partir de 1769. Ils déplacèrent des autochtones de nombreux villages vers ces centres pour y travailler la terre. Les historiens débattent encore de l’héritage de Serra.",
+            "sources": [
+              "aq-california",
+              "amer-serra"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1734 à 1750",
+        "title": "Le Grand Réveil",
+        "passages": [
+          {
+            "text": "En 1734, un réveil éclata dans la paroisse de Jonathan Edwards à Northampton, dans le Massachusetts. Au printemps, une trentaine de personnes se convertissaient chaque semaine. Le récit qu’il en fit fut très lu en Amérique et en Angleterre.",
+            "sources": [
+              "ct-edwards"
+            ]
+          },
+          {
+            "text": "Quelques années plus tard, le prédicateur anglais George Whitefield attira des milliers de personnes à travers les colonies. Il prêcha dans l’église d’Edwards, et celui-ci écrivit que presque toute l’assemblée était en larmes.",
+            "sources": [
+              "ct-edwards"
+            ]
+          },
+          {
+            "text": "Edwards tenait à ce que seuls ceux qui professaient une foi personnelle prennent la communion. Sa communauté le renvoya en 1750. Il devint alors pasteur missionnaire auprès d’Amérindiens à Stockbridge.",
+            "sources": [
+              "ct-edwards"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1774 à 1791",
+        "title": "La liberté religieuse, pas à pas",
+        "passages": [
+          {
+            "text": "En 1774, des baptistes demandèrent au premier Congrès continental de protéger leur liberté religieuse. La Virginie mit fin au statut officiel de l’Église anglicane en 1776 et adopta la loi de Thomas Jefferson sur la liberté religieuse en 1786.",
+            "sources": [
+              "ct-revolution"
+            ]
+          },
+          {
+            "text": "Le changement fut inégal. En 1776, la Caroline du Nord réservait les fonctions publiques aux protestants. En 1780, le Massachusetts choisit de continuer à financer les Églises congrégationalistes avec l’argent public.",
+            "sources": [
+              "ct-revolution"
+            ]
+          },
+          {
+            "text": "Les Églises se réorganisèrent pour la nouvelle nation. L’Église épiscopale méthodiste fut formée en 1784, et l’Église épiscopale en 1789.",
+            "sources": [
+              "wcc-umc",
+              "wcc-episcopal"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1800 à 1835",
+        "title": "Les réunions de plein air sur la frontière",
+        "passages": [
+          {
+            "text": "En 1800, près d’un million de personnes étaient parties vers l’ouest, loin de toute église. Cet été-là, des milliers campèrent pendant des jours à Gasper River, dans le Kentucky, pour prier et écouter des prédications. On y voit le premier véritable « camp meeting ».",
+            "sources": [
+              "ct-second-awakening"
+            ]
+          },
+          {
+            "text": "En août 1801, une foule estimée entre 10 000 et 25 000 personnes vint à Cane Ridge. Presbytériens, méthodistes et baptistes prêchèrent côte à côte. Beaucoup pleuraient, criaient ou tombaient à terre, ce qui déplut à bien des pasteurs.",
+            "sources": [
+              "ct-second-awakening"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Des années 1700 à 1865",
+        "title": "La foi sous l’esclavage",
+        "passages": [
+          {
+            "text": "En 1706, au moins six colonies avaient adopté des lois disant que le baptême ne rendait pas libre un esclave. Beaucoup de maîtres interdisaient les réunions de prière. Les esclaves chrétiens se réunissaient en secret, dans des cabanes, des bois et des ravins, et certains furent fouettés pour cela.",
+            "sources": [
+              "pew-black-history",
+              "ct-slave-religion"
+            ]
+          },
+          {
+            "text": "George Liele, né esclave en Virginie, fut ordonné en 1775 pour travailler parmi les Noirs des environs de Savannah. Il partit pour la Jamaïque en 1783, dix ans avant que William Carey ne s’embarque pour l’Inde.",
+            "sources": [
+              "bu-liele"
+            ]
+          },
+          {
+            "text": "En 1787, Richard Allen, un ancien esclave, quitta avec d’autres une église méthodiste blanche de Philadelphie après qu’on les eut relevés de force pendant qu’ils priaient à genoux. L’Église épiscopale méthodiste africaine fut formée en 1816, avec Allen pour évêque. Certaines de ses églises cachèrent des personnes fuyant l’esclavage.",
+            "sources": [
+              "pew-black-history",
+              "wcc-ame"
+            ]
+          },
+          {
+            "text": "Les chrétiens blancs se divisèrent. En 1845, les baptistes du Sud se retirèrent à cause de l’esclavage et formèrent la Convention baptiste du Sud.",
+            "sources": [
+              "wcc-abcusa"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1865 à 1914",
+        "title": "De nouvelles Églises pour des gens libres",
+        "passages": [
+          {
+            "text": "Après la guerre de Sécession, les affranchis quittèrent en grand nombre les Églises dirigées par des Blancs. L’Église épiscopale méthodiste africaine passa de 20 000 membres à 400 000 en 1884. Les baptistes noirs font remonter leur convention nationale à 1880 ou à 1886.",
+            "sources": [
+              "pew-black-history",
+              "wcc-nbcusa"
+            ]
+          },
+          {
+            "text": "En 1906, William Seymour, dont les parents avaient été esclaves, dirigea le réveil d’Azusa Street à Los Angeles. Noirs et Blancs prièrent ensemble sous la conduite d’un pasteur noir, en pleine ségrégation. Des Églises pentecôtistes du monde entier y voient leurs origines.",
+            "sources": [
+              "ct-seymour",
+              "pew-black-history"
+            ]
+          },
+          {
+            "text": "L’unité ne dura pas. Des responsables blancs rompirent avec Seymour, et après 1909 la mission devint une petite église noire.",
+            "sources": [
+              "ct-seymour"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1955 à aujourd’hui",
+        "title": "Les droits civiques, et une nation qui change",
+        "photo": "houston-lakewood-worship",
+        "passages": [
+          {
+            "text": "Les Églises noires furent au cœur du mouvement des droits civiques. Martin Luther King Jr., un pasteur baptiste, mena le boycott des bus de Montgomery commencé en 1955 et devint en 1957 président de la Southern Christian Leadership Conference.",
+            "sources": [
+              "wcc-us",
+              "pew-black-history"
+            ]
+          },
+          {
+            "text": "Quand trois Églises méthodistes s’unirent en 1939, elles placèrent leurs membres noirs dans une section séparée fondée sur la race. Celle-ci fut supprimée à la formation de l’Église méthodiste unie en 1968.",
+            "sources": [
+              "wcc-umc"
+            ]
+          },
+          {
+            "text": "En 1975, Elizabeth Ann Seton devint la première sainte née aux États-Unis. En 2025, Robert Prevost, né à Chicago, devint le pape Léon XIV.",
+            "sources": [
+              "vatican-seton",
+              "vatican-leo-xiv"
+            ]
+          },
+          {
+            "text": "La part des adultes qui se disent chrétiens est passée de 78 % en 2007 à 62 % en 2023-2024, même si elle est restée assez stable ces dernières années.",
+            "sources": [
+              "pew-us-landscape"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Jonathan Edwards",
+        "years": "1703 – 1758",
+        "text": "Le pasteur et théologien du Massachusetts dont les écrits nourrirent le Grand Réveil.",
+        "source": "ct-edwards"
+      },
+      {
+        "name": "George Liele",
+        "years": "Vers 1750 – 1828",
+        "text": "Le premier Afro-Américain ordonné, et missionnaire en Jamaïque.",
+        "source": "bu-liele"
+      },
+      {
+        "name": "Richard Allen",
+        "years": "",
+        "text": "L’ancien esclave qui fonda l’Église épiscopale méthodiste africaine.",
+        "source": "wcc-ame"
+      },
+      {
+        "name": "Elizabeth Ann Seton",
+        "years": "Morte en 1821",
+        "text": "La fondatrice des Sœurs de la Charité de Saint-Joseph, et la première sainte née aux États-Unis.",
+        "source": "vatican-seton"
+      },
+      {
+        "name": "William Seymour",
+        "years": "1870 – 1922",
+        "text": "Le pasteur de la mission d’Azusa Street à Los Angeles.",
         "source": "ct-seymour"
       }
     ]

@@ -4,6 +4,7 @@
 	import PageHead from '#lib/PageHead.svelte';
 	import Pills from '#lib/Pills.svelte';
 	import { MORE } from '#lib/nav.ts';
+	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import type { Figure } from '#lib/types.ts';
@@ -39,7 +40,6 @@
 	const compact = $derived(new Intl.NumberFormat(getLocale(), { notation: 'compact' }));
 	const plain = $derived(new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }));
 	const count = (n: number) => compact.format(n);
-	const percent = (n: number) => `${plain.format(n)}%`;
 	const decimal = (n: number) => plain.format(n);
 
 	/** Without a year, a row shows each country's latest figure. */

@@ -87,6 +87,7 @@
       {
         "period": "1655 to 1848",
         "title": "The Waldensian valleys",
+        "photo": "archive/waldensian-valley",
         "passages": [
           {
             "text": "By the 1600s the Waldensians lived in a few Alpine valleys in Piedmont. At Easter 1655 the Duke of Savoy’s forces, with French troops, attacked them. One history counts 1,712 dead. The news shocked Protestant Europe.",
@@ -196,6 +197,206 @@
         "name": "John XXIII",
         "years": "1881 to 1963",
         "text": "The pope who called the Second Vatican Council.",
+        "source": "vatican-john-xxiii"
+      }
+    ]
+  },
+  "fr": {
+    "summary": "Rome est un centre de l’Église depuis l’époque de Pierre et de Paul. L’histoire de l’Italie est celle de papes, de moines et de réformateurs, mais aussi d’une petite minorité qui a gardé sa foi dans les montagnes.",
+    "chapters": [
+      {
+        "period": "Ier siècle",
+        "title": "Pierre et Paul à Rome",
+        "photo": "rome-st-paul-outside-the-walls",
+        "passages": [
+          {
+            "text": "Paul écrivit aux chrétiens de Rome, puis y vint comme prisonnier. La tradition ancienne s’accorde à dire qu’il y mourut en martyr, et Pierre aussi, sous l’empereur Néron. Le Nouveau Testament ne décrit pas leur mort.",
+            "sources": [
+              "vatican-paul"
+            ]
+          },
+          {
+            "text": "Le premier témoignage clair est une lettre de l’Église de Rome, écrite environ 30 ans plus tard. Un prêtre romain des premiers temps, nommé Gaïus, pouvait indiquer leurs tombeaux, au Vatican et sur la route d’Ostie.",
+            "sources": [
+              "vatican-paul"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 374 à 604",
+        "title": "Des évêques dans un empire qui s’effondre",
+        "passages": [
+          {
+            "text": "Ambroise gouvernait l’Italie du Nord au nom de l’empereur. Les habitants de Milan le réclamèrent comme évêque avant même qu’il fût baptisé. La foi et les chants de son Église contribuèrent à conduire Augustin d’Hippone au Christ.",
+            "sources": [
+              "vatican-ambrose"
+            ]
+          },
+          {
+            "text": "Léon le Grand rencontra Attila, roi des Huns, en 452 et le persuada de faire demi-tour. En 455, il ne put empêcher les Vandales d’entrer dans Rome, mais la ville ne fut pas incendiée. Son enseignement sur le Christ marqua le concile de Chalcédoine.",
+            "sources": [
+              "vatican-leo-great",
+              "ct-chalcedon"
+            ]
+          },
+          {
+            "text": "Grégoire le Grand devint pape en 590, en un temps d’inondations, de famine et de peste. Il fit la paix avec les Lombards, qui avaient envahi l’Italie, et envoya des missionnaires en Angleterre.",
+            "sources": [
+              "vatican-gregory"
+            ]
+          },
+          {
+            "text": "Benoît de Nursie abandonna ses études à Rome pour vivre seul dans une grotte à Subiaco. En 529, il s’installa au mont Cassin. La Règle qu’il écrivit pour les moines se répandit dans toute l’Europe.",
+            "sources": [
+              "vatican-benedict"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1179 à 1380",
+        "title": "Pauvreté et réforme",
+        "photo": "assisi-san-francesco",
+        "passages": [
+          {
+            "text": "Les vaudois commencèrent avec Valdès, un marchand de Lyon qui renonça à sa richesse pour prêcher aux pauvres. L’Église leur dit de ne pas prêcher sans autorisation. Ils refusèrent et furent condamnés en 1184. Ils se répandirent dans le Piémont et en Lombardie.",
+            "sources": [
+              "wcc-waldensian"
+            ]
+          },
+          {
+            "text": "François d’Assise, fils d’un marchand de drap, choisit lui aussi la pauvreté et la prédication. Il présenta son projet au pape Innocent III en 1209 et fut bien accueilli. Claire d’Assise suivit le même chemin, et les clarisses commencèrent avec elle.",
+            "sources": [
+              "vatican-francis"
+            ]
+          },
+          {
+            "text": "En 1219, en pleine guerre entre chrétiens et musulmans, François alla parler avec le sultan Malik al-Kamil. Les chroniques disent qu’il fut reçu avec bienveillance.",
+            "sources": [
+              "vatican-francis"
+            ]
+          },
+          {
+            "text": "Catherine de Sienne n’apprit à écrire qu’à l’âge adulte, et pourtant elle conseilla des souverains et des papes. Elle pressa le pape Grégoire XI de quitter Avignon et de revenir à Rome. En 1970, elle fut proclamée docteur de l’Église.",
+            "sources": [
+              "vatican-catherine"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1655 à 1848",
+        "title": "Les vallées vaudoises",
+        "passages": [
+          {
+            "text": "Dans les années 1600, les vaudois vivaient dans quelques vallées alpines du Piémont. À Pâques 1655, les forces du duc de Savoie les attaquèrent avec des troupes françaises. Un ouvrage d’histoire compte 1 712 morts. La nouvelle bouleversa l’Europe protestante.",
+            "sources": [
+              "ct-waldensians"
+            ]
+          },
+          {
+            "text": "En 1686, le duc ordonna de brûler leurs églises et de mettre fin à leur culte. Des milliers moururent au combat ou en prison, et les survivants partirent en exil. En 1689, ils regagnèrent leur terre les armes à la main, un événement qu’ils appellent la Glorieuse Rentrée.",
+            "sources": [
+              "ct-waldensians"
+            ]
+          },
+          {
+            "text": "Ils restèrent confinés dans leurs vallées jusqu’en 1848, quand ils reçurent la liberté civile et religieuse.",
+            "sources": [
+              "wcc-waldensian"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1861 à 1945",
+        "title": "Une seule nation, une seule Église d’État",
+        "photo": "messina-cathedral-choir",
+        "passages": [
+          {
+            "text": "L’Italie devint un royaume unique en 1861 et prit Rome au pape en 1870. Le conflit dura jusqu’en 1929, quand les accords du Latran créèrent l’État de la Cité du Vatican. Ils confirmèrent aussi le catholicisme comme seule religion de l’État.",
+            "sources": [
+              "wcc-italy",
+              "vatican-lateran"
+            ]
+          },
+          {
+            "text": "Des missions baptistes et méthodistes s’étaient développées dans la nouvelle Italie. Sous le fascisme, ces Églises connurent de grandes difficultés. L’école de théologie baptiste fut fermée en 1932, et en 1935 le gouvernement prit un arrêté contre les pentecôtistes.",
+            "sources": [
+              "wcc-baptist-italy",
+              "wcc-methodist-italy",
+              "ef-italy-freedom"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1958 à aujourd’hui",
+        "title": "Concile, pardon et nouveaux voisins",
+        "photo": "venice-grand-canal",
+        "passages": [
+          {
+            "text": "Le pape Jean XXIII, fils de métayer, avait 76 ans à son élection. Il surprit l’Église en convoquant le concile Vatican II. Celui-ci se réunit à Rome de 1962 à 1965 et ouvrit la voie au culte dans les langues des peuples.",
+            "sources": [
+              "vatican-john-xxiii",
+              "vn-vatican-ii"
+            ]
+          },
+          {
+            "text": "Vaudois et méthodistes s’unirent en 1975. Le catholicisme cessa d’être la religion de l’État en 1984. En 2015, le pape François rendit visite aux vaudois à Turin et leur demanda pardon pour ce que des catholiques leur avaient fait.",
+            "sources": [
+              "wcc-waldensian",
+              "wcc-italy",
+              "vatican-waldensians"
+            ]
+          },
+          {
+            "text": "Des immigrés d’Afrique, d’Asie et d’Amérique latine changent les Églises. Les Églises minoritaires demandent toujours une loi générale sur la liberté religieuse.",
+            "sources": [
+              "wcc-waldensian",
+              "wcc-baptist-italy",
+              "ef-italy-freedom"
+            ]
+          },
+          {
+            "text": "La part des chrétiens dans la population est passée de 88,5 % en 2010 à 80,5 % en 2020.",
+            "sources": [
+              "pew-composition"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Ambroise de Milan",
+        "years": "Vers 340 – 397",
+        "text": "Gouverneur devenu évêque, dont la prédication et l’exemple touchèrent Augustin d’Hippone.",
+        "source": "vatican-ambrose"
+      },
+      {
+        "name": "François d’Assise",
+        "years": "1181 ou 1182 – 1226",
+        "text": "Il renonça à la richesse pour vivre et prêcher dans la pauvreté, et en entraîna beaucoup d’autres à faire de même.",
+        "source": "vatican-francis"
+      },
+      {
+        "name": "Catherine de Sienne",
+        "years": "1347 – 1380",
+        "text": "Une laïque dominicaine qui appela les responsables de l’Église à se réformer.",
+        "source": "vatican-catherine"
+      },
+      {
+        "name": "Josué Janavel",
+        "years": "",
+        "text": "Il dirigea la défense des vallées par les vaudois en 1655, puis fut contraint à l’exil.",
+        "source": "ct-waldensians"
+      },
+      {
+        "name": "Jean XXIII",
+        "years": "1881 – 1963",
+        "text": "Le pape qui convoqua le concile Vatican II.",
         "source": "vatican-john-xxiii"
       }
     ]

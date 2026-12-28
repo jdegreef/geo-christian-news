@@ -744,6 +744,66 @@ test('a fact on a region or topic page makes a picture of that same fact', async
 	}
 });
 
+test('a reader changes to French and back, and unchecked French stays out of search engines', async ({
+	page,
+	request
+}) => {
+	const menu = page.locator('nav details').filter({ hasText: 'Français' });
+	await page.goto('/countries/kenya');
+	await expect(page.locator('link[rel=alternate][hreflang]')).toHaveCount(0);
+	await menu.locator('summary').click();
+	await menu.getByRole('link', { name: 'Français' }).click();
+	await expect(page).toHaveURL('/fr/countries/kenya');
+	await expect(page.locator('html')).toHaveAttribute('lang', 'fr');
+	await expect(page.getByText('Personne ne l’a encore relue')).toBeVisible();
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await menu.locator('summary').click();
+	await menu.getByRole('link', { name: 'English' }).click();
+	await expect(page).toHaveURL('/countries/kenya');
+
+	// A page that isn't in French leads to the French home page.
+	await page.goto('/countries/uganda');
+	await menu.locator('summary').click();
+	await menu.getByRole('link', { name: 'Français' }).click();
+	await expect(page).toHaveURL(/\/fr\/?$/);
+	expect(await (await request.get('/sitemap.xml')).text()).not.toContain('/fr');
+});
+
+test('no link on the main French pages leads to an empty or missing page', async ({
+	page,
+	request
+}) => {
+	const seen = new Set<string>();
+	for (const path of [
+		'',
+		'/countries',
+		'/countries/kenya',
+		'/countries/kenya/history',
+		'/pray',
+		'/topics/persecution',
+		'/regions/east-africa',
+		'/news/how-we-check',
+		'/photos',
+		'/church-map'
+	]) {
+		await page.goto(`/fr${path}`);
+		const links = await page
+			.locator('a[href^="/"]')
+			.evaluateAll((all) =>
+				all.filter((a) => !a.closest('nav details')).map((a) => a.getAttribute('href')!)
+			);
+		for (const link of links) seen.add(link.split('#')[0]);
+	}
+	expect(seen.size).toBeGreaterThan(20);
+	for (const link of seen) {
+		expect(link).toMatch(/^\/fr(\/|\?|$)/);
+		expect((await request.get(link)).status(), link).toBe(200);
+		expect(link).not.toMatch(
+			/^\/fr\/(guides|articles|children|learn|spread|follow|ask|news(?!\/how-we-check))/
+		);
+	}
+});
+
 test('photos open on the whole screen, and Back returns to the wall', async ({ page }) => {
 	await page.goto('/photos');
 	await page.waitForLoadState('networkidle');

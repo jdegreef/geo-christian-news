@@ -9,6 +9,7 @@ export const load = async ({ fetch, params }) => {
 	// The news a "Behind the headline" page explains, as long as it is published.
 	const news = guide.stories.length ? await api<Story[]>(fetch, 'news/') : [];
 	return {
+		languages: guide.languages,
 		guide,
 		stories: news.filter((story) => guide.stories.includes(story.key)),
 		others: guides.filter((g) => g.key !== guide.key)

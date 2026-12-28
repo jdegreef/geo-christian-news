@@ -203,5 +203,208 @@
         "source": "ct-martial-law"
       }
     ]
+  },
+  "fr": {
+    "summary": "L’Espagne a apporté la foi catholique, et les Philippins l’ont faite leur. Ils ont chanté la souffrance du Christ comme leur propre histoire, réclamé leurs propres prêtres et, en 1986, prié dans les rues tandis qu’un dictateur tombait.",
+    "chapters": [
+      {
+        "period": "De 1521 à 1571",
+        "title": "Pâques à Limasawa",
+        "passages": [
+          {
+            "text": "Le dimanche de Pâques 1521, Pedro de Valderrama, un prêtre de la flotte de Fernand de Magellan, dit la première messe dans l’archipel, à Limasawa. Deux semaines plus tard, le souverain de Cebu et environ 800 autres personnes furent baptisés.",
+            "sources": [
+              "vn-philippines"
+            ]
+          },
+          {
+            "text": "Certains l’ont peut-être fait pour éviter un combat. Sur l’île voisine de Mactan, le souverain Lapu-Lapu résista, et Magellan fut tué.",
+            "sources": [
+              "ct-philippines"
+            ]
+          },
+          {
+            "text": "Des frères augustins vinrent avec une armée espagnole en 1565. En 1571, l’Espagne fit de Manille sa capitale et en chassa les habitants.",
+            "sources": [
+              "wcc-ifi",
+              "ct-philippines"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1571 aux années 1800",
+        "title": "Les frères et les villes",
+        "photo": "paoay-church",
+        "passages": [
+          {
+            "text": "Les Espagnols firent descendre les gens des collines vers des villes bâties autour d’une église. Des hommes furent contraints de travailler à la construction, et le prêtre détenait souvent le vrai pouvoir.",
+            "sources": [
+              "ct-philippines"
+            ]
+          },
+          {
+            "text": "Le baptême lui-même ne fut le plus souvent pas imposé. Les frères demandaient aux gens d’apprendre d’abord la foi, et enseignaient dans les langues locales. Au XVIIe siècle, la plupart des habitants des plaines étaient catholiques.",
+            "sources": [
+              "ct-philippines"
+            ]
+          },
+          {
+            "text": "Tous n’étaient pas d’accord. Des chefs locaux de Leyte et de Bohol menèrent des soulèvements en 1621. Les communautés musulmanes de Mindanao n’acceptèrent jamais la domination espagnole.",
+            "sources": [
+              "ct-philippines"
+            ]
+          },
+          {
+            "text": "En 1637, Laurent Ruiz, un laïc de Manille, fut mis à mort pour sa foi au Japon. Il fut le premier martyr philippin à être canonisé.",
+            "sources": [
+              "vatican-ruiz"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1839 à 1906",
+        "title": "Une Église pour les Philippins",
+        "photo": "manila-cathedral-advent",
+        "passages": [
+          {
+            "text": "Pendant le carême, les gens chantaient le Pasyon, le récit de la Passion du Christ. Un historien a montré comment les Philippins y entendaient leur propre souffrance et y puisaient de la force pour leur lutte.",
+            "sources": [
+              "ct-philippines"
+            ]
+          },
+          {
+            "text": "Hermano Pule fut refusé par un ordre religieux en 1839 : il créa donc une confrérie philippine. Les Espagnols l’écrasèrent. En 1872, trois prêtres philippins furent mis à mort, et leur mort raviva l’appel à l’indépendance.",
+            "sources": [
+              "ct-philippines",
+              "wcc-ifi"
+            ]
+          },
+          {
+            "text": "En 1902 naquit l’Église philippine indépendante, dirigée par Gregorio Aglipay. Elle attira environ deux millions de catholiques. En 1906, la Cour suprême l’obligea à rendre ses bâtiments à l’Église catholique, ce qui l’affaiblit gravement.",
+            "sources": [
+              "wcc-ifi"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1898 à 1948",
+        "title": "Les protestants sous la domination américaine",
+        "photo": "dumaguete-silliman-church",
+        "passages": [
+          {
+            "text": "Les États-Unis prirent l’archipel à l’Espagne et y restèrent jusqu’en 1946. Leurs missionnaires apportèrent des Églises protestantes, des écoles et des hôpitaux. L’université Silliman fut d’abord leur école de garçons.",
+            "sources": [
+              "ct-philippines-us",
+              "wcc-philippines"
+            ]
+          },
+          {
+            "text": "Les chrétiens philippins parlent aujourd’hui à la fois de dons reçus et de pertes subies. Certains missionnaires apprirent aux gens à étudier la Bible, et leur dirent aussi d’abandonner des danses traditionnelles jugées mauvaises.",
+            "sources": [
+              "ct-philippines-us"
+            ]
+          },
+          {
+            "text": "Des Philippins portèrent aussi l’Évangile. Ceux qui avaient rencontré des pentecôtistes à Los Angeles fondèrent l’Église de l’Évangile quadrangulaire dans l’archipel à la fin des années 1930 et dans les années 1940.",
+            "sources": [
+              "pew-pentecostal-philippines"
+            ]
+          },
+          {
+            "text": "En 1948, plusieurs Églises protestantes s’unirent pour former l’Église unie du Christ aux Philippines.",
+            "sources": [
+              "wcc-uccp"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1972 à 1986",
+        "title": "Loi martiale et pouvoir du peuple",
+        "passages": [
+          {
+            "text": "Ferdinand Marcos proclama la loi martiale en 1972. Les évêques catholiques l’acceptèrent d’abord, et beaucoup d’évangéliques estimaient que la politique ne concernait pas la foi.",
+            "sources": [
+              "ct-philippines",
+              "ct-martial-law"
+            ]
+          },
+          {
+            "text": "Cela changea à mesure que les abus se multiplièrent. Des prêtres et des laïcs aidèrent les prisonniers, animèrent leurs propres médias et consignèrent les actes des soldats. Certains furent emprisonnés, et certains tués.",
+            "sources": [
+              "ct-philippines"
+            ]
+          },
+          {
+            "text": "En février 1986, après une élection contestée, le cardinal Jaime Sin appela par radio la population à descendre dans la rue. Quand le gouvernement fit taire la station catholique, une station évangélique aida à diffuser les nouvelles. Au bout de quatre jours, Marcos était parti.",
+            "sources": [
+              "ct-philippines",
+              "pew-pentecostal-philippines"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Des années 1970 à aujourd’hui",
+        "title": "De nouveaux mouvements",
+        "photo": "pasig-christs-commission",
+        "passages": [
+          {
+            "text": "Pendant la plus grande partie du XXe siècle, des étrangers occupèrent beaucoup des plus hauts postes de l’Église catholique. Dans les années 1970, son clergé, ses écoles et ses ordres étaient en grande partie dirigés par des Philippins.",
+            "sources": [
+              "ct-philippines"
+            ]
+          },
+          {
+            "text": "Les mouvements charismatiques grandirent vite. Eddie Villanueva fonda Jesus is Lord en 1978. Le mouvement catholique El Shaddai, né d’une émission de radio, revendiquait sept millions de membres en 2000.",
+            "sources": [
+              "pew-pentecostal-philippines"
+            ]
+          },
+          {
+            "text": "Le pape François célébra la messe à Manille en 2015. Pourtant, la part des adultes catholiques allant à la messe chaque semaine est passée de 64 % en 1991 à 41 % en 2017.",
+            "sources": [
+              "vatican-manila-2015",
+              "ct-philippines"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Laurent Ruiz",
+        "years": "Mort en 1637",
+        "text": "Le laïc de Manille qui mourut pour sa foi au Japon.",
+        "source": "vatican-ruiz"
+      },
+      {
+        "name": "Hermano Pule",
+        "years": "",
+        "text": "Le fondateur d’une confrérie pour les Philippins, écrasée par les Espagnols.",
+        "source": "ct-philippines"
+      },
+      {
+        "name": "Gregorio Aglipay",
+        "years": "Mort en 1941",
+        "text": "Le premier dirigeant de l’Église philippine indépendante.",
+        "source": "wcc-ifi"
+      },
+      {
+        "name": "Jaime Sin",
+        "years": "",
+        "text": "L’archevêque de Manille dont l’appel à la radio, en 1986, fit descendre la population dans la rue.",
+        "source": "ct-philippines"
+      },
+      {
+        "name": "Melba Padilla Maggay",
+        "years": "",
+        "text": "L’écrivaine qui fonda un institut en 1978 pour demander comment les chrétiens devaient répondre à la loi martiale.",
+        "source": "ct-martial-law"
+      }
+    ]
   }
 }
