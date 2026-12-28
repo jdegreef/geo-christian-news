@@ -8,5 +8,11 @@ export const variables = defineEnvVars({
 	API_HOSTPORT: {
 		description: "The API's host:port on Render's private network.",
 		schema: (value) => value || '127.0.0.1:8000'
+	},
+	SHOW_UNCHECKED_LANGUAGES: {
+		description:
+			'Set to "true" to show readers the languages in project.inlang that LISTED_LANGUAGES leaves out.',
+		public: true,
+		schema: (value) => value === 'true'
 	}
 });

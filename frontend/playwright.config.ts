@@ -13,6 +13,8 @@ export default defineConfig({
 		port: 4173,
 		timeout: 120_000,
 		env: {
+			// The tests cover every language, shown to readers yet or not.
+			SHOW_UNCHECKED_LANGUAGES: 'true',
 			API_URL: process.env.API_URL ?? 'http://127.0.0.1:8000',
 			// The server assumes https, and refuses a form that seems to come from another site.
 			ORIGIN: 'http://localhost:4173'

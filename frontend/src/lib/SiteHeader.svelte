@@ -5,7 +5,7 @@
 	import Listen from '#lib/Listen.svelte';
 	import Search from '#lib/Search.svelte';
 	import LanguageMenu from '#lib/LanguageMenu.svelte';
-	import { hasSection } from '#lib/languages.ts';
+	import { SHOWN_LANGUAGES, hasSection } from '#lib/languages.ts';
 	import SiteLogo from '#lib/SiteLogo.svelte';
 	import { SECTIONS } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
@@ -56,7 +56,7 @@
 		<div class="navctl">
 			<Search />
 			<Listen />
-			<LanguageMenu />
+			{#if SHOWN_LANGUAGES.length > 1}<LanguageMenu />{/if}
 			<button
 				class="toggle"
 				aria-label={m.menu()}
