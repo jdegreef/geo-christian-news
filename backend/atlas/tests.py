@@ -614,6 +614,28 @@ class ContentTests(TestCase):
         Story.objects.filter(key="plateau-arrests").update(status="draft")
         self.assertEqual(self.client.get(path).status_code, 404)
 
+    def test_every_story_has_a_credited_photo_and_names_its_topics(self):
+        self.publish()
+        body = self.client.get("/api/news/").json()
+        self.assertEqual(len(body), Story.objects.count())
+        for story in body:
+            with self.subTest(story=story["key"]):
+                photo = story["photo"]
+                self.assertTrue(photo["credit"] and photo["license"] and photo["alt"])
+                stored = Story.objects.get(key=story["key"])
+                self.assertEqual(f"{photo['folder']}/{photo['file']}", stored.photo)
+                self.assertEqual(
+                    {t["slug"] for t in story["topics"]}, {t.slug for t in stored.topics.all()}
+                )
+
+    def test_a_published_story_takes_a_new_photo_from_its_file_and_stays_published(self):
+        self.publish(key="plateau-arrests")
+        Story.objects.filter(key="plateau-arrests").update(photo="")
+        self.assertIsNone(self.client.get("/api/news/plateau-arrests/").json()["photo"])
+        call_command("load_content", verbosity=0)
+        story = self.client.get("/api/news/plateau-arrests/").json()
+        self.assertEqual(story["photo"]["folder"], "nigeria")
+
     def test_facts_come_from_every_country_with_their_sources(self):
         body = self.client.get("/api/facts/").json()
         self.assertEqual(len(body), 65)

@@ -205,8 +205,13 @@
 {#if country.stories.length}
 	<section id="news" class="section band">
 		<div class="col">
-			<div class="section-head"><h2>{m.news()}</h2></div>
-			<StoryList stories={country.stories} />
+			<div class="section-head">
+				<h2>{m.news()}</h2>
+				<a href={localizeHref(`/news?country=${country.slug}`)}>
+					{m.news_country_link({ name: country.name })}
+				</a>
+			</div>
+			<StoryList stories={country.stories.slice(0, 3)} />
 		</div>
 	</section>
 {/if}

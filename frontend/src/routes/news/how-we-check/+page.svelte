@@ -33,6 +33,9 @@
 	<h2>{m.check_safe_h()}</h2>
 	<p>{m.check_safe()}</p>
 
+	<h2>{m.check_photos_h()}</h2>
+	<p>{m.check_photos()}</p>
+
 	<h2>{m.check_review_h()}</h2>
 	<p>{m.check_review()}</p>
 
