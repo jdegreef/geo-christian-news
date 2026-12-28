@@ -412,8 +412,13 @@ def find(query: str, language: str, kind: str | None = None, limit: int = 5) -> 
 
     hit = set().union(*meanings)
     limit = min(limit, MAX_LIMIT)
+    # Two passages of one chapter open the same place, so only the better match is listed.
+    places = {}
+    for _, _, item in full:
+        slug = item.country["slug"] if item.country else ""
+        places.setdefault((item.kind, slug, item.page, item.anchor), item)
     for name in KINDS:
-        rows = [item for _, _, item in full if item.kind == name]
+        rows = [item for item in places.values() if item.kind == name]
         result["counts"][name] = len(rows)
         if kind in (None, name):
             result["hits"] += [
