@@ -901,6 +901,19 @@ class SearchTests(TestCase):
         self.assertEqual(self.names("nigera"), ["Nigeria"])
         self.assertEqual(self.search("nigeria news")["corrected"], "")
 
+    def test_no_place_is_listed_twice(self):
+        # The results page can't draw two results with one address: it shows an error instead.
+        for q in ("Augustine", "Luther", "Bible"):
+            with self.subTest(q=q):
+                found = self.search(q, limit="500")
+                places = [
+                    (h["type"], (h["country"] or {}).get("slug"), h["page"], h["anchor"])
+                    for h in found["hits"]
+                ]
+                self.assertTrue(places)
+                self.assertEqual(len(places), len(set(places)))
+                self.assertEqual(len(places), sum(found["counts"].values()))
+
     def test_closest_matches_are_labelled(self):
         self.assertFalse(self.search("yoruba bible")["partial"])
         self.assertTrue(self.search("yoruba airplane")["partial"])
