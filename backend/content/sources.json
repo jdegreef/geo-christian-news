@@ -5890,5 +5890,53 @@
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20161031_omelia-svezia-lund.html",
     "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "pew-1910": {
+    "title": "Global Christianity, full report, pages 12 to 15 (Dec 2011)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2011/12/Christianity-fullreport-web.pdf",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-restrictions-2023": {
+    "title": "Restrictions on religion in 2023, results by country (June 2026)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/06/pr_26.06.15_restrictions_appendix-e.pdf",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too. Excerpts only: we show ten of its 33 questions, for one year, and only for countries with a page."
+  },
+  "pew-restrictions-summary": {
+    "title": "Restrictions on religion in 2023, summary of results (June 2026)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/06/pr_26.06.15_restrictions_appendix-d.pdf",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-restrictions-regions": {
+    "title": "Restrictions on religion in 2023, scores by region (June 2026)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/06/pr_26.06.15_restrictions_appendix-c.pdf",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "un-human-rights": {
+    "title": "Universal Declaration of Human Rights, Article 18 (1948)",
+    "publisher": "United Nations",
+    "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+    "terms": "We quote one article with credit."
+  },
+  "wycliffe-statistics": {
+    "title": "Bible translation statistics (December 2026)",
+    "publisher": "Wycliffe Bible Translators UK",
+    "url": "https://wycliffe.org.uk/statistics/",
+    "terms": "Copyright, no reuse terms stated. We quote single figures with credit, and do not offer them for download or embedding."
+  },
+  "ct-senders-2020": {
+    "title": "Lausanne report: most missionaries are reaching the reached (Sept 2024)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2024/09/lausanne-missions-state-great-commission-christianity-polycentrism/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-senders-2010": {
+    "title": "The surprising countries most missionaries are sent from and go to (July 2013)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2013/07/missionaries-countries-sent-received-csgc-gordon-conwell/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }

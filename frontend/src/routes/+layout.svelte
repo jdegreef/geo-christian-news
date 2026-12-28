@@ -1,16 +1,23 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import '../app.css';
 	import SiteFooter from '#lib/SiteFooter.svelte';
 	import SiteHeader from '#lib/SiteHeader.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 
 	let { children } = $props();
+	/** A chart inside someone else's page comes without our menu and footer. */
+	const embedded = $derived(page.route.id?.startsWith('/embed/'));
 </script>
 
-<a class="skip btn btn-solid" href="#content">{m.skip()}</a>
-<SiteHeader />
-<main id="content" tabindex="-1">{@render children()}</main>
-<SiteFooter />
+{#if embedded}
+	<main>{@render children()}</main>
+{:else}
+	<a class="skip btn btn-solid" href="#content">{m.skip()}</a>
+	<SiteHeader />
+	<main id="content" tabindex="-1">{@render children()}</main>
+	<SiteFooter />
+{/if}
 
 <style>
 	main {
