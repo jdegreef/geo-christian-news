@@ -1,0 +1,81 @@
+{
+  "photo": "ukraine/kyiv-st-michaels-monastery",
+  "countries": [
+    "ukraine",
+    "russia"
+  ],
+  "stories": [],
+  "languages": {
+    "en": {
+      "title": "Ukraine’s churches and the war",
+      "summary": "Ukraine has two large Orthodox churches, and one of them long belonged to Moscow. Russia’s invasion made that old division much harder.",
+      "finished": false,
+      "events": [
+        {
+          "date": "2019-01",
+          "when": "January 2019",
+          "text": "The Patriarch of Constantinople recognises a new Orthodox Church of Ukraine, independent of Moscow. The older Ukrainian Orthodox Church does not join it.",
+          "sources": [
+            "pew-ukraine"
+          ]
+        },
+        {
+          "date": "2022-02-24",
+          "when": "24 February 2022",
+          "text": "Russia invades. Within six months close to 14 million people have had to leave their homes.",
+          "sources": [
+            "wcc-war-2022"
+          ]
+        },
+        {
+          "date": "2022-05",
+          "when": "2022",
+          "text": "The Ukrainian Orthodox Church says that it has cut its ties with Moscow. The government does not accept that it has.",
+          "sources": [
+            "ct-ukraine-2026"
+          ]
+        },
+        {
+          "date": "2023-05",
+          "when": "May 2023",
+          "text": "Leaders of the World Council of Churches visit both Orthodox churches in Kyiv. Each says that it is willing to talk.",
+          "sources": [
+            "wcc-ukraine-2023"
+          ]
+        },
+        {
+          "date": "2023-09",
+          "when": "September 2023",
+          "text": "Ukraine’s Greek Catholics begin to use the calendar of the West, and move Christmas from 7 January to 25 December.",
+          "sources": [
+            "vn-ukraine-christmas"
+          ]
+        },
+        {
+          "date": "2024-08-20",
+          "when": "August 2024",
+          "text": "Parliament passes a law that lets courts ban religious bodies tied to the Russian Orthodox Church. The World Council of Churches warns against punishing a whole church.",
+          "sources": [
+            "wcc-ukraine-law-2024"
+          ]
+        },
+        {
+          "date": "2026-07",
+          "when": "July 2026",
+          "text": "A Ukrainian official tells visiting church leaders that more than 800 church buildings have been damaged or destroyed and more than 80 clergy killed. He says that no religious body has been banned.",
+          "sources": [
+            "wcc-ukraine-officials-2026"
+          ]
+        },
+        {
+          "date": "2026-10",
+          "when": "October 2026",
+          "text": "More than 200 criminal cases have been opened against clergy and members of the Ukrainian Orthodox Church. Some see persecution. Others, among them Orthodox scholars in America, say that Ukraine is defending itself.",
+          "sources": [
+            "ct-ukraine-2026"
+          ]
+        }
+      ]
+    }
+  }
+}

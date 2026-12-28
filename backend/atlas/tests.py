@@ -16,10 +16,11 @@ from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
-from . import emails, feeds
+from . import church_year, emails, feeds
 from .links import Linker
 from .management.commands import load_content
 from .models import (
+    Anniversary,
     Article,
     ArticleSection,
     Branch,
@@ -33,6 +34,7 @@ from .models import (
     Guide,
     GuideSection,
     Lead,
+    LongStory,
     Milestone,
     Photo,
     Prayer,
@@ -801,7 +803,7 @@ class SearchTests(TestCase):
             return [h["page"] for h in hits if h["type"] == "story"]
 
         self.assertEqual(stories(), [])
-        self.assertNotIn("plateau", self.search("plateu")["corrected"])
+        self.assertEqual(self.search("rebuilding suspects", type="story")["hits"], [])
         Story.objects.filter(pk=story.pk).update(
             status="published", reviewed_by=self.editor, reviewed_at=timezone.now()
         )
@@ -819,7 +821,7 @@ class SearchTests(TestCase):
         Story.objects.filter(pk=story.pk).update(
             status="published", reviewed_by=self.editor, reviewed_at=timezone.now()
         )
-        hit = self.search("plateau")["hits"][0]
+        hit = self.search("plateau", type="story")["hits"][0]
         self.assertEqual(hit["country"], {"slug": "iraq", "iso2": "IQ", "name": None})
 
     def test_a_guide_is_found_by_its_title_or_any_word_in_it_and_is_listed_once(self):
@@ -829,6 +831,10 @@ class SearchTests(TestCase):
         pages = [hit["page"] for hit in self.search("Azusa", type="guide")["hits"]]
         self.assertEqual(pages, ["guides/pentecostal", "guides/great-revivals"])
         self.assertEqual(self.search("nigeria pentecostal", type="guide")["hits"], [])
+
+    def test_a_timeline_is_found_with_the_guides(self):
+        pages = [hit["page"] for hit in self.search("Yelwa", type="guide")["hits"]]
+        self.assertIn("news/timelines/plateau-violence", pages)
 
     def test_an_article_is_found_by_any_of_its_names(self):
         found = self.search("karol wojtyla", type="article")
@@ -853,6 +859,114 @@ class SearchTests(TestCase):
     def test_no_silent_english(self):
         self.assertEqual(self.search("nigeria", language="fr")["named"], [])
         self.assertEqual(self.search("nigeria", language="fr")["hits"], [])
+
+
+class NewsFeatureTests(TestCase):
+    """The weekly briefing, good news, timelines, On this day and the church's year."""
+
+    @classmethod
+    def setUpTestData(cls):
+        call_command("load_content", verbosity=0)
+        cls.editor = get_user_model().objects.create_user("editor")
+
+    def publish(self, *keys, **changes):
+        Story.objects.filter(key__in=keys).update(
+            status="published", reviewed_by=self.editor, reviewed_at=timezone.now(), **changes
+        )
+
+    def get(self, path, **params):
+        return self.client.get(f"/api/{path}/", params)
+
+    def test_easter_east_and_west(self):
+        for year, west, east in [
+            (2024, (3, 31), (5, 5)),
+            (2025, (4, 20), (4, 20)),
+            (2026, (4, 5), (4, 12)),
+            (2027, (3, 28), (5, 2)),
+        ]:
+            self.assertEqual(church_year.easter(year), date(year, *west))
+            self.assertEqual(church_year.orthodox_easter(year), date(year, *east))
+
+    def test_the_week_opens_on_the_newest_full_one_and_holds_only_published_news(self):
+        empty = self.get("news/week").json()
+        self.assertEqual((empty["stories"], empty["also"], empty["weeks"]), ([], [], []))
+        keys = list(Story.objects.order_by("key").values_list("key", flat=True)[:13])
+        self.publish(*keys[:12], date="2026-12-16")
+        self.publish(keys[12], date="2026-12-21")  # One story does not make a week.
+        found = self.get("news/week").json()
+        self.assertEqual(found["monday"], "2026-12-14")
+        self.assertEqual(found["weeks"], ["2026-12-21", "2026-12-14"])
+        self.assertLessEqual(len(found["stories"]), 8)
+        both = [s["key"] for s in found["stories"] + found["also"]]
+        self.assertEqual(sorted(both), keys[:12])
+        days = [line["date"] for line in found["on_this_day"]]
+        self.assertEqual(days, sorted(set(days)))
+        self.assertEqual(self.get("news/week", of="2026-12-27").json()["monday"], "2026-12-21")
+        for wrong in ["2026-11-02", "soon", ""]:
+            self.assertEqual(self.get("news/week", of=wrong).status_code, 404, wrong)
+
+    def test_good_news_holds_only_published_stories_marked_as_good(self):
+        good = Story.objects.filter(good_news=True).values_list("key", flat=True)
+        self.assertTrue(good)
+        self.assertEqual(self.get("news/good").json()["stories"], [])
+        self.publish(good[0], "plateau-arrests")
+        found = self.get("news/good").json()
+        self.assertEqual([s["key"] for s in found["stories"]], [good[0]])
+        self.assertTrue(found["growth"]["source"]["url"])
+
+    def test_a_story_joins_its_timeline_and_explainer_when_it_is_published(self):
+        page = "news/timelines/plateau-violence"
+
+        def told():
+            events = self.get(page).json()["events"]
+            self.assertEqual(events, sorted(events, key=lambda e: e["date"]))
+            for event in events:
+                self.assertTrue(event["story"] or event["sources"], event)
+            return [e["story"]["key"] for e in events if e["story"]]
+
+        self.assertEqual(told(), [])
+        self.publish("plateau-arrests")
+        self.assertEqual(told(), ["plateau-arrests"])
+        card = next(t for t in self.get("news/timelines").json() if t["key"] in page)
+        self.assertEqual(card["updated"], "2026-12-16")
+        story = self.get("news/plateau-arrests").json()
+        self.assertIn("plateau-violence", [t["key"] for t in story["timelines"]])
+        self.assertIn("why-plateau-is-attacked", [g["key"] for g in story["behind"]])
+        self.assertEqual(self.get("news/timelines/nowhere").status_code, 404)
+
+    def test_every_timeline_file_is_listed_and_finds_its_photo(self):
+        files = {path.stem for path in (load_content.CONTENT / "timelines").glob("*.json")}
+        found = self.get("news/timelines").json()
+        self.assertEqual({t["key"] for t in found}, files)
+        self.assertTrue(all(t["photo"] and t["countries"] for t in found))
+
+    def test_a_misspelt_story_stops_the_load(self):
+        LongStory.objects.update(stories=["no-such-story"])
+        with self.assertRaisesMessage(CommandError, "no-such-story"):
+            load_content.Command().check_story_keys()
+
+    def test_every_anniversary_is_a_real_day_with_a_source(self):
+        seen = set()
+        for line in Anniversary.objects.all():
+            date(2028, line.month, line.day)  # Fails on a day like 31 June.
+            self.assertNotIn((line.language, line.month, line.day, line.text), seen)
+            seen.add((line.language, line.month, line.day, line.text))
+        month = self.get("on-this-day", **{"from": "2028-02-01", "days": "29"}).json()
+        self.assertTrue(month)
+        self.assertTrue(all(e["sources"][0]["url"].startswith("http") for e in month))
+        self.assertEqual({e["date"][:7] for e in month}, {"2028-02"})
+        self.assertEqual(self.get("on-this-day", **{"from": "9999-12-31"}).status_code, 404)
+
+    def test_the_churchs_year_has_each_feast_on_its_day(self):
+        year = {f["key"]: f for f in self.get("church-calendar", **{"from": "2027-01-01"}).json()}
+        self.assertEqual(year["easter"]["start"], "2027-03-28")
+        self.assertEqual(year["orthodox-easter"]["start"], "2027-05-02")
+        self.assertTrue(all(f["sources"] and f["kept_by"] for f in year.values()))
+        self.assertEqual(self.get("church-calendar", **{"from": "2150-01-01"}).status_code, 404)
+
+    def test_no_silent_english(self):
+        for path in ["news/timelines", "on-this-day", "church-calendar"]:
+            self.assertEqual(self.get(path, language="fr").json(), [], path)
 
 
 class PrayerYearTests(TestCase):

@@ -38,7 +38,7 @@
 	{#each groups as { id, text, found } (id)}
 		<section {id}>
 			<h2>{text}</h2>
-			<PictureCards guides={found} folder="articles" />
+			<PictureCards guides={found} under="/articles" />
 		</section>
 	{/each}
 </div>

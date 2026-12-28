@@ -1,0 +1,81 @@
+{
+  "kind": "headline",
+  "photo": "israel/jerusalem-church-of-all-nations",
+  "stories": [
+    "jerusalem-church-leaders-christmas"
+  ],
+  "languages": {
+    "en": {
+      "title": "Why do Jerusalem’s churches speak together?",
+      "summary": "Many churches share one small city, and a holy place whose every corner is claimed. Old rules keep the peace between them, and in recent times they have learned to speak with one voice.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "The mother of all churches",
+          "passages": [
+            {
+              "text": "Christians in Jerusalem trace their church to the first believers, and to James, their first bishop. Since then the city has passed from Romans to Persians, Arabs, Crusaders and Ottomans, and each has left its mark on the churches.",
+              "sources": [
+                "wcc-jerusalem-patriarchate"
+              ]
+            },
+            {
+              "text": "That long history left many churches side by side: Greek, Armenian, Syrian, Coptic, Ethiopian, Catholic and Protestant.",
+              "sources": [
+                "ct-holy-sepulchre",
+                "vatican-jerusalem-1997"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sharing one church",
+          "passages": [
+            {
+              "text": "The Church of the Holy Sepulchre stands where Christians believe that Jesus was buried and rose. It was first dedicated in about 335, and destroyed in 1009 on the orders of the ruler of Egypt. It has been rebuilt since.",
+              "sources": [
+                "ct-holy-sepulchre"
+              ]
+            },
+            {
+              "text": "Six churches share it. In the 1700s the Ottoman sultan fixed who had which part, and in 1852 he confirmed it. This is the Status Quo, and it still holds. A wooden ladder that has stood at the church since that century has become its symbol.",
+              "sources": [
+                "ct-holy-sepulchre",
+                "wcc-status-quo-2017"
+              ]
+            },
+            {
+              "text": "The rules do not always bring calm. In 2002 monks came to blows on the roof after one of them moved his chair into the shade.",
+              "sources": [
+                "ct-holy-sepulchre"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "One voice",
+          "passages": [
+            {
+              "text": "For a long time the leaders seldom acted together. In December 1995 they gave their first joint press conference, to present a shared Christmas message.",
+              "sources": [
+                "vatican-jerusalem-1997"
+              ]
+            },
+            {
+              "text": "Since then they have often spoken as one, above all when they believe the Status Quo is under threat. In 2017 they protested together over a court ruling and a draft law about church property.",
+              "sources": [
+                "wcc-status-quo-2017"
+              ]
+            },
+            {
+              "text": "Christians are now a small part of the people of the Holy Land. In 1997 there were about 175,000, fewer than two in a hundred.",
+              "sources": [
+                "vatican-jerusalem-1997"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

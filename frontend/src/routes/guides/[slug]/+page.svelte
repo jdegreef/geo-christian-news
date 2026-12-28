@@ -8,6 +8,7 @@
 	import Picture from '#lib/Picture.svelte';
 	import PictureCards from '#lib/PictureCards.svelte';
 	import References from '#lib/References.svelte';
+	import StoryList from '#lib/StoryList.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { numbered } from '#lib/references.ts';
@@ -21,7 +22,8 @@
 			start: m.guides_start,
 			tradition: m.guides_traditions,
 			question: m.guides_questions,
-			stories: m.guides_stories
+			stories: m.guides_stories,
+			headline: m.behind_title
 		}[guide.kind]()
 	);
 	const references = $derived(
@@ -43,6 +45,7 @@
 	const traditions = $derived(more('tradition'));
 	const questions = $derived(more('question'));
 	const stories = $derived(more('stories'));
+	const news = $derived(guide.kind === 'headline');
 </script>
 
 {#snippet words()}
@@ -91,6 +94,18 @@
 
 <section class="section band">
 	<div class="col more">
+		{#if data.stories.length}
+			<div>
+				<h2>{m.behind_stories()}</h2>
+				<StoryList stories={data.stories} places />
+			</div>
+		{/if}
+		{#if news}
+			<div>
+				<h2>{m.behind_more()}</h2>
+				<PictureCards guides={data.others.filter((g) => g.kind === 'headline')} />
+			</div>
+		{/if}
 		{#if traditions.length}
 			<div>
 				<h2>{guide.kind === 'start' ? m.guides_traditions() : m.guides_more_traditions()}</h2>
@@ -117,7 +132,13 @@
 				</ul>
 			</div>
 		{/if}
-		<p><a href={localizeHref('/guides')}>{m.guides_all()}</a></p>
+		<p>
+			{#if news}
+				<a href={localizeHref('/news/behind')}>{m.behind_all()}</a>
+			{:else}
+				<a href={localizeHref('/guides')}>{m.guides_all()}</a>
+			{/if}
+		</p>
 	</div>
 </section>
 

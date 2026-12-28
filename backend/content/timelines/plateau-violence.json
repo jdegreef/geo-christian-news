@@ -1,0 +1,84 @@
+{
+  "photo": "nigeria/osogbo-st-benedict",
+  "countries": [
+    "nigeria"
+  ],
+  "stories": [
+    "plateau-death-toll",
+    "plateau-arrests"
+  ],
+  "languages": {
+    "en": {
+      "title": "Violence in Nigeria’s Plateau State",
+      "summary": "Since 1994 attacks have come again and again in and around the city of Jos. Christians have suffered most in recent years, and Muslims have been massacred too. Few people have been brought to court.",
+      "finished": false,
+      "events": [
+        {
+          "date": "1994",
+          "when": "1994",
+          "text": "The first big riots break out in Jos, over who should lead part of the city.",
+          "sources": [
+            "hrw-nigeria-2013"
+          ]
+        },
+        {
+          "date": "2001-09",
+          "when": "September 2001",
+          "text": "Christians and Muslims fight in Jos. A state commission found that at least 913 people died in six days.",
+          "sources": [
+            "hrw-nigeria-2013"
+          ]
+        },
+        {
+          "date": "2004-02",
+          "when": "February to May 2004",
+          "text": "At Yelwa, armed Muslims kill at least 78 Christians. In May Christian fighters attack the town, and Human Rights Watch estimates that at least 700 people die, most of them Muslims.",
+          "sources": [
+            "hrw-nigeria-2013"
+          ]
+        },
+        {
+          "date": "2008-11",
+          "when": "November 2008",
+          "text": "A local election in Jos sets off two days of killing. Hundreds of people die.",
+          "sources": [
+            "hrw-nigeria-2013"
+          ]
+        },
+        {
+          "date": "2010-01",
+          "when": "January to March 2010",
+          "text": "Mobs kill Muslims near Jos in January. In March armed men attack Christian villages at night.",
+          "sources": [
+            "hrw-nigeria-2013"
+          ]
+        },
+        {
+          "date": "2013-12",
+          "when": "December 2013",
+          "text": "Human Rights Watch reports that more than 500 Christians have been killed in village attacks since April 2010. It says that few killers on any side have been punished.",
+          "sources": [
+            "hrw-nigeria-2013"
+          ]
+        },
+        {
+          "date": "2023-12-24",
+          "when": "Christmas 2023",
+          "text": "Attackers strike at least 20 communities on Christmas Eve. At least 140 people are killed, and some reports speak of nearly 200. The national body for Nigerian Muslims calls the attacks barbaric.",
+          "sources": [
+            "vn-plateau-2023",
+            "ct-plateau-2023"
+          ]
+        },
+        {
+          "date": "2026-03-29",
+          "when": "Palm Sunday 2026",
+          "text": "28 people are killed in an attack in Plateau State.",
+          "sources": [
+            "ct-nigeria-2026"
+          ]
+        }
+      ]
+    }
+  }
+}

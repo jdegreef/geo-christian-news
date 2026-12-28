@@ -256,7 +256,7 @@
 				<h2>{m.articles_country({ name: country.name })}</h2>
 				<a href={localizeHref('/articles')}>{m.articles_all()}</a>
 			</div>
-			<PictureCards guides={country.articles} folder="articles" />
+			<PictureCards guides={country.articles} under="/articles" />
 		</div>
 	</section>
 {/if}

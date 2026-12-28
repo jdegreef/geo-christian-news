@@ -656,6 +656,22 @@
     }
   },
   {
+    "file": "vatican-council",
+    "width": 1280,
+    "height": 1280,
+    "focus": "50% 50%",
+    "credit": "Lothar Wolleh",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Second_Vatican_Council_by_Lothar_Wolleh_007.jpg",
+    "languages": {
+      "en": {
+        "alt": "Rows of bishops, most in white mitres, on steep benches inside a great church",
+        "caption": "Bishops of the Second Vatican Council fill St Peter's in Rome, photographed by Lothar Wolleh"
+      }
+    }
+  },
+  {
     "file": "munyonyo-martyrs-site",
     "width": 960,
     "height": 640,
@@ -768,6 +784,38 @@
     }
   },
   {
+    "file": "leo-and-attila",
+    "width": 960,
+    "height": 535,
+    "focus": "50% 45%",
+    "credit": "Raffael (1483-1520)",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Leo_the_Great_and_Attila_by_Raffael.png",
+    "languages": {
+      "en": {
+        "alt": "Arched fresco of a pope on a white horse facing a warrior king and his army",
+        "caption": "Pope Leo I meets Attila, painted by Raphael in the Vatican in 1514"
+      }
+    }
+  },
+  {
+    "file": "magellans-cross-ceiling",
+    "width": 960,
+    "height": 640,
+    "focus": "50% 50%",
+    "credit": "Juanitoooww",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ceiling_painting_above_the_Magellan's_Cross_pavilion.jpg",
+    "languages": {
+      "en": {
+        "alt": "Painted ceiling of friars and soldiers with a crowd being baptised, above a wooden cross",
+        "caption": "A baptism in 1521, painted on the ceiling above Magellan's Cross in Cebu"
+      }
+    }
+  },
+  {
     "file": "edsa-shrine",
     "width": 640,
     "height": 511,
@@ -780,6 +828,22 @@
       "en": {
         "alt": "A large bronze statue of Mary on a chapel roof among city roads",
         "caption": "The EDSA Shrine in Manila, which remembers the peaceful crowds of February 1986"
+      }
+    }
+  },
+  {
+    "file": "edith-stein",
+    "width": 1280,
+    "height": 1455,
+    "focus": "50% 20%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Edith_Stein_(ca._1938-1939).jpg",
+    "languages": {
+      "en": {
+        "alt": "Black and white photograph of a nun in a white collar and dark veil",
+        "caption": "Edith Stein, a Jewish philosopher who became a nun, in about 1938. She was killed at Auschwitz in 1942"
       }
     }
   },
@@ -812,6 +876,38 @@
       "en": {
         "alt": "Old photograph of a bearded patriarch sitting in a dark robe and white head-dress, holding a staff",
         "caption": "Patriarch Tikhon of Moscow, photographed in 1918"
+      }
+    }
+  },
+  {
+    "file": "russia-1988-millennium",
+    "width": 960,
+    "height": 631,
+    "focus": "50% 35%",
+    "credit": "Mos.ru",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1000th_anniversary_of_the_Christianization_of_Rus'_in_Moscow_02.jpg",
+    "languages": {
+      "en": {
+        "alt": "Black and white photograph of an old patriarch in a tall crown reading from a book into microphones",
+        "caption": "Patriarch Pimen speaks at the Danilov Monastery in Moscow in June 1988, a thousand years after the baptism of the Rus"
+      }
+    }
+  },
+  {
+    "file": "apolo-kivebulaya",
+    "width": 960,
+    "height": 576,
+    "focus": "50% 30%",
+    "credit": "Ruth B. Fisher",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Apolo_Kivebulaya.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of an African clergyman in a white robe, standing between two trees with leopard skins on a fence",
+        "caption": "Apolo Kivebulaya, photographed in about 1905"
       }
     }
   },
@@ -860,6 +956,38 @@
       "en": {
         "alt": "Painted portrait of an archbishop in a black cap and white sleeves, reading a book",
         "caption": "Thomas Cranmer, painted by Gerlach Flicke in 1545"
+      }
+    }
+  },
+  {
+    "file": "jonathan-edwards",
+    "width": 1280,
+    "height": 1534,
+    "focus": "50% 15%",
+    "credit": "Henry Augustus Loop after Joseph Badger",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jonathan_Edwards_(Princeton_Portrait).jpg",
+    "languages": {
+      "en": {
+        "alt": "Painted portrait of a man in a wig and white preaching bands",
+        "caption": "Jonathan Edwards, painted by Henry Augustus Loop after an older portrait"
+      }
+    }
+  },
+  {
+    "file": "methodist-camp-meeting",
+    "width": 330,
+    "height": 220,
+    "focus": "50% 50%",
+    "credit": "Jacques Gérard Milbert (1766-1840)",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Methodist_camp_meeting_(1819_engraving).jpg",
+    "languages": {
+      "en": {
+        "alt": "Coloured print of a crowd among tents and trees listening to a preacher on a platform",
+        "caption": "A Methodist camp meeting, in a print of 1819 after Jacques Milbert"
       }
     }
   },
