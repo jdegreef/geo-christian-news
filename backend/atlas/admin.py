@@ -12,6 +12,7 @@ from .models import (
     ArticleFact,
     ArticlePassage,
     ArticleSection,
+    Branch,
     Chapter,
     ChildrensFact,
     ChildrensPage,
@@ -142,6 +143,11 @@ class GuidePassageInline(admin.StackedInline):
 class GuideSectionAdmin(admin.ModelAdmin):
     list_display = ["title", "guide"]
     inlines = [GuidePassageInline]
+
+
+@admin.register(Branch)
+class BranchAdmin(admin.ModelAdmin):
+    list_display = ["name", "when", "parent", "language"]
 
 
 class ArticleFactInline(admin.TabularInline):

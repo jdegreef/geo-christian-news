@@ -1,0 +1,158 @@
+{
+  "kind": "stories",
+  "photo": "home/united-states-raised-hands",
+  "languages": {
+    "en": {
+      "title": "Great revivals, and what followed",
+      "summary": "Twelve times when faith caught fire, from Herrnhut to Asbury, and what was left when the crowds went home.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "The 1700s",
+          "passages": [
+            {
+              "name": "Herrnhut",
+              "when": "1727, Germany",
+              "text": "Refugees on a nobleman’s estate had begun to quarrel. On 13 August they had a shared experience of the Holy Spirit that drew them together. What followed: within five years the Moravian Church was sending missionaries, first to enslaved people in the Caribbean.",
+              "sources": [
+                "wcc-moravian-family",
+                "wcc-moravian-africa"
+              ]
+            },
+            {
+              "name": "The Great Awakening",
+              "when": "1734 to 1741, North America and Britain",
+              "text": "It began quietly in the Massachusetts parish of Jonathan Edwards, with about thirty conversions a week. Then George Whitefield drew thousands to hear him out of doors. What followed: many enslaved people came to faith, and some historians date African American Christianity from this time. Whitefield himself did not call for an end to slavery.",
+              "sources": [
+                "ct-edwards",
+                "ct-whitefield"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The 1800s",
+          "passages": [
+            {
+              "name": "The Second Great Awakening",
+              "when": "From about 1800, United States",
+              "text": "In 1801 a crowd put at between 10,000 and 25,000 camped at Cane Ridge in Kentucky to pray and hear preaching. Thirty years later Charles Finney preached 98 sermons in six months at Rochester, New York, and shopkeepers shut their doors to go. What followed: Presbyterians, Methodists and Baptists had preached side by side, and asking people to make a public decision became common.",
+              "sources": [
+                "ct-second-awakening",
+                "ct-finney"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Round the world, 1904 to 1907",
+          "passages": [
+            {
+              "name": "Wales",
+              "when": "1904 and 1905",
+              "text": "Evan Roberts, 26 and a former coal miner, prayed “Bend me”, and it became the prayer of a nation. Meetings had little order and much singing and confession. What followed: an estimated 100,000 people joined the churches, and news of it stirred others as far away as Los Angeles and Korea.",
+              "sources": [
+                "ct-welsh-revival",
+                "ct-pyongyang"
+              ]
+            },
+            {
+              "name": "Mukti",
+              "when": "1905, India",
+              "text": "Revival broke out among the women and girls at the home of Pandita Ramabai. What followed: she welcomed the new Pentecostals when they came, but kept her own mind about their teaching.",
+              "sources": [
+                "bu-ramabai",
+                "ct-ramabai"
+              ]
+            },
+            {
+              "name": "Azusa Street",
+              "when": "1906, Los Angeles",
+              "text": "In a former stable, Black, white, Hispanic and Armenian Christians prayed together, led by William Seymour. What followed: missionaries went out within months, and many Pentecostal churches across the world trace their story to this street.",
+              "sources": [
+                "wcc-pentecostal",
+                "ct-seymour"
+              ]
+            },
+            {
+              "name": "Pyongyang",
+              "when": "1907, now North Korea",
+              "text": "Hundreds of men at a Bible course began to pray aloud together. What followed: the Korean Presbyterian Church was organised that year, and Korean Christians later said that they traced their faith not to Calvin or Wesley but to 1907.",
+              "sources": [
+                "ct-pyongyang",
+                "ct-pyongyang-kil"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The middle of the 1900s",
+          "passages": [
+            {
+              "name": "The East African Revival",
+              "when": "From 1933, Rwanda and Uganda",
+              "text": "An African Christian and a missionary doctor prayed together, and people began to confess their sins openly and make peace. What followed: teams went out into the hills, and people learned to treat one another as equals across tribe and race. By 1935 it had reached Uganda in force.",
+              "sources": [
+                "dacb-balokole"
+              ]
+            },
+            {
+              "name": "The Hebrides",
+              "when": "1949 to 1952, Scotland",
+              "text": "On the islands of Lewis and Harris, people who had lost heart after the war came back to faith. Those who lived through it remembered long and costly prayer more than any preacher.",
+              "sources": [
+                "ct-hebrides"
+              ]
+            },
+            {
+              "name": "Timor",
+              "when": "From 1965, Indonesia",
+              "text": "Reports spoke of 200,000 conversions and of miracles. A missionary with twenty years on the island said that more than 20,000 was an exaggeration, and visitors questioned some of the stories. What followed: many people did join the churches, but one study found the largest church badly divided.",
+              "sources": [
+                "ct-timor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Young people",
+          "passages": [
+            {
+              "name": "The Jesus movement",
+              "when": "From 1967, United States",
+              "text": "Young people in the drug culture of California turned to Christ, and took to beaches and coffee houses with guitars. In 1972 some 85,000 people came to a rally in Dallas. What followed: newspapers lost interest in 1973, but the movement turned from the streets to worship and Bible study, and was still growing overseas.",
+              "sources": [
+                "ct-jesus-movement"
+              ]
+            },
+            {
+              "name": "Asbury",
+              "when": "February 2023, United States",
+              "text": "A service at a college chapel in Kentucky did not stop. Students and visitors came and went, singing and praying, and some waited for hours to get in. It is too soon to say what will follow.",
+              "sources": [
+                "ct-asbury"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How to judge a revival",
+          "passages": [
+            {
+              "text": "Jonathan Edwards lived through one, and thought hard about it. The surest sign, he taught, is a changed life, and that takes time to see. Revivals bring debate as well as joy.",
+              "sources": [
+                "ct-asbury"
+              ]
+            },
+            {
+              "text": "They have also given a voice to people who had none. Women, young people, people of colour and those with little schooling have led many of them.",
+              "sources": [
+                "ct-asbury"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

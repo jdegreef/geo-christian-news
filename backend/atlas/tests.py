@@ -21,6 +21,7 @@ from .links import Linker
 from .management.commands import load_content
 from .models import (
     Article,
+    Branch,
     Chapter,
     ChildrensPage,
     Country,
@@ -280,6 +281,39 @@ class ContentTests(TestCase):
             photo = cards[guide.key]["photo"]
             self.assertEqual(f"{photo['folder']}/{photo['file']}", guide.photo)
             self.assertTrue(photo["credit"] and photo["license"])
+
+    def test_a_guide_to_people_heads_each_passage_and_links_the_name(self):
+        guide = self.client.get("/api/guides/martyrs-and-witnesses/").json()
+        passages = [p for section in guide["sections"] for p in section["passages"]]
+        luwum = next(p for p in passages if p["name"][0]["text"] == "Janani Luwum")
+        self.assertEqual(luwum["name"][0]["article"], "janani-luwum")
+        self.assertIn("Uganda", luwum["when"])
+        about = self.client.get("/api/articles/janani-luwum/").json()
+        self.assertIn("martyrs-and-witnesses", [g["key"] for g in about["linked_from"]["guides"]])
+        found = self.client.get("/api/search/?q=Rasalama&type=guide").json()
+        pages = [hit["page"] for hit in found["hits"]]
+        self.assertIn("guides/martyrs-and-witnesses", pages)
+
+    def test_every_branch_of_the_family_tree_has_a_source_and_follows_its_parent(self):
+        branches = self.client.get("/api/family-tree/").json()
+        placed = {}
+        for branch in branches:
+            with self.subTest(branch=branch["key"]):
+                self.assertTrue(branch["name"] and branch["when"] and branch["text"])
+                self.assertTrue(branch["sources"])
+                if branch["parent"]:
+                    self.assertGreater(branch["year"], placed[branch["parent"]])
+                for key, year in branch["joins"].items():
+                    self.assertGreater(year, placed[key])
+                placed[branch["key"]] = branch["year"]
+        # Every guide that the file names is there to be read.
+        self.assertEqual(
+            {b["key"]: b["guide"] for b in branches},
+            {b.key: b.guide or None for b in Branch.objects.all()},
+        )
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            Branch.objects.create(key="x", language="en", order=99, year=1, name="x", text="x")
+        self.assertEqual(self.client.get("/api/family-tree/?language=fr").json(), [])
 
     def test_no_guides_in_a_language_without_them(self):
         self.assertEqual(self.client.get("/api/guides/?language=fr").json(), [])
@@ -706,7 +740,7 @@ class SearchTests(TestCase):
         self.assertEqual(found["hits"][0]["page"], "guides/is-christianity-growing")
         self.assertIsNone(found["hits"][0]["country"])
         pages = [hit["page"] for hit in self.search("Azusa", type="guide")["hits"]]
-        self.assertEqual(pages, ["guides/pentecostal"])
+        self.assertEqual(pages, ["guides/pentecostal", "guides/great-revivals"])
         self.assertEqual(self.search("nigeria pentecostal", type="guide")["hits"], [])
 
     def test_an_article_is_found_by_any_of_its_names(self):
