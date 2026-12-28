@@ -12,6 +12,7 @@ from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
 from atlas.models import (
+    Album,
     Article,
     ArticleFact,
     ArticlePassage,
@@ -75,6 +76,7 @@ class Command(BaseCommand):
             self.load_history(path.stem, country)
             self.load_childrens_page(path.stem, country)
         self.load_photos("home", None)
+        self.load_albums(read(CONTENT / "photo-albums.json"))
         self.load_prayer_year(read(CONTENT / "prayer-year.json"))
         self.load_milestones(read(CONTENT / "spread.json"))
         self.load_guides()
@@ -221,6 +223,21 @@ class Command(BaseCommand):
             PhotoText.objects.bulk_create(
                 PhotoText(photo=photo, language=language, **text)
                 for language, text in texts.items()
+            )
+
+    def load_albums(self, albums):
+        """The albums on the photos page, in order. A misspelt photo would quietly go missing."""
+        known = {photo.key for photo in Photo.objects.select_related("country")}
+        Album.objects.all().delete()
+        for order, (slug, data) in enumerate(albums.items()):
+            if unknown := {data["cover"], *data["photos"]} - known:
+                raise CommandError(f"Album {slug} names photos we don't hold: {sorted(unknown)}")
+            Album.objects.create(
+                slug=slug,
+                order=order,
+                names=data["languages"],
+                cover=data["cover"],
+                photos=data["photos"],
             )
 
     def load_history(self, name, country):
