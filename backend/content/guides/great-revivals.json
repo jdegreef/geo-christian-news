@@ -9,6 +9,7 @@
       "sections": [
         {
           "title": "The 1700s",
+          "photo": "archive/herrnhut-hall",
           "passages": [
             {
               "name": "Herrnhut",
@@ -46,6 +47,7 @@
         },
         {
           "title": "Round the world, 1904 to 1907",
+          "photo": "archive/jangdaehyun-church-pyongyang",
           "passages": [
             {
               "name": "Wales",
@@ -87,6 +89,7 @@
         },
         {
           "title": "The middle of the 1900s",
+          "photo": "uganda/kabale-church-morning-mist",
           "passages": [
             {
               "name": "The East African Revival",

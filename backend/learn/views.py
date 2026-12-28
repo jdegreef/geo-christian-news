@@ -3,21 +3,10 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
 from atlas.links import Linker
-from atlas.models import CountryText, PhotoText
-from atlas.views import _language, _passage, _photo, _source
+from atlas.models import CountryText
+from atlas.views import _chosen_photos, _language, _passage, _source
 
 from .models import Course, FamilySheet, Quiz, ReadingList
-
-
-def _photos(language, wanted) -> dict[str, dict]:
-    """The photos named ``wanted``, such as "ghana/kumasi-wesley", all in one query."""
-    files = {name.split("/")[1] for name in wanted if name}
-    texts = PhotoText.objects.filter(language=language, photo__file__in=files)
-    photos = {}
-    for text in texts.select_related("photo__country"):
-        folder = text.photo.country.slug if text.photo.country else "home"
-        photos[f"{folder}/{text.photo.file}"] = {**_photo(text), "folder": folder}
-    return photos
 
 
 def _course_card(course, photos) -> dict:
@@ -36,7 +25,7 @@ def everything(request):
     """What there is to do, for the page that leads to all of it."""
     language = _language(request)
     courses = Course.objects.filter(language=language)
-    photos = _photos(language, [c.photo for c in courses])
+    photos = _chosen_photos([c.photo for c in courses], language)
     return Response(
         {
             "courses": [_course_card(c, photos) for c in courses],
@@ -80,7 +69,7 @@ def course(request, key):
     lessons = found.lessons.select_related("country", "quiz_question__source").prefetch_related(
         "passages__source", "passages__also"
     )
-    photos = _photos(language, [found.photo, *(lesson.photo for lesson in lessons)])
+    photos = _chosen_photos([found.photo, *(lesson.photo for lesson in lessons)], language)
     names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
     linker = Linker(language)
 
@@ -122,7 +111,7 @@ def quiz(request, key):
     if found is None:
         raise Http404
     questions = found.questions.select_related("source")
-    photos = _photos(language, [q.photo for q in questions])
+    photos = _chosen_photos([q.photo for q in questions], language)
     return Response(
         {
             "key": found.key,

@@ -6,7 +6,7 @@
     "germany",
     "south-africa"
   ],
-  "photo": "south-africa/genadendal-church",
+  "photo": "archive/herrnhut-hall",
   "languages": {
     "en": {
       "title": "The Moravian Church",
@@ -116,6 +116,7 @@
         },
         {
           "title": "One family",
+          "photo": "archive/moravians-painted-by-haidt",
           "passages": [
             {
               "text": "Moravians have long held that Christian fellowship has no barrier of nation or race. For them, unity is a treasure that the Lord has trusted them with.",

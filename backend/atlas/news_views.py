@@ -16,7 +16,7 @@ from .church_year import falls_in
 from .links import Linker
 from .models import Anniversary, Feast, LongStory, Story
 from .views import (
-    _borrowed_photo,
+    _chosen_photos,
     _is_short_number,
     _language,
     _names,
@@ -104,12 +104,13 @@ def good(request):
 
 
 def _timeline_card(long_story, names) -> dict:
+    photos = _chosen_photos([long_story.photo], long_story.language)
     return {
         "key": long_story.key,
         "title": long_story.title,
         "summary": long_story.summary,
         "finished": long_story.finished,
-        "photo": _borrowed_photo(long_story),
+        "photo": photos.get(long_story.photo),
         "countries": [
             {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)}
             for c in long_story.countries.all()

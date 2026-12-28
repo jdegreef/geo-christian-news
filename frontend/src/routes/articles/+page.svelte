@@ -1,7 +1,7 @@
 <script lang="ts">
 	import JumpNav from '#lib/JumpNav.svelte';
 	import PageHead from '#lib/PageHead.svelte';
-	import QuestionList from '#lib/QuestionList.svelte';
+	import PictureCards from '#lib/PictureCards.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 
 	let { data } = $props();
@@ -38,7 +38,7 @@
 	{#each groups as { id, text, found } (id)}
 		<section {id}>
 			<h2>{text}</h2>
-			<QuestionList guides={found} folder="articles" />
+			<PictureCards guides={found} under="/articles" />
 		</section>
 	{/each}
 </div>

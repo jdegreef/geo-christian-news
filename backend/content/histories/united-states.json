@@ -40,6 +40,7 @@
       {
         "period": "1734 to 1750",
         "title": "The Great Awakening",
+        "photo": "archive/jonathan-edwards",
         "passages": [
           {
             "text": "In 1734 a revival broke out in Jonathan Edwards’s parish in Northampton, Massachusetts. By spring about thirty people a week were being converted. His account of it was read widely in America and England.",
@@ -64,6 +65,7 @@
       {
         "period": "1774 to 1791",
         "title": "Freedom of religion, step by step",
+        "photo": "archive/bruton-parish-church",
         "passages": [
           {
             "text": "Baptists asked the First Continental Congress in 1774 to protect their religious liberty. Virginia ended the official place of the Anglican church in 1776, and passed Thomas Jefferson’s law on religious liberty in 1786.",
@@ -89,6 +91,7 @@
       {
         "period": "1800 to 1835",
         "title": "Camp meetings on the frontier",
+        "photo": "archive/methodist-camp-meeting",
         "passages": [
           {
             "text": "Nearly a million people had moved west by 1800, far from any church. That summer thousands camped for days at Gasper River in Kentucky to pray and hear preaching. It is counted as the first true camp meeting.",
@@ -107,6 +110,7 @@
       {
         "period": "1700s to 1865",
         "title": "Faith under slavery",
+        "photo": "archive/first-african-baptist-savannah",
         "passages": [
           {
             "text": "By 1706 at least six colonies had passed laws saying that baptism did not make an enslaved person free. Many masters forbade prayer meetings. Enslaved Christians met in secret, in cabins, woods and ravines, and some were flogged for it.",
@@ -139,6 +143,7 @@
       {
         "period": "1865 to 1914",
         "title": "New churches of the free",
+        "photo": "archive/azusa-street-leaders",
         "passages": [
           {
             "text": "After the Civil War, freed people left white-led churches in great numbers. The African Methodist Episcopal Church grew from 20,000 members to 400,000 by 1884. Black Baptists count their national convention from 1880 or from 1886.",
