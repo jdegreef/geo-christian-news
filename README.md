@@ -104,7 +104,16 @@ Every fact has a "Make a picture" button, which opens `/countries/<slug>/share`.
 
 Give each country `"other_names"` in its file ("Kenyan", "DRC"), so search recognises them.
 
-To add a language: add it to `frontend/project.inlang/settings.json`, translate `frontend/messages/en.json`, and add its text to the country files and `search.json`. A country with no text in a language does not appear in that language.
+To add a language:
+
+1. Add it to `frontend/project.inlang/settings.json`, and its own name to `LANGUAGE_NAMES` in `frontend/src/lib/languages.ts`. The menu of languages appears by itself.
+2. Translate `frontend/messages/en.json`.
+3. Add its text to the files in `backend/content/`, line for line in the same order as the English, with the same sources. A test checks this for the countries and histories. A country with no text in a language does not appear in that language.
+4. List the sections it does not have yet under `NOT_YET` in `languages.ts`, so that no link leads to an empty page.
+
+A new language stays out of Google, and every page says that its translation has not been checked. To open it, a fluent reader who knows church vocabulary checks it, then the owner asks for two things: the language in `LISTED_LANGUAGES` in `frontend/src/lib/site.ts`, and `"finished": true` in that language's block of each country they checked.
+
+French has 15 countries with their histories, the regions, the topics, the photo albums, and the menus and buttons. No one has checked it yet. The guides, courses, articles, children's pages, spread map, prayer calendar, news, questions and answers, and emails are only in English.
 
 ### Pray for the world
 

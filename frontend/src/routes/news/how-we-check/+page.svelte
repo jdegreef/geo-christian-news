@@ -1,7 +1,8 @@
 <script lang="ts">
 	import PageHead from '#lib/PageHead.svelte';
+	import { hasSection } from '#lib/languages.ts';
 	import { m } from '#lib/paraglide/messages.js';
-	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 
 	let { data } = $props();
 </script>
@@ -46,7 +47,9 @@
 		<a href={localizeHref('/report?page=/news')}>{m.report_title()}</a>
 	</p>
 
-	<p class="back"><a href={localizeHref('/news')}>{m.news_all()}</a></p>
+	{#if hasSection('/news', getLocale())}
+		<p class="back"><a href={localizeHref('/news')}>{m.news_all()}</a></p>
+	{/if}
 </div>
 
 <style>

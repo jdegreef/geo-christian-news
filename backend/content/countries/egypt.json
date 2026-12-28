@@ -247,6 +247,178 @@
           "text": "Pray for wise and just government, equal treatment under the law, and unity among the churches."
         }
       ]
+    },
+    "fr": {
+      "name": "Égypte",
+      "finished": false,
+      "other_names": ["Égyptien", "Égyptienne", "Égyptiens", "Coptes", "Copte"],
+      "headline": "L’une des plus anciennes Églises du monde, minoritaire dans son pays",
+      "summary": "Selon la tradition, saint Marc a fondé l’Église en Égypte. La plupart des chrétiens y sont coptes orthodoxes. Les décomptes varient beaucoup, d’environ 5 % de la population à 10 % ou plus.",
+      "history": [
+        {
+          "label": "Ier siècle",
+          "text": "Selon la tradition, saint Marc fonde l’Église en Égypte.",
+          "source": "wcc-coptic"
+        },
+        {
+          "label": "IIe siècle",
+          "text": "Pantène dirige une école chrétienne renommée à Alexandrie.",
+          "source": "dacb-pantaenus"
+        },
+        {
+          "label": "Vers 294",
+          "text": "Antoine va vivre seul avec Dieu dans le désert, près de la mer Rouge.",
+          "topics": ["worship"],
+          "source": "dacb-anthony"
+        },
+        {
+          "label": "328",
+          "text": "Athanase devient évêque d’Alexandrie. Il passe sa vie à défendre la vérité que Jésus est pleinement Dieu.",
+          "source": "dacb-athanasius"
+        },
+        {
+          "label": "346",
+          "text": "Mort de Pacôme. Plus de 5 000 moines vivent dans les communautés qu’il a fondées.",
+          "topics": ["worship"],
+          "source": "dacb-pachomius"
+        },
+        {
+          "label": "527",
+          "text": "L’empereur Justinien fonde un monastère au mont Sinaï.",
+          "source": "dacb-catherine"
+        },
+        {
+          "label": "642",
+          "text": "Les armées arabes conquièrent l’Égypte. De longues périodes de paix sont interrompues par des temps de persécution.",
+          "topics": ["persecution", "neighbours"],
+          "source": "wcc-coptic"
+        },
+        {
+          "label": "1854",
+          "text": "Des missionnaires américains commencent ce qui deviendra l’Église évangélique presbytérienne.",
+          "topics": ["mission"],
+          "source": "wcc-epc-egypt"
+        },
+        {
+          "label": "1911",
+          "text": "Lillian Trasher ouvre un foyer pour enfants abandonnés à Assiout.",
+          "topics": ["care"],
+          "source": "dacb-trasher"
+        },
+        {
+          "label": "1926",
+          "text": "L’Église évangélique presbytérienne devient indépendante.",
+          "source": "wcc-epc-egypt"
+        },
+        {
+          "label": "1960",
+          "text": "Samuel Habib devient le premier directeur d’un service copte évangélique auprès des pauvres.",
+          "topics": ["care"],
+          "source": "dacb-habib"
+        },
+        {
+          "label": "1973",
+          "text": "Le pape Paul VI et le pape copte Chenouda III signent une déclaration de foi commune.",
+          "topics": ["unity"],
+          "source": "vatican-tawadros"
+        },
+        {
+          "label": "2017",
+          "text": "Le pape François rend visite au pape copte Tawadros II, au Caire.",
+          "topics": ["unity"],
+          "source": "vatican-tawadros"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Les décomptes des chrétiens en Égypte diffèrent. Pew les estime à 4,8 % de la population en 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Selon Pew, les chrétiens d’Égypte ont peut-être été sous-comptés dans les recensements et les enquêtes.",
+          "source": "pew-egypt"
+        },
+        {
+          "text": "Portes Ouvertes compte environ 10,2 millions de chrétiens en Égypte, soit 8,8 % de la population (2026).",
+          "source": "open-doors-egypt"
+        },
+        {
+          "text": "Certains responsables de l’Église copte orthodoxe ont dit que les chrétiens sont 10 % de la population ou plus. Pew n’a trouvé aucun recensement qui le montre.",
+          "source": "pew-egypt"
+        },
+        {
+          "text": "Au recensement de 1927, 8,3 % des habitants de l’Égypte étaient chrétiens. En 1996, ils étaient 5,7 %.",
+          "topics": ["growth"],
+          "source": "pew-egypt"
+        },
+        {
+          "text": "L’Égypte n’a pas publié les chiffres sur la religion de son recensement de 2006.",
+          "source": "pew-egypt"
+        },
+        {
+          "text": "L’Église copte orthodoxe est la plus grande communauté chrétienne du Moyen-Orient.",
+          "source": "wcc-coptic"
+        },
+        {
+          "text": "Les Coptes descendent des anciens Égyptiens. Leur ancienne langue, le copte, est encore utilisée à l’église.",
+          "topics": ["worship"],
+          "source": "wcc-coptic"
+        },
+        {
+          "text": "Plus de 5 000 moines, dans neuf monastères, suivaient Pacôme en 346, ainsi que deux couvents de religieuses.",
+          "source": "dacb-pachomius"
+        },
+        {
+          "text": "Portes Ouvertes classe l’Égypte au 42e rang de sa liste 2026 des pays où les chrétiens sont le plus persécutés.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "La construction d’églises reste limitée en Égypte, selon Portes Ouvertes, bien que le président ait promis une église dans chaque nouveau quartier.",
+          "topics": ["persecution"],
+          "source": "open-doors-egypt"
+        },
+        {
+          "text": "La plupart des difficultés des chrétiens surviennent au niveau du village et du quartier, surtout dans les campagnes de Haute-Égypte, selon Portes Ouvertes.",
+          "topics": ["persecution"],
+          "source": "open-doors-egypt"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour une Église qui a gardé la foi pendant tant de siècles. Demandez-lui de la fortifier aujourd’hui."
+        },
+        {
+          "title": "Pour ceux qui subissent des pressions",
+          "text": "Priez pour les chrétiens qui font face à des menaces ou à un traitement injuste, surtout dans les lieux pauvres et ruraux. Demandez à Dieu de les garder.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Pour ceux qui pleurent",
+          "text": "Priez pour les familles qui ont perdu des êtres chers dans des attaques contre les chrétiens. Demandez à Dieu de les consoler et de guérir leur peur.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Pour les voisins",
+          "text": "Remerciez Dieu pour les musulmans et les chrétiens qui se protègent et s’entraident. Priez pour que de telles amitiés se multiplient.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Pour les moines et les moniales",
+          "text": "Priez pour ceux qui mènent une vie de prière dans le désert, et pour les nombreux pèlerins qui leur rendent visite.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Pour ceux qui servent",
+          "text": "Priez pour les écoles, les dispensaires et les foyers d’enfants des Églises, et pour tous ceux qui travaillent auprès des pauvres.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pour les dirigeants",
+          "text": "Priez pour un gouvernement sage et juste, pour l’égalité devant la loi et pour l’unité entre les Églises."
+        }
+      ]
     }
   }
 }

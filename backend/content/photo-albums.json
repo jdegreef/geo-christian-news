@@ -1,7 +1,8 @@
 {
   "worship": {
     "languages": {
-      "en": "At worship"
+      "en": "At worship",
+      "fr": "En prière"
     },
     "cover": "home/united-states-raised-hands",
     "photos": [
@@ -151,7 +152,8 @@
   },
   "singing": {
     "languages": {
-      "en": "Choirs and song"
+      "en": "Choirs and song",
+      "fr": "Chorales et chants"
     },
     "cover": "home/rwanda-choir",
     "photos": [
@@ -212,7 +214,8 @@
   },
   "holy-days": {
     "languages": {
-      "en": "Holy days"
+      "en": "Holy days",
+      "fr": "Jours de fête"
     },
     "cover": "home/canada-easter-candles",
     "photos": [
@@ -296,7 +299,8 @@
   },
   "churches": {
     "languages": {
-      "en": "Church buildings"
+      "en": "Church buildings",
+      "fr": "Églises"
     },
     "cover": "chile/castro-san-francisco",
     "photos": [
@@ -668,7 +672,8 @@
   },
   "inside": {
     "languages": {
-      "en": "Inside churches"
+      "en": "Inside churches",
+      "fr": "L’intérieur des églises"
     },
     "cover": "canada/montreal-notre-dame-interior",
     "photos": [
@@ -800,7 +805,8 @@
   },
   "monasteries": {
     "languages": {
-      "en": "Monasteries"
+      "en": "Monasteries",
+      "fr": "Monastères"
     },
     "cover": "armenia/khor-virap-mount-ararat",
     "photos": [
@@ -845,7 +851,8 @@
   },
   "places": {
     "languages": {
-      "en": "Lands and cities"
+      "en": "Lands and cities",
+      "fr": "Terres et villes"
     },
     "cover": "philippines/batad-rice-terraces",
     "photos": [

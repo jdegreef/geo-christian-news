@@ -227,6 +227,158 @@
           "text": "Pray for children and students, that they would be safe, learn well and follow Jesus with a faith of their own."
         }
       ]
+    },
+    "fr": {
+      "name": "Philippines",
+      "finished": false,
+      "other_names": ["Philippin", "Philippine", "Philippins", "Pilipinas"],
+      "headline": "Neuf Philippins sur dix sont chrétiens",
+      "summary": "Les Philippines ont la quatrième population chrétienne du monde, avec environ 103 millions de personnes en 2020. Trois adultes sur quatre sont catholiques.",
+      "history": [
+        {
+          "label": "1565",
+          "text": "Des missionnaires augustins arrivent avec les Espagnols.",
+          "topics": ["mission"],
+          "source": "wcc-ifi"
+        },
+        {
+          "label": "1637",
+          "text": "Laurent Ruiz, un laïc de Manille, meurt pour sa foi au Japon. Il devient le premier martyr philippin.",
+          "topics": ["persecution"],
+          "source": "vatican-ruiz"
+        },
+        {
+          "label": "1872",
+          "text": "Trois prêtres philippins sont mis à mort. Leur mort ravive l’appel à l’indépendance.",
+          "topics": ["peace"],
+          "source": "wcc-ifi"
+        },
+        {
+          "label": "1902",
+          "text": "L’Église philippine indépendante naît et attire environ deux millions de catholiques.",
+          "source": "wcc-ifi"
+        },
+        {
+          "label": "1906",
+          "text": "La Cour suprême ordonne à la nouvelle Église de rendre ses bâtiments à l’Église catholique. Elle en sort affaiblie.",
+          "source": "wcc-ifi"
+        },
+        {
+          "label": "1935",
+          "text": "La Convention des Églises baptistes philippines est formée.",
+          "source": "wcc-cpbc"
+        },
+        {
+          "label": "1948",
+          "text": "Plusieurs Églises protestantes s’unissent pour former l’Église unie du Christ aux Philippines.",
+          "topics": ["unity"],
+          "source": "wcc-uccp"
+        },
+        {
+          "label": "1963",
+          "text": "Le Conseil national des Églises est formé.",
+          "topics": ["unity"],
+          "source": "wcc-philippines"
+        },
+        {
+          "label": "1978",
+          "text": "Eddie Villanueva fonde l’Église Jesus is Lord.",
+          "source": "pew-pentecostal-philippines"
+        },
+        {
+          "label": "1981",
+          "text": "Couples for Christ naît comme programme charismatique catholique.",
+          "source": "pew-pentecostal-philippines"
+        },
+        {
+          "label": "2015",
+          "text": "Le pape François célèbre la messe au parc Rizal, à Manille.",
+          "source": "vatican-manila-2015"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Les Philippines comptaient environ 103 millions de chrétiens en 2020, le quatrième nombre le plus élevé du monde.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "Dans une enquête de 2026, 76 % des adultes philippins étaient catholiques, 12 % protestants et 3 % d’autres Églises chrétiennes.",
+          "topics": ["unity"],
+          "source": "pew-philippines"
+        },
+        {
+          "text": "Le pays a la troisième population catholique du monde, après le Brésil et le Mexique.",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "99 % des adultes philippins croient en Dieu (2024).",
+          "topics": ["worship"],
+          "source": "pew-philippines"
+        },
+        {
+          "text": "79 % des adultes philippins prient chaque jour : 77 % des catholiques et 88 % des protestants (2024).",
+          "topics": ["worship"],
+          "source": "pew-philippines"
+        },
+        {
+          "text": "82 % des adultes philippins disent que la Bible devrait avoir une influence grande ou assez grande sur les lois du pays (2024).",
+          "topics": ["bible"],
+          "source": "pew-philippines"
+        },
+        {
+          "text": "56 % des catholiques philippins croient que les esprits des ancêtres peuvent les aider ou leur nuire. Chez les protestants, c’est 26 % (2024).",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "79 % des catholiques philippins ont une opinion favorable du pape Léon XIV (2026).",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "L’Église unie du Christ aux Philippines est la plus grande Église protestante du pays.",
+          "source": "wcc-uccp"
+        },
+        {
+          "text": "Près de la moitié des églises locales de la Convention des Églises baptistes philippines sont dirigées par des femmes. Elle ordonne des femmes depuis 1979.",
+          "source": "wcc-cpbc"
+        },
+        {
+          "text": "Les musulmans étaient 6,5 % de la population en 2020.",
+          "topics": ["neighbours"],
+          "source": "pew-composition"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour un peuple connu pour sa prière et sa joie. Demandez que le culte du dimanche façonne le travail et la vie de famille toute la semaine."
+        },
+        {
+          "title": "Pour les familles séparées",
+          "text": "Beaucoup de Philippins travaillent loin de chez eux. Priez pour eux, pour les enfants à qui ils manquent et pour le témoignage qu’ils portent."
+        },
+        {
+          "title": "Pour ceux qui affrontent les tempêtes",
+          "text": "Priez pour ceux qui vivent avec les typhons, les inondations et les séismes, et pour les églises qui abritent et reconstruisent.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pour Mindanao",
+          "text": "Priez pour la paix et la confiance entre chrétiens, musulmans et peuples autochtones dans le sud.",
+          "topics": ["neighbours", "peace"]
+        },
+        {
+          "title": "Pour les pauvres",
+          "text": "Priez pour les familles des quartiers surpeuplés et des villages agricoles pauvres, et pour un travail payé justement."
+        },
+        {
+          "title": "Pour les dirigeants",
+          "text": "Priez pour un gouvernement honnête, des tribunaux justes et des responsables d’Église qui disent la vérité avec amour."
+        },
+        {
+          "title": "Pour les jeunes",
+          "text": "Priez pour que les enfants et les étudiants soient en sécurité, apprennent bien et suivent Jésus avec une foi qui soit la leur."
+        }
+      ]
     }
   }
 }

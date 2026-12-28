@@ -8,7 +8,8 @@
 	import { localDay } from '#lib/dates.svelte.ts';
 	import { prayerOn } from '#lib/prayer.ts';
 	import { m } from '#lib/paraglide/messages.js';
-	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { hasSection } from '#lib/languages.ts';
+	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
 
 	let { data } = $props();
@@ -73,7 +74,9 @@
 		</div>
 		<div class="map">
 			<WorldMap countries={data.countries} />
-			<a href={localizeHref('/spread')}>{m.spread_link()}</a>
+			{#if hasSection('/spread', getLocale())}
+				<a href={localizeHref('/spread')}>{m.spread_link()}</a>
+			{/if}
 		</div>
 		<div class="cards"><CountryCards countries={data.shown} /></div>
 		<a class="btn" href={localizeHref('/countries')}>

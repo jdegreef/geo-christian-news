@@ -220,6 +220,157 @@
           "topics": ["mission"]
         }
       ]
+    },
+    "fr": {
+      "name": "États-Unis",
+      "finished": false,
+      "other_names": ["Amérique", "Américain", "Américaine", "Américains", "USA", "États-Unis d’Amérique"],
+      "headline": "217 millions de chrétiens, plus que dans tout autre pays",
+      "summary": "Leur part diminue, de 78 % de la population en 2010 à 64 % en 2020. Dans une enquête de 2023-2024, 40 % des adultes étaient protestants et 19 % catholiques.",
+      "history": [
+        {
+          "label": "1709",
+          "text": "Le premier presbytère est organisé, à Philadelphie.",
+          "source": "wcc-pcusa"
+        },
+        {
+          "label": "1784",
+          "text": "L’Église épiscopale méthodiste est formée.",
+          "source": "wcc-umc"
+        },
+        {
+          "label": "1789",
+          "text": "Après l’indépendance, d’anciens anglicans forment l’Église épiscopale.",
+          "source": "wcc-episcopal"
+        },
+        {
+          "label": "1814",
+          "text": "Les baptistes forment leur première organisation nationale, pour soutenir des missionnaires en Birmanie.",
+          "topics": ["mission"],
+          "source": "wcc-abcusa"
+        },
+        {
+          "label": "1816",
+          "text": "L’Église épiscopale méthodiste africaine est formée. Richard Allen devient le premier évêque noir du pays.",
+          "topics": ["peace"],
+          "source": "wcc-ame"
+        },
+        {
+          "label": "1845",
+          "text": "Les baptistes se divisent sur l’esclavage. Ceux du Sud forment la Convention baptiste du Sud.",
+          "topics": ["peace"],
+          "source": "wcc-abcusa"
+        },
+        {
+          "label": "1886",
+          "text": "Fondation de la National Baptist Convention, aujourd’hui la plus grande convention religieuse afro-américaine.",
+          "source": "wcc-nbcusa"
+        },
+        {
+          "label": "Années 1950 et 1960",
+          "text": "Les Églises afro-américaines sont au cœur du mouvement des droits civiques.",
+          "topics": ["peace"],
+          "source": "wcc-us"
+        },
+        {
+          "label": "1968",
+          "text": "Deux Églises s’unissent pour former l’Église méthodiste unie.",
+          "topics": ["unity"],
+          "source": "wcc-umc"
+        },
+        {
+          "label": "1975",
+          "text": "Elizabeth Ann Seton devient la première sainte née aux États-Unis.",
+          "source": "vatican-seton"
+        },
+        {
+          "label": "2025",
+          "text": "Robert Prevost, né à Chicago, devient le pape Léon XIV, le premier pape originaire des États-Unis.",
+          "source": "vatican-leo-xiv"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Les États-Unis comptent plus de chrétiens que tout autre pays : environ 217 millions en 2020.",
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "Selon les projections, la RD Congo dépassera les États-Unis d’ici 2070 et deviendra le pays comptant le plus de chrétiens.",
+          "topics": ["growth"],
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "Dans une enquête de 2023-2024, 62 % des adultes des États-Unis se disaient chrétiens : 40 % protestants, 19 % catholiques et 3 % d’autres Églises chrétiennes.",
+          "topics": ["unity"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "La part des chrétiens parmi les adultes est passée de 78 % en 2007 à 62 % en 2023-2024, mais elle est restée assez stable ces dernières années.",
+          "topics": ["growth"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "29 % des adultes sont sans religion (2023-2024).",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "44 % des adultes prient au moins une fois par jour, et 33 % vont à un office au moins une fois par mois (2023-2024).",
+          "topics": ["worship"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "83 % des adultes croient en Dieu ou en un esprit universel (2023-2024).",
+          "topics": ["worship"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "35 % des adultes n’ont plus la religion dans laquelle ils ont été élevés (2023-2024).",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "La Convention baptiste du Sud est la plus grande dénomination évangélique. Environ 4 % des adultes en font partie, et 3 % de l’Église méthodiste unie (2023-2024).",
+          "source": "pew-us-identity"
+        },
+        {
+          "text": "Environ 101 millions d’habitants des États-Unis étaient sans religion en 2020 : ils sont passés de 16 % de la population en 2010 à 30 %.",
+          "topics": ["growth"],
+          "source": "pew-global-change"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour les millions de personnes qui se rassemblent chaque dimanche aux États-Unis. Demandez que leur foi se voie dans l’amour de Dieu et du prochain."
+        },
+        {
+          "title": "Pour ceux qui se sont éloignés",
+          "text": "Beaucoup de personnes élevées dans l’Église n’y vont plus. Priez pour des amitiés sincères, une écoute patiente et un chemin de retour.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Pour l’unité par-delà les races",
+          "text": "Souvenez-vous des Églises autrefois divisées par l’esclavage et la ségrégation. Priez pour la repentance, la justice et une amitié qui dure.",
+          "topics": ["unity", "peace"]
+        },
+        {
+          "title": "Pour les jeunes",
+          "text": "Priez pour que les enfants, les étudiants et les jeunes adultes rencontrent Jésus par eux-mêmes et trouvent des églises qui connaissent leur nom."
+        },
+        {
+          "title": "Pour les dirigeants",
+          "text": "Priez pour que ceux qui gouvernent aient sagesse, honnêteté et humilité, et pour que les chrétiens en désaccord sur la politique se traitent avec grâce."
+        },
+        {
+          "title": "Pour les nouveaux arrivants",
+          "text": "Priez pour les immigrés et les réfugiés, pour les églises qui les accueillent et pour les nombreuses communautés qu’ils ont fondées.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pour le monde",
+          "text": "Remerciez Dieu pour les missionnaires et les dons envoyés des États-Unis. Demandez qu’ils servent humblement et apprennent des Églises qu’ils rejoignent.",
+          "topics": ["mission"]
+        }
+      ]
     }
   }
 }

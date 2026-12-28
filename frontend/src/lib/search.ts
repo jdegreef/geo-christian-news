@@ -1,3 +1,4 @@
+import { percent } from '#lib/numbers.ts';
 import { m } from '#lib/paraglide/messages.js';
 import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 import type { CountryCard, Figure, Place } from '#lib/types.ts';
@@ -77,8 +78,8 @@ export function keyFigures(figures: Figure[]) {
 				return { order: 0, value: compact.format(f.value), label: m.christians({ year }) };
 			case 'christian_share':
 				return f.projection
-					? { order: 2, value: `${f.value}%`, label: m.projected_share({ year }) }
-					: { order: 1, value: `${f.value}%`, label: m.christian_share({ year }) };
+					? { order: 2, value: percent(f.value), label: m.projected_share({ year }) }
+					: { order: 1, value: percent(f.value), label: m.christian_share({ year }) };
 			case 'pressure':
 				return { order: 3, value: String(f.value), label: m.pressure_score({ year }) };
 		}

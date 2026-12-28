@@ -229,6 +229,172 @@
           "text": "Pray for young people looking for work and purpose. Ask that churches would listen to them and make room for them."
         }
       ]
+    },
+    "fr": {
+      "name": "Kenya",
+      "finished": false,
+      "other_names": ["Kényan", "Kényane", "Kényans"],
+      "headline": "Le Kenya a compté 40 millions de chrétiens à son recensement de 2019",
+      "summary": "Ils étaient environ 86 % de la population. Les protestants formaient le groupe le plus nombreux, suivis des catholiques et des Églises évangéliques.",
+      "history": [
+        {
+          "label": "1598",
+          "text": "Des frères augustins arrivent à Mombasa.",
+          "source": "dacb-mombasa-martyrs"
+        },
+        {
+          "label": "1631",
+          "text": "Le sultan de Mombasa se retourne contre les chrétiens, et 288 sont tués pour leur foi.",
+          "topics": ["persecution"],
+          "source": "dacb-mombasa-martyrs"
+        },
+        {
+          "label": "1844",
+          "text": "Johann Ludwig Krapf arrive à Mombasa.",
+          "topics": ["mission"],
+          "source": "dacb-krapf"
+        },
+        {
+          "label": "1846",
+          "text": "Krapf et Johannes Rebmann ouvrent une mission à Rabai.",
+          "topics": ["mission"],
+          "source": "dacb-rebmann"
+        },
+        {
+          "label": "1875",
+          "text": "Freretown est fondée près de Mombasa pour des personnes libérées de l’esclavage.",
+          "topics": ["peace"],
+          "source": "dacb-price"
+        },
+        {
+          "label": "1895",
+          "text": "L’Africa Inland Mission se met à l’œuvre.",
+          "topics": ["mission"],
+          "source": "aim-history"
+        },
+        {
+          "label": "1902",
+          "text": "Des missionnaires de la Consolata disent leur première messe à Tuthu.",
+          "source": "consolata-karuri"
+        },
+        {
+          "label": "1914",
+          "text": "Johana Owalo fonde la Nomiya Luo Mission, première Église du Kenya dirigée par des Africains.",
+          "source": "dacb-kenya-survey"
+        },
+        {
+          "label": "1937",
+          "text": "Le Réveil est-africain tient sa première convention au Kenya, à Kabete.",
+          "topics": ["growth"],
+          "source": "dacb-kariuki"
+        },
+        {
+          "label": "1955",
+          "text": "Festo Olang’ et Obadiah Kariuki deviennent les premiers évêques anglicans africains du Kenya.",
+          "source": "dacb-olang"
+        },
+        {
+          "label": "1973",
+          "text": "Maurice Otunga devient le premier cardinal du Kenya.",
+          "source": "dacb-otunga"
+        },
+        {
+          "label": "1990",
+          "text": "L’évêque Alexander Muge, critique du gouvernement, meurt dans un accident de voiture après des menaces.",
+          "topics": ["peace"],
+          "source": "hrw-kenya-1992"
+        },
+        {
+          "label": "2015",
+          "text": "Des hommes armés d’al-Shabaab tuent 148 personnes dans une université à Garissa.",
+          "topics": ["persecution"],
+          "source": "hrw-garissa"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Le recensement de 2019 a compté 40,4 millions de chrétiens au Kenya, soit environ 86 % de la population.",
+          "source": "census-kenya-2019",
+          "moment": { "prayer": 0, "photo": "nairobi-basilica-interior" }
+        },
+        {
+          "text": "Les protestants sont le plus grand groupe chrétien du Kenya : 15,8 millions de personnes, soit 33 % de la population, au recensement de 2019.",
+          "topics": ["unity"],
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "Le recensement de 2019 a compté 9,7 millions de catholiques au Kenya, soit environ une personne sur cinq.",
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "Le recensement de 2019 a compté 9,6 millions de membres d’Églises évangéliques au Kenya, presque autant que de catholiques.",
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "3,3 millions de Kényans appartenaient à des Églises d’institution africaine, fondées par des Africains, au recensement de 2019.",
+          "topics": ["unity"],
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "Environ 201 000 Kényans étaient chrétiens orthodoxes au recensement de 2019.",
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "La part des chrétiens dans la population du Kenya est passée de 83,1 % en 2010 à 85,7 % en 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Les Kényans font plus confiance aux chefs religieux qu’à toute autre institution étudiée : 70 % leur font assez ou très confiance (2024).",
+          "source": "afrobarometer-kenya",
+          "moment": { "prayer": 1, "photo": "mombasa-holy-ghost" }
+        },
+        {
+          "text": "Les deux principaux réseaux de santé chrétiens du Kenya comptent ensemble 998 établissements et institutions de santé.",
+          "topics": ["care"],
+          "source": "ccih-assets",
+          "moment": { "prayer": 3, "photo": "nairobi-consolata" }
+        },
+        {
+          "text": "Portes Ouvertes place le Kenya au 54e rang mondial pour la pression sur les chrétiens en 2026, juste en dehors des 50 premiers.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026",
+          "moment": { "prayer": 2, "photo": "mombasa-memorial-cathedral" }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour les millions de croyants du Kenya. Demandez des églises qui enseignent bien la Bible et prennent soin des faibles."
+        },
+        {
+          "title": "Pour les pasteurs",
+          "text": "Beaucoup de Kényans font confiance à leurs chefs religieux. Priez pour que les pasteurs soient humbles, honnêtes et dignes de cette confiance."
+        },
+        {
+          "title": "Pour le nord et la côte",
+          "text": "Priez pour la paix et l’amitié entre musulmans et chrétiens, et pour les croyants qui vivent en petite minorité.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Pour les soignants",
+          "text": "Priez pour le personnel des hôpitaux et dispensaires chrétiens, et pour les familles qui dépendent d’eux.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pour la pluie et les récoltes",
+          "text": "Demandez à Dieu de pourvoir aux besoins des agriculteurs et des éleveurs, et d’aider les communautés à partager la terre et l’eau dans la paix."
+        },
+        {
+          "title": "Pour les dirigeants et la justice",
+          "text": "Priez pour des dirigeants qui refusent les pots-de-vin, et pour des tribunaux et une police qui traitent de même les riches et les pauvres.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pour les jeunes",
+          "text": "Priez pour les jeunes qui cherchent du travail et un sens à leur vie. Demandez que les églises les écoutent et leur fassent une place."
+        }
+      ]
     }
   }
 }

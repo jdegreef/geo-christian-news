@@ -246,5 +246,253 @@
         "source": "dacb-shanahan"
       }
     ]
+  },
+  "fr": {
+    "summary": "Une foi de cour est venue puis a disparu sur la côte. Trois siècles plus tard, des personnes libérées de l’esclavage ont rapporté l’Évangile chez elles, et des Nigérians mènent sa croissance depuis lors.",
+    "chapters": [
+      {
+        "period": "De 1514 aux années 1700",
+        "title": "Une foi de rois",
+        "passages": [
+          {
+            "text": "En 1514, le souverain du royaume du Bénin envoya des ambassadeurs au Portugal. Des prêtres atteignirent le Bénin en août 1515, les premiers dont on sache qu’ils y sont venus. L’oba, titre du roi, les reçut bien mais demanda un temps de réflexion.",
+            "sources": [
+              "kenny-tropical-africa"
+            ]
+          },
+          {
+            "text": "L’oba Ozolua laissa construire des églises et aurait embrassé le christianisme dans la dernière année de sa vie. On ne sait pas avec certitude si son fils Esigie fit de même. Le Portugal renonça plus tard à convertir les souverains du Bénin.",
+            "sources": [
+              "cup-crusade"
+            ]
+          },
+          {
+            "text": "La foi dura plus longtemps à Warri, au sud. Des frères augustins y étaient venus avant 1555, et l’un d’eux baptisa le fils du souverain sous le nom de Sebastian.",
+            "sources": [
+              "erivwo-nigeria"
+            ]
+          },
+          {
+            "text": "Elle resta pourtant proche du palais. Vers 1620, il n’y avait aucun chrétien en dehors de la ville de Warri, et la plupart de ceux de la ville suivaient l’exemple de la famille royale.",
+            "sources": [
+              "kenny-tropical-africa"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1842 à 1857",
+        "title": "Des affranchis rapportent l’Évangile",
+        "photo": "freeman-memorial-cathedral",
+        "passages": [
+          {
+            "text": "Le commencement durable vint d’Africains. La marine britannique avait retiré beaucoup de Yorubas des navires négriers et les avait installés en Sierra Leone, où un grand nombre devinrent chrétiens. En 1842, des familles de retour au pays avaient acheté leurs propres navires. Cette année-là, un groupe de Freetown demanda à la Church Missionary Society d’envoyer avec eux des missionnaires à Abeokuta.",
+            "sources": [
+              "dacb-wilhelm"
+            ]
+          },
+          {
+            "text": "Thomas Birch Freeman, un méthodiste de père africain, débarqua à Badagry en septembre 1842 avec William de Graft, un prédicateur fanti, et la femme de celui-ci. À la fin de novembre, ils avaient une maison de mission et une chapelle, et le souverain d’Abeokuta les avait invités.",
+            "sources": [
+              "dacb-freeman"
+            ]
+          },
+          {
+            "text": "Henry Townsend, de la Church Missionary Society, quitta Freetown par la mer en novembre avec Andrew Wilhelm, l’un de ceux qui voulaient rentrer chez eux. À Badagry, il rencontra Freeman et les de Graft, qui revenaient d’Abeokuta.",
+            "sources": [
+              "dacb-townsend",
+              "dacb-wilhelm"
+            ]
+          },
+          {
+            "text": "Une autre mission naquit chez des presbytériens de Jamaïque, qui pressèrent leur Église en Écosse d’envoyer des gens en Afrique. Les premiers atteignirent Calabar en 1846.",
+            "sources": [
+              "dacb-slessor"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1857 à 1891",
+        "title": "L’évêque Crowther et le Niger",
+        "photo": "onitsha-all-saints",
+        "passages": [
+          {
+            "text": "Samuel Ajayi Crowther avait été vendu comme esclave dans son enfance. En 1857, il conduisit une nouvelle mission sur le Niger. Tout son personnel était africain, et la plupart venaient de Sierra Leone.",
+            "sources": [
+              "bu-crowther"
+            ]
+          },
+          {
+            "text": "Le 29 juin 1864, il fut consacré évêque dans la cathédrale de Canterbury.",
+            "sources": [
+              "cup-niger"
+            ]
+          },
+          {
+            "text": "Ses dernières années furent douloureuses. En 1890, un comité dirigé par des missionnaires européens passa outre à son autorité et suspendit des membres africains du clergé qu’il avait ordonnés, ainsi que son fils Dandeson, archidiacre. Crowther projeta dans le delta du Niger une Église qui subviendrait à ses propres besoins, et mourut le dernier jour de 1891, quelques semaines avant qu’elle ne commence.",
+            "sources": [
+              "dacb-crowther-e"
+            ]
+          },
+          {
+            "text": "En 2014, un service d’action de grâce et de repentance marqua les 150 ans de sa consécration épiscopale. L’archevêque de Canterbury exprima sa honte et son regret pour la façon dont l’Église l’avait traité.",
+            "sources": [
+              "cup-niger"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1888 à 1914",
+        "title": "Des Églises sous direction africaine",
+        "passages": [
+          {
+            "text": "Certains chrétiens de Lagos décidèrent de ne pas attendre que les missions partagent le pouvoir. En 1888, Mojola Agbebi et d’autres quittèrent la mission baptiste américaine et formèrent la Native Baptist Church, souvent considérée comme la première Église indépendante du Nigeria.",
+            "sources": [
+              "dacb-agbebi",
+              "bu-agbebi"
+            ]
+          },
+          {
+            "text": "L’United Native African Church suivit en 1891, et l’African Church Bethel en 1901. En 1913, ces Églises formèrent une union.",
+            "sources": [
+              "bu-agbebi",
+              "dacb-coker"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1885 aux années 1930",
+        "title": "L’est et le nord",
+        "passages": [
+          {
+            "text": "Des missionnaires catholiques du Saint-Esprit atteignirent Onitsha en 1885. Plus tard, l’évêque Joseph Shanahan et le souverain d’Onitsha, l’obi Okosi, ouvrirent ensemble de nombreuses écoles.",
+            "sources": [
+              "dacb-okosi",
+              "dacb-shanahan"
+            ]
+          },
+          {
+            "text": "À l’intérieur du pays, les premières tentatives coûtèrent des vies. Trois jeunes hommes fondèrent ce qui devint la Sudan Interior Mission, aujourd’hui la SIM. Deux d’entre eux, Walter Gowans et Thomas Kent, moururent en 1894. Une nouvelle équipe ouvrit une station à Patigi en 1902.",
+            "sources": [
+              "sim-history",
+              "dacb-bingham"
+            ]
+          },
+          {
+            "text": "Dans le nord, les autorités britanniques avaient promis aux émirs musulmans de ne pas toucher à leur religion, et elles tinrent les missions à l’écart de la plupart des émirats. Les règles se durcirent après 1906.",
+            "sources": [
+              "brill-north",
+              "cup-headway"
+            ]
+          },
+          {
+            "text": "Le docteur Walter Miller fut une exception. L’émir de Zaria l’invita, et il ouvrit une école dans la ville.",
+            "sources": [
+              "dacb-miller"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1930 à 1998",
+        "title": "Le réveil",
+        "passages": [
+          {
+            "text": "En 1930, Joseph Babalola, qui avait conduit un rouleau compresseur pour les travaux publics, prêcha et pria pour les malades à Ilesa. Les foules accoururent, et le réveil gagna Ibadan, Lagos, Abeokuta et au-delà. La Christ Apostolic Church en est issue.",
+            "sources": [
+              "dacb-babalola",
+              "dacb-babalola-d"
+            ]
+          },
+          {
+            "text": "Un autre réveil commença parmi les Igbos pendant la guerre civile de 1967 à 1970. Des jeunes de la Ligue pour la lecture de la Bible (Scripture Union) en étaient le cœur, et beaucoup de nouvelles Églises pentecôtistes en sortirent.",
+            "sources": [
+              "burgess-revival"
+            ]
+          },
+          {
+            "text": "Des réveils étudiants, dans les années 1960 et 1970, nourrirent aussi la croissance pentecôtiste. Le petit groupe de prière de Josiah Akindayomi était devenu la Redeemed Christian Church of God en 1952. C’est aujourd’hui l’une des Églises pentecôtistes qui grandissent le plus vite au monde.",
+            "sources": [
+              "pew-pentecostal-nigeria",
+              "dacb-akindayomi"
+            ]
+          },
+          {
+            "text": "En 1998, le pape Jean-Paul II béatifia le moine Cyprian Iwene Tansi, le premier Nigérian à recevoir cet honneur.",
+            "sources": [
+              "vatican-tansi"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1976 à aujourd’hui",
+        "title": "Une grande Église dans un pays divisé",
+        "photo": "lagos-cathedral-choir",
+        "passages": [
+          {
+            "text": "L’Association chrétienne du Nigeria fut formée en 1976 par les catholiques et les Églises protestantes historiques. En 1988, elle avait aussi accueilli des Églises pentecôtistes et des Églises fondées par des Africains.",
+            "sources": [
+              "pew-pentecostal-nigeria"
+            ]
+          },
+          {
+            "text": "À partir de 1999, plusieurs États du nord introduisirent la charia dans le droit pénal. À Kaduna, des protestations à ce sujet menèrent en février et en mai 2000 à des combats qui tuèrent au moins 2 000 personnes. Des chrétiens et des musulmans moururent, chaque camp compta ses propres morts, et il n’existe aucun total reconnu par tous.",
+            "sources": [
+              "hrw-nigeria-2013",
+              "hrw-kaduna-2003"
+            ]
+          },
+          {
+            "text": "En avril 2014, Boko Haram enleva 276 écolières dans l’État de Borno. La plupart venaient de familles de l’Église des Frères au Nigeria. Plus tard cette année-là, la même Église signala jusqu’à 96 000 membres déplacés.",
+            "sources": [
+              "cob-chibok",
+              "cob-newsline-2014"
+            ]
+          },
+          {
+            "text": "Pourtant, c’est aussi une Église qui envoie. Les agences missionnaires nigérianes comptent environ 15 600 missionnaires.",
+            "sources": [
+              "missio-nexus"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Samuel Ajayi Crowther",
+        "years": "Vers 1807 – 1891",
+        "text": "Vendu comme esclave dans son enfance, il devint linguiste, participa à la traduction de la Bible en yoruba et dirigea la mission du Niger comme évêque anglican.",
+        "source": "bu-crowther"
+      },
+      {
+        "name": "Mary Slessor",
+        "years": "1848 – 1915",
+        "text": "Une missionnaire écossaise de Calabar qui combattit la mise à mort des jumeaux nouveau-nés et sauva des centaines d’enfants.",
+        "source": "cup-slessor"
+      },
+      {
+        "name": "Mojola Agbebi",
+        "years": "1860 – 1917",
+        "text": "Un pasteur baptiste qui soutenait que les Églises africaines devaient être dirigées par des Africains, et qui participa à la fondation de la première du Nigeria.",
+        "source": "bu-agbebi"
+      },
+      {
+        "name": "Joseph Ayodele Babalola",
+        "years": "1904 – 1959",
+        "text": "Le prédicateur au centre du réveil de 1930, et l’un des fondateurs de la Christ Apostolic Church.",
+        "source": "dacb-babalola-d"
+      },
+      {
+        "name": "Joseph Shanahan",
+        "years": "1871 – 1943",
+        "text": "L’évêque irlandais qui bâtit l’Église catholique du sud-est grâce aux écoles de village.",
+        "source": "dacb-shanahan"
+      }
+    ]
   }
 }

@@ -222,6 +222,165 @@
           "topics": ["mission"]
         }
       ]
+    },
+    "fr": {
+      "name": "Brésil",
+      "finished": false,
+      "other_names": ["Brasil", "Brésilien", "Brésilienne", "Brésiliens"],
+      "headline": "Le Brésil a la deuxième population chrétienne du monde",
+      "summary": "Environ 168 millions de Brésiliens étaient chrétiens en 2020, soit quatre habitants sur cinq. Dans une enquête de 2024, 46 % des adultes étaient catholiques et 29 % protestants.",
+      "history": [
+        {
+          "label": "Années 1500",
+          "text": "Le jeune jésuite José de Anchieta arrive comme missionnaire. Il est canonisé en 2014.",
+          "source": "vatican-anchieta"
+        },
+        {
+          "label": "1810",
+          "text": "Les premières aumôneries anglicanes ouvrent, pour les étrangers.",
+          "source": "wcc-anglican-brazil"
+        },
+        {
+          "label": "1824",
+          "text": "Des colons allemands apportent l’Église luthérienne.",
+          "source": "wcc-lutheran-brazil"
+        },
+        {
+          "label": "1867",
+          "text": "Des communautés méthodistes commencent à prendre racine.",
+          "source": "wcc-methodist-brazil"
+        },
+        {
+          "label": "1891",
+          "text": "Une nouvelle constitution sépare l’Église et l’État.",
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "1903",
+          "text": "Des presbytériens brésiliens forment l’Église presbytérienne indépendante.",
+          "source": "wcc-ipib"
+        },
+        {
+          "label": "1910",
+          "text": "Un missionnaire italien fonde la Congrégation chrétienne, une Église pentecôtiste, parmi les immigrés de São Paulo.",
+          "topics": ["mission"],
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "1911",
+          "text": "Des missionnaires suédois fondent à Belém l’Église qui deviendra les Assemblées de Dieu.",
+          "topics": ["mission", "growth"],
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "1930",
+          "text": "L’Église méthodiste devient indépendante.",
+          "source": "wcc-methodist-brazil"
+        },
+        {
+          "label": "1955",
+          "text": "Manoel de Mello fonde Le Brésil pour le Christ. Il est le premier Brésilien à fonder une grande Église pentecôtiste.",
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "1977",
+          "text": "Edir Macedo fonde l’Église universelle du Royaume de Dieu.",
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "2007",
+          "text": "Frei Galvão devient le premier saint né au Brésil.",
+          "source": "vatican-galvao"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Le Brésil comptait environ 168 millions de chrétiens en 2020. Seuls les États-Unis en avaient davantage.",
+          "topics": ["growth"],
+          "source": "pew-global-change"
+        },
+        {
+          "text": "Dans une enquête de 2024, 46 % des adultes brésiliens étaient catholiques, 29 % protestants et 15 % sans religion.",
+          "topics": ["unity"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "13 % des adultes brésiliens ont été élevés dans la foi catholique et sont aujourd’hui protestants (2024).",
+          "topics": ["growth"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "98 % des adultes brésiliens croient en Dieu (2024).",
+          "topics": ["worship"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "76 % des adultes brésiliens prient au moins une fois par jour (2024).",
+          "topics": ["worship"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "79 % des adultes brésiliens disent que la religion est très importante dans leur vie (2024).",
+          "topics": ["worship"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "Même parmi les Brésiliens sans religion, 92 % croient en Dieu (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "Au recensement de 2010, 65 % des Brésiliens étaient catholiques, soit environ 123 millions de personnes.",
+          "source": "pew-brazil"
+        },
+        {
+          "text": "Les protestants sont passés de 15 % des Brésiliens au recensement de 2000 à 22 % en 2010.",
+          "topics": ["growth"],
+          "source": "pew-brazil"
+        },
+        {
+          "text": "21 % des adultes du Brésil n’ont plus la religion dans laquelle ils ont été élevés (2024).",
+          "source": "pew-switching"
+        },
+        {
+          "text": "Environ 28 millions d’habitants du Brésil étaient sans religion en 2020.",
+          "topics": ["growth"],
+          "source": "pew-global-change"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour la grande foi du Brésil. Demandez qu’elle grandisse en profondeur autant qu’en nombre."
+        },
+        {
+          "title": "Pour l’unité",
+          "text": "Priez pour que catholiques, pentecôtistes et autres protestants s’honorent les uns les autres, dans les familles comme dans la vie publique.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Pour les pauvres",
+          "text": "Priez pour les familles des quartiers pauvres des villes et des campagnes arides, et pour les églises qui les servent.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pour la paix dans les villes",
+          "text": "Priez pour les lieux marqués par les gangs et la violence, pour ceux qui sont en deuil et pour que les jeunes soient protégés.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pour les peuples autochtones",
+          "text": "Priez pour les chrétiens autochtones et leurs voisins, pour leurs terres et leurs langues, et pour la forêt où ils vivent."
+        },
+        {
+          "title": "Pour les dirigeants",
+          "text": "Priez pour des dirigeants honnêtes au gouvernement et dans l’Église, et pour que les chrétiens influents usent humblement de leur influence."
+        },
+        {
+          "title": "Pour ceux qui sont envoyés",
+          "text": "Des chrétiens brésiliens servent dans de nombreux pays. Priez pour leur sécurité, leurs familles et leur travail.",
+          "topics": ["mission"]
+        }
+      ]
     }
   }
 }

@@ -1,7 +1,9 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { m } from '#lib/paraglide/messages.js';
-	import { SITE_URL } from '#lib/site.ts';
+	import { languagesOfPage } from '#lib/languages.ts';
+	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
+	import { LISTED_LANGUAGES, SITE_URL } from '#lib/site.ts';
 
 	/** `listed`: may search engines list this page? Not until it has finished content to show.
 	 *  `published`: the date of a news story. */
@@ -14,13 +16,27 @@
 
 	const heading = $derived(title ?? m.site_name());
 	const address = $derived(SITE_URL + page.url.pathname);
+	const open = $derived(listed && LISTED_LANGUAGES.includes(getLocale()));
+	/** The same page in each language that search engines may list, this one included. */
+	const translations = $derived(
+		open
+			? languagesOfPage()
+					.filter((l) => LISTED_LANGUAGES.includes(l) && page.data.languages?.[l] !== false)
+					.map((l) => ({ l, href: SITE_URL + localizeHref(page.url.pathname, { locale: l }) }))
+			: []
+	);
 </script>
 
 <svelte:head>
 	<title>{title ? `${title} | ${m.site_name()}` : m.site_name()}</title>
 	{#if description}<meta name="description" content={description} />{/if}
-	{#if listed}
+	{#if open}
 		<link rel="canonical" href={address} />
+		{#if translations.length > 1}
+			{#each translations as { l, href } (l)}
+				<link rel="alternate" hreflang={l} {href} />
+			{/each}
+		{/if}
 	{:else}
 		<meta name="robots" content="noindex" />
 	{/if}

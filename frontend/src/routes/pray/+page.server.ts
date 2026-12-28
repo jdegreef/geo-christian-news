@@ -1,5 +1,6 @@
 import { fail } from '@sveltejs/kit';
 import { parseDay, utcDay } from '#lib/dates.svelte.ts';
+import { baseLocale, getLocale } from '#lib/paraglide/runtime.js';
 import { api, post } from '#lib/server/api.ts';
 import type { CountryPrayers, DayPrayer } from '#lib/types.ts';
 
@@ -14,6 +15,8 @@ export const load = async ({ fetch, url }) => {
 		api<CountryPrayers[]>(fetch, 'prayers/'),
 		api<{ open: boolean }>(fetch, 'subscribe/')
 	]);
+	// The daily email is written in English only.
+	email.open &&= getLocale() === baseLocale;
 	return { days, countries, email, today, chosen };
 };
 

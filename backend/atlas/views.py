@@ -41,7 +41,7 @@ from .models import (
 )
 from .photo_wall import Wall
 from .prayer_year import EPOCH, prayers_from
-from .search import KINDS, find
+from .search import KINDS, find, fold
 from .timeline import years_of
 
 logger = logging.getLogger(__name__)
@@ -61,6 +61,16 @@ TRADITIONS = {
 
 def _language(request) -> str:
     return request.query_params.get("language", "en")
+
+
+def _languages(rows) -> dict[str, bool]:
+    """The languages a page exists in, and whether each one is finished."""
+    return dict(rows.values_list("language", "finished"))
+
+
+def _by_name(texts) -> list:
+    """In the order of the alphabet, where "Égypte" comes before "Ghana"."""
+    return sorted(texts, key=lambda text: fold(text.name))
 
 
 def _source(source) -> dict:
@@ -354,7 +364,6 @@ def countries(request):
                 Chapter.objects.filter(country=OuterRef("country"), language=OuterRef("language"))
             )
         )
-        .order_by("name")
     )
     return Response(
         [
@@ -367,7 +376,7 @@ def countries(request):
                 "photo": photos.get(text.country_id),
                 "figures": [_figure(f) for f in text.country.figures.all()],
             }
-            for text in texts
+            for text in _by_name(texts)
         ]
     )
 
@@ -387,6 +396,7 @@ def country(request, slug):
             "headline": text.headline,
             "summary": text.summary,
             "finished": text.finished,
+            "languages": _languages(place.texts),
             "region": place.region_id
             and place.region.texts.filter(language=language)
             .values("name", slug=F("region__slug"))
@@ -428,6 +438,9 @@ def history(request, slug):
             "name": text.name,
             "summary": text.history_summary,
             "finished": text.finished,
+            "languages": _languages(
+                place.texts.filter(language__in=place.chapters.values("language"))
+            ),
             "chapters": [
                 {
                     "period": c.period,
@@ -494,6 +507,7 @@ def childrens_page(request, slug):
             "name": text.name,
             "in_sentence": prayer.in_sentence if prayer else text.name,
             "finished": page.finished,
+            "languages": _languages(place.childrens_pages),
             "photo": by_file.get(page.photo),
             "capital": page.capital,
             "capital_source": _source(page.capital_source),
@@ -653,6 +667,7 @@ def guide(request, key):
     return Response(
         {
             **_guide_card(found),
+            "languages": _languages(Guide.objects.filter(key=key)),
             "sections": [
                 {
                     "title": s.title,
@@ -734,6 +749,7 @@ def article(request, key):
     return Response(
         {
             **_article_card(found),
+            "languages": _languages(Article.objects.filter(key=key)),
             "photo": _borrowed_photo(found),
             "facts": [
                 {
@@ -772,9 +788,12 @@ def article(request, key):
                     "key", "title"
                 ),
                 **{
-                    kind: CountryText.objects.filter(country__in=here[kind], language=language)
-                    .order_by("name")
-                    .values("name", slug=F("country__slug"))
+                    kind: sorted(
+                        CountryText.objects.filter(
+                            country__in=here[kind], language=language
+                        ).values("name", slug=F("country__slug")),
+                        key=lambda place: fold(place["name"]),
+                    )
                     for kind in ("countries", "histories")
                 },
             },
@@ -824,6 +843,7 @@ def region(request, slug):
             "name": text.name,
             "in_sentence": text.in_sentence,
             "finished": text.finished,
+            "languages": _languages(text.region.texts),
             "view": text.region.view,
             "places": list(countries.values()),
             "population": total("population"),
@@ -870,7 +890,9 @@ def _facts_from(countries, language) -> list[dict]:
     ).select_related("source")
     return [
         {"country": _named(countries[e.country_id]), **_line(e)}
-        for e in sorted(entries, key=lambda e: (countries[e.country_id]["name"] or "", e.order))
+        for e in sorted(
+            entries, key=lambda e: (fold(countries[e.country_id]["name"] or ""), e.order)
+        )
         if countries[e.country_id]["has_page"]
     ]
 
@@ -936,7 +958,7 @@ def topic(request, slug):
 
     def by_country(rows, show):
         rows = [row for row in about(rows) if row.country_id in places]
-        rows.sort(key=lambda row: places[row.country_id]["name"])
+        rows.sort(key=lambda row: fold(places[row.country_id]["name"]))
         return [{"country": places[row.country_id], **show(row)} for row in rows]
 
     entries = Entry.objects.select_related("source")
@@ -944,6 +966,7 @@ def topic(request, slug):
     return Response(
         _topic(text, language)
         | {
+            "languages": _languages(text.topic.texts),
             "ranking": next(iter(_rankings([text.topic.measure], language)), None),
             "facts": by_country(entries.filter(kind=Entry.Kind.FACT), _line),
             "history": by_country(
@@ -972,7 +995,10 @@ def story(request, key):
     found = _stories(Story.objects.filter(key=key), _language(request))
     if not found:
         raise Http404
-    return Response(found[0])
+    # A story has no "finished" switch: none of them is in search engines yet.
+    published = Story.objects.filter(key=key, status=Story.Status.PUBLISHED)
+    languages = dict.fromkeys(published.values_list("language", flat=True), False)
+    return Response(found[0] | {"languages": languages})
 
 
 @api_view(["GET"])
@@ -1093,7 +1119,7 @@ def prayers(request):
                 "photo": photos.get(text.country_id),
                 "prayers": _prayers(text.country, language),
             }
-            for text in emails.praying_countries(language)
+            for text in _by_name(emails.praying_countries(language))
         ]
     )
 
@@ -1136,7 +1162,7 @@ def _is_short_number(text: str, digits: int) -> bool:
 def moments(request):
     """Every country's mission moments, for the countries that have some in this language."""
     language = _language(request)
-    texts = CountryText.objects.filter(language=language).select_related("country").order_by("name")
+    texts = CountryText.objects.filter(language=language).select_related("country")
     return Response(
         [
             {
@@ -1145,7 +1171,7 @@ def moments(request):
                 "finished": text.finished,
                 "moments": found,
             }
-            for text in texts
+            for text in _by_name(texts)
             if (found := _moments(text.country, language))
         ]
     )
@@ -1285,6 +1311,6 @@ def facts(request):
                 "finished": text.finished,
                 "facts": lines[text.country_id],
             }
-            for text in texts.select_related("country").order_by("name")
+            for text in _by_name(texts.select_related("country"))
         ]
     )
