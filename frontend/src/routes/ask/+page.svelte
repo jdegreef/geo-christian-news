@@ -1,4 +1,5 @@
 <script lang="ts">
+	import AskForm from '#lib/AskForm.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import { shortDate } from '#lib/dates.svelte.ts';
 	import { m } from '#lib/paraglide/messages.js';
@@ -33,24 +34,7 @@
 <div class="section col page">
 	<h1>{m.ask_title()}</h1>
 	<p class="lead">{m.ask_intro()}</p>
-	<!-- A plain form, so it works before scripts load and without them. -->
-	<form action={localizeHref('/ask')}>
-		{#key found.question}
-			<input
-				class="field"
-				type="search"
-				name="q"
-				required
-				minlength="2"
-				maxlength="100"
-				autocomplete="off"
-				aria-label={m.ask_label()}
-				placeholder={m.ask_label()}
-				value={found.question}
-			/>
-		{/key}
-		<button class="btn btn-solid">{m.ask_send()}</button>
-	</form>
+	<div class="form"><AskForm question={found.question} /></div>
 
 	<div role="status">
 		{#if found.question}
@@ -128,13 +112,8 @@
 		margin-block: 0.75rem 1.5rem;
 		font-size: 1.125rem;
 	}
-	form {
-		display: flex;
-		gap: 0.5rem;
+	.form {
 		margin-block-end: 1.5rem;
-	}
-	.field {
-		flex: 1;
 	}
 	.none {
 		margin-block-start: 0.5rem;

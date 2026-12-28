@@ -2,6 +2,7 @@
 	import CourseCards from '#lib/CourseCards.svelte';
 	import LinkCards from '#lib/LinkCards.svelte';
 	import PageHead from '#lib/PageHead.svelte';
+	import { READ } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 
@@ -24,6 +25,7 @@
 			label: m.learn_books({ n: String(books.length) })
 		}))
 	);
+	const read = READ.map(({ path, label, intro }) => ({ path, title: label(), summary: intro() }));
 </script>
 
 <PageHead title={m.learn_title()} description={m.learn_intro()} listed={false} />
@@ -44,8 +46,20 @@
 	</div>
 </section>
 
+<section class="section band" id="read">
+	<div class="col">
+		<div class="section-head">
+			<div>
+				<h2>{m.learn_pages()}</h2>
+				<p class="muted">{m.learn_pages_intro()}</p>
+			</div>
+		</div>
+		<LinkCards cards={read} />
+	</div>
+</section>
+
 {#if quizzes.length}
-	<section class="section band" id="quizzes">
+	<section class="section" id="quizzes">
 		<div class="col">
 			<div class="section-head">
 				<div>
@@ -59,7 +73,7 @@
 {/if}
 
 {#if sheets.length}
-	<section class="section" id="family">
+	<section class="section band" id="family">
 		<div class="col">
 			<div class="section-head">
 				<div>
@@ -74,7 +88,7 @@
 {/if}
 
 {#if lists.length}
-	<section class="section band" id="reading">
+	<section class="section" id="reading">
 		<div class="col">
 			<div class="section-head">
 				<div>
