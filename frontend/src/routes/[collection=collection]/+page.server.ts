@@ -4,5 +4,5 @@ import type { PlacedArticle } from '#lib/types.ts';
 
 export const load = async ({ fetch, params }) => {
 	const { kind } = COLLECTIONS.find((c) => c.path === `/${params.collection}`)!;
-	return { kind, articles: await api<PlacedArticle[]>(fetch, `articles/?kind=${kind}`) };
+	return { kind, articles: await api<PlacedArticle[]>(fetch, 'articles/', { kind }) };
 };
