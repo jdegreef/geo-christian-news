@@ -226,6 +226,8 @@ export interface Country extends CountryCard {
 	/** The first is the lead photo, at the top of the page. */
 	photos: Photo[];
 	articles: ArticleCard[];
+	/** Songs, customs and art from here, each on a page about worship. */
+	worship: (Titled & { page_key: string; page_title: string })[];
 	stories: Story[];
 }
 
@@ -311,16 +313,56 @@ export interface Titled {
 	title: string;
 }
 
-/** A page that explains the world church, as a list of guides shows it. */
-export interface GuideCard {
-	key: string;
-	kind: 'start' | 'tradition' | 'question';
-	title: string;
-	/** For a question, the short answer. */
+/** A page as a card that leads to it. */
+export interface PageCard extends Titled {
 	summary: string;
+	/** Search engines may list the page. */
 	finished: boolean;
 	/** One of our photos. `folder` is where its files are, under /photos. */
 	photo: (Photo & { folder: string }) | null;
+}
+
+/** A page that explains the world church. For a question, its summary is the short answer. */
+export interface GuideCard extends PageCard {
+	kind: 'start' | 'tradition' | 'question';
+}
+
+/** One song, custom or work of art on a page about worship. */
+export interface WorshipEntry extends Titled {
+	/** The heading it sits under. */
+	group: string;
+	place: string;
+	when: string;
+	countries: Named[];
+	photo: PageCard['photo'];
+	/** The words of a song that anyone may use. */
+	words: {
+		text: string;
+		language: string;
+		english: string;
+		note: string;
+		source: Source;
+	} | null;
+	passages: Passage[];
+}
+
+/** The Lord's Prayer in one language. `tag` is the language's web code. */
+export interface LordsPrayer {
+	tag: string;
+	rtl: boolean;
+	name: string;
+	own_name: string;
+	where: string;
+	text: string;
+	version: string;
+	rights: string;
+	source: Source;
+}
+
+/** A page on worship around the world. It has entries, or the Lord's Prayer in many languages. */
+export interface WorshipPage extends PageCard {
+	entries: WorshipEntry[];
+	prayers: LordsPrayer[];
 }
 
 export interface GuideChart {

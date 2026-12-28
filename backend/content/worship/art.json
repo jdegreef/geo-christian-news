@@ -1,0 +1,199 @@
+[
+  {
+    "key": "china-luke-hua",
+    "countries": [
+      "china"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "A Nativity in the snow",
+        "place": "Beijing, China",
+        "when": "1948",
+        "passages": [
+          {
+            "text": "From 1930 the art department of the Catholic University of Peking painted the Gospel in watercolour on silk. The government closed the university in 1952.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "In a hanging scroll by Luke Hua Xiaoxian, Mary and Joseph shelter in a cave among snowy mountains. Seven angels stand on wisps of cloud and play Chinese instruments.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "japan-watanabe",
+    "countries": [
+      "japan"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "Bible prints from cut paper",
+        "place": "Japan",
+        "when": "1913 to 1996",
+        "passages": [
+          {
+            "text": "Sadao Watanabe trained as a dyer of cloth and became a Christian at 17. He made prints with paper stencils and natural colours, and set out to tell the whole Bible in a Japanese way.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "In his Nativity of 1963 a long line of visitors winds over the hills to the child, and even a palm tree bends down.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "korea-kim-ki-chang",
+    "countries": [
+      "south-korea"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "The life of Christ in ink",
+        "place": "South Korea",
+        "when": "1952 to 1953",
+        "passages": [
+          {
+            "text": "Kim Ki-chang was a refugee from the Korean War when he painted 30 scenes from the life of Christ in ink and brush.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "Everyone wears the dress of old Korea. Mary has a hanbok and Joseph a wide horsehair hat, and it is women who come to the birth, with food and blankets.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "thailand-chinnawong",
+    "countries": [
+      "thailand"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "The Gospel in Thai colours",
+        "place": "Thailand",
+        "when": "Born 1959",
+        "passages": [
+          {
+            "text": "Sawai Chinnawong grew up in a Buddhist home and loved the paintings on temple walls. When he became a Christian, his pastor told him to give up that style.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "A year later a Christian artist from Sri Lanka assured him that Asian art could serve his faith. In his Nativity of 2004 the family rests in a roadside shelter and guests arrive on water buffalo.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "india-mughal",
+    "countries": [
+      "india"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "Mary at the Mughal court",
+        "place": "India",
+        "when": "1620 to 1630",
+        "passages": [
+          {
+            "text": "The Muslim emperor Jahangir invited Jesuits to his court and had his artists paint Christian subjects from the European prints they brought.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "In one painting Mary sits in a fine Mughal room, with rings on her fingers and an Indian mark on her forehead. The artist worked from a Flemish engraving.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "bali-turun",
+    "countries": [
+      "indonesia"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "Bethlehem in Bali",
+        "place": "Indonesia",
+        "when": "1958",
+        "passages": [
+          {
+            "text": "I Wayan Turun, a Hindu artist, painted this birth for two ministers who worked with the Christian Church of Bali.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "The child sleeps under a bamboo shelter in the forest. Farm workers come to see him, and so do bats, a monkey and cattle from the rice fields.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "syria-canteen",
+    "countries": [
+      "syria",
+      "iraq"
+    ],
+    "languages": {
+      "en": {
+        "group": "The Middle East",
+        "title": "The Gospel in silver",
+        "place": "Syria or northern Iraq",
+        "when": "About 1240 to 1250",
+        "passages": [
+          {
+            "text": "A large metal flask, now in Washington, shows Mary and her child among scenes from the life of Jesus. It was probably made for a Christian.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "Arabic words around the scenes wish the owner health and prosperity, and one of the wise men wears the fur hat of an emir.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

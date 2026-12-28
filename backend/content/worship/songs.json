@@ -1,0 +1,456 @@
+[
+  {
+    "key": "ntsikana-great-hymn",
+    "countries": [
+      "south-africa"
+    ],
+    "languages": {
+      "en": {
+        "group": "Africa",
+        "title": "The Great Hymn of Ntsikana",
+        "place": "South Africa",
+        "when": "About 1815 to 1821",
+        "passages": [
+          {
+            "text": "Ntsikana was a Xhosa singer, dancer and orator. His followers said that a vision, not a missionary, brought him to Christ. Afterwards he hummed a chant that grew into a hymn, and began to hold regular prayers.",
+            "sources": [
+              "dacb-ntsikana",
+              "dacb-ntsikana-d"
+            ]
+          },
+          {
+            "text": "He left four hymns, the first composed in Xhosa. The best known, “Ulo Thixo omkhulu”, praises the great God of heaven, and it is still found in hymn books today.",
+            "sources": [
+              "dacb-ntsikana",
+              "dacb-ntsikana-d"
+            ]
+          },
+          {
+            "text": "John Knox Bokwe, one of the most celebrated Xhosa hymn writers, later set it to music. He also helped to publish the first Xhosa hymn book, in 1884.",
+            "sources": [
+              "dacb-bokwe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "nkosi-sikelel-iafrika",
+    "countries": [
+      "south-africa"
+    ],
+    "languages": {
+      "en": {
+        "group": "Africa",
+        "title": "Nkosi Sikelel’ iAfrika",
+        "place": "South Africa",
+        "when": "1897",
+        "passages": [
+          {
+            "text": "Enoch Sontonga, a teacher at a Methodist mission school, composed it in 1897 and wrote the first stanza in Xhosa as a hymn. The poet Samuel Mqhayi added seven more.",
+            "sources": [
+              "za-anthem"
+            ]
+          },
+          {
+            "text": "It became a popular church hymn, then an anthem at political meetings. Under apartheid people sang it as an act of defiance. A shortened version is now part of the national anthem.",
+            "sources": [
+              "za-anthem"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "yared",
+    "countries": [
+      "ethiopia"
+    ],
+    "languages": {
+      "en": {
+        "group": "Africa",
+        "title": "The chants of Yared",
+        "place": "Ethiopia",
+        "when": "500s",
+        "passages": [
+          {
+            "text": "Yared, a deacon born near Aksum, is remembered as Ethiopia’s first composer of church music. Before him, it seems, worship was murmured in a low voice.",
+            "sources": [
+              "dacb-yared"
+            ]
+          },
+          {
+            "text": "He is credited with three modes of chant, ge’ez, ’ezel and araray. The Ethiopian Church still uses them, with hymns that cover the whole year.",
+            "sources": [
+              "dacb-yared"
+            ]
+          },
+          {
+            "text": "Tradition says that he was a poor pupil until he watched a caterpillar try again and again to climb a tree, and at last succeed.",
+            "sources": [
+              "dacb-yared"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "ransome-kuti",
+    "countries": [
+      "nigeria"
+    ],
+    "languages": {
+      "en": {
+        "group": "Africa",
+        "title": "The songs of Josiah Ransome-Kuti",
+        "place": "Nigeria",
+        "when": "About 1900 to 1930",
+        "passages": [
+          {
+            "text": "Josiah Jesse Ransome-Kuti was a music teacher before he became an Anglican priest among the Egba Yoruba. He drew on African history and customs in his work, and his music brought people to church.",
+            "sources": [
+              "dacb-ransome-kuti-j"
+            ]
+          },
+          {
+            "text": "He composed and sang many songs of his own people’s kind to share Christian belief. Several were recorded for the gramophone and gathered into hymn books.",
+            "sources": [
+              "dacb-ransome-kuti-j"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "chinula",
+    "countries": [
+      "malawi"
+    ],
+    "languages": {
+      "en": {
+        "group": "Africa",
+        "title": "The hymns of Charles Chinula",
+        "place": "Malawi",
+        "when": "About 1930",
+        "passages": [
+          {
+            "text": "Charles Chidongo Chinula, a Presbyterian minister, was suspended in 1930 for a wrong he admitted. In that time he read The Pilgrim’s Progress as his own story, and translated it into Tumbuka.",
+            "sources": [
+              "dacb-chinula"
+            ]
+          },
+          {
+            "text": "While he worked on it he wrote 21 hymns about his own struggles. In one, he walks the same hard road as the pilgrim.",
+            "sources": [
+              "dacb-chinula"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "makanzu",
+    "countries": [
+      "dr-congo"
+    ],
+    "languages": {
+      "en": {
+        "group": "Africa",
+        "title": "The hymns of Makanzu",
+        "place": "DR Congo",
+        "when": "1900s",
+        "passages": [
+          {
+            "text": "Makanzu was a leading evangelist of the Church of Christ in Congo. A bell called his household to worship every evening, and he loved to sing.",
+            "sources": [
+              "dacb-makanzu"
+            ]
+          },
+          {
+            "text": "He wrote several hymns of his own. One, in Kikongo, says that he wants to forgive his neighbour.",
+            "sources": [
+              "dacb-makanzu"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "canaan-hymns",
+    "countries": [
+      "china"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "The Canaan Hymns",
+        "place": "China",
+        "when": "From about 1990",
+        "passages": [
+          {
+            "text": "Lü Xiaomin was a young farmer with no musical training when a tune came to her in the night, after a meeting of a house church. It became her first hymn, “Bring Your Joy”.",
+            "sources": [
+              "ct-lu-xiaomin"
+            ]
+          },
+          {
+            "text": "There are now more than 2,200 Canaan Hymns, simple words set to tunes like Chinese folk songs. Believers first shared them on cassette tapes, and travelling preachers carried them to other provinces.",
+            "sources": [
+              "ct-lu-xiaomin"
+            ]
+          },
+          {
+            "text": "In 2002 the composer An-lun Huang wrote full scores for them, and they spread further among Chinese churches at home and abroad.",
+            "sources": [
+              "ct-lu-xiaomin"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "ephrem",
+    "countries": [
+      "turkey"
+    ],
+    "languages": {
+      "en": {
+        "group": "The Middle East",
+        "title": "The hymns of Ephrem the Syrian",
+        "place": "Nisibis and Edessa, now in Turkey",
+        "when": "300s",
+        "passages": [
+          {
+            "text": "Ephrem, a deacon, taught the faith in Syriac poetry and song. He loved pictures that seem to contradict each other: at Christmas the Word falls silent, and the one who feeds all goes hungry.",
+            "sources": [
+              "vatican-ephrem"
+            ]
+          },
+          {
+            "text": "He died in Edessa in 373 of a disease he caught while he cared for people with the plague.",
+            "sources": [
+              "vatican-ephrem"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "romanus",
+    "countries": [
+      "syria",
+      "turkey"
+    ],
+    "languages": {
+      "en": {
+        "group": "The Middle East",
+        "title": "The sung sermons of Romanus",
+        "place": "Syria and Constantinople",
+        "when": "500s",
+        "passages": [
+          {
+            "text": "Romanus the Melodist was born in what is now Homs, in Syria. The story goes that he dreamed Mary gave him a scroll to swallow. He woke on Christmas Day and began to sing: “Today the Virgin gives birth to the Transcendent.”",
+            "sources": [
+              "vatican-romanus"
+            ]
+          },
+          {
+            "text": "He preached in song, in simple Greek, and the people joined in a refrain at the end of each verse. Eighty-nine of these hymns bear his name. Tradition says he wrote a thousand.",
+            "sources": [
+              "vatican-romanus"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "canticle-of-the-creatures",
+    "countries": [
+      "italy"
+    ],
+    "languages": {
+      "en": {
+        "group": "Europe",
+        "title": "The Canticle of the Creatures",
+        "place": "Italy",
+        "when": "1224",
+        "passages": [
+          {
+            "text": "Francis of Assisi wrote it two years before he died. It gives praise for sun and moon, wind and water, in 23 verses.",
+            "sources": [
+              "vn-canticle"
+            ]
+          },
+          {
+            "text": "It is one of the oldest works in Italian literature.",
+            "sources": [
+              "vn-canticle"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "tu-scendi-dalle-stelle",
+    "countries": [
+      "italy"
+    ],
+    "words": {
+      "language": "it",
+      "text": "Tu scendi dalle stelle, o Re del cielo,\ne vieni in una grotta al freddo e al gelo.",
+      "source": "vn-tu-scendi-it"
+    },
+    "languages": {
+      "en": {
+        "group": "Europe",
+        "title": "Tu scendi dalle stelle",
+        "place": "Italy",
+        "when": "1700s",
+        "words_english": "You come down from the stars, O King of heaven,\nand come to a cave in the cold and the frost.",
+        "words_note": "The opening lines, by Alphonsus Liguori (1696 to 1787)",
+        "passages": [
+          {
+            "text": "Alphonsus Liguori, a bishop and saint, wrote “You come down from the stars”, one of Italy’s most popular Christmas carols.",
+            "sources": [
+              "vn-tu-scendi"
+            ]
+          },
+          {
+            "text": "One singer remembers how he sang it with his mother at midnight every Christmas Eve, kissed a figure of the baby Jesus, and laid it in the manger.",
+            "sources": [
+              "vn-tu-scendi"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "silent-night",
+    "countries": [
+      "austria"
+    ],
+    "languages": {
+      "en": {
+        "group": "Europe",
+        "title": "Silent Night",
+        "place": "Austria",
+        "when": "1818",
+        "passages": [
+          {
+            "text": "Joseph Mohr wrote the words and Franz Xaver Gruber the tune. It has been translated into about 140 languages.",
+            "sources": [
+              "lwf-silent-night"
+            ]
+          },
+          {
+            "text": "At Christmas 2020, when a lockdown closed many church doors, Lutheran bishops in northern Germany asked people to sing it from balconies, windows and doors at eight in the evening.",
+            "sources": [
+              "lwf-silent-night"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "amazing-grace",
+    "countries": [
+      "united-kingdom"
+    ],
+    "words": {
+      "language": "en",
+      "text": "Amazing grace, how sweet the sound,\nthat saved a wretch like me.",
+      "source": "ct-newton"
+    },
+    "languages": {
+      "en": {
+        "group": "Europe",
+        "title": "Amazing Grace",
+        "place": "England",
+        "when": "About 1770",
+        "words_note": "The opening lines, by John Newton (1725 to 1807)",
+        "passages": [
+          {
+            "text": "John Newton had been the captain of slave ships. He came to hate the trade, became a minister at Olney, and wrote a new hymn for almost every week’s prayer meeting.",
+            "sources": [
+              "ct-newton"
+            ]
+          },
+          {
+            "text": "This is the most famous of them. In 1787 he wrote against the slave trade, “a business at which my heart now shudders”.",
+            "sources": [
+              "ct-newton"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "spirituals",
+    "countries": [
+      "united-states"
+    ],
+    "languages": {
+      "en": {
+        "group": "The Americas",
+        "title": "The spirituals",
+        "place": "United States",
+        "when": "Before 1865",
+        "passages": [
+          {
+            "text": "Most enslaved people in the American South could not read the Bible, so they learned and explained it in songs, the spirituals.",
+            "sources": [
+              "ct-slave-religion"
+            ]
+          },
+          {
+            "text": "Some songs had a second use. “Steal Away to Jesus” could tell people that a secret prayer meeting would be held that night. Those caught at one could be flogged.",
+            "sources": [
+              "ct-slave-religion"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "lift-every-voice",
+    "countries": [
+      "united-states"
+    ],
+    "languages": {
+      "en": {
+        "group": "The Americas",
+        "title": "Lift Every Voice and Sing",
+        "place": "United States",
+        "when": "1900",
+        "passages": [
+          {
+            "text": "Two brothers made this hymn in 1900. James Weldon Johnson wrote the words and J. Rosamond Johnson the music.",
+            "sources": [
+              "ct-lift-every-voice"
+            ]
+          },
+          {
+            "text": "For more than a century Black churches, schools and marches have sung it as a prayer of thanks and endurance, and many call it the Black national anthem.",
+            "sources": [
+              "ct-lift-every-voice"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

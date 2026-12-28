@@ -1,0 +1,81 @@
+[
+  {
+    "key": "filipino-christmas",
+    "countries": [
+      "philippines"
+    ],
+    "photo": "philippines/manila-cathedral-christmas",
+    "languages": {
+      "en": {
+        "group": "Christmas tables",
+        "title": "Rice cakes after church",
+        "place": "Philippines",
+        "when": "September to Christmas",
+        "passages": [
+          {
+            "text": "The Christmas season starts in September in the Philippines. Street sellers bake bibingka, a coconut rice cake, and puto bumbong, a purple one.",
+            "sources": [
+              "ct-simbang-gabi"
+            ]
+          },
+          {
+            "text": "On Christmas Eve families share a round ham cured with honey, a ball of cheese, young coconut salad and chestnuts.",
+            "sources": [
+              "ct-simbang-gabi"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "ethiopia-fasts",
+    "countries": [
+      "ethiopia"
+    ],
+    "languages": {
+      "en": {
+        "group": "Fasts and Easter tables",
+        "title": "A year of fasting",
+        "place": "Ethiopia",
+        "when": "Most of the year",
+        "passages": [
+          {
+            "text": "The Ethiopian Orthodox Church has seven official fasts. They include every Wednesday and Friday, Lent, and the eves of Christmas and Epiphany.",
+            "sources": [
+              "wcc-ethiopian"
+            ]
+          },
+          {
+            "text": "The weekly fast stops for the 50 days after Easter.",
+            "sources": [
+              "wcc-ethiopian"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "coptic-fasts",
+    "countries": [
+      "egypt"
+    ],
+    "languages": {
+      "en": {
+        "group": "Fasts and Easter tables",
+        "title": "Five great fasts",
+        "place": "Egypt",
+        "when": "Through the year",
+        "passages": [
+          {
+            "text": "Coptic Christians keep five main fasts, among them Lent, a fast before Christmas and a fast of the Virgin. Wednesdays and Fridays are fast days too, except between Easter and Pentecost.",
+            "sources": [
+              "wcc-coptic"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

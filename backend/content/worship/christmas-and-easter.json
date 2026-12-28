@@ -1,0 +1,141 @@
+[
+  {
+    "key": "simbang-gabi",
+    "countries": [
+      "philippines"
+    ],
+    "photo": "philippines/ibaan-simbang-gabi",
+    "languages": {
+      "en": {
+        "group": "Christmas",
+        "title": "Nine services before dawn",
+        "place": "Philippines",
+        "when": "16 to 24 December",
+        "passages": [
+          {
+            "text": "For nine days before Christmas, Catholics in the Philippines go to Mass at dawn. The custom is called Simbang Gabi. Under Spanish rule it began as early as four in the morning, so that farmers could pray before work.",
+            "sources": [
+              "ct-simbang-gabi"
+            ]
+          },
+          {
+            "text": "Three Methodist churches keep it too, often with bread and coffee afterwards. Other Protestants leave it aside, because it began as a devotion to Mary or because Scripture does not ask for it.",
+            "sources": [
+              "ct-simbang-gabi"
+            ]
+          },
+          {
+            "text": "Filipinos have carried it abroad. In December 2026 several thousand people came to keep it at St Peter’s in Rome.",
+            "sources": [
+              "vn-simbang-gabi"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "greccio",
+    "countries": [
+      "italy"
+    ],
+    "languages": {
+      "en": {
+        "group": "Christmas",
+        "title": "The living crib",
+        "place": "Greccio, Italy",
+        "when": "Christmas, since 1223",
+        "passages": [
+          {
+            "text": "In 1223 Francis of Assisi asked a man called John to prepare a manger with hay, an ox and a donkey. He wanted to see with his own eyes how the child of Bethlehem had lain.",
+            "sources": [
+              "vatican-greccio"
+            ]
+          },
+          {
+            "text": "Friars and people from the farms came with flowers and torches, and a priest celebrated the Eucharist over the manger. There were no statues. Christmas cribs in homes, schools and squares look back to that night.",
+            "sources": [
+              "vatican-greccio"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "poland-oplatek",
+    "countries": [
+      "poland"
+    ],
+    "languages": {
+      "en": {
+        "group": "Christmas",
+        "title": "Sharing the wafer",
+        "place": "Poland",
+        "when": "Christmas Eve",
+        "passages": [
+          {
+            "text": "On Christmas Eve, Polish families read the Gospel, pray, break a thin wafer called opłatek with one another, and sing carols. John Paul II kept the custom in his rooms at the Vatican.",
+            "sources": [
+              "vn-polish-christmas"
+            ]
+          },
+          {
+            "text": "He also brought a Polish habit to St Peter’s Square, which had its first Christmas tree in 1982.",
+            "sources": [
+              "vn-polish-christmas"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "bethlehem",
+    "countries": [
+      "palestine"
+    ],
+    "languages": {
+      "en": {
+        "group": "Christmas",
+        "title": "The road to Bethlehem",
+        "place": "Bethlehem, West Bank",
+        "when": "24 December",
+        "passages": [
+          {
+            "text": "Each Christmas the Latin Patriarch travels in procession from Jerusalem to Bethlehem, where he is met in Manger Square, in front of the Church of the Nativity.",
+            "sources": [
+              "vn-bethlehem-2025"
+            ]
+          },
+          {
+            "text": "For two years, during the war in Gaza, the town put up no tree and held no festivities. They came back in December 2025.",
+            "sources": [
+              "vn-bethlehem-2025"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "date-of-easter",
+    "countries": [],
+    "languages": {
+      "en": {
+        "group": "Holy Week and Easter",
+        "title": "Why Easter has two dates",
+        "place": "Worldwide",
+        "when": "March to May",
+        "passages": [
+          {
+            "text": "Most Western churches work out Easter with the Gregorian calendar. Orthodox churches still use the older Julian calendar to find the spring equinox and the full moon after it, so their Easter usually comes on another day.",
+            "sources": [
+              "wcc-easter-date"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

@@ -42,6 +42,9 @@ const PAGES = [
 	'/spread',
 	'/topics',
 	'/topics/persecution',
+	'/worship',
+	'/worship/songs',
+	'/worship/lords-prayer',
 	'/countries/atlantis'
 ];
 

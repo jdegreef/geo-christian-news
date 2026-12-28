@@ -27,6 +27,7 @@ from atlas.models import (
     Guide,
     GuidePassage,
     GuideSection,
+    LordsPrayer,
     Milestone,
     Passage,
     Person,
@@ -41,6 +42,9 @@ from atlas.models import (
     Topic,
     TopicText,
     WorldFigure,
+    WorshipEntry,
+    WorshipPage,
+    WorshipPassage,
 )
 
 CONTENT = settings.BASE_DIR / "content"
@@ -75,10 +79,12 @@ class Command(BaseCommand):
             self.load_history(path.stem, country)
             self.load_childrens_page(path.stem, country)
         self.load_photos("home", None)
+        self.load_photos("worship", None, "worship")
         self.load_prayer_year(read(CONTENT / "prayer-year.json"))
         self.load_milestones(read(CONTENT / "spread.json"))
         self.load_guides()
         self.load_articles()
+        self.load_worship()
 
         created = sum(
             self.load_story(path.stem, read(path))
@@ -211,13 +217,13 @@ class Command(BaseCommand):
                 for place, slug in enumerate(written)
             )
 
-    def load_photos(self, name, country):
-        """Photos of a country, or of the home page if `country` is None."""
+    def load_photos(self, name, country, folder=""):
+        """Photos of a country, or, if `country` is None, of a set or the home page."""
         path = CONTENT / "photos" / f"{name}.json"
-        Photo.objects.filter(country=country).delete()
+        Photo.objects.filter(country=country, folder=folder).delete()
         for order, fields in enumerate(read(path) if path.exists() else []):
             texts = fields.pop("languages")
-            photo = Photo.objects.create(country=country, order=order, **fields)
+            photo = Photo.objects.create(country=country, folder=folder, order=order, **fields)
             PhotoText.objects.bulk_create(
                 PhotoText(photo=photo, language=language, **text)
                 for language, text in texts.items()
@@ -310,6 +316,53 @@ class Command(BaseCommand):
             GuidePassage.objects.create(
                 section=section, order=place, text=passage["text"], source=first
             ).also.set(also)
+
+    def load_worship(self):
+        """Worship around the world: its pages in order, and what each one holds."""
+        countries = {c.slug: c for c in Country.objects.all()}
+        WorshipPage.objects.all().delete()
+        for order, (key, data) in enumerate(read(CONTENT / "worship.json").items()):
+            rows = read(CONTENT / "worship" / f"{key}.json")
+            for language, fields in data["languages"].items():
+                page = WorshipPage.objects.create(
+                    key=key, language=language, order=order, photo=data["photo"], **fields
+                )
+                load = self.load_lords_prayer if key == "lords-prayer" else self.load_worship_entry
+                for place, row in enumerate(r for r in rows if language in r["languages"]):
+                    load(page, place, row, countries)
+
+    def load_worship_entry(self, page, order, row, countries):
+        text = dict(row["languages"][page.language])
+        passages, words = text.pop("passages"), row.get("words", {})
+        entry = WorshipEntry.objects.create(
+            page=page,
+            key=row["key"],
+            order=order,
+            photo=row.get("photo", ""),
+            words=words.get("text", ""),
+            words_language=words.get("language", ""),
+            words_source=self.sources[words["source"]] if words else None,
+            **text,
+        )
+        entry.countries.set([countries[slug] for slug in row["countries"]])
+        for place, passage in enumerate(passages):
+            first, *also = [self.sources[key] for key in passage["sources"]]
+            WorshipPassage.objects.create(
+                entry=entry, order=place, text=passage["text"], source=first
+            ).also.set(also)
+
+    def load_lords_prayer(self, page, order, row, countries):
+        LordsPrayer.objects.create(
+            page=page,
+            order=order,
+            source=self.sources[row["source"]],
+            **{
+                name: value
+                for name, value in row.items()
+                if name in ("tag", "rtl", "own_name", "text", "version", "rights")
+            },
+            **row["languages"][page.language],
+        )
 
     def load_articles(self):
         """Articles on people, churches, places and more: one file for each."""

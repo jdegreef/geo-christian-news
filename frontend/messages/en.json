@@ -479,5 +479,16 @@
 	"topic_see_literacy": "See where many people can’t read",
 	"topic_see_tradition": "Browse countries by tradition",
 	"topic_see_pray": "Today’s prayer",
-	"search_topic": "Topics and regions"
+	"search_topic": "Topics and regions",
+	"worship_title": "Worship around the world",
+	"worship_intro": "How Christians in many countries sing, pray, paint, feast and keep Christmas and Easter.",
+	"worship_all": "More on worship around the world",
+	"worship_country": "How {name} worships",
+	"worship_meaning": "In English",
+	"worship_words": "The words",
+	"worship_find": "Find a language or place",
+	"worship_found": "Languages: {n}",
+	"worship_none": "No language here matches that.",
+	"worship_rights": "{version}. {rights}.",
+	"search_worship": "Worship"
 }

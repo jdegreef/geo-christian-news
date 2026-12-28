@@ -3,7 +3,7 @@ import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 import type { CountryCard, Figure, Place } from '#lib/types.ts';
 
 export type Kind =
-	'country' | 'guide' | 'article' | 'topic' | 'story' | 'fact' | 'history' | 'prayer';
+	'country' | 'guide' | 'worship' | 'article' | 'topic' | 'story' | 'fact' | 'history' | 'prayer';
 
 /** A piece of text; `mark` says it matched the search. */
 export interface Run {
@@ -13,7 +13,7 @@ export interface Run {
 
 export interface Hit {
 	type: Kind;
-	/** Null for a guide, an article, a region or a topic, which are about no single country. */
+	/** Null for a guide, an article, a custom, a region or a topic, which are about no single country. */
 	country: Place | null;
 	/** A page under the country's own, or '' for its own. For a story, or with no country, the whole address. */
 	page: string;
@@ -40,6 +40,7 @@ export const kinds: { type: Kind; label: () => string }[] = [
 	{ type: 'country', label: m.search_country },
 	{ type: 'guide', label: m.search_guide },
 	{ type: 'article', label: m.search_article },
+	{ type: 'worship', label: m.search_worship },
 	{ type: 'topic', label: m.search_topic },
 	{ type: 'story', label: m.search_story },
 	{ type: 'fact', label: m.search_fact },
@@ -57,7 +58,7 @@ export const countryHref = (slug: string, anchor = '', page = '') =>
 export const hitHref = (hit: Hit) =>
 	hit.country && hit.type !== 'story'
 		? countryHref(hit.country.slug, hit.anchor, hit.page)
-		: localizeHref(`/${hit.page}`);
+		: localizeHref(`/${hit.page}`) + (hit.anchor && `#${hit.anchor}`);
 
 export function searchHref(q: string, type?: Kind, limit?: number) {
 	const params = new URLSearchParams({ q });

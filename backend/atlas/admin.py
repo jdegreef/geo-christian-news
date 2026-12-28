@@ -24,6 +24,7 @@ from .models import (
     GuidePassage,
     GuideSection,
     Lead,
+    LordsPrayer,
     Milestone,
     Passage,
     Person,
@@ -31,6 +32,9 @@ from .models import (
     Source,
     Story,
     StoryLink,
+    WorshipEntry,
+    WorshipPage,
+    WorshipPassage,
 )
 
 
@@ -276,3 +280,36 @@ class LeadAdmin(admin.ModelAdmin):
 class MilestoneAdmin(admin.ModelAdmin):
     list_display = ["when", "place", "text", "language", "source"]
     list_filter = ["language", "faded"]
+
+
+class WorshipEntryInline(admin.TabularInline):
+    model = WorshipEntry
+    extra = 0
+    fields = ["order", "title", "place"]
+    show_change_link = True
+
+
+@admin.register(WorshipPage)
+class WorshipPageAdmin(admin.ModelAdmin):
+    list_display = ["title", "language", "finished"]
+    # A deploy would undo a change made here; the content file is where to set it.
+    readonly_fields = ["finished"]
+    inlines = [WorshipEntryInline]
+
+
+class WorshipPassageInline(admin.StackedInline):
+    model = WorshipPassage
+    extra = 0
+
+
+@admin.register(WorshipEntry)
+class WorshipEntryAdmin(admin.ModelAdmin):
+    list_display = ["title", "place", "page"]
+    list_filter = ["page"]
+    autocomplete_fields = ["countries"]
+    inlines = [WorshipPassageInline]
+
+
+@admin.register(LordsPrayer)
+class LordsPrayerAdmin(admin.ModelAdmin):
+    list_display = ["name", "own_name", "version", "rights"]

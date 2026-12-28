@@ -6,7 +6,7 @@ from urllib.parse import urljoin
 from django.core.exceptions import ValidationError
 from django.core.validators import validate_email
 from django.db import connection
-from django.db.models import Exists, F, OuterRef
+from django.db.models import Exists, F, OuterRef, Q
 from django.http import Http404
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
@@ -32,6 +32,7 @@ from .models import (
     Story,
     TopicText,
     WorldFigure,
+    WorshipPage,
 )
 from .prayer_year import EPOCH, prayers_from
 from .search import KINDS, find
@@ -131,8 +132,9 @@ def _photo(text) -> dict:
 
 def _photos(country, language) -> list[dict]:
     """A country's photos, or the home page's if `country` is None."""
+    photos = Photo.objects.filter(country=country, folder="")
     texts = (
-        PhotoText.objects.filter(photo__in=Photo.objects.filter(country=country), language=language)
+        PhotoText.objects.filter(photo__in=photos, language=language)
         .select_related("photo")
         .order_by("photo__order")
     )
@@ -279,6 +281,9 @@ def country(request, slug):
             "photos": _photos(place, language),
             "stories": _stories(place.stories, language)[:10],
             "articles": [_article_card(a) for a in place.articles.filter(language=language)],
+            "worship": place.worship.filter(page__language=language)
+            .order_by("page__order", "order")
+            .values("key", "title", page_key=F("page__key"), page_title=F("page__title")),
         }
     )
 
@@ -482,17 +487,14 @@ def _passage(passage, linker, seen) -> dict:
     }
 
 
-def _borrowed_photo(page) -> dict | None:
+def _borrowed_photo(page, language=None) -> dict | None:
     """A guide or article borrows one of our photos. ``folder`` says where its file is."""
     if not page.photo:
         return None
     folder, file = page.photo.split("/")
-    texts = PhotoText.objects.filter(language=page.language, photo__file=file)
-    text = (
-        texts.filter(photo__country=None)
-        if folder == "home"
-        else texts.filter(photo__country__slug=folder)
-    )
+    texts = PhotoText.objects.filter(language=language or page.language, photo__file=file)
+    shared = Q(photo__country=None, photo__folder="" if folder == "home" else folder)
+    text = texts.filter(shared | Q(photo__country__slug=folder))
     text = text.select_related("photo").first()
     return {**_photo(text), "folder": folder} if text else None
 
@@ -627,6 +629,72 @@ def article(request, key):
                 },
             },
             "stories": _stories(Story.objects.filter(pk__in=stories), language)[:5],
+        }
+    )
+
+
+def _worship_card(page) -> dict:
+    return {
+        "key": page.key,
+        "title": page.title,
+        "summary": page.summary,
+        "finished": page.finished,
+        "photo": _borrowed_photo(page),
+    }
+
+
+@api_view(["GET"])
+def worship(request):
+    """The pages on worship around the world, in order."""
+    pages = WorshipPage.objects.filter(language=_language(request))
+    return Response([_worship_card(page) for page in pages])
+
+
+@api_view(["GET"])
+def worship_page(request, key):
+    """One page in full: its entries, every passage sourced, or the Lord's Prayer."""
+    page = WorshipPage.objects.filter(key=key, language=_language(request)).first()
+    if page is None:
+        raise Http404
+    linker, seen, names = Linker(page.language), set(), _names(page.language)
+    entries = page.entries.select_related("words_source").prefetch_related(
+        "countries", "passages__source", "passages__also"
+    )
+    return Response(
+        {
+            **_worship_card(page),
+            "entries": [
+                {
+                    **{name: getattr(e, name) for name in ("key", "group", "title", "place")},
+                    "when": e.when,
+                    # Only countries with a page of their own to go on to.
+                    "countries": [
+                        {"slug": c.slug, "name": names[c.pk]}
+                        for c in e.countries.all()
+                        if c.pk in names
+                    ],
+                    "photo": _borrowed_photo(e, page.language),
+                    "words": {
+                        "text": e.words,
+                        "language": e.words_language,
+                        "english": e.words_english,
+                        "note": e.words_note,
+                        "source": _source(e.words_source),
+                    }
+                    if e.words
+                    else None,
+                    "passages": [_passage(p, linker, seen) for p in e.passages.all()],
+                }
+                for e in entries
+            ],
+            "prayers": [
+                {
+                    **{name: getattr(p, name) for name in ("tag", "rtl", "name", "own_name")},
+                    **{name: getattr(p, name) for name in ("where", "text", "version", "rights")},
+                    "source": _source(p.source),
+                }
+                for p in page.prayers.select_related("source")
+            ],
         }
     )
 

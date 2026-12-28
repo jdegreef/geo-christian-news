@@ -24,6 +24,8 @@ urlpatterns = [
     path("children/", views.childrens_pages),
     path("guides/", views.guides),
     path("guides/<slug:key>/", views.guide),
+    path("worship/", views.worship),
+    path("worship/<slug:key>/", views.worship_page),
     path("articles/", views.articles),
     path("articles/<slug:key>/", views.article),
     path("news/", views.news),

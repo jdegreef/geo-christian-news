@@ -1,0 +1,52 @@
+{
+  "songs": {
+    "photo": "home/nigeria-cathedral-choir",
+    "languages": {
+      "en": {
+        "title": "Hymns and songs from every nation",
+        "summary": "Chants, carols, spirituals and choruses from many countries, and the stories of the people who first sang them.",
+        "finished": false
+      }
+    }
+  },
+  "christmas-and-easter": {
+    "photo": "home/canada-easter-candles",
+    "languages": {
+      "en": {
+        "title": "Christmas and Easter around the world",
+        "summary": "How Christians in many countries keep the birth, death and resurrection of Jesus.",
+        "finished": false
+      }
+    }
+  },
+  "art": {
+    "photo": "ethiopia/lake-tana-mural",
+    "languages": {
+      "en": {
+        "title": "Christian art and icons by region",
+        "summary": "Icons, carvings, prints and paintings in which Christians have told the Gospel in the style of their own people.",
+        "finished": false
+      }
+    }
+  },
+  "feasts": {
+    "photo": "philippines/manila-cathedral-christmas",
+    "languages": {
+      "en": {
+        "title": "Foods and customs of Christian feasts",
+        "summary": "What Christians cook, share and give up through the year, and what it means to them.",
+        "finished": false
+      }
+    }
+  },
+  "lords-prayer": {
+    "photo": "home/kenya-communion",
+    "languages": {
+      "en": {
+        "title": "The Lord’s Prayer in many languages",
+        "summary": "The prayer that Jesus taught his disciples, in Matthew 6:9–13, word for word from Bibles that anyone may share.",
+        "finished": false
+      }
+    }
+  }
+}
