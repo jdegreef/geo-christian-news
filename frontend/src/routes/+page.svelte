@@ -3,6 +3,7 @@
 	import AskForm from '#lib/AskForm.svelte';
 	import Compare from '#lib/Compare.svelte';
 	import CountryCards from '#lib/CountryCards.svelte';
+	import LinkCards from '#lib/LinkCards.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import PictureCards from '#lib/PictureCards.svelte';
@@ -19,6 +20,12 @@
 	const today = localDay(() => data.day);
 	const turn = $derived(prayerOn(data.prayers, today.current, data.day));
 	const event = $derived(data.events.find(({ date }) => dayOf(date) === today.current));
+	const numbers = [
+		{ path: '/hundred', title: m.hundred_title(), summary: m.data_hundred_line() },
+		{ path: '/then-and-now', title: m.then_title(), summary: m.data_then_line() },
+		{ path: '/freedom', title: m.freedom_title(), summary: m.data_freedom_line() },
+		{ path: '/data', title: m.data_title(), summary: m.data_intro() }
+	];
 </script>
 
 <PageHead title={m.tagline()} description={m.home_intro()} />
@@ -176,6 +183,9 @@
 			<a href={localizeHref('/compare')}>{m.see_compare()}</a>
 		</div>
 		<Compare countries={data.shown} />
+		{#if hasSection('/data', getLocale())}
+			<div class="numbers"><LinkCards cards={numbers} /></div>
+		{/if}
 	</div>
 </section>
 
@@ -192,6 +202,9 @@
 	.cards {
 		--card-width: 18rem;
 		margin-block-end: 1.5rem;
+	}
+	.numbers {
+		margin-block-start: 2.5rem;
 	}
 	.actions {
 		display: flex;
