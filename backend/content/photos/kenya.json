@@ -19,6 +19,10 @@
       "es": {
         "alt": "Niños cruzan un campo verde frente a una gran iglesia moderna con un tejado empinado",
         "caption": "La catedral del Sagrado Corazón en Kericho"
+      },
+      "pt": {
+        "alt": "Crianças atravessam um campo verde diante de uma grande igreja moderna com telhado íngreme",
+        "caption": "A Catedral do Sagrado Coração em Kericho"
       }
     },
     "focus": "85% 30%"
@@ -43,6 +47,10 @@
       "es": {
         "alt": "Centro de una ciudad con edificios altos y una iglesia larga y baja delante",
         "caption": "La basílica de la Sagrada Familia, en el centro de Nairobi"
+      },
+      "pt": {
+        "alt": "Centro de uma cidade com prédios altos e uma igreja longa e baixa à frente",
+        "caption": "A Basílica da Sagrada Família, no centro de Nairóbi"
       }
     }
   },
@@ -66,6 +74,10 @@
       "es": {
         "alt": "Hileras de bancos llevan a un alto vitral en una iglesia luminosa",
         "caption": "Interior de la basílica de la Sagrada Familia en Nairobi"
+      },
+      "pt": {
+        "alt": "Fileiras de bancos levam a um alto vitral colorido em uma igreja luminosa",
+        "caption": "Interior da Basílica da Sagrada Família em Nairóbi"
       }
     }
   },
@@ -89,6 +101,10 @@
       "es": {
         "alt": "Catedral blanca y amarilla con una cúpula dorada y torres pequeñas",
         "caption": "La Mombasa Memorial Cathedral, una iglesia anglicana"
+      },
+      "pt": {
+        "alt": "Catedral branca e amarela com uma cúpula dourada e torres pequenas",
+        "caption": "A Mombasa Memorial Cathedral, uma igreja anglicana"
       }
     }
   },
@@ -112,6 +128,10 @@
       "es": {
         "alt": "Catedral de piedra gris con dos torres detrás de árboles verdes",
         "caption": "La catedral del Espíritu Santo, una iglesia católica en Mombasa"
+      },
+      "pt": {
+        "alt": "Catedral de pedra cinza com duas torres atrás de árvores verdes",
+        "caption": "A Catedral do Espírito Santo, uma igreja católica em Mombaça"
       }
     }
   },
@@ -135,6 +155,10 @@
       "es": {
         "alt": "Iglesia baja de piedra con un tejado empinado y una ventana apuntada",
         "caption": "La iglesia anglicana de San Pedro en Nyeri"
+      },
+      "pt": {
+        "alt": "Igreja baixa de pedra com telhado íngreme e uma janela em ponta",
+        "caption": "A igreja anglicana de São Pedro em Nyeri"
       }
     }
   },
@@ -158,6 +182,10 @@
       "es": {
         "alt": "Pequeña iglesia de piedra con una ventana redonda y puertas celestes",
         "caption": "Una pequeña iglesia presbiteriana en la finca Ndarugo"
+      },
+      "pt": {
+        "alt": "Pequena igreja de pedra com uma janela redonda e portas azul-claras",
+        "caption": "Uma pequena igreja presbiteriana na fazenda Ndarugo"
       }
     }
   },
@@ -181,6 +209,10 @@
       "es": {
         "alt": "Iglesia con tejado rojo y una torre pequeña entre palmeras y escalones",
         "caption": "La catedral anglicana de San Pedro en Voi"
+      },
+      "pt": {
+        "alt": "Igreja com telhado vermelho e uma torre pequena entre palmeiras e degraus",
+        "caption": "A Catedral Anglicana de São Pedro em Voi"
       }
     }
   },
@@ -204,6 +236,10 @@
       "es": {
         "alt": "Iglesia moderna oscura con amplios tejados inclinados y una torre alta",
         "caption": "La iglesia de la Consolata en Nairobi"
+      },
+      "pt": {
+        "alt": "Igreja moderna escura com amplos telhados inclinados e uma torre alta",
+        "caption": "A igreja da Consolata em Nairóbi"
       }
     }
   },
@@ -227,6 +263,10 @@
       "es": {
         "alt": "Iglesia de ladrillo con una puerta blanca detrás de autos en una calle mojada",
         "caption": "Santa Teresa de Lisieux, la catedral católica de Kisumu"
+      },
+      "pt": {
+        "alt": "Igreja de tijolos com uma porta branca atrás de carros em uma rua molhada",
+        "caption": "Santa Teresa de Lisieux, a catedral católica de Kisumu"
       }
     }
   }

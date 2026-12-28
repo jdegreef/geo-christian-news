@@ -511,5 +511,176 @@
         "source": "vatican-mexico-martyrs"
       }
     ]
+  },
+  "pt": {
+    "summary": "O cristianismo chegou ao México com a conquista. Os cristãos indígenas o fizeram seu, e mais tarde a fé sobreviveu a uma luta amarga entre a Igreja e o Estado. Hoje o país tem uma das maiores populações cristãs do mundo.",
+    "chapters": [
+      {
+        "period": "De 1519 à década de 1540",
+        "title": "Conquista e batismos em massa",
+        "photo": "mexico-city-santiago-tlatelolco",
+        "passages": [
+          {
+            "text": "Quatro clérigos vieram com Hernán Cortés em 1519. Em 1524 doze franciscanos chegaram para pregar, liderados por Martín de Valencia. Eram poucos, e no início não conheciam as línguas.",
+            "sources": [
+              "mx-lengua"
+            ]
+          },
+          {
+            "text": "Milhões de indígenas foram batizados nos anos depois da conquista. Os frades chamaram isso de uma grande conversão a Deus. O historiador Ryan Crewe diz que as causas foram várias: alianças com governantes, a destruição violenta da antiga religião e a esperança de que as missões protegessem as pessoas da escravidão e dos colonos espanhóis.",
+            "sources": [
+              "mx-colon"
+            ]
+          },
+          {
+            "text": "Os cristãos indígenas fizeram grande parte do ensino, como intérpretes e ajudantes. Alguns confessavam seus pecados com desenhos pintados. Ainda existem catecismos em imagens feitos para ensinar.",
+            "sources": [
+              "mx-lengua"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1531",
+        "title": "Juan Diego e Guadalupe",
+        "photo": "mexico-city-guadalupe-church",
+        "passages": [
+          {
+            "text": "Segundo a tradição, Maria apareceu em dezembro de 1531 a Juan Diego, um cristão do povo chichimeca, no Tepeyac, perto da Cidade do México. O relato indígena mais antigo, o Nican Mopohua, foi escrito em náuatle em 1556.",
+            "sources": [
+              "vatican-juan-diego"
+            ]
+          },
+          {
+            "text": "A imagem guardada no santuário mostra uma mulher com traços e roupas indígenas. Pouco se sabe da vida de Juan Diego antes de sua conversão. Foi declarado santo em 2002.",
+            "sources": [
+              "vatican-juan-diego"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1524 a 1585",
+        "title": "A língua de quem?",
+        "photo": "puebla-chapel-of-the-rosary",
+        "passages": [
+          {
+            "text": "Os líderes da Igreja tiveram de escolher em que língua ensinar. Martín de Valencia quis primeiro que todos aprendessem espanhol. Em 1532 já elogiava os frades que pregavam nas línguas do próprio povo.",
+            "sources": [
+              "mx-lengua"
+            ]
+          },
+          {
+            "text": "Três concílios de bispos, em 1555, 1565 e 1585, mandaram os sacerdotes aprender as línguas locais, e admitiram também o espanhol. Assim, as duas coisas conviveram na Igreja. Queriam ainda que cristãos indígenas de confiança ensinassem onde não havia sacerdote.",
+            "sources": [
+              "mx-lengua"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1821 a 1930",
+        "title": "Nova nação, novas Igrejas",
+        "photo": "mexico-city-methodist-church",
+        "passages": [
+          {
+            "text": "O México tornou-se independente em 1821. As missões protestantes vieram mais tarde, no século XIX.",
+            "sources": [
+              "wcc-mexico"
+            ]
+          },
+          {
+            "text": "Um mexicano iniciou a obra metodista. Converteu-se nos Estados Unidos e voltou para casa em 1871 para compartilhar sua fé. Missionários o seguiram em 1873. A Igreja Metodista do México governa a si mesma desde 1930.",
+            "sources": [
+              "wcc-methodist-mexico"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1926 a 1938",
+        "title": "A Igreja e o Estado em guerra",
+        "passages": [
+          {
+            "text": "Os governos posteriores à Revolução Mexicana se propuseram a quebrar o poder da Igreja Católica. Sacerdotes foram presos ou expulsos, igrejas foram fechadas e imagens foram queimadas.",
+            "sources": [
+              "mx-martyrs"
+            ]
+          },
+          {
+            "text": "Muitos católicos pegaram em armas na Guerra Cristera, de 1926 a 1929. Os historiadores ainda discordam sobre o que a moveu. Uns apontam para a fé, e outros para interesses materiais e políticos.",
+            "sources": [
+              "mx-martyrs",
+              "mx-cris"
+            ]
+          },
+          {
+            "text": "Houve violência dos dois lados. Na década de 1930 um sacerdote foi morto diante de crianças que tinham vindo para uma aula de catecismo. Militantes católicos, por sua vez, lincharam pessoas e mataram professores rurais.",
+            "sources": [
+              "mx-martyrs"
+            ]
+          },
+          {
+            "text": "Depois de 1929 os bispos rejeitaram abertamente a violência. Muitos sacerdotes e leigos sempre haviam escolhido outros caminhos, como missas secretas, petições e campanhas de mulheres e jovens.",
+            "sources": [
+              "mx-martyrs"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1979 até hoje",
+        "title": "Um país cristão que muda",
+        "photo": "oaxaca-santo-domingo",
+        "passages": [
+          {
+            "text": "João Paulo II celebrou a missa na Basílica de Guadalupe em 1979. Em 2000 declarou santos Cristóbal Magallanes e 24 companheiros. Eram 22 sacerdotes e três leigos, mortos nas perseguições do início do século XX.",
+            "sources": [
+              "vatican-guadalupe",
+              "vatican-mexico-martyrs"
+            ]
+          },
+          {
+            "text": "O México tinha cerca de 113 milhões de cristãos em 2020, o terceiro maior número do mundo.",
+            "sources": [
+              "pew-global-change"
+            ]
+          },
+          {
+            "text": "No censo de 2020, 77,7% das pessoas eram católicas e 11,2% protestantes ou evangélicas. A Igreja Presbiteriana é a maior Igreja protestante, e existe uma União de Igrejas Evangélicas Indígenas.",
+            "sources": [
+              "census-mexico-2020",
+              "wcc-mexico"
+            ]
+          },
+          {
+            "text": "Em 2016 esperava-se que o papa Francisco autorizasse o uso de línguas indígenas na missa, quase 500 anos depois de os primeiros frades começarem a aprendê-las.",
+            "sources": [
+              "mx-pew"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Martín de Valencia",
+        "years": "",
+        "text": "Liderou os primeiros doze franciscanos ao México em 1524.",
+        "source": "mx-lengua"
+      },
+      {
+        "name": "Juan Diego",
+        "years": "De 1474 a 1548",
+        "text": "Um cristão indígena cuja história está no coração do santuário de Guadalupe.",
+        "source": "vatican-juan-diego"
+      },
+      {
+        "name": "Cristóbal Magallanes",
+        "years": "",
+        "text": "Um sacerdote morto nas perseguições do início do século XX, e declarado santo em 2000 com outros 24.",
+        "source": "vatican-mexico-martyrs"
+      }
+    ]
   }
 }

@@ -618,6 +618,185 @@
           "text": "Ora por los migrantes que han venido a vivir y trabajar aquí, para que estén seguros y sean bien recibidos."
         }
       ]
+    },
+    "pt": {
+      "name": "África do Sul",
+      "finished": false,
+      "other_names": ["South Africa", "sul-africano", "sul-africana", "sul-africanos"],
+      "headline": "Mais de oito de cada dez sul-africanos são cristãos",
+      "summary": "A proporção de cristãos ficou estável de 2010 a 2020, em cerca de 85%. Aqui as Igrejas tanto defenderam o apartheid quanto ajudaram a acabar com ele.",
+      "history": [
+        {
+          "label": "1652",
+          "text": "Os holandeses chegam ao Cabo. Trazem a escravidão e abrem uma escola para ensinar aos escravos a religião cristã.",
+          "source": "wcc-urcsa"
+        },
+        {
+          "label": "1738",
+          "text": "Georg Schmidt, um morávio, funda entre os khoikhois a missão mais tarde chamada Genadendal.",
+          "topics": ["mission"],
+          "source": "dacb-schmidt"
+        },
+        {
+          "label": "1744",
+          "text": "Schmidt vai embora. Magdalena Tikhuie, uma cristã khoi, continua reunindo o povo para orar.",
+          "source": "dacb-tikhuie"
+        },
+        {
+          "label": "1799",
+          "text": "Johannes van der Kemp torna-se o primeiro missionário entre os xhosas.",
+          "topics": ["mission"],
+          "source": "dacb-vanderkemp"
+        },
+        {
+          "label": "1821",
+          "text": "Morre Ntsikana. Este profeta xhosa deixa os primeiros hinos escritos em sua língua.",
+          "topics": ["worship"],
+          "source": "dacb-ntsikana"
+        },
+        {
+          "label": "1824",
+          "text": "Robert Moffat funda uma missão em Kuruman. Seu trabalho ajuda a fazer do tswana uma língua escrita.",
+          "topics": ["mission"],
+          "source": "dacb-moffat"
+        },
+        {
+          "label": "1856",
+          "text": "Tiyo Soga é ordenado, o primeiro ministro negro sul-africano.",
+          "source": "dacb-soga"
+        },
+        {
+          "label": "1857",
+          "text": "O sínodo reformado holandês permite cultos separados por raça. Uma Igreja separada vem em seguida, em 1881.",
+          "topics": ["peace"],
+          "source": "wcc-urcsa"
+        },
+        {
+          "label": "1892",
+          "text": "Mangena Mokone deixa os metodistas por causa da separação racial e funda a Igreja Etíope.",
+          "topics": ["peace"],
+          "source": "dacb-mokone"
+        },
+        {
+          "label": "1911",
+          "text": "Isaiah Shembe funda a Igreja Batista Nazarita entre os zulus.",
+          "source": "dacb-shembe"
+        },
+        {
+          "label": "1925",
+          "text": "Engenas Lekganyane forma a Igreja Cristã de Sião.",
+          "source": "pew-pentecostal-south-africa"
+        },
+        {
+          "label": "1960",
+          "text": "Albert Luthuli, cristão zulu e líder do ANC, recebe o Prêmio Nobel da Paz.",
+          "topics": ["peace"],
+          "source": "dacb-luthuli"
+        },
+        {
+          "label": "1963",
+          "text": "Beyers Naudé, um ministro reformado holandês, funda o Instituto Cristão para trabalhar contra o apartheid.",
+          "topics": ["peace"],
+          "source": "dacb-naude"
+        },
+        {
+          "label": "1984",
+          "text": "Desmond Tutu, que logo seria arcebispo da Cidade do Cabo, recebe o Prêmio Nobel da Paz por sua posição contra o apartheid.",
+          "topics": ["peace"],
+          "source": "wcc-tutu-tribute"
+        },
+        {
+          "label": "1986",
+          "text": "A Igreja Reformada Holandesa rejeita o racismo e abre sua membresia a todos.",
+          "topics": ["peace"],
+          "source": "wcc-drc-sa"
+        },
+        {
+          "label": "1994",
+          "text": "Duas Igrejas antes separadas pela raça se unem como a Igreja Reformada Unida.",
+          "topics": ["unity", "peace"],
+          "source": "wcc-urcsa"
+        }
+      ],
+      "fact": [
+        {
+          "text": "No censo de 2022, 85,3% dos sul-africanos eram cristãos.",
+          "source": "census-south-africa-2022"
+        },
+        {
+          "text": "7,8% dos sul-africanos seguem religiões africanas tradicionais, 1,6% são muçulmanos e 1,1% hindus. 2,9% não têm religião (censo de 2022).",
+          "topics": ["neighbours"],
+          "source": "census-south-africa-2022"
+        },
+        {
+          "text": "O Cabo Setentrional tem a maior proporção de cristãos, 97,8%. KwaZulu-Natal tem a menor, 74,9% (censo de 2022).",
+          "source": "census-south-africa-2022"
+        },
+        {
+          "text": "Um terço dos sul-africanos indianos e asiáticos é cristão (censo de 2022).",
+          "source": "census-south-africa-2022"
+        },
+        {
+          "text": "A África do Sul tinha cerca de 52 milhões de cristãos em 2020, o nono maior número do mundo.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "A proporção de cristãos subiu um pouco, de 84,3% em 2010 para 85,3% em 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "A Igreja Cristã de Sião é a maior Igreja nascida na África do Sul. Tem cerca de oito milhões de membros.",
+          "source": "wcc-south-africa"
+        },
+        {
+          "text": "Em 1990 a África do Sul tinha mais de 6.000 Igrejas pentecostais africanas independentes.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-south-africa"
+        },
+        {
+          "text": "79% dos adultos sul-africanos creem que os espíritos dos antepassados podem ajudá-los ou prejudicá-los (2024).",
+          "source": "pew-spirits"
+        },
+        {
+          "text": "12% dos adultos sul-africanos mudaram de uma religião para outra (2024).",
+          "source": "pew-switching"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pela Igreja",
+          "text": "Agradeça a Deus pelo canto, pela oração e pela coragem das igrejas da África do Sul. Peça que elas sejam uma só em Cristo.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Pela cura",
+          "text": "As feridas do apartheid ainda são sentidas. Ore por verdade, justiça e amizade entre raças e línguas.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Por quem não tem trabalho",
+          "text": "Ore pelos muitos que não encontram emprego, sobretudo os jovens, e por uma esperança que não se esgote."
+        },
+        {
+          "title": "Pela segurança",
+          "text": "Ore por casas e ruas livres da violência, e pela proteção de mulheres e crianças.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pelos doentes",
+          "text": "Ore por quem vive com HIV e tuberculose, e pelas clínicas e igrejas que cuidam dessas pessoas.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pelos líderes",
+          "text": "Ore por líderes honestos que sirvam aos pobres, e para que as igrejas digam a verdade com bondade e clareza."
+        },
+        {
+          "title": "Pelos vizinhos de outros países",
+          "text": "Ore pelos migrantes que vieram viver e trabalhar aqui, para que estejam seguros e sejam bem recebidos."
+        }
+      ]
     }
   }
 }

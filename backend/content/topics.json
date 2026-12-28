@@ -20,6 +20,12 @@
         "headline": "Donde seguir a Jesús cuesta caro",
         "summary": "En algunos lugares los cristianos sufren amenazas, leyes injustas o ataques por su fe. Aquí ves dónde es mayor la presión, cómo se dio en el pasado y cómo orar.",
         "finished": false
+      },
+      "pt": {
+        "name": "Cristãos sob pressão",
+        "headline": "Onde seguir a Jesus custa caro",
+        "summary": "Em alguns lugares os cristãos sofrem ameaças, leis injustas ou ataques por causa da fé. Veja onde a pressão é maior, como ela veio no passado e como orar.",
+        "finished": false
       }
     }
   },
@@ -44,6 +50,12 @@
         "headline": "Y dónde disminuye",
         "summary": "El número de cristianos sube rápido en algunos países y baja en otros. Estas cifras e historias muestran las dos cosas.",
         "finished": false
+      },
+      "pt": {
+        "name": "Onde a Igreja cresce",
+        "headline": "E onde ela diminui",
+        "summary": "O número de cristãos sobe rápido em alguns países e cai em outros. Estes números e histórias mostram as duas coisas.",
+        "finished": false
       }
     }
   },
@@ -66,6 +78,12 @@
         "name": "La Biblia en cada lengua",
         "headline": "De las primeras traducciones a las de este año",
         "summary": "Durante siglos ha habido personas que trabajan para poner la Escritura en las lenguas que la gente habla en casa. El trabajo continúa.",
+        "finished": false
+      },
+      "pt": {
+        "name": "A Bíblia em cada língua",
+        "headline": "Das primeiras traduções às deste ano",
+        "summary": "Há séculos pessoas trabalham para pôr a Escritura nas línguas que se falam em casa. O trabalho continua.",
         "finished": false
       }
     }
@@ -90,6 +108,12 @@
         "headline": "Misión de todas partes a todas partes",
         "summary": "La buena noticia ha viajado con frailes, creyentes dispersos y esclavos liberados. Hoy, países que antes recibían misioneros también los envían.",
         "finished": false
+      },
+      "pt": {
+        "name": "Enviados às nações",
+        "headline": "Missão de toda parte para toda parte",
+        "summary": "A boa notícia viajou com frades, cristãos dispersos e escravos libertos. Hoje países que antes recebiam missionários também os enviam.",
+        "finished": false
       }
     }
   },
@@ -112,6 +136,12 @@
         "name": "Cómo adoran y oran los cristianos",
         "headline": "El domingo, y los días entre uno y otro",
         "summary": "¿Con qué frecuencia van los cristianos a la iglesia, oran, ayunan y dan? Las encuestas ofrecen algunas respuestas, país por país.",
+        "finished": false
+      },
+      "pt": {
+        "name": "Como os cristãos cultuam e oram",
+        "headline": "O domingo, e os dias entre um e outro",
+        "summary": "Com que frequência os cristãos vão à igreja, oram, jejuam e ofertam? As pesquisas dão algumas respostas, país por país.",
         "finished": false
       }
     }
@@ -136,6 +166,12 @@
         "headline": "Católicos, ortodoxos, protestantes, pentecostales y más",
         "summary": "Los cristianos pertenecen a muchas tradiciones. Algunas se han dividido, y algunas han encontrado el camino de vuelta unas a otras.",
         "finished": false
+      },
+      "pt": {
+        "name": "Muitas Igrejas, um só Senhor",
+        "headline": "Católicos, ortodoxos, protestantes, pentecostais e outros",
+        "summary": "Os cristãos pertencem a muitas tradições. Algumas se dividiram, e algumas encontraram o caminho de volta umas às outras.",
+        "finished": false
       }
     }
   },
@@ -158,6 +194,12 @@
         "name": "Cuidar de quienes pasan necesidad",
         "headline": "Escuelas, clínicas y hogares",
         "summary": "Las Iglesias dirigen escuelas, hospitales y hogares, y dan comida y refugio a personas en apuros. Aquí ves parte de ese trabajo y cómo orar por él.",
+        "finished": false
+      },
+      "pt": {
+        "name": "Cuidar de quem precisa",
+        "headline": "Escolas, clínicas e lares",
+        "summary": "As Igrejas mantêm escolas, hospitais e lares, e dão comida e abrigo a pessoas em dificuldade. Veja parte desse trabalho, e como orar por ele.",
         "finished": false
       }
     }
@@ -182,6 +224,12 @@
         "headline": "Donde los cristianos han afrontado la guerra y la injusticia",
         "summary": "Los cristianos han trabajado por la paz y la libertad, y algunos han ayudado a hacer daño. Estas líneas cuentan las dos cosas.",
         "finished": false
+      },
+      "pt": {
+        "name": "Paz e justiça",
+        "headline": "Onde os cristãos enfrentaram a guerra e a injustiça",
+        "summary": "Os cristãos trabalharam pela paz e pela liberdade, e alguns ajudaram a fazer o mal. Estas linhas falam das duas coisas.",
+        "finished": false
       }
     }
   },
@@ -204,6 +252,12 @@
         "name": "Vivir junto a otras religiones",
         "headline": "Los cristianos y sus vecinos",
         "summary": "En muchos países los cristianos viven al lado de musulmanes, hindúes y otros. Aquí ves cuántos son, y cómo orar por buenas amistades.",
+        "finished": false
+      },
+      "pt": {
+        "name": "Viver ao lado de outras religiões",
+        "headline": "Os cristãos e seus vizinhos",
+        "summary": "Em muitos países os cristãos vivem ao lado de muçulmanos, hindus e outros. Veja quantos são, e como orar por boas amizades.",
         "finished": false
       }
     }

@@ -567,6 +567,172 @@
           "text": "Ora por los jóvenes que buscan trabajo y un propósito. Pide que las iglesias los escuchen y les hagan un lugar."
         }
       ]
+    },
+    "pt": {
+      "name": "Quênia",
+      "finished": false,
+      "other_names": ["Kenya", "Quénia", "queniano", "queniana", "quenianos"],
+      "headline": "O Quênia contou 40 milhões de cristãos em seu censo de 2019",
+      "summary": "Eram cerca de 86% da população. Os protestantes formavam o maior grupo, seguidos dos católicos e das igrejas evangélicas.",
+      "history": [
+        {
+          "label": "1598",
+          "text": "Frades agostinianos chegam a Mombaça.",
+          "source": "dacb-mombasa-martyrs"
+        },
+        {
+          "label": "1631",
+          "text": "O sultão de Mombaça se volta contra os cristãos, e 288 são mortos por sua fé.",
+          "topics": ["persecution"],
+          "source": "dacb-mombasa-martyrs"
+        },
+        {
+          "label": "1844",
+          "text": "Johann Ludwig Krapf chega a Mombaça.",
+          "topics": ["mission"],
+          "source": "dacb-krapf"
+        },
+        {
+          "label": "1846",
+          "text": "Krapf e Johannes Rebmann abrem uma missão em Rabai.",
+          "topics": ["mission"],
+          "source": "dacb-rebmann"
+        },
+        {
+          "label": "1875",
+          "text": "Freretown é fundada perto de Mombaça para pessoas libertadas da escravidão.",
+          "topics": ["peace"],
+          "source": "dacb-price"
+        },
+        {
+          "label": "1895",
+          "text": "A Africa Inland Mission começa seu trabalho.",
+          "topics": ["mission"],
+          "source": "aim-history"
+        },
+        {
+          "label": "1902",
+          "text": "Missionários da Consolata celebram sua primeira missa em Tuthu.",
+          "source": "consolata-karuri"
+        },
+        {
+          "label": "1914",
+          "text": "Johana Owalo funda a Nomiya Luo Mission, a primeira Igreja do Quênia dirigida por africanos.",
+          "source": "dacb-kenya-survey"
+        },
+        {
+          "label": "1937",
+          "text": "O Avivamento da África Oriental realiza sua primeira convenção no Quênia, em Kabete.",
+          "topics": ["growth"],
+          "source": "dacb-kariuki"
+        },
+        {
+          "label": "1955",
+          "text": "Festo Olang’ e Obadiah Kariuki tornam-se os primeiros bispos anglicanos africanos do Quênia.",
+          "source": "dacb-olang"
+        },
+        {
+          "label": "1973",
+          "text": "Maurice Otunga torna-se o primeiro cardeal do Quênia.",
+          "source": "dacb-otunga"
+        },
+        {
+          "label": "1990",
+          "text": "O bispo Alexander Muge, crítico do governo, morre em um acidente de carro depois de receber ameaças.",
+          "topics": ["peace"],
+          "source": "hrw-kenya-1992"
+        },
+        {
+          "label": "2015",
+          "text": "Homens armados do al-Shabaab matam 148 pessoas em uma universidade em Garissa.",
+          "topics": ["persecution"],
+          "source": "hrw-garissa"
+        }
+      ],
+      "fact": [
+        {
+          "text": "O censo de 2019 contou 40,4 milhões de cristãos no Quênia, cerca de 86% da população.",
+          "source": "census-kenya-2019",
+          "moment": { "prayer": 0, "photo": "nairobi-basilica-interior" }
+        },
+        {
+          "text": "Os protestantes são o maior grupo cristão do Quênia: 15,8 milhões de pessoas, ou 33% da população, no censo de 2019.",
+          "topics": ["unity"],
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "O censo de 2019 contou 9,7 milhões de católicos no Quênia, cerca de uma pessoa em cada cinco.",
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "O censo de 2019 contou 9,6 milhões de membros de igrejas evangélicas no Quênia, quase tantos quanto os católicos.",
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "3,3 milhões de quenianos pertenciam a Igrejas de instituição africana, fundadas por africanos, no censo de 2019.",
+          "topics": ["unity"],
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "Cerca de 201.000 quenianos eram cristãos ortodoxos no censo de 2019.",
+          "source": "census-kenya-2019"
+        },
+        {
+          "text": "A proporção de cristãos na população do Quênia subiu de 83,1% em 2010 para 85,7% em 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Os quenianos confiam nos líderes religiosos mais do que em qualquer outra instituição pesquisada: 70% confiam neles em alguma medida ou muito (2024).",
+          "source": "afrobarometer-kenya",
+          "moment": { "prayer": 1, "photo": "mombasa-holy-ghost" }
+        },
+        {
+          "text": "As duas principais redes cristãs de saúde do Quênia somam 998 unidades e instituições de saúde.",
+          "topics": ["care"],
+          "source": "ccih-assets",
+          "moment": { "prayer": 3, "photo": "nairobi-consolata" }
+        },
+        {
+          "text": "A Portas Abertas coloca o Quênia em 54º lugar no mundo pela pressão sobre os cristãos em 2026, logo fora dos 50 primeiros.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026",
+          "moment": { "prayer": 2, "photo": "mombasa-memorial-cathedral" }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pela Igreja",
+          "text": "Agradeça a Deus pelos milhões de cristãos do Quênia. Peça igrejas que ensinem bem a Bíblia e cuidem dos fracos."
+        },
+        {
+          "title": "Pelos pastores",
+          "text": "Muitos quenianos confiam em seus líderes religiosos. Ore para que os pastores sejam humildes, verdadeiros e dignos dessa confiança."
+        },
+        {
+          "title": "Pelo norte e pelo litoral",
+          "text": "Ore por paz e amizade entre muçulmanos e cristãos, e pelos cristãos que vivem como uma pequena minoria.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Pelos profissionais de saúde",
+          "text": "Ore pelas equipes dos hospitais e clínicas cristãos, e pelas famílias que dependem deles.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pela chuva e pelas colheitas",
+          "text": "Peça a Deus que sustente agricultores e pastores de rebanhos, e que ajude as comunidades a dividir a terra e a água em paz."
+        },
+        {
+          "title": "Pelos líderes e pela justiça",
+          "text": "Ore por líderes que recusem suborno, e por tribunais e uma polícia que tratem ricos e pobres do mesmo modo.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pelos jovens",
+          "text": "Ore pelos jovens que procuram trabalho e propósito. Peça que as igrejas os escutem e lhes deem lugar."
+        }
+      ]
     }
   }
 }

@@ -5,7 +5,8 @@
     "languages": {
       "en": {"name": "North Africa", "finished": false},
       "fr": {"name": "Afrique du Nord", "finished": false},
-      "es": {"name": "África del Norte", "finished": false}
+      "es": {"name": "África del Norte", "finished": false},
+      "pt": {"name": "Norte da África", "finished": false}
     }
   },
   "west-africa": {
@@ -14,7 +15,8 @@
     "languages": {
       "en": {"name": "West Africa", "finished": false},
       "fr": {"name": "Afrique de l’Ouest", "finished": false},
-      "es": {"name": "África occidental", "finished": false}
+      "es": {"name": "África occidental", "finished": false},
+      "pt": {"name": "África Ocidental", "finished": false}
     }
   },
   "central-africa": {
@@ -23,7 +25,8 @@
     "languages": {
       "en": {"name": "Central Africa", "finished": false},
       "fr": {"name": "Afrique centrale", "finished": false},
-      "es": {"name": "África central", "finished": false}
+      "es": {"name": "África central", "finished": false},
+      "pt": {"name": "África Central", "finished": false}
     }
   },
   "east-africa": {
@@ -32,7 +35,8 @@
     "languages": {
       "en": {"name": "East Africa", "finished": false},
       "fr": {"name": "Afrique de l’Est", "finished": false},
-      "es": {"name": "África oriental", "finished": false}
+      "es": {"name": "África oriental", "finished": false},
+      "pt": {"name": "África Oriental", "finished": false}
     }
   },
   "southern-africa": {
@@ -41,7 +45,8 @@
     "languages": {
       "en": {"name": "Southern Africa", "finished": false},
       "fr": {"name": "Afrique australe", "finished": false},
-      "es": {"name": "África austral", "finished": false}
+      "es": {"name": "África austral", "finished": false},
+      "pt": {"name": "África Austral", "finished": false}
     }
   },
   "middle-east": {
@@ -50,7 +55,8 @@
     "languages": {
       "en": {"name": "Middle East", "in_sentence": "the Middle East", "finished": false},
       "fr": {"name": "Moyen-Orient", "finished": false},
-      "es": {"name": "Oriente Medio", "finished": false}
+      "es": {"name": "Oriente Medio", "finished": false},
+      "pt": {"name": "Oriente Médio", "finished": false}
     }
   },
   "central-asia-and-caucasus": {
@@ -59,7 +65,8 @@
     "languages": {
       "en": {"name": "Central Asia and the Caucasus", "finished": false},
       "fr": {"name": "Asie centrale et Caucase", "finished": false},
-      "es": {"name": "Asia central y el Cáucaso", "finished": false}
+      "es": {"name": "Asia central y el Cáucaso", "finished": false},
+      "pt": {"name": "Ásia Central e Cáucaso", "finished": false}
     }
   },
   "south-asia": {
@@ -68,7 +75,8 @@
     "languages": {
       "en": {"name": "South Asia", "finished": false},
       "fr": {"name": "Asie du Sud", "finished": false},
-      "es": {"name": "Asia meridional", "finished": false}
+      "es": {"name": "Asia meridional", "finished": false},
+      "pt": {"name": "Sul da Ásia", "finished": false}
     }
   },
   "southeast-asia": {
@@ -77,7 +85,8 @@
     "languages": {
       "en": {"name": "Southeast Asia", "finished": false},
       "fr": {"name": "Asie du Sud-Est", "finished": false},
-      "es": {"name": "Sudeste Asiático", "finished": false}
+      "es": {"name": "Sudeste Asiático", "finished": false},
+      "pt": {"name": "Sudeste Asiático", "finished": false}
     }
   },
   "east-asia": {
@@ -86,7 +95,8 @@
     "languages": {
       "en": {"name": "East Asia", "finished": false},
       "fr": {"name": "Asie de l’Est", "finished": false},
-      "es": {"name": "Asia oriental", "finished": false}
+      "es": {"name": "Asia oriental", "finished": false},
+      "pt": {"name": "Leste Asiático", "finished": false}
     }
   },
   "northern-europe": {
@@ -95,7 +105,8 @@
     "languages": {
       "en": {"name": "Northern Europe", "finished": false},
       "fr": {"name": "Europe du Nord", "finished": false},
-      "es": {"name": "Europa del Norte", "finished": false}
+      "es": {"name": "Europa del Norte", "finished": false},
+      "pt": {"name": "Norte da Europa", "finished": false}
     }
   },
   "western-europe": {
@@ -104,7 +115,8 @@
     "languages": {
       "en": {"name": "Western Europe", "finished": false},
       "fr": {"name": "Europe de l’Ouest", "finished": false},
-      "es": {"name": "Europa occidental", "finished": false}
+      "es": {"name": "Europa occidental", "finished": false},
+      "pt": {"name": "Europa Ocidental", "finished": false}
     }
   },
   "southern-europe": {
@@ -113,7 +125,8 @@
     "languages": {
       "en": {"name": "Southern Europe", "finished": false},
       "fr": {"name": "Europe du Sud", "finished": false},
-      "es": {"name": "Europa del Sur", "finished": false}
+      "es": {"name": "Europa del Sur", "finished": false},
+      "pt": {"name": "Sul da Europa", "finished": false}
     }
   },
   "eastern-europe": {
@@ -122,7 +135,8 @@
     "languages": {
       "en": {"name": "Eastern Europe", "finished": false},
       "fr": {"name": "Europe de l’Est", "finished": false},
-      "es": {"name": "Europa del Este", "finished": false}
+      "es": {"name": "Europa del Este", "finished": false},
+      "pt": {"name": "Leste Europeu", "finished": false}
     }
   },
   "north-america": {
@@ -131,7 +145,8 @@
     "languages": {
       "en": {"name": "North America", "finished": false},
       "fr": {"name": "Amérique du Nord", "finished": false},
-      "es": {"name": "América del Norte", "finished": false}
+      "es": {"name": "América del Norte", "finished": false},
+      "pt": {"name": "América do Norte", "finished": false}
     }
   },
   "mexico-and-central-america": {
@@ -140,7 +155,8 @@
     "languages": {
       "en": {"name": "Mexico and Central America", "finished": false},
       "fr": {"name": "Mexique et Amérique centrale", "finished": false},
-      "es": {"name": "México y Centroamérica", "finished": false}
+      "es": {"name": "México y Centroamérica", "finished": false},
+      "pt": {"name": "México e América Central", "finished": false}
     }
   },
   "caribbean": {
@@ -149,7 +165,8 @@
     "languages": {
       "en": {"name": "Caribbean", "in_sentence": "the Caribbean", "finished": false},
       "fr": {"name": "Caraïbes", "finished": false},
-      "es": {"name": "Caribe", "finished": false}
+      "es": {"name": "Caribe", "finished": false},
+      "pt": {"name": "Caribe", "finished": false}
     }
   },
   "south-america": {
@@ -158,7 +175,8 @@
     "languages": {
       "en": {"name": "South America", "finished": false},
       "fr": {"name": "Amérique du Sud", "finished": false},
-      "es": {"name": "América del Sur", "finished": false}
+      "es": {"name": "América del Sur", "finished": false},
+      "pt": {"name": "América do Sul", "finished": false}
     }
   },
   "oceania": {
@@ -167,7 +185,8 @@
     "languages": {
       "en": {"name": "Oceania", "finished": false},
       "fr": {"name": "Océanie", "finished": false},
-      "es": {"name": "Oceanía", "finished": false}
+      "es": {"name": "Oceanía", "finished": false},
+      "pt": {"name": "Oceania", "finished": false}
     }
   }
 }

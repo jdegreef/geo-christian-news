@@ -664,5 +664,228 @@
         "source": "ct-wilberforce"
       }
     ]
+  },
+  "pt": {
+    "summary": "Uma fé antiga, plantada a partir da Irlanda, de Roma e da própria Grã-Bretanha. A Reforma a dividiu, o avivamento a renovou, e seus missionários saíram pelo mundo. Hoje igrejas da África e do Caribe fazem parte de sua vida.",
+    "chapters": [
+      {
+        "period": "Do século IV a 664",
+        "title": "Antes e depois de Agostinho",
+        "photo": "durham-cathedral",
+        "passages": [
+          {
+            "text": "O cristianismo estava aqui muito antes de qualquer missão de Roma. Três bispos britânicos, de York, Londres e Lincoln, estiveram no Concílio de Arles em 314. No País de Gales a fé data provavelmente do século II.",
+            "sources": [
+              "ct-celtic",
+              "wcc-wales"
+            ]
+          },
+          {
+            "text": "Patrício, um bretão, tinha sido levado para a Irlanda como escravo quando menino. Voltou como missionário. Em 444 já havia fundado uma igreja em Armagh, no que hoje é a Irlanda do Norte.",
+            "sources": [
+              "ct-celtic"
+            ]
+          },
+          {
+            "text": "No século seguinte Columba atravessou da Irlanda com doze companheiros e construiu um mosteiro em Iona. A Igreja nacional da Escócia o conta, com Niniano, entre seus fundadores.",
+            "sources": [
+              "ct-celtic",
+              "wcc-scotland"
+            ]
+          },
+          {
+            "text": "Agostinho veio de Roma e tornou-se o primeiro arcebispo de Cantuária em 597. No norte, Aidan de Iona ia a pé de um lugar a outro para pregar, e comprava escravos para formá-los como sacerdotes. As duas tradições celebravam a Páscoa em datas diferentes. Em 664 uma reunião em Whitby resolveu a questão mais profunda de quem devia dirigir, e escolheu Roma.",
+            "sources": [
+              "wcc-england",
+              "ct-celtic"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Da década de 1370 a 1539",
+        "title": "A Bíblia em inglês",
+        "photo": "archive/wycliffe-reading-his-bible",
+        "passages": [
+          {
+            "text": "John Wycliffe ensinava em Oxford que o papa estava abaixo da Escritura. Cria que todos deviam poder ler a Bíblia, e começou a pô-la em inglês. Os líderes da Igreja o combateram, e 43 anos depois de sua morte seus ossos foram desenterrados e queimados.",
+            "sources": [
+              "ct-wycliffe"
+            ]
+          },
+          {
+            "text": "William Tyndale não conseguiu permissão para traduzir a Bíblia na Inglaterra. Seu Novo Testamento foi impresso em Worms em 1525 e entrou no país de contrabando. Ele foi traído, e executado nos Países Baixos em 1536.",
+            "sources": [
+              "ct-tyndale"
+            ]
+          },
+          {
+            "text": "Dois anos depois o rei Henrique VIII ordenou uma Bíblia em inglês para cada igreja. Grande parte dela era obra de Tyndale.",
+            "sources": [
+              "ct-cranmer"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Da década de 1530 a 1690",
+        "title": "Uma Reforma dividida",
+        "photo": "archive/thomas-cranmer",
+        "passages": [
+          {
+            "text": "Na década de 1530 a Igreja inglesa rejeitou a autoridade do papa. Henrique VIII queria o ensino católico sem um papa. Mandou executar tanto protestantes quanto católicos por negarem que ele fosse o chefe da Igreja.",
+            "sources": [
+              "wcc-england",
+              "ct-cranmer"
+            ]
+          },
+          {
+            "text": "Thomas Cranmer deu à Igreja seu Livro de Oração Comum, em inglês. Milhares de pessoas se rebelaram contra ele. Sob a rainha Maria, católica, Cranmer foi executado, assim como os bispos Hugh Latimer e Nicholas Ridley.",
+            "sources": [
+              "ct-cranmer",
+              "ct-ridley-latimer"
+            ]
+          },
+          {
+            "text": "John Knox voltou à Escócia em 1559 depois de anos no exílio. Sua pregação em Perth provocou um motim em que altares foram destruídos. O Parlamento encarregou então Knox e outros cinco de escrever uma nova confissão de fé. Depois de uma longa luta, a Igreja da Escócia foi estabelecida como presbiteriana em 1690.",
+            "sources": [
+              "ct-knox",
+              "wcc-scotland"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1611 a 1791",
+        "title": "Igrejas livres e avivamento",
+        "passages": [
+          {
+            "text": "Alguns criam que o Estado não devia governar a Igreja. Os batistas gerais nasceram de um grupo que voltou em 1611 dos Países Baixos, onde havia procurado liberdade religiosa.",
+            "sources": [
+              "wcc-baptist-gb"
+            ]
+          },
+          {
+            "text": "John Wesley, sacerdote da Igreja da Inglaterra, viajou pelas Ilhas Britânicas para pregar que a salvação é para todos. Seu irmão Charles deu ao movimento seus hinos. Da obra deles nasceu a Igreja Metodista.",
+            "sources": [
+              "wcc-methodist-gb"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1787 a 1910",
+        "title": "Escravidão e missão mundial",
+        "photo": "edinburgh-calton-hill",
+        "passages": [
+          {
+            "text": "Comerciantes ingleses levavam dezenas de milhares de africanos por ano para a escravidão. William Wilberforce, um membro do Parlamento que havia encontrado uma fé viva, apresentou um projeto de lei após outro contra esse comércio. O Parlamento acabou com ele em 1807. Alguns historiadores dizem que Thomas Clarkson e outros fizeram tanto quanto ele.",
+            "sources": [
+              "ct-wilberforce"
+            ]
+          },
+          {
+            "text": "A Sociedade Missionária Batista foi fundada em 1792, e logo enviou William Carey à Índia.",
+            "sources": [
+              "wcc-baptist-gb",
+              "bu-carey"
+            ]
+          },
+          {
+            "text": "Em 1910 a Conferência Missionária Mundial se reuniu em Edimburgo. De 1.215 delegados, só 18 vinham da Ásia e um da África. Ela ajudou a dar origem ao Conselho Mundial de Igrejas.",
+            "sources": [
+              "wcc-1920",
+              "wcc-history"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1920 a 1998",
+        "title": "Novas formas, velhas feridas",
+        "photo": "brecon-cathedral-choir",
+        "passages": [
+          {
+            "text": "A Igreja no País de Gales se separou da Igreja da Inglaterra em 1920. As principais Igrejas metodistas se uniram em 1932.",
+            "sources": [
+              "wcc-wales",
+              "wcc-methodist-gb"
+            ]
+          },
+          {
+            "text": "Na Irlanda do Norte, a maioria dos que queriam uma Irlanda unida era católica, e a maioria dos que queriam continuar no Reino Unido era protestante. A violência do fim da década de 1960 até a de 1990 matou vários milhares de pessoas.",
+            "sources": [
+              "ct-northern-ireland"
+            ]
+          },
+          {
+            "text": "Em 1976 um relatório de protestantes e católicos juntos admitiu a parte das próprias Igrejas no rancor. Clérigos dos dois lados ajudaram a acertar cessar-fogos, e o centro de Corrymeela deu às pessoas um lugar seguro para conversar. Um acordo de paz foi assinado em 10 de abril de 1998.",
+            "sources": [
+              "cup-northern-ireland",
+              "vn-good-friday"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1948 até hoje",
+        "title": "Igrejas de toda parte",
+        "photo": "bristol-first-born-church",
+        "passages": [
+          {
+            "text": "Muitos cristãos vieram do Caribe a partir de 1948. No início as igrejas brancas muitas vezes os rejeitaram, e por isso eles formaram as suas.",
+            "sources": [
+              "ct-uk-churches"
+            ]
+          },
+          {
+            "text": "Seguiram-se igrejas da África Ocidental. A Redeemed Christian Church of God, da Nigéria, tinha cerca de 1.000 congregações no Reino Unido em 2020. A frequência às igrejas em Londres subiu de 620.000 pessoas em 2005 para 720.000 em 2012.",
+            "sources": [
+              "ef-world-christians",
+              "ct-uk-churches"
+            ]
+          },
+          {
+            "text": "Em outros lugares as Igrejas mais antigas encolheram. Em 2021, pela primeira vez em um censo da Inglaterra e do País de Gales, menos da metade das pessoas (46,2%) se declarou cristã.",
+            "sources": [
+              "ct-uk-churches",
+              "census-ew-2021"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Columba",
+        "years": "Cerca de 521 a 597",
+        "text": "O monge irlandês que fundou o mosteiro de Iona.",
+        "source": "ct-celtic"
+      },
+      {
+        "name": "William Tyndale",
+        "years": "De 1494 a 1536",
+        "text": "O primeiro a traduzir o Novo Testamento do grego para o inglês.",
+        "source": "ct-tyndale"
+      },
+      {
+        "name": "John Knox",
+        "years": "Cerca de 1514 a 1572",
+        "text": "O pregador que liderou a Reforma na Escócia.",
+        "source": "ct-knox"
+      },
+      {
+        "name": "John Wesley",
+        "years": "De 1703 a 1791",
+        "text": "O pregador itinerante de cuja obra nasceu a Igreja Metodista.",
+        "source": "wcc-methodist-gb"
+      },
+      {
+        "name": "William Wilberforce",
+        "years": "De 1759 a 1833",
+        "text": "O membro do Parlamento que lutou contra o tráfico de escravos por quase vinte anos.",
+        "source": "ct-wilberforce"
+      }
+    ]
   }
 }

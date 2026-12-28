@@ -113,5 +113,35 @@
       "jóvenes juventud niños",
       "gobierno líderes política elecciones"
     ]
+  },
+  "pt": {
+    "ignore": [
+      "a", "à", "ao", "aos", "as", "às", "com", "como", "comparar", "da", "das", "de", "do",
+      "dos", "e", "é", "ela", "elas", "ele", "eles", "em", "entre", "era", "essa", "esse", "esta",
+      "está", "estão", "este", "foi", "há", "isso", "mais", "mas", "muitos", "na", "nas", "no",
+      "nos", "o", "onde", "os", "ou", "para", "pela", "pelas", "pelo", "pelos", "por", "porque",
+      "qual", "quais", "quando", "quanto", "quantos", "quantas", "que", "quem", "se", "sem",
+      "ser", "seu", "seus", "sobre", "são", "sua", "suas", "também", "todo", "todos", "um", "uma",
+      "vs"
+    ],
+    "kinds": {
+      "article": "artigo artigos biografia",
+      "guide": "guia guias",
+      "lesson": "lição curso perguntas atividade aprender",
+      "topic": "tema temas região regiões",
+      "story": "notícia notícias atualidade",
+      "fact": "dado dados números estatísticas sermão pregação",
+      "history": "história cronologia",
+      "prayer": "oração orações orar intercessão"
+    },
+    "synonyms": [
+      "perseguição perseguições perseguido perseguidos pressão violência morto mortos massacre ataque mártir mártires",
+      "missionário missionários missionária missões missão",
+      "bíblia escritura escrituras tradução",
+      "igreja igrejas cristão cristãos cristã cristianismo fiéis",
+      "muçulmano muçulmanos muçulmana islã islâmico",
+      "jovens juventude crianças",
+      "governo líderes política eleições"
+    ]
   }
 }

@@ -609,6 +609,184 @@
           "text": "Ora por los estudiantes y los trabajadores jóvenes, para que encuentren buenos empleos y una fe propia."
         }
       ]
+    },
+    "pt": {
+      "name": "Gana",
+      "finished": false,
+      "other_names": ["Ghana", "ganês", "ganesa", "ganeses", "ganense"],
+      "headline": "Sete de cada dez pessoas em Gana são cristãs",
+      "summary": "Pentecostais e carismáticos são o maior grupo, com 44% dos cristãos do país no censo de 2021. Uma pessoa em cada cinco é muçulmana.",
+      "history": [
+        {
+          "label": "1482",
+          "text": "Sacerdotes portugueses celebram a missa debaixo de uma árvore em Elmina.",
+          "source": "kenny-tropical-africa"
+        },
+        {
+          "label": "1766",
+          "text": "Philip Quaque, o primeiro africano ordenado na Igreja da Inglaterra, volta a Cape Coast.",
+          "source": "dacb-quaque"
+        },
+        {
+          "label": "1828",
+          "text": "Chega a Missão de Basileia.",
+          "topics": ["mission"],
+          "source": "jacb-2021"
+        },
+        {
+          "label": "1831",
+          "text": "Um grupo de estudo bíblico começa em Cape Coast.",
+          "topics": ["bible"],
+          "source": "methodist-timeline"
+        },
+        {
+          "label": "1839",
+          "text": "Thomas Birch Freeman chega a Kumasi, a capital axânti.",
+          "topics": ["mission"],
+          "source": "dacb-freeman"
+        },
+        {
+          "label": "1843",
+          "text": "Cristãos das Antilhas se estabelecem em Akropong.",
+          "topics": ["mission"],
+          "source": "pcg-history"
+        },
+        {
+          "label": "1847",
+          "text": "A Missão de Bremen começa a trabalhar entre os ewes.",
+          "topics": ["mission"],
+          "source": "dacb-aku"
+        },
+        {
+          "label": "1871",
+          "text": "A Bíblia completa é impressa em twi.",
+          "topics": ["bible"],
+          "source": "dacb-christaller"
+        },
+        {
+          "label": "1880",
+          "text": "Sacerdotes católicos da Sociedade das Missões Africanas desembarcam em Elmina.",
+          "source": "ulzen-elmina"
+        },
+        {
+          "label": "1914",
+          "text": "O profeta William Wadé Harris prega no sudoeste.",
+          "topics": ["growth"],
+          "source": "dacb-harris"
+        },
+        {
+          "label": "1937",
+          "text": "James McKeown chega para ajudar o movimento pentecostal de Peter Anim.",
+          "source": "dacb-anim"
+        },
+        {
+          "label": "1962",
+          "text": "A Church of Pentecost adota seu nome.",
+          "source": "cop-mckeown"
+        },
+        {
+          "label": "1992",
+          "text": "É revogada uma lei, aprovada em 1989, que obrigava as igrejas a se registrar.",
+          "source": "irf-ghana-2000"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Cerca de 71% dos habitantes de Gana eram cristãos e 20% muçulmanos no censo de 2021.",
+          "topics": ["neighbours"],
+          "source": "irf-ghana",
+          "moment": { "prayer": 2, "photo": "cape-coast-christ-church" }
+        },
+        {
+          "text": "Pentecostais e carismáticos são 44% dos cristãos de Gana. Outros protestantes são 24%, os católicos 14% e outros cristãos 18% (censo de 2021).",
+          "topics": ["unity"],
+          "source": "irf-ghana",
+          "moment": { "prayer": 1, "photo": "accra-wesley" }
+        },
+        {
+          "text": "Em uma pesquisa nacional de saúde de 2022, 42% das mulheres de 15 a 49 anos eram pentecostais ou carismáticas, 9% católicas, 6% presbiterianas e 5% metodistas.",
+          "source": "dhs-ghana-2022"
+        },
+        {
+          "text": "Em Gana as mulheres são pentecostais ou carismáticas com mais frequência que os homens: 42% contra 35% (2022).",
+          "source": "dhs-ghana-2022"
+        },
+        {
+          "text": "A proporção de cristãos na população de Gana ficou estável em cerca de 71% de 2010 a 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Mais de oito de cada dez cristãos de Gana jejuam na Quaresma, em uma pesquisa publicada em 2010.",
+          "topics": ["worship"],
+          "source": "pew-africa-commitment"
+        },
+        {
+          "text": "63% das pessoas em Gana disseram que confiam em alguma medida ou muito nos líderes religiosos, em uma pesquisa de 2019.",
+          "source": "afrobarometer-leaders"
+        },
+        {
+          "text": "A rede da Associação Cristã de Saúde de Gana conta com 374 unidades e instituições de saúde, 107 delas hospitais.",
+          "topics": ["care"],
+          "source": "ccih-assets",
+          "moment": { "prayer": 3, "photo": "cape-coast-st-francis" }
+        },
+        {
+          "text": "O dagaare, falado por cerca de 924.000 pessoas em Gana, recebeu sua primeira Bíblia completa em 2025.",
+          "topics": ["bible"],
+          "source": "ubs-report-2025",
+          "moment": { "prayer": 4, "photo": "navrongo-interior" }
+        },
+        {
+          "text": "A Bíblia em twi axânti saiu em braile pela primeira vez em 2025.",
+          "topics": ["bible"],
+          "source": "ubs-report-2025"
+        },
+        {
+          "text": "Gana tinha 30,8 milhões de habitantes em 2021, cinco vezes mais que em 1960.",
+          "source": "census-ghana-2021"
+        },
+        {
+          "text": "Três de cada dez pessoas de 6 anos ou mais em Gana não sabem ler nem escrever em nenhuma língua (censo de 2021).",
+          "topics": ["bible"],
+          "source": "census-ghana-2021"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pela Igreja",
+          "text": "Agradeça a Deus pelas muitas igrejas de Gana. Peça que o culto do domingo dê forma ao trabalho, aos negócios e à vida em casa a semana toda."
+        },
+        {
+          "title": "Pela unidade",
+          "text": "Ore para que Igrejas pentecostais, católicas, presbiterianas, metodistas e outras se honrem umas às outras e sirvam juntas às suas cidades.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Pelos vizinhos muçulmanos e cristãos",
+          "text": "Agradeça a Deus pelas famílias e ruas onde uns e outros vivem em paz. Peça que ele guarde essa amizade.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Pelos hospitais e clínicas cristãos",
+          "text": "Ore por enfermeiros, médicos e pacientes nos hospitais e clínicas das Igrejas, e por um cuidado que chegue aos pobres.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pelos leitores da Bíblia",
+          "text": "Muitas línguas são faladas em Gana. Ore por novos leitores da Escritura em sua própria língua, e pelos adultos que aprendem a ler.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "Pelos líderes",
+          "text": "Ore por líderes sábios e honestos no governo e na Igreja, e por eleições justas e pacíficas.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pelos jovens",
+          "text": "Ore pelos estudantes e trabalhadores jovens, para que encontrem bons empregos e uma fé própria."
+        }
+      ]
     }
   }
 }

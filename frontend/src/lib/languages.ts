@@ -8,7 +8,8 @@ import { LISTED_LANGUAGES } from '#lib/site.ts';
 export const LANGUAGE_NAMES: Record<Locale, string> = {
 	en: 'English',
 	fr: 'Français',
-	es: 'Español'
+	es: 'Español',
+	pt: 'Português'
 };
 
 /** The languages readers can open. One nobody has checked waits until the owner shows it. */
@@ -43,7 +44,11 @@ const ONLY_ENGLISH = [
 	'/downloads'
 ];
 /** Sections with nothing in them yet, by language. No menu or page there links to them. */
-const NOT_YET: Partial<Record<Locale, string[]>> = { fr: ONLY_ENGLISH, es: ONLY_ENGLISH };
+const NOT_YET: Partial<Record<Locale, string[]>> = {
+	fr: ONLY_ENGLISH,
+	es: ONLY_ENGLISH,
+	pt: ONLY_ENGLISH
+};
 
 /** How we choose the news is about the whole site, so it is there even before the news is. */
 export const hasSection = (path: string, locale: Locale) =>

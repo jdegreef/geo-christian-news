@@ -3,7 +3,8 @@
     "languages": {
       "en": "At worship",
       "fr": "En prière",
-      "es": "En el culto"
+      "es": "En el culto",
+      "pt": "Em culto"
     },
     "cover": "home/united-states-raised-hands",
     "photos": [
@@ -155,7 +156,8 @@
     "languages": {
       "en": "Choirs and song",
       "fr": "Chorales et chants",
-      "es": "Coros y cantos"
+      "es": "Coros y cantos",
+      "pt": "Coros e cânticos"
     },
     "cover": "home/rwanda-choir",
     "photos": [
@@ -218,7 +220,8 @@
     "languages": {
       "en": "Holy days",
       "fr": "Jours de fête",
-      "es": "Días de fiesta"
+      "es": "Días de fiesta",
+      "pt": "Dias de festa"
     },
     "cover": "home/canada-easter-candles",
     "photos": [
@@ -304,7 +307,8 @@
     "languages": {
       "en": "Church buildings",
       "fr": "Églises",
-      "es": "Iglesias"
+      "es": "Iglesias",
+      "pt": "Igrejas"
     },
     "cover": "chile/castro-san-francisco",
     "photos": [
@@ -678,7 +682,8 @@
     "languages": {
       "en": "Inside churches",
       "fr": "L’intérieur des églises",
-      "es": "Dentro de las iglesias"
+      "es": "Dentro de las iglesias",
+      "pt": "Dentro das igrejas"
     },
     "cover": "canada/montreal-notre-dame-interior",
     "photos": [
@@ -812,7 +817,8 @@
     "languages": {
       "en": "Monasteries",
       "fr": "Monastères",
-      "es": "Monasterios"
+      "es": "Monasterios",
+      "pt": "Mosteiros"
     },
     "cover": "armenia/khor-virap-mount-ararat",
     "photos": [
@@ -859,7 +865,8 @@
     "languages": {
       "en": "Lands and cities",
       "fr": "Terres et villes",
-      "es": "Tierras y ciudades"
+      "es": "Tierras y ciudades",
+      "pt": "Terras e cidades"
     },
     "cover": "philippines/batad-rice-terraces",
     "photos": [

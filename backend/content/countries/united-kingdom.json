@@ -540,6 +540,161 @@
           "topics": ["care"]
         }
       ]
+    },
+    "pt": {
+      "name": "Reino Unido",
+      "finished": false,
+      "other_names": ["United Kingdom", "UK", "Grã-Bretanha", "britânico", "britânica", "britânicos", "Inglaterra", "Escócia", "País de Gales", "Irlanda do Norte"],
+      "headline": "Os cristãos já não são maioria no Reino Unido",
+      "summary": "Cerca de 49% das pessoas eram cristãs em 2020, contra 62% em 2010, e 40% não tinham religião. Aqui a Igreja remonta aos tempos romanos.",
+      "history": [
+        {
+          "label": "Século II",
+          "text": "O cristianismo provavelmente chega ao País de Gales.",
+          "source": "wcc-wales"
+        },
+        {
+          "label": "597",
+          "text": "Agostinho torna-se o primeiro arcebispo de Cantuária.",
+          "topics": ["mission"],
+          "source": "wcc-england"
+        },
+        {
+          "label": "Década de 1530",
+          "text": "A Igreja da Inglaterra rompe com Roma.",
+          "source": "wcc-england"
+        },
+        {
+          "label": "1611",
+          "text": "Um grupo de exilados volta dos Países Baixos. Dele nascem os batistas gerais.",
+          "source": "wcc-baptist-gb"
+        },
+        {
+          "label": "1690",
+          "text": "A Igreja da Escócia é estabelecida como Igreja presbiteriana.",
+          "source": "wcc-scotland"
+        },
+        {
+          "label": "Século XVIII",
+          "text": "John Wesley viaja e prega pelas Ilhas Britânicas. De sua obra nasce a Igreja Metodista.",
+          "source": "wcc-methodist-gb"
+        },
+        {
+          "label": "1792",
+          "text": "É fundada a Sociedade Missionária Batista.",
+          "topics": ["mission"],
+          "source": "wcc-baptist-gb"
+        },
+        {
+          "label": "1910",
+          "text": "Uma conferência missionária mundial se reúne em Edimburgo. É uma das raízes do Conselho Mundial de Igrejas.",
+          "topics": ["unity", "mission"],
+          "source": "wcc-history"
+        },
+        {
+          "label": "1920",
+          "text": "A Igreja no País de Gales torna-se uma província própria.",
+          "source": "wcc-wales"
+        },
+        {
+          "label": "1932",
+          "text": "As principais Igrejas metodistas se unem.",
+          "topics": ["unity"],
+          "source": "wcc-methodist-gb"
+        },
+        {
+          "label": "2010",
+          "text": "O papa Bento XVI beatifica John Henry Newman em Birmingham.",
+          "source": "vatican-newman"
+        },
+        {
+          "label": "2021",
+          "text": "Pela primeira vez em um censo da Inglaterra e do País de Gales, menos da metade das pessoas se diz cristã.",
+          "topics": ["growth"],
+          "source": "census-ew-2021"
+        }
+      ],
+      "fact": [
+        {
+          "text": "No censo de 2021, 46,2% dos habitantes da Inglaterra e do País de Gales se declararam cristãos: 27,5 milhões de pessoas.",
+          "source": "census-ew-2021"
+        },
+        {
+          "text": "A proporção de cristãos no censo da Inglaterra e do País de Gales caiu de 59,3% em 2011 para 46,2% em 2021. A pergunta é voluntária, e 94% das pessoas a responderam.",
+          "topics": ["growth"],
+          "source": "census-ew-2021"
+        },
+        {
+          "text": "37,2% dos habitantes da Inglaterra e do País de Gales disseram não ter religião em 2021.",
+          "source": "census-ew-2021"
+        },
+        {
+          "text": "No País de Gales, mais pessoas disseram não ter religião (46,5%) do que ser cristãs (43,6%) em 2021.",
+          "source": "census-ew-2021"
+        },
+        {
+          "text": "O Reino Unido é um dos países que perderam sua maioria cristã entre 2010 e 2020.",
+          "topics": ["growth"],
+          "source": "pew-global-change"
+        },
+        {
+          "text": "Cerca de 27 milhões de pessoas no Reino Unido não tinham religião em 2020.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "As projeções indicam que os cristãos serão 25% da população em 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Se ninguém mudasse de religião, esse número de 2070 seria 40% em vez de 25%.",
+          "topics": ["growth"],
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "Em uma pesquisa de 2017, os cristãos que raramente vão à igreja eram no Reino Unido um grupo maior do que os que vão pelo menos uma vez por mês.",
+          "topics": ["worship"],
+          "source": "pew-western-europe"
+        },
+        {
+          "text": "Os metodistas são a quarta maior Igreja da Grã-Bretanha, depois dos anglicanos, dos católicos e da Igreja da Escócia.",
+          "source": "wcc-methodist-gb"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pela Igreja",
+          "text": "Agradeça a Deus pela fé transmitida nestas ilhas durante muitos séculos. Peça que ele renove as igrejas grandes e pequenas."
+        },
+        {
+          "title": "Por quem não tem religião",
+          "text": "Milhões dizem não ter religião. Ore para que os cristãos sejam bons vizinhos, prontos a escutar e a falar de sua esperança.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Pelos ministros e pelas congregações pequenas",
+          "text": "Ore por força para quem cuida de prédios antigos e aldeias espalhadas, com poucos ajudantes."
+        },
+        {
+          "title": "Pelas crianças e pelos jovens",
+          "text": "Ore pelas famílias, escolas e grupos onde os jovens possam fazer perguntas difíceis e encontrar Jesus."
+        },
+        {
+          "title": "Pelas igrejas do mundo inteiro",
+          "text": "Agradeça a Deus pelos cristãos que vieram de outros países para adorar e servir aqui. Ore por amizade verdadeira entre as igrejas antigas e as novas.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Pelas quatro nações",
+          "text": "Ore pela Inglaterra, Escócia, País de Gales e Irlanda do Norte, por um bom governo e por uma paz duradoura.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Por quem passa necessidade",
+          "text": "Ore por quem está só, com frio ou com fome, e pelas igrejas que lhes abrem as portas.",
+          "topics": ["care"]
+        }
+      ]
     }
   }
 }
