@@ -1,4 +1,4 @@
-/** Reading a page aloud with the voice in the reader's own device: free, and nothing is sent. */
+/** Reading a page aloud with the voice in the reader's own browser, which is free. */
 
 export interface Piece {
 	text: string;
