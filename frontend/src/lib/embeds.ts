@@ -5,12 +5,12 @@ import { SITE_URL } from '#lib/site.ts';
 /** Tall enough for each chart on a phone. */
 const HEIGHTS: Record<string, number> = {
 	countries: 1320,
-	home: 930,
+	home: 1000,
 	regions: 930,
 	country: 690,
 	pentecostal: 650,
 	age: 650,
-	pressure: 650
+	pressure: 760
 };
 export const embedHeight = (chart: string) => HEIGHTS[chart] ?? 860;
 
