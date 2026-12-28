@@ -14,6 +14,7 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
 from . import emails
+from .ask import answer
 from .feeds import feeds
 from .links import Linker
 from .models import (
@@ -33,6 +34,7 @@ from .models import (
     PhotoText,
     Prayer,
     RegionText,
+    Report,
     Story,
     TopicText,
     WorldFigure,
@@ -1130,6 +1132,16 @@ def moments(request):
     )
 
 
+def _address(request) -> str | None:
+    """The email address in the request, if it is one."""
+    address = str(request.data.get("email", "")).strip()
+    try:
+        validate_email(address)
+    except ValidationError:
+        return None
+    return address if len(address) <= 254 else None
+
+
 @api_view(["GET", "POST"])
 def subscribe(request):
     """Whether readers can sign up for the daily prayer. A POST sends the link that confirms it."""
@@ -1137,12 +1149,8 @@ def subscribe(request):
         return Response({"open": emails.is_on()})
     if not emails.is_on():
         raise Http404
-    address = str(request.data.get("email", "")).strip()
-    try:
-        validate_email(address)
-    except ValidationError:
-        return Response(status=400)
-    if len(address) > 254:
+    address = _address(request)
+    if address is None:
         return Response(status=400)
     if not emails.may_send_confirmation(address.lower()):
         return Response(status=429)
@@ -1160,9 +1168,81 @@ def confirm(request):
     return _ask_resend(emails.add_reader, address)
 
 
-def _ask_resend(action, address) -> Response:
+@api_view(["GET", "POST"])
+def follow(request):
+    """Whether readers can follow countries by email. A POST sends the link that confirms it."""
+    if request.method == "GET":
+        return Response({"open": emails.news_is_on()})
+    if not emails.news_is_on():
+        raise Http404
+    address, asked = _address(request), request.data.get("countries")
+    if address is None or not isinstance(asked, list) or len(asked) > emails.MOST_FOLLOWED:
+        return Response(status=400)
+    slugs = emails.followable([str(slug) for slug in asked])
+    if not slugs:
+        return Response(status=400)
+    if not emails.may_send_confirmation(address.lower()):
+        return Response(status=429)
+    return _ask_resend(emails.send_news_confirmation, address, slugs)
+
+
+@api_view(["POST"])
+def confirm_follow(request):
+    """The reader pressed the button on the page our link opens."""
+    if not emails.news_is_on():
+        raise Http404
+    found = emails.read_news_token(str(request.data.get("token", "")))
+    if found is None:
+        return Response(status=400)
+    return _ask_resend(emails.follow, *found)
+
+
+# More than this in a day is somebody's program, not readers.
+REPORTS_A_DAY = 200
+
+
+@api_view(["POST"])
+def report(request):
+    """A reader tells us about a mistake. We keep their words and the page, nothing about them."""
+    text = str(request.data.get("text", "")).strip()
+    page = str(request.data.get("page", "")).strip()
+    if not 10 <= len(text) <= 3000:
+        return Response(status=400)
+    if not emails.under("reports", REPORTS_A_DAY):
+        return Response(status=429)
+    # Only an address on this site: "//" would lead to another one.
+    ours = page.startswith("/") and not page.startswith("//") and len(page) <= 300
+    saved = Report.objects.create(page=page if ours else "", text=text)
     try:
-        action(address)
+        emails.tell_owner(saved)
+    except emails.ResendError as error:
+        # The report is safe in the admin, so the reader has nothing to do again.
+        logger.error("tell_owner failed: %s", error)
+    return Response(status=204)
+
+
+@api_view(["GET"])
+def ask(request):
+    """Passages of ours that answer a question, word for word, with their sources."""
+    found = answer(request.query_params.get("q", ""), _language(request))
+    return Response(
+        found
+        | {
+            "figures": [
+                {"country": name, **_figure(figure)} for name, figure in found.pop("figures")
+            ],
+            "answers": [
+                item | {"sources": [_source(s) if hasattr(s, "key") else s for s in sources]}
+                for item in found.pop("answers")
+                for sources in [item["sources"]]
+            ],
+        }
+    )
+
+
+def _ask_resend(action, *details) -> Response:
+    try:
+        action(*details)
     except emails.ResendError as error:
         logger.error("%s failed: %s", action.__name__, error)
         return Response(status=503)

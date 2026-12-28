@@ -30,7 +30,7 @@ def mark_good_news(apps, schema_editor):
 class Migration(migrations.Migration):
 
     dependencies = [
-        ("atlas", "0024_albums"),
+        ("atlas", "0025_reports"),
     ]
 
     operations = [
