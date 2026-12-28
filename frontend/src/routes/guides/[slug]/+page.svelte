@@ -11,6 +11,7 @@
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { numbered } from '#lib/references.ts';
 	import { PHOTOS } from '#lib/site.ts';
+	import type { GuideCard } from '#lib/types.ts';
 
 	let { data } = $props();
 	const guide = $derived(data.guide);
@@ -18,7 +19,8 @@
 		{
 			start: m.guides_start,
 			tradition: m.guides_traditions,
-			question: m.guides_questions
+			question: m.guides_questions,
+			stories: m.guides_stories
 		}[guide.kind]()
 	);
 	const references = $derived(
@@ -34,13 +36,12 @@
 		{ id: 'references', title: m.history_references() }
 	]);
 
-	// The newcomer's guide leads on to both kinds, any other to more of its own.
-	const traditions = $derived(
-		guide.kind === 'question' ? [] : data.others.filter((g) => g.kind === 'tradition')
-	);
-	const questions = $derived(
-		guide.kind === 'tradition' ? [] : data.others.filter((g) => g.kind === 'question')
-	);
+	// The newcomer's guide leads on to every kind, any other to more of its own.
+	const more = (kind: GuideCard['kind']) =>
+		[kind, 'start'].includes(guide.kind) ? data.others.filter((g) => g.kind === kind) : [];
+	const traditions = $derived(more('tradition'));
+	const questions = $derived(more('question'));
+	const stories = $derived(more('stories'));
 </script>
 
 {#snippet words()}
@@ -65,6 +66,10 @@
 			<section id="part-{i}" class="words">
 				<h2>{section.title}</h2>
 				{#each section.passages as passage (passage)}
+					{#if passage.name.length}
+						<h3><Linked words={passage.name} /></h3>
+						{#if passage.when}<p class="when muted">{passage.when}</p>{/if}
+					{/if}
 					<p><Linked words={passage.text} /><Cite sources={passage.sources} {references} /></p>
 				{/each}
 				{#if section.chart}
@@ -100,6 +105,16 @@
 				<QuestionList guides={questions} />
 			</div>
 		{/if}
+		{#if stories.length}
+			<div>
+				<h2>{guide.kind === 'start' ? m.guides_stories() : m.guides_more_stories()}</h2>
+				<ul>
+					{#each stories as { key, title } (key)}
+						<li><a class="btn" href={localizeHref(`/guides/${key}`)}>{title}</a></li>
+					{/each}
+				</ul>
+			</div>
+		{/if}
 		<p><a href={localizeHref('/guides')}>{m.guides_all()}</a></p>
 	</div>
 </section>
@@ -126,6 +141,16 @@
 		margin-block-start: 1rem;
 		font-size: 1.0625rem;
 		line-height: 1.75;
+	}
+	.words h3 {
+		margin-block-start: 2.25rem;
+	}
+	.words .when {
+		margin-block-start: 0.15rem;
+		font-size: var(--fs-small);
+	}
+	.words .when + p {
+		margin-block-start: 0.5rem;
 	}
 	figure {
 		margin-block-start: 1.75rem;

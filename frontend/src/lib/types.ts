@@ -342,7 +342,7 @@ export interface Titled {
 /** A page that explains the world church, as a list of guides shows it. */
 export interface GuideCard {
 	key: string;
-	kind: 'start' | 'tradition' | 'question';
+	kind: 'start' | 'tradition' | 'question' | 'stories';
 	title: string;
 	/** For a question, the short answer. */
 	summary: string;
@@ -361,9 +361,27 @@ export interface GuideChart {
 export interface Guide extends GuideCard {
 	sections: {
 		title: string;
-		passages: Passage[];
+		/** In a guide to people or movements each has a name, and when and where it was. */
+		passages: (Passage & { name: Words; when: string })[];
 		chart: GuideChart | null;
 	}[];
+}
+
+/** A family of churches, for the family tree. Each comes after the one it grew out of. */
+export interface Branch {
+	key: string;
+	/** Null for the first church, and for families with no single parent. */
+	parent: string | null;
+	/** Other families that came together in it, and the year each did. */
+	joins: Record<string, number>;
+	/** Where it starts on the drawing. `when` is the date in words. */
+	year: number;
+	when: string;
+	name: string;
+	text: string;
+	/** The guide to this family, if we have one. */
+	guide: string | null;
+	sources: Source[];
 }
 
 /** An article, as a list of articles shows it. */
