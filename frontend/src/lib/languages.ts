@@ -11,6 +11,7 @@ const NOT_YET: Partial<Record<Locale, string[]>> = {
 		'/articles',
 		'/children',
 		'/learn',
+		'/family-tree',
 		'/spread',
 		'/pray/calendar',
 		'/news',

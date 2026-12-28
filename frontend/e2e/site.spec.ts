@@ -1,3 +1,4 @@
+import { readdirSync, readFileSync } from 'node:fs';
 import { stat } from 'node:fs/promises';
 import { expect, test } from '@playwright/test';
 
@@ -771,7 +772,7 @@ test('no link on the main French pages leads to an empty or missing page', async
 		expect(link).toMatch(/^\/fr(\/|\?|$)/);
 		expect((await request.get(link)).status(), link).toBe(200);
 		expect(link).not.toMatch(
-			/^\/fr\/(guides|articles|children|learn|spread|follow|ask|news(?!\/how-we-check))/
+			/^\/fr\/(guides|articles|children|learn|family-tree|spread|follow|ask|news(?!\/how-we-check))/
 		);
 	}
 });
@@ -806,4 +807,13 @@ test('choosing an album and a place shows those photos', async ({ page }) => {
 	await page.getByLabel('Place').selectOption('east-africa');
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Choirs and song: East Africa');
 	await expect(page).toHaveURL('/photos?album=singing&place=east-africa');
+});
+
+test('every language has every word of the menus and buttons', () => {
+	// A missing one would be shown in English.
+	const keys = (language: string) =>
+		Object.keys(JSON.parse(readFileSync(`messages/${language}.json`, 'utf8'))).sort();
+	for (const file of readdirSync('messages')) {
+		expect(keys(file.replace('.json', '')), file).toEqual(keys('en'));
+	}
 });
