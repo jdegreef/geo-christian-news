@@ -662,3 +662,84 @@ export const figure = (figures: Figure[], measure: string, year?: number) =>
 export const sourcesOf = (...groups: { source: Source }[][]): Source[] => [
 	...new Map(groups.flat().map(({ source }) => [source.key, source])).values()
 ];
+
+/** The world's Christians as 100 people, counted one way. */
+export interface Hundred {
+	key: string;
+	title: string;
+	year: string;
+	note: string;
+	groups: { n: number; label: string }[];
+	sources: Source[];
+}
+
+type RegionFigures = { christians: number; share: number };
+export interface RegionsThenAndNow {
+	then: number;
+	now: number;
+	sources: Source[];
+	regions: { key: string; name: string; then: RegionFigures; now: RegionFigures }[];
+}
+export interface ThenAndNow extends RegionsThenAndNow {
+	countries: { slug: string; name: string; share: number | null; photo: Photo | null }[];
+}
+export interface CountryThenAndNow {
+	slug: string;
+	name: string;
+	/** Few countries have a figure for so long ago. */
+	then: { year: number; christians: number; source: Source } | null;
+	figures: Omit<Figure, 'projection'>[];
+	before: Line[];
+	since: Line[];
+}
+
+export type Scripture = 'bible' | 'testament' | 'portions';
+export interface BibleProgress {
+	ladder: Record<Scripture | 'none', number>;
+	languages_in_the_world: number;
+	working: number;
+	none_and_no_work: number;
+	waiting: number;
+	waiting_people: number;
+	waiting_before: number;
+	date: string;
+	source: Source;
+	milestones: {
+		language: string;
+		when: string;
+		has: Scripture;
+		place: { slug: string; name: string };
+		article: string | null;
+		source: Source;
+	}[];
+}
+
+type Counted = { year: number; n: number; source: Source };
+export interface Missionaries {
+	year: number;
+	source: Source;
+	senders: { slug: string; name: string; n: number }[];
+	world: Counted[];
+	usa: { sent: Counted[]; received: Counted[] };
+	facts: { title: string; text: string; sources: Source[] }[];
+}
+
+export interface Freedom {
+	year: number;
+	article: Source;
+	source: Source;
+	world: { n: number; text: string; source: Source }[];
+	/** `government`: from 0, few restrictions, to 3, very high. */
+	countries: { slug: string; name: string; government: number | null }[];
+}
+export interface CountryFreedom {
+	slug: string;
+	name: string;
+	year: number;
+	source: Source;
+	levels_source: Source;
+	government: number | null;
+	society: number | null;
+	answers: { key: string; ask: string; answer: string }[];
+	pressure: { year: number; value: number; source: Source } | null;
+}

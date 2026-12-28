@@ -173,7 +173,9 @@ function numbersSlide(country: Country): Slide {
  * The two figures behind "if it were 100 people". Nothing if either is missing, or if Christians
  * are so few that they would round to none: a small church is not no church.
  */
-export function hundred({ figures }: Country): [share: Figure, muslims: Figure] | undefined {
+export function hundred({
+	figures
+}: Pick<Country, 'figures'>): [share: Figure, muslims: Figure] | undefined {
 	const share = figure(figures, 'christian_share', 2020);
 	const muslims = figure(figures, 'muslim_share', 2020);
 	return share && muslims && Math.round(share.value) > 0 ? [share, muslims] : undefined;

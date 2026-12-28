@@ -30,11 +30,23 @@ export const SECTIONS: (Link & { icon: IconName; hue: string; holds?: string[] }
 	},
 	{ path: '/topics', label: m.nav_topics, icon: 'tiles', hue: 'plum' },
 	{
-		path: '/compare',
-		label: m.nav_compare,
+		path: '/data',
+		label: m.nav_numbers,
 		icon: 'bars',
 		hue: 'cypress',
-		holds: ['/rankings', '/needs', '/facts']
+		holds: [
+			'/compare',
+			'/rankings',
+			'/needs',
+			'/facts',
+			'/hundred',
+			'/then-and-now',
+			'/bible-translation',
+			'/freedom',
+			'/missionaries',
+			'/charts',
+			'/downloads'
+		]
 	},
 	{ path: '/pray', label: m.nav_pray, icon: 'heart', hue: 'oxblood' },
 	{
@@ -56,6 +68,7 @@ export const SECTIONS: (Link & { icon: IconName; hue: string; holds?: string[] }
 
 /** More ways to see the numbers. The footer and the Compare page link to them. */
 export const MORE: Card[] = [
+	{ path: '/data', label: m.data_title, intro: m.data_intro },
 	{ path: '/rankings', label: m.rank_title, intro: m.rank_intro },
 	{ path: '/needs', label: m.needs_title, intro: m.needs_intro },
 	{ path: '/facts', label: m.facts_title, intro: m.facts_page_intro }

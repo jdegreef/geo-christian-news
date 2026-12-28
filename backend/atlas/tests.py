@@ -1528,3 +1528,60 @@ class FindNewsTests(TestCase):
     def test_only_an_editor_can_look(self):
         self.client.post(reverse("admin:atlas_lead_find"))
         self.assertFalse(Lead.objects.exists())
+
+
+class NumbersTests(TestCase):
+    """The world church in figures: content/numbers, and the files to download."""
+
+    def get(self, path, **params):
+        response = self.client.get(f"/api/{path}/", params)
+        self.assertEqual(response.status_code, 200, path)
+        return response.json()
+
+    def test_every_hundred_people_are_a_hundred(self):
+        for picture in self.get("hundred"):
+            self.assertEqual(sum(g["n"] for g in picture["groups"]), 100, picture["key"])
+            self.assertTrue(picture["sources"])
+
+    def test_the_parts_of_the_world_add_up(self):
+        regions = {r["key"]: r for r in self.get("then-and-now")["regions"]}
+        world = regions.pop("world")
+        for when in ("then", "now"):
+            total = sum(r[when]["christians"] for r in regions.values())
+            self.assertAlmostEqual(total, world[when]["christians"], delta=20_000)
+
+    def test_every_country_page_has_its_own_then_and_now_and_freedom(self):
+        for country in self.get("then-and-now")["countries"]:
+            slug = country["slug"]
+            page = self.get(f"then-and-now/{slug}")
+            lines = self.get(f"countries/{slug}")["history"]
+            self.assertEqual(len(page["before"]) + len(page["since"]), len(lines))
+            freedom = self.get(f"freedom/{slug}")
+            # Pew Research Center does not score North Korea.
+            self.assertEqual(len(freedom["answers"]), 0 if slug == "north-korea" else 10, slug)
+        self.assertEqual(self.client.get("/api/freedom/atlantis/").status_code, 404)
+
+    def test_each_language_is_counted_once_on_the_bible_page(self):
+        bible = self.get("bible")
+        self.assertEqual(sum(bible["ladder"].values()), bible["languages_in_the_world"])
+        for step in bible["milestones"]:
+            if step["article"]:
+                self.get(f"articles/{step['article']}")
+
+    def test_a_language_with_no_words_has_no_such_page(self):
+        for path in ("hundred", "then-and-now", "bible", "missionaries", "freedom"):
+            self.assertEqual(self.client.get(f"/api/{path}/?language=sw").status_code, 404)
+
+    def test_downloads_hold_only_what_may_be_passed_on(self):
+        for file in self.get("downloads"):
+            header, *rows = self.get(f"downloads/{file['key']}")
+            self.assertEqual(len(rows), file["rows"])
+            self.assertTrue(rows and all(len(row) == len(header) for row in rows))
+            if "licence" in header:
+                source = header.index("source")
+                for row in rows:
+                    self.assertTrue(row[source].startswith(("World Bank,", "Agenzia Fides,")))
+        finished = CountryText.objects.filter(finished=True).values_list("name", flat=True)
+        timelines = self.get("downloads/country-timelines")[1:]
+        self.assertEqual({row[0] for row in timelines}, set(finished))
+        self.assertEqual(self.client.get("/api/downloads/pew/").status_code, 404)

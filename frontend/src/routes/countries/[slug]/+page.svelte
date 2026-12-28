@@ -199,6 +199,12 @@
 			<h3 class="life">{m.life_in({ name: country.name })}</h3>
 			{@render tiles(life)}
 		{/if}
+		{#if hasSection('/data', getLocale())}
+			<p class="more-numbers">
+				<a class="btn" href={localizeHref(`/then-and-now/${country.slug}`)}>{m.numbers_then()}</a>
+				<a class="btn" href={localizeHref(`/freedom/${country.slug}`)}>{m.numbers_freedom()}</a>
+			</p>
+		{/if}
 	</div>
 </section>
 
@@ -362,6 +368,12 @@
 	.numbers {
 		display: grid;
 		gap: 1.25rem;
+	}
+	.more-numbers {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+		margin-block-start: 2rem;
 	}
 	.people {
 		padding: 1.25rem;

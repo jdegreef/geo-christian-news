@@ -29,7 +29,15 @@ const NOT_YET: Partial<Record<Locale, string[]>> = {
 		'/on-this-day',
 		'/church-calendar',
 		'/follow',
-		'/ask'
+		'/ask',
+		'/data',
+		'/hundred',
+		'/then-and-now',
+		'/bible-translation',
+		'/freedom',
+		'/missionaries',
+		'/charts',
+		'/downloads'
 	]
 };
 

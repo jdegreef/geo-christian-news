@@ -77,6 +77,10 @@ Files in `backend/content/` load on every deploy.
 - `topics.json`: the subjects at `/topics/<slug>`. A fact, history line or prayer in a country file, or a moment in `spread.json`, joins one with `"topics": ["bible"]`. A news draft can name topics too; after it is loaded, choose them in the admin. A topic nobody has listed stops the load.
   - Regions and topics each have their own `"finished"` switch, which works like the country's.
 - `world/`: figures for every country a source covers, behind `/rankings` and `/needs`. One file for each measure, always from a single source, because figures from different sources don't compare. `regions.json` holds figures counted by continent. The three `pew-largest-…` files name each country's largest Christian tradition, with its share of the population in 2010; a country where two are level, or all are under 0.1%, is in none. Run `uv run scripts/update_world_bank.py` for the latest World Bank figures. Pew's come from the table named in `sources.json`: where Pew prints no count of Christians, ours is its population times its share, and growth compares 2010 with 2020 where Christians were at least a million people and 5% of the population in both years.
+- `numbers/`: the figures behind the pages at `/data`: the world church as 100 people, then and now, Bible translation, religious freedom and missionaries. Each file holds its numbers and source keys once, and its words by language, in the same order. The API reads them as they are (`atlas/numbers.py`), so nothing is loaded into the database, and tests check that they add up.
+  - **Each month:** `bible.json` holds Wycliffe UK's counts, which change monthly. Change the numbers, `date` and the source's title together, and the two counts in the message `data_bible_line`.
+  - **Freedom:** answers are Pew's for one year, as places in the list of `answers` for each question. Pew's terms allow excerpts, so keep to a few questions and to countries with a page.
+  - **1900 by country:** `then-and-now.json` has a 1910 count for the six countries Pew names. We have found no other figures we may use.
 - `feeds.json`: the news feeds we look through, each with its publisher and what its `terms` allow. Set `"page": true` for a news page with no RSS whose links carry their date. Leave out `publisher` for a feed that gathers from many sites.
   - Asked for and not used, because their terms or their sites do not allow it without permission: Vatican News, Orthodox Times, UCA News, ACI Africa, Anglican Communion News Service, UM News, Adventist News Network, Sight Magazine.
 - `search.json`: for each language, the words search ignores and the words it treats as alike.
@@ -84,6 +88,12 @@ Files in `backend/content/` load on every deploy.
 ### Packs for churches
 
 `/countries/<slug>/pack` offers slides, a handout and a prayer sheet, all made from the country's own content, so they are never out of date and nothing extra needs writing. Slides are described once, as plain data, in `frontend/src/lib/slides/pack.ts`; the reader's browser draws them on the page and writes the PowerPoint file, so the server does no work. The two sheets are ordinary pages with print styles. Packs always carry `noindex`, because they repeat the country page.
+
+### Charts and downloads for others
+
+`/charts` gives churches the code to put a chart on their own site. The charts are the pages under `/embed`, the only ones another site may show in a frame. Each carries its source and a link back; keep them there. Offer only figures whose terms allow it: Wycliffe's do not say, so there is no chart of them.
+
+`/downloads` holds CSV files, made when asked for. They contain only World Bank and Agenzia Fides figures, which are CC BY 4.0, and our own timelines. Pew and Open Doors figures must never go in one. Country timelines come only from finished pages, because a file someone has saved can't be corrected.
 
 ### Pictures of facts
 
@@ -108,7 +118,7 @@ These pages make themselves from published stories: `/news/week` (the newest wee
 
 `/news/how-we-check` tells readers all this. Change it whenever the way we work changes, or when a new source fills a gap it names.
 
-`/news`, each story's page and `/news/how-we-check` carry a `noindex` tag until the owner decides there is enough news for Google. So do `/rankings` and `/needs`, until the owner has seen them.
+`/news`, each story's page and `/news/how-we-check` carry a `noindex` tag until the owner decides there is enough news for Google. So do `/rankings` and `/needs`, until the owner has seen them, and `/data` and the pages it leads to.
 
 **What Google may list (the owner's choice, December 2026: in stages).** The home page, About, and the first 15 countries with their histories. The country list, Compare, Pray, Facts and Mission moment carry `noindex` by rule, whatever the countries' switches say. Guides and articles come next, when the owner says so. Tests in both halves of the code hold this list, so change them with it.
 

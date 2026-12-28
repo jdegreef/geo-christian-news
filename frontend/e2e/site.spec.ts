@@ -239,7 +239,7 @@ test('a country page shows its words and figures, and an unknown one is a 404', 
 test('the menu reaches every section, and opens and closes on a phone', async ({ page }) => {
 	await page.goto('/');
 	const menu = page.getByRole('navigation', { name: 'Main menu' });
-	for (const name of ['Countries', 'News', 'Topics', 'Compare', 'Pray', 'Learn', 'Photos']) {
+	for (const name of ['Countries', 'News', 'Topics', 'Numbers', 'Pray', 'Learn', 'Photos']) {
 		await menu.getByRole('link', { name }).click();
 		await expect(menu.getByRole('link', { name })).toHaveAttribute('aria-current', 'page');
 		await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
@@ -252,8 +252,8 @@ test('the menu reaches every section, and opens and closes on a phone', async ({
 	await page.keyboard.press('Escape');
 	await expect(button).toBeFocused();
 	await button.click();
-	await menu.getByRole('link', { name: 'Compare' }).click();
-	await expect(page).toHaveURL(/\/compare$/);
+	await menu.getByRole('link', { name: 'Numbers' }).click();
+	await expect(page).toHaveURL(/\/data$/);
 	await expect(button).toHaveAttribute('aria-expanded', 'false');
 });
 
@@ -264,7 +264,7 @@ test('the footer lists the rest of the site, and the menu shows which section a 
 	const footer = page.getByRole('contentinfo');
 	const menu = page.getByRole('navigation', { name: 'Main menu' });
 	for (const [link, section] of [
-		['Facts for Sunday', 'Compare'],
+		['Facts for Sunday', 'Numbers'],
 		['On this day', 'News'],
 		['The family tree of the churches', 'Learn']
 	]) {
