@@ -80,6 +80,22 @@
     }
   },
   {
+    "file": "kimpa-vita-statue",
+    "width": 500,
+    "height": 667,
+    "focus": "50% 20%",
+    "credit": "Somebody040404",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kimpa_Vita_´s_statue_in_Angola.jpg",
+    "languages": {
+      "en": {
+        "alt": "Bronze bust of a woman with a headband and veil, on a stone base that bears her name",
+        "caption": "A statue of Kimpa Vita in Uíge, northern Angola"
+      }
+    }
+  },
+  {
     "file": "pope-leo-xiv",
     "width": 960,
     "height": 640,
@@ -112,11 +128,27 @@
     }
   },
   {
+    "file": "john-wesley",
+    "width": 960,
+    "height": 1167,
+    "focus": "50% 15%",
+    "credit": "George Romney",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_John_Wesley_(by_George_Romney).jpg",
+    "languages": {
+      "en": {
+        "alt": "Painted portrait of an old man with long white hair, in a black gown and white preaching bands",
+        "caption": "John Wesley in old age, painted by George Romney"
+      }
+    }
+  },
+  {
     "file": "wesley-preaching-window",
     "width": 390,
     "height": 600,
     "focus": "50% 20%",
-    "credit": "John Wesley Preaching - stained glass window at St John's Methodist Church, Llandudno by Elaine Champion (cropped)",
+    "credit": "Elaine Champion (cropped)",
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:John_Wesley_Preaching_-_stained_glass_window_at_St_John's_Methodist_Church,_Llandudno_-_geograph.org.uk_-_3281004.jpg",
@@ -140,6 +172,54 @@
       "en": {
         "alt": "A smiling man with glasses and a clerical collar",
         "caption": "Archbishop Desmond Tutu, about 2004"
+      }
+    }
+  },
+  {
+    "file": "samuel-ajayi-crowther",
+    "width": 906,
+    "height": 1600,
+    "focus": "50% 15%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bishop_Samuel_Ajayi_Crowther_1867.png",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of an African bishop in white and dark robes, one hand on a book, with his signature below",
+        "caption": "Bishop Samuel Ajayi Crowther, with his signature"
+      }
+    }
+  },
+  {
+    "file": "crowther-with-missionaries",
+    "width": 960,
+    "height": 582,
+    "focus": "50% 30%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bishop_Samuel_Ajayi_Crowther_and_missionaries.png",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a group of men in dark suits sitting under a huge old tree, with an African bishop at the centre",
+        "caption": "Bishop Crowther, at the centre, with missionaries at Keston in Kent, 1873"
+      }
+    }
+  },
+  {
+    "file": "crowther-bible-and-glasses",
+    "width": 1600,
+    "height": 1067,
+    "focus": "50% 50%",
+    "credit": "Yemi festus",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Original_bible_and_glasses_used_by_Bishop_Samuel_Ajayi_Crowther.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old thick books and a pair of glasses on a wooden shelf",
+        "caption": "A Bible and glasses that belonged to Samuel Ajayi Crowther, kept in Nigeria"
       }
     }
   },
@@ -172,6 +252,38 @@
       "en": {
         "alt": "An old woman in a white head covering with blue stripes, smiling",
         "caption": "Mother Teresa in Bonn, Germany, in July 1986"
+      }
+    }
+  },
+  {
+    "file": "mother-teresa-freiburg",
+    "width": 960,
+    "height": 631,
+    "focus": "50% 20%",
+    "credit": "Landesarchiv Baden-Württemberg, Staatsarchiv Freiburg W 134 Nr. 111744a / Fotograf: Willy Pragher",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Freiburg-_Mutter_Teresa_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._111744a.jpeg",
+    "languages": {
+      "en": {
+        "alt": "Black and white photograph of a nun in a white sari sitting in the front row of a large crowd",
+        "caption": "Mother Teresa in Freiburg, Germany, in September 1978"
+      }
+    }
+  },
+  {
+    "file": "mother-teresa-tomb",
+    "width": 960,
+    "height": 720,
+    "focus": "50% 50%",
+    "credit": "Steve Browne & John Verkleir from Chicago, United States",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mother_Teresa_tomb.jpg",
+    "languages": {
+      "en": {
+        "alt": "A plain white tomb with flowers and the words All for Jesus in petals, while a sister prays beside it",
+        "caption": "Mother Teresa's tomb at the house in Kolkata where she lived"
       }
     }
   },
@@ -256,6 +368,54 @@
     }
   },
   {
+    "file": "baptism-of-kyiv-lebedev",
+    "width": 960,
+    "height": 692,
+    "focus": "50% 40%",
+    "credit": "Klavdy Lebedev",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lebedev_baptism.jpg",
+    "languages": {
+      "en": {
+        "alt": "Painting of a crowd being baptised in a wide river while bishops in gold robes stand on the bank",
+        "caption": "The baptism of the people of Kyiv, as Klavdy Lebedev imagined it"
+      }
+    }
+  },
+  {
+    "file": "baptism-of-vladimir",
+    "width": 500,
+    "height": 619,
+    "focus": "50% 30%",
+    "credit": "Viktor Vasnetsov",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vasnetsov_Bapt_Vladimir.jpg",
+    "languages": {
+      "en": {
+        "alt": "Painting of a prince standing in a stone font while bishops and courtiers gather round",
+        "caption": "The baptism of Prince Vladimir, in Viktor Vasnetsov's sketch for Kyiv's cathedral, 1890"
+      }
+    }
+  },
+  {
+    "file": "serampore-college",
+    "width": 1280,
+    "height": 771,
+    "focus": "50% 50%",
+    "credit": "Kanad Sanyal",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Serampore_College,_Serampore,_Hooghly,_West_Bengal.jpg",
+    "languages": {
+      "en": {
+        "alt": "A long white building with tall columns at the front, on a lawn",
+        "caption": "Serampore College, founded in 1818 by William Carey and his friends"
+      }
+    }
+  },
+  {
     "file": "william-carey",
     "width": 960,
     "height": 1439,
@@ -324,7 +484,7 @@
     "width": 500,
     "height": 393,
     "focus": "50% 50%",
-    "credit": "Max Otto Schultze, 1876-1905",
+    "credit": "Max Otto Schultze",
     "license": "Public domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Schulzimmer_in_der_Mädchenschule_Aburi._Afrikanische_und_europäische_Lehrerin.jpg",
@@ -400,6 +560,38 @@
     }
   },
   {
+    "file": "iznik-lake",
+    "width": 1600,
+    "height": 1065,
+    "focus": "50% 60%",
+    "credit": "Anatolian Citizen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Iznik_and_Town_Iznik_Landscape.jpg",
+    "languages": {
+      "en": {
+        "alt": "A town beside a wide grey lake under heavy clouds, seen from above",
+        "caption": "İznik in Turkey, once called Nicaea, beside its lake"
+      }
+    }
+  },
+  {
+    "file": "cyril-and-methodius-matejko",
+    "width": 500,
+    "height": 783,
+    "focus": "50% 20%",
+    "credit": "Hardy PL",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Święci_Cyryl_i_Metody_Jan_Matejko.jpg",
+    "languages": {
+      "en": {
+        "alt": "Painting of two bearded saints in rich gold and blue robes, one holding a cross and one a book",
+        "caption": "Cyril and Methodius, painted by Jan Matejko for the church at Velehrad in the Czech Republic"
+      }
+    }
+  },
+  {
     "file": "hagia-sophia",
     "width": 960,
     "height": 641,
@@ -448,11 +640,43 @@
     }
   },
   {
+    "file": "francis-preaching-to-birds",
+    "width": 500,
+    "height": 672,
+    "focus": "50% 40%",
+    "credit": "St. Francis Master",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Giotto_-_Legend_of_St_Francis_-_-15-_-_Sermon_to_the_Birds.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old wall painting of a friar with a halo bending towards birds beneath a tree",
+        "caption": "Francis preaches to the birds, painted in the church at Assisi in the 1200s"
+      }
+    }
+  },
+  {
+    "file": "francis-oldest-portrait",
+    "width": 500,
+    "height": 697,
+    "focus": "50% 20%",
+    "credit": "Parzi",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old wall painting of a friar with a thin beard, in a brown robe and pointed hood",
+        "caption": "One of the oldest pictures of Francis, on a cave wall at Subiaco in Italy"
+      }
+    }
+  },
+  {
     "file": "ezana-stone",
     "width": 1057,
     "height": 1600,
     "focus": "50% 35%",
-    "credit": "A. Davey from Where I Live Now: Pacific Northwest",
+    "credit": "A. Davey",
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:The_Ezana_Stone_(2840202630).jpg",
@@ -460,6 +684,38 @@
       "en": {
         "alt": "The edge of a tall stone slab covered with rows of carved letters, inside a stone hut",
         "caption": "King Ezana's stone at Aksum, carved with writing in the first half of the 300s"
+      }
+    }
+  },
+  {
+    "file": "janani-luwum-westminster",
+    "width": 330,
+    "height": 587,
+    "focus": "50% 15%",
+    "credit": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:London_UK_Sculptures-at-Westminster-Abbey-Westgate-01_(Luwum).jpg",
+    "languages": {
+      "en": {
+        "alt": "Pale stone statue of a bishop in a mitre, holding a church in his hands, set in a carved wall",
+        "caption": "Janani Luwum among the modern martyrs over the west door of Westminster Abbey, London"
+      }
+    }
+  },
+  {
+    "file": "jasna-gora-monastery",
+    "width": 960,
+    "height": 720,
+    "focus": "50% 35%",
+    "credit": "Ebielmaj",
+    "license": "CC BY-SA 3.0 pl",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jasna_Góra_i_otoczenie_06.jpg",
+    "languages": {
+      "en": {
+        "alt": "A white monastery with a very tall tower behind brick walls, under a blue sky",
+        "caption": "The monastery of Jasna Góra at Częstochowa"
       }
     }
   },
@@ -560,6 +816,22 @@
     }
   },
   {
+    "file": "guadalupe-basilica",
+    "width": 1600,
+    "height": 1200,
+    "focus": "50% 50%",
+    "credit": "Janothird",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Basilica_of_Our_Lady_of_Guadalupe_(new).JPG",
+    "languages": {
+      "en": {
+        "alt": "A large round modern church with a pointed roof on a wide paved square",
+        "caption": "The new basilica of Our Lady of Guadalupe in Mexico City"
+      }
+    }
+  },
+  {
     "file": "nkamba-temple-crowd",
     "width": 1600,
     "height": 1200,
@@ -604,6 +876,22 @@
       "en": {
         "alt": "A crowd of women in long green, white and orange dresses, seen from behind, at an open-air meeting",
         "caption": "A Kimbanguist gathering in Congo in November 1966"
+      }
+    }
+  },
+  {
+    "file": "kongo-crucifix",
+    "width": 960,
+    "height": 1339,
+    "focus": "50% 35%",
+    "credit": "Brooklyn Museum",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_2011.74_Crucifix_Nkangi_Kiditu_(2).jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark metal crucifix with small kneeling figures on its arms",
+        "caption": "A crucifix cast in the kingdom of Kongo, probably in the early 1600s"
       }
     }
   },
@@ -688,6 +976,22 @@
     }
   },
   {
+    "file": "binondo-church",
+    "width": 960,
+    "height": 720,
+    "focus": "50% 40%",
+    "credit": "Patrick Roque",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Binondo_Church_in_front_of_Plaza_San_Lorenzo_Ruiz,_Binondo,_Manila.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old dark stone church with red trim and an eight-sided bell tower",
+        "caption": "Binondo Church in Manila, the parish that Lorenzo Ruiz served"
+      }
+    }
+  },
+  {
     "file": "ludwig-nommensen",
     "width": 500,
     "height": 643,
@@ -768,6 +1072,22 @@
     }
   },
   {
+    "file": "luther-at-worms",
+    "width": 500,
+    "height": 341,
+    "focus": "50% 50%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Luther-in-Worms-auf-Rt.jpg",
+    "languages": {
+      "en": {
+        "alt": "Coloured woodcut of a friar standing before a seated emperor and princes, with German words on the floor",
+        "caption": "Luther before the emperor at Worms, in a woodcut of 1556"
+      }
+    }
+  },
+  {
     "file": "maximilian-kolbe",
     "width": 500,
     "height": 676,
@@ -832,18 +1152,34 @@
     }
   },
   {
-    "file": "moravians-painted-by-haidt",
+    "file": "herrnhut-gods-acre",
     "width": 960,
-    "height": 777,
-    "focus": "50% 40%",
-    "credit": "John Valentine Haidt",
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Group_associated_with_the_Moravian_Church_by_Johann_Valentin_Haidt_(2).jpg",
+    "height": 640,
+    "focus": "50% 50%",
+    "credit": "PaulT (Gunther Tschuch)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Herrnhut_Gottesacker_aerial_2.jpg",
     "languages": {
       "en": {
-        "alt": "Painting of nine men in rich 18th-century coats and robes, one of them an Orthodox churchman",
-        "caption": "A group linked with the early Moravians, with an Orthodox churchman among them, painted by the Moravian artist John Valentine Haidt"
+        "alt": "Square plots divided by clipped tree-lined paths on a green hill, seen from the air",
+        "caption": "God's Acre, the Moravian graveyard at Herrnhut in Germany, seen from the air"
+      }
+    }
+  },
+  {
+    "file": "pandita-ramabai",
+    "width": 960,
+    "height": 1318,
+    "focus": "50% 15%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pandita_Ramabai_Sarasvati_1858-1922_front-page-portrait.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old portrait of a woman with a white shawl over her head, with her signature below",
+        "caption": "Pandita Ramabai, from a book of 1922"
       }
     }
   },
@@ -860,6 +1196,22 @@
       "en": {
         "alt": "The stone front of a church with two towers on a small square",
         "caption": "The church of St Peter Claver in Cartagena, Colombia"
+      }
+    }
+  },
+  {
+    "file": "peter-claver-tomb",
+    "width": 1199,
+    "height": 1600,
+    "focus": "50% 60%",
+    "credit": "Baiji",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_San_Pedro_Claver_Cartagena_02.JPG",
+    "languages": {
+      "en": {
+        "alt": "A marble altar with a long glass case set into it",
+        "caption": "The altar in Cartagena that holds Peter Claver's remains"
       }
     }
   },
@@ -928,6 +1280,38 @@
     }
   },
   {
+    "file": "pyongyang-1900",
+    "width": 1280,
+    "height": 906,
+    "focus": "50% 50%",
+    "credit": "Homer Hulbert",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pyeng-yang,_looking_down_the_Ta-dong_River_from_the_wall.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a wide river below steep banks, a town wall and a pavilion",
+        "caption": "Pyongyang and the Taedong river about 1900, from a book by the missionary Homer Hulbert"
+      }
+    }
+  },
+  {
+    "file": "coonan-cross-church",
+    "width": 960,
+    "height": 720,
+    "focus": "50% 40%",
+    "credit": "Vis M",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coonan_Cross_Church_2023_01.jpg",
+    "languages": {
+      "en": {
+        "alt": "A modern pink church with rounded arches, behind palm trees",
+        "caption": "The church at Mattancherry in Kerala that remembers the oath of the Coonan Cross"
+      }
+    }
+  },
+  {
     "file": "vatican-council",
     "width": 1280,
     "height": 1280,
@@ -944,6 +1328,54 @@
     }
   },
   {
+    "file": "council-opening-procession",
+    "width": 1280,
+    "height": 853,
+    "focus": "50% 50%",
+    "credit": "Peter Geymayer",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Konzilseroeffnung_1.jpg",
+    "languages": {
+      "en": {
+        "alt": "Bishops in white cross the square in front of a great church while a crowd watches",
+        "caption": "Bishops walk to St Peter's to open the council, 11 October 1962"
+      }
+    }
+  },
+  {
+    "file": "paul-vi-at-the-council",
+    "width": 960,
+    "height": 948,
+    "focus": "50% 40%",
+    "credit": "Lothar Wolleh",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Second_Vatican_Council_by_Lothar_Wolleh_001.jpg",
+    "languages": {
+      "en": {
+        "alt": "A pope in white and gold sits on a throne with priests beside him, below tall candlesticks",
+        "caption": "Pope Paul VI during the Second Vatican Council"
+      }
+    }
+  },
+  {
+    "file": "johann-christaller",
+    "width": 960,
+    "height": 1236,
+    "focus": "50% 15%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christaller_1.png",
+    "languages": {
+      "en": {
+        "alt": "Engraved portrait of a man with curly hair and a short beard, in a dark buttoned coat",
+        "caption": "Johann Gottlieb Christaller, who gave years to the Twi Bible"
+      }
+    }
+  },
+  {
     "file": "munyonyo-martyrs-site",
     "width": 960,
     "height": 640,
@@ -956,6 +1388,22 @@
       "en": {
         "alt": "A round church with a wide orange roof and a tall cross",
         "caption": "The shrine at Munyonyo, near Kampala, where the king condemned the young Christians in 1886"
+      }
+    }
+  },
+  {
+    "file": "munyonyo-martyrs-monument",
+    "width": 960,
+    "height": 640,
+    "focus": "50% 40%",
+    "credit": "Wulman83",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:African_Martyrdom.jpg",
+    "languages": {
+      "en": {
+        "alt": "Visitors walk past a dark statue on a stone base, with red flowers in front",
+        "caption": "The monument at Munyonyo to Christians killed in 1886"
       }
     }
   },
@@ -996,7 +1444,7 @@
     "width": 500,
     "height": 775,
     "focus": "50% 25%",
-    "credit": "Domenico Ghirlandaio (–1494)",
+    "credit": "Domenico Ghirlandaio",
     "license": "Public domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Domenico_Ghirlandaio_-_St_Jerome_in_his_study.jpg",
@@ -1004,6 +1452,22 @@
       "en": {
         "alt": "Fresco of an old man in red at a desk covered with books, resting his head on his hand",
         "caption": "Jerome in his study, painted by Domenico Ghirlandaio in Florence in 1480"
+      }
+    }
+  },
+  {
+    "file": "william-tyndale",
+    "width": 330,
+    "height": 391,
+    "focus": "50% 15%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tyndale.jpeg",
+    "languages": {
+      "en": {
+        "alt": "Old engraved portrait of a bearded man in a dark cap and high collar",
+        "caption": "William Tyndale"
       }
     }
   },
@@ -1024,6 +1488,22 @@
     }
   },
   {
+    "file": "rio-presbyterian-cathedral",
+    "width": 1033,
+    "height": 1600,
+    "focus": "50% 40%",
+    "credit": "Halley Pacheco de Oliveira",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_Presbiteriana_do_Rio_de_Janeiro_01.jpg",
+    "languages": {
+      "en": {
+        "alt": "A grey stone church with two spires and pointed arches between tall modern buildings",
+        "caption": "The Presbyterian Cathedral in Rio de Janeiro"
+      }
+    }
+  },
+  {
     "file": "cardinal-arns",
     "width": 960,
     "height": 1280,
@@ -1036,6 +1516,54 @@
       "en": {
         "alt": "Black and white photograph of an older man with short grey hair and large glasses, close up",
         "caption": "Cardinal Paulo Evaristo Arns of São Paulo at a press conference in the Netherlands, 1982"
+      }
+    }
+  },
+  {
+    "file": "cree-syllabics-1841",
+    "width": 500,
+    "height": 500,
+    "focus": "50% 50%",
+    "credit": "James Evans",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Evans_1841_Cree_script.jpg",
+    "languages": {
+      "en": {
+        "alt": "A chart of simple shapes, such as triangles and hooks, each standing for a syllable",
+        "caption": "The Cree script that James Evans worked out with Cree people, in his chart of 1841"
+      }
+    }
+  },
+  {
+    "file": "childrens-shoes-memorial-spirit-catcher",
+    "width": 1280,
+    "height": 960,
+    "focus": "50% 60%",
+    "credit": "TheGoodAndHolyLord",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Spirit_Catcher_with_shoes_2021.jpg",
+    "languages": {
+      "en": {
+        "alt": "Rows of children's shoes on the steps and ground below a tall metal sculpture with wings",
+        "caption": "Children's shoes below the Spirit Catcher in Barrie, Ontario, in June 2021, in memory of children who died at residential schools"
+      }
+    }
+  },
+  {
+    "file": "gorgora-jesuit-ruins",
+    "width": 1280,
+    "height": 871,
+    "focus": "50% 50%",
+    "credit": "DonCamillo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Former_Jesuit_residence_in_Gorgora_Nova,_Amhara_-_072018_-_1_(cropped).jpg",
+    "languages": {
+      "en": {
+        "alt": "Ruined stone walls of a large house on a grassy slope",
+        "caption": "What is left of the Jesuits' house at Gorgora, beside Lake Tana"
       }
     }
   },
@@ -1072,6 +1600,22 @@
     }
   },
   {
+    "file": "cyril-lucaris",
+    "width": 960,
+    "height": 1218,
+    "focus": "50% 20%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cyril_Lucaris_1632_Geneva.jpg",
+    "languages": {
+      "en": {
+        "alt": "Painted portrait of a man with a long beard in a red crown and gold robes",
+        "caption": "Cyril Lucaris, patriarch of Constantinople, in a portrait of 1632"
+      }
+    }
+  },
+  {
     "file": "soegijapranata-statue",
     "width": 903,
     "height": 1400,
@@ -1092,7 +1636,7 @@
     "width": 960,
     "height": 535,
     "focus": "50% 45%",
-    "credit": "Raffael (1483-1520)",
+    "credit": "Raphael",
     "license": "Public domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Leo_the_Great_and_Attila_by_Raffael.png",
@@ -1116,6 +1660,22 @@
       "en": {
         "alt": "Old tinted photograph of a village street with a bell tower below high mountains",
         "caption": "The Waldensian valleys in the Alps, seen from the town of Torre Pellice about 1895"
+      }
+    }
+  },
+  {
+    "file": "joseph-ayo-babalola",
+    "width": 500,
+    "height": 701,
+    "focus": "50% 15%",
+    "credit": "Christ Apostolic Church",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Ayo_Babalola.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old portrait of a man with a moustache in a clerical collar",
+        "caption": "Joseph Ayo Babalola, whose preaching drew great crowds in 1930"
       }
     }
   },
@@ -1216,6 +1776,22 @@
     }
   },
   {
+    "file": "seoul-march-1919",
+    "width": 1280,
+    "height": 897,
+    "focus": "50% 50%",
+    "credit": "Bureau d'information coréen",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:L’Indépendance_de_la_Corée_et_la_Paix-02.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a very large crowd in white clothes in an open space below hills",
+        "caption": "A peaceful march in Seoul in March 1919"
+      }
+    }
+  },
+  {
     "file": "apolo-kivebulaya",
     "width": 960,
     "height": 576,
@@ -1228,6 +1804,22 @@
       "en": {
         "alt": "Old photograph of an African clergyman in a white robe, standing between two trees with leopard skins on a fence",
         "caption": "Apolo Kivebulaya, photographed in about 1905"
+      }
+    }
+  },
+  {
+    "file": "josyf-slipyj",
+    "width": 960,
+    "height": 1278,
+    "focus": "50% 15%",
+    "credit": "Pkravchenko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cardinal_Josyp_Slipyj.jpg",
+    "languages": {
+      "en": {
+        "alt": "Black and white photograph of an old church leader in a white head-dress, holding a staff",
+        "caption": "Josyf Slipyj in 1968, five years after he left the Soviet camps"
       }
     }
   },
@@ -1316,7 +1908,7 @@
     "width": 330,
     "height": 220,
     "focus": "50% 50%",
-    "credit": "Jacques Gérard Milbert (1766-1840)",
+    "credit": "Jacques Gérard Milbert",
     "license": "Public domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Methodist_camp_meeting_(1819_engraving).jpg",
@@ -1340,6 +1932,148 @@
       "en": {
         "alt": "A grey church with red doors and a square bell tower",
         "caption": "First African Baptist Church in Savannah, Georgia, one of the oldest Black churches in the country"
+      }
+    }
+  },
+  {
+    "file": "dexter-avenue-church",
+    "width": 500,
+    "height": 594,
+    "focus": "50% 40%",
+    "credit": "Carol M. Highsmith",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dexter_Avenue_Baptist_by_Highsmith.jpg",
+    "languages": {
+      "en": {
+        "alt": "A red brick church with a white bell tower and white steps",
+        "caption": "Dexter Avenue King Memorial Baptist Church in Montgomery, Alabama, where Martin Luther King Jr. was pastor"
+      }
+    }
+  },
+  {
+    "file": "manila-san-agustin",
+    "width": 1600,
+    "height": 1068,
+    "credit": "RanieljoseMCastaneda",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Archdiocesan_Shrine_of_Nuestra_Se%C3%B1ora_de_la_Consolaci%C3%B3n_y_Correa_-_San_Agust%C3%ADn_Church.jpg",
+    "languages": {
+      "en": {
+        "alt": "Crowd and golden float in front of an old stone church",
+        "caption": "A procession outside San Agustin Church in Manila"
+      }
+    }
+  },
+  {
+    "file": "seoul-anglican-cathedral",
+    "width": 1600,
+    "height": 1062,
+    "credit": "Yoshi Canopus",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Seoul_Anglican_Cathedral-1.jpg",
+    "languages": {
+      "en": {
+        "alt": "Stone cathedral with round arches and red roofs",
+        "caption": "Seoul Anglican Cathedral"
+      }
+    }
+  },
+  {
+    "file": "egypt-virgin-tapestry",
+    "width": 1008,
+    "height": 1600,
+    "focus": "50% 40%",
+    "credit": "The Cleveland Museum of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clevelandart_1967.144.jpg",
+    "languages": {
+      "en": {
+        "alt": "Woven picture in many colours of Mary on a throne with the child Jesus, between two angels, inside a border of fruit and leaves",
+        "caption": "Mary and Jesus with angels, woven in wool in Egypt in the 500s"
+      }
+    }
+  },
+  {
+    "file": "beth-misona-chalice",
+    "width": 1280,
+    "height": 1484,
+    "focus": "50% 40%",
+    "credit": "The Cleveland Museum of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clevelandart_1950.378.jpg",
+    "languages": {
+      "en": {
+        "alt": "Silver cup on a round foot, with a haloed figure on its side",
+        "caption": "A silver Communion cup from the village of Beth Misona, Syria"
+      }
+    }
+  },
+  {
+    "file": "cretan-virgin-icon",
+    "width": 1198,
+    "height": 1600,
+    "focus": "50% 25%",
+    "credit": "The Cleveland Museum of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clevelandart_2010.154.jpg",
+    "languages": {
+      "en": {
+        "alt": "Icon on gold of Mary in a dark red cloak, her cheek against the face of the child Jesus",
+        "caption": "Mary and Jesus, painted on Crete by Angelos Akotantos"
+      }
+    }
+  },
+  {
+    "file": "kongo-crucifix-braids",
+    "width": 1054,
+    "height": 1600,
+    "focus": "50% 35%",
+    "credit": "The Cleveland Museum of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clevelandart_2010.444.jpg",
+    "languages": {
+      "en": {
+        "alt": "Dark metal cross with a figure of Christ, and a smaller figure below his feet",
+        "caption": "A crucifix made in the Kongo Kingdom"
+      }
+    }
+  },
+  {
+    "file": "japan-baptism-bowl",
+    "width": 1280,
+    "height": 1055,
+    "focus": "50% 50%",
+    "credit": "The Cleveland Museum of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Japan,_Yamaguchi_Prefecture,_Momoyama_Period,_1573-1615_-_Baptismal_Bowl_with_Christian_Design_of_Cross_and_Insignia_of_the_Society_o_-_1962.211_-_Cleveland_Museum_of_Art.tif",
+    "languages": {
+      "en": {
+        "alt": "Pale pottery bowl marked with a cross",
+        "caption": "A bowl for baptism, made in Japan about 1600"
+      }
+    }
+  },
+  {
+    "file": "guadalupe-four-scenes",
+    "width": 1199,
+    "height": 1600,
+    "focus": "50% 40%",
+    "credit": "The Metropolitan Museum of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Virgin_of_Guadalupe_with_the_Four_Apparitions_MET_DP356939.jpg",
+    "languages": {
+      "en": {
+        "alt": "Painting of the Virgin of Guadalupe in a green cloak with stars, among golden rays, with four small scenes around her",
+        "caption": "The Virgin of Guadalupe, painted in Mexico by Nicolás Enríquez in 1773"
       }
     }
   }

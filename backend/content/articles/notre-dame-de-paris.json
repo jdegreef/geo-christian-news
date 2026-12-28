@@ -1,0 +1,100 @@
+{
+  "kind": "building",
+  "year": 1163,
+  "countries": [
+    "france"
+  ],
+  "tradition": "catholic",
+  "photo": "france/paris-notre-dame-seine",
+  "gallery": [
+    "france/paris-notre-dame-christmas"
+  ],
+  "languages": {
+    "en": {
+      "title": "Notre-Dame de Paris",
+      "names": [
+        "Notre-Dame in Paris"
+      ],
+      "summary": "The cathedral that burned while the world watched in 2019, and opened again five years later.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "The Île de la Cité, an island in the Seine in Paris",
+          "sources": [
+            "unesco-paris"
+          ]
+        },
+        {
+          "label": "Fire",
+          "text": "15 April 2019",
+          "sources": [
+            "vn-notre-dame-2026"
+          ]
+        },
+        {
+          "label": "Reopened",
+          "text": "7 December 2024",
+          "sources": [
+            "vatican-notre-dame-2024"
+          ]
+        },
+        {
+          "label": "Style",
+          "text": "Gothic",
+          "sources": [
+            "unesco-paris"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A pattern for others",
+          "passages": [
+            {
+              "text": "UNESCO calls Notre-Dame and the nearby Sainte-Chapelle masterpieces of the Middle Ages, and a source from which Gothic building spread.",
+              "sources": [
+                "unesco-paris"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The fire",
+          "passages": [
+            {
+              "text": "On 15 April 2019 fire tore through the cathedral. People prayed in the streets as it burned. Firefighters saved the building, and gifts came from many countries for the repairs.",
+              "sources": [
+                "vn-notre-dame-2026",
+                "vatican-notre-dame-2024"
+              ]
+            },
+            {
+              "text": "A statue of Mary with the child Jesus, made in the 1300s, was untouched.",
+              "sources": [
+                "vn-notre-dame-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Open again",
+          "passages": [
+            {
+              "text": "At the reopening Pope Francis thanked the craftsmen and women. Many of them, he wrote, had lived the work as a spiritual journey.",
+              "sources": [
+                "vatican-notre-dame-2024"
+              ]
+            },
+            {
+              "text": "Pope Leo XIV led evening prayer here in September 2026. He told the French church that Notre-Dame is more than a monument, and that thousands of people come through its doors each day.",
+              "sources": [
+                "vatican-notre-dame"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -45,6 +45,7 @@ from .models import (
     Story,
     Topic,
     WorldFigure,
+    WorshipEntry,
 )
 from .prayer_year import prayers_from
 from .timeline import years_of
@@ -381,6 +382,52 @@ class ContentTests(TestCase):
             Branch.objects.create(key="x", language="en", order=99, year=1, name="x", text="x")
         self.assertEqual(self.client.get("/api/family-tree/?language=fr").json(), [])
 
+    def test_every_worship_page_is_sourced_and_finds_its_photos(self):
+        folder = settings.BASE_DIR / "content" / "worship"
+        listed = load_content.read(folder.with_suffix(".json"))
+        self.assertEqual(sorted(listed), sorted(path.stem for path in folder.glob("*.json")))
+        cards = self.client.get("/api/worship/").json()
+        self.assertEqual([card["key"] for card in cards], list(listed))
+        for card in cards:
+            with self.subTest(page=card["key"]):
+                self.assertIs(card["finished"], False)
+                self.assertTrue(card["photo"]["credit"] and card["photo"]["license"])
+                body = self.client.get(f"/api/worship/{card['key']}/").json()
+                self.assertTrue(body["entries"] or body["prayers"])
+                for entry in body["entries"]:
+                    self.assertTrue(
+                        entry["passages"] and all(p["sources"] for p in entry["passages"])
+                    )
+                    self.assertTrue(entry["words"] is None or entry["words"]["note"])
+        chosen = {e.pk: e.photo for e in WorshipEntry.objects.exclude(photo="")}
+        held = {photo.key for photo in Photo.objects.all()}
+        self.assertEqual(set(chosen.values()) - held, set())
+        entry = WorshipEntry.objects.first()
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            entry.passages.create(order=99, text="Unsourced")
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            WorshipEntry.objects.filter(pk=entry.pk).update(words="Unsourced", words_source=None)
+
+    def test_the_lords_prayer_is_in_a_hundred_languages_we_may_quote(self):
+        prayers = self.client.get("/api/worship/lords-prayer/").json()["prayers"]
+        self.assertEqual(len({prayer["name"] for prayer in prayers}), 100)
+        for prayer in prayers:
+            with self.subTest(language=prayer["name"]):
+                self.assertTrue(prayer["text"] and prayer["version"])
+                self.assertRegex(prayer["rights"], r"CC0|CC BY|[Pp]ublic domain")
+                self.assertNotIn("NC", prayer["rights"])
+                # Jesus's words are cut from a longer quotation, so its closing mark must go too.
+                self.assertNotRegex(prayer["text"], r"[.!?۔]['’‘](\s|$)|[\x7f-\x9f]")
+                self.assertTrue(prayer["source"]["url"].startswith("https://"))
+
+    def test_worship_is_found_by_country_and_by_search_but_only_in_its_language(self):
+        here = self.client.get("/api/countries/fiji/").json()["worship"]
+        self.assertIn("songs", {entry["page_key"] for entry in here})
+        found = self.client.get("/api/search/?q=khachkar&type=worship").json()
+        self.assertEqual([hit["page"] for hit in found["hits"]][:1], ["worship/art"])
+        self.assertEqual(self.client.get("/api/worship/?language=fr").json(), [])
+        self.assertEqual(self.client.get("/api/worship/songs/?language=fr").status_code, 404)
+
     def test_no_guides_in_a_language_without_them(self):
         self.assertEqual(self.client.get("/api/guides/?language=xx").json(), [])
         self.assertEqual(self.client.get("/api/guides/catholic/?language=xx").status_code, 404)
@@ -402,6 +449,9 @@ class ContentTests(TestCase):
         with self.assertRaises(IntegrityError), transaction.atomic():
             found.facts.create(order=99, label="x", text="Unsourced")
 
+    # These have a page that lists them all, so readers find them without a mention elsewhere.
+    IN_COLLECTIONS = {Article.Kind.CITY, Article.Kind.BUILDING, Article.Kind.SUNDAY}
+
     def test_every_article_is_joined_to_the_rest_of_the_site(self):
         names = [n for a in Article.objects.all() for n in [a.title, *a.names]]
         self.assertEqual(len(names), len(set(names)), "One name can't mean two articles")
@@ -411,11 +461,33 @@ class ContentTests(TestCase):
                 self.assertIn(article.tradition, {"", *guides})
                 body = self.client.get(f"/api/articles/{article.key}/").json()
                 self.assertEqual(bool(body["photo"]), bool(article.photo))
-                self.assertTrue(any(body["linked_from"].values()), "Nothing mentions it")
+                if article.kind not in self.IN_COLLECTIONS:
+                    self.assertTrue(any(body["linked_from"].values()), "Nothing mentions it")
                 runs = [run for s in body["sections"] for p in s["passages"] for run in p["text"]]
                 links = [run["article"] for run in runs if run["article"]]
                 self.assertEqual(len(links), len(set(links)), "Only a first mention is a link")
                 self.assertNotIn(article.key, links)
+
+    def test_a_collection_shows_each_page_with_a_photo_and_its_countries(self):
+        everything = self.client.get("/api/articles/").json()
+        self.assertNotIn("countries", everything[0])
+        for kind in sorted(self.IN_COLLECTIONS):
+            cards = self.client.get("/api/articles/", {"kind": kind}).json()
+            self.assertGreaterEqual(len(cards), 5)
+            self.assertEqual(
+                [c["key"] for c in cards], [c["key"] for c in everything if c["kind"] == kind]
+            )
+            for card in cards:
+                with self.subTest(article=card["key"]):
+                    self.assertTrue(card["photo"] and card["countries"])
+
+    def test_every_photo_an_article_names_for_its_gallery_is_shown(self):
+        for article in Article.objects.exclude(gallery=[]):
+            with self.subTest(article=article.key):
+                body = self.client.get(f"/api/articles/{article.key}/").json()
+                shown = [f"{p['folder']}/{p['file']}" for p in body["gallery"]]
+                self.assertEqual(shown, article.gallery)
+                self.assertNotIn(article.photo, shown)
 
     def test_mentions_become_links_and_answer_what_links_here(self):
         body = self.client.get("/api/articles/john-wesley/").json()
@@ -1459,3 +1531,60 @@ class FindNewsTests(TestCase):
     def test_only_an_editor_can_look(self):
         self.client.post(reverse("admin:atlas_lead_find"))
         self.assertFalse(Lead.objects.exists())
+
+
+class NumbersTests(TestCase):
+    """The world church in figures: content/numbers, and the files to download."""
+
+    def get(self, path, **params):
+        response = self.client.get(f"/api/{path}/", params)
+        self.assertEqual(response.status_code, 200, path)
+        return response.json()
+
+    def test_every_hundred_people_are_a_hundred(self):
+        for picture in self.get("hundred"):
+            self.assertEqual(sum(g["n"] for g in picture["groups"]), 100, picture["key"])
+            self.assertTrue(picture["sources"])
+
+    def test_the_parts_of_the_world_add_up(self):
+        regions = {r["key"]: r for r in self.get("then-and-now")["regions"]}
+        world = regions.pop("world")
+        for when in ("then", "now"):
+            total = sum(r[when]["christians"] for r in regions.values())
+            self.assertAlmostEqual(total, world[when]["christians"], delta=20_000)
+
+    def test_every_country_page_has_its_own_then_and_now_and_freedom(self):
+        for country in self.get("then-and-now")["countries"]:
+            slug = country["slug"]
+            page = self.get(f"then-and-now/{slug}")
+            lines = self.get(f"countries/{slug}")["history"]
+            self.assertEqual(len(page["before"]) + len(page["since"]), len(lines))
+            freedom = self.get(f"freedom/{slug}")
+            # Pew Research Center does not score North Korea.
+            self.assertEqual(len(freedom["answers"]), 0 if slug == "north-korea" else 10, slug)
+        self.assertEqual(self.client.get("/api/freedom/atlantis/").status_code, 404)
+
+    def test_each_language_is_counted_once_on_the_bible_page(self):
+        bible = self.get("bible")
+        self.assertEqual(sum(bible["ladder"].values()), bible["languages_in_the_world"])
+        for step in bible["milestones"]:
+            if step["article"]:
+                self.get(f"articles/{step['article']}")
+
+    def test_a_language_with_no_words_has_no_such_page(self):
+        for path in ("hundred", "then-and-now", "bible", "missionaries", "freedom"):
+            self.assertEqual(self.client.get(f"/api/{path}/?language=sw").status_code, 404)
+
+    def test_downloads_hold_only_what_may_be_passed_on(self):
+        for file in self.get("downloads"):
+            header, *rows = self.get(f"downloads/{file['key']}")
+            self.assertEqual(len(rows), file["rows"])
+            self.assertTrue(rows and all(len(row) == len(header) for row in rows))
+            if "licence" in header:
+                source = header.index("source")
+                for row in rows:
+                    self.assertTrue(row[source].startswith(("World Bank,", "Agenzia Fides,")))
+        finished = CountryText.objects.filter(finished=True).values_list("name", flat=True)
+        timelines = self.get("downloads/country-timelines")[1:]
+        self.assertEqual({row[0] for row in timelines}, set(finished))
+        self.assertEqual(self.client.get("/api/downloads/pew/").status_code, 404)

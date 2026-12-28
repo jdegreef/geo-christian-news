@@ -39,6 +39,7 @@ from .models import (
     Story,
     TopicText,
     WorldFigure,
+    WorshipPage,
 )
 from .photo_wall import Wall
 from .prayer_year import EPOCH, prayers_from
@@ -425,6 +426,9 @@ def country(request, slug):
             "photos": _photos(place, language),
             "stories": _stories(place.stories, language)[:10],
             "articles": _article_cards(place.articles.filter(language=language), language),
+            "worship": place.worship.filter(page__language=language)
+            .order_by("page__order", "order")
+            .values("key", "title", page_key=F("page__key"), page_title=F("page__title")),
         }
     )
 
@@ -734,9 +738,28 @@ def _article_card(article, photos) -> dict:
 
 @api_view(["GET"])
 def articles(request):
-    """Every article in this language, the oldest subject first."""
-    found = Article.objects.filter(language=_language(request))
-    return Response(_article_cards(found, _language(request)))
+    """Every article in this language, the oldest subject first.
+
+    ``?kind=city`` gives one kind only, each with its countries.
+    """
+    language = _language(request)
+    found = Article.objects.filter(language=language)
+    if not (kind := request.query_params.get("kind")):
+        return Response(_article_cards(found, language))
+    found = found.filter(kind=kind).prefetch_related("countries")
+    names = _names(language)
+    return Response(
+        [
+            {**card, "countries": _article_countries(article, names)}
+            for article, card in zip(found, _article_cards(found, language), strict=True)
+        ]
+    )
+
+
+def _article_countries(article, names) -> list[dict]:
+    return [
+        {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)} for c in article.countries.all()
+    ]
 
 
 @api_view(["GET"])
@@ -754,11 +777,12 @@ def article(request, key):
     here = linker.to(key)
     stories = [s.pk for s in _published(language) if found in linker.for_story(s)]
     names = _names(language)
-    photos = _chosen_photos([found.photo, *[s.photo for s in sections]], language)
+    photos = _chosen_photos([found.photo, *found.gallery, *[s.photo for s in sections]], language)
     return Response(
         {
             **_article_card(found, photos),
             "languages": _languages(Article.objects.filter(key=key)),
+            "gallery": [photos[name] for name in found.gallery if name in photos],
             "facts": [
                 {
                     "label": f.label,
@@ -767,10 +791,7 @@ def article(request, key):
                 }
                 for f in facts
             ],
-            "countries": [
-                {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)}
-                for c in found.countries.all()
-            ],
+            "countries": _article_countries(found, names),
             "tradition": Guide.objects.filter(key=found.tradition, language=language)
             .values("key", "title")
             .first(),
@@ -807,6 +828,74 @@ def article(request, key):
                 },
             },
             "stories": _stories(Story.objects.filter(pk__in=stories), language)[:5],
+        }
+    )
+
+
+def _worship_card(page, photos) -> dict:
+    return {
+        "key": page.key,
+        "title": page.title,
+        "summary": page.summary,
+        "finished": page.finished,
+        "photo": photos.get(page.photo),
+    }
+
+
+@api_view(["GET"])
+def worship(request):
+    """The pages on worship around the world, in order."""
+    pages = WorshipPage.objects.filter(language=_language(request))
+    photos = _chosen_photos([page.photo for page in pages], _language(request))
+    return Response([_worship_card(page, photos) for page in pages])
+
+
+@api_view(["GET"])
+def worship_page(request, key):
+    """One page in full: its entries, every passage sourced, or the Lord's Prayer."""
+    page = WorshipPage.objects.filter(key=key, language=_language(request)).first()
+    if page is None:
+        raise Http404
+    linker, seen, names = Linker(page.language), set(), _names(page.language)
+    entries = page.entries.select_related("words_source").prefetch_related(
+        "countries", "passages__source", "passages__also"
+    )
+    photos = _chosen_photos([page.photo, *(e.photo for e in entries)], page.language)
+    return Response(
+        {
+            **_worship_card(page, photos),
+            "entries": [
+                {
+                    **{name: getattr(e, name) for name in ("key", "group", "title", "place")},
+                    "when": e.when,
+                    # Only countries with a page of their own to go on to.
+                    "countries": [
+                        {"slug": c.slug, "name": names[c.pk]}
+                        for c in e.countries.all()
+                        if c.pk in names
+                    ],
+                    "photo": photos.get(e.photo),
+                    "words": {
+                        "text": e.words,
+                        "language": e.words_language,
+                        "english": e.words_english,
+                        "note": e.words_note,
+                        "source": _source(e.words_source),
+                    }
+                    if e.words
+                    else None,
+                    "passages": [_passage(p, linker, seen) for p in e.passages.all()],
+                }
+                for e in entries
+            ],
+            "prayers": [
+                {
+                    **{name: getattr(p, name) for name in ("tag", "rtl", "name", "own_name")},
+                    **{name: getattr(p, name) for name in ("where", "text", "version", "rights")},
+                    "source": _source(p.source),
+                }
+                for p in page.prayers.select_related("source")
+            ],
         }
     )
 

@@ -34,6 +34,7 @@ from atlas.models import (
     GuideSection,
     LongStory,
     LongStoryEvent,
+    LordsPrayer,
     Milestone,
     Passage,
     Person,
@@ -48,6 +49,9 @@ from atlas.models import (
     Topic,
     TopicText,
     WorldFigure,
+    WorshipEntry,
+    WorshipPage,
+    WorshipPassage,
 )
 from learn import content as learn
 
@@ -89,6 +93,7 @@ class Command(BaseCommand):
         self.load_family_tree(read(CONTENT / "family-tree.json"))
         self.load_articles()
         learn.load(self.sources)
+        self.load_worship()
 
         created = sum(
             self.load_story(path.stem, read(path))
@@ -354,6 +359,53 @@ class Command(BaseCommand):
                 source=first,
             ).also.set(also)
 
+    def load_worship(self):
+        """Worship around the world: its pages in order, and what each one holds."""
+        countries = {c.slug: c for c in Country.objects.all()}
+        WorshipPage.objects.all().delete()
+        for order, (key, data) in enumerate(read(CONTENT / "worship.json").items()):
+            rows = read(CONTENT / "worship" / f"{key}.json")
+            for language, fields in data["languages"].items():
+                page = WorshipPage.objects.create(
+                    key=key, language=language, order=order, photo=data["photo"], **fields
+                )
+                load = self.load_lords_prayer if key == "lords-prayer" else self.load_worship_entry
+                for place, row in enumerate(r for r in rows if language in r["languages"]):
+                    load(page, place, row, countries)
+
+    def load_worship_entry(self, page, order, row, countries):
+        text = dict(row["languages"][page.language])
+        passages, words = text.pop("passages"), row.get("words", {})
+        entry = WorshipEntry.objects.create(
+            page=page,
+            key=row["key"],
+            order=order,
+            photo=row.get("photo", ""),
+            words=words.get("text", ""),
+            words_language=words.get("language", ""),
+            words_source=self.sources[words["source"]] if words else None,
+            **text,
+        )
+        entry.countries.set([countries[slug] for slug in row["countries"]])
+        for place, passage in enumerate(passages):
+            first, *also = [self.sources[key] for key in passage["sources"]]
+            WorshipPassage.objects.create(
+                entry=entry, order=place, text=passage["text"], source=first
+            ).also.set(also)
+
+    def load_lords_prayer(self, page, order, row, countries):
+        LordsPrayer.objects.create(
+            page=page,
+            order=order,
+            source=self.sources[row["source"]],
+            **{
+                name: value
+                for name, value in row.items()
+                if name in ("tag", "rtl", "own_name", "text", "version", "rights")
+            },
+            **row["languages"][page.language],
+        )
+
     def load_family_tree(self, branches):
         """The family tree of the churches, in the order it is drawn, each after its parent."""
         Branch.objects.all().delete()
@@ -393,6 +445,7 @@ class Command(BaseCommand):
                         "year": data["year"],
                         "tradition": data.get("tradition", ""),
                         "photo": data.get("photo", ""),
+                        "gallery": data.get("gallery", []),
                         **fields,
                     },
                 )

@@ -1,0 +1,445 @@
+[
+  {
+    "key": "filipino-christmas",
+    "countries": [
+      "philippines"
+    ],
+    "photo": "philippines/manila-cathedral-christmas",
+    "languages": {
+      "en": {
+        "group": "Christmas tables",
+        "title": "Rice cakes after church",
+        "place": "Philippines",
+        "when": "September to Christmas",
+        "passages": [
+          {
+            "text": "The Christmas season starts in September in the Philippines. Street sellers bake bibingka, a coconut rice cake, and puto bumbong, a purple one.",
+            "sources": [
+              "ct-simbang-gabi"
+            ]
+          },
+          {
+            "text": "On Christmas Eve families share a round ham cured with honey, a ball of cheese, young coconut salad and chestnuts.",
+            "sources": [
+              "ct-simbang-gabi"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "twelve-dishes",
+    "countries": [
+      "lithuania",
+      "poland",
+      "ukraine"
+    ],
+    "languages": {
+      "en": {
+        "group": "Christmas tables",
+        "title": "A supper of twelve dishes",
+        "place": "Lithuania, Poland and Ukraine",
+        "when": "24 December",
+        "passages": [
+          {
+            "text": "Families gather on Christmas Eve for a supper that often has at least twelve dishes. Which ones depends on the region. Many leave an empty place at the table.",
+            "sources": [
+              "unesco-christmas-eve"
+            ]
+          },
+          {
+            "text": "Some homes bring in a sheaf of grain in memory of their ancestors. The oldest person begins, sometimes with a prayer. Catholics, Orthodox, Greek Catholics and Protestants all keep the evening, and some of its customs are older than Christianity here.",
+            "sources": [
+              "unesco-christmas-eve"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "ethiopia-fasts",
+    "countries": [
+      "ethiopia"
+    ],
+    "languages": {
+      "en": {
+        "group": "Fasts and Easter tables",
+        "title": "A year of fasting",
+        "place": "Ethiopia",
+        "when": "Most of the year",
+        "passages": [
+          {
+            "text": "The Ethiopian Orthodox Church has seven official fasts. They include every Wednesday and Friday, Lent, and the eves of Christmas and Epiphany.",
+            "sources": [
+              "wcc-ethiopian"
+            ]
+          },
+          {
+            "text": "The weekly fast stops for the 50 days after Easter.",
+            "sources": [
+              "wcc-ethiopian"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "coptic-fasts",
+    "countries": [
+      "egypt"
+    ],
+    "languages": {
+      "en": {
+        "group": "Fasts and Easter tables",
+        "title": "Five great fasts",
+        "place": "Egypt",
+        "when": "Through the year",
+        "passages": [
+          {
+            "text": "Coptic Christians keep five main fasts, among them Lent, a fast before Christmas and a fast of the Virgin. Wednesdays and Fridays are fast days too, except between Easter and Pentecost.",
+            "sources": [
+              "wcc-coptic"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "ukraine-eggs",
+    "countries": [
+      "ukraine"
+    ],
+    "languages": {
+      "en": {
+        "group": "Fasts and Easter tables",
+        "title": "Eggs written in wax",
+        "place": "Ukraine",
+        "when": "Easter",
+        "passages": [
+          {
+            "text": "A pysanka is an egg patterned with wax and dipped in dye, one colour after another. The custom is older than Christianity in Ukraine, and became part of Easter.",
+            "sources": [
+              "unesco-pysanka"
+            ]
+          },
+          {
+            "text": "The eggs are given as presents. Those that have been blessed in church are kept in the house after Easter.",
+            "sources": [
+              "unesco-pysanka"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "greek-eggs",
+    "countries": [
+      "greece"
+    ],
+    "languages": {
+      "en": {
+        "group": "Fasts and Easter tables",
+        "title": "Red eggs and sweet bread",
+        "place": "Greece",
+        "when": "Thursday of Holy Week",
+        "passages": [
+          {
+            "text": "On the Thursday before Easter, homes in Greece dye eggs red and knead sweet bread. On the island of Sifnos the bread is shaped like birds and animals, with a red egg in each.",
+            "sources": [
+              "ot-holy-week"
+            ]
+          },
+          {
+            "text": "In Western Macedonia a family in mourning paints its eggs another colour. Good Friday is a day of strict fasting, without even oil.",
+            "sources": [
+              "ot-holy-week"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "serbia-slava",
+    "countries": [
+      "serbia"
+    ],
+    "languages": {
+      "en": {
+        "group": "Saints’ days and harvests",
+        "title": "The family’s own saint",
+        "place": "Serbia",
+        "when": "On the saint’s day",
+        "passages": [
+          {
+            "text": "Orthodox families in Serbia keep the feast of their own patron saint, called Slava. They light a candle and pour wine over a special cake. The cake is cut in the shape of a cross and broken in four.",
+            "sources": [
+              "unesco-slava"
+            ]
+          },
+          {
+            "text": "Then relatives, neighbours and friends sit down to a feast.",
+            "sources": [
+              "unesco-slava"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "georgia-bread",
+    "countries": [
+      "georgia"
+    ],
+    "languages": {
+      "en": {
+        "group": "Saints’ days and harvests",
+        "title": "Bread for every feast",
+        "place": "Georgia",
+        "when": "Through the year",
+        "passages": [
+          {
+            "text": "Georgia has its own kinds of wheat, and families keep some of it for religious holidays and other special meals. Women bake breads for births, weddings and funerals.",
+            "sources": [
+              "unesco-georgia-wheat"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "ethiopia-meskel",
+    "countries": [
+      "ethiopia"
+    ],
+    "photo": "ethiopia/lalibela-bete-meskel",
+    "languages": {
+      "en": {
+        "group": "Saints’ days and harvests",
+        "title": "Bonfires for the cross",
+        "place": "Ethiopia",
+        "when": "27 and 28 September",
+        "passages": [
+          {
+            "text": "Meskel means “cross”. The feast recalls how St Helena is said to have found the cross of Jesus in the 300s. The story says that the smoke of a fire showed her where to dig.",
+            "sources": [
+              "wcc-meskel"
+            ]
+          },
+          {
+            "text": "A great bonfire is lit in Addis Ababa. The feast has been kept in its present form for more than 600 years, and it brings families together to make peace.",
+            "sources": [
+              "wcc-meskel"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "dubrovnik-blaise",
+    "countries": [
+      "croatia"
+    ],
+    "languages": {
+      "en": {
+        "group": "Saints’ days and harvests",
+        "title": "A blessing for the throat",
+        "place": "Dubrovnik, Croatia",
+        "when": "2 and 3 February",
+        "passages": [
+          {
+            "text": "On the eve of St Blaise’s day all the bells of Dubrovnik ring, white doves are let go, and people come to have their throats blessed against illness.",
+            "sources": [
+              "unesco-saint-blaise"
+            ]
+          },
+          {
+            "text": "Next day the parishes walk in with their banners, in local dress. Some form of the feast goes back to at least 1190.",
+            "sources": [
+              "unesco-saint-blaise"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "echternach-dance",
+    "countries": [
+      "luxembourg"
+    ],
+    "photo": "luxembourg/dancers-procession-echternach",
+    "languages": {
+      "en": {
+        "group": "Saints’ days and harvests",
+        "title": "The dancing procession",
+        "place": "Echternach, Luxembourg",
+        "when": "Tuesday after Pentecost",
+        "passages": [
+          {
+            "text": "Some 8,000 people hop and dance through Echternach in 45 groups, in honour of St Willibrord, the monk who founded its abbey. The day ends with a service in the basilica.",
+            "sources": [
+              "unesco-echternach"
+            ]
+          },
+          {
+            "text": "The procession is recorded since 1100. The Church tried several times to ban it, because parts of it were thought pagan.",
+            "sources": [
+              "unesco-echternach"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "bruges-holy-blood",
+    "countries": [
+      "belgium"
+    ],
+    "languages": {
+      "en": {
+        "group": "Saints’ days and harvests",
+        "title": "Bruges’s finest day",
+        "place": "Bruges, Belgium",
+        "when": "Ascension Day",
+        "passages": [
+          {
+            "text": "More than 1,700 people of Bruges act out stories from the Bible and the city’s past, on foot, on horseback and in carts. They walk with a relic said to hold the blood of Jesus.",
+            "sources": [
+              "unesco-holy-blood"
+            ]
+          },
+          {
+            "text": "The procession goes back to the 1200s. It ends with prayer in several languages.",
+            "sources": [
+              "unesco-holy-blood"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "iran-thaddeus",
+    "countries": [
+      "iran",
+      "armenia"
+    ],
+    "photo": "iran/st-thaddeus-monastery",
+    "languages": {
+      "en": {
+        "group": "Saints’ days and harvests",
+        "title": "Camping by an apostle’s church",
+        "place": "North-western Iran",
+        "when": "July",
+        "passages": [
+          {
+            "text": "Every July, Armenian Christians camp for three days around the monastery of St Thaddeus. They fast, pray, walk in procession and share Communion, with Armenian songs, dances and food.",
+            "sources": [
+              "unesco-thaddeus"
+            ]
+          },
+          {
+            "text": "Pilgrims from Armenia could not come in Soviet times. They began again in the 1990s.",
+            "sources": [
+              "unesco-thaddeus"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "puno-candelaria",
+    "countries": [
+      "peru"
+    ],
+    "languages": {
+      "en": {
+        "group": "Saints’ days and harvests",
+        "title": "Dancing for Candlemas",
+        "place": "Puno, Peru",
+        "when": "February",
+        "passages": [
+          {
+            "text": "The feast of the Virgin of Candelaria opens with Mass at daybreak. Her statue is then carried through the streets with music and dancing, and thousands of dancers and musicians take part in contests.",
+            "sources": [
+              "unesco-candelaria"
+            ]
+          },
+          {
+            "text": "Most are Quechua and Aymara people of the region. The feast draws on Catholic faith and on older Andean ways of seeing the world.",
+            "sources": [
+              "unesco-candelaria"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "quibdo-san-pacho",
+    "countries": [
+      "colombia"
+    ],
+    "languages": {
+      "en": {
+        "group": "Saints’ days and harvests",
+        "title": "A month for St Francis",
+        "place": "Quibdó, Colombia",
+        "when": "September and October",
+        "passages": [
+          {
+            "text": "The Afro-Colombian people of Quibdó keep a month of Masses, floats, costumes and music for St Francis, whom they call San Pacho. Each of the city’s twelve Franciscan districts has its day.",
+            "sources": [
+              "unesco-quibdo"
+            ]
+          },
+          {
+            "text": "On 3 October the saint’s statue travels the Atrato River by boat. On 4 October people greet the dawn with hymns and walk in the great procession.",
+            "sources": [
+              "unesco-quibdo"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "belem-cirio",
+    "countries": [
+      "brazil"
+    ],
+    "languages": {
+      "en": {
+        "group": "Saints’ days and harvests",
+        "title": "The Círio of Nazaré",
+        "place": "Belém, Brazil",
+        "when": "Second Sunday of October",
+        "passages": [
+          {
+            "text": "Vast crowds follow a wooden statue of Our Lady of Nazareth through Belém, in one of the largest religious gatherings in the world. For many families it is the day to come home.",
+            "sources": [
+              "unesco-cirio"
+            ]
+          },
+          {
+            "text": "People set up small altars in homes, shops and markets. There is Amazonian food, and there are toys made of local palm wood.",
+            "sources": [
+              "unesco-cirio"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

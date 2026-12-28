@@ -1,6 +1,7 @@
 import { SHOW_UNCHECKED_LANGUAGES } from '$app/env/public';
 import { page } from '$app/state';
 import { locales, type Locale } from '#lib/paraglide/runtime.js';
+import { COLLECTIONS } from '#lib/collections.ts';
 import { LISTED_LANGUAGES } from '#lib/site.ts';
 
 /** Each language by its own name, as the menu shows it. */
@@ -19,16 +20,27 @@ export const SHOWN_LANGUAGES: readonly Locale[] = SHOW_UNCHECKED_LANGUAGES
 const ONLY_ENGLISH = [
 	'/guides',
 	'/articles',
+	'/[collection=collection]',
+	...COLLECTIONS.map((c) => c.path),
+	'/family-tree',
 	'/children',
 	'/learn',
-	'/family-tree',
+	'/worship',
 	'/spread',
 	'/pray/calendar',
 	'/news',
 	'/on-this-day',
 	'/church-calendar',
 	'/follow',
-	'/ask'
+	'/ask',
+	'/data',
+	'/hundred',
+	'/then-and-now',
+	'/bible-translation',
+	'/freedom',
+	'/missionaries',
+	'/charts',
+	'/downloads'
 ];
 /** Sections with nothing in them yet, by language. No menu or page there links to them. */
 const NOT_YET: Partial<Record<Locale, string[]>> = { fr: ONLY_ENGLISH, es: ONLY_ENGLISH };

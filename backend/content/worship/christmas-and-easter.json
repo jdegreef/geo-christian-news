@@ -1,0 +1,449 @@
+[
+  {
+    "key": "simbang-gabi",
+    "countries": [
+      "philippines"
+    ],
+    "photo": "philippines/ibaan-simbang-gabi",
+    "languages": {
+      "en": {
+        "group": "Christmas",
+        "title": "Nine services before dawn",
+        "place": "Philippines",
+        "when": "16 to 24 December",
+        "passages": [
+          {
+            "text": "For nine days before Christmas, Catholics in the Philippines go to Mass at dawn. The custom is called Simbang Gabi. Under Spanish rule it began as early as four in the morning, so that farmers could pray before work.",
+            "sources": [
+              "ct-simbang-gabi"
+            ]
+          },
+          {
+            "text": "Three Methodist churches keep it too, often with bread and coffee afterwards. Other Protestants leave it aside, because it began as a devotion to Mary or because Scripture does not ask for it.",
+            "sources": [
+              "ct-simbang-gabi"
+            ]
+          },
+          {
+            "text": "Filipinos have carried it abroad. In December 2026 several thousand people came to keep it at St Peter’s in Rome.",
+            "sources": [
+              "vn-simbang-gabi"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "greccio",
+    "countries": [
+      "italy"
+    ],
+    "languages": {
+      "en": {
+        "group": "Christmas",
+        "title": "The living crib",
+        "place": "Greccio, Italy",
+        "when": "Christmas, since 1223",
+        "passages": [
+          {
+            "text": "In 1223 Francis of Assisi asked a man called John to prepare a manger with hay, an ox and a donkey. He wanted to see with his own eyes how the child of Bethlehem had lain.",
+            "sources": [
+              "vatican-greccio"
+            ]
+          },
+          {
+            "text": "Friars and people from the farms came with flowers and torches, and a priest celebrated the Eucharist over the manger. There were no statues. Christmas cribs in homes, schools and squares look back to that night.",
+            "sources": [
+              "vatican-greccio"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "poland-oplatek",
+    "countries": [
+      "poland"
+    ],
+    "languages": {
+      "en": {
+        "group": "Christmas",
+        "title": "Sharing the wafer",
+        "place": "Poland",
+        "when": "Christmas Eve",
+        "passages": [
+          {
+            "text": "On Christmas Eve, Polish families read the Gospel, pray, break a thin wafer called opłatek with one another, and sing carols. John Paul II kept the custom in his rooms at the Vatican.",
+            "sources": [
+              "vn-polish-christmas"
+            ]
+          },
+          {
+            "text": "He also brought a Polish habit to St Peter’s Square, which had its first Christmas tree in 1982.",
+            "sources": [
+              "vn-polish-christmas"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "bethlehem",
+    "countries": [
+      "palestine"
+    ],
+    "languages": {
+      "en": {
+        "group": "Christmas",
+        "title": "The road to Bethlehem",
+        "place": "Bethlehem, West Bank",
+        "when": "24 December",
+        "passages": [
+          {
+            "text": "Each Christmas the Latin Patriarch travels in procession from Jerusalem to Bethlehem, where he is met in Manger Square, in front of the Church of the Nativity.",
+            "sources": [
+              "vn-bethlehem-2025"
+            ]
+          },
+          {
+            "text": "For two years, during the war in Gaza, the town put up no tree and held no festivities. They came back in December 2025.",
+            "sources": [
+              "vn-bethlehem-2025"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "krakow-szopka",
+    "countries": [
+      "poland"
+    ],
+    "languages": {
+      "en": {
+        "group": "Christmas",
+        "title": "Cribs with the towers of Kraków",
+        "place": "Kraków, Poland",
+        "when": "December",
+        "passages": [
+          {
+            "text": "Since the 1800s, people in Kraków have built Christmas cribs that look like their own city. The holy family sits among small copies of its houses and monuments.",
+            "sources": [
+              "unesco-szopka"
+            ]
+          },
+          {
+            "text": "On the first Thursday of December the makers bring their new cribs to the main square. The city museum then shows them until February.",
+            "sources": [
+              "unesco-szopka"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "colindat",
+    "countries": [
+      "romania",
+      "moldova"
+    ],
+    "photo": "romania/sat-sugatag-wooden-church",
+    "languages": {
+      "en": {
+        "group": "Christmas",
+        "title": "Songs from house to house",
+        "place": "Romania and Moldova",
+        "when": "Christmas Eve",
+        "passages": [
+          {
+            "text": "Before Christmas, young men in the villages meet every day to practise. On Christmas Eve they go from house to house and sing long story songs, changed a little to suit each family. Their hosts thank them with gifts.",
+            "sources": [
+              "unesco-colindat"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "majorca-sybil",
+    "countries": [
+      "spain"
+    ],
+    "languages": {
+      "en": {
+        "group": "Christmas",
+        "title": "The singer with the sword",
+        "place": "Majorca, Spain",
+        "when": "24 December",
+        "passages": [
+          {
+            "text": "On Christmas Eve, in churches all over Majorca, a boy or girl walks up the church holding a sword upright and sings the Chant of the Sybil. Others walk beside with candles.",
+            "sources": [
+              "unesco-sybil"
+            ]
+          },
+          {
+            "text": "The melody stays close to its roots in Gregorian chant. At the end the singer draws a cross in the air with the sword.",
+            "sources": [
+              "unesco-sybil"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "armenia-christmas",
+    "countries": [
+      "armenia"
+    ],
+    "photo": "armenia/echmiadzin-cathedral-choir",
+    "languages": {
+      "en": {
+        "group": "Christmas",
+        "title": "Christmas on 6 January",
+        "place": "Armenia",
+        "when": "6 January",
+        "passages": [
+          {
+            "text": "The Armenian Apostolic Church keeps Christmas on 6 January. Armenian Catholics keep it on 25 December, so the season in Armenia lasts from one day to the other.",
+            "sources": [
+              "vn-armenian-christmas"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "timkat",
+    "countries": [
+      "ethiopia",
+      "eritrea"
+    ],
+    "photo": "home/ethiopia-epiphany-choirs",
+    "languages": {
+      "en": {
+        "group": "Epiphany",
+        "title": "Timkat, the feast of baptism",
+        "place": "Ethiopia and Eritrea",
+        "when": "18 and 19 January",
+        "passages": [
+          {
+            "text": "Timkat recalls the baptism of Jesus in the Jordan. On the eve, priests carry the tabot of each church in procession to a river or pool. Vatican News explains the tabot as a copy of the tablets of the Law, and UNESCO as a copy of the Ark of the Covenant. It is always covered, because no one may see it.",
+            "sources": [
+              "unesco-timkat",
+              "vn-timkat-2026"
+            ]
+          },
+          {
+            "text": "People stay by the water to pray through the night. In the morning the water is blessed and sprinkled on the crowd, and some step right in. Then the tabots are carried home with singing.",
+            "sources": [
+              "unesco-timkat",
+              "vn-timkat-2026"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "date-of-easter",
+    "countries": [],
+    "languages": {
+      "en": {
+        "group": "Holy Week and Easter",
+        "title": "Why Easter has two dates",
+        "place": "Worldwide",
+        "when": "March to May",
+        "passages": [
+          {
+            "text": "Most Western churches work out Easter with the Gregorian calendar. Orthodox churches still use the older Julian calendar to find the spring equinox and the full moon after it, so their Easter usually comes on another day.",
+            "sources": [
+              "wcc-easter-date"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "guatemala-carpets",
+    "countries": [
+      "guatemala"
+    ],
+    "photo": "guatemala/antigua-flower-carpet",
+    "languages": {
+      "en": {
+        "group": "Holy Week and Easter",
+        "title": "Streets laid with carpets",
+        "place": "Guatemala",
+        "when": "Holy Week",
+        "passages": [
+          {
+            "text": "Holy Week in Guatemala brings processions, night vigils and funeral marches. People make carpets and altars, and decorate the fronts of their houses.",
+            "sources": [
+              "unesco-guatemala-holy-week"
+            ]
+          },
+          {
+            "text": "There are special foods too. The customs differ from one region to the next, and parents have handed them on to their children for centuries.",
+            "sources": [
+              "unesco-guatemala-holy-week"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "popayan",
+    "countries": [
+      "colombia"
+    ],
+    "photo": "colombia/popayan-cathedral",
+    "languages": {
+      "en": {
+        "group": "Holy Week and Easter",
+        "title": "Five processions before Easter",
+        "place": "Popayán, Colombia",
+        "when": "Tuesday to Saturday of Holy Week",
+        "passages": [
+          {
+            "text": "Popayán has held its Holy Week processions since colonial times. There are five, from Tuesday to Saturday, between 8 and 11 in the evening. They follow a route of two kilometres through the centre of the town.",
+            "sources": [
+              "unesco-popayan"
+            ]
+          },
+          {
+            "text": "Wooden statues, most of them from the late 1700s, tell the story of the last days of Jesus. Children start to learn their part from the age of five.",
+            "sources": [
+              "unesco-popayan"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "mendrisio",
+    "countries": [
+      "switzerland"
+    ],
+    "languages": {
+      "en": {
+        "group": "Holy Week and Easter",
+        "title": "Pictures lit from within",
+        "place": "Mendrisio, Switzerland",
+        "when": "Maundy Thursday and Good Friday",
+        "passages": [
+          {
+            "text": "For two evenings the town turns off its lights. The streets glow with 260 paintings of Bible scenes and symbols, each lit from within.",
+            "sources": [
+              "unesco-mendrisio"
+            ]
+          },
+          {
+            "text": "The way of painting them goes back to the late 1700s. More than 10,000 people come to watch.",
+            "sources": [
+              "unesco-mendrisio"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "hvar",
+    "countries": [
+      "croatia"
+    ],
+    "languages": {
+      "en": {
+        "group": "Holy Week and Easter",
+        "title": "Eight hours behind the cross",
+        "place": "Hvar, Croatia",
+        "when": "Maundy Thursday night",
+        "passages": [
+          {
+            "text": "After Mass on Maundy Thursday, a group sets out from each of six villages on the island of Hvar. They walk 25 kilometres in a circle through the other villages, and are home in eight hours.",
+            "sources": [
+              "unesco-za-krizen"
+            ]
+          },
+          {
+            "text": "Each group follows someone who carries a cross, barefoot or in socks, without a rest. People put their names down for this up to twenty years ahead. Five singers sing the lament of Mary on the way.",
+            "sources": [
+              "unesco-za-krizen"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "orthodox-pascha",
+    "countries": [
+      "greece"
+    ],
+    "photo": "greece/kallithea-easter-night",
+    "languages": {
+      "en": {
+        "group": "Holy Week and Easter",
+        "title": "Midnight at the closed doors",
+        "place": "Orthodox churches worldwide",
+        "when": "Easter night",
+        "passages": [
+          {
+            "text": "Just before midnight the people leave the church and walk around it, singing. They stop before the closed doors, and there the resurrection is announced.",
+            "sources": [
+              "oca-pascha"
+            ]
+          },
+          {
+            "text": "Then the doors open and they go in to a church full of light and flowers. Again and again the priest calls out: “Christ is risen!”",
+            "sources": [
+              "oca-pascha"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "holy-fire",
+    "countries": [
+      "israel",
+      "palestine"
+    ],
+    "photo": "israel/palm-sunday-church-holy-sepulchre-jerusalem",
+    "languages": {
+      "en": {
+        "group": "Holy Week and Easter",
+        "title": "The Holy Fire",
+        "place": "Jerusalem",
+        "when": "The Saturday before Orthodox Easter",
+        "passages": [
+          {
+            "text": "Thousands of people crowd into the Church of the Holy Sepulchre with unlit candles. The Greek and Armenian bishops go into the tomb and come out with a flame, which passes from candle to candle. It is then flown to Greece and other countries.",
+            "sources": [
+              "ct-holy-fire"
+            ]
+          },
+          {
+            "text": "A French monk wrote of it in the 800s. Many Orthodox Christians hold that the flame is a miracle. Others dispute this.",
+            "sources": [
+              "ct-holy-fire"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

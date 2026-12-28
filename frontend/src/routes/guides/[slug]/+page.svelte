@@ -22,6 +22,7 @@
 			start: m.guides_start,
 			tradition: m.guides_traditions,
 			question: m.guides_questions,
+			practical: m.guides_practical,
 			stories: m.guides_stories,
 			headline: m.behind_title
 		}[guide.kind]()

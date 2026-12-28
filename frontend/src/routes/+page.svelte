@@ -1,11 +1,15 @@
 <script lang="ts">
+	import Anniversaries from '#lib/Anniversaries.svelte';
+	import AskForm from '#lib/AskForm.svelte';
 	import Compare from '#lib/Compare.svelte';
 	import CountryCards from '#lib/CountryCards.svelte';
+	import LinkCards from '#lib/LinkCards.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
+	import PictureCards from '#lib/PictureCards.svelte';
 	import StoryList from '#lib/StoryList.svelte';
 	import WorldMap from '#lib/WorldMap.svelte';
-	import { localDay } from '#lib/dates.svelte.ts';
+	import { dayOf, localDay } from '#lib/dates.svelte.ts';
 	import { prayerOn } from '#lib/prayer.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { hasSection } from '#lib/languages.ts';
@@ -15,6 +19,13 @@
 	let { data } = $props();
 	const today = localDay(() => data.day);
 	const turn = $derived(prayerOn(data.prayers, today.current, data.day));
+	const event = $derived(data.events.find(({ date }) => dayOf(date) === today.current));
+	const numbers = [
+		{ path: '/hundred', title: m.hundred_title(), summary: m.data_hundred_line() },
+		{ path: '/then-and-now', title: m.then_title(), summary: m.data_then_line() },
+		{ path: '/freedom', title: m.freedom_title(), summary: m.data_freedom_line() },
+		{ path: '/data', title: m.data_title(), summary: m.data_intro() }
+	];
 </script>
 
 <PageHead title={m.tagline()} description={m.home_intro()} />
@@ -46,6 +57,8 @@
 					<li><a class="all" href={localizeHref('/guides')}>{m.guides_all()}</a></li>
 					<li><a class="all" href={localizeHref('/articles')}>{m.articles_all()}</a></li>
 				</ul>
+				<h2 class="eyebrow ask">{m.ask_title()}</h2>
+				<AskForm />
 			</nav>
 		</div>
 	</section>
@@ -59,6 +72,9 @@
 				<a href={localizeHref('/news')}>{m.news_all()}</a>
 			</div>
 			<StoryList stories={data.news} places />
+			<p class="more">
+				{m.home_week()}: <a href={localizeHref('/news/week')}>{m.week_title()}</a>
+			</p>
 		</div>
 	</section>
 {/if}
@@ -88,10 +104,54 @@
 {#if turn}
 	<section class="pray section band">
 		<div class="col">
-			<h2 class="eyebrow">{m.pray_title({ name: turn.in_sentence })}</h2>
-			<p class="title">{turn.title}</p>
-			<p class="text">{turn.text}</p>
-			<a class="btn" href={localizeHref('/pray')}>{m.home_pray()}</a>
+			<div>
+				<h2 class="eyebrow">{m.pray_title({ name: turn.in_sentence })}</h2>
+				<p class="title">{turn.title}</p>
+				<p class="text">{turn.text}</p>
+				<a class="btn" href={localizeHref('/pray')}>{m.home_pray()}</a>
+				{#if hasSection('/learn', getLocale())}
+					<p class="more">
+						<a href={localizeHref('/learn/thirty-days')}>{m.home_journey()}</a>
+					</p>
+				{/if}
+			</div>
+			{#if event}
+				<div>
+					<h2 class="eyebrow">{m.day_title()}</h2>
+					<Anniversaries events={[event]} />
+					<a href={localizeHref('/on-this-day')}>{m.day_next()}</a>
+				</div>
+			{/if}
+		</div>
+	</section>
+{/if}
+
+{#if data.worship.length}
+	<section class="section">
+		<div class="col">
+			<div class="section-head">
+				<div>
+					<h2>{m.worship_title()}</h2>
+					<p class="muted">{m.worship_intro()}</p>
+				</div>
+				<a href={localizeHref('/worship')}>{m.worship_all()}</a>
+			</div>
+			<PictureCards guides={data.worship} under="" />
+		</div>
+	</section>
+{/if}
+
+{#if data.stories.length}
+	<section class="section">
+		<div class="col">
+			<div class="section-head">
+				<div>
+					<h2>{m.guides_stories()}</h2>
+					<p class="muted">{m.guides_stories_intro()}</p>
+				</div>
+				<a href={localizeHref('/family-tree')}>{m.tree_link()}</a>
+			</div>
+			<PictureCards guides={data.stories} />
 		</div>
 	</section>
 {/if}
@@ -123,6 +183,9 @@
 			<a href={localizeHref('/compare')}>{m.see_compare()}</a>
 		</div>
 		<Compare countries={data.shown} />
+		{#if hasSection('/data', getLocale())}
+			<div class="numbers"><LinkCards cards={numbers} /></div>
+		{/if}
 	</div>
 </section>
 
@@ -139,6 +202,9 @@
 	.cards {
 		--card-width: 18rem;
 		margin-block-end: 1.5rem;
+	}
+	.numbers {
+		margin-block-start: 2.5rem;
 	}
 	.actions {
 		display: flex;
@@ -162,12 +228,14 @@
 	.clear:hover {
 		background: rgb(18 14 9 / 0.75);
 	}
-	.start .col {
+	.start .col,
+	.pray .col {
 		display: grid;
 		gap: 2.5rem;
 	}
 	@media (min-width: 800px) {
-		.start .col {
+		.start .col,
+		.pray .col:has(> :nth-child(2)) {
 			grid-template-columns: 1.3fr 1fr;
 			gap: 4rem;
 		}
@@ -195,6 +263,12 @@
 		border: 0;
 		color: var(--accent);
 		font: 600 var(--fs-small) / 1.5 var(--font-sans);
+	}
+	.start .ask {
+		margin-block: 1.5rem 0.6rem;
+	}
+	.more {
+		margin-block-start: 1.25rem;
 	}
 	.pray .eyebrow {
 		color: var(--accent);

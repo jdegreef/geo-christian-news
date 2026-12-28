@@ -199,6 +199,12 @@
 			<h3 class="life">{m.life_in({ name: country.name })}</h3>
 			{@render tiles(life)}
 		{/if}
+		{#if hasSection('/data', getLocale())}
+			<p class="more-numbers">
+				<a class="btn" href={localizeHref(`/then-and-now/${country.slug}`)}>{m.numbers_then()}</a>
+				<a class="btn" href={localizeHref(`/freedom/${country.slug}`)}>{m.numbers_freedom()}</a>
+			</p>
+		{/if}
 	</div>
 </section>
 
@@ -206,7 +212,7 @@
 	<section id="photos" class="section">
 		<div class="col">
 			<div class="section-head"><h2>{m.gallery()}</h2></div>
-			<Gallery photos={gallery} {folder} label={m.gallery()} />
+			<Gallery photos={gallery} label={m.gallery()} />
 		</div>
 	</section>
 {/if}
@@ -266,6 +272,25 @@
 				<a href={localizeHref('/articles')}>{m.articles_all()}</a>
 			</div>
 			<PictureCards guides={country.articles} under="/articles" />
+		</div>
+	</section>
+{/if}
+
+{#if country.worship.length}
+	<section id="worship" class="section">
+		<div class="col">
+			<div class="section-head">
+				<h2>{m.worship_country({ name: country.name })}</h2>
+				<a href={localizeHref('/worship')}>{m.worship_title()}</a>
+			</div>
+			<ul class="worship">
+				{#each country.worship as { key, title, page_key, page_title } (page_key + key)}
+					<li>
+						<a href="{localizeHref(`/worship/${page_key}`)}#{key}">{title}</a>
+						<span class="small muted">{page_title}</span>
+					</li>
+				{/each}
+			</ul>
 		</div>
 	</section>
 {/if}
@@ -344,6 +369,12 @@
 		display: grid;
 		gap: 1.25rem;
 	}
+	.more-numbers {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+		margin-block-start: 2rem;
+	}
 	.people {
 		padding: 1.25rem;
 	}
@@ -410,5 +441,14 @@
 		outline: 2px solid var(--gold);
 		outline-offset: 4px;
 		border-radius: var(--radius-sm);
+	}
+	.worship {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
+		gap: 1rem 1.5rem;
+	}
+	.worship a {
+		display: block;
+		font-weight: 600;
 	}
 </style>

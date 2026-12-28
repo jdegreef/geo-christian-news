@@ -1,0 +1,103 @@
+{
+  "kind": "building",
+  "year": 1974,
+  "countries": [
+    "egypt"
+  ],
+  "tradition": "oriental-orthodox",
+  "photo": "egypt/cairo-cave-church",
+  "gallery": [
+    "egypt/cairo-st-simon-monastery"
+  ],
+  "languages": {
+    "en": {
+      "title": "The cave church of Saint Simon",
+      "names": [
+        "cave church of Saint Simon"
+      ],
+      "summary": "Cairo’s rubbish collectors had no church. Theirs is now cut into a cliff, with room for thousands.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Under the Mokattam cliffs, in the east of Cairo",
+          "sources": [
+            "ct-samaan",
+            "ru-cave-church"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Coptic Orthodox",
+          "sources": [
+            "ct-samaan"
+          ]
+        },
+        {
+          "label": "First cave",
+          "text": "Seating for 3,000, from 1990",
+          "sources": [
+            "ct-samaan"
+          ]
+        },
+        {
+          "label": "Today",
+          "text": "Six cave churches, and a cathedral with 25,000 seats",
+          "sources": [
+            "ct-samaan"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A priest for the rubbish collectors",
+          "passages": [
+            {
+              "text": "Families from Upper Egypt came to Cairo to escape poverty. They lived by collecting the city’s rubbish, sorting it for anything they could sell, and feeding pigs on the scraps. They were Christians, but most knew little of the Bible, and they had no church or priest.",
+              "sources": [
+                "ct-samaan",
+                "ru-cave-church"
+              ]
+            },
+            {
+              "text": "In 1972 a printer named Farahat Ibrahim told his own rubbish collector about Jesus. Two years later the man asked him to visit his family. The visits grew into a weekly meeting, and in 1978 Farahat was ordained as the area’s priest. He took the name Samaan, or Simon.",
+              "sources": [
+                "ct-samaan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why Simon",
+          "passages": [
+            {
+              "text": "The name honours Simon the Tanner. In Coptic tradition a caliph told the Christians to move the mountain of Mokattam by prayer, as Jesus had said faith could, or suffer for it. Simon, a poor tanner, is remembered for the miracle.",
+              "sources": [
+                "ru-cave-church",
+                "ct-samaan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "More than a building",
+          "passages": [
+            {
+              "text": "Beside the churches are a hospital and a centre for people with special needs.",
+              "sources": [
+                "ct-samaan"
+              ]
+            },
+            {
+              "text": "Father Samaan died in October 2023, aged 81. One report counted more than 40,000 people at the funeral, and another 30,000.",
+              "sources": [
+                "ct-samaan",
+                "ru-cave-church"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

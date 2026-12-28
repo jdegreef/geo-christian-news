@@ -2,7 +2,7 @@
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
-	import type { GuideCard } from '#lib/types.ts';
+	import type { PageCard } from '#lib/types.ts';
 
 	/** Pages, each with its photo and its summary. `under`: the address they are at. */
 	let {
@@ -10,7 +10,7 @@
 		under = '/guides',
 		heading = 'h3'
 	}: {
-		guides: Pick<GuideCard, 'key' | 'title' | 'summary' | 'photo'>[];
+		guides: Pick<PageCard, 'key' | 'title' | 'summary' | 'photo'>[];
 		under?: string;
 		heading?: 'h2' | 'h3';
 	} = $props();

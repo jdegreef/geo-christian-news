@@ -15,11 +15,8 @@
 	let nav: HTMLElement;
 	let toggle: HTMLButtonElement;
 
-	const isActive = (path: string) => {
-		// A region's page is part of the countries section.
-		const here = (page.route.id ?? '').replace(/^\/regions/, '/countries');
-		return here.startsWith(path);
-	};
+	const isActive = ({ path, holds = [] }: (typeof SECTIONS)[number]) =>
+		[path, ...holds].some((part) => page.route.id?.startsWith(part));
 
 	afterNavigate(() => {
 		open = false;
@@ -46,7 +43,7 @@
 			{#each SECTIONS.filter(({ path }) => hasSection(path, getLocale())) as section (section.path)}
 				<a
 					href={localizeHref(section.path)}
-					aria-current={isActive(section.path) ? 'page' : undefined}
+					aria-current={isActive(section) ? 'page' : undefined}
 					style:--section-hue="var(--hue-{section.hue})"
 				>
 					<Icon name={section.icon} />{section.label()}

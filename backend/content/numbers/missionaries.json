@@ -1,0 +1,93 @@
+{
+  "sent": {
+    "year": 2020,
+    "source": "ct-senders-2020",
+    "countries": {
+      "united-states": 135000,
+      "brazil": 40000,
+      "south-korea": 35000,
+      "philippines": 25000
+    }
+  },
+  "world": {
+    "2010": [
+      400000,
+      "ct-senders-2010"
+    ],
+    "2024": [
+      450000,
+      "ct-senders-2020"
+    ]
+  },
+  "usa": {
+    "sent": {
+      "2010": [
+        127000,
+        "ct-senders-2010"
+      ],
+      "2020": [
+        135000,
+        "ct-senders-2020"
+      ]
+    },
+    "received": {
+      "2010": [
+        32400,
+        "ct-senders-2010"
+      ],
+      "2020": [
+        38000,
+        "ct-senders-2020"
+      ]
+    }
+  },
+  "languages": {
+    "en": {
+      "facts": [
+        {
+          "title": "Most go where the church already is",
+          "text": "In 2010 nine countries, all with Christian majorities, received more than a third of all international missionaries. They were home to only 3.5% of the world’s people who are not Christians.",
+          "sources": [
+            "ct-senders-2010"
+          ]
+        },
+        {
+          "title": "Few go where Christians are fewest",
+          "text": "The ten countries with the most people who are not Christians received only 9% of missionaries in 2010. Many of those countries limit or refuse missionaries.",
+          "sources": [
+            "ct-senders-2010"
+          ]
+        },
+        {
+          "title": "Small churches can send the most",
+          "text": "Counted against the size of their churches, the Palestinian territories, Ireland, Malta and Samoa sent the most in 2010. South Korea came fifth and the United States ninth.",
+          "sources": [
+            "ct-senders-2010"
+          ]
+        },
+        {
+          "title": "Nigeria sends its own",
+          "text": "Nigeria was the fifth-largest sender in 2020. By then 4,000 Nigerian missionaries from one initiative were serving in 31 countries.",
+          "sources": [
+            "ct-senders-2020",
+            "missio-nexus"
+          ]
+        },
+        {
+          "title": "Many never leave their country",
+          "text": "More than 60% of India’s 30,000 missionaries work inside India. Counts of missionaries sent abroad leave them out.",
+          "sources": [
+            "ct-senders-2020"
+          ]
+        },
+        {
+          "title": "Every region sends more, except Europe",
+          "text": "A 2024 report by the Lausanne Movement found that every other region both sends and receives more missionaries than it did 50 years ago.",
+          "sources": [
+            "ct-senders-2020"
+          ]
+        }
+      ]
+    }
+  }
+}

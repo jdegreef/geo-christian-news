@@ -1,0 +1,1145 @@
+{
+  "year": 2023,
+  "source": "pew-restrictions-2023",
+  "levels_source": "pew-restrictions-regions",
+  "article": "un-human-rights",
+  "world": [
+    {
+      "key": "changing",
+      "n": 45,
+      "source": "pew-restrictions-summary"
+    },
+    {
+      "key": "bans",
+      "n": 43,
+      "source": "pew-restrictions-summary"
+    },
+    {
+      "key": "favoured",
+      "n": 85,
+      "source": "pew-restrictions-summary"
+    },
+    {
+      "key": "constitution",
+      "n": 147,
+      "source": "pew-restrictions-summary"
+    }
+  ],
+  "countries": {
+    "argentina": {
+      "government": 1,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 1,
+        "preaching": 1,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "armenia": {
+      "government": 2,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 2,
+        "preaching": 2,
+        "sharing": 2,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 1
+      }
+    },
+    "australia": {
+      "government": 0,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 1,
+        "sharing": 2,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "brazil": {
+      "government": 0,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 2,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 1
+      }
+    },
+    "cameroon": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 3,
+        "preaching": 1,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 1,
+        "hostility": 1
+      }
+    },
+    "canada": {
+      "government": 0,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "chile": {
+      "government": 0,
+      "society": 1,
+      "answers": {
+        "constitution": 1,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "china": {
+      "government": 3,
+      "society": 0,
+      "answers": {
+        "constitution": 1,
+        "favoured": 0,
+        "worship": 3,
+        "preaching": 2,
+        "sharing": 2,
+        "changing": 1,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 1,
+        "hostility": 0
+      }
+    },
+    "colombia": {
+      "government": 0,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "dr-congo": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "egypt": {
+      "government": 3,
+      "society": 2,
+      "answers": {
+        "constitution": 1,
+        "favoured": 1,
+        "worship": 3,
+        "preaching": 1,
+        "sharing": 1,
+        "changing": 1,
+        "missionaries": 1,
+        "registration": 2,
+        "bans": 1,
+        "hostility": 2
+      }
+    },
+    "eritrea": {
+      "government": 2,
+      "society": 0,
+      "answers": {
+        "constitution": 1,
+        "favoured": 0,
+        "worship": 3,
+        "preaching": 1,
+        "sharing": 2,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 1,
+        "hostility": 0
+      }
+    },
+    "ethiopia": {
+      "government": 1,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 2,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "fiji": {
+      "government": 1,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 2,
+        "sharing": 2,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "france": {
+      "government": 2,
+      "society": 2,
+      "answers": {
+        "constitution": 1,
+        "favoured": 0,
+        "worship": 3,
+        "preaching": 1,
+        "sharing": 1,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 2
+      }
+    },
+    "georgia": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 3,
+        "preaching": 0,
+        "sharing": 1,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 1,
+        "hostility": 0
+      }
+    },
+    "germany": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 0,
+        "sharing": 1,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "ghana": {
+      "government": 0,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "greece": {
+      "government": 2,
+      "society": 0,
+      "answers": {
+        "constitution": 1,
+        "favoured": 1,
+        "worship": 2,
+        "preaching": 2,
+        "sharing": 2,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "guatemala": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 2
+      }
+    },
+    "haiti": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 2,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "india": {
+      "government": 2,
+      "society": 3,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 3,
+        "preaching": 1,
+        "sharing": 2,
+        "changing": 1,
+        "missionaries": 1,
+        "registration": 2,
+        "bans": 1,
+        "hostility": 2
+      }
+    },
+    "indonesia": {
+      "government": 3,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 3,
+        "preaching": 1,
+        "sharing": 1,
+        "changing": 1,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 1,
+        "hostility": 0
+      }
+    },
+    "iran": {
+      "government": 3,
+      "society": 2,
+      "answers": {
+        "constitution": 1,
+        "favoured": 1,
+        "worship": 3,
+        "preaching": 1,
+        "sharing": 2,
+        "changing": 1,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 1,
+        "hostility": 1
+      }
+    },
+    "ireland": {
+      "government": 0,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 0,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "italy": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 2,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "jamaica": {
+      "government": 1,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 3,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 1,
+        "hostility": 0
+      }
+    },
+    "japan": {
+      "government": 0,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 2
+      }
+    },
+    "kenya": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 1
+      }
+    },
+    "lebanon": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 1,
+        "favoured": 1,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 1,
+        "missionaries": 1,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "libya": {
+      "government": 2,
+      "society": 2,
+      "answers": {
+        "constitution": 1,
+        "favoured": 1,
+        "worship": 2,
+        "preaching": 1,
+        "sharing": 2,
+        "changing": 1,
+        "missionaries": 2,
+        "registration": 0,
+        "bans": 0,
+        "hostility": 2
+      }
+    },
+    "madagascar": {
+      "government": 1,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 2,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 1
+      }
+    },
+    "malawi": {
+      "government": 1,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 3,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "mexico": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 2,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 1
+      }
+    },
+    "namibia": {
+      "government": 0,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "netherlands": {
+      "government": 1,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 1,
+        "sharing": 1,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 0,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "new-zealand": {
+      "government": 0,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 0,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "nigeria": {
+      "government": 2,
+      "society": 3,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 2,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 1,
+        "hostility": 2
+      }
+    },
+    "pakistan": {
+      "government": 3,
+      "society": 3,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 3,
+        "preaching": 1,
+        "sharing": 1,
+        "changing": 1,
+        "missionaries": 1,
+        "registration": 0,
+        "bans": 1,
+        "hostility": 2
+      }
+    },
+    "papua-new-guinea": {
+      "government": 0,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 0,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "peru": {
+      "government": 0,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "philippines": {
+      "government": 0,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "poland": {
+      "government": 1,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 2,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "portugal": {
+      "government": 0,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 0,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "romania": {
+      "government": 2,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 2,
+        "preaching": 0,
+        "sharing": 2,
+        "changing": 1,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "russia": {
+      "government": 3,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 3,
+        "preaching": 2,
+        "sharing": 2,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 1,
+        "hostility": 0
+      }
+    },
+    "rwanda": {
+      "government": 1,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 2,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "senegal": {
+      "government": 0,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 0,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 1
+      }
+    },
+    "singapore": {
+      "government": 3,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 3,
+        "preaching": 2,
+        "sharing": 2,
+        "changing": 1,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 1,
+        "hostility": 0
+      }
+    },
+    "somalia": {
+      "government": 2,
+      "society": 2,
+      "answers": {
+        "constitution": 1,
+        "favoured": 1,
+        "worship": 3,
+        "preaching": 2,
+        "sharing": 1,
+        "changing": 1,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 2
+      }
+    },
+    "south-africa": {
+      "government": 0,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "south-korea": {
+      "government": 1,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "spain": {
+      "government": 0,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "sudan": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 3,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 1,
+        "missionaries": 1,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 2
+      }
+    },
+    "sweden": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 1,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 2
+      }
+    },
+    "syria": {
+      "government": 3,
+      "society": 3,
+      "answers": {
+        "constitution": 1,
+        "favoured": 1,
+        "worship": 3,
+        "preaching": 2,
+        "sharing": 2,
+        "changing": 1,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 1,
+        "hostility": 2
+      }
+    },
+    "tanzania": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 1,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "uganda": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 1,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "ukraine": {
+      "government": 2,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 3,
+        "preaching": 2,
+        "sharing": 1,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 1,
+        "hostility": 0
+      }
+    },
+    "united-kingdom": {
+      "government": 1,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 2,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "united-states": {
+      "government": 0,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 2,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "yemen": {
+      "government": 2,
+      "society": 2,
+      "answers": {
+        "constitution": 2,
+        "favoured": 1,
+        "worship": 3,
+        "preaching": 1,
+        "sharing": 1,
+        "changing": 1,
+        "missionaries": 0,
+        "registration": 0,
+        "bans": 0,
+        "hostility": 2
+      }
+    },
+    "zambia": {
+      "government": 0,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 2,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "zimbabwe": {
+      "government": 1,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 1,
+        "sharing": 0,
+        "changing": 1,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    }
+  },
+  "languages": {
+    "en": {
+      "world": {
+        "changing": "countries and territories limited changing from one religion to another",
+        "bans": "formally banned at least one religious group",
+        "favoured": "had a constitution or basic law that favoured one religion or more",
+        "constitution": "had a constitution or basic law that promised freedom of religion"
+      },
+      "questions": {
+        "constitution": {
+          "ask": "Does the constitution promise freedom of religion?",
+          "answers": [
+            "Yes.",
+            "Not in so many words, but it protects some religious practices.",
+            "No."
+          ]
+        },
+        "favoured": {
+          "ask": "Does the constitution favour a religion?",
+          "answers": [
+            "No.",
+            "Yes, it recognises one religion or more above others."
+          ]
+        },
+        "worship": {
+          "ask": "Do the authorities interfere with worship?",
+          "answers": [
+            "No cases were found.",
+            "Yes, in a few cases.",
+            "Yes, in many cases.",
+            "Yes. The worship or practices of at least one group are forbidden as a general policy."
+          ]
+        },
+        "preaching": {
+          "ask": "Is preaching in public limited?",
+          "answers": [
+            "No limits were found.",
+            "Yes, for some religious groups.",
+            "Yes, for all religious groups."
+          ]
+        },
+        "sharing": {
+          "ask": "Is it limited to try to win others to your faith?",
+          "answers": [
+            "No limits were found.",
+            "Yes, for some religious groups.",
+            "Yes, for all religious groups."
+          ]
+        },
+        "changing": {
+          "ask": "Is changing your religion limited?",
+          "answers": [
+            "No limits were found.",
+            "Yes, by some level of government."
+          ]
+        },
+        "missionaries": {
+          "ask": "May foreign missionaries work there?",
+          "answers": [
+            "Yes.",
+            "Yes, but with restrictions.",
+            "No."
+          ]
+        },
+        "registration": {
+          "ask": "Must religious groups register?",
+          "answers": [
+            "No one asks them to.",
+            "They are asked to for some purposes, and all are treated alike.",
+            "They are asked to for some purposes, and the process makes it harder for some groups to work.",
+            "They are asked to for some purposes, and the process clearly discriminates against some groups."
+          ]
+        },
+        "bans": {
+          "ask": "Is any religious group banned?",
+          "answers": [
+            "No.",
+            "Yes, at least one group is formally banned."
+          ]
+        },
+        "hostility": {
+          "ask": "Do people who change their religion meet hostility from others?",
+          "answers": [
+            "No incidents were found.",
+            "Yes, but none that involved violence.",
+            "Yes, including violence."
+          ]
+        }
+      }
+    }
+  }
+}
