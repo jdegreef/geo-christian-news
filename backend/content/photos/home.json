@@ -19,6 +19,10 @@
       "es": {
         "alt": "Fieles que cantan con las manos en alto en un gran salón",
         "caption": "Fieles cantan en Springfield, Misuri, Estados Unidos"
+      },
+      "pt": {
+        "alt": "Fiéis que cantam com as mãos erguidas em um grande salão",
+        "caption": "Fiéis cantam em Springfield, Missouri, Estados Unidos"
       }
     },
     "focus": "25% 15%"
@@ -43,6 +47,10 @@
       "es": {
         "alt": "Coro con túnicas rojas y blancas que canta con carpetas rojas junto a un tecladista",
         "caption": "Un coro canta alabanzas en Ruanda"
+      },
+      "pt": {
+        "alt": "Coro de túnicas vermelhas e brancas que canta com pastas vermelhas ao lado de um tecladista",
+        "caption": "Um coro canta louvores em Ruanda"
       }
     },
     "focus": "80% 40%"
@@ -67,6 +75,10 @@
       "es": {
         "alt": "Filas de coristas con túnicas blancas, azules y marrones que cantan al aire libre",
         "caption": "Coros celebran la Epifanía en Etiopía"
+      },
+      "pt": {
+        "alt": "Fileiras de coristas de túnicas brancas, azuis e marrons que cantam ao ar livre",
+        "caption": "Coros celebram a Epifania na Etiópia"
       }
     },
     "focus": "50% 40%"
@@ -91,6 +103,10 @@
       "es": {
         "alt": "Iglesia llena de fieles con velas encendidas en la oscuridad",
         "caption": "Velas de Pascua en una iglesia ortodoxa de Toronto, Canadá"
+      },
+      "pt": {
+        "alt": "Igreja cheia de fiéis com velas acesas no escuro",
+        "caption": "Velas de Páscoa em uma igreja ortodoxa de Toronto, Canadá"
       }
     },
     "focus": "78% 35%"
@@ -115,6 +131,10 @@
       "es": {
         "alt": "Miembros de una iglesia con blusas rojas y faldas blancas caminan juntos por una carretera",
         "caption": "Miembros de la Apostles Revelation Society en Ghana"
+      },
+      "pt": {
+        "alt": "Membros de uma igreja de blusas vermelhas e saias brancas caminham juntos por uma estrada",
+        "caption": "Membros da Apostles Revelation Society em Gana"
       }
     },
     "focus": "58% 60%"
@@ -139,6 +159,10 @@
       "es": {
         "alt": "Coro con túnicas rojas que canta con libros delante de un altar",
         "caption": "El coro de la iglesia de Santiago en Sídney, Australia"
+      },
+      "pt": {
+        "alt": "Coro de túnicas vermelhas que canta com livros diante de um altar",
+        "caption": "O coro da igreja de St James em Sydney, Austrália"
       }
     },
     "focus": "47% 55%"
@@ -163,6 +187,10 @@
       "es": {
         "alt": "Sacerdote con vestidura dorada que lleva una palma alta ante una multitud",
         "caption": "Sacerdotes llegan a la misa del Domingo de Ramos en Orizaba, México"
+      },
+      "pt": {
+        "alt": "Sacerdote com veste dourada que leva uma palma alta diante de uma multidão",
+        "caption": "Sacerdotes chegam para a missa do Domingo de Ramos em Orizaba, México"
       }
     },
     "focus": "36% 80%"
@@ -187,6 +215,10 @@
       "es": {
         "alt": "Congregación ante un iconostasio dorado el Domingo de Ramos",
         "caption": "Domingo de Ramos en la catedral ortodoxa de Varsovia, Polonia"
+      },
+      "pt": {
+        "alt": "Congregação diante de uma iconóstase dourada no Domingo de Ramos",
+        "caption": "Domingo de Ramos na catedral ortodoxa de Varsóvia, Polônia"
       }
     },
     "focus": "50% 100%"
@@ -211,6 +243,10 @@
       "es": {
         "alt": "Monaguillos con una cruz preceden a clérigos de verde por una catedral de piedra",
         "caption": "Misa en la catedral de Santo Domingo, República Dominicana"
+      },
+      "pt": {
+        "alt": "Coroinhas com uma cruz conduzem clérigos de verde por uma catedral de pedra",
+        "caption": "Missa na catedral de Santo Domingo, República Dominicana"
       }
     },
     "focus": "30% 80%"
@@ -235,6 +271,10 @@
       "es": {
         "alt": "Ministro ante un altar en una gran carpa, con personas en traje sami y un fuego delante",
         "caption": "Un ministro sami dirige la comunión en Noruega"
+      },
+      "pt": {
+        "alt": "Ministro em um altar em uma grande tenda, com pessoas em trajes sámi e uma fogueira à frente",
+        "caption": "Um ministro sámi dirige a comunhão na Noruega"
       }
     },
     "focus": "54% 30%"
@@ -259,6 +299,10 @@
       "es": {
         "alt": "Manos que se pasan una bandeja de pequeñas copas de comunión",
         "caption": "La Santa Cena en Pascua, en Kenia"
+      },
+      "pt": {
+        "alt": "Mãos que passam uma bandeja de pequenos copos de comunhão",
+        "caption": "A Santa Ceia na Páscoa, no Quênia"
       }
     },
     "focus": "36% 60%"
@@ -283,6 +327,10 @@
       "es": {
         "alt": "Sacerdote de rojo que camina entre personas con palmas",
         "caption": "Domingo de Ramos en Petaling Jaya, Malasia"
+      },
+      "pt": {
+        "alt": "Sacerdote de vermelho que caminha entre pessoas com ramos de palmeira",
+        "caption": "Domingo de Ramos em Petaling Jaya, Malásia"
       }
     },
     "focus": "38% 30%"
@@ -307,6 +355,10 @@
       "es": {
         "alt": "Coro con túnicas negras y estolas de colores vivos que canta junto a músicos en una iglesia",
         "caption": "La iglesia de Santa María de los Ángeles, Singapur"
+      },
+      "pt": {
+        "alt": "Coro de túnicas pretas e estolas de cores vivas que canta ao lado de músicos em uma igreja",
+        "caption": "A igreja de Santa Maria dos Anjos, Singapura"
       }
     },
     "focus": "34% 60%"
@@ -331,6 +383,10 @@
       "es": {
         "alt": "Clérigos ortodoxos con velas bendicen el agua dentro de una catedral",
         "caption": "Bendición del agua en la catedral Uspenski, Helsinki, Finlandia"
+      },
+      "pt": {
+        "alt": "Clérigos ortodoxos com velas abençoam a água dentro de uma catedral",
+        "caption": "Bênção da água na Catedral Uspenski, Helsinque, Finlândia"
       }
     },
     "focus": "68% 30%"
@@ -355,6 +411,10 @@
       "es": {
         "alt": "Filas de personas con túnicas moradas que llevan unas grandes andas ante una iglesia",
         "caption": "Una procesión de Semana Santa en Guatemala"
+      },
+      "pt": {
+        "alt": "Fileiras de pessoas de túnicas roxas que levam um grande andor diante de uma igreja",
+        "caption": "Uma procissão da Semana Santa na Guatemala"
       }
     },
     "focus": "43% 25%"
@@ -379,6 +439,10 @@
       "es": {
         "alt": "Congregación vista de espaldas en una misa en una alta catedral de piedra",
         "caption": "Misa en la catedral de Nha Trang, Vietnam"
+      },
+      "pt": {
+        "alt": "Congregação vista de costas em uma missa em uma alta catedral de pedra",
+        "caption": "Missa na catedral de Nha Trang, Vietnã"
       }
     },
     "focus": "52% 80%"
@@ -403,6 +467,10 @@
       "es": {
         "alt": "Enfermeras de blanco que cantan al frente de una capilla de ladrillo",
         "caption": "Enfermeras cantan juntas en Malaui"
+      },
+      "pt": {
+        "alt": "Enfermeiras de branco que cantam na frente de uma capela de tijolos",
+        "caption": "Enfermeiras cantam juntas no Malawi"
       }
     },
     "focus": "50% 60%"
@@ -427,6 +495,10 @@
       "es": {
         "alt": "Coro que canta al frente de una luminosa iglesia bautista",
         "caption": "El coro de la Primera Iglesia Bautista de Iași, Rumanía"
+      },
+      "pt": {
+        "alt": "Coro que canta na frente de uma igreja batista bem iluminada",
+        "caption": "O coro da Primeira Igreja Batista de Iași, Romênia"
       }
     },
     "focus": "66% 70%"
@@ -451,6 +523,10 @@
       "es": {
         "alt": "Personas en los bancos de una iglesia blanca decorada con palmas altas",
         "caption": "Domingo de Ramos en Barranco, Lima, Perú"
+      },
+      "pt": {
+        "alt": "Pessoas nos bancos de uma igreja branca decorada com palmas altas",
+        "caption": "Domingo de Ramos em Barranco, Lima, Peru"
       }
     },
     "focus": "50% 70%"
@@ -475,6 +551,10 @@
       "es": {
         "alt": "Coro de mujeres que canta en una iglesia bajo una lámpara redonda",
         "caption": "Un coro canta en Navidad en Vitacura, Chile"
+      },
+      "pt": {
+        "alt": "Coro de mulheres que canta em uma igreja sob um lustre redondo",
+        "caption": "Um coro canta no Natal em Vitacura, Chile"
       }
     },
     "focus": "55% 100%"
@@ -499,6 +579,10 @@
       "es": {
         "alt": "Iglesia llena el Domingo de Pascua bajo altos vitrales",
         "caption": "Pascua en la iglesia de Santiago de Piccadilly, Londres, Reino Unido"
+      },
+      "pt": {
+        "alt": "Igreja cheia no Domingo de Páscoa sob altos vitrais",
+        "caption": "Páscoa na igreja de St James, em Piccadilly, Londres, Reino Unido"
       }
     },
     "focus": "48% 80%"
@@ -524,6 +608,10 @@
       "es": {
         "alt": "Un coro con túnicas rojas canta en una catedral, con fieles sentados delante",
         "caption": "El coro de la Cathedral Church of Christ en Lagos, Nigeria"
+      },
+      "pt": {
+        "alt": "Um coro de túnicas vermelhas canta em uma catedral, com fiéis sentados à frente",
+        "caption": "O coro da Cathedral Church of Christ em Lagos, Nigéria"
       }
     }
   },
@@ -548,6 +636,10 @@
       "es": {
         "alt": "Mujeres con túnicas de coro blancas y rojas cantan en una iglesia",
         "caption": "Un coro canta en Navidad en una iglesia de Taiwán"
+      },
+      "pt": {
+        "alt": "Mulheres de túnicas de coro brancas e vermelhas cantam em uma igreja",
+        "caption": "Um coro canta no Natal em uma igreja em Taiwan"
       }
     }
   },
@@ -572,6 +664,10 @@
       "es": {
         "alt": "Un coro y una orquesta actúan en una iglesia pintada ante una congregación sentada",
         "caption": "Un culto ecuménico de Pentecostés en Idstein, Alemania"
+      },
+      "pt": {
+        "alt": "Um coro e uma orquestra se apresentam em uma igreja pintada diante de uma congregação sentada",
+        "caption": "Um culto ecumênico de Pentecostes em Idstein, Alemanha"
       }
     }
   },
@@ -596,6 +692,10 @@
       "es": {
         "alt": "Un predicador en un escenario azul ante un salón lleno de gente en dos niveles",
         "caption": "Una iglesia llena en Kinsasa, RD del Congo"
+      },
+      "pt": {
+        "alt": "Um pregador em um palco azul diante de um salão cheio de gente em dois níveis",
+        "caption": "Uma igreja lotada em Kinshasa, RD Congo"
       }
     }
   },
@@ -620,6 +720,10 @@
       "es": {
         "alt": "Iglesia en forma de cruz tallada hacia abajo en la roca, vista desde arriba",
         "caption": "Bete Giyorgis, la iglesia de San Jorge, tallada en la roca en Lalibela, Etiopía"
+      },
+      "pt": {
+        "alt": "Igreja em forma de cruz talhada para baixo na rocha maciça, vista de cima",
+        "caption": "Bete Giyorgis, a igreja de São Jorge, talhada na rocha em Lalibela, Etiópia"
       }
     }
   },
@@ -644,6 +748,10 @@
       "es": {
         "alt": "Iglesia blanca con una aguja verde que se alza sobre árboles y palmeras, en lo alto de unos escalones empinados",
         "caption": "La iglesia de Oura en Nagasaki, Japón"
+      },
+      "pt": {
+        "alt": "Igreja branca com uma agulha verde que se ergue acima de árvores e palmeiras, no alto de degraus íngremes",
+        "caption": "A igreja de Oura em Nagasaki, Japão"
       }
     }
   },
@@ -668,6 +776,10 @@
       "es": {
         "alt": "Pequeña iglesia de piedra y ladrillo en un acantilado sobre un amplio lago azul",
         "caption": "La iglesia de San Juan en Kaneo, sobre el lago Ohrid, Macedonia del Norte"
+      },
+      "pt": {
+        "alt": "Pequena igreja de pedra e tijolos em um penhasco acima de um amplo lago azul",
+        "caption": "A igreja de São João em Kaneo, acima do lago Ohrid, Macedônia do Norte"
       }
     }
   },
@@ -691,6 +803,10 @@
       "es": {
         "alt": "Una congregación sonriente levanta libros ante una cruz de madera",
         "caption": "Una reunión de iglesia en Uganda"
+      },
+      "pt": {
+        "alt": "Uma congregação sorridente ergue livros diante de uma cruz de madeira",
+        "caption": "Uma reunião de igreja em Uganda"
       }
     }
   },
@@ -715,6 +831,10 @@
       "es": {
         "alt": "Un gran coro con vestidos de colores vivos canta en un escenario",
         "caption": "El coro de la Watoto Church canta en Kampala, Uganda"
+      },
+      "pt": {
+        "alt": "Um grande coro de vestidos de cores vivas canta em um palco",
+        "caption": "O coro da Watoto Church canta em Kampala, Uganda"
       }
     }
   }

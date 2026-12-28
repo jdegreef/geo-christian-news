@@ -19,6 +19,10 @@
       "es": {
         "alt": "Iglesia blanca con dos torres en una colina verde bajo un cielo azul",
         "caption": "La iglesia del Carmen en Olinda"
+      },
+      "pt": {
+        "alt": "Igreja branca com duas torres em uma colina verde sob um céu azul",
+        "caption": "A igreja do Carmo em Olinda"
       }
     }
   },
@@ -42,6 +46,10 @@
       "es": {
         "alt": "Pastor que ora por un hombre de pie en una piscina bautismal",
         "caption": "Un bautismo en una Iglesia del Evangelio Cuadrangular en Aracaju"
+      },
+      "pt": {
+        "alt": "Pastor que ora por um homem de pé em um batistério",
+        "caption": "Um batismo em uma Igreja do Evangelho Quadrangular em Aracaju"
       }
     }
   },
@@ -65,6 +73,10 @@
       "es": {
         "alt": "Una multitud enorme llena una larga playa de la ciudad",
         "caption": "La multitud en una misa de la Jornada Mundial de la Juventud de 2013 en la playa de Copacabana, en Río de Janeiro"
+      },
+      "pt": {
+        "alt": "Multidão enorme que enche uma longa praia urbana",
+        "caption": "Multidões em uma missa da Jornada Mundial da Juventude de 2013 na praia de Copacabana, no Rio de Janeiro"
       }
     }
   },
@@ -88,6 +100,10 @@
       "es": {
         "alt": "Personas de pie cantan entre bancos de madera junto a ventanas de colores",
         "caption": "La gente aplaude al comienzo de la misa en São Luís"
+      },
+      "pt": {
+        "alt": "Pessoas de pé cantando entre bancos de madeira, junto a vitrais coloridos",
+        "caption": "Pessoas batem palmas no início da missa em São Luís"
       }
     }
   },
@@ -111,6 +127,10 @@
       "es": {
         "alt": "Hombre con una Biblia abierta que habla en una plaza de la ciudad",
         "caption": "Un pastor predica en la Praça da Sé, en São Paulo"
+      },
+      "pt": {
+        "alt": "Homem com uma Bíblia aberta que fala em uma praça da cidade",
+        "caption": "Um pastor prega na Praça da Sé, em São Paulo"
       }
     }
   },
@@ -134,6 +154,10 @@
       "es": {
         "alt": "Coro vestido de negro, de pie sobre una alfombra roja",
         "caption": "El coro Shalom de una iglesia bautista canta una cantata de Navidad en Brasilia"
+      },
+      "pt": {
+        "alt": "Coro de roupa preta em pé sobre um tapete vermelho",
+        "caption": "O Coral Shalom, de uma igreja batista, canta uma cantata de Natal em Brasília"
       }
     }
   },
@@ -157,6 +181,10 @@
       "es": {
         "alt": "Clérigos de blanco ante un altar dorado tallado",
         "caption": "Una misa de Navidad en el monasterio de São Bento, en Río de Janeiro"
+      },
+      "pt": {
+        "alt": "Clérigos de branco diante de um altar dourado entalhado",
+        "caption": "Uma missa de Natal no Mosteiro de São Bento, no Rio de Janeiro"
       }
     }
   },
@@ -180,6 +208,10 @@
       "es": {
         "alt": "Personas en los bancos de una iglesia amplia con ventanas altas y estrechas",
         "caption": "Interior de la iglesia de Santo Antônio do Pão dos Pobres, en Porto Alegre"
+      },
+      "pt": {
+        "alt": "Pessoas nos bancos de uma igreja ampla com janelas altas e estreitas",
+        "caption": "Interior da igreja de Santo Antônio do Pão dos Pobres, em Porto Alegre"
       }
     }
   },
@@ -203,6 +235,10 @@
       "es": {
         "alt": "Iglesia blanca y dorada con dos torres redondas",
         "caption": "La iglesia de São Francisco de Assis en Ouro Preto"
+      },
+      "pt": {
+        "alt": "Igreja branca e dourada com duas torres redondas",
+        "caption": "A igreja de São Francisco de Assis em Ouro Preto"
       }
     }
   },
@@ -226,6 +262,10 @@
       "es": {
         "alt": "Personas en una iglesia con un altar dorado tallado y azulejos azules",
         "caption": "La iglesia del convento de Santo Antônio, en Río de Janeiro"
+      },
+      "pt": {
+        "alt": "Pessoas em uma igreja com um altar dourado entalhado e azulejos azuis",
+        "caption": "A igreja do Convento de Santo Antônio, no Rio de Janeiro"
       }
     }
   },
@@ -249,6 +289,10 @@
       "es": {
         "alt": "Interior amplio de una iglesia con arcos de medio punto y un crucifijo",
         "caption": "Interior de la catedral de Sant’Anna, en Mogi das Cruzes"
+      },
+      "pt": {
+        "alt": "Interior amplo de uma igreja com arcos redondos e um crucifixo",
+        "caption": "Interior da Catedral de Sant’Anna, em Mogi das Cruzes"
       }
     }
   },
@@ -272,6 +316,10 @@
       "es": {
         "alt": "Casas antiguas de colores junto a una iglesia con dos torres",
         "caption": "Una calle junto a la iglesia de São Francisco, en Salvador"
+      },
+      "pt": {
+        "alt": "Casas antigas e coloridas ao lado de uma igreja com duas torres",
+        "caption": "Uma rua ao lado da igreja de São Francisco, em Salvador"
       }
     }
   },
@@ -295,6 +343,10 @@
       "es": {
         "alt": "Jardín verde con setos bajos y árboles bajo un cielo azul",
         "caption": "El jardín botánico de São Paulo"
+      },
+      "pt": {
+        "alt": "Jardim verde com sebes baixas e árvores sob um céu azul",
+        "caption": "O jardim botânico de São Paulo"
       }
     }
   }

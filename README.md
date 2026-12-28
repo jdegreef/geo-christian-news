@@ -136,7 +136,7 @@ A new language is hidden from readers at first: the menu of languages leaves it 
 
 Once shown, a new language stays out of Google, and every page says that its translation has not been checked. To open it, a fluent reader who knows church vocabulary checks it, then the owner asks for two things: the language in `LISTED_LANGUAGES` in `frontend/src/lib/site.ts`, and `"finished": true` in that language's block of each country they checked.
 
-French and Spanish each have 15 countries with their histories, the regions, the topics, the photo albums, and the menus and buttons. No one has checked either yet. The guides, courses, articles, children's pages, family tree, worship pages, church in numbers, spread map, prayer calendar, news, On this day, the church’s year, questions and answers, and emails are only in English.
+French, Spanish and Portuguese each have 15 countries with their histories, the regions, the topics, the photo albums, and the menus and buttons. No one has checked them yet. The guides, courses, articles, children's pages, family tree, worship pages, church in numbers, spread map, prayer calendar, news, On this day, the church’s year, questions and answers, and emails are only in English.
 
 ### Pray for the world
 

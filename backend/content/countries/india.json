@@ -594,6 +594,177 @@
           "topics": ["bible"]
         }
       ]
+    },
+    "pt": {
+      "name": "Índia",
+      "finished": false,
+      "other_names": ["India", "indiano", "indiana", "indianos", "Bharat"],
+      "headline": "Uma parte pequena da Índia, e milhões de cristãos",
+      "summary": "Os cristãos eram cerca de 2% dos habitantes da Índia em 2020. Segundo a tradição, a Igreja começou com o apóstolo Tomé no ano 52. Cerca de metade de todos os cristãos indianos vive no sul.",
+      "history": [
+        {
+          "label": "52",
+          "text": "Segundo a tradição, o apóstolo Tomé leva o evangelho à costa sudoeste.",
+          "source": "wcc-mar-thoma"
+        },
+        {
+          "label": "1498",
+          "text": "Chegam os portugueses. Seus missionários começam a pressionar a antiga Igreja para que siga Roma.",
+          "source": "wcc-malankara"
+        },
+        {
+          "label": "1653",
+          "text": "Na Cruz Inclinada, em Cochim, os cristãos de São Tomé juram ser livres do domínio português e romano.",
+          "source": "wcc-malankara"
+        },
+        {
+          "label": "Século XVIII",
+          "text": "Luteranos alemães e batistas britânicos iniciam missões protestantes.",
+          "topics": ["mission"],
+          "source": "pew-pentecostal-india"
+        },
+        {
+          "label": "1828",
+          "text": "A Bíblia é traduzida para o malaiala.",
+          "topics": ["bible"],
+          "source": "wcc-mar-thoma"
+        },
+        {
+          "label": "1836",
+          "text": "Começa um movimento de reforma que leva à Igreja Mar Thoma.",
+          "source": "wcc-mar-thoma"
+        },
+        {
+          "label": "1836",
+          "text": "Batistas dos Estados Unidos começam a trabalhar no nordeste.",
+          "topics": ["mission"],
+          "source": "wcc-cbcnei"
+        },
+        {
+          "label": "1905",
+          "text": "Um avivamento nas colinas do que hoje é Meghalaya ajuda o cristianismo a crescer entre os povos tribais.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-india"
+        },
+        {
+          "label": "1912",
+          "text": "A Igreja Ortodoxa Malankara passa a ter seu próprio catholicos.",
+          "source": "wcc-malankara"
+        },
+        {
+          "label": "1947",
+          "text": "Anglicanos, metodistas, presbiterianos e congregacionais se unem como a Igreja do Sul da Índia.",
+          "topics": ["unity"],
+          "source": "wcc-csi"
+        },
+        {
+          "label": "1950",
+          "text": "As Missionárias da Caridade, de Madre Teresa, são estabelecidas em Calcutá.",
+          "topics": ["care"],
+          "source": "vatican-teresa"
+        },
+        {
+          "label": "1970",
+          "text": "Seis Igrejas se unem como a Igreja do Norte da Índia.",
+          "topics": ["unity"],
+          "source": "wcc-cni"
+        },
+        {
+          "label": "2008",
+          "text": "A irmã Alphonsa, de Kerala, é declarada santa.",
+          "source": "vatican-alphonsa"
+        }
+      ],
+      "fact": [
+        {
+          "text": "As fontes não concordam sobre quantos cristãos a Índia tem. O Pew conta 2,2% da população em 2020. A Portas Abertas conta 72 milhões, ou 5%, em 2026.",
+          "source": "open-doors-india"
+        },
+        {
+          "text": "Cerca de metade dos cristãos da Índia vive no sul.",
+          "source": "pew-india"
+        },
+        {
+          "text": "37% dos cristãos indianos são católicos e 13% batistas. A Igreja do Norte da Índia e a Igreja do Sul da Índia têm 7% cada uma (pesquisa de 2019-2020).",
+          "topics": ["unity"],
+          "source": "pew-india"
+        },
+        {
+          "text": "77% dos cristãos indianos oram todos os dias, e 55% vão à igreja toda semana (pesquisa de 2019-2020).",
+          "topics": ["worship"],
+          "source": "pew-india"
+        },
+        {
+          "text": "89% dos cristãos indianos dão dinheiro a uma igreja (pesquisa de 2019-2020).",
+          "topics": ["worship"],
+          "source": "pew-india"
+        },
+        {
+          "text": "76% dos cristãos indianos dizem que a religião é muito importante em sua vida (pesquisa de 2019-2020).",
+          "topics": ["worship"],
+          "source": "pew-india"
+        },
+        {
+          "text": "A conversão é rara na Índia: 0,4% dos adultos são hindus que se tornaram cristãos (pesquisa de 2019-2020).",
+          "topics": ["growth"],
+          "source": "pew-india"
+        },
+        {
+          "text": "Nagaland tinha maioria cristã em 1961, e Mizoram e Meghalaya em 1991.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-india"
+        },
+        {
+          "text": "Desde 1950 os dalits cristãos ficam fora das vagas reservadas aos dalits na educação, no serviço público e no parlamento.",
+          "topics": ["peace"],
+          "source": "pew-pentecostal-india"
+        },
+        {
+          "text": "A Portas Abertas coloca a Índia em 12º lugar em sua lista de 2026 dos países onde os cristãos sofrem mais perseguição.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Há leis contra a conversão em vigor em 12 estados da Índia. A Portas Abertas diz que uma denúncia falsa com base nelas pode levar à prisão ou à violência de multidões.",
+          "topics": ["persecution"],
+          "source": "open-doors-india"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pela Igreja",
+          "text": "Agradeça a Deus por uma Igreja que vive na Índia há muitos séculos. Peça que ele a mantenha fiel, humilde e cheia de alegria."
+        },
+        {
+          "title": "Por quem está sob pressão",
+          "text": "Ore pelos cristãos que sofrem ameaças, acusações falsas ou ataques. Peça a Deus que os proteja e lhes dê coragem e graça.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Pelas pessoas desprezadas",
+          "text": "Ore pelos cristãos dalits e tribais, por igualdade de tratamento na lei e na igreja, e para que seus dons sejam honrados.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pelos vizinhos",
+          "text": "Ore por amizade e confiança entre hindus, muçulmanos, cristãos, siques e outros nas cidades e aldeias.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Por quem serve",
+          "text": "Ore pelas escolas, hospitais e lares cristãos para os pobres, e por todos os que trabalham neles.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pelos líderes",
+          "text": "Ore por leis justas, tribunais imparciais e uma polícia que proteja a todos igualmente."
+        },
+        {
+          "title": "Pela Bíblia em cada língua",
+          "text": "A Índia tem centenas de línguas. Ore pelos tradutores e por quem ouve a Escritura em sua própria língua.",
+          "topics": ["bible"]
+        }
+      ]
     }
   }
 }

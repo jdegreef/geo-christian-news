@@ -593,5 +593,203 @@
         "source": "vatican-teresa"
       }
     ]
+  },
+  "pt": {
+    "summary": "Segundo sua própria tradição, a Igreja na Índia é quase tão antiga quanto o cristianismo. Lutou para se manter livre do controle estrangeiro, cresceu sobretudo entre dalits e povos tribais, e hoje vive sob uma pressão crescente.",
+    "chapters": [
+      {
+        "period": "De 52 a 1498",
+        "title": "A Igreja de Tomé",
+        "photo": "chennai-san-thome-basilica",
+        "passages": [
+          {
+            "text": "Os cristãos de Kerala remontam sua Igreja ao apóstolo Tomé. Segundo a tradição, ele desembarcou no ano 52, ficou vinte anos e fundou sete lugares de culto.",
+            "sources": [
+              "wcc-malankara"
+            ]
+          },
+          {
+            "text": "Desde o século III tiveram laços de fé e comércio com Igrejas do império persa. Conservaram seus próprios costumes e dirigiram seus próprios assuntos.",
+            "sources": [
+              "wcc-malankara"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1498 a 1665",
+        "title": "Os portugueses e a Cruz Inclinada",
+        "photo": "panaji-immaculate-conception",
+        "passages": [
+          {
+            "text": "Os portugueses chegaram em 1498. Obrigaram a Igreja que encontraram a aceitar o papa e a mudar seu culto.",
+            "sources": [
+              "wcc-malankara",
+              "wcc-mar-thoma"
+            ]
+          },
+          {
+            "text": "O jesuíta Francisco Xavier foi enviado a Goa a pedido do rei de Portugal. Chamava as crianças à igreja com um sino, e ensinou entre os pescadores de pérolas do sul. Respeitava as línguas locais, mas também aprovou a perseguição aos cristãos orientais.",
+            "sources": [
+              "ct-xavier"
+            ]
+          },
+          {
+            "text": "Em 1653 os cristãos de São Tomé se reuniram na Cruz Inclinada, em Cochim, e juraram ser livres do controle português e romano. A Igreja se dividiu. Uma parte ficou com Roma, e a outra se voltou para a Igreja Siríaca Ortodoxa de Antioquia.",
+            "sources": [
+              "wcc-malankara"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1706 a 1836",
+        "title": "A Bíblia nas línguas da Índia",
+        "passages": [
+          {
+            "text": "Bartholomäus Ziegenbalg e Heinrich Plütschau, dois luteranos alemães, desembarcaram em Tranquebar em 9 de julho de 1706. Ziegenbalg deu à Índia seu primeiro Novo Testamento completo em uma de suas próprias línguas, o tâmil.",
+            "sources": [
+              "bu-ziegenbalg"
+            ]
+          },
+          {
+            "text": "William Carey, um batista inglês, chegou a Calcutá em 1793. Com estudiosos indianos em Serampore, pôs a Bíblia em dezenas de línguas. Um colégio abriu ali em 1818.",
+            "sources": [
+              "bu-carey"
+            ]
+          },
+          {
+            "text": "Em Kerala a Bíblia saiu em malaiala em 1828. Em 1836 um grupo começou a reformar por ela sua antiga Igreja. Tornaram-se a Igreja Mar Thoma.",
+            "sources": [
+              "wcc-mar-thoma"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Da década de 1860 à de 1930",
+        "title": "Dalits, tribos e mulheres",
+        "photo": "medak-cathedral",
+        "passages": [
+          {
+            "text": "A partir da década de 1860 muitos dalits, pessoas na base da ordem das castas, entraram em igrejas no sul. O mesmo aconteceu no Punjab a partir da década de 1880.",
+            "sources": [
+              "pew-pentecostal-india"
+            ]
+          },
+          {
+            "text": "Pandita Ramabai, uma erudita da casta mais alta, foi batizada em 1883. Criou em Mukti um lar para viúvas e para meninas necessitadas. Em 1905 estourou ali um avivamento.",
+            "sources": [
+              "bu-ramabai",
+              "pew-pentecostal-india"
+            ]
+          },
+          {
+            "text": "Batistas dos Estados Unidos trabalhavam no nordeste desde 1836. Um avivamento entre presbiterianos galeses em 1905, no que hoje é Meghalaya, ajudou a fé a se espalhar entre as tribos. Nagaland tinha maioria cristã em 1961.",
+            "sources": [
+              "wcc-cbcnei",
+              "pew-pentecostal-india"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1912 a 1970",
+        "title": "Líderes indianos, uma só Igreja",
+        "photo": "kolkata-st-pauls-interior",
+        "passages": [
+          {
+            "text": "Em 1912 a Igreja Ortodoxa Malankara passou a ter seu próprio chefe, o catholicos, como sinal de sua liberdade.",
+            "sources": [
+              "wcc-malankara"
+            ]
+          },
+          {
+            "text": "No mesmo ano V. S. Azariah tornou-se bispo de Dornakal. Cerca de 200.000 pessoas dos grupos mais pobres entraram em sua Igreja. Até sua morte ele foi o único indiano a dirigir uma diocese anglicana.",
+            "sources": [
+              "bu-azariah"
+            ]
+          },
+          {
+            "text": "Anglicanos, metodistas, presbiterianos e congregacionais se uniram como a Igreja do Sul da Índia em 1947. Seis Igrejas formaram a Igreja do Norte da Índia em 1970, depois de quarenta anos de conversas.",
+            "sources": [
+              "wcc-csi",
+              "wcc-cni"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1950 até hoje",
+        "title": "Direitos, serviço e pressão",
+        "photo": "bangalore-baptist-hospital",
+        "passages": [
+          {
+            "text": "A constituição de 1950 protege o direito de praticar e difundir uma religião. Um decreto do mesmo ano deixou os dalits cristãos fora das vagas reservadas aos dalits em empregos, escolas e no parlamento.",
+            "sources": [
+              "pew-pentecostal-india"
+            ]
+          },
+          {
+            "text": "As Missionárias da Caridade, de Madre Teresa, começaram em Calcutá em 1950, para servir aos mais pobres. A irmã Alphonsa, de Kerala, foi declarada santa em 2008.",
+            "sources": [
+              "vatican-teresa",
+              "vatican-alphonsa"
+            ]
+          },
+          {
+            "text": "Em 2008 multidões atacaram cristãos em Kandhamal, em Odisha. Pelo menos 100 pessoas foram mortas, e pelo menos 75.000 foram expulsas de suas casas. Um repórter que voltou muitas vezes conheceu agressores arrependidos, e um que ajudou a reconstruir a casa que havia derrubado.",
+            "sources": [
+              "ct-india-displaced",
+              "ct-kandhamal"
+            ]
+          },
+          {
+            "text": "Leis em vários estados limitam hoje a conversão. A Human Rights Watch diz que são usadas de forma abusiva contra cristãos e muçulmanos. Grupos cristãos contaram pelo menos 416 ataques de janeiro a setembro de 2026. O governo da Índia rejeita esses relatórios como injustos.",
+            "sources": [
+              "hrw-india-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Francisco Xavier",
+        "years": "De 1506 a 1552",
+        "text": "O jesuíta que pregou em Goa e entre os pescadores de pérolas do sul.",
+        "source": "ct-xavier"
+      },
+      {
+        "name": "Bartholomäus Ziegenbalg",
+        "years": "De 1682 a 1719",
+        "text": "O luterano que traduziu o Novo Testamento para o tâmil.",
+        "source": "bu-ziegenbalg"
+      },
+      {
+        "name": "William Carey",
+        "years": "De 1761 a 1834",
+        "text": "O batista inglês que trabalhou em Serampore em Bíblias em dezenas de línguas.",
+        "source": "bu-carey"
+      },
+      {
+        "name": "Pandita Ramabai",
+        "years": "De 1858 a 1922",
+        "text": "A erudita que criou um lar para viúvas e meninas em Mukti.",
+        "source": "bu-ramabai"
+      },
+      {
+        "name": "V. S. Azariah",
+        "years": "De 1874 a 1945",
+        "text": "O primeiro bispo indiano da Igreja Anglicana.",
+        "source": "bu-azariah"
+      },
+      {
+        "name": "Madre Teresa",
+        "years": "De 1910 a 1997",
+        "text": "A religiosa que fundou as Missionárias da Caridade em Calcutá.",
+        "source": "vatican-teresa"
+      }
+    ]
   }
 }

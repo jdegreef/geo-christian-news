@@ -591,6 +591,178 @@
           "text": "Ora por un gobierno sabio y justo, por la igualdad ante la ley y por la unidad entre las Iglesias."
         }
       ]
+    },
+    "pt": {
+      "name": "Egito",
+      "finished": false,
+      "other_names": ["Egypt", "egípcio", "egípcia", "egípcios", "coptas", "copta"],
+      "headline": "Uma das Igrejas mais antigas do mundo, e uma minoria em sua terra",
+      "summary": "Segundo a tradição, São Marcos fundou a Igreja no Egito. A maioria dos cristãos aqui é copta ortodoxa. As contagens variam muito, de cerca de 5% da população a 10% ou mais.",
+      "history": [
+        {
+          "label": "Século I",
+          "text": "Segundo a tradição, São Marcos funda a Igreja no Egito.",
+          "source": "wcc-coptic"
+        },
+        {
+          "label": "Século II",
+          "text": "Panteno dirige uma famosa escola cristã em Alexandria.",
+          "source": "dacb-pantaenus"
+        },
+        {
+          "label": "Cerca de 294",
+          "text": "Antão vai viver a sós com Deus no deserto perto do mar Vermelho.",
+          "topics": ["worship"],
+          "source": "dacb-anthony"
+        },
+        {
+          "label": "328",
+          "text": "Atanásio torna-se bispo de Alexandria. Passa a vida defendendo a verdade de que Jesus é plenamente Deus.",
+          "source": "dacb-athanasius"
+        },
+        {
+          "label": "346",
+          "text": "Morre Pacômio. Mais de 5.000 monges vivem nas comunidades que ele iniciou.",
+          "topics": ["worship"],
+          "source": "dacb-pachomius"
+        },
+        {
+          "label": "527",
+          "text": "O imperador Justiniano funda um mosteiro no monte Sinai.",
+          "source": "dacb-catherine"
+        },
+        {
+          "label": "642",
+          "text": "Exércitos árabes conquistam o Egito. Longos períodos de paz são interrompidos por tempos de perseguição.",
+          "topics": ["persecution", "neighbours"],
+          "source": "wcc-coptic"
+        },
+        {
+          "label": "1854",
+          "text": "Missionários dos Estados Unidos iniciam o que se torna a Igreja Evangélica Presbiteriana.",
+          "topics": ["mission"],
+          "source": "wcc-epc-egypt"
+        },
+        {
+          "label": "1911",
+          "text": "Lillian Trasher abre um lar para crianças abandonadas em Assiut.",
+          "topics": ["care"],
+          "source": "dacb-trasher"
+        },
+        {
+          "label": "1926",
+          "text": "A Igreja Evangélica Presbiteriana torna-se independente.",
+          "source": "wcc-epc-egypt"
+        },
+        {
+          "label": "1960",
+          "text": "Samuel Habib torna-se o primeiro diretor de um serviço copta evangélico aos pobres.",
+          "topics": ["care"],
+          "source": "dacb-habib"
+        },
+        {
+          "label": "1973",
+          "text": "O papa Paulo VI e o papa copta, Shenouda III, assinam uma declaração comum de fé.",
+          "topics": ["unity"],
+          "source": "vatican-tawadros"
+        },
+        {
+          "label": "2017",
+          "text": "O papa Francisco visita o papa copta, Tawadros II, no Cairo.",
+          "topics": ["unity"],
+          "source": "vatican-tawadros"
+        }
+      ],
+      "fact": [
+        {
+          "text": "As contagens de cristãos no Egito diferem. O Pew os situa em 4,8% da população em 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Os cristãos do Egito podem ter sido subestimados em censos e pesquisas, diz o Pew.",
+          "source": "pew-egypt"
+        },
+        {
+          "text": "A Portas Abertas conta cerca de 10,2 milhões de cristãos no Egito, 8,8% da população (2026).",
+          "source": "open-doors-egypt"
+        },
+        {
+          "text": "Algumas autoridades da Igreja Copta Ortodoxa disseram que os cristãos são 10% ou mais da população. O Pew não encontrou nenhum censo que mostre isso.",
+          "source": "pew-egypt"
+        },
+        {
+          "text": "No censo de 1927, 8,3% dos habitantes do Egito eram cristãos. Em 1996 eram 5,7%.",
+          "topics": ["growth"],
+          "source": "pew-egypt"
+        },
+        {
+          "text": "O Egito não publicou números sobre religião do seu censo de 2006.",
+          "source": "pew-egypt"
+        },
+        {
+          "text": "A Igreja Copta Ortodoxa é a maior comunidade cristã do Oriente Médio.",
+          "source": "wcc-coptic"
+        },
+        {
+          "text": "Os coptas descendem dos antigos egípcios. Sua antiga língua, o copta, ainda é usada na igreja.",
+          "topics": ["worship"],
+          "source": "wcc-coptic"
+        },
+        {
+          "text": "Mais de 5.000 monges em nove mosteiros seguiam Pacômio em 346, além de dois conventos de monjas.",
+          "source": "dacb-pachomius"
+        },
+        {
+          "text": "A Portas Abertas coloca o Egito em 42º lugar em sua lista de 2026 dos países onde os cristãos sofrem mais perseguição.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Construir novas igrejas ainda é restrito no Egito, informa a Portas Abertas, embora o presidente tenha prometido uma igreja em cada bairro novo.",
+          "topics": ["persecution"],
+          "source": "open-doors-egypt"
+        },
+        {
+          "text": "A maioria dos problemas dos cristãos acontece nas aldeias e nos bairros, sobretudo no Alto Egito rural, informa a Portas Abertas.",
+          "topics": ["persecution"],
+          "source": "open-doors-egypt"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pela Igreja",
+          "text": "Agradeça a Deus por uma Igreja que guardou a fé durante tantos séculos. Peça que ele a fortaleça hoje."
+        },
+        {
+          "title": "Por quem está sob pressão",
+          "text": "Ore pelos cristãos que sofrem ameaças ou tratamento injusto, sobretudo em lugares pobres e rurais. Peça a Deus que os guarde.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Por quem está de luto",
+          "text": "Ore pelas famílias que perderam entes queridos em ataques contra cristãos. Peça a Deus que as console e cure seu medo.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Pelos vizinhos",
+          "text": "Agradeça a Deus pelos muçulmanos e cristãos que se protegem e se ajudam. Ore por mais amizades assim.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Pelos monges e monjas",
+          "text": "Ore por quem leva uma vida de oração no deserto, e pelos muitos peregrinos que os visitam.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Por quem serve",
+          "text": "Ore pelas escolas, clínicas e lares para crianças das Igrejas, e por todos os que trabalham com os pobres.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pelos líderes",
+          "text": "Ore por um governo sábio e justo, por igualdade de tratamento perante a lei e por unidade entre as Igrejas."
+        }
+      ]
     }
   }
 }

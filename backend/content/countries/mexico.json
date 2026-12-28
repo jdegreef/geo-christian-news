@@ -510,6 +510,151 @@
           "text": "Ora por líderes honestos, jueces valientes y una policía que proteja a los débiles."
         }
       ]
+    },
+    "pt": {
+      "name": "México",
+      "finished": false,
+      "other_names": ["Mexico", "mexicano", "mexicana", "mexicanos"],
+      "headline": "O México tem 113 milhões de cristãos, o terceiro maior número do mundo",
+      "summary": "No censo de 2020, 78% dos mexicanos eram católicos e 11% protestantes ou evangélicos. A proporção dos que não têm religião está crescendo.",
+      "history": [
+        {
+          "label": "Século XVI",
+          "text": "A Igreja Católica chega com o domínio espanhol.",
+          "source": "wcc-mexico"
+        },
+        {
+          "label": "Cerca de 1524",
+          "text": "Juan Diego, com uns 50 anos, é batizado por um dos primeiros missionários franciscanos.",
+          "topics": ["mission"],
+          "source": "vatican-juan-diego"
+        },
+        {
+          "label": "1531",
+          "text": "Segundo a tradição, Maria aparece a Juan Diego no Tepeyac. Ali se constrói o santuário de Guadalupe.",
+          "source": "vatican-juan-diego"
+        },
+        {
+          "label": "1871",
+          "text": "Um jovem mexicano que se tornou metodista nos Estados Unidos volta para casa para compartilhar sua fé.",
+          "topics": ["mission"],
+          "source": "wcc-methodist-mexico"
+        },
+        {
+          "label": "1873",
+          "text": "Chegam missionários metodistas dos Estados Unidos.",
+          "topics": ["mission"],
+          "source": "wcc-methodist-mexico"
+        },
+        {
+          "label": "1930",
+          "text": "A Igreja Metodista do México torna-se independente.",
+          "source": "wcc-methodist-mexico"
+        },
+        {
+          "label": "1979",
+          "text": "O papa João Paulo II celebra a missa na Basílica de Guadalupe.",
+          "source": "vatican-guadalupe"
+        },
+        {
+          "label": "2000",
+          "text": "Cristóbal Magallanes e outros 24 mártires, sacerdotes e leigos, são declarados santos.",
+          "topics": ["persecution"],
+          "source": "vatican-mexico-martyrs"
+        },
+        {
+          "label": "2002",
+          "text": "Juan Diego é declarado santo.",
+          "source": "vatican-juan-diego"
+        }
+      ],
+      "fact": [
+        {
+          "text": "O México tinha cerca de 113 milhões de cristãos em 2020, o terceiro maior número do mundo.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "No censo de 2020, 77,7% dos habitantes do México eram católicos e 11,2% protestantes ou evangélicos.",
+          "topics": ["unity"],
+          "source": "census-mexico-2020"
+        },
+        {
+          "text": "8,1% dos habitantes do México não tinham religião no censo de 2020. Outros 2,5% disseram que criam, mas não tinham igreja.",
+          "topics": ["growth"],
+          "source": "census-mexico-2020"
+        },
+        {
+          "text": "Em uma pesquisa de 2024, 67% dos adultos mexicanos eram católicos e 20% não tinham religião.",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "59% dos adultos mexicanos vão a cultos ou missas pelo menos uma vez por mês (2024).",
+          "topics": ["worship"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "45% dos adultos mexicanos usam ou levam consigo um objeto religioso (2024).",
+          "topics": ["worship"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "Cerca de três quartos dos mexicanos sem religião dizem que creem em Deus (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "A Igreja Presbiteriana é a maior Igreja protestante do México.",
+          "source": "wcc-mexico"
+        },
+        {
+          "text": "A Portas Abertas coloca o México em 30º lugar em sua lista de 2026 dos países onde os cristãos sofrem mais perseguição.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "No México, líderes das Igrejas que trabalham pela paz podem se tornar alvo de grupos criminosos, informa a Portas Abertas.",
+          "topics": ["persecution"],
+          "source": "open-doors-mexico"
+        },
+        {
+          "text": "Em algumas comunidades indígenas, cristãos que deixam os rituais locais se arriscam a multas, à prisão ou a perder sua casa, informa a Portas Abertas.",
+          "topics": ["persecution"],
+          "source": "open-doors-mexico"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pela Igreja",
+          "text": "Agradeça a Deus por uma fé mantida viva em lares, ruas e igrejas. Peça que ela cresça no conhecimento de Jesus."
+        },
+        {
+          "title": "Pela paz",
+          "text": "Ore pelas cidades dominadas pelo medo de grupos criminosos, pelas famílias dos desaparecidos e pelo fim da violência.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pelos padres e pastores",
+          "text": "Alguns arriscam a vida por defender a paz. Ore por sua segurança e coragem.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Pelos povos indígenas",
+          "text": "Ore pelos cristãos indígenas, pela Bíblia em suas línguas e por aldeias onde cristãos de Igrejas diferentes possam viver em paz.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "Pelos migrantes",
+          "text": "Ore por quem viaja para o norte através do México, e pelos abrigos e igrejas que lhes dão comida e descanso.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pelos jovens",
+          "text": "Ore para que os jovens encontrem um bom trabalho, amigos de verdade e uma fé própria."
+        },
+        {
+          "title": "Pelos líderes",
+          "text": "Ore por líderes honestos, juízes corajosos e uma polícia que proteja os fracos."
+        }
+      ]
     }
   }
 }

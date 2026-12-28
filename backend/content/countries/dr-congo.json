@@ -612,6 +612,181 @@
           "topics": ["care"]
         }
       ]
+    },
+    "pt": {
+      "name": "RD Congo",
+      "finished": false,
+      "other_names": ["DR Congo", "RDC", "Congo", "congolês", "congolesa", "congoleses", "República Democrática do Congo", "Congo-Kinshasa"],
+      "headline": "Mais de nove de cada dez pessoas na RD Congo são cristãs",
+      "summary": "Cerca de 92 milhões de pessoas eram cristãs em 2020, a sétima maior população cristã do mundo. Quase metade dos habitantes do país tem menos de 15 anos.",
+      "history": [
+        {
+          "label": "1491",
+          "text": "O rei do Congo é batizado como João I.",
+          "topics": ["mission"],
+          "source": "dacb-afonso"
+        },
+        {
+          "label": "1518",
+          "text": "Henrique, filho do rei Afonso, torna-se bispo.",
+          "source": "dacb-afonso"
+        },
+        {
+          "label": "1624",
+          "text": "Um catecismo em quicongo está em uso.",
+          "source": "thornton-kongo-church"
+        },
+        {
+          "label": "1706",
+          "text": "Kimpa Vita é queimada como herege.",
+          "source": "dacb-kimpa"
+        },
+        {
+          "label": "1878",
+          "text": "Os primeiros missionários protestantes modernos chegam ao Congo.",
+          "topics": ["mission"],
+          "source": "dacb-grenfell"
+        },
+        {
+          "label": "1890",
+          "text": "William Sheppard e Samuel Lapsley partem para fundar a missão presbiteriana em Luebo.",
+          "topics": ["mission"],
+          "source": "dacb-lapsley"
+        },
+        {
+          "label": "1909",
+          "text": "Sheppard é julgado por difamação depois de criticar uma empresa de borracha, e absolvido.",
+          "topics": ["peace"],
+          "source": "dacb-sheppard"
+        },
+        {
+          "label": "1917",
+          "text": "Stefano Kaoze torna-se o primeiro sacerdote católico congolês.",
+          "source": "dacb-roelens"
+        },
+        {
+          "label": "1921",
+          "text": "Simon Kimbangu começa a pregar e é preso em poucos meses.",
+          "topics": ["persecution"],
+          "source": "dacb-kimbangu"
+        },
+        {
+          "label": "1964",
+          "text": "A irmã Anuarite Nengapeta é morta em Isiro.",
+          "topics": ["persecution"],
+          "source": "dacb-anuarite"
+        },
+        {
+          "label": "1969",
+          "text": "A Igreja kimbanguista entra no Conselho Mundial de Igrejas.",
+          "topics": ["unity"],
+          "source": "dacb-kimbangu"
+        },
+        {
+          "label": "1988",
+          "text": "Roma aprova o rito zairense da missa.",
+          "topics": ["worship"],
+          "source": "vn-zaire-rite"
+        },
+        {
+          "label": "1992",
+          "text": "Soldados atiram em uma marcha cristã pela democracia em Kinshasa.",
+          "topics": ["peace"],
+          "source": "okapi-1992"
+        }
+      ],
+      "fact": [
+        {
+          "text": "A RD Congo tinha cerca de 92 milhões de cristãos em 2020, a sétima maior população cristã do mundo.",
+          "topics": ["growth"],
+          "source": "pew-global-change"
+        },
+        {
+          "text": "As estimativas diferem. O Pew conta cerca de 92 milhões de cristãos em 2020. A lista de 2026 da Portas Abertas, que usa a World Christian Database, diz 104 milhões.",
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Mais de 96 de cada 100 pessoas na RD Congo eram cristãs em 2020.",
+          "source": "pew-composition",
+          "moment": { "prayer": 0, "photo": "kinshasa-worship" }
+        },
+        {
+          "text": "Em uma pesquisa nacional de saúde de 2023-2024, 39% das mulheres de 15 a 49 anos pertenciam a igrejas não denominacionais, 27% eram protestantes e 24% católicas.",
+          "topics": ["unity"],
+          "source": "dhs-drc-2023"
+        },
+        {
+          "text": "Em 2015, 72% dos alunos do primário e 65% dos do secundário frequentavam escolas financiadas pelo governo e dirigidas por organizações religiosas, segundo uma estimativa do Ministério da Educação.",
+          "topics": ["care"],
+          "source": "irf-drc",
+          "moment": { "prayer": 4, "photo": "kinshasa-cbco" }
+        },
+        {
+          "text": "As redes de saúde protestantes e católicas da RD Congo somam 3.187 unidades e instituições de saúde.",
+          "topics": ["care"],
+          "source": "ccih-assets",
+          "moment": { "prayer": 6, "photo": "lubumbashi-orthodox" }
+        },
+        {
+          "text": "69% dos cristãos da RD Congo esperavam que Jesus voltasse durante sua vida, em uma pesquisa publicada em 2010.",
+          "source": "pew-africa-commitment"
+        },
+        {
+          "text": "A Portas Abertas registrou 339 cristãos mortos por sua fé na RD Congo de outubro de 2024 a setembro de 2025.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "A Portas Abertas coloca a RD Congo em 29º lugar em sua Lista Mundial da Perseguição de 2026, com uma pontuação de pressão de 72 em 100.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Cerca de 5,7 milhões de pessoas estavam deslocadas dentro da RD Congo em 2025, o terceiro maior total do mundo.",
+          "topics": ["peace"],
+          "source": "unhcr-global-2025",
+          "moment": { "prayer": 2, "photo": "bombo-lumene" }
+        },
+        {
+          "text": "Quase metade dos habitantes da RD Congo, 46%, tem menos de 15 anos.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pela Igreja",
+          "text": "Agradeça a Deus por um país onde a maioria das pessoas se diz cristã. Peça que a fé traga honestidade, misericórdia e paz."
+        },
+        {
+          "title": "Pela paz no leste",
+          "text": "Ore pelo fim da violência e pela proteção de Deus sobre cidades, igrejas e famílias.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Por quem está longe de casa",
+          "text": "Milhões tiveram de fugir. Ore por comida, abrigo e segurança, e pelo dia em que possam voltar.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pelos enlutados e feridos",
+          "text": "Peça a Deus que console os que perderam entes queridos e que cure os que foram feridos, no corpo e na mente."
+        },
+        {
+          "title": "Pelas escolas das igrejas",
+          "text": "As Igrejas dirigem muitas das escolas do país. Ore pelos professores, por salários justos e pelas crianças que ainda não podem estudar.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pelos líderes e pela justiça",
+          "text": "Ore por líderes que busquem a paz, e para que a riqueza natural do país sirva ao seu próprio povo.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pelos hospitais das igrejas",
+          "text": "Ore por enfermeiros, médicos e capelães, e para que os remédios cheguem às aldeias que mais precisam deles.",
+          "topics": ["care"]
+        }
+      ]
     }
   }
 }

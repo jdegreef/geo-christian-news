@@ -606,5 +606,208 @@
         "source": "wcc-brazil-files"
       }
     ]
+  },
+  "pt": {
+    "summary": "O domínio português tornou o Brasil católico, e os africanos escravizados fizeram sua aquela fé. Os protestantes chegaram no século XIX. Desde então os pentecostais mudaram o mapa religioso do país.",
+    "chapters": [
+      {
+        "period": "De 1549 ao século XVIII",
+        "title": "Os jesuítas e os povos do litoral",
+        "photo": "ouro-preto-sao-francisco",
+        "passages": [
+          {
+            "text": "Os portugueses colonizaram o Brasil no século XVI, e a maior parte da população se tornou católica. Manuel da Nóbrega dirigiu a primeira missão jesuíta.",
+            "sources": [
+              "pew-brazil",
+              "vn-anchieta"
+            ]
+          },
+          {
+            "text": "José de Anchieta tinha 19 anos quando chegou, em 1553. Aprendeu a língua tupi e escreveu uma gramática dela. Em 1554 estava na abertura do colégio a partir do qual cresceu a cidade de São Paulo.",
+            "sources": [
+              "vn-anchieta",
+              "vatican-anchieta"
+            ]
+          },
+          {
+            "text": "Em 1563 o povo tamoio se levantou contra o domínio português. Anchieta se entregou como refém durante cinco meses enquanto Nóbrega trabalhava pela paz.",
+            "sources": [
+              "vn-anchieta"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Do século XVIII a 1888",
+        "title": "Irmandades dos escravizados",
+        "photo": "salvador-pelourinho",
+        "passages": [
+          {
+            "text": "A Igreja justificou a escravidão durante séculos. As pessoas escravizadas não podiam formar nenhum grupo próprio, com uma exceção: as irmandades católicas, que ajudavam seus membros na doença e na morte.",
+            "sources": [
+              "irsh-brotherhoods"
+            ]
+          },
+          {
+            "text": "Muitos católicos negros entraram em irmandades de Nossa Senhora do Rosário. Em Minas Gerais ainda se conta que Maria não quis sair do mar para os senhores nem para os padres. Só veio à terra com a música e a dança dos africanos escravizados.",
+            "sources": [
+              "amer-rosary",
+              "irsh-brotherhoods"
+            ]
+          },
+          {
+            "text": "Algumas irmandades trabalharam contra a escravidão. Uma delas, em São Paulo, abrigou um jornal abolicionista e ajudou a comprar a liberdade de pessoas.",
+            "sources": [
+              "irsh-brotherhoods"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1810 a 1891",
+        "title": "Chegam os protestantes",
+        "passages": [
+          {
+            "text": "Capelães anglicanos para estrangeiros vieram em 1810, e colonos alemães trouxeram sua fé protestante em 1824.",
+            "sources": [
+              "wcc-anglican-brazil",
+              "wcc-lutheran-brazil"
+            ]
+          },
+          {
+            "text": "Uma primeira missão metodista, em 1835, fracassou, mas as igrejas criaram raízes a partir de 1867. As missões presbiterianas começaram por volta da metade do século.",
+            "sources": [
+              "wcc-methodist-brazil",
+              "bu-braga"
+            ]
+          },
+          {
+            "text": "Uma lei de 1881 permitiu que pessoas não católicas tivessem assento no parlamento. A constituição de 1891 separou a Igreja e o Estado.",
+            "sources": [
+              "pew-pentecostal-brazil"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1903 a 1932",
+        "title": "Os brasileiros assumem a direção",
+        "passages": [
+          {
+            "text": "Em 1903 sete pastores e quinze presbíteros formaram a Igreja Presbiteriana Independente, livre dos missionários norte-americanos. Eduardo Carlos Pereira os liderou.",
+            "sources": [
+              "wcc-ipib"
+            ]
+          },
+          {
+            "text": "Erasmo Braga aproximou as Igrejas protestantes. A partir de 1920 dirigiu um comitê pelo qual elas trabalharam lado a lado na educação, na publicação e na missão. Foi o protestante mais conhecido do Brasil até sua morte, em 1932.",
+            "sources": [
+              "bu-braga"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1910 à década de 1980",
+        "title": "Três ondas de pentecostais",
+        "photo": "aracaju-baptism",
+        "passages": [
+          {
+            "text": "Um missionário italiano iniciou a Congregação Cristã entre imigrantes em São Paulo em 1910. Em 1911 missionários suecos iniciaram em Belém a igreja que se tornou a Assembleia de Deus. Os brasileiros assumiram sua direção em 1930.",
+            "sources": [
+              "pew-pentecostal-brazil"
+            ]
+          },
+          {
+            "text": "Uma segunda onda veio na década de 1950. Manoel de Mello fundou O Brasil para Cristo, a primeira grande Igreja pentecostal iniciada por um brasileiro.",
+            "sources": [
+              "pew-pentecostal-brazil"
+            ]
+          },
+          {
+            "text": "Seguiu-se uma terceira onda. Edir Macedo fundou a Igreja Universal do Reino de Deus em 1977. Em 1990 ela tinha 14 emissoras de rádio e uma de televisão.",
+            "sources": [
+              "pew-pentecostal-brazil"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1964 a 1985",
+        "title": "Igrejas sob o regime militar",
+        "photo": "archive/cardinal-arns",
+        "passages": [
+          {
+            "text": "O regime militar dividiu tanto católicos quanto evangélicos. Alguns líderes da Igreja o apoiaram, e outros se opuseram.",
+            "sources": [
+              "ct-brazil-truth"
+            ]
+          },
+          {
+            "text": "A partir de 1979 agentes das Igrejas e advogados copiaram em segredo os processos dos próprios tribunais militares, que registravam a tortura. Cópias foram para o Conselho Mundial de Igrejas, em Genebra, por segurança.",
+            "sources": [
+              "wcc-brazil-files"
+            ]
+          },
+          {
+            "text": "O cardeal Paulo Evaristo Arns e o pastor presbiteriano Jaime Wright são honrados entre os que guardaram esse registro. Em 1985 ele saiu em livro, “Brasil: Nunca Mais”, e se tornou um best-seller.",
+            "sources": [
+              "wcc-brazil-files"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1991 até hoje",
+        "title": "Um mapa que muda",
+        "photo": "rio-copacabana-mass",
+        "passages": [
+          {
+            "text": "Frei Galvão se tornou o primeiro santo nascido no Brasil em 2007.",
+            "sources": [
+              "vatican-galvao"
+            ]
+          },
+          {
+            "text": "Os católicos caíram de 74% da população em 2000 para 65% em 2010, e os protestantes subiram de 15% para 22%. O Pew constatou que a maior parte da mudança veio de pessoas que trocaram de Igreja.",
+            "sources": [
+              "pew-brazil"
+            ]
+          },
+          {
+            "text": "No censo de 2022, 56,7% eram católicos e 26,9% evangélicos, entre as pessoas de dez anos ou mais. Os evangélicos eram mais numerosos que os católicos em dois estados da Amazônia. Seu crescimento é mais lento do que era.",
+            "sources": [
+              "ct-brazil-census"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "José de Anchieta",
+        "years": "De 1534 a 1597",
+        "text": "O jesuíta que escreveu a primeira gramática do tupi e ajudou a fundar São Paulo.",
+        "source": "vn-anchieta"
+      },
+      {
+        "name": "Erasmo Braga",
+        "years": "De 1877 a 1932",
+        "text": "O ministro presbiteriano que ensinou as Igrejas protestantes a trabalhar juntas.",
+        "source": "bu-braga"
+      },
+      {
+        "name": "Manoel de Mello",
+        "years": "",
+        "text": "O fundador de O Brasil para Cristo.",
+        "source": "pew-pentecostal-brazil"
+      },
+      {
+        "name": "Paulo Evaristo Arns",
+        "years": "",
+        "text": "O cardeal de São Paulo que ajudou a publicar o registro da tortura sob o regime militar.",
+        "source": "wcc-brazil-files"
+      }
+    ]
   }
 }

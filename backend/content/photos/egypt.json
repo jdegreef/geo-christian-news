@@ -19,6 +19,10 @@
       "es": {
         "alt": "Gran iglesia de color claro con cúpulas y arcos",
         "caption": "El monasterio de San Pishoy en Wadi Natrun"
+      },
+      "pt": {
+        "alt": "Grande igreja clara com cúpulas e arcos",
+        "caption": "O mosteiro de São Pishoy em Wadi Natrun"
       }
     },
     "focus": "50% 30%"
@@ -43,6 +47,10 @@
       "es": {
         "alt": "Filas de asientos bajo la enorme abertura de una cueva, con cielo azul y nubes",
         "caption": "La iglesia rupestre de San Simón en las colinas de Mokattam, en El Cairo"
+      },
+      "pt": {
+        "alt": "Fileiras de assentos sob a enorme abertura de uma caverna, com céu azul e nuvens",
+        "caption": "A igreja da caverna de São Simão nas colinas de Mokattam, no Cairo"
       }
     }
   },
@@ -66,6 +74,10 @@
       "es": {
         "alt": "Interior luminoso de una iglesia con bancos de madera y lámparas colgantes de hierro",
         "caption": "Interior de la iglesia evangélica de Kasr El Dobara, en El Cairo"
+      },
+      "pt": {
+        "alt": "Interior luminoso de uma igreja com bancos de madeira e lustres de ferro",
+        "caption": "Interior da igreja evangélica Kasr El Dobara, no Cairo"
       }
     }
   },
@@ -89,6 +101,10 @@
       "es": {
         "alt": "Catedral moderna con un alto arco apuntado sobre una escalinata ancha",
         "caption": "La entrada de la catedral de San Marcos, en El Cairo"
+      },
+      "pt": {
+        "alt": "Catedral moderna com um alto arco apontado acima de degraus largos",
+        "caption": "A entrada da Catedral de São Marcos, no Cairo"
       }
     }
   },
@@ -112,6 +128,10 @@
       "es": {
         "alt": "Torres de un monasterio junto a palmeras y flores de un rojo vivo",
         "caption": "El monasterio de San Bishoy en Wadi Natrun"
+      },
+      "pt": {
+        "alt": "Torres de um mosteiro junto a palmeiras e flores de um vermelho vivo",
+        "caption": "O mosteiro de São Bishoy em Wadi Natrun"
       }
     }
   },
@@ -135,6 +155,10 @@
       "es": {
         "alt": "Interior amarillo de una iglesia con luz del sol a través de vidrios de colores",
         "caption": "Interior de la iglesia católica de Asuán"
+      },
+      "pt": {
+        "alt": "Interior amarelo de uma igreja com a luz do sol através de vidros coloridos",
+        "caption": "Interior da igreja católica de Assuã"
       }
     }
   },
@@ -158,6 +182,10 @@
       "es": {
         "alt": "Iglesia amplia con techo de madera, bancos y un iconostasio",
         "caption": "Interior de una iglesia en el barrio copto de El Cairo"
+      },
+      "pt": {
+        "alt": "Igreja ampla com teto de madeira, bancos e uma iconóstase",
+        "caption": "Interior de uma igreja no Cairo Copta"
       }
     }
   },
@@ -181,6 +209,10 @@
       "es": {
         "alt": "Iglesia de color claro con dos torres cuadradas y palmeras",
         "caption": "La iglesia presbiteriana de Lúxor"
+      },
+      "pt": {
+        "alt": "Igreja clara com duas torres quadradas e palmeiras",
+        "caption": "A igreja presbiteriana de Luxor"
       }
     }
   },
@@ -204,6 +236,10 @@
       "es": {
         "alt": "Capilla con lámparas de araña, bancos de madera y un iconostasio oscuro",
         "caption": "Interior de una capilla de la catedral ortodoxa copta de San Marcos en Azbakeya, El Cairo"
+      },
+      "pt": {
+        "alt": "Capela com lustres, bancos de madeira e uma iconóstase escura",
+        "caption": "Interior de uma capela na Catedral Copta Ortodoxa de São Marcos em Azbakeya, Cairo"
       }
     }
   },
@@ -227,6 +263,10 @@
       "es": {
         "alt": "Fachada de una iglesia con dos campanarios blancos vista desde un patio",
         "caption": "La Iglesia Colgante, en el viejo Cairo"
+      },
+      "pt": {
+        "alt": "Fachada de igreja com dois campanários brancos, vista de um pátio",
+        "caption": "A Igreja Suspensa, no Cairo Antigo"
       }
     }
   },
@@ -250,6 +290,10 @@
       "es": {
         "alt": "Iglesia con dos torres construida al pie de altos acantilados",
         "caption": "El monasterio de San Simón en El Cairo"
+      },
+      "pt": {
+        "alt": "Igreja com duas torres, construída ao pé de altos penhascos",
+        "caption": "O mosteiro de São Simão, no Cairo"
       }
     }
   },
@@ -273,6 +317,10 @@
       "es": {
         "alt": "Dos velas blancas en un río tranquilo con palmeras y colinas",
         "caption": "El Nilo en Lúxor"
+      },
+      "pt": {
+        "alt": "Duas velas brancas em um rio calmo, com palmeiras e colinas",
+        "caption": "O Nilo em Luxor"
       }
     }
   },
@@ -296,6 +344,10 @@
       "es": {
         "alt": "Montañas de roca roja al amanecer bajo un cielo azul pálido",
         "caption": "La vista desde el monte Sinaí"
+      },
+      "pt": {
+        "alt": "Montanhas de rocha vermelha ao amanhecer sob um céu azul-claro",
+        "caption": "A vista do monte Sinai"
       }
     }
   }

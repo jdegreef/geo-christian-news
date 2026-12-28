@@ -652,5 +652,223 @@
         "source": "dacb-anim"
       }
     ]
+  },
+  "pt": {
+    "summary": "Uma primeira missa debaixo de uma árvore em 1482, e depois três séculos de pequenos começos. A Igreja criou raízes quando famílias das Antilhas, leitores da Bíblia e professores africanos a fizeram sua.",
+    "chapters": [
+      {
+        "period": "De 1482 ao século XVII",
+        "title": "Debaixo de uma árvore em Elmina",
+        "passages": [
+          {
+            "text": "Uma frota portuguesa desembarcou em Elmina em janeiro de 1482 para construir um forte para o comércio do ouro. No dia seguinte seus sacerdotes celebraram a missa debaixo de uma árvore, a primeira nesta parte da África.",
+            "sources": [
+              "cup-elmina",
+              "kenny-tropical-africa"
+            ]
+          },
+          {
+            "text": "Em 1503 dois governantes próximos ao forte, dos povos komenda e efutu, tornaram-se cristãos junto com muitos do seu povo. Em 1572 quatro frades agostinianos vieram trabalhar além dos muros do forte.",
+            "sources": [
+              "kenny-tropical-africa"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1737 a 1816",
+        "title": "Capelães africanos nos fortes de escravos",
+        "photo": "cape-coast-christ-church",
+        "passages": [
+          {
+            "text": "Alguns dos primeiros obreiros protestantes desta costa foram africanos educados na Europa. Christian Protten veio em 1737 como missionário morávio, e depois ensinou no forte dinamarquês. Pôs o catecismo de Lutero em ga e em fante.",
+            "sources": [
+              "dacb-protten"
+            ]
+          },
+          {
+            "text": "Jacobus Capitein tinha sido escravizado quando criança e levado para os Países Baixos. Em 1742 escreveu uma tese universitária que sustentava que a escravidão não contrariava a liberdade cristã. Foi ordenado no mesmo ano e serviu em Elmina até morrer, uns cinco anos depois.",
+            "sources": [
+              "dacb-capitein"
+            ]
+          },
+          {
+            "text": "Philip Quaque foi o primeiro africano ordenado na Igreja da Inglaterra. Voltou em 1766 e foi capelão no Castelo de Cape Coast por cerca de cinquenta anos. Poucas pessoas entraram em sua igreja, mas sua escola ensinou muitos dos futuros líderes da costa.",
+            "sources": [
+              "dacb-quaque"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1828 a 1871",
+        "title": "Akropong e os antilhanos",
+        "photo": "aburi-presbyterian",
+        "passages": [
+          {
+            "text": "A Missão de Basileia chegou em 1828, e a doença matou a maioria de seus primeiros missionários.",
+            "sources": [
+              "jacb-2021",
+              "pcg-history"
+            ]
+          },
+          {
+            "text": "O rei de Akuapem pediu para ver cristãos que fossem africanos. Em 1843 Andreas Riis trouxe um grupo de 25 pessoas do Caribe. Estabeleceram-se em Akropong, e abriram-se escolas ali e em Osu.",
+            "sources": [
+              "pcg-history"
+            ]
+          },
+          {
+            "text": "Johannes Christaller chegou em 1853 e dedicou a vida à língua twi. David Asante e Theophilus Opoku o ajudaram a traduzir a Bíblia, que foi impressa em 1871.",
+            "sources": [
+              "dacb-christaller"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1831 a 1900",
+        "title": "Leitores da Bíblia e metodistas",
+        "photo": "cape-coast-wesley",
+        "passages": [
+          {
+            "text": "Em 1831 um grupo de africanos em Cape Coast começou a se reunir para estudar a Bíblia. Pediram um missionário. Joseph Dunwell, um metodista, chegou por volta do início de 1835 e viveu apenas seis meses.",
+            "sources": [
+              "wcc-methodist-ghana",
+              "methodist-timeline"
+            ]
+          },
+          {
+            "text": "Thomas Birch Freeman, que veio em 1838, desenvolveu a obra ao longo da costa e formou pregadores africanos como William de Graft. Em abril de 1839 chegou a Kumasi, a capital axânti, e mais tarde lhe permitiram abrir ali uma igreja.",
+            "sources": [
+              "dacb-freeman"
+            ]
+          },
+          {
+            "text": "No leste a Missão de Bremen começou a trabalhar entre os ewes em 1847. A Igreja ewe declarou-se autônoma em 1922, e Andreas Aku foi seu primeiro dirigente africano.",
+            "sources": [
+              "wcc-ep-ghana",
+              "dacb-aku"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1880 a 1920",
+        "title": "Os católicos voltam, e um profeta passa",
+        "photo": "navrongo-cathedral",
+        "passages": [
+          {
+            "text": "Dois sacerdotes da Sociedade das Missões Africanas, Auguste Moreau e Eugène Murat, desembarcaram em Elmina em 18 de maio de 1880. Murat morreu em agosto daquele ano.",
+            "sources": [
+              "ulzen-elmina"
+            ]
+          },
+          {
+            "text": "No extremo norte a missão de Navrongo abriu em 1906. Sua catedral é feita de tijolos de barro.",
+            "sources": [
+              "unesco-navrongo"
+            ]
+          },
+          {
+            "text": "O profeta liberiano William Wadé Harris atravessou o sudoeste em 1914, chamando o povo a queimar seus amuletos e ser batizado. No distrito de Apollonia não havia católicos batizados antes de sua vinda. Em 1920 eram 3.240 ou 5.200, conforme a fonte, com outros 15.400 em preparação.",
+            "sources": [
+              "dacb-harris",
+              "jacb-harris"
+            ]
+          },
+          {
+            "text": "Outros continuaram o que ele começou. Os convertidos de John Swatson entraram na Igreja Anglicana, e Grace Tani e John Nackabah fundaram a Church of the Twelve Apostles.",
+            "sources": [
+              "dacb-swatson",
+              "dacb-harris",
+              "jacb-2026"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1921 a 1962",
+        "title": "Pentecostes",
+        "passages": [
+          {
+            "text": "Peter Anim deixou a Igreja Presbiteriana depois de ser curado em 1921, e dirigiu um movimento de oração em Asamankese. Ligou-o à Igreja Apostólica da Grã-Bretanha, que enviou James McKeown em 1937.",
+            "sources": [
+              "dacb-anim"
+            ]
+          },
+          {
+            "text": "Os dois homens se separaram por causa da questão de se os cristãos deviam usar remédios. McKeown tinha ido ao hospital com malária. As fontes datam a ruptura em 1938 ou 1939.",
+            "sources": [
+              "cop-history",
+              "cop-mckeown",
+              "dacb-anim"
+            ]
+          },
+          {
+            "text": "A Igreja que McKeown dirigia adotou o nome The Church of Pentecost em 1962.",
+            "sources": [
+              "cop-mckeown"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Da década de 1980 até hoje",
+        "title": "Uma nação carismática",
+        "passages": [
+          {
+            "text": "Seguiu-se uma nova onda de igrejas carismáticas, entre elas a Action Chapel, de Nicholas Duncan-Williams, e a International Central Gospel Church, de Mensa Otabil.",
+            "sources": [
+              "brill-neopentecostal"
+            ]
+          },
+          {
+            "text": "Em 1989 o governo militar aprovou uma lei que obrigava as igrejas a se registrar. O Conselho Cristão a viu como uma ameaça à liberdade de religião. Foi revogada em 1992.",
+            "sources": [
+              "irf-ghana-2000"
+            ]
+          },
+          {
+            "text": "No censo de 2021 cerca de 71% dos ganeses eram cristãos. Pentecostais e carismáticos eram o maior grupo, com 44% dos cristãos.",
+            "sources": [
+              "irf-ghana"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Philip Quaque",
+        "years": "De 1741 a 1816",
+        "text": "O primeiro africano ordenado na Igreja da Inglaterra, e professor em Cape Coast por cerca de cinquenta anos.",
+        "source": "dacb-quaque"
+      },
+      {
+        "name": "Jacobus Capitein",
+        "years": "Cerca de 1717 a 1747",
+        "text": "Um antigo escravo que se tornou ministro reformado holandês em Elmina, e escreveu em defesa da escravidão.",
+        "source": "dacb-capitein"
+      },
+      {
+        "name": "Thomas Birch Freeman",
+        "years": "De 1809 a 1890",
+        "text": "Filho de pai africano e mãe inglesa, desenvolveu o metodismo em Gana e o levou à Nigéria.",
+        "source": "dacb-freeman"
+      },
+      {
+        "name": "Johannes Christaller",
+        "years": "De 1827 a 1895",
+        "text": "O linguista por trás da primeira Bíblia em twi.",
+        "source": "dacb-christaller"
+      },
+      {
+        "name": "Peter Anim",
+        "years": "De 1890 a 1984",
+        "text": "Um dos fundadores do cristianismo pentecostal em Gana.",
+        "source": "dacb-anim"
+      }
+    ]
   }
 }

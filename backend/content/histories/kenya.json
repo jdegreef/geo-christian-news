@@ -728,5 +728,249 @@
         "source": "dacb-muge"
       }
     ]
+  },
+  "pt": {
+    "summary": "As primeiras igrejas do litoral desapareceram em um dia. A fé voltou com um missionário de luto em 1844, e se espalhou por meio de escravos libertos, escolas, avivamento e Igrejas que os próprios quenianos fundaram.",
+    "chapters": [
+      {
+        "period": "De 1598 a 1631",
+        "title": "Os primeiros cristãos de Mombaça",
+        "photo": "mombasa-holy-ghost",
+        "passages": [
+          {
+            "text": "Os portugueses construíram o Forte Jesus em Mombaça na década de 1590, e em 1598 frades agostinianos vieram para servi-los e pregar aos africanos. Em 1626 havia uns 2.000 cristãos em Mombaça.",
+            "sources": [
+              "unesco-fort-jesus",
+              "dacb-mombasa-martyrs"
+            ]
+          },
+          {
+            "text": "Seu sultão era um deles. Yusuf tinha sido levado a Goa quando menino, foi batizado como Jerônimo e posto no trono pelos portugueses. Em agosto de 1631 voltou-se contra eles, tomou o forte e abandonou o cristianismo.",
+            "sources": [
+              "dacb-kenya-survey",
+              "dacb-mombasa-martyrs"
+            ]
+          },
+          {
+            "text": "Ofereceu poupar a vida dos que se tornassem muçulmanos. Quase todos recusaram. Os Mártires de Mombaça são 288 pessoas, portuguesas e africanas, e entre elas havia 72 homens africanos com suas esposas e filhos.",
+            "sources": [
+              "dacb-mombasa-martyrs"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1844 a 1874",
+        "title": "Um pequeno começo em Rabai",
+        "photo": "archive/rabai-first-church",
+        "passages": [
+          {
+            "text": "Johann Ludwig Krapf, um alemão enviado pela Church Missionary Society, chegou a Mombaça em 1844. Sua esposa Rosina e seu bebê morreram em poucos meses.",
+            "sources": [
+              "dacb-krapf"
+            ]
+          },
+          {
+            "text": "Johannes Rebmann juntou-se a ele em 1846, e construíram uma missão em Rabai, no interior, perto de Mombaça.",
+            "sources": [
+              "dacb-rebmann"
+            ]
+          },
+          {
+            "text": "Poucas pessoas se juntaram a eles. O primeiro a ser batizado foi Mringe, um homem com deficiência que estava perto da morte.",
+            "sources": [
+              "dacb-kenya-survey"
+            ]
+          },
+          {
+            "text": "Os dois homens deixaram uma marca mais profunda na língua. Rebmann traduziu os Evangelhos de Lucas e João para o suaíli, e o dicionário suaíli de Krapf foi impresso em 1882, um ano depois de sua morte.",
+            "sources": [
+              "dacb-krapf",
+              "dacb-rebmann"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1864 à década de 1890",
+        "title": "Escravos libertos constroem uma Igreja",
+        "photo": "mombasa-memorial-cathedral",
+        "passages": [
+          {
+            "text": "A Marinha britânica tirava africanos dos navios negreiros e desembarcou alguns deles na Índia, onde frequentaram escolas cristãs. A partir de 1864 vários vieram a Mombaça para ajudar Rebmann.",
+            "sources": [
+              "dacb-price"
+            ]
+          },
+          {
+            "text": "Em 1875 William Salter Price fundou Freretown, perto de Mombaça, como lar para pessoas libertadas da escravidão. A vida ali podia ser dura, e um superintendente da missão foi acusado de mandar amarrar e açoitar pessoas. Uma turma para formar obreiros africanos para a Igreja começou em 1888.",
+            "sources": [
+              "dacb-price",
+              "dacb-kenya-survey",
+              "spu-history"
+            ]
+          },
+          {
+            "text": "O bispo James Hannington ordenou dois diáconos africanos em Freretown.",
+            "sources": [
+              "dacb-hannington"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1895 a 1913",
+        "title": "As missões avançam para o interior",
+        "photo": "nairobi-consolata",
+        "passages": [
+          {
+            "text": "A Africa Inland Mission chegou em 1895 com Peter Cameron Scott, que morreu no ano seguinte. Sua base posterior ficou em Kijabe.",
+            "sources": [
+              "aim-history",
+              "dacb-kenya-survey"
+            ]
+          },
+          {
+            "text": "Missionários escoceses se estabeleceram em Thogoto, perto de Kikuyu, depois de um primeiro local insalubre. Os padres católicos do Espírito Santo seguiram a ferrovia até Nairóbi em 1899.",
+            "sources": [
+              "dacb-watson",
+              "dacb-kenya-survey"
+            ]
+          },
+          {
+            "text": "Quatro missionários da Consolata celebraram sua primeira missa em Tuthu em junho de 1902, em terras dadas pelo chefe Karũri wa Gakure.",
+            "sources": [
+              "consolata-karuri"
+            ]
+          },
+          {
+            "text": "Em 1913 quatro missões protestantes se reuniram em Kikuyu para planejar uma federação, e compartilharam a comunhão. O bispo de Zanzibar protestou com força. O Conselho Nacional de Igrejas do Quênia situa seus começos nessa reunião.",
+            "sources": [
+              "ncck-history",
+              "dacb-weston"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1914 à década de 1930",
+        "title": "Os quenianos fundam suas próprias Igrejas",
+        "passages": [
+          {
+            "text": "Em 1914 Johana Owalo formou no oeste do Quênia a Nomiya Luo Mission, a primeira Igreja do país fundada por africanos.",
+            "sources": [
+              "dacb-kenya-survey"
+            ]
+          },
+          {
+            "text": "Em 1929 missionários escoceses pediram aos cristãos kikuyus que declarassem em público que rejeitavam a circuncisão feminina, hoje conhecida como mutilação genital feminina. Muitos viram um ataque ao seu povo, e não só ao costume. A missão kikuyu perdeu nove décimos de seus membros em um mês. Em meados de 1931 havia recuperado cerca de um terço dos que tinha antes.",
+            "sources": [
+              "dacb-watson"
+            ]
+          },
+          {
+            "text": "Pais kikuyus abriram escolas independentes em terras que eles mesmos doaram, e ao lado delas cresceram igrejas independentes.",
+            "sources": [
+              "jah-aipca"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1937 a 1956",
+        "title": "Avivamento e Mau Mau",
+        "passages": [
+          {
+            "text": "O Avivamento da África Oriental, com sua confissão pública dos pecados, realizou sua primeira reunião em Kabete em abril de 1937. Em 1949 um encontro ali reuniu vários milhares de pessoas.",
+            "sources": [
+              "dacb-kariuki",
+              "cup-pilgrims"
+            ]
+          },
+          {
+            "text": "Durante o levante Mau Mau contra o domínio britânico, muitos cristãos do avivamento se recusaram a prestar seu juramento, dizendo que pertenciam só a Cristo. Alguns foram mortos por isso.",
+            "sources": [
+              "dacb-kariuki",
+              "jah-maumau"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1955 até hoje",
+        "title": "Uma Igreja queniana encontra sua voz",
+        "photo": "nairobi-basilica-interior",
+        "passages": [
+          {
+            "text": "Em 1955 Festo Olang’ e Obadiah Kariuki tornaram-se os primeiros bispos anglicanos africanos do Quênia. Olang’ tornou-se o primeiro arcebispo africano em 1970.",
+            "sources": [
+              "dacb-olang",
+              "dacb-kariuki"
+            ]
+          },
+          {
+            "text": "Em 1963 Gaudencia Aoko, uma profetisa luo, ajudou a iniciar a Legio Maria, uma Igreja que se separou dos católicos. Dez anos depois Maurice Otunga tornou-se o primeiro cardeal do Quênia.",
+            "sources": [
+              "dacb-kenya-survey",
+              "dacb-otunga"
+            ]
+          },
+          {
+            "text": "Nos anos de partido único, os líderes das Igrejas estavam entre os poucos que ousavam criticar o governo. O bispo Alexander Muge morreu em um acidente de carro em agosto de 1990, dias depois de um ministro ameaçá-lo de morte. Muitos quenianos acreditam que foi assassinado. O ministro presbiteriano Timothy Njoya foi espancado.",
+            "sources": [
+              "hrw-kenya-1992",
+              "dacb-muge",
+              "ncck-goons"
+            ]
+          },
+          {
+            "text": "Em 2 de abril de 2015 homens armados do al-Shabaab mataram 148 pessoas, 142 delas estudantes, em uma universidade em Garissa. Testemunhas disseram que os agressores separavam os cristãos. Um homem do lugar disse que um dos guardas mortos era muçulmano.",
+            "sources": [
+              "hrw-garissa",
+              "hrw-garissa-2015",
+              "irf-kenya-2015"
+            ]
+          },
+          {
+            "text": "O censo de 2019 contou 40,4 milhões de cristãos, cerca de 86% da população.",
+            "sources": [
+              "census-kenya-2019"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Johann Ludwig Krapf",
+        "years": "De 1810 a 1881",
+        "text": "O missionário alemão que recomeçou no litoral em 1844 e compilou um dicionário suaíli.",
+        "source": "dacb-krapf"
+      },
+      {
+        "name": "Johana Owalo",
+        "years": "Início do século XX",
+        "text": "Um antigo seminarista católico que fundou a primeira Igreja do Quênia dirigida por africanos.",
+        "source": "dacb-kenya-survey"
+      },
+      {
+        "name": "Obadiah Kariuki",
+        "years": "Cerca de 1902 a 1978",
+        "text": "Ajudou a organizar a primeira reunião do avivamento em Kabete e foi um dos dois primeiros bispos anglicanos africanos do Quênia.",
+        "source": "dacb-kariuki"
+      },
+      {
+        "name": "Maurice Otunga",
+        "years": "De 1923 a 2003",
+        "text": "O primeiro cardeal do Quênia. A Igreja Católica estuda se o declara santo.",
+        "source": "vn-otunga"
+      },
+      {
+        "name": "Alexander Muge",
+        "years": "De 1948 a 1990",
+        "text": "O bispo anglicano de Eldoret, que levantou a voz pelos pobres e contra a injustiça.",
+        "source": "dacb-muge"
+      }
+    ]
   }
 }

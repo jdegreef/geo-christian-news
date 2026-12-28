@@ -108,7 +108,7 @@ class ContentTests(TestCase):
         passages = Passage.objects.order_by("chapter__country", "chapter__order", "order")
         cited = ("chapter__country__slug", "chapter__order", "order", "source")
         translated = CountryText.objects.exclude(language="en")
-        for language in ("fr", "es"):
+        for language in ("fr", "es", "pt"):
             self.assertEqual(translated.filter(language=language).count(), 15)
         self.assertFalse(translated.filter(finished=True).exists())
         for language in translated.values_list("language", flat=True).distinct():
@@ -128,7 +128,7 @@ class ContentTests(TestCase):
     def test_a_page_says_which_languages_it_is_in(self):
         for path in ("countries/kenya", "countries/kenya/history"):
             languages = self.client.get(f"/api/{path}/").json()["languages"]
-            self.assertEqual(languages, {"en": True, "fr": False, "es": False})
+            self.assertEqual(languages, {"en": True, "fr": False, "es": False, "pt": False})
         uganda = self.client.get("/api/countries/uganda/").json()
         self.assertEqual(uganda["languages"], {"en": False})
 
@@ -193,6 +193,8 @@ class ContentTests(TestCase):
         self.assertEqual(years_of(french), [0, 294, 800, 1500, 1700])
         spanish = ["Siglo I", "Hacia 294", "Siglos IX a XI", "Siglo XVI", "Década de 1700"]
         self.assertEqual(years_of(spanish), [0, 294, 800, 1500, 1700])
+        portuguese = ["Século I", "Cerca de 294", "Séculos IX a XI", "Século XVI"]
+        self.assertEqual(years_of(portuguese), [0, 294, 800, 1500])
         # A line with no number in its date borrows its neighbour's, so each country's
         # lines must be in order. "16th century" may still follow "1517".
         for country in Country.objects.all():

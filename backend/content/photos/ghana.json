@@ -19,6 +19,10 @@
       "es": {
         "alt": "Catedral marrón y blanca con dos torres altas bajo un cielo nublado",
         "caption": "La basílica catedral de San Pedro en Kumasi"
+      },
+      "pt": {
+        "alt": "Catedral marrom e branca com duas torres altas sob um céu nublado",
+        "caption": "A Basílica Catedral de São Pedro em Kumasi"
       }
     },
     "focus": "56% 0%"
@@ -43,6 +47,10 @@
       "es": {
         "alt": "Iglesia de color crema con una torre cuadrada y un tejado puntiagudo rojo oscuro",
         "caption": "Christ Church, la catedral anglicana de Cape Coast"
+      },
+      "pt": {
+        "alt": "Igreja cor de creme com uma torre quadrada e um telhado pontudo vermelho-escuro",
+        "caption": "Christ Church, a catedral anglicana de Cape Coast"
       }
     }
   },
@@ -66,6 +74,10 @@
       "es": {
         "alt": "Catedral larga y marrón con una torre cuadrada y puertas azules, sobre tierra roja",
         "caption": "La catedral de Navrongo, en la región Alta Oriental de Ghana"
+      },
+      "pt": {
+        "alt": "Longa catedral marrom com uma torre quadrada e portas azuis, sobre terra vermelha",
+        "caption": "A catedral de Navrongo, na região Alto Oriental de Gana"
       }
     }
   },
@@ -89,6 +101,10 @@
       "es": {
         "alt": "Bancos de madera y pilares decorados dentro de una iglesia, frente a un altar sencillo",
         "caption": "Interior de la catedral de Navrongo"
+      },
+      "pt": {
+        "alt": "Bancos de madeira e pilares decorados dentro de uma igreja, diante de um altar simples",
+        "caption": "Interior da catedral de Navrongo"
       }
     }
   },
@@ -112,6 +128,10 @@
       "es": {
         "alt": "Iglesia de color claro con tejado verde y una alta torre cuadrada junto a una carretera",
         "caption": "La iglesia metodista Wesley en Cape Coast"
+      },
+      "pt": {
+        "alt": "Igreja clara com telhado verde e uma alta torre quadrada junto a uma rua",
+        "caption": "A igreja metodista Wesley em Cape Coast"
       }
     }
   },
@@ -135,6 +155,10 @@
       "es": {
         "alt": "Iglesia de piedra con ventanas azules y una torre puntiaguda amarilla y verde",
         "caption": "Una iglesia presbiteriana en Aburi, en las colinas al norte de Acra"
+      },
+      "pt": {
+        "alt": "Igreja de pedra com janelas azuis e uma torre pontuda amarela e verde",
+        "caption": "Uma igreja presbiteriana em Aburi, nas colinas ao norte de Acra"
       }
     }
   },
@@ -158,6 +182,10 @@
       "es": {
         "alt": "Iglesia crema y marrón con un pequeño campanario en una esquina",
         "caption": "La iglesia metodista de Elmina"
+      },
+      "pt": {
+        "alt": "Igreja creme e marrom com um pequeno campanário em uma esquina",
+        "caption": "A igreja metodista de Elmina"
       }
     }
   },
@@ -181,6 +209,10 @@
       "es": {
         "alt": "Iglesia larga de piedra marrón rojiza con ventanas en arco y una torre cuadrada",
         "caption": "La catedral metodista Wesley en Acra"
+      },
+      "pt": {
+        "alt": "Longa igreja de pedra marrom-avermelhada com janelas em arco e uma torre quadrada",
+        "caption": "A Catedral Metodista Wesley em Acra"
       }
     }
   },
@@ -204,6 +236,10 @@
       "es": {
         "alt": "Iglesia rojo oscuro con bordes blancos y una alta torre cuadrada",
         "caption": "La catedral metodista Wesley en Kumasi"
+      },
+      "pt": {
+        "alt": "Igreja vermelho-escura com bordas brancas e uma alta torre quadrada",
+        "caption": "A Catedral Metodista Wesley em Kumasi"
       }
     }
   },
@@ -227,6 +263,10 @@
       "es": {
         "alt": "Catedral de color crema con una aguja puntiaguda en una colina sobre los tejados",
         "caption": "San Francisco de Sales, la catedral católica de Cape Coast"
+      },
+      "pt": {
+        "alt": "Catedral cor de creme com uma agulha pontuda em uma colina acima dos telhados",
+        "caption": "São Francisco de Sales, a catedral católica de Cape Coast"
       }
     }
   }

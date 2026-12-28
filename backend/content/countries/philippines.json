@@ -543,6 +543,158 @@
           "text": "Ora por los niños y los estudiantes, para que estén a salvo, aprendan bien y sigan a Jesús con una fe propia."
         }
       ]
+    },
+    "pt": {
+      "name": "Filipinas",
+      "finished": false,
+      "other_names": ["Philippines", "filipino", "filipina", "filipinos", "Pilipinas"],
+      "headline": "Nove de cada dez filipinos são cristãos",
+      "summary": "As Filipinas têm a quarta maior população cristã do mundo, cerca de 103 milhões em 2020. Três de cada quatro adultos são católicos.",
+      "history": [
+        {
+          "label": "1565",
+          "text": "Missionários agostinianos chegam com os espanhóis.",
+          "topics": ["mission"],
+          "source": "wcc-ifi"
+        },
+        {
+          "label": "1637",
+          "text": "Lourenço Ruiz, um leigo de Manila, morre por sua fé no Japão. Torna-se o primeiro mártir filipino.",
+          "topics": ["persecution"],
+          "source": "vatican-ruiz"
+        },
+        {
+          "label": "1872",
+          "text": "Três sacerdotes filipinos são executados. Suas mortes avivam o apelo pela independência.",
+          "topics": ["peace"],
+          "source": "wcc-ifi"
+        },
+        {
+          "label": "1902",
+          "text": "Nasce a Igreja Filipina Independente, que atrai cerca de dois milhões de católicos.",
+          "source": "wcc-ifi"
+        },
+        {
+          "label": "1906",
+          "text": "O supremo tribunal manda a nova Igreja devolver seus edifícios à Igreja Católica. Isso a enfraquece.",
+          "source": "wcc-ifi"
+        },
+        {
+          "label": "1935",
+          "text": "Forma-se a Convenção das Igrejas Batistas Filipinas.",
+          "source": "wcc-cpbc"
+        },
+        {
+          "label": "1948",
+          "text": "Várias Igrejas protestantes se unem como a Igreja Unida de Cristo nas Filipinas.",
+          "topics": ["unity"],
+          "source": "wcc-uccp"
+        },
+        {
+          "label": "1963",
+          "text": "Forma-se o Conselho Nacional de Igrejas.",
+          "topics": ["unity"],
+          "source": "wcc-philippines"
+        },
+        {
+          "label": "1978",
+          "text": "Eddie Villanueva funda a igreja Jesus is Lord.",
+          "source": "pew-pentecostal-philippines"
+        },
+        {
+          "label": "1981",
+          "text": "O Couples for Christ começa como um programa carismático católico.",
+          "source": "pew-pentecostal-philippines"
+        },
+        {
+          "label": "2015",
+          "text": "O papa Francisco celebra a missa no Parque Rizal, em Manila.",
+          "source": "vatican-manila-2015"
+        }
+      ],
+      "fact": [
+        {
+          "text": "As Filipinas tinham cerca de 103 milhões de cristãos em 2020, o quarto maior número do mundo.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "Em uma pesquisa de 2026, 76% dos adultos filipinos eram católicos, 12% protestantes e 3% outros cristãos.",
+          "topics": ["unity"],
+          "source": "pew-philippines"
+        },
+        {
+          "text": "O país tem a terceira maior população católica do mundo, depois do Brasil e do México.",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "99% dos adultos filipinos creem em Deus (2024).",
+          "topics": ["worship"],
+          "source": "pew-philippines"
+        },
+        {
+          "text": "79% dos adultos filipinos oram todos os dias: 77% dos católicos e 88% dos protestantes (2024).",
+          "topics": ["worship"],
+          "source": "pew-philippines"
+        },
+        {
+          "text": "82% dos adultos filipinos dizem que a Bíblia deveria ter muita ou bastante influência nas leis do país (2024).",
+          "topics": ["bible"],
+          "source": "pew-philippines"
+        },
+        {
+          "text": "56% dos católicos filipinos creem que os espíritos dos antepassados podem ajudá-los ou prejudicá-los. Entre os protestantes são 26% (2024).",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "79% dos católicos filipinos têm uma opinião favorável do papa Leão XIV (2026).",
+          "source": "pew-philippines"
+        },
+        {
+          "text": "A Igreja Unida de Cristo nas Filipinas é a maior Igreja protestante do país.",
+          "source": "wcc-uccp"
+        },
+        {
+          "text": "Quase metade das igrejas locais da Convenção das Igrejas Batistas Filipinas é dirigida por mulheres. Ela ordena mulheres desde 1979.",
+          "source": "wcc-cpbc"
+        },
+        {
+          "text": "Os muçulmanos eram 6,5% da população em 2020.",
+          "topics": ["neighbours"],
+          "source": "pew-composition"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pela Igreja",
+          "text": "Agradeça a Deus por um povo conhecido por sua oração e alegria. Peça que o culto do domingo dê forma ao trabalho e ao lar a semana toda."
+        },
+        {
+          "title": "Pelas famílias separadas",
+          "text": "Muitos filipinos trabalham longe de casa. Ore por eles, pelos filhos que sentem sua falta e pelo testemunho que levam."
+        },
+        {
+          "title": "Por quem enfrenta tempestades",
+          "text": "Ore por quem vive com tufões, enchentes e terremotos, e pelas igrejas que abrigam e reconstroem.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Por Mindanao",
+          "text": "Ore por paz e confiança entre cristãos, muçulmanos e povos indígenas no sul.",
+          "topics": ["neighbours", "peace"]
+        },
+        {
+          "title": "Pelos pobres",
+          "text": "Ore pelas famílias dos bairros superlotados e das aldeias agrícolas pobres, e por trabalho com salário justo."
+        },
+        {
+          "title": "Pelos líderes",
+          "text": "Ore por um governo honesto, tribunais justos e líderes da Igreja que digam a verdade com amor."
+        },
+        {
+          "title": "Pelos jovens",
+          "text": "Ore pelas crianças e pelos estudantes, para que estejam seguros, aprendam bem e sigam a Jesus com uma fé própria."
+        }
+      ]
     }
   }
 }

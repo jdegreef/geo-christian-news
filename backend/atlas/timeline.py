@@ -3,8 +3,8 @@
 import re
 
 CENTURY = re.compile(r"(\d+)(?:st|nd|rd|th)\b")
-# French and Spanish write centuries in Roman numerals: "XVIe siècle", "siglo XVI".
-ROMAN = re.compile(r"\b([IVX]+)(?:er|e)\b|\b[Ss]iglos? ([IVX]+)\b")
+# Other languages write centuries in Roman numerals: "XVIe siècle", "siglo XVI", "século XVI".
+ROMAN = re.compile(r"\b([IVX]+)(?:er|e)\b|\b(?:[Ss]iglo|[Ss]éculo)s? ([IVX]+)\b")
 
 
 def _from_roman(numeral: str) -> int:

@@ -546,6 +546,165 @@
           "topics": ["mission"]
         }
       ]
+    },
+    "pt": {
+      "name": "Brasil",
+      "finished": false,
+      "other_names": ["Brazil", "brasileiro", "brasileira", "brasileiros"],
+      "headline": "O Brasil tem a segunda maior população cristã do mundo",
+      "summary": "Cerca de 168 milhões de brasileiros eram cristãos em 2020, quatro de cada cinco habitantes. Em uma pesquisa de 2024, 46% dos adultos eram católicos e 29% protestantes.",
+      "history": [
+        {
+          "label": "Século XVI",
+          "text": "O jovem jesuíta José de Anchieta chega como missionário. É declarado santo em 2014.",
+          "source": "vatican-anchieta"
+        },
+        {
+          "label": "1810",
+          "text": "Abrem as primeiras capelanias anglicanas, para estrangeiros.",
+          "source": "wcc-anglican-brazil"
+        },
+        {
+          "label": "1824",
+          "text": "Colonos alemães trazem a Igreja luterana.",
+          "source": "wcc-lutheran-brazil"
+        },
+        {
+          "label": "1867",
+          "text": "Congregações metodistas começam a criar raízes.",
+          "source": "wcc-methodist-brazil"
+        },
+        {
+          "label": "1891",
+          "text": "Uma nova constituição separa a Igreja e o Estado.",
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "1903",
+          "text": "Presbiterianos brasileiros formam a Igreja Presbiteriana Independente.",
+          "source": "wcc-ipib"
+        },
+        {
+          "label": "1910",
+          "text": "Um missionário italiano inicia a Congregação Cristã, uma Igreja pentecostal, entre imigrantes em São Paulo.",
+          "topics": ["mission"],
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "1911",
+          "text": "Missionários suecos iniciam em Belém a igreja que se torna a Assembleia de Deus.",
+          "topics": ["mission", "growth"],
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "1930",
+          "text": "A Igreja Metodista se torna independente.",
+          "source": "wcc-methodist-brazil"
+        },
+        {
+          "label": "1955",
+          "text": "Manoel de Mello inicia O Brasil para Cristo. É o primeiro brasileiro a fundar uma grande Igreja pentecostal.",
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "1977",
+          "text": "Edir Macedo funda a Igreja Universal do Reino de Deus.",
+          "source": "pew-pentecostal-brazil"
+        },
+        {
+          "label": "2007",
+          "text": "Frei Galvão se torna o primeiro santo nascido no Brasil.",
+          "source": "vatican-galvao"
+        }
+      ],
+      "fact": [
+        {
+          "text": "O Brasil tinha cerca de 168 milhões de cristãos em 2020. Só os Estados Unidos tinham mais.",
+          "topics": ["growth"],
+          "source": "pew-global-change"
+        },
+        {
+          "text": "Em uma pesquisa de 2024, 46% dos adultos brasileiros eram católicos, 29% protestantes e 15% não tinham religião.",
+          "topics": ["unity"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "13% dos adultos brasileiros foram criados como católicos e hoje são protestantes (2024).",
+          "topics": ["growth"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "98% dos adultos brasileiros creem em Deus (2024).",
+          "topics": ["worship"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "76% dos adultos brasileiros oram pelo menos uma vez por dia (2024).",
+          "topics": ["worship"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "79% dos adultos brasileiros dizem que a religião é muito importante em sua vida (2024).",
+          "topics": ["worship"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "Mesmo entre os brasileiros sem religião, 92% creem em Deus (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "No censo de 2010, 65% dos brasileiros eram católicos: cerca de 123 milhões de pessoas.",
+          "source": "pew-brazil"
+        },
+        {
+          "text": "Os protestantes passaram de 15% dos brasileiros no censo de 2000 para 22% em 2010.",
+          "topics": ["growth"],
+          "source": "pew-brazil"
+        },
+        {
+          "text": "21% dos adultos do Brasil já não têm a religião em que foram criados (2024).",
+          "source": "pew-switching"
+        },
+        {
+          "text": "Cerca de 28 milhões de pessoas no Brasil não tinham religião em 2020.",
+          "topics": ["growth"],
+          "source": "pew-global-change"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pela Igreja",
+          "text": "Agradeça a Deus pela grande fé do Brasil. Peça que ela cresça em profundidade e não só em extensão."
+        },
+        {
+          "title": "Pela unidade",
+          "text": "Ore para que católicos, pentecostais e outros protestantes honrem uns aos outros, nas famílias e na vida pública.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Pelos pobres",
+          "text": "Ore pelas famílias dos bairros pobres das cidades e do sertão seco, e pelas igrejas que as servem.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pela paz nas cidades",
+          "text": "Ore pelos lugares que sofrem com facções e violência, por quem está de luto e para que os jovens sejam protegidos.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pelos povos indígenas",
+          "text": "Ore pelos cristãos indígenas e seus vizinhos, por sua terra e suas línguas, e pela floresta em que vivem."
+        },
+        {
+          "title": "Pelos líderes",
+          "text": "Ore por líderes honestos no governo e na Igreja, e para que os cristãos com influência a usem com humildade."
+        },
+        {
+          "title": "Pelos obreiros enviados",
+          "text": "Cristãos brasileiros servem em muitos países. Ore por sua segurança, suas famílias e seu trabalho.",
+          "topics": ["mission"]
+        }
+      ]
     }
   }
 }

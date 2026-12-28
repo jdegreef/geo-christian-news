@@ -639,6 +639,190 @@
           "text": "Ora por los estudiantes y las familias jóvenes, por comida suficiente, buenas escuelas y esperanza para el futuro."
         }
       ]
+    },
+    "pt": {
+      "name": "Etiópia",
+      "finished": false,
+      "other_names": ["Ethiopia", "etíope", "etíopes"],
+      "headline": "A Etiópia tem cerca de 73 milhões de cristãos, muitos deles ortodoxos",
+      "summary": "Tinha a oitava maior população cristã do mundo em 2020. No censo de 2007, o último a informar a religião, os ortodoxos etíopes eram o maior grupo, com 44% da população.",
+      "history": [
+        {
+          "label": "Cerca de 356",
+          "text": "Um imperador romano escreve aos governantes de Axum sobre seu bispo, Frumêncio.",
+          "source": "npnf-constantius"
+        },
+        {
+          "label": "Século IV",
+          "text": "O rei Ezana põe a cruz em suas moedas.",
+          "source": "aethiopica-ezana"
+        },
+        {
+          "label": "Século XIII",
+          "text": "Tekle Haymanot funda o mosteiro que mais tarde se chamou Debre Libanos.",
+          "source": "dacb-tekle-d"
+        },
+        {
+          "label": "1526",
+          "text": "Começa a revolta de Ahmad ibn Ibrahim. Muitas igrejas e mosteiros são destruídos até 1543.",
+          "topics": ["persecution"],
+          "source": "dacb-enbaqom"
+        },
+        {
+          "label": "1632",
+          "text": "O imperador Susenyos desiste de sua tentativa de tornar o país católico.",
+          "source": "dacb-susenyos"
+        },
+        {
+          "label": "1840",
+          "text": "A Bíblia completa é impressa em amárico.",
+          "topics": ["bible"],
+          "source": "dacb-abu-rumi"
+        },
+        {
+          "label": "1899",
+          "text": "A Bíblia completa é impressa em oromo.",
+          "topics": ["bible"],
+          "source": "dacb-onesimos"
+        },
+        {
+          "label": "1936",
+          "text": "Forças italianas fuzilam o abuna Petros em Adis Abeba.",
+          "topics": ["persecution"],
+          "source": "dacb-petros"
+        },
+        {
+          "label": "1937",
+          "text": "Tropas italianas massacram monges e peregrinos em Debre Libanos.",
+          "topics": ["persecution"],
+          "source": "lrb-debre-libanos"
+        },
+        {
+          "label": "1959",
+          "text": "O abuna Basilios torna-se o primeiro patriarca etíope.",
+          "source": "eotc-hierarchy"
+        },
+        {
+          "label": "1979",
+          "text": "O patriarca Theophilos é morto sob o Derg.",
+          "topics": ["persecution"],
+          "source": "dacb-tewoflos"
+        },
+        {
+          "label": "1982",
+          "text": "O Derg fecha as 14 congregações da Igreja Meserete Kristos.",
+          "topics": ["persecution"],
+          "source": "iirf-overcomers"
+        },
+        {
+          "label": "2018",
+          "text": "A Igreja Ortodoxa supera uma divisão que começou em 1991.",
+          "topics": ["unity"],
+          "source": "wcc-ethiopia-schism"
+        }
+      ],
+      "fact": [
+        {
+          "text": "A Etiópia tinha cerca de 73 milhões de cristãos em 2020, a oitava maior população cristã do mundo.",
+          "topics": ["growth"],
+          "source": "pew-global-change",
+          "moment": { "prayer": 0, "photo": "lalibela-cross-roof" }
+        },
+        {
+          "text": "As estimativas diferem. O Pew conta cerca de 73 milhões de cristãos em 2020. A lista de 2026 da Portas Abertas, que usa a World Christian Database, diz 81 milhões.",
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "No último censo que informou a religião, em 2007, 44% dos etíopes eram ortodoxos etíopes, 34% muçulmanos sunitas e 19% evangélicos ou pentecostais.",
+          "topics": ["unity", "neighbours"],
+          "source": "irf-ethiopia",
+          "moment": { "prayer": 3, "photo": "addis-ababa-entoto-maryam" }
+        },
+        {
+          "text": "A Etiópia tinha cerca de 36 milhões de cristãos ortodoxos em 2010, contra cerca de 3 milhões em 1910.",
+          "topics": ["growth"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "Cerca de um em cada sete cristãos ortodoxos do mundo era etíope em 2010.",
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "78% dos ortodoxos etíopes dizem que vão à igreja toda semana.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "98% dos ortodoxos etíopes dizem que a religião é muito importante para eles.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "87% dos ortodoxos etíopes jejuam em tempos sagrados como a Quaresma. Entre os ortodoxos da Europa Central e Oriental o número típico (a mediana) é 27%.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "57% dos ortodoxos etíopes dizem que dão o dízimo.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "90% dos etíopes disseram que confiam em alguma medida ou muito nos líderes religiosos, em uma pesquisa de 2019 e 2020. A média de 34 países africanos foi de 69%.",
+          "source": "afrobarometer-leaders"
+        },
+        {
+          "text": "Duas de cada três pessoas na Etiópia disseram ter presenciado um exorcismo, a maior proporção entre 19 países africanos pesquisados, em um relatório publicado em 2010.",
+          "source": "pew-africa-commitment"
+        },
+        {
+          "text": "O oromo oriental, falado por cerca de 10,8 milhões de pessoas, recebeu sua primeira Bíblia completa em 2025.",
+          "topics": ["bible"],
+          "source": "ubs-listing-2025",
+          "moment": { "prayer": 4, "photo": "lalibela-courtyard" }
+        },
+        {
+          "text": "A Portas Abertas coloca a Etiópia em 36º lugar em sua Lista Mundial da Perseguição de 2026, com uma pontuação de pressão de 70 em 100.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026",
+          "moment": { "prayer": 5, "photo": "debre-libanos-cross" }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pela Igreja",
+          "text": "Agradeça a Deus por uma das Igrejas mais antigas do mundo. Peça que a fé antiga continue sendo fé viva em cada geração."
+        },
+        {
+          "title": "Pela unidade entre os cristãos",
+          "text": "Ore por respeito e bondade entre cristãos ortodoxos, evangélicos e católicos.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Pela paz",
+          "text": "Ore pelo fim dos combates, pelas pessoas expulsas de suas casas e para que vizinhos de povos diferentes se perdoem.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pelos vizinhos muçulmanos e cristãos",
+          "text": "Ore por amizade sincera e por calma onde houver tensão.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Pela Escritura em cada língua",
+          "text": "Agradeça a Deus pelas novas traduções da Bíblia. Ore por quem ouve a Escritura em sua própria língua pela primeira vez.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "Pelos cristãos sob pressão",
+          "text": "Ore pelos cristãos rejeitados pela família ou pela comunidade por causa da fé. Peça a Deus coragem, e amigos que fiquem ao lado deles.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Pelos jovens",
+          "text": "Ore pelos estudantes e pelas famílias jovens, por comida suficiente, boas escolas e esperança para o futuro."
+        }
+      ]
     }
   }
 }

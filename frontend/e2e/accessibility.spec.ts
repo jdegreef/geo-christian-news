@@ -114,6 +114,10 @@ const PAGES = [
 	'/es/countries/kenya',
 	'/es/countries/kenya/history',
 	'/es/pray',
+	'/pt',
+	'/pt/countries/kenya',
+	'/pt/countries/kenya/history',
+	'/pt/pray',
 	'/countries/atlantis'
 ];
 

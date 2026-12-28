@@ -19,6 +19,10 @@
       "es": {
         "alt": "Iglesia blanca moderna con una amplia plaza pavimentada delante",
         "caption": "La iglesia de Parumala, en Kerala"
+      },
+      "pt": {
+        "alt": "Igreja branca moderna com uma ampla praça pavimentada à frente",
+        "caption": "A igreja de Parumala, em Kerala"
       }
     },
     "focus": "76% 50%"
@@ -43,6 +47,10 @@
       "es": {
         "alt": "Interior de una iglesia con techo de madera curvo e hileras de bancos",
         "caption": "Interior de la basílica de San Thome, en Chennai"
+      },
+      "pt": {
+        "alt": "Interior de uma igreja com teto curvo de madeira e fileiras de bancos",
+        "caption": "Interior da Basílica de São Tomé em Chennai"
       }
     }
   },
@@ -66,6 +74,10 @@
       "es": {
         "alt": "Personas vistas de espaldas en los bancos bajo arcos blancos y dorados",
         "caption": "Personas oran en la basílica de Nuestra Señora de los Dolores"
+      },
+      "pt": {
+        "alt": "Pessoas vistas de costas nos bancos sob arcos brancos e dourados",
+        "caption": "Pessoas oram na Basílica de Nossa Senhora das Dores"
       }
     }
   },
@@ -89,6 +101,10 @@
       "es": {
         "alt": "Iglesia blanca con una campana sobre una escalinata en zigzag",
         "caption": "La iglesia de Nuestra Señora de la Inmaculada Concepción, en Panaji"
+      },
+      "pt": {
+        "alt": "Igreja branca com um sino acima de uma escadaria em zigue-zague",
+        "caption": "A igreja de Nossa Senhora da Imaculada Conceição em Pangim"
       }
     }
   },
@@ -112,6 +128,10 @@
       "es": {
         "alt": "Altos vitrales sobre un retablo tallado",
         "caption": "Interior de la catedral de San Pablo, en Calcuta"
+      },
+      "pt": {
+        "alt": "Altos vitrais acima de um retábulo entalhado",
+        "caption": "Interior da Catedral de São Paulo em Calcutá"
       }
     }
   },
@@ -135,6 +155,10 @@
       "es": {
         "alt": "Gran edificio de hospital junto a una calle concurrida",
         "caption": "El hospital bautista de Bangalore"
+      },
+      "pt": {
+        "alt": "Grande prédio de hospital ao lado de uma rua movimentada",
+        "caption": "O hospital batista de Bangalore"
       }
     }
   },
@@ -158,6 +182,10 @@
       "es": {
         "alt": "Gran catedral de piedra con una alta torre cuadrada",
         "caption": "La catedral de Medak, en India"
+      },
+      "pt": {
+        "alt": "Grande catedral de pedra com uma alta torre quadrada",
+        "caption": "A catedral de Medak, na Índia"
       }
     }
   },
@@ -181,6 +209,10 @@
       "es": {
         "alt": "Iglesia de piedra con una torre cuadrada y contraventanas verdes",
         "caption": "La iglesia Mateer Memorial en Thiruvananthapuram, Kerala"
+      },
+      "pt": {
+        "alt": "Igreja de pedra com uma torre quadrada e venezianas verdes",
+        "caption": "A igreja Mateer Memorial em Thiruvananthapuram, Kerala"
       }
     }
   },
@@ -204,6 +236,10 @@
       "es": {
         "alt": "Iglesia blanca con columnas y una cruz roja",
         "caption": "La iglesia de San Bartolomé, en Mysore"
+      },
+      "pt": {
+        "alt": "Igreja branca com colunas e uma cruz vermelha",
+        "caption": "A igreja de São Bartolomeu em Mysore"
       }
     }
   },
@@ -227,6 +263,10 @@
       "es": {
         "alt": "Torre de una catedral de piedra clara con un reloj",
         "caption": "La torre de la catedral de San Pablo, en Calcuta"
+      },
+      "pt": {
+        "alt": "Torre clara de uma catedral de pedra com um relógio",
+        "caption": "A torre da Catedral de São Paulo em Calcutá"
       }
     }
   },
@@ -250,6 +290,10 @@
       "es": {
         "alt": "Avenida curva junto al mar con luces y torres de la ciudad de noche",
         "caption": "Marine Lines, en Mumbai, India, de noche"
+      },
+      "pt": {
+        "alt": "Avenida curva à beira-mar com luzes vivas e torres da cidade à noite",
+        "caption": "Marine Lines em Mumbai, Índia, à noite"
       }
     }
   },
@@ -273,6 +317,10 @@
       "es": {
         "alt": "Lago azul de montaña bajo laderas marrones y nubes blancas",
         "caption": "El lago Chandra Taal, en Himachal Pradesh"
+      },
+      "pt": {
+        "alt": "Lago azul de montanha abaixo de encostas marrons e nuvens brancas",
+        "caption": "O lago Chandra Taal em Himachal Pradesh"
       }
     }
   }

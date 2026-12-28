@@ -822,7 +822,8 @@ test('a fact on a region or topic page makes a picture of that same fact', async
 
 for (const { code, name, unchecked } of [
 	{ code: 'fr', name: 'Français', unchecked: 'Personne ne l’a encore relue' },
-	{ code: 'es', name: 'Español', unchecked: 'Nadie la ha revisado todavía' }
+	{ code: 'es', name: 'Español', unchecked: 'Nadie la ha revisado todavía' },
+	{ code: 'pt', name: 'Português', unchecked: 'Ninguém a revisou ainda' }
 ]) {
 	test(`a reader changes to ${name} and back, and unchecked pages stay out of search engines`, async ({
 		page,
