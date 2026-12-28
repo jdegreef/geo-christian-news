@@ -80,6 +80,22 @@
     }
   },
   {
+    "file": "kimpa-vita-statue",
+    "width": 500,
+    "height": 667,
+    "focus": "50% 20%",
+    "credit": "Somebody040404",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kimpa_Vita_´s_statue_in_Angola.jpg",
+    "languages": {
+      "en": {
+        "alt": "Bronze bust of a woman with a headband and veil, on a stone base that bears her name",
+        "caption": "A statue of Kimpa Vita in Uíge, northern Angola"
+      }
+    }
+  },
+  {
     "file": "pope-leo-xiv",
     "width": 960,
     "height": 640,
@@ -144,6 +160,22 @@
     }
   },
   {
+    "file": "crowther-bible-and-glasses",
+    "width": 1600,
+    "height": 1067,
+    "focus": "50% 50%",
+    "credit": "Yemi festus",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Original_bible_and_glasses_used_by_Bishop_Samuel_Ajayi_Crowther.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old thick books and a pair of glasses on a wooden shelf",
+        "caption": "A Bible and glasses that belonged to Samuel Ajayi Crowther, kept in Nigeria"
+      }
+    }
+  },
+  {
     "file": "yoruba-bible",
     "width": 960,
     "height": 935,
@@ -172,6 +204,22 @@
       "en": {
         "alt": "An old woman in a white head covering with blue stripes, smiling",
         "caption": "Mother Teresa in Bonn, Germany, in July 1986"
+      }
+    }
+  },
+  {
+    "file": "mother-teresa-freiburg",
+    "width": 960,
+    "height": 631,
+    "focus": "50% 20%",
+    "credit": "Landesarchiv Baden-Württemberg, Staatsarchiv Freiburg W 134 Nr. 111744a / Fotograf: Willy Pragher",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Freiburg-_Mutter_Teresa_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._111744a.jpeg",
+    "languages": {
+      "en": {
+        "alt": "Black and white photograph of a nun in a white sari sitting in the front row of a large crowd",
+        "caption": "Mother Teresa in Freiburg, Germany, in September 1978"
       }
     }
   },
@@ -252,6 +300,22 @@
       "en": {
         "alt": "Old photograph of Black and white men, women and a girl sitting and standing together",
         "caption": "Leaders of the Azusa Street mission in Los Angeles. William Seymour sits in the front row"
+      }
+    }
+  },
+  {
+    "file": "baptism-of-kyiv-lebedev",
+    "width": 960,
+    "height": 692,
+    "focus": "50% 40%",
+    "credit": "Klavdy Lebedev",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lebedev_baptism.jpg",
+    "languages": {
+      "en": {
+        "alt": "Painting of a crowd being baptised in a wide river while bishops in gold robes stand on the bank",
+        "caption": "The baptism of the people of Kyiv, as Klavdy Lebedev imagined it"
       }
     }
   },
@@ -400,6 +464,22 @@
     }
   },
   {
+    "file": "iznik-lake",
+    "width": 1600,
+    "height": 1065,
+    "focus": "50% 60%",
+    "credit": "Anatolian Citizen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Iznik_and_Town_Iznik_Landscape.jpg",
+    "languages": {
+      "en": {
+        "alt": "A town beside a wide grey lake under heavy clouds, seen from above",
+        "caption": "İznik in Turkey, once called Nicaea, beside its lake"
+      }
+    }
+  },
+  {
     "file": "hagia-sophia",
     "width": 960,
     "height": 641,
@@ -444,6 +524,22 @@
       "en": {
         "alt": "A large, damaged gold mosaic of Christ between Mary and John the Baptist",
         "caption": "A mosaic of Christ, with Mary and John the Baptist, on a wall of Hagia Sophia"
+      }
+    }
+  },
+  {
+    "file": "francis-preaching-to-birds",
+    "width": 500,
+    "height": 672,
+    "focus": "50% 40%",
+    "credit": "St. Francis Master",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Giotto_-_Legend_of_St_Francis_-_-15-_-_Sermon_to_the_Birds.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old wall painting of a friar with a halo bending towards birds beneath a tree",
+        "caption": "Francis preaches to the birds, painted in the church at Assisi in the 1200s"
       }
     }
   },
@@ -560,6 +656,22 @@
     }
   },
   {
+    "file": "guadalupe-basilica",
+    "width": 1600,
+    "height": 1200,
+    "focus": "50% 50%",
+    "credit": "No machine-readable author provided. Janothird~commonswiki assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Basilica_of_Our_Lady_of_Guadalupe_(new).JPG",
+    "languages": {
+      "en": {
+        "alt": "A large round modern church with a pointed roof on a wide paved square",
+        "caption": "The new basilica of Our Lady of Guadalupe in Mexico City"
+      }
+    }
+  },
+  {
     "file": "nkamba-temple-crowd",
     "width": 1600,
     "height": 1200,
@@ -604,6 +716,22 @@
       "en": {
         "alt": "A crowd of women in long green, white and orange dresses, seen from behind, at an open-air meeting",
         "caption": "A Kimbanguist gathering in Congo in November 1966"
+      }
+    }
+  },
+  {
+    "file": "kongo-crucifix",
+    "width": 960,
+    "height": 1339,
+    "focus": "50% 35%",
+    "credit": "Brooklyn Museum",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_2011.74_Crucifix_Nkangi_Kiditu_(2).jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark metal crucifix with small kneeling figures on its arms",
+        "caption": "A crucifix cast in the kingdom of Kongo, probably in the early 1600s"
       }
     }
   },
@@ -768,6 +896,22 @@
     }
   },
   {
+    "file": "luther-at-worms",
+    "width": 500,
+    "height": 341,
+    "focus": "50% 50%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Luther-in-Worms-auf-Rt.jpg",
+    "languages": {
+      "en": {
+        "alt": "Coloured woodcut of a friar standing before a seated emperor and princes, with German words on the floor",
+        "caption": "Luther before the emperor at Worms, in a woodcut of 1556"
+      }
+    }
+  },
+  {
     "file": "maximilian-kolbe",
     "width": 500,
     "height": 676,
@@ -844,6 +988,22 @@
       "en": {
         "alt": "Painting of nine men in rich 18th-century coats and robes, one of them an Orthodox churchman",
         "caption": "A group linked with the early Moravians, with an Orthodox churchman among them, painted by the Moravian artist John Valentine Haidt"
+      }
+    }
+  },
+  {
+    "file": "pandita-ramabai",
+    "width": 960,
+    "height": 1318,
+    "focus": "50% 15%",
+    "credit": "Ramabai Sarasvati, Pandita, 1858-1922",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pandita_Ramabai_Sarasvati_1858-1922_front-page-portrait.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old portrait of a woman with a white shawl over her head, with her signature below",
+        "caption": "Pandita Ramabai, from a book of 1922"
       }
     }
   },
@@ -928,6 +1088,38 @@
     }
   },
   {
+    "file": "pyongyang-1900",
+    "width": 1280,
+    "height": 906,
+    "focus": "50% 50%",
+    "credit": "The_passing_of_Korea.djvu : Homer Hulbert . The original uploader was Ryuch at English Wikisource . derivative work: — billinghurst sDrewth",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pyeng-yang,_looking_down_the_Ta-dong_River_from_the_wall.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a wide river below steep banks, a town wall and a pavilion",
+        "caption": "Pyongyang and the Taedong river about 1900, from a book by the missionary Homer Hulbert"
+      }
+    }
+  },
+  {
+    "file": "coonan-cross-church",
+    "width": 960,
+    "height": 720,
+    "focus": "50% 40%",
+    "credit": "Vis M",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coonan_Cross_Church_2023_01.jpg",
+    "languages": {
+      "en": {
+        "alt": "A modern pink church with rounded arches, behind palm trees",
+        "caption": "The church at Mattancherry in Kerala that remembers the oath of the Coonan Cross"
+      }
+    }
+  },
+  {
     "file": "vatican-council",
     "width": 1280,
     "height": 1280,
@@ -940,6 +1132,22 @@
       "en": {
         "alt": "Rows of bishops, most in white mitres, on steep benches inside a great church",
         "caption": "Bishops of the Second Vatican Council fill St Peter's in Rome, photographed by Lothar Wolleh"
+      }
+    }
+  },
+  {
+    "file": "council-opening-procession",
+    "width": 1280,
+    "height": 853,
+    "focus": "50% 50%",
+    "credit": "Peter Geymayer",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Konzilseroeffnung_1.jpg",
+    "languages": {
+      "en": {
+        "alt": "Bishops in white cross the square in front of a great church while a crowd watches",
+        "caption": "Bishops walk to St Peter's to open the council, 11 October 1962"
       }
     }
   },
@@ -1072,6 +1280,38 @@
     }
   },
   {
+    "file": "cyril-lucaris",
+    "width": 960,
+    "height": 1218,
+    "focus": "50% 20%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cyril_Lucaris_1632_Geneva.jpg",
+    "languages": {
+      "en": {
+        "alt": "Painted portrait of a man with a long beard in a red crown and gold robes",
+        "caption": "Cyril Lucaris, patriarch of Constantinople, in a portrait of 1632"
+      }
+    }
+  },
+  {
+    "file": "bartholomaus-ziegenbalg",
+    "width": 960,
+    "height": 1087,
+    "focus": "50% 50%",
+    "credit": "Shyamal L.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bartholomaus_Ziegenbalg.jpg",
+    "languages": {
+      "en": {
+        "alt": "A metal plaque in a stone church floor",
+        "caption": "The grave of Bartholomäus Ziegenbalg in Tranquebar. He printed the New Testament in Tamil"
+      }
+    }
+  },
+  {
     "file": "soegijapranata-statue",
     "width": 903,
     "height": 1400,
@@ -1116,6 +1356,22 @@
       "en": {
         "alt": "Old tinted photograph of a village street with a bell tower below high mountains",
         "caption": "The Waldensian valleys in the Alps, seen from the town of Torre Pellice about 1895"
+      }
+    }
+  },
+  {
+    "file": "joseph-ayo-babalola",
+    "width": 500,
+    "height": 701,
+    "focus": "50% 15%",
+    "credit": "Christ Apostolic Church",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Ayo_Babalola.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old portrait of a man with a moustache in a clerical collar",
+        "caption": "Joseph Ayo Babalola, whose preaching drew great crowds in 1930"
       }
     }
   },
@@ -1216,6 +1472,22 @@
     }
   },
   {
+    "file": "seoul-march-1919",
+    "width": 1280,
+    "height": 897,
+    "focus": "50% 50%",
+    "credit": "Bureau d'information coréen",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:L’Indépendance_de_la_Corée_et_la_Paix-02.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a very large crowd in white clothes in an open space below hills",
+        "caption": "A peaceful march in Seoul in March 1919"
+      }
+    }
+  },
+  {
     "file": "apolo-kivebulaya",
     "width": 960,
     "height": 576,
@@ -1228,6 +1500,22 @@
       "en": {
         "alt": "Old photograph of an African clergyman in a white robe, standing between two trees with leopard skins on a fence",
         "caption": "Apolo Kivebulaya, photographed in about 1905"
+      }
+    }
+  },
+  {
+    "file": "josyf-slipyj",
+    "width": 960,
+    "height": 1278,
+    "focus": "50% 15%",
+    "credit": "Pkravchenko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cardinal_Josyp_Slipyj.jpg",
+    "languages": {
+      "en": {
+        "alt": "Black and white photograph of an old church leader in a white head-dress, holding a staff",
+        "caption": "Josyf Slipyj in 1968, five years after he left the Soviet camps"
       }
     }
   },
@@ -1340,6 +1628,22 @@
       "en": {
         "alt": "A grey church with red doors and a square bell tower",
         "caption": "First African Baptist Church in Savannah, Georgia, one of the oldest Black churches in the country"
+      }
+    }
+  },
+  {
+    "file": "dexter-avenue-church",
+    "width": 500,
+    "height": 594,
+    "focus": "50% 40%",
+    "credit": "Carol M. Highsmith",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dexter_Avenue_Baptist_by_Highsmith.jpg",
+    "languages": {
+      "en": {
+        "alt": "A red brick church with a white bell tower and white steps",
+        "caption": "Dexter Avenue King Memorial Baptist Church in Montgomery, Alabama, where Martin Luther King Jr. was pastor"
       }
     }
   }

@@ -5,6 +5,7 @@
     "dr-congo",
     "angola"
   ],
+  "photo": "archive/kimpa-vita-statue",
   "languages": {
     "en": {
       "title": "Kimpa Vita",
@@ -70,6 +71,7 @@
         },
         {
           "title": "Saint Anthony’s voice",
+          "photo": "archive/kongo-crucifix",
           "passages": [
             {
               "text": "At about 20, after an illness that nearly killed her, she said that Saint Anthony of Padua had come to live in her and had sent her to reunite the kingdom. She walked to the ruined capital, and thousands of ordinary people followed her there.",
