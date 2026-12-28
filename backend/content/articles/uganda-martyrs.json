@@ -4,7 +4,7 @@
   "countries": [
     "uganda"
   ],
-  "photo": "uganda/kampala-namirembe-cathedral-hill",
+  "photo": "archive/munyonyo-martyrs-site",
   "languages": {
     "en": {
       "title": "The Uganda Martyrs",
@@ -49,7 +49,6 @@
       "sections": [
         {
           "title": "A frightened king",
-          "photo": "archive/munyonyo-martyrs-site",
           "passages": [
             {
               "text": "Two rival missions were at work in Buganda: the Church Missionary Society, which was Anglican and had come in 1877, and the White Fathers, who were Catholic and came in 1879.",
@@ -75,6 +74,7 @@
         },
         {
           "title": "The road to Namugongo",
+          "photo": "archive/munyonyo-martyrs-monument",
           "passages": [
             {
               "text": "Charles Lwanga was in charge of the young pages at the palace. He taught them the faith and protected them from the king’s sexual advances.",
