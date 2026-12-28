@@ -159,12 +159,17 @@
 
 <JumpNav items={jumps} />
 
-{#if country.summary || country.has_childrens_page}
+{#if country.summary || country.has_childrens_page || data.follow}
 	<section class="intro col">
 		{#if country.summary}<p>{country.summary}</p>{/if}
 		{#if country.has_childrens_page}
 			<a class="btn" href={localizeHref(`/countries/${country.slug}/children`)}>
 				{m.children_link({ name: country.name })}
+			</a>
+		{/if}
+		{#if data.follow}
+			<a class="btn" href={localizeHref(`/follow?c=${country.slug}`)}>
+				{m.follow_country({ name: country.name })}
 			</a>
 		{/if}
 	</section>

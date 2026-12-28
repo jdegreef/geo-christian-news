@@ -28,6 +28,7 @@ from .models import (
     Passage,
     Person,
     Prayer,
+    Report,
     Source,
     Story,
     StoryLink,
@@ -270,6 +271,19 @@ class LeadAdmin(admin.ModelAdmin):
         for problem in problems:
             self.message_user(request, f"Could not read {problem}", "warning")
         return redirect(reverse("admin:atlas_lead_changelist"))
+
+
+@admin.register(Report)
+class ReportAdmin(admin.ModelAdmin):
+    """Mistakes readers told us about."""
+
+    list_display = ["text", "page", "sent_at", "status"]
+    list_filter = ["status"]
+    list_editable = ["status"]
+    readonly_fields = ["page", "text", "sent_at"]
+
+    def has_add_permission(self, request):
+        return False
 
 
 @admin.register(Milestone)

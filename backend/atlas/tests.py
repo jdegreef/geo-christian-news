@@ -1,5 +1,5 @@
 import re
-from datetime import date, timedelta
+from datetime import UTC, date, datetime, timedelta
 from email.utils import format_datetime
 from io import StringIO
 from itertools import pairwise
@@ -33,6 +33,7 @@ from .models import (
     Milestone,
     Photo,
     Prayer,
+    Report,
     Source,
     Story,
     Topic,
@@ -805,7 +806,7 @@ class EmailTests(TestCase):
         contact = "contacts/ann%2Bpray%40example.org"
         self.assertEqual(
             self.sent(),
-            [("POST", "contacts"), ("PATCH", contact), ("POST", f"{contact}/segments/list")],
+            [("GET", contact), ("POST", f"{contact}/segments/list")],
         )
 
     def test_old_and_forged_links_are_refused(self):
@@ -845,7 +846,7 @@ class EmailTests(TestCase):
 
     def test_the_prayer_goes_to_the_list_once_a_day(self):
         call_command("send_prayer", verbosity=0, stdout=StringIO())
-        self.assertEqual(self.sent(), [("GET", "broadcasts"), ("POST", "broadcasts")])
+        self.assertEqual(self.sent(), [("GET", "broadcasts?limit=100"), ("POST", "broadcasts")])
         email = self.resend.call_args.args[2]
         self.assertEqual((email["segment_id"], email["send"]), ("list", True))
         for part in ("html", "text"):
@@ -853,7 +854,7 @@ class EmailTests(TestCase):
         self.resend.reset_mock()
         self.resend.return_value = {"data": [{"name": email["name"]}]}
         call_command("send_prayer", verbosity=0, stdout=StringIO())
-        self.assertEqual(self.sent(), [("GET", "broadcasts")])
+        self.assertEqual(self.sent(), [("GET", "broadcasts?limit=100")])
 
     def test_the_email_and_the_pray_page_agree_on_the_day(self):
         page = self.client.get("/api/prayers/days/", {"count": 1}).json()[0]
@@ -876,6 +877,239 @@ def feed(*items):
         for title, link, when in items
     )
     return f"<rss version='2.0'><channel>{entries}</channel></rss>".encode()
+
+
+@override_settings(RESEND_API_KEY="key", RESEND_SEGMENT_ID="list", RESEND_NEWS_SEGMENT_ID="news")
+class FollowTests(TestCase):
+    """Following countries by email, with a stand-in for Resend that remembers what it is told."""
+
+    @classmethod
+    def setUpTestData(cls):
+        call_command("load_content", verbosity=0)
+        cls.editor = get_user_model().objects.create_superuser("editor", password="x")
+
+    def setUp(self):
+        cache.clear()
+        self.calls, self.topics, self.broadcasts, self.contacts = [], [], [], {}
+        for patcher in (patch("atlas.emails.call", self.resend), patch("atlas.emails.PAUSE", 0)):
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def resend(self, method, path, body=None):
+        self.calls.append((method, path, body))
+        if (method, path) == ("POST", "topics"):
+            self.topics.append({"id": f"t{len(self.topics)}", "name": body["name"]})
+            return self.topics[-1]
+        if (method, path) == ("POST", "broadcasts"):
+            self.broadcasts.append({"id": str(len(self.broadcasts)), **body})
+        if method == "GET":
+            name = path.split("?")[0]
+            if name.startswith("contacts/"):
+                if name not in self.contacts:
+                    raise emails.ResendError("unknown", 404)
+                return self.contacts[name]
+            # Two to a page, to see that every page is read.
+            rows = {"topics": self.topics, "broadcasts": self.broadcasts}[name]
+            after = path.partition("&after=")[2]
+            start = next((i + 1 for i, r in enumerate(rows) if r["id"] == after), 0)
+            return {"data": rows[start : start + 2], "has_more": start + 2 < len(rows)}
+        return {}
+
+    def post(self, path, **body):
+        response = self.client.post(f"/api/{path}", body, content_type="application/json")
+        return response.status_code
+
+    def follow(self, *slugs):
+        self.calls.clear()
+        self.assertEqual(self.post("follow/", email="ann@example.org", countries=slugs), 204)
+        (_, path, email), *others = self.calls
+        self.assertEqual((path, others), ("emails", []))
+        token = unquote(re.search(r"token=(\S+)", email["text"])[1])
+        self.calls.clear()
+        self.assertEqual(self.post("follow/confirm/", token=token), 204)
+        return email
+
+    def publish(self, key, reviewed_at):
+        Story.objects.filter(key=key).update(
+            status="published", reviewed_by=self.editor, reviewed_at=reviewed_at
+        )
+
+    def test_a_reader_follows_countries_once_they_confirm(self):
+        email = self.follow("kenya", "netherlands", "atlantis")
+        self.assertIn("Kenya and the Netherlands.", email["text"])
+        self.assertEqual(
+            [t["name"] for t in self.topics], ["News from Kenya", "News from the Netherlands"]
+        )
+        contact = "contacts/ann%40example.org"
+        self.assertIn(("POST", f"{contact}/segments/news", None), self.calls)
+        self.assertEqual(
+            self.calls[-1],
+            (
+                "PATCH",
+                f"{contact}/topics",
+                [{"id": "t0", "subscription": "opt_in"}, {"id": "t1", "subscription": "opt_in"}],
+            ),
+        )
+        # Nobody gets a country's news until they choose it.
+        created = [
+            body for method, path, body in self.calls if (method, path) == ("POST", "topics")
+        ]
+        self.assertEqual({body["default_subscription"] for body in created}, {"opt_out"})
+        # Another country is added to those they follow, and no topic is made twice.
+        self.contacts[contact] = {"unsubscribed": False}
+        self.follow("kenya", "ghana")
+        self.assertEqual(len(self.topics), 3)
+        self.assertEqual(
+            self.calls[-1][2],
+            [{"id": "t0", "subscription": "opt_in"}, {"id": "t2", "subscription": "opt_in"}],
+        )
+
+    def test_coming_back_brings_back_only_what_was_asked_for(self):
+        self.follow("kenya", "ghana")
+        contact = "contacts/ann%40example.org"
+        self.contacts[contact] = {"unsubscribed": True}
+        self.follow("ghana")
+        self.assertIn(("DELETE", f"{contact}/segments/list", None), self.calls)
+        self.assertIn(("PATCH", contact, {"unsubscribed": False}), self.calls)
+        by_id = {t["id"]: t["name"] for t in self.topics}
+        self.assertEqual(
+            {by_id[row["id"]]: row["subscription"] for row in self.calls[-1][2]},
+            {"News from Ghana": "opt_in", "News from Kenya": "opt_out"},
+        )
+
+    def test_bad_requests_and_forged_links_are_refused(self):
+        self.assertEqual(self.post("follow/", email="ann", countries=["kenya"]), 400)
+        for bad in ([], ["atlantis"], "kenya", ["kenya"] * 21):
+            self.assertEqual(self.post("follow/", email="ann@example.org", countries=bad), 400)
+        prayer = signing.dumps("ann@example.org", salt=emails.SALT)
+        for token in ("", "nonsense", prayer):
+            self.assertEqual(self.post("follow/confirm/", token=token), 400)
+        self.assertEqual(self.calls, [])
+        with override_settings(RESEND_NEWS_SEGMENT_ID=""):
+            self.assertEqual(self.client.get("/api/follow/").json(), {"open": False})
+            self.assertEqual(self.post("follow/", email="a@b.org", countries=["kenya"]), 404)
+            with self.assertRaises(CommandError):
+                call_command("send_country_news")
+
+    def test_each_country_goes_once_a_week_to_its_own_readers(self):
+        monday = date(2027, 1, 11)
+        story, other = Story.objects.exclude(countries=None)[:2]
+        country, elsewhere = Country.objects.filter(slug__in=["kenya", "ghana"]).order_by("-slug")
+        story.countries.set([country, elsewhere])
+        other.countries.set([country])
+        reviewed = datetime(2027, 1, 10, 23, 59, tzinfo=UTC)
+        self.publish(story.key, reviewed)
+        self.publish(other.key, reviewed + timedelta(minutes=1))  # The next week's.
+        self.follow("kenya", "netherlands")
+        self.assertEqual(emails.send_country_news(monday), (["News from Kenya"], []))
+        (sent,) = self.broadcasts
+        self.assertEqual((sent["segment_id"], sent["topic_id"]), ("news", "t0"))
+        self.assertIn(story.headline, sent["subject"])
+        self.assertIn(f"/news/{story.key}", sent["html"])
+        self.assertNotIn(other.headline, sent["text"])
+        self.assertIn("{{{RESEND_UNSUBSCRIBE_URL}}}", sent["html"])
+        self.assertEqual(emails.send_country_news(monday + timedelta(6)), ([], []))
+        self.assertEqual(emails.send_country_news(monday + timedelta(7)), (["News from Kenya"], []))
+        self.assertIn(other.headline, self.broadcasts[-1]["subject"])
+
+    def test_drafts_are_never_sent(self):
+        self.follow("kenya")
+        Story.objects.update(reviewed_at=datetime(2027, 1, 10, tzinfo=UTC))
+        self.assertEqual(emails.country_news(date(2027, 1, 11), ""), [])
+
+
+class ReportTests(TestCase):
+    def setUp(self):
+        cache.clear()
+        patcher = patch("atlas.emails.call", return_value={})
+        self.resend = patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def send(self, text="The year of the census is wrong.", page="/countries/kenya"):
+        body = {"text": text, "page": page}
+        response = self.client.post("/api/reports/", body, content_type="application/json")
+        return response.status_code
+
+    def test_a_report_is_kept_and_nobody_is_emailed_until_an_address_is_set(self):
+        self.assertEqual(self.send(), 204)
+        report = Report.objects.get()
+        self.assertEqual((report.page, report.status), ("/countries/kenya", "new"))
+        self.resend.assert_not_called()
+
+    @override_settings(RESEND_API_KEY="key", REPORTS_TO="owner@example.org")
+    def test_the_owner_hears_of_the_first_reports_each_day(self):
+        with patch.object(emails, "NOTICES_A_DAY", 2):
+            self.assertEqual([self.send() for _ in range(3)], [204] * 3)
+        self.assertEqual(self.resend.call_count, 2)
+        self.assertEqual(self.resend.call_args.args[2]["to"], ["owner@example.org"])
+        self.resend.side_effect = emails.ResendError("down")
+        cache.clear()
+        with self.assertLogs("atlas.views", "ERROR"):
+            self.assertEqual(self.send(), 204)
+        self.assertEqual(Report.objects.count(), 4)
+
+    def test_empty_long_and_flooding_reports_are_refused(self):
+        self.assertEqual([self.send(text) for text in ("", "short", "x" * 3001)], [400] * 3)
+        with patch("atlas.views.REPORTS_A_DAY", 1):
+            self.assertEqual([self.send(), self.send()], [204, 429])
+
+    def test_a_page_on_another_site_is_not_kept(self):
+        for page in ("https://example.org", "//example.org/x", "/" + "x" * 300):
+            self.send(page=page)
+        self.assertEqual(set(Report.objects.values_list("page", flat=True)), {""})
+
+
+class AskTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("load_content", verbosity=0)
+
+    def ask(self, question, language="en"):
+        response = self.client.get("/api/ask/", {"q": question, "language": language})
+        self.assertEqual(response.status_code, 200)
+        return response.json()
+
+    def test_a_question_is_answered_in_our_own_words_with_sources(self):
+        found = self.ask("What happened at the Azusa Street revival?")["answers"]
+        self.assertEqual(found[0]["path"], "/articles/azusa-street-revival")
+        for item in found:
+            # Only the opening lines of a guide or article may stand without a source.
+            self.assertTrue(item["sources"] or "#" not in item["path"], item)
+        self.assertTrue(any(item["sources"] for item in found))
+
+    def test_every_answer_leads_to_a_page_that_exists(self):
+        for question in ("Tell me about Ghana", "Who was William Seymour?", "Bible translation"):
+            for item in self.ask(question)["answers"]:
+                path = item["path"].split("#")[0]
+                self.assertEqual(self.client.get(f"/api{path}/").status_code, 200, path)
+
+    def test_a_question_about_a_number_gets_the_sourced_figure(self):
+        (figure,) = self.ask("How many people live in Ethiopia?")["figures"]
+        self.assertEqual((figure["country"], figure["measure"]), ("Ethiopia", "population"))
+        self.assertTrue(figure["source"]["url"])
+
+    def test_a_named_country_keeps_to_that_country(self):
+        for item in self.ask("Tell me about Ghana")["answers"]:
+            self.assertTrue("ghana" in item["path"] or "Ghana" in item["text"], item)
+
+    def test_what_we_do_not_know_is_not_answered(self):
+        for question in ("Who won the World Cup in 1998?", "best pizza recipe", "", "?", "the"):
+            found = self.ask(question)
+            self.assertEqual((found["answers"], found["figures"]), ([], []), question)
+
+    def test_draft_news_is_never_an_answer(self):
+        story = Story.objects.exclude(summary="").first()
+        paths = [item["path"] for item in self.ask(story.headline)["answers"]]
+        self.assertNotIn(f"/news/{story.key}", paths)
+        editor = get_user_model().objects.create_superuser("editor", password="x")
+        Story.objects.filter(pk=story.pk).update(
+            status="published", reviewed_by=editor, reviewed_at=timezone.now()
+        )
+        paths = [item["path"] for item in self.ask(story.headline)["answers"]]
+        self.assertIn(f"/news/{story.key}", paths)
+
+    def test_no_silent_english(self):
+        self.assertEqual(self.ask("Tell me about Ghana", "fr")["answers"], [])
 
 
 class FindNewsTests(TestCase):
