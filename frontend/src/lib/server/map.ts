@@ -37,3 +37,26 @@ export function countryMap(slug: string) {
 		box: boxAround(country.d)
 	};
 }
+
+/** Where the number of each region goes on the map: well inside its largest land. */
+const NUMBER_AT: Record<keyof typeof map.views, [number, number]> = {
+	africa: [4650, 1950],
+	asia: [6300, 1200],
+	europe: [4560, 850],
+	'north-america': [1850, 1100],
+	'south-america': [2750, 2500],
+	oceania: [7750, 2900]
+};
+
+/** Each region of the world as one shape, with a place for its number near the middle. */
+export function worldRegions() {
+	const regions = Object.keys(map.views) as (keyof typeof map.views)[];
+	return {
+		view: map.world as Box,
+		rest: map.rest,
+		regions: regions.map((region) => {
+			const inside = Object.values(map.countries).filter((c) => c.region === region);
+			return { region, d: inside.map((c) => c.d).join(''), at: NUMBER_AT[region] };
+		})
+	};
+}

@@ -10,6 +10,7 @@
     "kinds": {
       "article": "article articles biography",
       "guide": "guide guides explained",
+      "lesson": "lesson course quiz activity learn",
       "topic": "region regions",
       "story": "news stories",
       "fact": "facts statistics sermon",

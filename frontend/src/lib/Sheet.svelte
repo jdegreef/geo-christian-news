@@ -5,18 +5,30 @@
 	import { SITE_HOST } from '#lib/site.ts';
 
 	/** A page made to be printed. On screen it looks like the paper it will be. */
-	let { slug, name, children }: { slug: string; name: string; children: Snippet } = $props();
+	let {
+		back,
+		label,
+		more = back,
+		children
+	}: {
+		/** The page this one belongs to, and the words of the link to it. */
+		back: string;
+		label: string;
+		/** The page the paper sends its reader to. */
+		more?: string;
+		children: Snippet;
+	} = $props();
 </script>
 
 <div class="bar col no-print">
-	<a href={localizeHref(`/countries/${slug}/pack`)}>{m.pack_title({ name })}</a>
+	<a href={localizeHref(back)}>{label}</a>
 	<button class="btn btn-solid" onclick={() => window.print()}>{m.print()}</button>
 </div>
 <article class="paper">
 	{@render children()}
 	<div class="foot">
 		<img src="/logo/logo-one-line-on-light.svg" alt={m.site_name()} width="190" height="26" />
-		<p>{m.pack_more({ address: `${SITE_HOST}/countries/${slug}` })}</p>
+		<p>{m.pack_more({ address: SITE_HOST + more })}</p>
 	</div>
 </article>
 
