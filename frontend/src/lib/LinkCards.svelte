@@ -2,7 +2,7 @@
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 
 	/** Links to things to do, each with a line about it. */
-	let { cards }: { cards: { path: string; label: string; title: string; summary: string }[] } =
+	let { cards }: { cards: { path: string; label?: string; title: string; summary: string }[] } =
 		$props();
 </script>
 
@@ -10,7 +10,7 @@
 	{#each cards as { path, label, title, summary } (path)}
 		<li>
 			<a class="card" href={localizeHref(path)}>
-				<p class="eyebrow muted">{label}</p>
+				{#if label}<p class="eyebrow muted">{label}</p>{/if}
 				<h3>{title}</h3>
 				<p class="small">{summary}</p>
 			</a>
