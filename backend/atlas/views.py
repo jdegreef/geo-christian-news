@@ -152,6 +152,19 @@ def _lead_photos(language) -> dict[int, dict]:
     return {country: _photo(text) for country, text in photos.items()}
 
 
+def _named_photos(names, language) -> dict[str, dict]:
+    """The photos with these names, such as "ghana/kumasi-wesley", by name."""
+    texts = PhotoText.objects.filter(
+        language=language, photo__file__in={name.split("/")[-1] for name in names}
+    ).select_related("photo__country")
+    found = {}
+    for text in texts:
+        folder = text.photo.country.slug if text.photo.country else "home"
+        if (name := f"{folder}/{text.photo.file}") in names:
+            found[name] = {**_photo(text), "folder": folder}
+    return found
+
+
 def _moments(country, language) -> list[dict]:
     """The country's mission moments: a fact, a prayer and a photo that go together."""
     prayers = {p["weekday"]: p for p in _prayers(country, language)}
@@ -172,7 +185,7 @@ def _moments(country, language) -> list[dict]:
 
 def _published(language, stories=Story.objects):
     return stories.filter(language=language, status=Story.Status.PUBLISHED).prefetch_related(
-        "links", "countries", "articles"
+        "links", "countries", "articles", "topics"
     )
 
 
@@ -185,6 +198,8 @@ def _stories(stories, language) -> list[dict]:
     stories = _published(language, stories)
     linker = Linker(language)
     names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
+    topics = dict(TopicText.objects.filter(language=language).values_list("topic_id", "name"))
+    photos = _named_photos({s.photo for s in stories if s.photo}, language)
     return [
         {
             "key": s.key,
@@ -197,6 +212,10 @@ def _stories(stories, language) -> list[dict]:
             "countries": [
                 {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)} for c in s.countries.all()
             ],
+            "topics": [
+                {"slug": t.slug, "name": topics[t.pk]} for t in s.topics.all() if t.pk in topics
+            ],
+            "photo": photos.get(s.photo),
             "articles": [{"key": a.key, "title": a.title} for a in linker.for_story(s)],
             "links": [{"publisher": x.publisher, "url": x.url} for x in s.links.all()],
         }
