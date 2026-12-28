@@ -3,8 +3,8 @@
 import re
 
 CENTURY = re.compile(r"(\d+)(?:st|nd|rd|th)\b")
-# French writes centuries in Roman numerals: "XVIe siècle", "IIIe–XIIe siècles".
-ROMAN = re.compile(r"\b([IVX]+)(?:er|e)\b")
+# French and Spanish write centuries in Roman numerals: "XVIe siècle", "siglo XVI".
+ROMAN = re.compile(r"\b([IVX]+)(?:er|e)\b|\b[Ss]iglos? ([IVX]+)\b")
 
 
 def _from_roman(numeral: str) -> int:
@@ -18,7 +18,7 @@ def year_of(label: str) -> int | None:
     if century := CENTURY.search(label):
         return (int(century[1]) - 1) * 100
     if century := ROMAN.search(label):
-        return (_from_roman(century[1]) - 1) * 100
+        return (_from_roman(century[1] or century[2]) - 1) * 100
     number = re.search(r"\d+", label)
     return int(number[0]) if number else None
 

@@ -463,5 +463,235 @@
         "source": "ct-seymour"
       }
     ]
+  },
+  "es": {
+    "summary": "Los cristianos llegaron como colonos, como misioneros y como personas esclavizadas. Se dividieron por la raza y la esclavitud, oraron en grandes avivamientos y enviaron al mundo nuevas clases de Iglesias.",
+    "chapters": [
+      {
+        "period": "Del siglo XVI a 1776",
+        "title": "Muchas Iglesias en una misma costa",
+        "photo": "taos-san-francisco-de-asis",
+        "passages": [
+          {
+            "text": "El cristianismo llegó con los colonos europeos desde el siglo XVI. Los hugonotes franceses, que eran protestantes, hicieron en 1562 la primera visita registrada de cristianos reformados. Los católicos españoles establecieron misiones en Florida y Nuevo México.",
+            "sources": [
+              "wcc-us",
+              "wcc-pcusa",
+              "ct-columbus"
+            ]
+          },
+          {
+            "text": "Kateri Tekakwitha, una mujer mohawk nacida en lo que hoy es el estado de Nueva York, fue bautizada en la Pascua de 1676. Se encontró con ira y amenazas, y se fue a un asentamiento cristiano cerca de Montreal.",
+            "sources": [
+              "vatican-kateri"
+            ]
+          },
+          {
+            "text": "En algunas colonias británicas la Iglesia de Inglaterra estaba establecida por ley y se pagaba con impuestos públicos. Los presbiterianos vinieron para escapar de la persecución, y en 1709 ya habían formado su primer presbiterio en Filadelfia.",
+            "sources": [
+              "wcc-episcopal",
+              "wcc-pcusa"
+            ]
+          },
+          {
+            "text": "En California, franciscanos dirigidos por Junípero Serra fundaron una cadena de 21 misiones desde 1769. Trasladaron a indígenas de muchas aldeas a estos centros para trabajar la tierra. Los historiadores todavía discuten sobre el legado de Serra.",
+            "sources": [
+              "aq-california",
+              "amer-serra"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1734 a 1750",
+        "title": "El Gran Despertar",
+        "passages": [
+          {
+            "text": "En 1734 estalló un avivamiento en la parroquia de Jonathan Edwards en Northampton, Massachusetts. En primavera se convertían unas treinta personas por semana. Su relato se leyó mucho en América y en Inglaterra.",
+            "sources": [
+              "ct-edwards"
+            ]
+          },
+          {
+            "text": "Unos años después el predicador inglés George Whitefield atrajo a miles de personas por las colonias. Predicó en la propia iglesia de Edwards, y Edwards escribió que casi toda la asamblea estaba llorando.",
+            "sources": [
+              "ct-edwards"
+            ]
+          },
+          {
+            "text": "Edwards insistió en que solo debían tomar la comunión quienes profesaran una fe personal. Su congregación lo despidió en 1750. Después fue pastor misionero entre los indígenas en Stockbridge.",
+            "sources": [
+              "ct-edwards"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1774 a 1791",
+        "title": "Libertad de religión, paso a paso",
+        "passages": [
+          {
+            "text": "Los bautistas pidieron al Primer Congreso Continental en 1774 que protegiera su libertad religiosa. Virginia puso fin al lugar oficial de la Iglesia anglicana en 1776, y aprobó la ley de Thomas Jefferson sobre libertad religiosa en 1786.",
+            "sources": [
+              "ct-revolution"
+            ]
+          },
+          {
+            "text": "El cambio fue desigual. En 1776 Carolina del Norte permitía ocupar cargos solo a protestantes. En 1780 Massachusetts decidió seguir pagando a las iglesias congregacionales con dinero público.",
+            "sources": [
+              "ct-revolution"
+            ]
+          },
+          {
+            "text": "Las Iglesias se reorganizaron para la nueva nación. La Iglesia Metodista Episcopal se formó en 1784, y la Iglesia episcopal en 1789.",
+            "sources": [
+              "wcc-umc",
+              "wcc-episcopal"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1800 a 1835",
+        "title": "Reuniones al aire libre en la frontera",
+        "passages": [
+          {
+            "text": "En 1800 casi un millón de personas se había trasladado al oeste, lejos de toda iglesia. Ese verano miles acamparon durante días en Gasper River, Kentucky, para orar y oír predicar. Se considera la primera verdadera reunión de campamento.",
+            "sources": [
+              "ct-second-awakening"
+            ]
+          },
+          {
+            "text": "En agosto de 1801 acudió a Cane Ridge una multitud calculada entre 10 000 y 25 000 personas. Presbiterianos, metodistas y bautistas predicaban lado a lado. Muchos lloraban, gritaban o caían al suelo, y a muchos ministros eso no les gustaba.",
+            "sources": [
+              "ct-second-awakening"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Del siglo XVIII a 1865",
+        "title": "La fe bajo la esclavitud",
+        "passages": [
+          {
+            "text": "En 1706 al menos seis colonias habían aprobado leyes que decían que el bautismo no hacía libre a una persona esclavizada. Muchos amos prohibían las reuniones de oración. Los cristianos esclavizados se reunían en secreto, en cabañas, bosques y barrancos, y algunos fueron azotados por ello.",
+            "sources": [
+              "pew-black-history",
+              "ct-slave-religion"
+            ]
+          },
+          {
+            "text": "George Liele, nacido esclavo en Virginia, fue ordenado en 1775 para trabajar entre la población negra de los alrededores de Savannah. Fue a Jamaica en 1783, diez años antes de que William Carey zarpara hacia India.",
+            "sources": [
+              "bu-liele"
+            ]
+          },
+          {
+            "text": "En 1787 Richard Allen, que había sido esclavo, salió con otros de una iglesia metodista blanca de Filadelfia después de que los levantaran a la fuerza mientras oraban de rodillas. La Iglesia Metodista Episcopal Africana se formó en 1816, con Allen como obispo. Algunas de sus iglesias escondían a personas que huían de la esclavitud.",
+            "sources": [
+              "pew-black-history",
+              "wcc-ame"
+            ]
+          },
+          {
+            "text": "Los cristianos blancos se dividieron. En 1845 los bautistas del sur se separaron por la esclavitud y formaron la Convención Bautista del Sur.",
+            "sources": [
+              "wcc-abcusa"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1865 a 1914",
+        "title": "Nuevas Iglesias de personas libres",
+        "passages": [
+          {
+            "text": "Después de la guerra de Secesión, las personas liberadas dejaron en gran número las iglesias dirigidas por blancos. La Iglesia Metodista Episcopal Africana pasó de 20 000 miembros a 400 000 en 1884. Los bautistas negros cuentan su convención nacional desde 1880 o desde 1886.",
+            "sources": [
+              "pew-black-history",
+              "wcc-nbcusa"
+            ]
+          },
+          {
+            "text": "En 1906 William Seymour, hijo de padres que habían sido esclavos, dirigió el avivamiento de la calle Azusa en Los Ángeles. Personas negras y blancas oraban juntas bajo un pastor negro, en tiempos de segregación. Iglesias pentecostales de todo el mundo ven en él su origen.",
+            "sources": [
+              "ct-seymour",
+              "pew-black-history"
+            ]
+          },
+          {
+            "text": "La unidad no duró. Los líderes blancos rompieron con Seymour, y después de 1909 la misión pasó a ser una pequeña iglesia negra.",
+            "sources": [
+              "ct-seymour"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1955 a hoy",
+        "title": "Derechos civiles y una nación que cambia",
+        "photo": "houston-lakewood-worship",
+        "passages": [
+          {
+            "text": "Las iglesias negras estuvieron en el corazón del movimiento por los derechos civiles. Martin Luther King Jr., un ministro bautista, dirigió el boicot a los autobuses de Montgomery que empezó en 1955, y en 1957 fue presidente de la Conferencia de Liderazgo Cristiano del Sur.",
+            "sources": [
+              "wcc-us",
+              "pew-black-history"
+            ]
+          },
+          {
+            "text": "Cuando tres Iglesias metodistas se unieron en 1939, pusieron a los miembros negros en una sección aparte por su raza. Se suprimió cuando se formó la Iglesia Metodista Unida en 1968.",
+            "sources": [
+              "wcc-umc"
+            ]
+          },
+          {
+            "text": "En 1975 Isabel Ana Seton fue la primera santa nacida en Estados Unidos. En 2025 Robert Prevost, nacido en Chicago, se convirtió en el papa León XIV.",
+            "sources": [
+              "vatican-seton",
+              "vatican-leo-xiv"
+            ]
+          },
+          {
+            "text": "La proporción de adultos que se declaran cristianos bajó del 78 % en 2007 al 62 % en 2023-2024, aunque se ha mantenido bastante estable en los últimos años.",
+            "sources": [
+              "pew-us-landscape"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Jonathan Edwards",
+        "years": "De 1703 a 1758",
+        "text": "El pastor y teólogo de Massachusetts cuyos escritos ayudaron a alimentar el Gran Despertar.",
+        "source": "ct-edwards"
+      },
+      {
+        "name": "George Liele",
+        "years": "Hacia 1750 a 1828",
+        "text": "El primer afroamericano ordenado, y misionero en Jamaica.",
+        "source": "bu-liele"
+      },
+      {
+        "name": "Richard Allen",
+        "years": "",
+        "text": "El antiguo esclavo que fundó la Iglesia Metodista Episcopal Africana.",
+        "source": "wcc-ame"
+      },
+      {
+        "name": "Isabel Ana Seton",
+        "years": "Murió en 1821",
+        "text": "La fundadora de las Hermanas de la Caridad de San José, y la primera santa nacida en Estados Unidos.",
+        "source": "vatican-seton"
+      },
+      {
+        "name": "William Seymour",
+        "years": "De 1870 a 1922",
+        "text": "El pastor de la misión de la calle Azusa en Los Ángeles.",
+        "source": "ct-seymour"
+      }
+    ]
   }
 }

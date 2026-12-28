@@ -391,6 +391,164 @@
           "text": "Priez pour que ceux dont les paroles sont entendues dans le monde entier aient sagesse, honnêteté et amour."
         }
       ]
+    },
+    "es": {
+      "name": "Italia",
+      "finished": false,
+      "other_names": ["Italy", "italiano", "italiana", "italianos"],
+      "headline": "Cuatro de cada cinco italianos son cristianos, y la proporción baja",
+      "summary": "Unos 48 millones de personas en Italia eran cristianas en 2020, la mayoría católicas. Según una tradición antigua, Pedro y Pablo murieron en Roma.",
+      "history": [
+        {
+          "label": "Siglo I",
+          "text": "Según una tradición antigua, Pedro y Pablo mueren como mártires en Roma.",
+          "source": "vatican-paul"
+        },
+        {
+          "label": "529",
+          "text": "Benito se establece en Montecasino. Su forma de vida dará forma a los monasterios de Europa.",
+          "topics": ["worship"],
+          "source": "vatican-benedict"
+        },
+        {
+          "label": "1184",
+          "text": "Los valdenses, que predican el evangelio entre los pobres, son excomulgados. Se extienden al Piamonte, donde todavía están la mayoría de sus iglesias.",
+          "topics": ["persecution"],
+          "source": "wcc-waldensian"
+        },
+        {
+          "label": "1208",
+          "text": "Francisco de Asís oye una lectura del Evangelio que lo envía a predicar en pobreza.",
+          "topics": ["care"],
+          "source": "vatican-francis"
+        },
+        {
+          "label": "1226",
+          "text": "Francisco muere en la Porciúncula, cerca de Asís.",
+          "source": "vatican-francis"
+        },
+        {
+          "label": "1848",
+          "text": "Los valdenses obtienen libertad política y religiosa.",
+          "topics": ["peace"],
+          "source": "wcc-waldensian"
+        },
+        {
+          "label": "1863",
+          "text": "Llegan misioneros bautistas británicos.",
+          "source": "wcc-baptist-italy"
+        },
+        {
+          "label": "1929",
+          "text": "Los Pactos de Letrán regulan las relaciones entre Italia y la Santa Sede.",
+          "source": "vatican-lateran"
+        },
+        {
+          "label": "1946",
+          "text": "Se unen las dos Iglesias metodistas de Italia.",
+          "topics": ["unity"],
+          "source": "wcc-methodist-italy"
+        },
+        {
+          "label": "1975",
+          "text": "Valdenses y metodistas se unen en una sola Iglesia.",
+          "topics": ["unity"],
+          "source": "wcc-waldensian"
+        },
+        {
+          "label": "1984",
+          "text": "La Iglesia católica deja de ser la Iglesia del Estado.",
+          "source": "wcc-italy"
+        },
+        {
+          "label": "2015",
+          "text": "El papa Francisco visita a los valdenses en Turín y les pide perdón.",
+          "topics": ["unity"],
+          "source": "vatican-waldensians"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Italia tenía unos 48 millones de cristianos en 2020, la décima cifra más alta del mundo.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "La proporción de cristianos en Italia bajó del 88,5 % en 2010 al 80,5 % en 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "El 13 % de los habitantes de Italia no tenía religión en 2020, frente al 7 % en 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Se prevé que Italia y Rusia salgan de los diez países con más cristianos de aquí a 2070.",
+          "topics": ["growth"],
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "El 43 % de los adultos de Italia iba a cultos al menos una vez al mes en una encuesta de 2017, la proporción más alta de Europa occidental.",
+          "topics": ["worship"],
+          "source": "pew-western-europe-practice"
+        },
+        {
+          "text": "Italia fue el único de los países de Europa occidental encuestados en 2017 donde los cristianos que van a la iglesia superaban en número a los que van rara vez.",
+          "topics": ["worship"],
+          "source": "pew-western-europe"
+        },
+        {
+          "text": "El 74 % de los cristianos que van a la iglesia en Italia dijo que las Iglesias tienen un papel importante en la ayuda a los pobres (2017).",
+          "topics": ["care"],
+          "source": "pew-western-europe"
+        },
+        {
+          "text": "El movimiento valdense empezó más de tres siglos antes de la Reforma protestante.",
+          "source": "wcc-waldensian"
+        },
+        {
+          "text": "Los bautistas italianos firmaron con el Estado un acuerdo sobre libertad religiosa en 1995 y no pidieron dinero público.",
+          "source": "wcc-baptist-italy"
+        },
+        {
+          "text": "Se prevé que los cristianos sean el 58 % de la población en 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Por la Iglesia",
+          "text": "Da gracias a Dios por la larga historia de fe en Italia, desde los primeros mártires hasta hoy. Pídele que la renueve."
+        },
+        {
+          "title": "Por quienes ya no van",
+          "text": "Muchos fueron bautizados pero rara vez van a la iglesia. Ora para que oigan la buena noticia como si fuera la primera vez.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Por los sacerdotes y pastores",
+          "text": "Ora por gozo y fuerza para quienes sirven a muchas parroquias, o a iglesias pequeñas y dispersas."
+        },
+        {
+          "title": "Por la unidad",
+          "text": "Ora para que católicos, valdenses, pentecostales, ortodoxos y otros sirvan juntos a Cristo.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Por las personas que llegan por mar",
+          "text": "Ora por quienes cruzan el Mediterráneo, por quienes han muerto en el camino y por todos los que dan acogida.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Por las familias y los jóvenes",
+          "text": "Ora por los jóvenes que no encuentran trabajo y por las familias que cuidan de niños pequeños y de padres mayores."
+        },
+        {
+          "title": "Por el papa y todos los líderes de las Iglesias",
+          "text": "Ora por sabiduría, honestidad y amor para aquellos cuyas palabras se oyen en todo el mundo."
+        }
+      ]
     }
   }
 }

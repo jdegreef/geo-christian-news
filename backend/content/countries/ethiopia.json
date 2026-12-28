@@ -449,6 +449,190 @@
           "text": "Priez pour les étudiants et les jeunes familles, pour assez de nourriture, de bonnes écoles et l’espérance pour l’avenir."
         }
       ]
+    },
+    "es": {
+      "name": "Etiopía",
+      "finished": false,
+      "other_names": ["Ethiopia", "etíope", "etíopes", "Etiopia"],
+      "headline": "Etiopía tiene unos 73 millones de cristianos, muchos de ellos ortodoxos",
+      "summary": "Tenía la octava población cristiana más grande del mundo en 2020. En el censo de 2007, el último que informó sobre religión, los ortodoxos etíopes eran el grupo más numeroso, con el 44 % de la población.",
+      "history": [
+        {
+          "label": "Hacia 356",
+          "text": "Un emperador romano escribe a los gobernantes de Aksum sobre su obispo, Frumencio.",
+          "source": "npnf-constantius"
+        },
+        {
+          "label": "Siglo IV",
+          "text": "El rey Ezana pone la cruz en sus monedas.",
+          "source": "aethiopica-ezana"
+        },
+        {
+          "label": "Siglo XIII",
+          "text": "Tekle Haymanot funda el monasterio que después se llamará Debre Libanos.",
+          "source": "dacb-tekle-d"
+        },
+        {
+          "label": "1526",
+          "text": "Empieza la revuelta de Ahmad ibn Ibrahim. Muchas iglesias y monasterios son destruidos hasta 1543.",
+          "topics": ["persecution"],
+          "source": "dacb-enbaqom"
+        },
+        {
+          "label": "1632",
+          "text": "El emperador Susenyos abandona su intento de hacer católico el país.",
+          "source": "dacb-susenyos"
+        },
+        {
+          "label": "1840",
+          "text": "Se imprime la Biblia completa en amárico.",
+          "topics": ["bible"],
+          "source": "dacb-abu-rumi"
+        },
+        {
+          "label": "1899",
+          "text": "Se imprime la Biblia completa en oromo.",
+          "topics": ["bible"],
+          "source": "dacb-onesimos"
+        },
+        {
+          "label": "1936",
+          "text": "Fuerzas italianas fusilan al Abuna Petros en Adís Abeba.",
+          "topics": ["persecution"],
+          "source": "dacb-petros"
+        },
+        {
+          "label": "1937",
+          "text": "Tropas italianas masacran a monjes y peregrinos en Debre Libanos.",
+          "topics": ["persecution"],
+          "source": "lrb-debre-libanos"
+        },
+        {
+          "label": "1959",
+          "text": "El Abuna Basilios es el primer patriarca etíope.",
+          "source": "eotc-hierarchy"
+        },
+        {
+          "label": "1979",
+          "text": "El patriarca Teófilos es asesinado bajo el Derg.",
+          "topics": ["persecution"],
+          "source": "dacb-tewoflos"
+        },
+        {
+          "label": "1982",
+          "text": "El Derg cierra las 14 congregaciones de la Iglesia Meserete Kristos.",
+          "topics": ["persecution"],
+          "source": "iirf-overcomers"
+        },
+        {
+          "label": "2018",
+          "text": "La Iglesia ortodoxa sana una división que empezó en 1991.",
+          "topics": ["unity"],
+          "source": "wcc-ethiopia-schism"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Etiopía tenía unos 73 millones de cristianos en 2020, la octava población cristiana más grande del mundo.",
+          "topics": ["growth"],
+          "source": "pew-global-change",
+          "moment": { "prayer": 0, "photo": "lalibela-cross-roof" }
+        },
+        {
+          "text": "Las estimaciones difieren. Pew cuenta unos 73 millones de cristianos en 2020. La lista de 2026 de Puertas Abiertas, que usa la World Christian Database, dice 81 millones.",
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "En el último censo que informó sobre religión, en 2007, el 44 % de los etíopes eran ortodoxos etíopes, el 34 % musulmanes suníes y el 19 % evangélicos o pentecostales.",
+          "topics": ["unity", "neighbours"],
+          "source": "irf-ethiopia",
+          "moment": { "prayer": 3, "photo": "addis-ababa-entoto-maryam" }
+        },
+        {
+          "text": "Etiopía tenía unos 36 millones de cristianos ortodoxos en 2010, frente a unos 3 millones en 1910.",
+          "topics": ["growth"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "Cerca de uno de cada siete cristianos ortodoxos del mundo era etíope en 2010.",
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "El 78 % de los etíopes ortodoxos dice que va a la iglesia todas las semanas.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "El 98 % de los etíopes ortodoxos dice que la religión es muy importante para ellos.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "El 87 % de los etíopes ortodoxos ayuna en tiempos sagrados como la Cuaresma. Entre los cristianos ortodoxos de Europa central y oriental la cifra típica (mediana) es el 27 %.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "El 57 % de los etíopes ortodoxos dice que da el diezmo.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "El 90 % de los etíopes dijo que confía algo o mucho en los líderes religiosos, en una encuesta de 2019 y 2020. El promedio de 34 países africanos era el 69 %.",
+          "source": "afrobarometer-leaders"
+        },
+        {
+          "text": "Dos de cada tres personas en Etiopía dijeron haber presenciado un exorcismo, la proporción más alta de 19 países africanos encuestados, en un informe publicado en 2010.",
+          "source": "pew-africa-commitment"
+        },
+        {
+          "text": "El oromo oriental, que hablan unos 10,8 millones de personas, recibió su primera Biblia completa en 2025.",
+          "topics": ["bible"],
+          "source": "ubs-listing-2025",
+          "moment": { "prayer": 4, "photo": "lalibela-courtyard" }
+        },
+        {
+          "text": "Puertas Abiertas sitúa a Etiopía en el puesto 36 de su Lista Mundial de la Persecución 2026, con una puntuación de presión de 70 sobre 100.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026",
+          "moment": { "prayer": 5, "photo": "debre-libanos-cross" }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Por la Iglesia",
+          "text": "Da gracias a Dios por una de las Iglesias más antiguas del mundo. Pide que la fe antigua siga siendo una fe viva en cada generación."
+        },
+        {
+          "title": "Por la unidad entre los cristianos",
+          "text": "Ora por el respeto y la bondad entre creyentes ortodoxos, evangélicos y católicos.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Por la paz",
+          "text": "Ora por el fin de los combates, por quienes han tenido que dejar su hogar y para que vecinos de distintos pueblos se perdonen unos a otros.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Por los vecinos musulmanes y cristianos",
+          "text": "Ora por una amistad sincera y por calma donde haya tensión.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Por la Escritura en cada lengua",
+          "text": "Da gracias a Dios por las nuevas traducciones de la Biblia. Ora por quienes oyen la Escritura en su propia lengua por primera vez.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "Por los creyentes bajo presión",
+          "text": "Ora por los cristianos rechazados por su familia o su comunidad a causa de su fe. Pide a Dios que les dé valor, y amigos que estén a su lado.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Por los jóvenes",
+          "text": "Ora por los estudiantes y las familias jóvenes, por comida suficiente, buenas escuelas y esperanza para el futuro."
+        }
+      ]
     }
   }
 }

@@ -359,6 +359,151 @@
           "text": "Priez pour des dirigeants honnêtes, des juges courageux et une police qui protège les faibles."
         }
       ]
+    },
+    "es": {
+      "name": "México",
+      "finished": false,
+      "other_names": ["Mexico", "Méjico", "mexicano", "mexicana", "mexicanos"],
+      "headline": "México tiene 113 millones de cristianos, la tercera cifra más alta del mundo",
+      "summary": "En el censo de 2020, el 78 % de los mexicanos eran católicos y el 11 % protestantes o evangélicos. Crece la proporción de quienes no tienen religión.",
+      "history": [
+        {
+          "label": "Siglo XVI",
+          "text": "La Iglesia católica llega con el dominio español.",
+          "source": "wcc-mexico"
+        },
+        {
+          "label": "Hacia 1524",
+          "text": "Juan Diego, de unos 50 años, es bautizado por uno de los primeros misioneros franciscanos.",
+          "topics": ["mission"],
+          "source": "vatican-juan-diego"
+        },
+        {
+          "label": "1531",
+          "text": "Según la tradición, María se aparece a Juan Diego en el Tepeyac. Allí se construye el santuario de Guadalupe.",
+          "source": "vatican-juan-diego"
+        },
+        {
+          "label": "1871",
+          "text": "Un joven mexicano que se hizo metodista en Estados Unidos vuelve a casa para compartir su fe.",
+          "topics": ["mission"],
+          "source": "wcc-methodist-mexico"
+        },
+        {
+          "label": "1873",
+          "text": "Llegan misioneros metodistas de Estados Unidos.",
+          "topics": ["mission"],
+          "source": "wcc-methodist-mexico"
+        },
+        {
+          "label": "1930",
+          "text": "La Iglesia Metodista de México se hace independiente.",
+          "source": "wcc-methodist-mexico"
+        },
+        {
+          "label": "1979",
+          "text": "El papa Juan Pablo II celebra la misa en la basílica de Guadalupe.",
+          "source": "vatican-guadalupe"
+        },
+        {
+          "label": "2000",
+          "text": "Cristóbal Magallanes y otros 24 mártires, sacerdotes y laicos, son declarados santos.",
+          "topics": ["persecution"],
+          "source": "vatican-mexico-martyrs"
+        },
+        {
+          "label": "2002",
+          "text": "Juan Diego es declarado santo.",
+          "source": "vatican-juan-diego"
+        }
+      ],
+      "fact": [
+        {
+          "text": "México tenía unos 113 millones de cristianos en 2020, la tercera cifra más alta del mundo.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "En el censo de 2020, el 77,7 % de los habitantes de México eran católicos y el 11,2 % protestantes o evangélicos.",
+          "topics": ["unity"],
+          "source": "census-mexico-2020"
+        },
+        {
+          "text": "El 8,1 % de los habitantes de México no tenía religión en el censo de 2020. Otro 2,5 % dijo que creía pero no tenía iglesia.",
+          "topics": ["growth"],
+          "source": "census-mexico-2020"
+        },
+        {
+          "text": "En una encuesta de 2024, el 67 % de los adultos mexicanos eran católicos y el 20 % no tenía religión.",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "El 59 % de los adultos mexicanos va a servicios religiosos al menos una vez al mes (2024).",
+          "topics": ["worship"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "El 45 % de los adultos mexicanos lleva consigo un objeto religioso (2024).",
+          "topics": ["worship"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "Cerca de tres cuartas partes de los mexicanos sin religión dicen que creen en Dios (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "La Iglesia presbiteriana es la Iglesia protestante más grande de México.",
+          "source": "wcc-mexico"
+        },
+        {
+          "text": "Puertas Abiertas sitúa a México en el puesto 30 de su lista de 2026 de los países donde los cristianos sufren más persecución.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "En México, los líderes de las Iglesias que trabajan por la paz pueden convertirse en blanco de grupos criminales, informa Puertas Abiertas.",
+          "topics": ["persecution"],
+          "source": "open-doors-mexico"
+        },
+        {
+          "text": "En algunas comunidades indígenas, los cristianos que dejan los ritos locales se arriesgan a multas, a la cárcel o a perder su casa, informa Puertas Abiertas.",
+          "topics": ["persecution"],
+          "source": "open-doors-mexico"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Por la Iglesia",
+          "text": "Da gracias a Dios por una fe que se mantiene viva en hogares, calles e iglesias. Pide que crezca en el conocimiento de Jesús."
+        },
+        {
+          "title": "Por la paz",
+          "text": "Ora por los pueblos dominados por el miedo a los grupos criminales, por las familias de los desaparecidos y por el fin de la violencia.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Por los sacerdotes y pastores",
+          "text": "Algunos arriesgan la vida por defender la paz. Ora por su seguridad y su valor.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Por los pueblos indígenas",
+          "text": "Ora por los cristianos indígenas, por la Biblia en sus lenguas y por pueblos donde creyentes de distintas Iglesias puedan vivir en paz.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "Por los migrantes",
+          "text": "Ora por quienes viajan hacia el norte a través de México, y por los albergues y las iglesias que les dan comida y descanso.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Por los jóvenes",
+          "text": "Ora para que los jóvenes encuentren un buen trabajo, amigos de verdad y una fe propia."
+        },
+        {
+          "title": "Por los líderes",
+          "text": "Ora por líderes honestos, jueces valientes y una policía que proteja a los débiles."
+        }
+      ]
     }
   }
 }

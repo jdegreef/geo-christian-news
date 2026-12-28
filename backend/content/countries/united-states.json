@@ -371,6 +371,157 @@
           "topics": ["mission"]
         }
       ]
+    },
+    "es": {
+      "name": "Estados Unidos",
+      "finished": false,
+      "other_names": ["United States", "USA", "EE. UU.", "EEUU", "América", "estadounidense", "estadounidenses", "norteamericano"],
+      "headline": "217 millones de cristianos, más que ningún otro país",
+      "summary": "La proporción baja: del 78 % de la población en 2010 al 64 % en 2020. En una encuesta de 2023-2024, el 40 % de los adultos eran protestantes y el 19 % católicos.",
+      "history": [
+        {
+          "label": "1709",
+          "text": "Se organiza el primer presbiterio, en Filadelfia.",
+          "source": "wcc-pcusa"
+        },
+        {
+          "label": "1784",
+          "text": "Se forma la Iglesia Metodista Episcopal.",
+          "source": "wcc-umc"
+        },
+        {
+          "label": "1789",
+          "text": "Después de la independencia, antiguos anglicanos forman la Iglesia episcopal.",
+          "source": "wcc-episcopal"
+        },
+        {
+          "label": "1814",
+          "text": "Los bautistas forman su primer organismo nacional, para apoyar a los misioneros en Birmania.",
+          "topics": ["mission"],
+          "source": "wcc-abcusa"
+        },
+        {
+          "label": "1816",
+          "text": "Se forma la Iglesia Metodista Episcopal Africana. Richard Allen es el primer obispo negro del país.",
+          "topics": ["peace"],
+          "source": "wcc-ame"
+        },
+        {
+          "label": "1845",
+          "text": "Los bautistas se dividen por la esclavitud. Los del sur forman la Convención Bautista del Sur.",
+          "topics": ["peace"],
+          "source": "wcc-abcusa"
+        },
+        {
+          "label": "1886",
+          "text": "Se funda la Convención Bautista Nacional, hoy la convención religiosa afroamericana más grande.",
+          "source": "wcc-nbcusa"
+        },
+        {
+          "label": "Décadas de 1950 y 1960",
+          "text": "Las iglesias afroamericanas están en el corazón del movimiento por los derechos civiles.",
+          "topics": ["peace"],
+          "source": "wcc-us"
+        },
+        {
+          "label": "1968",
+          "text": "Dos Iglesias se unen como la Iglesia Metodista Unida.",
+          "topics": ["unity"],
+          "source": "wcc-umc"
+        },
+        {
+          "label": "1975",
+          "text": "Isabel Ana Seton es la primera santa nacida en Estados Unidos.",
+          "source": "vatican-seton"
+        },
+        {
+          "label": "2025",
+          "text": "Robert Prevost, nacido en Chicago, se convierte en el papa León XIV, el primer papa de Estados Unidos.",
+          "source": "vatican-leo-xiv"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Estados Unidos tiene más cristianos que ningún otro país: unos 217 millones en 2020.",
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "Se prevé que en 2070 la RD del Congo haya superado a Estados Unidos como el país con más cristianos.",
+          "topics": ["growth"],
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "En una encuesta de 2023-2024, el 62 % de los adultos de Estados Unidos se declaró cristiano: el 40 % protestante, el 19 % católico y el 3 % de otros grupos cristianos.",
+          "topics": ["unity"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "La proporción de cristianos entre los adultos bajó del 78 % en 2007 al 62 % en 2023-2024, pero se ha mantenido bastante estable en los últimos años.",
+          "topics": ["growth"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "El 29 % de los adultos no tiene religión (2023-2024).",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "El 44 % de los adultos ora al menos una vez al día, y el 33 % va a cultos al menos una vez al mes (2023-2024).",
+          "topics": ["worship"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "El 83 % de los adultos cree en Dios o en un espíritu universal (2023-2024).",
+          "topics": ["worship"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "El 35 % de los adultos ya no tiene la religión en la que se crio (2023-2024).",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "La Convención Bautista del Sur es la denominación evangélica más grande. Cerca del 4 % de los adultos pertenece a ella, y el 3 % a la Iglesia Metodista Unida (2023-2024).",
+          "source": "pew-us-identity"
+        },
+        {
+          "text": "Unos 101 millones de personas en Estados Unidos no tenían religión en 2020: del 16 % de la población en 2010 se pasó al 30 %.",
+          "topics": ["growth"],
+          "source": "pew-global-change"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Por la Iglesia",
+          "text": "Da gracias a Dios por los millones que se reúnen cada domingo en todo Estados Unidos. Pide que su fe se vea en el amor a Dios y al prójimo."
+        },
+        {
+          "title": "Por quienes se han alejado",
+          "text": "Muchos que se criaron en la iglesia ya no van. Ora por amistades sinceras, una escucha paciente y un camino de vuelta a casa.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Por la unidad entre razas",
+          "text": "Recuerda a las Iglesias que se dividieron por la esclavitud y la segregación. Ora por arrepentimiento, justicia y una amistad que dure.",
+          "topics": ["unity", "peace"]
+        },
+        {
+          "title": "Por los jóvenes",
+          "text": "Ora por los niños, los estudiantes y los adultos jóvenes, para que conozcan a Jesús por sí mismos y encuentren iglesias que sepan su nombre."
+        },
+        {
+          "title": "Por los líderes",
+          "text": "Ora por sabiduría, honestidad y humildad para quienes gobiernan, y para que los cristianos que no coinciden en política se traten con gracia."
+        },
+        {
+          "title": "Por los recién llegados",
+          "text": "Ora por los inmigrantes y los refugiados, por las iglesias que los reciben y por las muchas congregaciones que ellos han iniciado.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Por el mundo",
+          "text": "Da gracias a Dios por los misioneros y las ofrendas enviados desde Estados Unidos. Pide que sirvan con humildad y aprendan de las iglesias a las que se unen.",
+          "topics": ["mission"]
+        }
+      ]
     }
   }
 }

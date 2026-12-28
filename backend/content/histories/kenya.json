@@ -485,5 +485,248 @@
         "source": "dacb-muge"
       }
     ]
+  },
+  "es": {
+    "summary": "Las primeras iglesias de la costa desaparecieron en un día. La fe volvió con un misionero de luto en 1844, y se extendió por medio de esclavos liberados, escuelas, avivamiento e Iglesias que los propios kenianos fundaron.",
+    "chapters": [
+      {
+        "period": "De 1598 a 1631",
+        "title": "Los primeros cristianos de Mombasa",
+        "photo": "mombasa-holy-ghost",
+        "passages": [
+          {
+            "text": "Los portugueses construyeron el Fuerte Jesús en Mombasa en la década de 1590, y en 1598 llegaron frailes agustinos para servirles y predicar a los africanos. En 1626 había unos 2000 cristianos en Mombasa.",
+            "sources": [
+              "unesco-fort-jesus",
+              "dacb-mombasa-martyrs"
+            ]
+          },
+          {
+            "text": "Su sultán era uno de ellos. A Yusuf lo habían llevado de niño a Goa, fue bautizado como Jerónimo y los portugueses lo pusieron en el trono. En agosto de 1631 se volvió contra ellos, tomó el fuerte y dejó el cristianismo.",
+            "sources": [
+              "dacb-kenya-survey",
+              "dacb-mombasa-martyrs"
+            ]
+          },
+          {
+            "text": "Ofreció perdonar la vida a quienes se hicieran musulmanes. Casi todos se negaron. Los Mártires de Mombasa son 288 personas, portuguesas y africanas, y entre ellas había 72 hombres africanos con sus esposas e hijos.",
+            "sources": [
+              "dacb-mombasa-martyrs"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1844 a 1874",
+        "title": "Un pequeño comienzo en Rabai",
+        "passages": [
+          {
+            "text": "Johann Ludwig Krapf, un alemán enviado por la Church Missionary Society, llegó a Mombasa en 1844. Su esposa Rosina y su bebé murieron a los pocos meses.",
+            "sources": [
+              "dacb-krapf"
+            ]
+          },
+          {
+            "text": "Johannes Rebmann se le unió en 1846, y construyeron una misión en Rabai, tierra adentro desde Mombasa.",
+            "sources": [
+              "dacb-rebmann"
+            ]
+          },
+          {
+            "text": "Pocas personas se unieron a ellos. El primero en ser bautizado fue Mringe, un hombre con discapacidad que estaba cerca de la muerte.",
+            "sources": [
+              "dacb-kenya-survey"
+            ]
+          },
+          {
+            "text": "Los dos hombres dejaron una huella más profunda en la lengua. Rebmann tradujo al suajili los Evangelios de Lucas y Juan, y el diccionario suajili de Krapf se imprimió en 1882, un año después de su muerte.",
+            "sources": [
+              "dacb-krapf",
+              "dacb-rebmann"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1864 a la década de 1890",
+        "title": "Esclavos liberados levantan una Iglesia",
+        "photo": "mombasa-memorial-cathedral",
+        "passages": [
+          {
+            "text": "La Marina británica sacaba a africanos de los barcos de esclavos y desembarcó a algunos en India, donde fueron a escuelas cristianas. Desde 1864 varios llegaron a Mombasa para ayudar a Rebmann.",
+            "sources": [
+              "dacb-price"
+            ]
+          },
+          {
+            "text": "En 1875 William Salter Price fundó Freretown, cerca de Mombasa, como hogar para personas liberadas de la esclavitud. La vida allí podía ser dura, y un superintendente de la misión fue acusado de hacer atar y azotar a personas. En 1888 empezó una clase para formar obreros africanos para la Iglesia.",
+            "sources": [
+              "dacb-price",
+              "dacb-kenya-survey",
+              "spu-history"
+            ]
+          },
+          {
+            "text": "El obispo James Hannington ordenó a dos diáconos africanos en Freretown.",
+            "sources": [
+              "dacb-hannington"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1895 a 1913",
+        "title": "Las misiones avanzan hacia el interior",
+        "photo": "nairobi-consolata",
+        "passages": [
+          {
+            "text": "La Africa Inland Mission llegó en 1895 con Peter Cameron Scott, que murió al año siguiente. Su base posterior estuvo en Kijabe.",
+            "sources": [
+              "aim-history",
+              "dacb-kenya-survey"
+            ]
+          },
+          {
+            "text": "Misioneros escoceses se establecieron en Thogoto, cerca de Kikuyu, después de un primer lugar insalubre. Los padres católicos del Espíritu Santo siguieron el ferrocarril hasta Nairobi en 1899.",
+            "sources": [
+              "dacb-watson",
+              "dacb-kenya-survey"
+            ]
+          },
+          {
+            "text": "Cuatro misioneros de la Consolata celebraron su primera misa en Tuthu en junio de 1902, en tierras que les dio el jefe Karũri wa Gakure.",
+            "sources": [
+              "consolata-karuri"
+            ]
+          },
+          {
+            "text": "En 1913 cuatro misiones protestantes se reunieron en Kikuyu para planear una federación, y compartieron la comunión. El obispo de Zanzíbar protestó con fuerza. El Consejo Nacional de Iglesias de Kenia sitúa sus comienzos en esa reunión.",
+            "sources": [
+              "ncck-history",
+              "dacb-weston"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1914 a la década de 1930",
+        "title": "Los kenianos fundan sus propias Iglesias",
+        "passages": [
+          {
+            "text": "En 1914 Johana Owalo formó en el oeste de Kenia la Nomiya Luo Mission, la primera Iglesia del país fundada por africanos.",
+            "sources": [
+              "dacb-kenya-survey"
+            ]
+          },
+          {
+            "text": "En 1929 misioneros escoceses pidieron a los cristianos kikuyus que declararan en público que rechazaban la circuncisión femenina, hoy conocida como mutilación genital femenina. Muchos vieron un ataque a su pueblo además de a la costumbre. La misión kikuyu perdió nueve décimas partes de sus miembros en un mes. A mediados de 1931 había recuperado cerca de un tercio de los que tenía antes.",
+            "sources": [
+              "dacb-watson"
+            ]
+          },
+          {
+            "text": "Padres kikuyus abrieron escuelas independientes en tierras que ellos mismos donaron, y junto a ellas crecieron iglesias independientes.",
+            "sources": [
+              "jah-aipca"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1937 a 1956",
+        "title": "Avivamiento y Mau Mau",
+        "passages": [
+          {
+            "text": "El Avivamiento de África Oriental, con su confesión pública de los pecados, celebró su primera reunión en Kabete en abril de 1937. En 1949 un encuentro allí reunió a varios miles de personas.",
+            "sources": [
+              "dacb-kariuki",
+              "cup-pilgrims"
+            ]
+          },
+          {
+            "text": "Durante el levantamiento Mau Mau contra el dominio británico, muchos cristianos del avivamiento se negaron a prestar su juramento y decían que pertenecían solo a Cristo. Algunos fueron asesinados por ello.",
+            "sources": [
+              "dacb-kariuki",
+              "jah-maumau"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1955 a hoy",
+        "title": "Una Iglesia keniana encuentra su voz",
+        "photo": "nairobi-basilica-interior",
+        "passages": [
+          {
+            "text": "En 1955 Festo Olang’ y Obadiah Kariuki fueron los primeros obispos anglicanos africanos de Kenia. Olang’ fue el primer arzobispo africano en 1970.",
+            "sources": [
+              "dacb-olang",
+              "dacb-kariuki"
+            ]
+          },
+          {
+            "text": "En 1963 Gaudencia Aoko, una profetisa luo, ayudó a iniciar Legio Maria, una Iglesia que se separó de los católicos. Diez años después Maurice Otunga fue el primer cardenal de Kenia.",
+            "sources": [
+              "dacb-kenya-survey",
+              "dacb-otunga"
+            ]
+          },
+          {
+            "text": "En los años de partido único, los líderes de las Iglesias estuvieron entre los pocos que se atrevieron a criticar al gobierno. El obispo Alexander Muge murió en un accidente de auto en agosto de 1990, días después de que un ministro lo amenazara de muerte. Muchos kenianos creen que fue asesinado. El ministro presbiteriano Timothy Njoya fue golpeado.",
+            "sources": [
+              "hrw-kenya-1992",
+              "dacb-muge",
+              "ncck-goons"
+            ]
+          },
+          {
+            "text": "El 2 de abril de 2015 hombres armados de al-Shabaab mataron a 148 personas, 142 de ellas estudiantes, en una universidad de Garissa. Testigos dijeron que los atacantes separaban a los cristianos. Un hombre de la zona dijo que uno de los guardias que mataron era musulmán.",
+            "sources": [
+              "hrw-garissa",
+              "hrw-garissa-2015",
+              "irf-kenya-2015"
+            ]
+          },
+          {
+            "text": "El censo de 2019 contó 40,4 millones de cristianos, cerca del 86 % de la población.",
+            "sources": [
+              "census-kenya-2019"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Johann Ludwig Krapf",
+        "years": "De 1810 a 1881",
+        "text": "El misionero alemán que empezó de nuevo en la costa en 1844 y elaboró un diccionario suajili.",
+        "source": "dacb-krapf"
+      },
+      {
+        "name": "Johana Owalo",
+        "years": "Principios del siglo XX",
+        "text": "Un antiguo seminarista católico que fundó la primera Iglesia de Kenia dirigida por africanos.",
+        "source": "dacb-kenya-survey"
+      },
+      {
+        "name": "Obadiah Kariuki",
+        "years": "Hacia 1902 a 1978",
+        "text": "Ayudó a organizar la primera reunión del avivamiento en Kabete y fue uno de los dos primeros obispos anglicanos africanos de Kenia.",
+        "source": "dacb-kariuki"
+      },
+      {
+        "name": "Maurice Otunga",
+        "years": "De 1923 a 2003",
+        "text": "El primer cardenal de Kenia. La Iglesia católica estudia si declararlo santo.",
+        "source": "vn-otunga"
+      },
+      {
+        "name": "Alexander Muge",
+        "years": "De 1948 a 1990",
+        "text": "El obispo anglicano de Eldoret, que alzó la voz por los pobres y contra la injusticia.",
+        "source": "dacb-muge"
+      }
+    ]
   }
 }

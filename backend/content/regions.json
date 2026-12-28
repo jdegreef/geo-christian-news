@@ -4,7 +4,8 @@
     "countries": ["algeria", "libya", "morocco", "sudan", "tunisia"],
     "languages": {
       "en": {"name": "North Africa", "finished": false},
-      "fr": {"name": "Afrique du Nord", "finished": false}
+      "fr": {"name": "Afrique du Nord", "finished": false},
+      "es": {"name": "África del Norte", "finished": false}
     }
   },
   "west-africa": {
@@ -12,7 +13,8 @@
     "countries": ["benin", "burkina-faso", "cape-verde", "gambia", "ghana", "guinea", "guinea-bissau", "ivory-coast", "liberia", "mali", "mauritania", "niger", "nigeria", "senegal", "sierra-leone", "togo"],
     "languages": {
       "en": {"name": "West Africa", "finished": false},
-      "fr": {"name": "Afrique de l’Ouest", "finished": false}
+      "fr": {"name": "Afrique de l’Ouest", "finished": false},
+      "es": {"name": "África occidental", "finished": false}
     }
   },
   "central-africa": {
@@ -20,7 +22,8 @@
     "countries": ["angola", "cameroon", "central-african-republic", "chad", "congo", "dr-congo", "equatorial-guinea", "gabon", "sao-tome-and-principe"],
     "languages": {
       "en": {"name": "Central Africa", "finished": false},
-      "fr": {"name": "Afrique centrale", "finished": false}
+      "fr": {"name": "Afrique centrale", "finished": false},
+      "es": {"name": "África central", "finished": false}
     }
   },
   "east-africa": {
@@ -28,7 +31,8 @@
     "countries": ["burundi", "comoros", "djibouti", "eritrea", "ethiopia", "kenya", "madagascar", "mauritius", "rwanda", "seychelles", "somalia", "south-sudan", "tanzania", "uganda"],
     "languages": {
       "en": {"name": "East Africa", "finished": false},
-      "fr": {"name": "Afrique de l’Est", "finished": false}
+      "fr": {"name": "Afrique de l’Est", "finished": false},
+      "es": {"name": "África oriental", "finished": false}
     }
   },
   "southern-africa": {
@@ -36,7 +40,8 @@
     "countries": ["botswana", "eswatini", "lesotho", "malawi", "mozambique", "namibia", "south-africa", "zambia", "zimbabwe"],
     "languages": {
       "en": {"name": "Southern Africa", "finished": false},
-      "fr": {"name": "Afrique australe", "finished": false}
+      "fr": {"name": "Afrique australe", "finished": false},
+      "es": {"name": "África austral", "finished": false}
     }
   },
   "middle-east": {
@@ -44,7 +49,8 @@
     "countries": ["bahrain", "egypt", "iran", "iraq", "israel", "jordan", "kuwait", "lebanon", "oman", "palestine", "qatar", "saudi-arabia", "syria", "turkey", "united-arab-emirates", "yemen"],
     "languages": {
       "en": {"name": "Middle East", "in_sentence": "the Middle East", "finished": false},
-      "fr": {"name": "Moyen-Orient", "finished": false}
+      "fr": {"name": "Moyen-Orient", "finished": false},
+      "es": {"name": "Oriente Medio", "finished": false}
     }
   },
   "central-asia-and-caucasus": {
@@ -52,7 +58,8 @@
     "countries": ["armenia", "azerbaijan", "georgia", "kazakhstan", "kyrgyzstan", "tajikistan", "turkmenistan", "uzbekistan"],
     "languages": {
       "en": {"name": "Central Asia and the Caucasus", "finished": false},
-      "fr": {"name": "Asie centrale et Caucase", "finished": false}
+      "fr": {"name": "Asie centrale et Caucase", "finished": false},
+      "es": {"name": "Asia central y el Cáucaso", "finished": false}
     }
   },
   "south-asia": {
@@ -60,7 +67,8 @@
     "countries": ["afghanistan", "bangladesh", "bhutan", "india", "maldives", "nepal", "pakistan", "sri-lanka"],
     "languages": {
       "en": {"name": "South Asia", "finished": false},
-      "fr": {"name": "Asie du Sud", "finished": false}
+      "fr": {"name": "Asie du Sud", "finished": false},
+      "es": {"name": "Asia meridional", "finished": false}
     }
   },
   "southeast-asia": {
@@ -68,7 +76,8 @@
     "countries": ["brunei", "cambodia", "indonesia", "laos", "malaysia", "myanmar", "philippines", "singapore", "thailand", "timor-leste", "vietnam"],
     "languages": {
       "en": {"name": "Southeast Asia", "finished": false},
-      "fr": {"name": "Asie du Sud-Est", "finished": false}
+      "fr": {"name": "Asie du Sud-Est", "finished": false},
+      "es": {"name": "Sudeste Asiático", "finished": false}
     }
   },
   "east-asia": {
@@ -76,7 +85,8 @@
     "countries": ["china", "hong-kong", "japan", "mongolia", "north-korea", "south-korea", "taiwan"],
     "languages": {
       "en": {"name": "East Asia", "finished": false},
-      "fr": {"name": "Asie de l’Est", "finished": false}
+      "fr": {"name": "Asie de l’Est", "finished": false},
+      "es": {"name": "Asia oriental", "finished": false}
     }
   },
   "northern-europe": {
@@ -84,7 +94,8 @@
     "countries": ["denmark", "estonia", "finland", "iceland", "ireland", "latvia", "lithuania", "norway", "sweden", "united-kingdom"],
     "languages": {
       "en": {"name": "Northern Europe", "finished": false},
-      "fr": {"name": "Europe du Nord", "finished": false}
+      "fr": {"name": "Europe du Nord", "finished": false},
+      "es": {"name": "Europa del Norte", "finished": false}
     }
   },
   "western-europe": {
@@ -92,7 +103,8 @@
     "countries": ["austria", "belgium", "france", "germany", "liechtenstein", "luxembourg", "monaco", "netherlands", "switzerland"],
     "languages": {
       "en": {"name": "Western Europe", "finished": false},
-      "fr": {"name": "Europe de l’Ouest", "finished": false}
+      "fr": {"name": "Europe de l’Ouest", "finished": false},
+      "es": {"name": "Europa occidental", "finished": false}
     }
   },
   "southern-europe": {
@@ -100,7 +112,8 @@
     "countries": ["albania", "andorra", "bosnia-and-herzegovina", "croatia", "cyprus", "greece", "italy", "kosovo", "malta", "montenegro", "north-macedonia", "portugal", "san-marino", "serbia", "slovenia", "spain", "vatican-city"],
     "languages": {
       "en": {"name": "Southern Europe", "finished": false},
-      "fr": {"name": "Europe du Sud", "finished": false}
+      "fr": {"name": "Europe du Sud", "finished": false},
+      "es": {"name": "Europa del Sur", "finished": false}
     }
   },
   "eastern-europe": {
@@ -108,7 +121,8 @@
     "countries": ["belarus", "bulgaria", "czechia", "hungary", "moldova", "poland", "romania", "russia", "slovakia", "ukraine"],
     "languages": {
       "en": {"name": "Eastern Europe", "finished": false},
-      "fr": {"name": "Europe de l’Est", "finished": false}
+      "fr": {"name": "Europe de l’Est", "finished": false},
+      "es": {"name": "Europa del Este", "finished": false}
     }
   },
   "north-america": {
@@ -116,7 +130,8 @@
     "countries": ["canada", "united-states"],
     "languages": {
       "en": {"name": "North America", "finished": false},
-      "fr": {"name": "Amérique du Nord", "finished": false}
+      "fr": {"name": "Amérique du Nord", "finished": false},
+      "es": {"name": "América del Norte", "finished": false}
     }
   },
   "mexico-and-central-america": {
@@ -124,7 +139,8 @@
     "countries": ["belize", "costa-rica", "el-salvador", "guatemala", "honduras", "mexico", "nicaragua", "panama"],
     "languages": {
       "en": {"name": "Mexico and Central America", "finished": false},
-      "fr": {"name": "Mexique et Amérique centrale", "finished": false}
+      "fr": {"name": "Mexique et Amérique centrale", "finished": false},
+      "es": {"name": "México y Centroamérica", "finished": false}
     }
   },
   "caribbean": {
@@ -132,7 +148,8 @@
     "countries": ["antigua-and-barbuda", "bahamas", "barbados", "cuba", "dominica", "dominican-republic", "grenada", "haiti", "jamaica", "puerto-rico", "st-kitts-and-nevis", "st-lucia", "st-vincent-and-grenadines", "trinidad-and-tobago"],
     "languages": {
       "en": {"name": "Caribbean", "in_sentence": "the Caribbean", "finished": false},
-      "fr": {"name": "Caraïbes", "finished": false}
+      "fr": {"name": "Caraïbes", "finished": false},
+      "es": {"name": "Caribe", "finished": false}
     }
   },
   "south-america": {
@@ -140,7 +157,8 @@
     "countries": ["argentina", "bolivia", "brazil", "chile", "colombia", "ecuador", "guyana", "paraguay", "peru", "suriname", "uruguay", "venezuela"],
     "languages": {
       "en": {"name": "South America", "finished": false},
-      "fr": {"name": "Amérique du Sud", "finished": false}
+      "fr": {"name": "Amérique du Sud", "finished": false},
+      "es": {"name": "América del Sur", "finished": false}
     }
   },
   "oceania": {
@@ -148,7 +166,8 @@
     "countries": ["australia", "fiji", "kiribati", "marshall-islands", "micronesia", "nauru", "new-zealand", "palau", "papua-new-guinea", "samoa", "solomon-islands", "tonga", "tuvalu", "vanuatu"],
     "languages": {
       "en": {"name": "Oceania", "finished": false},
-      "fr": {"name": "Océanie", "finished": false}
+      "fr": {"name": "Océanie", "finished": false},
+      "es": {"name": "Oceanía", "finished": false}
     }
   }
 }

@@ -1,7 +1,7 @@
 {
 	"$schema": "https://inlang.com/schema/project-settings",
 	"baseLocale": "en",
-	"locales": ["en", "fr"],
+	"locales": ["en", "fr", "es"],
 	"modules": ["./local-plugins/plugin-message-format.js"],
 	"plugin.inlang.messageFormat": { "pathPattern": "./messages/{locale}.json" }
 }

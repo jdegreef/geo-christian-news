@@ -15,6 +15,10 @@
       "fr": {
         "alt": "Un ciel orange et violet au-dessus d’un lac et d’une ville sombre à flanc de colline",
         "caption": "Lever de soleil sur Bukavu, au bord du lac Kivu"
+      },
+      "es": {
+        "alt": "Cielo naranja y morado sobre un lago y una ciudad oscura en la ladera",
+        "caption": "Amanecer sobre Bukavu, a orillas del lago Kivu"
       }
     },
     "focus": "50% 80%"
@@ -35,6 +39,10 @@
       "fr": {
         "alt": "Une cathédrale blanche aux toits verts très pentus et au dôme vert",
         "caption": "La cathédrale catholique de Bukavu"
+      },
+      "es": {
+        "alt": "Catedral blanca con tejados verdes empinados y una cúpula verde",
+        "caption": "La catedral católica de Bukavu"
       }
     }
   },
@@ -54,6 +62,10 @@
       "fr": {
         "alt": "Un prédicateur sur une scène bleue, face à une salle remplie de monde sur deux niveaux",
         "caption": "Une église comble à Kinshasa"
+      },
+      "es": {
+        "alt": "Un predicador en un escenario azul ante una sala llena de gente en dos niveles",
+        "caption": "Una iglesia llena en Kinsasa"
       }
     }
   },
@@ -73,6 +85,10 @@
       "fr": {
         "alt": "Une église en briques avec un dôme, des arcs et un haut clocher",
         "caption": "L’église orthodoxe Saint-Georges de Lubumbashi"
+      },
+      "es": {
+        "alt": "Iglesia de ladrillo con cúpula, arcos y un campanario alto",
+        "caption": "La iglesia ortodoxa de San Jorge en Lubumbashi"
       }
     }
   },
@@ -92,6 +108,10 @@
       "fr": {
         "alt": "Des personnes assises sur des chaises orange face à un prédicateur, vues de dos",
         "caption": "Un culte du dimanche à Lingwala, Kinshasa"
+      },
+      "es": {
+        "alt": "Personas sentadas en sillas naranjas frente a un predicador, vistas de espaldas",
+        "caption": "Un culto dominical en Lingwala, Kinsasa"
       }
     }
   },
@@ -111,6 +131,10 @@
       "fr": {
         "alt": "Des personnes rassemblées devant une simple église blanche surmontée d’une croix",
         "caption": "Une paroisse catholique à Kinshasa"
+      },
+      "es": {
+        "alt": "Gente reunida delante de una sencilla iglesia blanca con una cruz en el tejado",
+        "caption": "Una parroquia católica en Kinsasa"
       }
     }
   },
@@ -130,6 +154,10 @@
       "fr": {
         "alt": "Une église jaune avec une croix et des vitraux colorés",
         "caption": "Une église baptiste à Kintambo, Kinshasa"
+      },
+      "es": {
+        "alt": "Iglesia amarilla con una cruz y ventanas de vidrio de colores",
+        "caption": "Una iglesia bautista en Kintambo, Kinsasa"
       }
     }
   },
@@ -149,6 +177,10 @@
       "fr": {
         "alt": "Des centaines de toits de tôle colorés couvrent une colline",
         "caption": "Les toits du nord de Bukavu"
+      },
+      "es": {
+        "alt": "Cientos de tejados metálicos de colores cubren una ladera",
+        "caption": "Tejados en el norte de Bukavu"
       }
     }
   },
@@ -168,6 +200,10 @@
       "fr": {
         "alt": "Une église basse en briques et blanche au bord d’une grande cour de terre",
         "caption": "La cathédrale anglicane de Bukavu"
+      },
+      "es": {
+        "alt": "Iglesia baja de ladrillo y blanco junto a un amplio patio de tierra",
+        "caption": "La catedral anglicana de Bukavu"
       }
     }
   },
@@ -187,6 +223,10 @@
       "fr": {
         "alt": "Un arbre penché dans de hautes herbes vertes sous un vaste ciel nuageux",
         "caption": "Prairie à Bombo-Lumene, près de Kinshasa"
+      },
+      "es": {
+        "alt": "Un árbol torcido entre hierba verde alta bajo un amplio cielo nublado",
+        "caption": "Pradera en Bombo-Lumene, cerca de Kinsasa"
       }
     }
   }

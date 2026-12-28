@@ -15,6 +15,10 @@
       "fr": {
         "alt": "Église blanche moderne devant une large place pavée",
         "caption": "L’église de Parumala, au Kerala"
+      },
+      "es": {
+        "alt": "Iglesia blanca moderna con una amplia plaza pavimentada delante",
+        "caption": "La iglesia de Parumala, en Kerala"
       }
     },
     "focus": "76% 50%"
@@ -35,6 +39,10 @@
       "fr": {
         "alt": "Intérieur d’église avec un plafond de bois voûté et des rangées de bancs",
         "caption": "L’intérieur de la basilique San Thome à Chennai"
+      },
+      "es": {
+        "alt": "Interior de una iglesia con techo de madera curvo e hileras de bancos",
+        "caption": "Interior de la basílica de San Thome, en Chennai"
       }
     }
   },
@@ -54,6 +62,10 @@
       "fr": {
         "alt": "Des personnes vues de dos sur des bancs, sous des arcs blancs et dorés",
         "caption": "Des fidèles en prière dans la basilique Notre-Dame des Douleurs"
+      },
+      "es": {
+        "alt": "Personas vistas de espaldas en los bancos bajo arcos blancos y dorados",
+        "caption": "Personas oran en la basílica de Nuestra Señora de los Dolores"
       }
     }
   },
@@ -73,6 +85,10 @@
       "fr": {
         "alt": "Église blanche avec une cloche, au-dessus d’un escalier en zigzag",
         "caption": "L’église Notre-Dame de l’Immaculée-Conception à Panaji"
+      },
+      "es": {
+        "alt": "Iglesia blanca con una campana sobre una escalinata en zigzag",
+        "caption": "La iglesia de Nuestra Señora de la Inmaculada Concepción, en Panaji"
       }
     }
   },
@@ -92,6 +108,10 @@
       "fr": {
         "alt": "Hauts vitraux au-dessus d’un mur d’autel sculpté",
         "caption": "L’intérieur de la cathédrale Saint-Paul à Calcutta"
+      },
+      "es": {
+        "alt": "Altos vitrales sobre un retablo tallado",
+        "caption": "Interior de la catedral de San Pablo, en Calcuta"
       }
     }
   },
@@ -111,6 +131,10 @@
       "fr": {
         "alt": "Grand bâtiment d’hôpital au bord d’une rue animée",
         "caption": "L’hôpital baptiste de Bangalore"
+      },
+      "es": {
+        "alt": "Gran edificio de hospital junto a una calle concurrida",
+        "caption": "El hospital bautista de Bangalore"
       }
     }
   },
@@ -130,6 +154,10 @@
       "fr": {
         "alt": "Grande cathédrale de pierre avec une haute tour carrée",
         "caption": "La cathédrale de Medak, en Inde"
+      },
+      "es": {
+        "alt": "Gran catedral de piedra con una alta torre cuadrada",
+        "caption": "La catedral de Medak, en India"
       }
     }
   },
@@ -149,6 +177,10 @@
       "fr": {
         "alt": "Église de pierre avec une tour carrée et des volets verts",
         "caption": "L’église Mateer Memorial à Thiruvananthapuram, au Kerala"
+      },
+      "es": {
+        "alt": "Iglesia de piedra con una torre cuadrada y contraventanas verdes",
+        "caption": "La iglesia Mateer Memorial en Thiruvananthapuram, Kerala"
       }
     }
   },
@@ -168,6 +200,10 @@
       "fr": {
         "alt": "Église blanche avec des colonnes et une croix rouge",
         "caption": "L’église Saint-Barthélemy à Mysore"
+      },
+      "es": {
+        "alt": "Iglesia blanca con columnas y una cruz roja",
+        "caption": "La iglesia de San Bartolomé, en Mysore"
       }
     }
   },
@@ -187,6 +223,10 @@
       "fr": {
         "alt": "Tour d’une cathédrale de pierre claire, avec une horloge",
         "caption": "La tour de la cathédrale Saint-Paul à Calcutta"
+      },
+      "es": {
+        "alt": "Torre de una catedral de piedra clara con un reloj",
+        "caption": "La torre de la catedral de San Pablo, en Calcuta"
       }
     }
   },
@@ -206,6 +246,10 @@
       "fr": {
         "alt": "Route courbe en bord de mer, avec des lumières vives et des tours la nuit",
         "caption": "Marine Lines à Mumbai, en Inde, la nuit"
+      },
+      "es": {
+        "alt": "Avenida curva junto al mar con luces y torres de la ciudad de noche",
+        "caption": "Marine Lines, en Mumbai, India, de noche"
       }
     }
   },
@@ -225,6 +269,10 @@
       "fr": {
         "alt": "Lac de montagne bleu au pied de pentes brunes et de nuages blancs",
         "caption": "Le lac Chandra Taal, dans l’Himachal Pradesh"
+      },
+      "es": {
+        "alt": "Lago azul de montaña bajo laderas marrones y nubes blancas",
+        "caption": "El lago Chandra Taal, en Himachal Pradesh"
       }
     }
   }
