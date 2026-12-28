@@ -5,6 +5,7 @@
     "egypt"
   ],
   "tradition": "oriental-orthodox",
+  "photo": "archive/athanasius-icon",
   "languages": {
     "en": {
       "title": "Athanasius of Alexandria",
@@ -37,6 +38,13 @@
           ]
         },
         {
+          "label": "Exiled",
+          "text": "At least five times, for 17 years in all",
+          "sources": [
+            "vatican-athanasius"
+          ]
+        },
+        {
           "label": "Known for",
           "text": "On the Incarnation and The Life of Anthony",
           "sources": [
@@ -46,40 +54,85 @@
       ],
       "sections": [
         {
-          "title": "A young man at a great council",
+          "title": "The bishop’s secretary",
           "passages": [
             {
-              "text": "Athanasius grew up in Alexandria. Bishop Alexander took him into his household and made him his secretary and deacon. Some of his teachers had been killed in the persecution of 311.",
+              "text": "Athanasius grew up in Alexandria, and knew his Bible well. Some of his teachers were killed in the persecution of 311. A year later Bishop Alexander took him into his household, where he lived like a son and became the bishop’s secretary and deacon.",
               "sources": [
                 "dacb-athanasius"
               ]
             },
             {
-              "text": "He went with his bishop to the Council of Nicaea in 325. The council answered Arius, an Alexandrian priest who taught that the Son of God was a created being. Athanasius probably had no great part in the debate, but he gave the rest of his life to defending its answer.",
+              "text": "A priest in the same city, Arius, was teaching that the Son of God was a created being, more than a man but less than God. Alexander called the bishops of Egypt and Libya together, and they condemned the teaching. The quarrel spread all the same.",
+              "sources": [
+                "vatican-nicaea",
+                "vatican-athanasius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A young man at a great council",
+          "photo": "archive/council-of-nicaea-icon",
+          "passages": [
+            {
+              "text": "He went with his bishop to the Council of Nicaea in 325. As a deacon he probably had no great part in the debate. But he gave the rest of his life to defending its answer: that the Son is “of the same substance” as the Father.",
               "sources": [
                 "vatican-athanasius",
+                "dacb-athanasius"
+              ]
+            },
+            {
+              "text": "A story is told of Alexander’s last hours. The dying bishop called for Athanasius, who was away. He said that Athanasius thought he had escaped, but would not. Seven weeks later, in 328, Athanasius was bishop. He was barely thirty.",
+              "sources": [
                 "dacb-athanasius"
               ]
             }
           ]
         },
         {
-          "title": "Against the world",
+          "title": "Five exiles",
           "passages": [
             {
-              "text": "He became bishop of Alexandria in 328. The quarrel over Arius had not ended, and emperors took sides in it. Between 336 and 366 Athanasius had to leave his city at least five times, and he spent 17 years in exile.",
+              "text": "The council had not ended the quarrel. Constantine came to want peace more than precision, and Arius was welcomed back. Athanasius would not have him. In 336 the emperor banished him to Trier, in what is now Germany. The charge was that he had tried to stop the ships that carried Egypt’s grain.",
               "sources": [
+                "dacb-athanasius",
                 "vatican-athanasius"
               ]
             },
             {
-              "text": "People later summed him up in a Latin phrase, Athanasius contra mundum: Athanasius against the world.",
+              "text": "When Constantine died he came home, and was driven out again. This time he went to Rome, where Bishop Julius took his side. It was seven years before he saw Alexandria again. The crowds that met him in 346 were overjoyed.",
               "sources": [
                 "dacb-athanasius"
               ]
             },
             {
-              "text": "He could be hard on opponents. One modern biography says he treated a rival Egyptian group, the Meletians, harshly, and they complained of him to the emperor.",
+              "text": "Ten years of peace followed. Then the emperor Constantius set out to break him. He pressed the bishops of the West to condemn Athanasius, and exiled those who refused, among them the bishop of Rome. Soldiers came for Athanasius in his own church. He slipped past them, and vanished into the desert.",
+              "sources": [
+                "dacb-athanasius"
+              ]
+            },
+            {
+              "text": "Two shorter exiles came later, under the emperors Julian and Valens. In all he spent 17 years away. People summed him up in a Latin phrase, Athanasius contra mundum: Athanasius against the world.",
+              "sources": [
+                "dacb-athanasius",
+                "vatican-athanasius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A hard man",
+          "passages": [
+            {
+              "text": "He could be harsh. One modern biography says he treated a rival Egyptian group, the Meletians, like a tyrant, and they took a long list of complaints to the emperor. Pope Benedict XVI, who admired him, also said that his firmness was at times harsh.",
+              "sources": [
+                "dacb-athanasius",
+                "vatican-athanasius"
+              ]
+            },
+            {
+              "text": "He also knew how to win ordinary people. He even preached in Coptic.",
               "sources": [
                 "dacb-athanasius"
               ]
@@ -90,13 +143,39 @@
           "title": "What he wrote",
           "passages": [
             {
-              "text": "On the Incarnation explains why God became human. In Jesus, he said, God has made himself known and has broken the power of death, like straw in a fire.",
+              "text": "On the Incarnation explains why God became human. In Jesus, he said, God has made himself known, and has destroyed death like straw in a fire. Its best-known sentence says that the Word became man so that we might become like God. Scholars disagree about its date. Some think he wrote it as a very young man, others as late as the 360s.",
+              "sources": [
+                "vatican-athanasius",
+                "dacb-athanasius"
+              ]
+            },
+            {
+              "text": "For him this was never a quarrel about words. If the Son is not truly God, he argued, then in meeting Jesus we have not met God, and we have not been saved.",
+              "sources": [
+                "vatican-athanasius",
+                "vatican-nicaea"
+              ]
+            },
+            {
+              "text": "Each year he sent a letter to the churches of Egypt to tell them the date of Easter and to encourage them. About 30 of these letters are known.",
+              "sources": [
+                "vatican-athanasius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The hermit’s friend",
+          "photo": "archive/monastery-of-st-anthony",
+          "passages": [
+            {
+              "text": "Antony of Egypt was his friend. When the old hermit died, he left Athanasius a sheepskin, and a cloak that Athanasius had once given him.",
               "sources": [
                 "vatican-athanasius"
               ]
             },
             {
-              "text": "His Life of Anthony told the story of a hermit in the Egyptian desert. It was soon translated into Latin, and helped to spread the monastic life in East and West. Augustine of Hippo wrote in his Confessions of two officials whose lives it changed.",
+              "text": "Soon after, while he was hiding with monks in the desert, Athanasius wrote the Life of Anthony. It was quickly translated into Latin, and helped to spread the monastic life in East and West. Augustine of Hippo wrote of two officials whose lives it changed.",
               "sources": [
                 "vatican-athanasius"
               ]
@@ -105,17 +184,24 @@
         },
         {
           "title": "A bishop for Ethiopia",
+          "photo": "archive/ezana-stone",
           "passages": [
             {
-              "text": "When Frumentius came from Aksum to ask for a bishop, Athanasius consecrated Frumentius himself. For some sixteen centuries afterwards, the Ethiopian church received its bishops from Alexandria.",
+              "text": "When Frumentius came from Aksum to ask for a bishop, Athanasius consecrated Frumentius himself. For some sixteen centuries afterwards, the Ethiopian Orthodox Tewahedo Church received its bishops from Alexandria.",
               "sources": [
                 "dacb-frumentius"
+              ]
+            },
+            {
+              "text": "He died in 373, at home, with his cause not yet won. Eight years later a second great council, at Constantinople, confirmed the faith he had defended.",
+              "sources": [
+                "vatican-athanasius",
+                "vatican-nicaea"
               ]
             }
           ]
         }
       ]
     }
-  },
-  "photo": "egypt/cairo-st-marks-cathedral"
+  }
 }

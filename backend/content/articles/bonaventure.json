@@ -1,0 +1,127 @@
+{
+  "kind": "person",
+  "year": 1217,
+  "countries": [
+    "italy",
+    "france"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/bonaventure-c",
+  "languages": {
+    "en": {
+      "title": "Bonaventure",
+      "names": [
+        "Saint Bonaventure"
+      ],
+      "summary": "The scholar who held the Franciscans together, and wrote the life of Francis.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Probably 1217, Bagnoregio, Italy",
+          "sources": [
+            "vatican-bonaventure"
+          ]
+        },
+        {
+          "label": "Became a Franciscan",
+          "text": "About 1243, Paris",
+          "sources": [
+            "vatican-bonaventure"
+          ]
+        },
+        {
+          "label": "Led the order",
+          "text": "1257 to 1274",
+          "sources": [
+            "vatican-bonaventure"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1274, during the Council of Lyons",
+          "sources": [
+            "vatican-bonaventure"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The sick child",
+          "passages": [
+            {
+              "text": "His name was Giovanni. When he was a boy he fell so ill that his father, a doctor, gave up hope. His mother prayed to Francis of Assisi, who had been declared a saint not long before, and the boy recovered. He never forgot it.",
+              "sources": [
+                "vatican-bonaventure"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Fishermen and scholars",
+          "passages": [
+            {
+              "text": "He went to study in Paris, and saw how the friars there lived. In about 1243 he joined them and took the name Bonaventure.",
+              "sources": [
+                "vatican-bonaventure"
+              ]
+            },
+            {
+              "text": "What drew him, he wrote later, was that the story of the Franciscans was like the story of the church. The church had begun with simple fishermen, and wise teachers had come afterwards. So it was with the brothers of Francis. It showed him that this was the work of Christ, and not of clever men.",
+              "sources": [
+                "vatican-bonaventure"
+              ]
+            },
+            {
+              "text": "He became one of the great teachers of Paris, in the same years as Thomas Aquinas. Some professors there did not think that friars should teach, or even that their way of life was a proper one. He wrote a book in reply.",
+              "sources": [
+                "vatican-bonaventure",
+                "ct-aquinas"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Thirty thousand brothers",
+          "passages": [
+            {
+              "text": "In 1257 he had to give up teaching, because the Franciscans chose him to lead them. There were more than 30,000 by then, all over the West, with missionaries as far away as Beijing. They did not agree about what Francis had wanted, and they might have split.",
+              "sources": [
+                "vatican-bonaventure"
+              ]
+            },
+            {
+              "text": "He gathered their rules into one text. But he knew that rules would not be enough, and that they needed to love the same thing. So he collected papers, talked to people who had known Francis, and wrote his life. In 1263 the order declared it the truest picture of its founder.",
+              "sources": [
+                "vatican-bonaventure"
+              ]
+            },
+            {
+              "text": "For Bonaventure, Francis was above all a man who looked for Christ with his whole heart.",
+              "sources": [
+                "vatican-bonaventure"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "East and West",
+          "passages": [
+            {
+              "text": "In 1273 the pope made him a cardinal and asked him to prepare a council at Lyons. It was meant to heal the break with the Greek church, the East-West Schism. He worked hard at it, and died before the council was over.",
+              "sources": [
+                "vatican-bonaventure"
+              ]
+            },
+            {
+              "text": "Someone who knew him wrote that everyone who saw him loved him.",
+              "sources": [
+                "vatican-bonaventure"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "kind": "person",
+  "year": 1781,
+  "countries": [
+    "india",
+    "iran",
+    "united-kingdom"
+  ],
+  "tradition": "anglican",
+  "photo": "archive/henry-martyn",
+  "languages": {
+    "en": {
+      "title": "Henry Martyn",
+      "summary": "The brilliant student who put the New Testament into Urdu and Persian, and died at 31.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1781, Truro, England",
+          "sources": [
+            "bu-martyn"
+          ]
+        },
+        {
+          "label": "In India",
+          "text": "From 1806",
+          "sources": [
+            "bu-martyn"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1812, Tokat, in what is now Turkey",
+          "sources": [
+            "bu-martyn"
+          ]
+        },
+        {
+          "label": "Translated",
+          "text": "The New Testament into Urdu and Persian",
+          "sources": [
+            "bu-martyn"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The shadow",
+          "passages": [
+            {
+              "text": "Henry Martyn went to Cambridge to study mathematics, and in 1801 came out first in the whole university. He had got what he most wanted, he said, and was surprised to find that he had grasped a shadow.",
+              "sources": [
+                "bu-martyn",
+                "smith-martyn"
+              ]
+            },
+            {
+              "text": "By then he had come to faith, helped by his sister and by the preacher Charles Simeon. He read about David Brainerd, who had worn himself out among the native peoples of America. He gave up his plan to be a lawyer.",
+              "sources": [
+                "bu-martyn"
+              ]
+            },
+            {
+              "text": "He was in love with a woman in Cornwall, Lydia Grenfell. She would not go with him.",
+              "sources": [
+                "bu-martyn",
+                "smith-martyn"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Now let me burn out for God",
+          "passages": [
+            {
+              "text": "He sailed for India as a chaplain to the East India Company. The voyage took 305 days, and he spent it learning Urdu and Bengali. In India he wrote in his journal that he had lived to little purpose until then. “Now let me burn out for God.”",
+              "sources": [
+                "bu-martyn",
+                "smith-martyn"
+              ]
+            },
+            {
+              "text": "Many of the British there did not like him. He would not treat Indians as inferior, and he respected their culture.",
+              "sources": [
+                "bu-martyn"
+              ]
+            },
+            {
+              "text": "Working with Indian and Persian scholars, he translated the New Testament into Urdu, and began on Persian and Arabic. He read everything he could find about Islam, because he did not want to speak in ignorance.",
+              "sources": [
+                "bu-martyn"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A year in Persia",
+          "passages": [
+            {
+              "text": "He was dying of tuberculosis. In 1811 he went to Shiraz in Persia, now Iran, to put his translation right among people who spoke the language. Muslim scholars came to argue with him about faith, and he wrote replies to them, though he disliked such contests.",
+              "sources": [
+                "bu-martyn",
+                "smith-martyn"
+              ]
+            },
+            {
+              "text": "Once a crowd at the royal camp told him to say that Muhammad was the prophet of God. He answered that God is God, and Jesus is the Son of God. They rose up in anger, but let him go. His New Testament was later put into the hands of the shah by the British ambassador.",
+              "sources": [
+                "smith-martyn",
+                "bu-martyn"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Among the Armenians",
+          "passages": [
+            {
+              "text": "He set out for home overland, 1,300 miles to Constantinople. He got as far as Tokat, and died there in October 1812. Armenian Christians buried him. He had long admired their ancient church.",
+              "sources": [
+                "smith-martyn",
+                "bu-martyn"
+              ]
+            },
+            {
+              "text": "He had been a missionary for six years. His Persian New Testament went on without him.",
+              "sources": [
+                "bu-martyn"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -20,9 +20,10 @@
       "facts": [
         {
           "label": "Born",
-          "text": "About 1807, Osogun, in what is now Nigeria",
+          "text": "About 1807, or about 1810, Osogun, in what is now Nigeria",
           "sources": [
-            "bu-crowther"
+            "bu-crowther",
+            "dacb-crowther-e"
           ]
         },
         {
@@ -41,6 +42,13 @@
           ]
         },
         {
+          "label": "Wife",
+          "text": "Susan Thompson, born Asano",
+          "sources": [
+            "dacb-crowther-e"
+          ]
+        },
+        {
           "label": "Known for",
           "text": "The Yoruba Bible and the Niger Mission",
           "sources": [
@@ -50,48 +58,83 @@
       ],
       "sections": [
         {
-          "title": "Captured and freed",
+          "title": "The morning of the raid",
           "passages": [
             {
-              "text": "Ajayi was about 13 when raiders took him from his town. He was sold several times and put on a Portuguese slave ship. The British navy stopped the ship and set the captives free in Sierra Leone.",
+              "text": "Ajayi was about 13. His family was having breakfast when raiders surrounded the town and set it on fire. He later wrote of women running through thorn bushes with babies on their backs, and of ropes thrown round people’s necks. He, his mother and his sisters were caught. He never saw his father again.",
               "sources": [
-                "bu-crowther"
-              ]
-            },
-            {
-              "text": "He later said that 102 of the 189 people on the slave ship died when it was wrecked in the fight.",
-              "sources": [
+                "ct-crowther",
                 "dacb-crowther-e"
               ]
             },
             {
-              "text": "There he went to school, became a Christian, and took the name of an English clergyman, Samuel Crowther. He was one of the first students at Fourah Bay, and was ordained in 1843.",
+              "text": "He was sold several times, once in exchange for a horse, and once for tobacco and wine. He came close to despair. At last he was put on a Portuguese slave ship near Lagos.",
               "sources": [
-                "bu-crowther"
+                "dacb-crowther-e",
+                "ct-crowther"
               ]
             },
             {
-              "text": "In 1841 he joined an expedition up the river Niger. Of its 45 Europeans, 40 died of malaria. A missionary on board urged the Church Missionary Society to send Africans to preach to their own people.",
+              "text": "The British navy attacked the ship before it had been a day at sea. Ajayi later said that 102 of the 189 enslaved people on board died in the wreck. He was taken to Sierra Leone, and set free.",
               "sources": [
+                "ct-crowther",
                 "dacb-crowther-e"
               ]
             }
           ]
         },
         {
-          "title": "Going home",
-          "photo": "archive/crowther-bible-and-glasses",
+          "title": "A new name",
           "passages": [
             {
-              "text": "He helped to begin a mission at Abeokuta, among his own people. He found relatives he had lost, and his mother and sister became Christians through him.",
+              "text": "Within six months he could read the New Testament. In 1825 he was baptised, and took the name of an English clergyman, Samuel Crowther. He was among the first students at Fourah Bay College. He married Asano, who had also been freed from slavery and was baptised as Susan. They were together for about 50 years.",
               "sources": [
+                "dacb-crowther-e"
+              ]
+            },
+            {
+              "text": "In 1841 he joined an expedition up the river Niger. Of its 45 Europeans, 40 died of malaria. J. F. Schön, the missionary beside him, urged the Church Missionary Society to send Africans to preach to their own people. Crowther was ordained in 1843.",
+              "sources": [
+                "dacb-crowther-e",
                 "bu-crowther"
               ]
             },
             {
-              "text": "His part in making the Yoruba Bible was crucial. It set a new standard for African translations.",
+              "text": "When he first led worship in Yoruba, in Freetown, he said he felt like a baby just learning to speak his mother’s language. At the end the whole church called out “ke oh sheh”: so be it.",
               "sources": [
+                "ct-crowther"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Going home",
+          "photo": "nigeria/abeokuta-st-peters",
+          "passages": [
+            {
+              "text": "He helped to begin a mission at Abeokuta, among his own people. Within weeks of arriving he learned that his mother and sisters were alive in a village nearby. They had been apart for 25 years. At first, he wrote, they could only sit and look at each other. His mother was one of the first people baptised there, and she took the name Hannah, the mother of Samuel in the Bible.",
+              "sources": [
+                "dacb-crowther-e",
+                "ct-crowther"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Bible in Yoruba",
+          "photo": "archive/crowther-bible-and-glasses",
+          "passages": [
+            {
+              "text": "Crowther settled how Yoruba should be written, and wrote a grammar and a word list. His part in making the Yoruba Bible was crucial, and it set a new standard for African translations.",
+              "sources": [
+                "dacb-crowther-e",
                 "bu-crowther"
+              ]
+            },
+            {
+              "text": "A fire at his house in Lagos once destroyed eleven years of notes on Yoruba words and proverbs, and pages of the first books of the Bible with them. He started again.",
+              "sources": [
+                "dacb-crowther-e"
               ]
             },
             {
@@ -108,28 +151,59 @@
           "photo": "archive/crowther-with-missionaries",
           "passages": [
             {
-              "text": "From 1857 he led a mission along the river Niger in which every worker was African. In 1864 he was made a bishop. He looked for friendly ways to talk with Muslims about faith, at a time when few missionaries did.",
+              "text": "From 1857 he led a mission along the river Niger in which every worker was African. Henry Venn, who ran the society in London, dreamed of African churches that paid for, led and spread themselves. He wanted Crowther as bishop.",
               "sources": [
-                "bu-crowther"
+                "bu-crowther",
+                "ct-crowther"
               ]
-            }
-          ]
-        },
-        {
-          "title": "An unjust ending",
-          "passages": [
+            },
             {
-              "text": "In the 1880s young European missionaries took over. They accused his staff, suspended several of them, and pulled the mission apart. Some of the charges had substance, but one of the men involved later called what was done to the bishop a cruel but unavoidable wrong.",
+              "text": "A white colleague, Henry Townsend, campaigned against it, and said that Africans would never respect a Black bishop. Crowther himself said he was not worthy. Venn begged him. On 29 June 1864 he was made a bishop in Canterbury Cathedral, before a crowd too big for the building. The captain who had freed him from the slave ship was there.",
+              "sources": [
+                "dacb-crowther-e",
+                "ct-crowther"
+              ]
+            },
+            {
+              "text": "He looked for friendly ways to talk with Muslims about faith, at a time when few missionaries did. He opened schools, spoke out against the killing of twins, and trained carpenters and masons.",
               "sources": [
                 "bu-crowther",
                 "dacb-crowther-e"
               ]
             },
             {
-              "text": "Crowther died in 1891, and a European took his place. Part of his mission in the Niger Delta carried on under his son. Even his critics never doubted his sincerity.",
+              "text": "In 1867 a chief held him prisoner and asked for a ransom of 200 slaves. Crowther said he would rather die than see one more person enslaved for him. A British official was killed in the rescue.",
               "sources": [
-                "bu-crowther",
-                "dacb-crowther-e"
+                "dacb-crowther-e",
+                "ct-crowther"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "An unjust ending",
+          "photo": "archive/crowther-and-dandeson",
+          "passages": [
+            {
+              "text": "Venn died, and the mood in London changed. In the 1880s young European missionaries took over. They accused the African staff of trading, drinking and worse. Some charges were true: a servant girl had been beaten to death, and those responsible were sent to prison. Others were hearsay. The report went to London before Crowther had seen it.",
+              "sources": [
+                "dacb-crowther-e",
+                "ct-crowther",
+                "bu-crowther"
+              ]
+            },
+            {
+              "text": "Most of his African colleagues were dismissed. Crowther died of a stroke in 1891, and a European took his place. There was no other African Anglican bishop until 1952.",
+              "sources": [
+                "ct-crowther",
+                "bu-crowther"
+              ]
+            },
+            {
+              "text": "Many African Christians were outraged. Churches in the Niger Delta formed a pastorate of their own, led by his son Dandeson. One of the young missionaries later repented of his hasty judgement. Even Crowther’s critics never doubted his goodness.",
+              "sources": [
+                "ct-crowther",
+                "bu-crowther"
               ]
             }
           ]

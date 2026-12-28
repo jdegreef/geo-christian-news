@@ -1,0 +1,118 @@
+{
+  "kind": "person",
+  "year": 1861,
+  "countries": [
+    "zimbabwe",
+    "mozambique",
+    "south-africa"
+  ],
+  "tradition": "anglican",
+  "photo": "archive/harare-cathedral",
+  "languages": {
+    "en": {
+      "title": "Bernard Mizeki",
+      "summary": "The labourer from Mozambique who would not leave his people when he was told to run.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Mozambique",
+          "sources": [
+            "dacb-mizeki"
+          ]
+        },
+        {
+          "label": "Baptised",
+          "text": "1886, Cape Town",
+          "sources": [
+            "dacb-mizeki"
+          ]
+        },
+        {
+          "label": "Killed",
+          "text": "18 June 1896, in what is now Zimbabwe",
+          "sources": [
+            "dacb-mizeki"
+          ]
+        },
+        {
+          "label": "Remembered",
+          "text": "By pilgrims each June",
+          "sources": [
+            "dacb-mizeki"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Night school",
+          "passages": [
+            {
+              "text": "Bernard Mizeki was about twelve when he left Mozambique for Cape Town. For ten years he worked for white settlers by day and went home to the slums at night. Many men in his place drank to forget. He did not. He went to an Anglican night school instead.",
+              "sources": [
+                "dacb-mizeki"
+              ]
+            },
+            {
+              "text": "He turned out to have a gift for languages. He learned English, Dutch, French and eight African languages, and was asked to help to translate the Bible. In 1886 he was baptised.",
+              "sources": [
+                "dacb-mizeki"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mangwende’s neighbour",
+          "passages": [
+            {
+              "text": "In 1891 he went inland with an English bishop, to the Shona people of what is now Zimbabwe. He was a lay teacher, not a priest. He built his mission near the home of a great chief, Mangwende.",
+              "sources": [
+                "dacb-mizeki"
+              ]
+            },
+            {
+              "text": "His days had a simple pattern. He prayed, worked in his garden, studied the language and got to know his neighbours. He opened a school, and people came to faith.",
+              "sources": [
+                "dacb-mizeki"
+              ]
+            },
+            {
+              "text": "He respected what the Shona believed. They prayed to one high God, Mwari, and he saw in that something close to his own faith. But he also cut down trees in a grove that was sacred to the spirits of their ancestors, and carved crosses on others. The religious leaders were angry.",
+              "sources": [
+                "dacb-mizeki"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The warning",
+          "passages": [
+            {
+              "text": "In 1896 the Shona rose against British rule. African Christians were seen as helpers of the Europeans. Mizeki was told to flee. He would not leave the people in his care.",
+              "sources": [
+                "dacb-mizeki"
+              ]
+            },
+            {
+              "text": "On the night of 18 June he was speared outside his hut. His wife and a friend ran to find food and blankets. From a distance, they said, they saw a bright white light on the hill and heard a rushing wind. When they came back his body was gone.",
+              "sources": [
+                "dacb-mizeki"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The pilgrims",
+          "passages": [
+            {
+              "text": "The place where he died has become holy ground, for Catholics as well as Protestants. Each year on the day of his death, pilgrims come from many parts of southern Africa to pray there.",
+              "sources": [
+                "dacb-mizeki"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

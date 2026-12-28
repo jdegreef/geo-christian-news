@@ -8,20 +8,27 @@
   "languages": {
     "en": {
       "title": "Pandita Ramabai",
-      "names": [],
       "summary": "The Hindu scholar who became a Christian, spoke up for India’s widows, and opened a home that sheltered some 2,000 people.",
       "finished": false,
       "facts": [
         {
           "label": "Born",
-          "text": "1858",
+          "text": "23 April 1858, near Karkal, in south-west India",
           "sources": [
-            "bu-ramabai"
+            "ct-ramabai-guru"
           ]
         },
         {
           "label": "Died",
-          "text": "1922",
+          "text": "April 1922",
+          "sources": [
+            "bu-ramabai",
+            "ct-ramabai-guru"
+          ]
+        },
+        {
+          "label": "Daughter",
+          "text": "Manorama",
           "sources": [
             "bu-ramabai"
           ]
@@ -47,15 +54,47 @@
           "title": "A learned daughter",
           "passages": [
             {
-              "text": "Ramabai’s father was a wandering reciter of the Hindu epics. Her parents died in the famine of 1874. She and her brother went on with the same work, on the road.",
+              "text": "Ramabai was born in a forest community that her father led. He was a Brahman scholar who believed, against custom, that women should learn Sanskrit and read the Hindu scriptures. When his money ran out the family took to the road, and lived by reciting sacred texts. Her mother taught her in the open air. In time she knew 18,000 verses by heart.",
               "sources": [
+                "ct-ramabai-guru"
+              ]
+            },
+            {
+              "text": "In the famine of the 1870s she watched her parents and her sister starve. She and her brother walked on across India, often hungry themselves.",
+              "sources": [
+                "ct-ramabai-guru",
                 "bu-ramabai"
               ]
             },
             {
-              "text": "In Calcutta in 1878 scholars were so struck by her learning that they gave her the titles Pandita and Sarasvati. She married a man of a much lower caste. Within two years he died of cholera, and she was a widow with a baby girl.",
+              "text": "In Calcutta in 1878 scholars were so struck by her learning that they gave her the titles Pandita, a wise person, and Sarasvati, after the goddess of learning. Yet the books she knew so well said harsh things about women, and she began to speak against them.",
               "sources": [
+                "ct-ramabai-guru",
                 "bu-ramabai"
+              ]
+            },
+            {
+              "text": "In 1880 she married a lawyer of a much lower caste, which shocked many. Within two years he died of cholera, and she was a widow with a baby girl.",
+              "sources": [
+                "bu-ramabai",
+                "ct-ramabai-guru"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A voice for widows",
+          "passages": [
+            {
+              "text": "In those days a widow of high caste was expected to live shut away, doing the lowest work in the house. Many were still children. Ramabai refused. She lectured in Pune, started groups for women and spoke to a government commission on education.",
+              "sources": [
+                "ct-ramabai-guru"
+              ]
+            },
+            {
+              "text": "In 1889 she was the first woman to address the National Social Congress, before 2,000 people. The hall was slow to go quiet. It was no wonder that her voice was small, she told the men, for they had never given a woman the chance to make her voice strong.",
+              "sources": [
+                "ct-ramabai-guru"
               ]
             }
           ]
@@ -64,14 +103,29 @@
           "title": "Finding Christ",
           "passages": [
             {
-              "text": "In 1883 she went to England, hoping to study medicine, and was baptised there. Growing deafness closed the way to being a doctor. She turned to teaching, and to reform.",
+              "text": "She had first read the Gospel of Luke in Bengali, in her husband’s house. Nehemiah Goreh, a Brahman who had become an Anglican priest, helped her with her questions.",
               "sources": [
+                "ct-ramabai-guru",
                 "bu-ramabai"
               ]
             },
             {
-              "text": "Her book The High-Caste Hindu Woman described how women were treated in the India she knew. It carried weight because she wrote from the inside.",
+              "text": "In 1883 she went to England, hoping to study medicine, and stayed with Anglican sisters at Wantage. She saw how they cared for women whom others looked down on, and they pointed her to Jesus and the Samaritan woman. Only he, she decided, could lift up the women of India. She and her daughter were baptised there.",
               "sources": [
+                "ct-ramabai-guru"
+              ]
+            },
+            {
+              "text": "Growing deafness closed the way to being a doctor. She would not be hurried into other people’s ways, either. She believed in Christ, she told a friend, but would accept a church’s teaching only when she was sure that it was his.",
+              "sources": [
+                "bu-ramabai",
+                "ct-ramabai-guru"
+              ]
+            },
+            {
+              "text": "In America she wrote The High-Caste Hindu Woman, which described how women were treated in the India she knew. Supporters there raised money for a school.",
+              "sources": [
+                "ct-ramabai-guru",
                 "bu-ramabai"
               ]
             }
@@ -81,15 +135,16 @@
           "title": "Mukti",
           "passages": [
             {
-              "text": "With help from American supporters she opened a school for young widows in Bombay. It soon moved to Pune. In 1898 she opened a larger home at Kedgaon, called Mukti, which means salvation. By 1905 more than 2,000 people were in her care.",
+              "text": "Her school for young widows opened in Bombay and soon moved to Pune. Hindu and Christian books stood side by side there. When some of the girls asked to be baptised, many local supporters withdrew.",
               "sources": [
-                "bu-ramabai",
-                "ct-ramabai"
+                "ct-ramabai-guru",
+                "bu-ramabai"
               ]
             },
             {
-              "text": "Later she went through a second conversion, to a more personal faith. A revival broke out at Mukti in 1905, a year before the one at Azusa Street in Los Angeles. When American Pentecostals came to visit, she welcomed them but did not take on all their teaching.",
+              "text": "In 1898 she opened a larger home on land at Kedgaon, and called it Mukti, which means freedom or salvation. Widows, orphans and women fleeing famine came to it, whatever their caste. It had schools, a hospital, 64 looms, printing presses, a farm and wells. By 1905 more than 2,000 people were in her care.",
               "sources": [
+                "ct-ramabai-guru",
                 "bu-ramabai",
                 "ct-ramabai"
               ]
@@ -97,10 +152,40 @@
           ]
         },
         {
-          "title": "Her last years",
+          "title": "Revival",
           "passages": [
             {
-              "text": "She gave twelve years to translating the whole Bible into everyday Marathi, so that women could carry it from village to village. She finished checking the last pages only hours before she died in April 1922.",
+              "text": "About eight years after her baptism she found what she had been missing. She had found the Christian religion, she wrote, but not yet Christ himself.",
+              "sources": [
+                "ct-ramabai-guru"
+              ]
+            },
+            {
+              "text": "A revival broke out at Mukti in 1905, a year before the Azusa Street revival in Los Angeles. Girls wept, laughed and prayed aloud all together, and some spoke in tongues. Ramabai did not do so herself. She neither encouraged it nor stopped it, and cared more about what people did next. Bands of young women went out to preach in the villages.",
+              "sources": [
+                "ct-ramabai"
+              ]
+            },
+            {
+              "text": "American Pentecostals came to visit. She welcomed them, but did not take on all their teaching.",
+              "sources": [
+                "ct-ramabai"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A Bible for the villages",
+          "passages": [
+            {
+              "text": "She gave twelve years to translating the whole Bible from Hebrew and Greek into everyday Marathi. She hoped that women would carry it from village to village. Manorama, who was to have followed her at Mukti, died in 1921. Ramabai finished checking the last pages only hours before her own death, in April 1922.",
+              "sources": [
+                "ct-ramabai-guru",
+                "bu-ramabai"
+              ]
+            },
+            {
+              "text": "Mukti is still at work. She had not wanted her name in its title.",
               "sources": [
                 "ct-ramabai-guru"
               ]

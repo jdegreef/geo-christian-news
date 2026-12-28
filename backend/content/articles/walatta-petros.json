@@ -1,0 +1,139 @@
+{
+  "kind": "person",
+  "year": 1594,
+  "countries": [
+    "ethiopia"
+  ],
+  "tradition": "oriental-orthodox",
+  "photo": "archive/lake-tana-monastery",
+  "languages": {
+    "en": {
+      "title": "Walatta Petros",
+      "names": [
+        "Walata Petros"
+      ],
+      "summary": "The noblewoman who left her husband and defied an emperor to keep the old faith of Ethiopia.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1594",
+          "sources": [
+            "dacb-walatta-petros"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "24 November 1643",
+          "sources": [
+            "dacb-walatta-petros"
+          ]
+        },
+        {
+          "label": "Buried",
+          "text": "Rema, an island in Lake Tana",
+          "sources": [
+            "dacb-walatta-petros"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "Seven religious communities",
+          "sources": [
+            "dacb-walatta-petros"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A marriage she did not want",
+          "passages": [
+            {
+              "text": "Walatta Petros was born into a noble family and married to Malkea Krestos, one of the great men of the emperor’s court. He loved her and gave her riches. Neither meant much to her. She had wanted the religious life since she was young.",
+              "sources": [
+                "dacb-walatta-petros"
+              ]
+            },
+            {
+              "text": "What we know of her comes largely from a book about her life by a writer who did not give a name. She is one of the few women whom the Ethiopian church honours in this way.",
+              "sources": [
+                "dacb-walatta-petros"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The emperor changes his faith",
+          "passages": [
+            {
+              "text": "In those years Jesuit missionaries had won the ear of Emperor Susneyos. In 1622 he made Roman Catholicism the faith of the whole country. Many Ethiopians saw it as an attack on the church of their ancestors.",
+              "sources": [
+                "dacb-walatta-petros",
+                "dacb-susenyos"
+              ]
+            },
+            {
+              "text": "Her husband stopped her when she first tried to go to a convent. In 1617 a rebellion failed, and the head of the Ethiopian church was killed in it. She was in her twenties. She ended her marriage, gathered a few women who thought as she did, and went to Waldebba, a wild place known for its hermits.",
+              "sources": [
+                "dacb-walatta-petros"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "On trial",
+          "passages": [
+            {
+              "text": "The emperor called her to court to answer for what she was teaching. She was held for a long time. The Catholic patriarch himself tried to change her mind, and she would not be moved.",
+              "sources": [
+                "dacb-walatta-petros"
+              ]
+            },
+            {
+              "text": "Then she was sent to the western edge of the country, to a place where she was treated harshly. She bore it so bravely that her guard let people come to her to be taught. Her first community began there, in exile.",
+              "sources": [
+                "dacb-walatta-petros"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The old faith comes back",
+          "passages": [
+            {
+              "text": "The emperor’s policy brought revolt after revolt. In 1632 he gave it up, and soon afterwards he died. His son Fasilidas brought back the Ethiopian faith.",
+              "sources": [
+                "dacb-walatta-petros",
+                "dacb-susenyos"
+              ]
+            },
+            {
+              "text": "Walatta Petros was now a heroine. She could have rested in a quiet convent. She went on the road instead, teaching, gathering followers and starting communities around Lake Tana and beyond, until there were seven.",
+              "sources": [
+                "dacb-walatta-petros"
+              ]
+            },
+            {
+              "text": "Before she died she named as her successor Eheta Krestos, the friend who had been with her from the start.",
+              "sources": [
+                "dacb-walatta-petros"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How to read her story",
+          "passages": [
+            {
+              "text": "Her story was written by people who loved her, and it takes their side. The quarrel was about how Christ can be both human and divine. That question had divided the churches since the Council of Chalcedon, more than a thousand years before.",
+              "sources": [
+                "dacb-walatta-petros",
+                "wcc-ethiopian"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

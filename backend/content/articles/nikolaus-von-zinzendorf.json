@@ -1,0 +1,115 @@
+{
+  "kind": "person",
+  "year": 1700,
+  "countries": [
+    "germany"
+  ],
+  "tradition": "",
+  "photo": "archive/nikolaus-von-zinzendorf",
+  "languages": {
+    "en": {
+      "title": "Nikolaus von Zinzendorf",
+      "names": [
+        "Count Zinzendorf",
+        "Zinzendorf"
+      ],
+      "summary": "The young count who gave refugees a home, and sent them to the ends of the earth.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Home",
+          "text": "Herrnhut, in Saxony, Germany",
+          "sources": [
+            "ct-zinzendorf"
+          ]
+        },
+        {
+          "label": "Background",
+          "text": "A Lutheran nobleman, brought up among the Pietists",
+          "sources": [
+            "ct-zinzendorf"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Leading the renewed Moravian Church",
+          "sources": [
+            "ct-zinzendorf"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A knock at the door",
+          "passages": [
+            {
+              "text": "Count Zinzendorf was brought up by a devout grandmother among the Pietists, Lutherans who cared more for prayer and a changed life than for argument. His family wanted him to serve the state. He worked at the royal court for less than a year. Then he bought an estate, and hoped to build a Christian community there.",
+              "sources": [
+                "ct-zinzendorf"
+              ]
+            },
+            {
+              "text": "Almost at once a refugee knocked. He came from Moravia, in what is now the Czech Republic, where Protestants had to meet in secret. Others followed. They called their village Herrnhut, the Lord’s watch, and by 1726 there were 300 of them.",
+              "sources": [
+                "ct-zinzendorf"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "From quarrels to communion",
+          "photo": "archive/herrnhut-first-stone",
+          "passages": [
+            {
+              "text": "They came from different backgrounds, and they argued. Zinzendorf moved in among them and went from house to house to make peace. He drew up an agreement about how they would live together.",
+              "sources": [
+                "ct-zinzendorf"
+              ]
+            },
+            {
+              "text": "Then he came upon the rules of an old church of Bohemia and Moravia, which went back to the followers of Jan Hus. It was older than the Lutheran church, and its rules were almost the same as his. At a service of Holy Communion that nobody forgot, the people of Herrnhut promised to bring that church back to life. It became the Moravian Church.",
+              "sources": [
+                "ct-zinzendorf"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sent",
+          "passages": [
+            {
+              "text": "In 1731, in Copenhagen, Zinzendorf met a man named Anthony, who had been enslaved in the West Indies. He was looking for someone to go and tell the enslaved people there about Christ, his own sister and brother among them. Two people from Herrnhut offered at once.",
+              "sources": [
+                "ct-zinzendorf"
+              ]
+            },
+            {
+              "text": "Within 20 years more than 70 missionaries had left a village of fewer than 600 people. They went to Greenland, Surinam, South Africa and many other places. That was some 60 years before William Carey sailed for India.",
+              "sources": [
+                "ct-zinzendorf"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Heart religion",
+          "passages": [
+            {
+              "text": "Zinzendorf wanted Christians of different churches to see that they already belonged together. What counted was a religion of the heart. He may have been the first in the church to use the word “ecumenism”.",
+              "sources": [
+                "ct-zinzendorf"
+              ]
+            },
+            {
+              "text": "The faith of the Moravians made a deep mark on John Wesley and his brother Charles, and through them on the Methodists.",
+              "sources": [
+                "ct-zinzendorf",
+                "ct-charles-wesley"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

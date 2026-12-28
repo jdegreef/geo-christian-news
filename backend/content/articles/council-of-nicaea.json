@@ -18,17 +18,18 @@
       "facts": [
         {
           "label": "When",
-          "text": "325",
+          "text": "325, over about two months",
           "sources": [
-            "vatican-nicaea"
+            "vatican-nicaea",
+            "eusebius-nicaea"
           ]
         },
         {
           "label": "Where",
-          "text": "Nicaea, in what is now Türkiye",
+          "text": "Nicaea, now İznik in Türkiye",
           "sources": [
             "vatican-nicaea",
-            "ct-nicaea"
+            "vn-nicaea-2025"
           ]
         },
         {
@@ -44,24 +45,49 @@
           "sources": [
             "vatican-nicaea"
           ]
+        },
+        {
+          "label": "Also decided",
+          "text": "Twenty rules for church life",
+          "sources": [
+            "nicaea-canons"
+          ]
         }
       ],
       "sections": [
         {
-          "title": "Why it was called",
+          "title": "A question in Alexandria",
           "passages": [
             {
-              "text": "Arius, a priest in Alexandria, taught that the Son of God was more than any other creature but less than God, and that there was a time when he did not exist. His bishop, Alexander, disagreed, and the quarrel spread.",
+              "text": "Arius, a priest in Alexandria, taught that the Son of God was more than any other creature but less than God, and that there was a time when he did not exist. Many people found this easy to accept. It fitted what people already thought: that one God lives far off, and lesser beings go between him and the world. Arius also set his ideas to catchy tunes, and even the workers on the docks hummed them.",
+              "sources": [
+                "ct-nicaea",
+                "vatican-nicaea"
+              ]
+            },
+            {
+              "text": "His bishop, Alexander, disagreed. He called the bishops of Egypt and Libya together, and they condemned the teaching. Arius had friends elsewhere, and the quarrel spread through the East.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The emperor steps in",
+          "passages": [
+            {
+              "text": "Only twelve years before, in 313, Constantine and Licinius had ended the persecution of Christians. Now Constantine wanted peace in the church, and in his empire. He called the bishops together and paid for their journeys. Division in the church, he told them, is worse than war.",
               "sources": [
                 "vatican-nicaea",
                 "ct-nicaea"
               ]
             },
             {
-              "text": "The emperor Constantine wanted peace in his empire. He called the bishops together, and paid for their journeys.",
+              "text": "Eusebius of Caesarea, who was there, describes the scene. The bishops sat in rows down each side of the largest hall in the palace. The emperor came in without his soldiers, in a purple robe bright with gold and jewels. He stayed on his feet until the bishops signalled that he should sit. Eusebius greatly admired Constantine, and it shows.",
               "sources": [
-                "ct-nicaea",
-                "vatican-nicaea"
+                "eusebius-nicaea",
+                "ct-nicaea"
               ]
             }
           ]
@@ -71,21 +97,21 @@
           "photo": "archive/iznik-lake",
           "passages": [
             {
-              "text": "Only a few years before, emperors had been persecuting the church. Some of the bishops still carried the scars.",
+              "text": "After so many years of persecution, some of the bishops still carried the scars. One had lost an eye. The hands of another had been crippled with hot irons.",
               "sources": [
                 "ct-nicaea",
                 "vatican-nicaea"
               ]
             },
             {
-              "text": "Accounts of the number differ. Tradition speaks of 318 fathers. One modern account says about 220 bishops, and about 300 people when deacons are counted. Nearly all came from the East.",
+              "text": "Accounts of the number differ. Tradition speaks of 318 fathers. One modern account says about 220 bishops, and about 300 people when deacons are counted. Nearly all came from the East, and it seems that only five came from the West. The bishop of Rome sent two priests. Hosius of Córdoba, in Spain, had a leading part.",
               "sources": [
                 "vatican-nicaea",
                 "ct-nicaea"
               ]
             },
             {
-              "text": "Athanasius of Alexandria was there as a young deacon. So was Aristakes, a son of Gregory the Illuminator.",
+              "text": "Athanasius of Alexandria was there as a young deacon. So was Aristakes, a son of Gregory the Illuminator, from Armenia.",
               "sources": [
                 "vatican-athanasius",
                 "vatican-armenia"
@@ -94,10 +120,16 @@
           ]
         },
         {
-          "title": "What they said",
+          "title": "One word",
           "passages": [
             {
-              "text": "The council confessed that Jesus is “begotten, not made, consubstantial with the Father”. The Greek word behind it, homoousios, means “of the same substance”. It is not in the Bible. The bishops chose it to make plain what they believed the Bible teaches.",
+              "text": "The council built its creed from words that people already said when they were baptised. It added phrases to rule out what Arius taught. Jesus is “begotten, not made, consubstantial with the Father”. The Greek word behind it, homoousios, means “of the same substance”.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            },
+            {
+              "text": "The word is not in the Bible, and that troubled some. The bishops chose it to make plain what they believed the Bible teaches: that in Jesus, God himself has come near.",
               "sources": [
                 "vatican-nicaea"
               ]
@@ -111,26 +143,57 @@
           ]
         },
         {
-          "title": "What came after",
+          "title": "Rules for the church",
           "passages": [
             {
-              "text": "The council did not end the argument. Later emperors often sided with the followers of Arius, and bishops on both sides were sent into exile.",
+              "text": "The council also made 20 rules, called canons. No one was to be made a priest by harming his own body. Clergy who lent money at interest were to lose their place. Between Easter and Pentecost, everyone was to pray standing up, to mark the joy of the resurrection.",
+              "sources": [
+                "nicaea-canons"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Fifty years of quarrel",
+          "passages": [
+            {
+              "text": "The creed did not end the argument. Constantine himself and the emperors after him often sided with the followers of Arius. Bishops on both sides were sent into exile, Athanasius five times. Basil of Caesarea compared those years to a sea battle at night, in a storm.",
               "sources": [
                 "vatican-nicaea",
                 "ct-nicaea"
               ]
             },
             {
-              "text": "A second council, at Constantinople in 381, added the words about the Holy Spirit. That fuller creed is the one most churches say today, and it is shared by Catholics, Orthodox and the churches of the Reformation. The Council of Chalcedon took up the next question in 451: how Jesus can be both God and human.",
+              "text": "Another bishop, Hilary of Poitiers, said that ordinary believers held to the faith better than many of their leaders.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            },
+            {
+              "text": "In 381 a second council, at Constantinople, added the words about the Holy Spirit. That fuller creed is the one most churches say today. The Council of Chalcedon took up the next question in 451: how Jesus can be both God and human.",
               "sources": [
                 "vatican-nicaea",
                 "ct-chalcedon"
               ]
+            }
+          ]
+        },
+        {
+          "title": "Still said on Sundays",
+          "photo": "archive/hagia-sophia-christ-mosaic",
+          "passages": [
+            {
+              "text": "Catholics, Orthodox and the churches of the Reformation share the creed. One phrase divides them. Western churches added that the Spirit comes from the Father “and the Son”, and this became part of the quarrel behind the East-West Schism.",
+              "sources": [
+                "vatican-nicaea",
+                "ct-schism"
+              ]
             },
             {
-              "text": "In 2025 Christians marked 1,700 years since the council. Pope Leo XIV wrote a letter for it as he prepared to visit Türkiye.",
+              "text": "In 2025 Christians marked 1,700 years since the council. Pope Leo XIV wrote a letter for it, and went to İznik to pray with leaders of other churches.",
               "sources": [
-                "vatican-nicaea"
+                "vatican-nicaea",
+                "vn-nicaea-2025"
               ]
             }
           ]

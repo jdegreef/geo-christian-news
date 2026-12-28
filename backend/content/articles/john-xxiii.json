@@ -1,0 +1,131 @@
+{
+  "kind": "person",
+  "year": 1881,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/john-xxiii",
+  "languages": {
+    "en": {
+      "title": "John XXIII",
+      "names": [
+        "Pope John XXIII",
+        "Angelo Roncalli"
+      ],
+      "summary": "The farmer’s son who was elected pope at 76, and surprised everybody by calling a council.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "25 November 1881, Sotto il Monte, Italy",
+          "sources": [
+            "vatican-john-xxiii"
+          ]
+        },
+        {
+          "label": "Pope",
+          "text": "October 1958 to June 1963",
+          "sources": [
+            "vatican-john-xxiii"
+          ]
+        },
+        {
+          "label": "Called",
+          "text": "The Second Vatican Council",
+          "sources": [
+            "vatican-john-xxiii"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "3 June 1963",
+          "sources": [
+            "vatican-john-xxiii"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The third of thirteen",
+          "passages": [
+            {
+              "text": "Angelo Roncalli was the third of thirteen children. His parents worked land that belonged to someone else, and paid for it with a share of the crop. He went to the seminary at twelve and was ordained in 1904.",
+              "sources": [
+                "vatican-john-xxiii"
+              ]
+            },
+            {
+              "text": "For nine years he was secretary to a bishop who cared about workers and their rights. He saw at first hand how working people lived. In the First World War he was an army chaplain.",
+              "sources": [
+                "vatican-john-xxiii"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Nearly twenty years in the East",
+          "passages": [
+            {
+              "text": "In 1925 the pope sent him to Bulgaria, and later to Turkey and Greece. Catholics were few there, and most Christians were Orthodox. He took their churches seriously. In the Second World War he opened an office in Istanbul to trace prisoners of war.",
+              "sources": [
+                "vatican-john-xxiii"
+              ]
+            },
+            {
+              "text": "Then he was sent to Paris, and in 1953 he became the leader of the church in Venice. He expected to end his days there.",
+              "sources": [
+                "vatican-john-xxiii"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The stopgap",
+          "passages": [
+            {
+              "text": "In October 1958 the cardinals chose him as pope. He was 76. Many thought that he would keep the chair warm until someone younger was ready. He took the name John. One reason he gave was that so many popes called John had not lasted long.",
+              "sources": [
+                "vatican-john-xxiii"
+              ]
+            },
+            {
+              "text": "Less than three months later he announced a council of the whole Catholic church. It opened in 1962 and is known as the Second Vatican Council.",
+              "sources": [
+                "vatican-john-xxiii"
+              ]
+            },
+            {
+              "text": "He said that he wanted above all to be a pastor. He made the college of cardinals larger and more international than it had ever been, and in 1960 he consecrated fourteen bishops for Asia, Africa and the Pacific.",
+              "sources": [
+                "vatican-john-xxiii"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Other Christians, and peace",
+          "passages": [
+            {
+              "text": "He set up an office for Christian unity, and for the first time the Vatican sent official observers to an assembly of the World Council of Churches. In 1963, in a letter called Pacem in Terris, Peace on Earth, he wrote that peace has to be built on human freedom and dignity.",
+              "sources": [
+                "vatican-john-xxiii"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A death in the family",
+          "passages": [
+            {
+              "text": "He did not live to see the council finish. When he died in June 1963 people of all kinds were sad. One newspaper drew the globe in mourning, with the words “A Death in the Family”.",
+              "sources": [
+                "vatican-john-xxiii"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

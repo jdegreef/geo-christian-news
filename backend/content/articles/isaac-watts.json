@@ -1,0 +1,118 @@
+{
+  "kind": "person",
+  "year": 1674,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "",
+  "photo": "archive/isaac-watts",
+  "languages": {
+    "en": {
+      "title": "Isaac Watts",
+      "names": [
+        "Watts"
+      ],
+      "summary": "The young man who complained about the singing in church, and was told to write something better.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1674",
+          "sources": [
+            "ct-watts"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Pastor and writer in London",
+          "sources": [
+            "ct-watts"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Joy to the World, When I Survey the Wondrous Cross",
+          "sources": [
+            "ct-watts"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Born outside a prison",
+          "passages": [
+            {
+              "text": "When Isaac Watts was born, his father was in prison for refusing to belong to the Church of England. His mother told him later how she had nursed her children on the steps of the jail.",
+              "sources": [
+                "ct-watts"
+              ]
+            },
+            {
+              "text": "He was a clever child, and had Latin, Greek, French and Hebrew by the age of 13. Rich neighbours offered to send him to Oxford or Cambridge. That would have led him into the Church of England, and he said no. He studied in London instead, among people who thought as his family did.",
+              "sources": [
+                "ct-watts"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Something better",
+          "passages": [
+            {
+              "text": "In most English churches people sang only psalms, in stiff old verses. John Calvin had wanted it so. Watts looked at the bored faces around him and grumbled. His father, tired of hearing it, told him to do better. The next week he brought a hymn, and the church loved it.",
+              "sources": [
+                "ct-watts"
+              ]
+            },
+            {
+              "text": "He went on to write many more. When I Survey the Wondrous Cross appeared in 1707. He also rewrote the Psalms, so that they sounded, he said, as David would have written them if he had lived in Watts’s own time. Joy to the World is his version of Psalm 98. O God, Our Help in Ages Past is Psalm 90.",
+              "sources": [
+                "ct-watts"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Whims",
+          "passages": [
+            {
+              "text": "Many were shocked. Churches had shut out psalms given by God, said one critic, and taken in Watts’s flights of fancy. Churches split over it, and some pastors lost their posts. In the end the hymns won.",
+              "sources": [
+                "ct-watts"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A frail man",
+          "passages": [
+            {
+              "text": "Watts was small, pale and often ill, with a head that looked too big for his body. The woman he hoped to marry admired his mind and turned him down. From 1703 he suffered from an illness of the mind that never quite left him. He had to pass on more and more of his work, and gave up his church in 1712.",
+              "sources": [
+                "ct-watts"
+              ]
+            },
+            {
+              "text": "He kept writing: sermons, the first hymn book for children, and a textbook on logic that students used for generations.",
+              "sources": [
+                "ct-watts"
+              ]
+            },
+            {
+              "text": "One of his hymns, When I Survey the Wondrous Cross, still ends as he wrote it, with a love so amazing that it asks for “my soul, my life, my all”.",
+              "sources": [
+                "watts-hymns"
+              ]
+            },
+            {
+              "text": "He was generous too. One poem by Charles Wesley, he said, was worth all the hymns that he had written himself.",
+              "sources": [
+                "ct-watts"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

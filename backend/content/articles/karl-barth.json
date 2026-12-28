@@ -1,0 +1,120 @@
+{
+  "kind": "person",
+  "year": 1886,
+  "countries": [
+    "switzerland",
+    "germany"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/karl-barth",
+  "languages": {
+    "en": {
+      "title": "Karl Barth",
+      "names": [
+        "Barth"
+      ],
+      "summary": "The village pastor whose book on Romans rang like a bell, and who told Hitler’s church that it had only one Lord.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Basel, Switzerland",
+          "sources": [
+            "ct-barth"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Reformed",
+          "sources": [
+            "ct-barth"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Church Dogmatics, and the Barmen Declaration",
+          "sources": [
+            "ct-barth"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A pastor in trouble",
+          "passages": [
+            {
+              "text": "Karl Barth studied with the most famous teachers in Germany. They taught that God was the kind father of all, and that people were getting better. Then he became a pastor in a Swiss parish of workers. When Germany grew hungry for war, he saw his old teachers support it.",
+              "sources": [
+                "ct-barth"
+              ]
+            },
+            {
+              "text": "He went back to the Bible, and above all to the letter to the Romans. The commentary that he published in 1919 said that God is not a bigger version of ourselves. He is God, and he judges all that we build.",
+              "sources": [
+                "ct-barth"
+              ]
+            },
+            {
+              "text": "He felt, he said later, like a man who climbs a dark church tower, reaches for the rail and gets hold of the bell rope. The bell rang out, and everyone heard it.",
+              "sources": [
+                "ct-barth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "One Word",
+          "passages": [
+            {
+              "text": "He became a professor in Germany. When Hitler took power, many Protestants wanted a church to suit the Nazis. Barth helped to found the Confessing Church, which said no. In 1934 he wrote most of the Barmen Declaration. Jesus Christ is the one Word of God, it says, and the church may not listen to any other power as if it were God’s voice.",
+              "sources": [
+                "ct-barth"
+              ]
+            },
+            {
+              "text": "Dietrich Bonhoeffer belonged to the same movement. Barth refused to swear loyalty to Hitler and lost his post. He went home to Basel, and from there went on speaking up for the Confessing Church and for the Jews.",
+              "sources": [
+                "ct-barth",
+                "ct-bonhoeffer"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Thousands of pages",
+          "passages": [
+            {
+              "text": "His great work, Church Dogmatics, grew out of his lectures. He never finished it. It fills 12 thick books.",
+              "sources": [
+                "ct-barth"
+              ]
+            },
+            {
+              "text": "He also went to the prison in Basel to preach to the prisoners.",
+              "sources": [
+                "ct-barth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Not everyone agrees",
+          "passages": [
+            {
+              "text": "Some conservative Christians do not trust him, because he would not say that the words of the Bible are without error. Only Jesus is, he said. Others think that he made God too distant. Many still call him the most important theologian of the twentieth century.",
+              "sources": [
+                "ct-barth"
+              ]
+            },
+            {
+              "text": "In 1962 someone in America asked him to sum up all that he had written. He answered with a children’s song: “Jesus loves me, this I know, for the Bible tells me so.”",
+              "sources": [
+                "ct-barth"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

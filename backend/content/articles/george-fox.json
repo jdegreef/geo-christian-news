@@ -1,0 +1,149 @@
+{
+  "kind": "person",
+  "year": 1624,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "",
+  "photo": "archive/george-fox",
+  "languages": {
+    "en": {
+      "title": "George Fox",
+      "names": [
+        "Quakers",
+        "Religious Society of Friends"
+      ],
+      "summary": "The weaver’s son who looked for God in every church in England, and found him in the silence.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Trade",
+          "text": "Shoemaker’s apprentice",
+          "sources": [
+            "ct-fox"
+          ]
+        },
+        {
+          "label": "Prison",
+          "text": "About six years in all",
+          "sources": [
+            "ct-fox"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Quakers, or Friends",
+          "sources": [
+            "ct-fox"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Looking for someone who knew",
+          "passages": [
+            {
+              "text": "George Fox was a serious boy, and what he saw of Christians did not impress him. He left his work as a shoemaker’s apprentice and walked across England, going to meetings of every kind and reading his Bible. He was looking for anyone who truly knew God.",
+              "sources": [
+                "ct-fox"
+              ]
+            },
+            {
+              "text": "In the end he decided that all the churches were wrong. Paid ministers, creeds, hymns and ceremonies got in the way.",
+              "sources": [
+                "ct-fox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The light within",
+          "passages": [
+            {
+              "text": "There is a light in every person, he taught, though in some it is very dim. It is not reason or good behaviour. It is what lets a person recognise God, and it is what makes the Bible clear.",
+              "sources": [
+                "ct-fox"
+              ]
+            },
+            {
+              "text": "This put him at odds with other Protestants. He was first sent to prison for interrupting a preacher who had said that the final truth is found in the Bible.",
+              "sources": [
+                "ct-fox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Silence",
+          "passages": [
+            {
+              "text": "His followers met without a minister. They sat in silence, and anyone who felt moved by the Spirit could speak. They had no baptism and no bread and wine. Some trembled when they prayed, and people called them quakers as a joke. They called themselves Friends.",
+              "sources": [
+                "ct-fox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "“There is one”",
+          "passages": [
+            {
+              "text": "In his journal Fox tells how it began. He had given up hope in every teacher that he knew, when he heard a voice: “There is one, even Christ Jesus, that can speak to thy condition.” His heart leapt for joy.",
+              "sources": [
+                "fox-journal"
+              ]
+            },
+            {
+              "text": "He also wrote of an ocean of darkness and death, and of an endless ocean of light and love that flowed over it.",
+              "sources": [
+                "fox-journal"
+              ]
+            },
+            {
+              "text": "They made decisions without voting. If they could not agree, they waited.",
+              "sources": [
+                "ct-fox"
+              ]
+            },
+            {
+              "text": "They would not swear oaths, bow to anyone or fight in wars. They said “thou” to lords as they did to servants. In a country where rank was everything, this was a serious offence.",
+              "sources": [
+                "ct-fox"
+              ]
+            },
+            {
+              "text": "God had told him, he said, not to take off his hat to anyone, high or low. It threw judges and priests into a rage.",
+              "sources": [
+                "fox-journal"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Prison and the sea",
+          "passages": [
+            {
+              "text": "Fox was beaten, stoned and put in prison again and again. He went on, and travelled to Scotland, Ireland, the Caribbean, North America and the mainland of Europe. The best known of his followers in America was William Penn, the founder of Pennsylvania.",
+              "sources": [
+                "ct-fox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "There have never been many Quakers. But they have counted for far more than their number. Elizabeth Fry, who changed the prisons of England, was one of them. It was a Quaker couple who bought the freedom of Sojourner Truth.",
+              "sources": [
+                "ct-fox",
+                "london-museum-fry",
+                "ct-sojourner-truth"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

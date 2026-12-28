@@ -1,0 +1,142 @@
+{
+  "kind": "person",
+  "year": 1898,
+  "countries": [
+    "south-africa"
+  ],
+  "tradition": "protestant",
+  "photo": "archive/albert-luthuli",
+  "languages": {
+    "en": {
+      "title": "Albert Luthuli",
+      "names": [
+        "Chief Luthuli",
+        "Albert Lutuli"
+      ],
+      "summary": "The Zulu chief and lay preacher who led the struggle against apartheid without violence, and won the Nobel Peace Prize.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1898, in what is now Zimbabwe",
+          "sources": [
+            "dacb-luthuli-b"
+          ]
+        },
+        {
+          "label": "Led",
+          "text": "The African National Congress, from 1952",
+          "sources": [
+            "dacb-luthuli",
+            "dacb-luthuli-b"
+          ]
+        },
+        {
+          "label": "Nobel Peace Prize",
+          "text": "Received in Oslo, December 1961",
+          "sources": [
+            "dacb-luthuli-b"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "21 July 1967",
+          "sources": [
+            "dacb-luthuli-b"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A mission village",
+          "passages": [
+            {
+              "text": "Albert Luthuli’s father was a mission interpreter, and died when the boy was small. When he was about ten his mother took him home to Groutville in Natal, a village that had grown up around an American mission. The church was at the centre of their life.",
+              "sources": [
+                "dacb-luthuli",
+                "dacb-luthuli-b"
+              ]
+            },
+            {
+              "text": "He became a teacher at Adams College, a church school. He loved the work, but in the mid 1930s his people asked him to be their chief, and he went. He was a deacon of the Groutville church, and for a time he chaired the Bantu Congregational Church.",
+              "sources": [
+                "dacb-luthuli",
+                "dacb-luthuli-b"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The road by way of the cross",
+          "passages": [
+            {
+              "text": "For years he took little part in politics. That changed as the apartheid laws closed in. In 1952 he backed a campaign in which people broke unjust laws in public and accepted arrest. The government dismissed him as chief.",
+              "sources": [
+                "dacb-luthuli-b"
+              ]
+            },
+            {
+              "text": "He answered with a statement of faith that he called The Road to Freedom Is via the Cross. He asked Black and white people together to reject apartheid as an insult to them all. That December the African National Congress made him its president.",
+              "sources": [
+                "dacb-luthuli-b"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Confined",
+          "passages": [
+            {
+              "text": "The government banned him, again and again, from leaving his home district. He was arrested for treason, and the charge failed. When he was allowed to speak in public, white people came in crowds to hear him. At one meeting in Pretoria students beat him.",
+              "sources": [
+                "dacb-luthuli",
+                "dacb-luthuli-b"
+              ]
+            },
+            {
+              "text": "In 1960 the police shot dead 69 people at a protest in Sharpeville. Luthuli burned his pass, the paper that Africans had to carry at all times, and was arrested once more.",
+              "sources": [
+                "dacb-luthuli-b",
+                "dacb-naude"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Oslo",
+          "passages": [
+            {
+              "text": "He was the first African to win the Nobel Peace Prize. The government let him go to Oslo to receive it in December 1961, because the world was watching. Africa’s fight, he said there, was not for land or wealth or power over others. It was for the rights of man in a free world.",
+              "sources": [
+                "dacb-luthuli-b"
+              ]
+            },
+            {
+              "text": "By then younger leaders such as Nelson Mandela had given up hope that peaceful protest would be enough. Luthuli held to non-violence until he died.",
+              "sources": [
+                "dacb-luthuli-b"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The end",
+          "passages": [
+            {
+              "text": "He came home from Oslo to be confined again. He was old and nearly blind. In July 1967 he was struck by a train near his home and killed.",
+              "sources": [
+                "dacb-luthuli-b"
+              ]
+            },
+            {
+              "text": "Desmond Tutu, another man of the church, received the same prize in 1984.",
+              "sources": [
+                "wcc-tutu-tribute"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "kind": "person",
+  "year": 203,
+  "countries": [
+    "tunisia"
+  ],
+  "tradition": "",
+  "photo": "archive/carthage-amphitheatre",
+  "languages": {
+    "en": {
+      "title": "Perpetua and Felicity",
+      "names": [
+        "Perpetua and Felicitas"
+      ],
+      "summary": "Two young mothers in Roman Carthage, one well born and one a slave, who died together for their faith. One of them kept a diary.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Died",
+          "text": "In the arena at Carthage, in the early 200s",
+          "sources": [
+            "ct-perpetua",
+            "perpetua-passion"
+          ]
+        },
+        {
+          "label": "Perpetua",
+          "text": "About 22, of a good family, with a baby son",
+          "sources": [
+            "perpetua-passion"
+          ]
+        },
+        {
+          "label": "Felicity",
+          "text": "A slave, who gave birth in prison",
+          "sources": [
+            "perpetua-passion"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "A prison diary in Perpetua’s own words",
+          "sources": [
+            "perpetua-passion"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A diary from prison",
+          "passages": [
+            {
+              "text": "Carthage, in what is now Tunisia, had one of the strongest churches of the Roman world. In the early 200s the emperor Septimius Severus set out to stop it growing. Five people who were preparing for baptism were arrested. Among them were Perpetua, who was married and had a small son, and Felicity, who was a slave.",
+              "sources": [
+                "ct-perpetua",
+                "perpetua-passion"
+              ]
+            },
+            {
+              "text": "Perpetua wrote down what happened to her in prison. Someone else added the ending, and asked for the whole to be read in church. Two centuries later Augustine of Hippo preached four sermons on it.",
+              "sources": [
+                "perpetua-passion",
+                "ct-perpetua"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The jug",
+          "passages": [
+            {
+              "text": "Her father was not a Christian, and loved her. He came to beg her to give it up. She pointed to a jug and asked whether it could be called anything other than what it was. No, he said. In the same way, she told him, she could not call herself anything but a Christian.",
+              "sources": [
+                "perpetua-passion"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The baby",
+          "passages": [
+            {
+              "text": "She had never known such darkness as in that prison, she wrote. It was hot and crowded, and the soldiers were rough. Worst of all was her worry for her child. When she was allowed to keep him with her, she says, the prison turned into a palace.",
+              "sources": [
+                "perpetua-passion"
+              ]
+            },
+            {
+              "text": "At the hearing her father came with the boy in his arms. The governor asked her to pity them both and to offer a sacrifice for the emperor. She would not. He asked if she was a Christian, and she said that she was. Her father was beaten with a rod for pleading with her. She felt it, she wrote, as if she had been struck herself.",
+              "sources": [
+                "perpetua-passion",
+                "ct-perpetua"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The ladder",
+          "passages": [
+            {
+              "text": "In prison she had a dream. A bronze ladder reached up to heaven, so narrow that people could climb only one at a time. Swords and hooks hung from its sides, and a serpent lay at its foot. She stepped on its head and went up.",
+              "sources": [
+                "perpetua-passion"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Felicity",
+          "passages": [
+            {
+              "text": "Felicity was eight months pregnant. The law did not allow pregnant women to be put to death, and she was afraid that she would be left behind to die later among strangers. Her friends prayed with her, and her labour began.",
+              "sources": [
+                "perpetua-passion"
+              ]
+            },
+            {
+              "text": "A guard mocked her cries. How would she manage with the wild animals? Now, she said, she suffered alone. Then another would be in her, suffering for her, because she suffered for him. She had a girl, and a Christian woman brought the child up as her own.",
+              "sources": [
+                "perpetua-passion"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The arena",
+          "passages": [
+            {
+              "text": "The two women were thrown down by a wild cow. Perpetua got up, saw Felicity on the ground, and went to give her a hand. They stood there side by side.",
+              "sources": [
+                "perpetua-passion"
+              ]
+            },
+            {
+              "text": "Before the end Perpetua told her brother and a friend to stand firm in the faith, to love one another, and not to let her suffering put them off. The prisoners kissed one another, and were killed with the sword.",
+              "sources": [
+                "perpetua-passion"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why they are remembered",
+          "passages": [
+            {
+              "text": "A lady and a slave had stood side by side in the arena. In a world that kept them so far apart, that was a sermon in itself.",
+              "sources": [
+                "perpetua-passion",
+                "ct-perpetua"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

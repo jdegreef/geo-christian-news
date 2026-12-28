@@ -1,0 +1,132 @@
+{
+  "kind": "person",
+  "year": 1904,
+  "countries": [
+    "nigeria"
+  ],
+  "tradition": "african-instituted",
+  "photo": "archive/babalola-riran",
+  "languages": {
+    "en": {
+      "title": "Joseph Ayo Babalola",
+      "names": [
+        "Joseph Ayodele Babalola"
+      ],
+      "summary": "The steamroller driver whose preaching set off a great revival in Nigeria in 1930.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "25 April 1904, Odo-Owa, Nigeria",
+          "sources": [
+            "dacb-babalola"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The revival at Oke-Oye, Ilesa",
+          "sources": [
+            "dacb-babalola"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Christ Apostolic Church",
+          "sources": [
+            "dacb-babalola"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1959",
+          "sources": [
+            "dacb-babalola"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The engine stops",
+          "passages": [
+            {
+              "text": "Joseph Ayo Babalola grew up in an Anglican family. He tried school, then a mechanic’s trade, and then took a job building roads. He drove a steamroller.",
+              "sources": [
+                "dacb-babalola"
+              ]
+            },
+            {
+              "text": "In 1928, he said, he could not sleep for a week. Then, as he worked on the road to Ilesa, the engine stopped for no reason he could see. He heard a voice like the sound of many waters, telling him to go and preach. He did not want to. When at last he gave in, his boss tried to talk him out of it.",
+              "sources": [
+                "dacb-babalola"
+              ]
+            },
+            {
+              "text": "His followers tell of visions in which he was given a hand bell and a bottle of life-giving water. He used both in his prayers for the sick.",
+              "sources": [
+                "dacb-babalola"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A madman in the market",
+          "passages": [
+            {
+              "text": "He went home to Odo-Owa on market day, covered in palm leaves and charcoal, and called on the people to repent. They thought that he was mad, and had him arrested. The officer let him go.",
+              "sources": [
+                "dacb-babalola"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ilesa, 1930",
+          "passages": [
+            {
+              "text": "In 1930 leaders of a small church were meeting at Ilesa to settle a quarrel about healing and medicine. They never finished. News spread that Babalola had raised a dead child, and crowds came, too many for the building. They met in an open field, thousands at a time.",
+              "sources": [
+                "dacb-babalola"
+              ]
+            },
+            {
+              "text": "His friends claimed hundreds of healings within weeks. The head of the Methodist mission called the reports grotesquely inaccurate, though his own church had lost many members to the revival. A British officer went in secret to see for himself. He found a large and orderly crowd, with many lame and blind people in it.",
+              "sources": [
+                "dacb-babalola"
+              ]
+            },
+            {
+              "text": "The revival spread to Ibadan, Lagos and across the Yoruba country.",
+              "sources": [
+                "dacb-babalola"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Prison, and a new church",
+          "passages": [
+            {
+              "text": "In 1932 he was jailed for six months at Benin City for preaching against witches. When he came out he went on, to Calabar, and then to the Gold Coast, now Ghana.",
+              "sources": [
+                "dacb-babalola"
+              ]
+            },
+            {
+              "text": "The older churches did not welcome people who had been touched by the revival, and the government was suspicious of them. They formed a church of their own, which became the Christ Apostolic Church.",
+              "sources": [
+                "dacb-babalola"
+              ]
+            },
+            {
+              "text": "He died in 1959. He belongs with William Wade Harris and Simon Kimbangu, African prophets who drew great crowds to Christ without waiting to be sent.",
+              "sources": [
+                "dacb-babalola",
+                "dacb-harris"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

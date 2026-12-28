@@ -5,7 +5,7 @@
     "italy"
   ],
   "tradition": "catholic",
-  "photo": "italy/assisi-san-francesco",
+  "photo": "archive/francis-oldest-portrait",
   "languages": {
     "en": {
       "title": "Francis of Assisi",
@@ -38,6 +38,13 @@
           ]
         },
         {
+          "label": "Named a saint",
+          "text": "1228, two years after he died",
+          "sources": [
+            "vatican-francis"
+          ]
+        },
+        {
           "label": "Known for",
           "text": "The Canticle of the Creatures",
           "sources": [
@@ -48,21 +55,28 @@
       "sections": [
         {
           "title": "Rebuild my church",
+          "photo": "archive/san-damiano",
           "passages": [
             {
-              "text": "Francis was the son of a rich cloth merchant and had an easy youth. At twenty he went to war, was taken prisoner, and fell ill. When he came home he began, slowly, to change.",
+              "text": "Francis was the son of a rich cloth merchant and had an easy youth, full of dreams of knights and glory. At twenty he went to war, was taken prisoner, and fell ill. When he came home he began, slowly, to change.",
               "sources": [
                 "vatican-francis"
               ]
             },
             {
-              "text": "He got down from his horse to kiss a man with leprosy. In the small church of San Damiano he heard Christ speak from the cross, telling him to repair his ruined church. He began with the building in front of him.",
+              "text": "The turning point, as he told it himself, was meeting people with leprosy. The sight of them had been bitter to him. Then God led him among them, and he cared for them, and what had been bitter became sweet.",
+              "sources": [
+                "francis-testament"
+              ]
+            },
+            {
+              "text": "In the small, half-ruined church of San Damiano he heard Christ speak from the cross, telling him to repair his church. He began with the building in front of him.",
               "sources": [
                 "vatican-francis"
               ]
             },
             {
-              "text": "When his father complained that he gave too much to the poor, Francis took off his fine clothes in front of the bishop and gave up his inheritance.",
+              "text": "His father complained that he gave too much to the poor. Francis took off his fine clothes in front of the bishop of Assisi and gave up his inheritance.",
               "sources": [
                 "vatican-francis"
               ]
@@ -71,7 +85,6 @@
         },
         {
           "title": "The brothers",
-          "photo": "archive/francis-oldest-portrait",
           "passages": [
             {
               "text": "In 1208 he heard the passage in Matthew where Jesus sends out his disciples with nothing. He decided to live in poverty and preach. Others joined him, and in 1209 they went to Rome, where Pope Innocent III received them kindly.",
@@ -80,9 +93,35 @@
               ]
             },
             {
-              "text": "Clare, a young noblewoman of Assisi, followed the same path. The Poor Clares began with her.",
+              "text": "He had not planned to found an order. At first the brothers owned one patched tunic each, a cord and trousers. They worked with their hands, and begged when no one paid them. His rule forbade them to take money in any form. They greeted people with the words “The Lord give you peace.”",
+              "sources": [
+                "vatican-francis",
+                "francis-testament",
+                "francis-rule"
+              ]
+            },
+            {
+              "text": "The brothers soon went abroad, to several countries of Europe and even to Morocco.",
               "sources": [
                 "vatican-francis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Clare",
+          "photo": "archive/clare-of-assisi",
+          "passages": [
+            {
+              "text": "On the evening of Palm Sunday in 1211 an eighteen-year-old noblewoman named Clare left her parents’ house in secret, while they were planning her marriage. By torchlight Francis cut off her hair, and she put on a rough habit like his.",
+              "sources": [
+                "vatican-clare"
+              ]
+            },
+            {
+              "text": "She settled at San Damiano, the church he had repaired, and lived there with her sisters for more than 40 years. She won the pope’s leave for them to own nothing at all. She was the first woman known to have written a rule for a religious community and sought the pope’s approval for it. The Poor Clares began with her.",
+              "sources": [
+                "vatican-clare"
               ]
             }
           ]
@@ -91,7 +130,13 @@
           "title": "A visit to the sultan",
           "passages": [
             {
-              "text": "In 1219, while Christian and Muslim armies were at war, Francis went to speak with Sultan al-Kamil about the Gospel of Jesus. The chronicles say that he was courteously received. Christians still point to the visit as an example of meeting Muslims with respect.",
+              "text": "In 1219, while Christian and Muslim armies were at war, Francis went to speak with Sultan al-Kamil about the Gospel of Jesus. He went unarmed. The chronicles say that he was courteously received. Christians still point to the visit as an example of meeting Muslims with respect.",
+              "sources": [
+                "vatican-francis"
+              ]
+            },
+            {
+              "text": "Later his brothers were given a special task in the Holy Land, where they still look after places linked to the life of Jesus.",
               "sources": [
                 "vatican-francis"
               ]
@@ -103,16 +148,76 @@
           "photo": "archive/francis-preaching-to-birds",
           "passages": [
             {
-              "text": "In 1224, at La Verna, he had a vision of Christ on the cross, and received wounds like his. He died two years later, lying on the bare earth, and was named a saint two years after that.",
+              "text": "Francis called other creatures brother and sister, however small they were. It is said that he preached even to the flowers, and invited them to praise the Lord. His Canticle of the Creatures gives thanks for the whole created world, and calls the earth itself our sister and mother.",
+              "sources": [
+                "vatican-laudato-si",
+                "vatican-francis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Letting go",
+          "passages": [
+            {
+              "text": "The order grew quickly, and Francis was not a manager. When he came back from the East he handed over the running of it to another brother. He gave himself to preaching, and to writing the rule.",
               "sources": [
                 "vatican-francis"
               ]
             },
             {
-              "text": "His Canticle of the Creatures praises God for the whole created world. In 1986 Pope John Paul II chose Assisi, his town, for a day of prayer with leaders of many churches and religions.",
+              "text": "In 1224, at La Verna, he had a vision of Christ on the cross, and received wounds like his.",
               "sources": [
-                "vatican-francis",
-                "vatican-assisi-1986"
+                "vatican-francis"
+              ]
+            },
+            {
+              "text": "Near the end he wrote a testament. He asked the brothers to work, to live as strangers and pilgrims, and to refuse any church or house that did not fit their poverty. No one was to explain his words away. Four years after his death, his own order asked the pope whether they had to obey it. He said that they did not.",
+              "sources": [
+                "francis-testament"
+              ]
+            },
+            {
+              "text": "He died on the evening of 3 October 1226, lying on the bare earth.",
+              "sources": [
+                "vatican-francis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "After Francis",
+          "photo": "italy/assisi-san-francesco",
+          "passages": [
+            {
+              "text": "A great church soon rose over his tomb, painted with scenes from his life. The Basilica of Saint Francis, Assisi, still draws crowds of pilgrims.",
+              "sources": [
+                "vatican-francis"
+              ]
+            },
+            {
+              "text": "The scholar Bonaventure led the order from 1257 and wrote a life of Francis.",
+              "sources": [
+                "vatican-bonaventure"
+              ]
+            },
+            {
+              "text": "In 1986 Pope John Paul II chose his town for a day of prayer with leaders of many churches and religions. A later pope took his name. Pope Francis called him the example above all others of care for the weak and for the natural world.",
+              "sources": [
+                "vatican-assisi-1986",
+                "vatican-laudato-si"
+              ]
+            },
+            {
+              "text": "Among those drawn to his way of life was a princess, Elizabeth of Hungary. She learned about him from his friars, and spent her last years nursing the poor.",
+              "sources": [
+                "vatican-elizabeth-hungary"
+              ]
+            },
+            {
+              "text": "In Japan in 1921 Toyohiko Kagawa gathered young people into a band called the Friends of Jesus, which had something of the spirit of Francis.",
+              "sources": [
+                "bu-kagawa"
               ]
             }
           ]

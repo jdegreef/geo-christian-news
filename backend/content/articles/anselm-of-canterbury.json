@@ -1,0 +1,147 @@
+{
+  "kind": "person",
+  "year": 1033,
+  "countries": [
+    "united-kingdom",
+    "italy",
+    "france"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/anselm-of-canterbury",
+  "languages": {
+    "en": {
+      "title": "Anselm of Canterbury",
+      "names": [
+        "Anselm",
+        "Saint Anselm"
+      ],
+      "summary": "The gentle thinker who was forced to be an archbishop, and asked why God became a man.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1033, in Aosta, Italy",
+          "sources": [
+            "vatican-anselm"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1109, in Holy Week",
+          "sources": [
+            "ct-anselm"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Archbishop of Canterbury from 1093",
+          "sources": [
+            "ct-anselm"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "His argument that God must exist",
+          "sources": [
+            "ct-anselm"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A monk who wanted to think",
+          "passages": [
+            {
+              "text": "Anselm grew up in the Alps with a devout mother and a harsh father. As a young man he crossed the mountains and wandered through France until he came to the monastery of Bec in Normandy, which had a famous teacher. He became a monk there, and in time the abbot.",
+              "sources": [
+                "vatican-anselm",
+                "ct-anselm"
+              ]
+            },
+            {
+              "text": "Under him Bec became known for its learning. He would have been content to stay.",
+              "sources": [
+                "ct-anselm"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Believing in order to understand",
+          "passages": [
+            {
+              "text": "Anselm did not think that people reason their way to faith. Faith comes first, and then it wants to understand. I believe, he said, in order to understand.",
+              "sources": [
+                "ct-anselm"
+              ]
+            },
+            {
+              "text": "At Bec he wrote his best-known argument. God is that than which nothing greater can be thought. But something that really exists is greater than something that is only an idea. So God must exist. Philosophers have argued about it ever since.",
+              "sources": [
+                "ct-anselm"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dragged to Canterbury",
+          "passages": [
+            {
+              "text": "In 1093 the king of England, William Rufus, fell ill and feared hell. He had kept the post of archbishop of Canterbury empty for four years. Now he named Anselm. Anselm refused. The bishops pushed the staff of office against his closed fist.",
+              "sources": [
+                "ct-anselm"
+              ]
+            },
+            {
+              "text": "The king got better and went back to his old ways. The two quarrelled over who had the last word in the church, and Anselm went into exile. He was in exile again under the next king, until a settlement was reached.",
+              "sources": [
+                "ct-anselm",
+                "vatican-anselm"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bread on the mountain",
+          "passages": [
+            {
+              "text": "As a boy in the Alps he thought that God lived among the white peaks above the town. One night he dreamed that he was called up there. God talked with him kindly and gave him a piece of very white bread. He never forgot it.",
+              "sources": [
+                "vatican-anselm"
+              ]
+            },
+            {
+              "text": "He would rather talk with one monk about God than settle a dispute about land. When he had to judge quarrels he often fell ill. If someone took him aside and asked him a real question, he came back to life.",
+              "sources": [
+                "ct-anselm"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why God became man",
+          "passages": [
+            {
+              "text": "While he was in exile he finished his most important book. Earlier teachers had often said that Christ’s death was a ransom paid to free us from Satan. Anselm said that nothing was owed to Satan. It was God who had been wronged. Human beings owed a debt that only God could pay, and so God became a man and paid it.",
+              "sources": [
+                "ct-anselm"
+              ]
+            },
+            {
+              "text": "Much of what Western Christians, both Catholic and Protestant, say about the cross goes back to that book.",
+              "sources": [
+                "ct-anselm"
+              ]
+            },
+            {
+              "text": "As he lay dying he told his monks that he would have liked a little more time. He had been working on a question that Augustine of Hippo had left open, of where the soul comes from.",
+              "sources": [
+                "ct-anselm"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

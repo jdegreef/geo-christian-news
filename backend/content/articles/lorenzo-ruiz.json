@@ -53,7 +53,13 @@
           "photo": "archive/binondo-church",
           "passages": [
             {
-              "text": "Lorenzo Ruiz was taught by the Dominicans in Manila. He married and had three children. Then he was caught up in what the Vatican calls an obscure incident with bloodshed, and joined a group of missionaries on a ship to get away.",
+              "text": "Lorenzo Ruiz was born in Binondo, in Manila. His father was Chinese and his mother Filipino.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            },
+            {
+              "text": "He was taught by the Dominicans in Manila. He married and had three children. Then he was caught up in what the Vatican calls an obscure incident with bloodshed, and joined a group of missionaries on a ship to get away.",
               "sources": [
                 "vatican-ruiz"
               ]
@@ -71,6 +77,18 @@
             },
             {
               "text": "They were arrested as soon as they reached Okinawa. After a year in prison they were taken to Nagasaki and tortured. Ruiz held to his faith until he died.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            },
+            {
+              "text": "The leader of the group was Antonio Gonzalez, a Spanish priest who had been head of a college in Manila. He died in prison from what had been done to him. A Frenchman, Guillaume Courtet, sang psalms while he was being tortured.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            },
+            {
+              "text": "Their guide and interpreter was Lazaro of Kyoto. He had leprosy, and Japan had sent him away to the Philippines with others who had it. Under torture he gave up his faith, for a few hours. Then he took it back, and died with the rest.",
               "sources": [
                 "vatican-ruiz"
               ]
@@ -100,6 +118,12 @@
             },
             {
               "text": "Pope John Paul II recognised it on 1 June 1987.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            },
+            {
+              "text": "One of the women was Magdalene of Nagasaki, whose parents had been killed for their faith. When the priest who guided her was arrested, she went to the guards and told them that she was a Christian too.",
               "sources": [
                 "vatican-ruiz"
               ]

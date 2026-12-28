@@ -1,0 +1,130 @@
+{
+  "kind": "person",
+  "year": 1837,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "",
+  "photo": "archive/dwight-l-moody",
+  "languages": {
+    "en": {
+      "title": "Dwight L. Moody",
+      "names": [
+        "D. L. Moody",
+        "Moody"
+      ],
+      "summary": "The shoe salesman who gave up the hope of a fortune, and became the best-known preacher of his age.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Northfield, Massachusetts",
+          "sources": [
+            "ct-moody"
+          ]
+        },
+        {
+          "label": "Work",
+          "text": "Shoe salesman, then evangelist",
+          "sources": [
+            "ct-moody"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "His missions with the singer Ira Sankey",
+          "sources": [
+            "ct-moody"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Shoes",
+          "passages": [
+            {
+              "text": "Dwight Moody’s father died when he was four, and his mother was left with nine children. He had about five years of school. At 17 he went to Boston to sell shoes in his uncle’s shop, and at 18 he became a Christian through a Sunday school.",
+              "sources": [
+                "ct-moody"
+              ]
+            },
+            {
+              "text": "He moved to Chicago and set out to make 100,000 dollars. Slowly he saw that his life was for something else.",
+              "sources": [
+                "ct-moody"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Candy and ponies",
+          "passages": [
+            {
+              "text": "In 1858 he started a Sunday school in one of Chicago’s slums. He drew the children, many of them from immigrant families, with sweets and pony rides, and their parents with English lessons. If you can make a man believe that you love him, he said, you have won him. The school grew into a church.",
+              "sources": [
+                "ct-moody"
+              ]
+            },
+            {
+              "text": "In the Civil War he would not fight. He went to the soldiers to preach.",
+              "sources": [
+                "ct-moody"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The fire",
+          "passages": [
+            {
+              "text": "In 1871 the great fire of Chicago burned down his church and his home. He was in New York to ask for money to rebuild when he felt the presence of God so strongly, in the middle of Wall Street, that he begged God to stop. From then on he gave himself to preaching alone.",
+              "sources": [
+                "ct-moody"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Moody and Sankey",
+          "passages": [
+            {
+              "text": "Ira Sankey had a safe job with the government, and a fine voice. Moody talked him into giving up the job. In 1873 they went to Britain. The people who had invited them had died, and at first hardly anybody came. Two years later they went home famous.",
+              "sources": [
+                "ct-moody"
+              ]
+            },
+            {
+              "text": "He planned with care. Helpers went from house to house beforehand, and churches of all kinds worked together. After the sermon there was a quiet room for anyone who wanted to talk.",
+              "sources": [
+                "ct-moody"
+              ]
+            },
+            {
+              "text": "Together Moody and Sankey also made the hymns of Fanny Crosby known everywhere.",
+              "sources": [
+                "ct-fanny-crosby"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Average people",
+          "passages": [
+            {
+              "text": "The world will have to be reached, he said, by men and women of average talent, since there are so few of the other kind. So he opened schools for girls and boys, and a Bible institute in Chicago that now has his name.",
+              "sources": [
+                "ct-moody"
+              ]
+            },
+            {
+              "text": "At one of his summer conferences 100 students promised to become missionaries, and a worldwide student movement began. After his meetings in Cambridge, seven well-known students went to China with Hudson Taylor.",
+              "sources": [
+                "ct-moody"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

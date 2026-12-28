@@ -1,0 +1,137 @@
+{
+  "kind": "person",
+  "year": 1489,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "anglican",
+  "photo": "archive/thomas-cranmer",
+  "languages": {
+    "en": {
+      "title": "Thomas Cranmer",
+      "summary": "The archbishop who wrote the English prayer book, denied his faith to save his life, and then took it back in front of everyone.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1489, in Aslockton, Nottinghamshire",
+          "sources": [
+            "ct-cranmer-life"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1556, burned at Oxford",
+          "sources": [
+            "ct-cranmer-life"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Archbishop of Canterbury",
+          "sources": [
+            "ct-cranmer-life"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Book of Common Prayer",
+          "sources": [
+            "ct-cranmer-life"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The king’s problem",
+          "passages": [
+            {
+              "text": "Cranmer was a quiet Cambridge scholar who met friends to talk over Martin Luther’s ideas. In 1529 he happened to be staying near Henry VIII, who wanted to end his marriage. The king liked Cranmer’s way of arguing and put him to work on the case.",
+              "sources": [
+                "ct-cranmer-life"
+              ]
+            },
+            {
+              "text": "Sent to Germany, Cranmer met Lutherans, and fell in love with the niece of one. Priests were not allowed to marry. He married Margaret anyway in 1532, and kept it secret for years.",
+              "sources": [
+                "ct-cranmer-life"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Archbishop",
+          "passages": [
+            {
+              "text": "In 1533 he became archbishop of Canterbury. He at once declared the king’s marriage to Catherine of Aragon void and his marriage to Anne Boleyn valid. Three years later he undid that marriage too.",
+              "sources": [
+                "ct-cranmer-life"
+              ]
+            },
+            {
+              "text": "He believed that a subject’s first duty was to obey the king, even when he thought the king was wrong. But he was no coward at court. He was often the only one to plead for people who had lost Henry’s favour, such as Thomas More and Anne Boleyn. Henry protected him in turn, and asked for him on his deathbed.",
+              "sources": [
+                "ct-cranmer-life"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Words for a nation",
+          "passages": [
+            {
+              "text": "Under the boy king Edward VI, Cranmer could at last do as he believed. He gave the clergy sermons to read that taught the ideas of the Reformation.",
+              "sources": [
+                "ct-cranmer-life"
+              ]
+            },
+            {
+              "text": "Then came his masterpiece. The Book of Common Prayer was published in 1549, and a more Protestant version in 1552. One of its prayers asks for help to hear the Scriptures and to “read, mark, learn, and inwardly digest them”. Anglicans around the world still use prayers that he wrote or shaped.",
+              "sources": [
+                "ct-cranmer-life"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Six signatures, one hand",
+          "photo": "archive/cranmer-burned",
+          "passages": [
+            {
+              "text": "In 1553 Mary, a devout Catholic, became queen. Cranmer was put in prison. After two years there and a long trial, tired and afraid, he signed papers that gave up everything he had taught and accepted the pope. The government decided to burn him all the same.",
+              "sources": [
+                "ct-cranmer-life"
+              ]
+            },
+            {
+              "text": "On the last morning, in 1556, he was taken to a church in Oxford to tell the people of his return to the Catholic faith. He told them something else. What troubled his conscience most, he said, was that he had signed what he did not believe. He took it all back. He was pulled from the platform and hurried to the stake.",
+              "sources": [
+                "ct-cranmer-life",
+                "foxe-martyrs"
+              ]
+            },
+            {
+              "text": "There he held his right hand in the flames first, because it had signed. He called it “this unworthy right hand”.",
+              "sources": [
+                "ct-cranmer-life",
+                "foxe-martyrs"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he left",
+          "photo": "archive/oxford-martyrs-memorial",
+          "passages": [
+            {
+              "text": "Two years later Elizabeth I became queen. She brought back his prayer book, and his articles of faith became the Thirty-Nine Articles of the Church of England.",
+              "sources": [
+                "ct-cranmer-life"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

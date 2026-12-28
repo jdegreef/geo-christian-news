@@ -1,0 +1,137 @@
+{
+  "kind": "person",
+  "year": 1795,
+  "countries": [
+    "south-africa",
+    "united-kingdom"
+  ],
+  "tradition": "protestant",
+  "photo": "archive/robert-moffat",
+  "languages": {
+    "en": {
+      "title": "Robert Moffat",
+      "names": [
+        "Mary Moffat",
+        "Robert and Mary Moffat"
+      ],
+      "summary": "The Scot who worked for half a century in southern Africa, and gave the Tswana the whole Bible.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1795, Scotland",
+          "sources": [
+            "bu-moffat"
+          ]
+        },
+        {
+          "label": "In southern Africa",
+          "text": "1817 to 1870",
+          "sources": [
+            "dacb-moffat",
+            "bu-moffat"
+          ]
+        },
+        {
+          "label": "Tswana Bible",
+          "text": "New Testament 1840, whole Bible 1857",
+          "sources": [
+            "bu-moffat"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1883",
+          "sources": [
+            "bu-moffat"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Two people, one work",
+          "passages": [
+            {
+              "text": "Robert Moffat grew up in central Scotland and went to work for a merchant in Manchester. The merchant had a daughter, Mary Smith. In 1817 the London Missionary Society sent him to southern Africa, and in 1819 she came out and married him in Cape Town.",
+              "sources": [
+                "bu-moffat"
+              ]
+            },
+            {
+              "text": "He became known early, when a feared outlaw named Jager Afrikaner turned to Christ through his preaching.",
+              "sources": [
+                "bu-moffat"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Kuruman",
+          "passages": [
+            {
+              "text": "After some moves they settled at Kuruman, on the edge of the dry country, among the Tswana. They made a green garden there. For years it was the furthest European settlement to the north. Robert was often away for months. Mary then ran the home and the mission too.",
+              "sources": [
+                "bu-moffat",
+                "dacb-moffat"
+              ]
+            },
+            {
+              "text": "One of their daughters, also called Mary, married David Livingstone.",
+              "sources": [
+                "bu-livingstone"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A strange friendship",
+          "photo": "archive/moffat-preaching",
+          "passages": [
+            {
+              "text": "In 1829 Mzilikazi, the king of the Ndebele, sent for him. He was a war leader whom many feared. The two men took to each other, and Moffat went to see him five times in thirty years, though the king moved ever further away. The last visit, in 1859, led to a mission near Bulawayo in what is now Zimbabwe.",
+              "sources": [
+                "bu-moffat",
+                "dacb-moffat"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The words",
+          "passages": [
+            {
+              "text": "Tswana had hardly been written down. He learned it, printed the New Testament in 1840 and the whole Bible in 1857. It was read right across southern Africa, and shaped the way that Tswana is written.",
+              "sources": [
+                "bu-moffat",
+                "dacb-moffat"
+              ]
+            },
+            {
+              "text": "On a visit to Britain he published a book about his work, and it made him the best known missionary in the country.",
+              "sources": [
+                "bu-moffat"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he did not see",
+          "passages": [
+            {
+              "text": "He gave his life to the Tswana, but a modern historian finds that he never came to understand their way of life deeply. Nor was he close to any African, even to those, like Mzilikazi, who were fond of him.",
+              "sources": [
+                "bu-moffat"
+              ]
+            },
+            {
+              "text": "In 1870 he preached at Kuruman for the last time. The Moffats sailed home, and Mary died the next year. He went on speaking for missions until he was over eighty.",
+              "sources": [
+                "bu-moffat"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "kind": "person",
+  "year": 1614,
+  "countries": [
+    "france"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/brother-lawrence",
+  "languages": {
+    "en": {
+      "title": "Brother Lawrence",
+      "names": [
+        "The Practice of the Presence of God"
+      ],
+      "summary": "The cook in a Paris monastery who learned to pray among the pots and pans.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Nicolas Herman, in Lorraine",
+          "sources": [
+            "ct-brother-lawrence"
+          ]
+        },
+        {
+          "label": "Order",
+          "text": "Carmelite, as a lay brother",
+          "sources": [
+            "ct-brother-lawrence",
+            "lawrence-practice"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Practice of the Presence of God",
+          "sources": [
+            "ct-brother-lawrence"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A bare tree",
+          "passages": [
+            {
+              "text": "Nicolas Herman was a poor young man who became a soldier because soldiers were fed. One winter day he looked at a tree without a leaf on it. Before long, he thought, it will be covered with leaves and flowers and fruit. All at once he saw how great God is, and how he cares for things. The love that came to him then, he said, never left.",
+              "sources": [
+                "ct-brother-lawrence",
+                "lawrence-practice"
+              ]
+            },
+            {
+              "text": "He was wounded and left the army. He worked as a servant, and was so clumsy that he broke everything. So he went to a monastery in Paris, and expected to be punished for his clumsiness. He was made a brother and put to work in the kitchen.",
+              "sources": [
+                "lawrence-practice",
+                "ct-brother-lawrence"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Among the pots",
+          "passages": [
+            {
+              "text": "He did not like kitchen work. But he decided to do all of it for the love of God. He turned the cake in the frying pan for the love of God. If he had nothing else to do, he would pick up a straw from the floor for the love of God.",
+              "sources": [
+                "ct-brother-lawrence",
+                "lawrence-practice"
+              ]
+            },
+            {
+              "text": "In time he found that he was as close to God in the noise of the kitchen, with several people calling for different things at once, as on his knees in church.",
+              "sources": [
+                "lawrence-practice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Practice",
+          "passages": [
+            {
+              "text": "It did not come quickly. For years his mind wandered, and each time he brought it back. When he failed, he told God that he would never do otherwise if he were left to himself, and then did not worry about it any more.",
+              "sources": [
+                "lawrence-practice",
+                "ct-brother-lawrence"
+              ]
+            },
+            {
+              "text": "No special learning is needed, he said, only a heart set on God. We need not do great things.",
+              "sources": [
+                "ct-brother-lawrence",
+                "lawrence-practice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A small book",
+          "passages": [
+            {
+              "text": "Important people heard about the cook, and a churchman came to question him. The notes of their talks were printed after he died, along with a few of his letters. The book is very short.",
+              "sources": [
+                "ct-brother-lawrence"
+              ]
+            },
+            {
+              "text": "He had never set out to teach anyone, and died almost unknown at about 80.",
+              "sources": [
+                "ct-brother-lawrence"
+              ]
+            },
+            {
+              "text": "In the same city and the same years lived Blaise Pascal, one of the cleverest men in Europe. He and the cook had come to much the same place: God is known with the heart.",
+              "sources": [
+                "ct-brother-lawrence",
+                "ct-pascal"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

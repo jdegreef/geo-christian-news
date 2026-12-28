@@ -1,0 +1,132 @@
+{
+  "kind": "person",
+  "year": 1552,
+  "countries": [
+    "china",
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/matteo-ricci",
+  "languages": {
+    "en": {
+      "title": "Matteo Ricci",
+      "names": [
+        "Li Madou"
+      ],
+      "summary": "The Jesuit who learned to be Chinese with the Chinese, and was welcomed in the emperor’s city.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Came to China",
+          "text": "1582",
+          "sources": [
+            "vatican-ricci"
+          ]
+        },
+        {
+          "label": "Entered Beijing",
+          "text": "24 January 1601",
+          "sources": [
+            "vatican-ricci"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "11 May 1610, Beijing, aged 57",
+          "sources": [
+            "vatican-ricci"
+          ]
+        },
+        {
+          "label": "Known in China as",
+          "text": "Li Madou",
+          "sources": [
+            "vatican-ricci"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The long way to Beijing",
+          "passages": [
+            {
+              "text": "Matteo Ricci was an Italian priest of the Society of Jesus, the order that Ignatius of Loyola founded. Francis Xavier had died within sight of China in 1552. Thirty years later Ricci got in.",
+              "sources": [
+                "vatican-ricci",
+                "ct-xavier"
+              ]
+            },
+            {
+              "text": "He did not hurry. For about twenty years he studied the language, the history and the books of China. He came to know the teaching of Confucius so well that he could explain it to others.",
+              "sources": [
+                "vatican-ricci"
+              ]
+            },
+            {
+              "text": "On 24 January 1601 he entered Beijing. He wrote to the emperor that he was a man of religion who wanted no favours. He asked only to serve with what he had learned in the far West. The emperor let him stay.",
+              "sources": [
+                "vatican-ricci"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Friends",
+          "passages": [
+            {
+              "text": "In 1595 he had written a small book in Chinese about friendship. It was a great success. He lived by it as well. Scholars and officials came to his house to talk about the sciences, in which he was a master, and about faith.",
+              "sources": [
+                "vatican-ricci"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Two rules",
+          "passages": [
+            {
+              "text": "Ricci held to two things all his life. A Chinese who became a Christian did not have to stop being loyal to China. And the gospel did not destroy what was good in the old wisdom of China. It completed it.",
+              "sources": [
+                "vatican-ricci"
+              ]
+            },
+            {
+              "text": "He worked out Chinese words for Christian ideas, so that people could think and pray in their own language.",
+              "sources": [
+                "vatican-ricci"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The argument about him",
+          "passages": [
+            {
+              "text": "Not everyone agreed, even in his own church. He met difficulties and misunderstandings all his life, and he kept to his way.",
+              "sources": [
+                "vatican-ricci"
+              ]
+            },
+            {
+              "text": "In 2001 Pope John Paul II praised him as a bridge between China and the West. He also asked forgiveness of the Chinese for the times when Christians had hurt them.",
+              "sources": [
+                "vatican-ricci"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Li Madou",
+          "passages": [
+            {
+              "text": "He died in Beijing on 11 May 1610, after almost 28 years in China. The Chinese still know him by his Chinese name, Li Madou, and as the wise man from the West.",
+              "sources": [
+                "vatican-ricci"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

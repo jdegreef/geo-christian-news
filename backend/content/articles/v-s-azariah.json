@@ -1,0 +1,127 @@
+{
+  "kind": "person",
+  "year": 1874,
+  "countries": [
+    "india"
+  ],
+  "tradition": "anglican",
+  "photo": "archive/dornakal-cathedral",
+  "languages": {
+    "en": {
+      "title": "V. S. Azariah",
+      "names": [
+        "Bishop Azariah",
+        "Vedanayagam Samuel Azariah",
+        "Samuel Azariah"
+      ],
+      "summary": "The first Indian to be an Anglican bishop, who asked the missionaries for friendship.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1874, Vellalanvilai, South India",
+          "sources": [
+            "bu-azariah"
+          ]
+        },
+        {
+          "label": "Bishop",
+          "text": "Of Dornakal, 1912 to 1945",
+          "sources": [
+            "bu-azariah"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Leading a church of the poorest",
+          "sources": [
+            "bu-azariah"
+          ]
+        },
+        {
+          "label": "Called by his people",
+          "text": "Thandrigaru, father",
+          "sources": [
+            "bu-azariah"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Indians sending Indians",
+          "passages": [
+            {
+              "text": "Azariah was born in a village in the far south of India, and went to mission schools and to Madras Christian College. He became a secretary of the YMCA.",
+              "sources": [
+                "bu-azariah"
+              ]
+            },
+            {
+              "text": "He thought that Indian Christians should not wait for others to take the gospel to India. In 1903 he founded the Indian Missionary Society, and two years later the National Missionary Society. In 1909 he went himself, as a missionary to Telugu-speaking people around Dornakal.",
+              "sources": [
+                "bu-azariah"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Give us friends",
+          "passages": [
+            {
+              "text": "In 1910 he spoke at the great mission conference in Edinburgh. Most of the people in the hall were from Europe and America. He told them that they had given their goods to feed the poor and their bodies to be burned. “We also ask for love,” he said. “Give us friends.” His is one of the two speeches that are still remembered from the whole meeting.",
+              "sources": [
+                "ct-missions-1972",
+                "wcc-1920"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The bishop",
+          "passages": [
+            {
+              "text": "In 1912 he was made bishop of Dornakal. No Indian had been an Anglican bishop before, and until he died he was the only one with a diocese of his own.",
+              "sources": [
+                "bu-azariah"
+              ]
+            },
+            {
+              "text": "In his time about 200,000 people came into his church. Nearly all were from groups that others would not touch or eat with. He gave them a church where they belonged.",
+              "sources": [
+                "bu-azariah"
+              ]
+            },
+            {
+              "text": "He also wrote for them. More than 180 books, articles, talks and translations of his are known.",
+              "sources": [
+                "bu-azariah"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Between two sides",
+          "passages": [
+            {
+              "text": "He did not seek a part in politics, but it came to him. Over religious freedom, and over how each community should be represented, he was at times an ally of Gandhi and at times his opponent. In the last years of British rule he was a bridge between India and Britain.",
+              "sources": [
+                "bu-azariah"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "One church",
+          "passages": [
+            {
+              "text": "He worked for more than twenty years to bring the divided churches together. The Church of South India was formed in 1947, from Anglicans, Methodists, Presbyterians and Congregationalists. He had died before he could see it.",
+              "sources": [
+                "bu-azariah"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1473,13 +1473,13 @@
     "title": "Saint Irenaeus of Lyons (Benedict XVI, 2007)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070328.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vatican-tertullian": {
     "title": "Tertullian (Benedict XVI, 2007)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070530.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vatican-armenia": {
     "title": "Letter for the 1,700th anniversary of the baptism of the Armenian people (John Paul II, 2001)",
@@ -1497,13 +1497,13 @@
     "title": "Saint Gregory the Great (Benedict XVI, 2008)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080528.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vatican-boniface": {
-    "title": "Saint Boniface (Benedict XVI, 2009)",
+    "title": "Saint Boniface, the Apostle of the Germans (Benedict XVI, 2009)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090311.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vatican-slavs": {
     "title": "Slavorum Apostoli, on Cyril and Methodius (John Paul II, 1985)",
@@ -2124,10 +2124,10 @@
     "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
   },
   "vatican-benedict": {
-    "title": "Audience on St Benedict of Norcia (9 April 2008)",
+    "title": "Saint Benedict of Norcia (Benedict XVI, 2008)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080409.html",
-    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vatican-francis": {
     "title": "Audience on St Francis of Assisi (27 January 2010)",
@@ -3723,7 +3723,7 @@
     "title": "Saint Ambrose of Milan (Benedict XVI, 2007)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20071024.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vatican-catherine": {
     "title": "Saint Catherine of Siena (Benedict XVI, 2010)",
@@ -4628,7 +4628,7 @@
   "ct-jerome": {
     "title": "Jerome",
     "publisher": "Christianity Today",
-    "url": "https://www.christianitytoday.com/history/people/scholarsandscientists/jerome.html",
+    "url": "https://www.christianitytoday.com/2008/08/jerome/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "ct-kjv": {
@@ -6840,10 +6840,10 @@
     "terms": "© Libreria Editrice Vaticana. We state facts in our own words with a link."
   },
   "vatican-ephrem": {
-    "title": "General audience on Saint Ephrem (28 November 2007)",
+    "title": "Saint Ephrem the Syrian (Benedict XVI, 2007)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20071128.html",
-    "terms": "© Libreria Editrice Vaticana. We state facts in our own words with a link."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vn-canticle": {
     "title": "St. Francis of Assisi’s ‘Canticle of the Creatures’ turns 800 (October 2024)",
@@ -7636,5 +7636,887 @@
     "publisher": "eBible.org",
     "url": "https://ebible.org/details.php?id=breBRG",
     "terms": "Free for any use (public domain). Quoted word for word."
+  },
+  "vatican-augustine-3": {
+    "title": "Saint Augustine of Hippo (3) (Benedict XVI, 2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080130.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-augustine-4": {
+    "title": "Saint Augustine of Hippo (4) (Benedict XVI, 2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080220.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-augustine-5": {
+    "title": "Saint Augustine of Hippo (5) (Benedict XVI, 2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080227.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "augustine-confessions": {
+    "title": "The Confessions of Saint Augustine, translated by E. B. Pusey",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3296",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "eusebius-nicaea": {
+    "title": "Eusebius of Caesarea, Life of Constantine, book 3, chapter 10",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/schaff/npnf201.iv.vi.iii.x.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "nicaea-canons": {
+    "title": "The canons of the Council of Nicaea, with notes",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/basis/nicea1.txt",
+    "terms": "Translation in the public domain. We state facts in our own words with a link."
+  },
+  "choniates-1204": {
+    "title": "Nicetas Choniates: The Sack of Constantinople (1204)",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/source/choniates1.asp",
+    "terms": "The translation of 1912 is in the public domain. The electronic text is not for commercial use, so we state facts in our own words with a link, and copy no text."
+  },
+  "vatican-1204": {
+    "title": "Address to Ecumenical Patriarch Bartholomew I (John Paul II, 29 June 2004)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/2004/june/documents/hf_jp-ii_spe_20040629_bartholomew-i.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "francis-testament": {
+    "title": "The Testament of Saint Francis",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/source/stfran-test.asp",
+    "terms": "Copyright. Educational use. We state facts in our own words with a link."
+  },
+  "francis-rule": {
+    "title": "The Rule of the Franciscan Order",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/source/stfran-rule.asp",
+    "terms": "Copyright. Educational use. We state facts in our own words with a link."
+  },
+  "vatican-clare": {
+    "title": "Saint Clare of Assisi (Benedict XVI, 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100915.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-laudato-si": {
+    "title": "Laudato Si’ (Francis, 2015)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "luther-95-theses": {
+    "title": "Martin Luther, Disputation on the Power and Efficacy of Indulgences (1517)",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/274",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "luther-freedom": {
+    "title": "Martin Luther, Concerning Christian Liberty (1520)",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1911",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "wesley-storm": {
+    "title": "Journal of John Wesley: Memorable Atlantic Storms",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/wesley/journal.vi.i.v.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "wesley-aldersgate": {
+    "title": "Journal of John Wesley: I Felt My Heart Strangely Warmed",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/wesley/journal.vi.ii.xvi.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "wesley-fields": {
+    "title": "Journal of John Wesley: Wesley Begins Field-preaching",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/wesley/journal.vi.iii.i.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "wesley-kingswood": {
+    "title": "Journal of John Wesley: The Colliers of Kingswood",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/wesley/journal.vi.iii.xiv.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "wesley-tombstone": {
+    "title": "Journal of John Wesley: Wesley on His Father’s Tombstone",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/wesley/journal.vi.iv.xiv.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "wesley-mob": {
+    "title": "Journal of John Wesley: A Mob at Wednesbury",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/wesley/journal.vi.v.ix.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "wesley-age": {
+    "title": "Journal of John Wesley: Wesley on His Old Age",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/wesley/journal.vi.xx.xiii.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "wesley-last-hours": {
+    "title": "Journal of John Wesley: Wesley’s Last Hours",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/wesley/journal.vi.xxi.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "carey-enquiry": {
+    "title": "William Carey, An Enquiry into the Obligations of Christians (1792)",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/11449",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "smith-carey": {
+    "title": "George Smith, The Life of William Carey (1885)",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2056",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "ct-crowther": {
+    "title": "Bishop Before His Time",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/issues/issue-79/bishop-before-his-time.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "foxe-martyrs": {
+    "title": "John Foxe, Fox’s Book of Martyrs",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/22400",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "ct-calvin": {
+    "title": "John Calvin",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/theologians/john-calvin.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-zwingli": {
+    "title": "Ulrich Zwingli",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/ulrich-zwingli/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-cranmer-life": {
+    "title": "Thomas Cranmer",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/martyrs/thomas-cranmer.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-menno": {
+    "title": "Menno Simons",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/denominationalfounders/menno-simons.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-loyola": {
+    "title": "Ignatius of Loyola",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/ignatius-of-loyola/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-catherine-siena": {
+    "title": "Catherine of Siena",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/innertravelers/catherine-of-siena.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-joan": {
+    "title": "Saint Joan of Arc (Benedict XVI, 2011)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110126.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-julian": {
+    "title": "Julian of Norwich (Benedict XVI, 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101201.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-hildegard-2012": {
+    "title": "Saint Hildegard of Bingen, Doctor of the Church (Benedict XVI, 2012)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/apost_letters/documents/hf_ben-xvi_apl_20121007_ildegarda-bingen.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-hus-1999": {
+    "title": "Address to a symposium on John Hus (John Paul II, 17 December 1999)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1999/december/documents/hf_jp-ii_spe_17121999_jan-hus.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "patrick-confession": {
+    "title": "The Confession of Saint Patrick",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/p/patrick/confession/cache/confession.txt",
+    "terms": "Marked public domain by the library. We state facts in our own words with a link."
+  },
+  "perpetua-passion": {
+    "title": "The Passion of Saints Perpetua and Felicity, translated by W. H. Shewring (1931)",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/source/perpetua.asp",
+    "terms": "Educational use. We state facts in our own words with a link, and copy no text."
+  },
+  "calvin-institutes": {
+    "title": "John Calvin, Institutes of the Christian Religion, book 1, chapter 1",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/calvin/institutes.iii.ii.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "knox-first-blast": {
+    "title": "John Knox, The First Blast of the Trumpet (1558)",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/9660",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "julian-revelations": {
+    "title": "Julian of Norwich, Revelations of Divine Love",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/52958",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "loyola-autobiography": {
+    "title": "The Autobiography of Saint Ignatius",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/24534",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "joan-trial": {
+    "title": "The Trial of Jeanne d’Arc, translated by W. P. Barrett (1932)",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/basis/joanofarc-trial.asp",
+    "terms": "Educational use. We state facts in our own words with a link, and copy no text."
+  },
+  "bede-book-3": {
+    "title": "Bede, Ecclesiastical History of the English Nation, book 3",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/basis/bede-book3.asp",
+    "terms": "Educational use. We state facts in our own words with a link, and copy no text."
+  },
+  "adomnan-columba": {
+    "title": "Adomnán, Life of Saint Columba, translated by William Reeves (1874)",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/basis/columba-e.asp",
+    "terms": "Educational use. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-ignatius": {
+    "title": "Saint Ignatius of Antioch (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070314.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-justin": {
+    "title": "Saint Justin, Philosopher and Martyr (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070321.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-origen": {
+    "title": "Origen of Alexandria: life and work (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070425.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-cyprian": {
+    "title": "Saint Cyprian (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070606.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-basil": {
+    "title": "Saint Basil (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070704.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-nazianzen": {
+    "title": "Saint Gregory Nazianzus (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070808.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-nyssa": {
+    "title": "Saint Gregory of Nyssa (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070829.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-chrysostom-antioch": {
+    "title": "Saint John Chrysostom, the years in Antioch (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070919.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-chrysostom": {
+    "title": "Saint John Chrysostom, the years in Constantinople (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070926.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-jerome-2": {
+    "title": "Saint Jerome: teaching (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20071114.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-gregory-2": {
+    "title": "Saint Gregory the Great: teaching (Benedict XVI, 2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080604.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-bede": {
+    "title": "Saint Bede, the Venerable (Benedict XVI, 2009)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090218.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-damascus": {
+    "title": "John Damascene (Benedict XVI, 2009)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090506.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-anselm": {
+    "title": "Saint Anselm (Benedict XVI, 2009)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090923.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-bernard": {
+    "title": "Saint Bernard of Clairvaux (Benedict XVI, 2009)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20091021.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-dominic": {
+    "title": "Saint Dominic Guzmán (Benedict XVI, 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100203.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-aquinas": {
+    "title": "Saint Thomas Aquinas (Benedict XVI, 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100602.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-elizabeth-hungary": {
+    "title": "Saint Elizabeth of Hungary (Benedict XVI, 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101020.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-bridget": {
+    "title": "Saint Bridget of Sweden (Benedict XVI, 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101027.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-john-cross": {
+    "title": "Saint John of the Cross (Benedict XVI, 2011)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110216.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-therese": {
+    "title": "Saint Thérèse of Lisieux (Benedict XVI, 2011)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110406.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-justin": {
+    "title": "Justin Martyr",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/justin-martyr/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-origen": {
+    "title": "Origen",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/origen/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-constantine": {
+    "title": "Constantine",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/constantine/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-ambrose": {
+    "title": "Ambrose of Milan",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/ambrose-of-milan/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-chrysostom": {
+    "title": "John Chrysostom",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/john-chrysostom/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-benedict": {
+    "title": "Benedict of Nursia",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/benedict-of-nursia/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-boniface": {
+    "title": "Boniface",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/boniface/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-damascus": {
+    "title": "John of Damascus",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/john-of-damascus/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-anselm": {
+    "title": "Anselm",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/anselm/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-bernard": {
+    "title": "Bernard of Clairvaux",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/bernard-of-clairvaux/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-dominic": {
+    "title": "Dominic",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/dominic/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-aquinas": {
+    "title": "Thomas Aquinas",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/thomas-aquinas/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-nostra-aetate": {
+    "title": "Nostra Aetate, on the relation of the Church to non-Christian religions (1965)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "fordham-chrysostom-jews": {
+    "title": "John Chrysostom, Eight Homilies Against the Jews, with a discussion by James Parkes",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/source/chrysostom-jews6.asp",
+    "terms": "Educational use. We state facts in our own words with a link, and copy no text."
+  },
+  "fordham-inquisition": {
+    "title": "Bernard Gui: Inquisitorial Technique, with an introduction",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/source/inquisition1.asp",
+    "terms": "Educational use. We state facts in our own words with a link, and copy no text."
+  },
+  "ccel-ambrose-synagogue": {
+    "title": "Ambrose, Letter 40 to the emperor Theodosius",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/schaff/npnf210.v.ix.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "bede-history": {
+    "title": "Bede, Ecclesiastical History of England, edited by A. M. Sellar (1907)",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/38326",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "vatican-basil-2": {
+    "title": "Saint Basil: teaching (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070801.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-charles-wesley": {
+    "title": "Charles Wesley",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/charles-wesley/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-bunyan": {
+    "title": "John Bunyan",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/john-bunyan/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-spurgeon": {
+    "title": "Charles Spurgeon",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/charles-spurgeon/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-moody": {
+    "title": "Dwight L. Moody",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/dwight-l-moody/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-hudson-taylor": {
+    "title": "Hudson Taylor",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/hudson-taylor/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-tubman": {
+    "title": "Harriet Tubman",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/harriet-tubman/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-palmer": {
+    "title": "Phoebe Palmer",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/phoebe-palmer/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-watts": {
+    "title": "Isaac Watts",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/isaac-watts/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-pascal": {
+    "title": "Blaise Pascal",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/blaise-pascal/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-barth": {
+    "title": "Karl Barth",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/karl-barth/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-zinzendorf": {
+    "title": "Nikolaus von Zinzendorf",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/nikolaus-von-zinzendorf/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-eliot": {
+    "title": "John Eliot",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/john-eliot/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-fry": {
+    "title": "Elizabeth Fry",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/elizabeth-fry/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-allen": {
+    "title": "Richard Allen",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/richard-allen/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-kierkegaard": {
+    "title": "Søren Kierkegaard",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/soren-kierkegaard/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-brother-lawrence": {
+    "title": "Brother Lawrence",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/brother-lawrence/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-fox": {
+    "title": "George Fox",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/george-fox/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-lewis": {
+    "title": "C. S. Lewis",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/cs-lewis/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-sayers": {
+    "title": "Dorothy Sayers",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/dorothy-sayers/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-william-booth": {
+    "title": "William Booth",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/activists/william-booth.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-francis-asbury": {
+    "title": "Francis Asbury",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/francis-asbury/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-bach-life": {
+    "title": "Johann Sebastian Bach",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/johann-sebastian-bach/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bunyan-grace-abounding": {
+    "title": "John Bunyan, Grace Abounding to the Chief of Sinners",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/654",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "lawrence-practice": {
+    "title": "Brother Lawrence, The Practice of the Presence of God",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/5657",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "pascal-pensees": {
+    "title": "Blaise Pascal, Pensées",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/18269",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "truth-narrative": {
+    "title": "Narrative of Sojourner Truth",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1674",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "tubman-moses": {
+    "title": "Sarah H. Bradford, Harriet, the Moses of Her People",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/9999",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "edwards-sinners": {
+    "title": "Jonathan Edwards, Sinners in the Hands of an Angry God",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/edwards/sermons.sinners.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "nps-tubman": {
+    "title": "Harriet Tubman: frequently asked questions",
+    "publisher": "US National Park Service",
+    "url": "https://www.nps.gov/hart/faqs.htm",
+    "terms": "US government work, public domain. Cited and linked."
+  },
+  "nps-sojourner-truth": {
+    "title": "Sojourner Truth: Ain’t I a Woman?",
+    "publisher": "US National Park Service",
+    "url": "https://www.nps.gov/articles/sojourner-truth.htm",
+    "terms": "US government work, public domain. Cited and linked."
+  },
+  "princeton-edwards-slavery": {
+    "title": "Jonathan Edwards",
+    "publisher": "Princeton & Slavery Project",
+    "url": "https://slavery.princeton.edu/stories/jonathan-edwards",
+    "terms": "Copyright. Cited and linked only; no text copied."
+  },
+  "london-museum-fry": {
+    "title": "Elizabeth Fry: Pioneering prison reformer",
+    "publisher": "London Museum",
+    "url": "https://www.londonmuseum.org.uk/collections/london-stories/elizabeth-fry/",
+    "terms": "Copyright. Cited and linked only; no text copied."
+  },
+  "fox-journal": {
+    "title": "The Journal of George Fox",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/75559",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "watts-hymns": {
+    "title": "Isaac Watts, Hymns and Spiritual Songs",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/13341",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "forkel-bach": {
+    "title": "J. N. Forkel, Johann Sebastian Bach: His Life, Art, and Work",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/35041",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "tyerman-whitefield": {
+    "title": "Luke Tyerman, The Life of the Rev. George Whitefield, volume 2",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/62023",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "newton-slave-trade": {
+    "title": "John Newton, Thoughts upon the African Slave Trade",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/68056",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "wilberforce-practical-view": {
+    "title": "William Wilberforce, A Practical View",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/25709",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "pitman-fry": {
+    "title": "E. R. Pitman, Elizabeth Fry",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/16606",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "adams-eliot": {
+    "title": "Nehemiah Adams, The Life of John Eliot",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/79004",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "taylor-retrospect": {
+    "title": "J. Hudson Taylor, A Retrospect",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/26744",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "booth-darkest-england": {
+    "title": "William Booth, In Darkest England, and the Way Out",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/475",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "duff-catherine-booth": {
+    "title": "Mildred Duff, Catherine Booth: A Sketch",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/7125",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "xavier-letter-1543": {
+    "title": "Francis Xavier, Letter from India to the Society of Jesus at Rome, 1543",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/mod/1543xavier1.asp",
+    "terms": "Educational use. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-anthony-padua": {
+    "title": "Saint Anthony of Padua, General Audience, 10 February 2010",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100210.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-francis-sales": {
+    "title": "Saint Francis de Sales, General Audience, 2 March 2011",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110302.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-bonaventure": {
+    "title": "Saint Bonaventure, General Audience, 3 March 2010",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100303.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-columbanus": {
+    "title": "Columbanus",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/columbanus/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-leo-great": {
+    "title": "Leo I",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/leo-i/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-stowe": {
+    "title": "Harriet Beecher Stowe",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/harriet-beecher-stowe/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-handel": {
+    "title": "George Frideric Handel",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/george-frideric-handel/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-chesterton": {
+    "title": "G. K. Chesterton",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/g-k-chesterton/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-moffat": {
+    "title": "Moffat, Robert (1795-1883)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/l-m/moffat-robert-1795-1883/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-kagawa": {
+    "title": "Kagawa, Toyohiko (1888-1960)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/i-k/kagawa-toyohiko-1888-1960/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-ann-judson": {
+    "title": "Judson, Ann Hasseltine (1789-1826)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/i-k/judson-ann-hasseltine-1789-1826/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-judson": {
+    "title": "Judson, Adoniram (1788-1850)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/i-k/judson-adoniram-1788-1850/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-amanda-smith": {
+    "title": "Smith, Amanda Berry (1837-1915)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/r-s/smith-amanda-berry-1837-1915/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-mott": {
+    "title": "Mott, John R. (1865-1955)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/l-m/mott-john-r-1865-1955/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-brainerd": {
+    "title": "Brainerd, David (1718-1747)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/a-c/brainerd-david-1718-1747/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-luthuli-b": {
+    "title": "Luthuli, Albert John Mvumbi",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/southafrica/luthuli-albert2/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "livingstone-slessor": {
+    "title": "Mary Slessor of Calabar, by W. P. Livingstone",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/8906",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "carmichael-things": {
+    "title": "Things as They Are, by Amy Carmichael",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/29426",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "smith-martyn": {
+    "title": "Henry Martyn, Saint and Scholar, by George Smith",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/35873",
+    "terms": "Public domain in the United States. We link to it."
   }
 }

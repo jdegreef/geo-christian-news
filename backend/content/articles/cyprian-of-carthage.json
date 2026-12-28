@@ -1,0 +1,149 @@
+{
+  "kind": "person",
+  "year": 210,
+  "countries": [
+    "tunisia"
+  ],
+  "tradition": "",
+  "photo": "archive/cyprian-of-carthage",
+  "languages": {
+    "en": {
+      "title": "Cyprian of Carthage",
+      "names": [
+        "Cyprian",
+        "Saint Cyprian"
+      ],
+      "summary": "The African bishop who led his church through persecution, plague and a bitter argument about forgiveness.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Role",
+          "text": "Bishop of Carthage, now in Tunisia",
+          "sources": [
+            "vatican-cyprian"
+          ]
+        },
+        {
+          "label": "Persecutions",
+          "text": "250, and 257 to 258",
+          "sources": [
+            "vatican-cyprian"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Writing on the unity of the church",
+          "sources": [
+            "vatican-cyprian"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A late convert",
+          "passages": [
+            {
+              "text": "Carthage had already given the church one great writer, Tertullian. Cyprian was a very different man.",
+              "sources": [
+                "vatican-tertullian",
+                "vatican-cyprian"
+              ]
+            },
+            {
+              "text": "He became a Christian as a grown man, and had only 13 years left to live. He had thought it impossible, he wrote, for someone so tied to old habits to begin again. Then in baptism a second birth made him a new man.",
+              "sources": [
+                "vatican-cyprian"
+              ]
+            },
+            {
+              "text": "Soon afterwards, though some objected, he was made a priest and then bishop of Carthage.",
+              "sources": [
+                "vatican-cyprian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Those who had fallen",
+          "passages": [
+            {
+              "text": "In 250 the emperor Decius ordered the first persecution to cover the whole empire. Many Christians in Carthage gave way. When it was over, they asked to come back.",
+              "sources": [
+                "vatican-cyprian"
+              ]
+            },
+            {
+              "text": "The church was split. Some wanted to let them in at once, others never. Cyprian chose a middle way. They could be forgiven, but only after they had truly shown that they were sorry.",
+              "sources": [
+                "vatican-cyprian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The plague",
+          "passages": [
+            {
+              "text": "Then a plague swept through Africa. Cyprian told his people to help their pagan neighbours as well as each other, though some of those neighbours had been persecuting them not long before.",
+              "sources": [
+                "vatican-cyprian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "One church",
+          "passages": [
+            {
+              "text": "His great subject was unity. The church is one, he said, like the robe of Christ that was not torn. No one can have God for a father who does not have the church for a mother.",
+              "sources": [
+                "vatican-cyprian"
+              ]
+            },
+            {
+              "text": "He spoke of the church as founded on Peter, and yet he argued sharply with Stephen, the bishop of Rome, over whether people baptised by a breakaway group had to be baptised again. Catholics and others have quoted him on both sides of the question of the pope’s authority ever since.",
+              "sources": [
+                "vatican-cyprian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Our Father",
+          "passages": [
+            {
+              "text": "He wrote no great system of thought. His books and letters were meant to help real people. One of them explains the Lord’s Prayer.",
+              "sources": [
+                "vatican-cyprian"
+              ]
+            },
+            {
+              "text": "We say “our” Father and not “my” Father, he noted, because no Christian prays alone. And we need not shout, because God hears the heart and not the voice.",
+              "sources": [
+                "vatican-cyprian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "His death",
+          "passages": [
+            {
+              "text": "Under the emperor Valerian the persecution returned. Soldiers came for Cyprian on his own land. He is remembered as the first bishop in Africa to die as a martyr.",
+              "sources": [
+                "vatican-cyprian"
+              ]
+            },
+            {
+              "text": "His subject would not go away. Later another African bishop, Augustine of Hippo, had to fight for the unity of the same church.",
+              "sources": [
+                "vatican-cyprian",
+                "ct-augustine"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "kind": "church",
+  "year": 1170,
+  "countries": [
+    "italy",
+    "argentina"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/torre-pellice-church",
+  "languages": {
+    "en": {
+      "title": "The Waldensians",
+      "names": [
+        "Waldensians",
+        "Waldensian Church"
+      ],
+      "summary": "The poor of Lyons, who began to preach without permission 350 years before Luther, and are still here.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "In Lyons, in the 1100s",
+          "sources": [
+            "wcc-waldensian"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Valdes, a rich merchant",
+          "sources": [
+            "wcc-waldensian"
+          ]
+        },
+        {
+          "label": "Heartland",
+          "text": "The Alpine valleys west of Turin",
+          "sources": [
+            "wcc-waldensian"
+          ]
+        },
+        {
+          "label": "Free since",
+          "text": "1848",
+          "sources": [
+            "wcc-waldensian"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A merchant gives it away",
+          "passages": [
+            {
+              "text": "In the 1100s a rich merchant of Lyons named Valdes gave up his wealth and began to preach the gospel to ordinary people. Others joined him.",
+              "sources": [
+                "wcc-waldensian"
+              ]
+            },
+            {
+              "text": "In 1179 they went to Rome to ask for approval. The pope was pleased with their life of poverty. But they were not to preach unless the clergy asked them. They could not agree to that. In 1184 they were put out of the church.",
+              "sources": [
+                "wcc-waldensian"
+              ]
+            },
+            {
+              "text": "A generation later Francis of Assisi also gave away what he had. He stayed inside the church.",
+              "sources": [
+                "wcc-waldensian",
+                "vatican-francis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In the mountains",
+          "passages": [
+            {
+              "text": "The movement spread through France, Italy and Germany. In the 1400s its people were in touch with the followers of Jan Hus. By the 1600s they looked to the Geneva of John Calvin. There were some 20,000 of them, farmers and shepherds, shut up in a few high valleys between France and Italy.",
+              "sources": [
+                "wcc-waldensian",
+                "ct-waldensians"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Easter of 1655",
+          "passages": [
+            {
+              "text": "In Easter week of 1655 soldiers were sent into the valleys. They killed 1,712 people. The news went round Europe. In England Oliver Cromwell took up their cause.",
+              "sources": [
+                "ct-waldensians"
+              ]
+            },
+            {
+              "text": "The Waldensians did not only suffer. They took up arms, and some of their bands raided and plundered in turn.",
+              "sources": [
+                "ct-waldensians"
+              ]
+            },
+            {
+              "text": "In 1686 the duke of Savoy ordered their churches to be burned and their children to be brought up as Catholics. Many were driven over the mountains into Switzerland. Three years later they fought their way home, in what they call the Glorious Return.",
+              "sources": [
+                "ct-waldensians",
+                "wcc-waldensian"
+              ]
+            },
+            {
+              "text": "Even so they were shut up in their valleys for 150 years more, and kept out of the life of the country around them. Full rights came in 1848.",
+              "sources": [
+                "wcc-waldensian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Forgive us",
+          "passages": [
+            {
+              "text": "In June 2015 Pope Francis went to their church in Turin. On behalf of the Catholic Church, he said, I ask your forgiveness, for things that were not Christian and not even human. In the name of the Lord Jesus Christ, forgive us.",
+              "sources": [
+                "vatican-waldensians"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "In 1975 they joined with the Methodists of Italy. They have churches in Argentina and Uruguay too, where many of them went to live. They run homes for the old and for children, and a theological school in Rome. In recent years many of the people in their pews have been immigrants, from Africa and as far as East Asia.",
+              "sources": [
+                "wcc-waldensian"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

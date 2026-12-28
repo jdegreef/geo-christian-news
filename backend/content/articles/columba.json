@@ -1,0 +1,135 @@
+{
+  "kind": "person",
+  "year": 521,
+  "countries": [
+    "ireland",
+    "united-kingdom"
+  ],
+  "tradition": "",
+  "photo": "archive/columba-preaching",
+  "languages": {
+    "en": {
+      "title": "Columba",
+      "names": [
+        "Saint Columba",
+        "Columcille"
+      ],
+      "summary": "The Irish nobleman who crossed the sea to the island of Iona and made it a light for Scotland and beyond.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Lived",
+          "text": "About 521 to 597",
+          "sources": [
+            "ct-celtic"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Monk, priest and abbot",
+          "sources": [
+            "bede-book-3"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The monastery on Iona",
+          "sources": [
+            "bede-book-3",
+            "ct-celtic"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Across the sea",
+          "passages": [
+            {
+              "text": "Columba was an Irish nobleman, born in the century after Patrick of Ireland. The story often told is that he had been the cause of a battle in which many died, and that he set out in sorrow to win as many people for Christ as had been killed.",
+              "sources": [
+                "ct-celtic"
+              ]
+            },
+            {
+              "text": "With twelve companions he sailed to Iona, a small island off the west of Scotland. Bede, who wrote the history of the English church, puts his arrival in 565 and says that the Picts gave him the island.",
+              "sources": [
+                "ct-celtic",
+                "bede-book-3"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Iona",
+          "photo": "archive/iona-abbey",
+          "passages": [
+            {
+              "text": "From Iona he travelled among the Picts of the north, beyond the mountains, and won over their king. Other monasteries grew from his, in Ireland and in Britain, but Iona remained first among them.",
+              "sources": [
+                "bede-book-3"
+              ]
+            },
+            {
+              "text": "It was an unusual place. Its head was an abbot who was a priest and not a bishop, and yet even the bishops of the region took their lead from him. Bede thought this odd, but he admired the monks for their self-control and their love of God.",
+              "sources": [
+                "bede-book-3"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The beast in the river",
+          "passages": [
+            {
+              "text": "A later abbot of Iona, Adomnán, wrote a book of the wonders told about him. In one, Columba comes to the River Ness, where a water beast has killed a swimmer. When it rushes at another man, he makes the sign of the cross and orders it to go back, and it flees. It is the oldest story of a monster in those waters.",
+              "sources": [
+                "adomnan-columba"
+              ]
+            },
+            {
+              "text": "Adomnán was writing to show a holy man at work, and his stories are not history in our sense. But they tell us how he was remembered.",
+              "sources": [
+                "adomnan-columba"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The last day",
+          "passages": [
+            {
+              "text": "The best of them is about his death. Old and tired, he sat down to rest by the road. The white horse that carried the milk came and laid its head against him, and seemed to weep. His servant tried to drive it off. Let it be, said Columba, for it loves me.",
+              "sources": [
+                "adomnan-columba"
+              ]
+            },
+            {
+              "text": "He climbed a small hill and blessed the monastery. Small and poor as it was, he said, kings and strangers would honour it.",
+              "sources": [
+                "adomnan-columba"
+              ]
+            },
+            {
+              "text": "Then he went back to his hut, where he was copying the Psalms. He came to the line that says that those who seek the Lord lack no good thing. Here I must stop, he said. Let Baithene write the rest. He died that night.",
+              "sources": [
+                "adomnan-columba"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he left",
+          "passages": [
+            {
+              "text": "Not 40 years later a king of Northumbria, who had been sheltered by the monks in exile, sent to Iona for someone to teach his people. They sent him Aidan of Lindisfarne.",
+              "sources": [
+                "ct-celtic",
+                "bede-book-3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

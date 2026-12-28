@@ -63,6 +63,12 @@
                 "ct-vulgate",
                 "ct-jerome"
               ]
+            },
+            {
+              "text": "There were almost as many versions as copies, Jerome told the pope. Scribes had changed the text by accident, or because they thought that they knew better, or because they were half asleep. Why not go back to the Greek?",
+              "sources": [
+                "ct-vulgate"
+              ]
             }
           ]
         },
@@ -87,6 +93,12 @@
               "sources": [
                 "ct-vulgate"
               ]
+            },
+            {
+              "text": "The work took him 23 years, and he did it alone. He also wrote commentaries, looked after a monastery, and joined in every quarrel of his day with letters that could sting. He finished in 404 or 405.",
+              "sources": [
+                "ct-vulgate"
+              ]
             }
           ]
         },
@@ -94,6 +106,12 @@
           "title": "A thousand years",
           "photo": "archive/gutenberg-bible",
           "passages": [
+            {
+              "text": "The name comes from a Latin word for the common people. It was meant to be a Bible in the everyday language of the West.",
+              "sources": [
+                "ct-vulgate"
+              ]
+            },
             {
               "text": "The Vulgate became the standard Bible of the western church, and for a thousand years translations into other languages were made from it. In 1546 the Council of Trent declared it the authentic Latin text.",
               "sources": [
@@ -112,6 +130,12 @@
               "text": "“Ignorance of the Scriptures is ignorance of Christ,” Jerome wrote.",
               "sources": [
                 "vatican-jerome-1"
+              ]
+            },
+            {
+              "text": "Over the centuries copyists filled it with mistakes again, the very thing that Jerome had set out to cure. Corrected editions were printed in the late 1500s.",
+              "sources": [
+                "ct-vulgate"
               ]
             }
           ]

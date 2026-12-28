@@ -1,0 +1,119 @@
+{
+  "kind": "person",
+  "year": 1780,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "",
+  "photo": "archive/elizabeth-fry-portrait",
+  "languages": {
+    "en": {
+      "title": "Elizabeth Fry",
+      "names": [
+        "Fry"
+      ],
+      "summary": "The Quaker mother of 11 who walked into the worst prison in London and did not look away.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Faith",
+          "text": "Quaker",
+          "sources": [
+            "london-museum-fry"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1845, at 65",
+          "sources": [
+            "ct-fry"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Changing the way prisoners are treated",
+          "sources": [
+            "ct-fry"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Newgate",
+          "passages": [
+            {
+              "text": "Elizabeth was a banker’s daughter who had given her life to Christ at 18. She married a wealthy merchant, and they had 11 children. In 1813, when she was 33, she went to see the women in Newgate prison.",
+              "sources": [
+                "ct-fry"
+              ]
+            },
+            {
+              "text": "What she found horrified her. Women waiting for trial for stealing apples were packed in with women condemned to death. They cooked, slept and relieved themselves in the same space. Their children were in there with them. Those without friends outside had to beg for food.",
+              "sources": [
+                "ct-fry"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What she did",
+          "photo": "archive/elizabeth-fry",
+          "passages": [
+            {
+              "text": "The officials told her that it was not safe. She went anyway, almost every day. She taught the women to sew, so that they could earn something. She read the Bible to them. When a woman was to be hanged, Elizabeth begged for her life, and if that failed, she walked beside her to the end.",
+              "sources": [
+                "ct-fry"
+              ]
+            },
+            {
+              "text": "In 1816 she started an association to carry on the work. She asked for things that sound simple now: men and women kept apart, women guards for women, paid work, and lesser offenders kept away from violent ones.",
+              "sources": [
+                "ct-fry"
+              ]
+            },
+            {
+              "text": "The change in the prison was so great that mayors and sheriffs came to look. In 1818 she was called to speak to a committee of Parliament. In 1823 a law was passed to reform the prisons.",
+              "sources": [
+                "ct-fry"
+              ]
+            },
+            {
+              "text": "The women sewed clothes for the convicts in Australia. Tradesmen gave up some of their own business so that the prisoners could have it.",
+              "sources": [
+                "pitman-fry"
+              ]
+            },
+            {
+              "text": "She also spoke against hanging people for small crimes. A minister in the government was angry at the stir that she made, and it hurt her deeply. But she sat with condemned women the night before they died, and she could not be silent.",
+              "sources": [
+                "pitman-fry"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The ships",
+          "passages": [
+            {
+              "text": "Many women were sent as convicts to the British colonies. Until she died, Elizabeth visited every ship that carried them. She opened a night shelter in London, and took her ideas to France, Belgium, the Netherlands and Germany.",
+              "sources": [
+                "ct-fry"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why she matters",
+          "passages": [
+            {
+              "text": "At that time prison was meant to punish, and hardly anyone thought that it could change. She believed that prisoners could change. She brought together practical help and the gospel, and people after her did the same.",
+              "sources": [
+                "ct-fry"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "kind": "person",
+  "year": 1347,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/catherine-of-siena",
+  "languages": {
+    "en": {
+      "title": "Catherine of Siena",
+      "summary": "The dyer’s daughter who nursed plague victims, learned to write as an adult, and told the pope to go home to Rome.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1347, Siena",
+          "sources": [
+            "vatican-catherine"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1380, Rome, aged 33",
+          "sources": [
+            "vatican-catherine",
+            "ct-catherine-siena"
+          ]
+        },
+        {
+          "label": "Named a saint",
+          "text": "1461",
+          "sources": [
+            "vatican-catherine"
+          ]
+        },
+        {
+          "label": "Doctor of the Church",
+          "text": "1970",
+          "sources": [
+            "vatican-catherine"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Dialogue, and her letters",
+          "sources": [
+            "vatican-catherine"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The twenty-third child",
+          "passages": [
+            {
+              "text": "Catherine was born into the large family of a wool dyer in Siena, the twenty-third of 25 children. The Black Death reached Italy that same year, and in three years killed more than a third of Europe.",
+              "sources": [
+                "ct-catherine-siena"
+              ]
+            },
+            {
+              "text": "It was a hard century, and a rich one for prayer. In England, while Catherine was nursing the sick, Julian of Norwich was writing down her visions of the love of God.",
+              "sources": [
+                "vatican-julian",
+                "ct-catherine-siena"
+              ]
+            },
+            {
+              "text": "As a child she said that she had seen a vision of Jesus. When her parents wanted her to marry, she cut off her hair. In the end they gave her a small room of her own in which to pray.",
+              "sources": [
+                "ct-catherine-siena"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In the streets",
+          "passages": [
+            {
+              "text": "She did not want to be shut in a convent. She joined a group of lay women linked to the Dominicans, who lived at home and served the poor and the sick.",
+              "sources": [
+                "ct-catherine-siena",
+                "vatican-catherine"
+              ]
+            },
+            {
+              "text": "For three years she hardly left her room. She learned to read there. She said that at the end of that time Christ placed a ring on her finger, which only she could see. Then she went out to work.",
+              "sources": [
+                "ct-catherine-siena",
+                "vatican-catherine"
+              ]
+            },
+            {
+              "text": "When plague came back to Siena in 1374, most people who could leave did so. Catherine and her friends stayed to nurse the sick and bury the dead.",
+              "sources": [
+                "ct-catherine-siena"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Letters to the powerful",
+          "passages": [
+            {
+              "text": "People began to gather round her and called her mother, though she was younger than many of them. Some leaders were less sure. In 1374 the Dominicans called her to Florence to be questioned. They gave her a guide, Raymond of Capua, who became her friend and later wrote her life.",
+              "sources": [
+                "vatican-catherine"
+              ]
+            },
+            {
+              "text": "She sent letters to rulers, soldiers, prisoners and popes. More than 380 survive. She called for peace between cities and for a clean-up of the church.",
+              "sources": [
+                "ct-catherine-siena",
+                "vatican-catherine"
+              ]
+            },
+            {
+              "text": "The popes had been living in Avignon, in France, for most of the century. Catherine told Gregory XI to come back to Rome, and not to wait, because time would not wait for him. She went to Avignon to see him. In 1377 he returned.",
+              "sources": [
+                "ct-catherine-siena"
+              ]
+            },
+            {
+              "text": "She was not the first to ask. Bridget of Sweden had pleaded with the popes to come home, and died before one did.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The bridge",
+          "passages": [
+            {
+              "text": "Her book, the Dialogue, is a conversation between a soul and God. In it Christ is a bridge between earth and heaven. We climb it by three steps, at his feet, his side and his mouth, as we turn from sin, grow in love, and come to be at peace with God.",
+              "sources": [
+                "vatican-catherine"
+              ]
+            },
+            {
+              "text": "It was not nails that held Christ to the cross, she wrote. It was love.",
+              "sources": [
+                "ct-catherine-siena"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A sad ending, and after",
+          "passages": [
+            {
+              "text": "In 1378, the year after the pope came home, the church split between two rival popes. The division lasted almost 40 years, into the lifetime of Joan of Arc. Catherine died in Rome near the start of it, saying that she had given her life for the church.",
+              "sources": [
+                "vatican-joan",
+                "vatican-catherine"
+              ]
+            },
+            {
+              "text": "In 1970 she and Teresa of Ávila became the first women to be named Doctors of the Church, a title for its greatest teachers. She is a patron saint of Italy and of Europe.",
+              "sources": [
+                "vatican-catherine",
+                "vatican-teresa-avila"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

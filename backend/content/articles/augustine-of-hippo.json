@@ -29,34 +29,65 @@
           ]
         },
         {
+          "label": "Role",
+          "text": "Bishop of Hippo for about 35 years",
+          "sources": [
+            "vatican-augustine-1"
+          ]
+        },
+        {
           "label": "Known for",
-          "text": "Confessions and The City of God",
+          "text": "Confessions, The City of God and The Trinity",
           "sources": [
             "vatican-augustine-1",
-            "ct-augustine"
+            "vatican-augustine-4"
+          ]
+        },
+        {
+          "label": "Buried",
+          "text": "Pavia, Italy",
+          "sources": [
+            "vatican-augustine-2"
           ]
         }
       ],
       "sections": [
         {
+          "title": "A mother’s prayers",
+          "passages": [
+            {
+              "text": "Augustine grew up in a small town in Roman North Africa. His father, Patricius, was a pagan who later prepared for baptism. His mother, Monica, was a fervent Christian, and her prayers followed her son for years. He had a brother, Navigius, and a sister whose name we don’t know, who later led a community of women.",
+              "sources": [
+                "vatican-augustine-1",
+                "ct-augustine"
+              ]
+            },
+            {
+              "text": "Late one night he and some friends stripped a neighbour’s pear tree. They were not hungry, and they threw most of the fruit to the pigs. Years later he was still asking himself why. He had wanted nothing, he decided, except to do wrong.",
+              "sources": [
+                "augustine-confessions"
+              ]
+            }
+          ]
+        },
+        {
           "title": "A restless search",
           "passages": [
             {
-              "text": "Augustine grew up in a small town in Roman North Africa. His father, Patricius, was a pagan who later prepared for baptism. His mother, Monica, was a fervent Christian, and her prayers followed her son for years.",
+              "text": "From 370 he studied public speaking in Carthage, the capital of Roman Africa, and became a brilliant teacher of it. A book by Cicero, now lost, woke in him a love of wisdom. He turned to the Bible next, and it disappointed him. Its style seemed poor, and its stories of wars troubled him.",
+              "sources": [
+                "vatican-augustine-1"
+              ]
+            },
+            {
+              "text": "For a time he joined the Manicheans, who explained the world as a struggle between good and evil. He had a son, Adeodatus, with a woman he loved but never married. Slowly he saw that the Manicheans could not answer his questions.",
               "sources": [
                 "vatican-augustine-1",
                 "ct-augustine"
               ]
             },
             {
-              "text": "He studied public speaking in Carthage and became a brilliant teacher of it. For a time he joined the Manicheans, who saw the world as a struggle between light and darkness. He had a son, Adeodatus, with a woman he loved but never married.",
-              "sources": [
-                "vatican-augustine-1",
-                "ct-augustine"
-              ]
-            },
-            {
-              "text": "Work took him to Rome and then to Milan. There he went to hear Bishop Ambrose for the quality of his speaking, and found that the message reached him too.",
+              "text": "Work took him to Rome and then to Milan, where the emperor’s court was. There he went to hear Bishop Ambrose for the quality of his speaking, and found that the message reached him too. Ambrose showed him how to read the Old Testament as a road that leads to Christ.",
               "sources": [
                 "vatican-augustine-1"
               ]
@@ -65,18 +96,20 @@
         },
         {
           "title": "Take up and read",
+          "photo": "archive/augustine-take-up-and-read",
           "passages": [
             {
-              "text": "In his Confessions he tells of two imperial officials whose lives were changed by the Life of Anthony, the book about Antony of Egypt. He put their story just before his own conversion.",
+              "text": "In his Confessions he tells of two imperial officials whose lives were changed by the Life of Anthony, which Athanasius of Alexandria wrote about a hermit in the Egyptian desert. He put their story just before his own conversion.",
               "sources": [
-                "vatican-athanasius"
+                "vatican-athanasius",
+                "augustine-confessions"
               ]
             },
             {
-              "text": "In 386, in a garden, he heard a child’s voice repeating “Take up and read.” He opened Paul’s letter to the Romans and read a call to put on the Lord Jesus Christ. He wrote that the darkness of doubt vanished away.",
+              "text": "In 386, in a garden, he heard a child’s voice from a nearby house, repeating “Take up and read.” He could not remember any children’s game with those words. He opened Paul’s letter to the Romans and read a call to put on the Lord Jesus Christ. He wrote that the darkness of doubt vanished away.",
               "sources": [
-                "ct-augustine",
-                "vatican-augustine-1"
+                "augustine-confessions",
+                "ct-augustine"
               ]
             },
             {
@@ -92,12 +125,24 @@
           "photo": "archive/hippo-regius",
           "passages": [
             {
-              "text": "Augustine meant to live quietly with friends, in prayer and study. In 391 the people of Hippo pressed him to become a priest, and by 395 he was a bishop. He preached several times a week, cared for the poor and orphans, and founded monasteries.",
+              "text": "Augustine meant to live quietly with friends, in prayer and study. That dream lasted three years. In 391 the people of Hippo pressed him to become a priest, and by 395 he was a bishop. He later called the daily work of preaching, arguing and being there for everyone a great weight.",
               "sources": [
-                "ct-augustine",
+                "vatican-augustine-5",
                 "vatican-augustine-1"
               ]
             },
+            {
+              "text": "He preached several times a week, cared for the poor and orphans, and founded monasteries for men and for women. Almost 600 of his sermons survive, and more than 300 letters. There may once have been 3,000 or 4,000 sermons.",
+              "sources": [
+                "vatican-augustine-1",
+                "vatican-augustine-4"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The great arguments",
+          "passages": [
             {
               "text": "He argued with other Christians too. The Donatists held that the wider church had been spoiled by leaders who gave way under persecution. Pelagius taught that people could choose to do God’s will without his grace. Augustine answered that everyone depends on grace.",
               "sources": [
@@ -105,26 +150,63 @@
               ]
             },
             {
-              "text": "After Rome was sacked in 410, some blamed the Christians for turning people from the old gods. The City of God was his reply, written over about twelve years.",
+              "text": "In 411 an official sent by the emperor heard both sides of the Donatist quarrel in Carthage. He ruled for Augustine’s side, and the state began to act against the Donatists.",
               "sources": [
                 "ct-augustine"
+              ]
+            },
+            {
+              "text": "Near the end he came to see that he had once hoped for too much. Baptised Christians, he had thought, would live out the Sermon on the Mount. Now he wrote that only Christ does so completely, and that the whole church must pray every day for forgiveness.",
+              "sources": [
+                "vatican-augustine-5"
               ]
             }
           ]
         },
         {
-          "title": "His last days",
+          "title": "The books",
           "passages": [
             {
-              "text": "In 430 Hippo was besieged by the Vandals. Augustine lay sick with a fever. He asked for the psalms of repentance to be copied in large letters and hung on the wall, so that he could read them from his bed.",
+              "text": "The Confessions, written between 397 and 400, is addressed to God from the first line to the last. Its opening page has his most famous sentence, that our hearts are restless until they rest in God. The title means two things at once: admitting sin, and giving praise.",
               "sources": [
-                "vatican-augustine-1",
+                "vatican-augustine-4",
+                "vatican-augustine-3"
+              ]
+            },
+            {
+              "text": "After the Goths sacked Rome in 410, some blamed the Christians for turning people from the old gods. The City of God was his reply. It took him from 413 to 426, and fills 22 books. It describes human history as a struggle between two loves: love of self, and love of God.",
+              "sources": [
+                "vatican-augustine-4"
+              ]
+            },
+            {
+              "text": "In his last years he read through his own works and wrote down where he thought he had been wrong.",
+              "sources": [
+                "vatican-augustine-4",
+                "vatican-augustine-5"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The siege",
+          "passages": [
+            {
+              "text": "In 429 the Vandals crossed the straits of Gibraltar into Africa, and by the summer of 430 they were around Hippo. Augustine opened his house to bishops who had fled there. When one asked whether clergy might run away, he answered that they must not leave behind people who still needed them.",
+              "sources": [
                 "vatican-augustine-2"
               ]
             },
             {
-              "text": "His writings survived the fall of the city. They became one of the main pillars of the church in the West for the next thousand years.",
+              "text": "In the third month he fell sick with a fever. He asked for the psalms of repentance to be copied in large letters and hung on the wall, so that he could read them from his bed. He asked to be left alone to pray, and died on 28 August.",
               "sources": [
+                "vatican-augustine-2"
+              ]
+            },
+            {
+              "text": "His body was taken first to Sardinia and later to Pavia in Italy, where it still lies. His writings became one of the main pillars of the church in the West for the next thousand years.",
+              "sources": [
+                "vatican-augustine-2",
                 "ct-augustine"
               ]
             }

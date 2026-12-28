@@ -1,0 +1,135 @@
+{
+  "kind": "person",
+  "year": 1871,
+  "countries": [
+    "malawi"
+  ],
+  "tradition": "baptist",
+  "photo": "archive/john-chilembwe",
+  "languages": {
+    "en": {
+      "title": "John Chilembwe",
+      "summary": "The Baptist pastor who built schools in Malawi, and in 1915 led a rising that cost him his life.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Church",
+          "text": "Providence Industrial Mission, founded 1900",
+          "sources": [
+            "dacb-chilembwe"
+          ]
+        },
+        {
+          "label": "Studied",
+          "text": "Virginia, United States",
+          "sources": [
+            "dacb-chilembwe"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1915, shot after the rising",
+          "sources": [
+            "dacb-chilembwe"
+          ]
+        },
+        {
+          "label": "Remembered as",
+          "text": "A hero of Malawi",
+          "sources": [
+            "dacb-chilembwe"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A radical teacher",
+          "passages": [
+            {
+              "text": "John Chilembwe went to a Scottish mission school at Blantyre, in the land that is now Malawi. But the man who won him for Christ was Joseph Booth, a Baptist who taught that all people are equal and meant it. Chilembwe worked for him for three years.",
+              "sources": [
+                "dacb-chilembwe"
+              ]
+            },
+            {
+              "text": "In 1897 Booth took him to the United States. A Baptist church paid for his studies in Virginia, and he came into contact with the ideas of Black American leaders such as Booker T. Washington.",
+              "sources": [
+                "dacb-chilembwe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Seven schools",
+          "photo": "archive/providence-mission",
+          "passages": [
+            {
+              "text": "He came home in 1900 as an ordained minister and founded the Providence Industrial Mission. By 1912 it had seven schools, with 1,000 children and 800 adults. They taught modern farming, hard work, cleanliness and no strong drink.",
+              "sources": [
+                "dacb-chilembwe"
+              ]
+            },
+            {
+              "text": "He seems to have believed that if Africans dressed and behaved as Europeans did, white people would respect them.",
+              "sources": [
+                "dacb-chilembwe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What changed him",
+          "passages": [
+            {
+              "text": "They did not. In 1913 there was famine. Refugees came over the border from Mozambique, and he was angry at how white landowners used them. The next year Africans were drafted into Britain’s war with Germany. He protested in the pulpit and in the newspaper. Several of his schools were burned down.",
+              "sources": [
+                "dacb-chilembwe"
+              ]
+            },
+            {
+              "text": "His own life was going badly too. He was ill and short of money, and a daughter he loved had died.",
+              "sources": [
+                "dacb-chilembwe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The rising",
+          "passages": [
+            {
+              "text": "In January 1915 he sent about 200 followers against a large estate that was known for its cruelty. The manager had burned down the chapels of his workers and had them whipped. Three white men were killed. The manager’s head was cut off and set up in Chilembwe’s church. He had ordered that no woman or child was to be harmed, and none was.",
+              "sources": [
+                "dacb-chilembwe"
+              ]
+            },
+            {
+              "text": "The colony struck back hard, and many Africans died. Chilembwe was caught and shot.",
+              "sources": [
+                "dacb-chilembwe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How he is seen",
+          "passages": [
+            {
+              "text": "He must have known that the rising could not succeed. He told his men to strike a blow and die. To many in Malawi he is a hero and a martyr, the first to think of the country as one nation.",
+              "sources": [
+                "dacb-chilembwe"
+              ]
+            },
+            {
+              "text": "Christians have argued ever since about whether a pastor may take up arms against injustice. In South Africa Albert Luthuli faced the same question, and gave another answer.",
+              "sources": [
+                "dacb-chilembwe",
+                "dacb-luthuli-b"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

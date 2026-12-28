@@ -1,0 +1,126 @@
+{
+  "kind": "person",
+  "year": 1894,
+  "countries": [
+    "south-africa"
+  ],
+  "tradition": "african-instituted",
+  "photo": "archive/vaal-river",
+  "languages": {
+    "en": {
+      "title": "Christina Nku",
+      "names": [
+        "Christinah Nku",
+        "Mother Christina"
+      ],
+      "summary": "The farm worker’s daughter who saw a church with twelve doors, and built one of the largest in South Africa.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Called",
+          "text": "By a vision in 1906, aged 12",
+          "sources": [
+            "dacb-nku"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "Saint John’s Apostolic Faith Mission, in the 1930s",
+          "sources": [
+            "dacb-nku"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Healing, schools and training women to lead",
+          "sources": [
+            "dacb-nku"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1988",
+          "sources": [
+            "dacb-nku"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A praying child",
+          "passages": [
+            {
+              "text": "Christina Nku was born to farm workers in the Free State and baptised in the Dutch Reformed mission church. She was the fifth of eight children, and left school early. She used to pray in dark corners of the house, quietly, because she was afraid of her father.",
+              "sources": [
+                "dacb-nku"
+              ]
+            },
+            {
+              "text": "She was often ill, and from the age of twelve she had visions. When she married Lazarus Nku in 1916, people told him that he had taken a mad wife. They had eight children.",
+              "sources": [
+                "dacb-nku"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Twelve doors",
+          "passages": [
+            {
+              "text": "Looking for healing, she joined the Apostolic Faith Mission, a Pentecostal church. Then she saw in a vision a great church with twelve doors, and the place near Johannesburg where it should stand. In the 1930s she began her own church there, Saint John’s Apostolic Faith Mission.",
+              "sources": [
+                "dacb-nku"
+              ]
+            },
+            {
+              "text": "Thousands came. It spread through southern Africa. It was one of the few large churches on the continent that was founded by a woman.",
+              "sources": [
+                "dacb-nku"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Water and prayer",
+          "passages": [
+            {
+              "text": "She prayed for the sick, and blessed bottles and buckets of water for them to use. Her followers say that many were healed. They also say that she foretold events before they happened. The writer of her life accepts this. Others will want to judge for themselves.",
+              "sources": [
+                "dacb-nku"
+              ]
+            },
+            {
+              "text": "She was concerned with more than the sick. She fed the poor, and warned against strong drink. Her church opened schools, because she wanted for others the lessons she had missed. She trained other women, and some of them went on to found churches too.",
+              "sources": [
+                "dacb-nku"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A church in court",
+          "passages": [
+            {
+              "text": "Her husband was the archbishop, and while he lived she led in all but name. He died in 1967. She wanted their son to follow him. Many members objected, because the son had more than one wife, and the church had spoken against that. They chose a man named Masango.",
+              "sources": [
+                "dacb-nku"
+              ]
+            },
+            {
+              "text": "The two sides went to court, and the church split. She had claimed the authority of God. The judges looked only at the written rules, one scholar notes, and so men used the courts to take her church away from the woman who founded it.",
+              "sources": [
+                "dacb-nku"
+              ]
+            },
+            {
+              "text": "She was still called its spiritual mother when she died in 1988.",
+              "sources": [
+                "dacb-nku"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

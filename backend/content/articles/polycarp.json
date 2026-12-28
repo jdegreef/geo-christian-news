@@ -1,0 +1,138 @@
+{
+  "kind": "person",
+  "year": 155,
+  "countries": [
+    "turkey"
+  ],
+  "tradition": "",
+  "photo": "archive/polycarp",
+  "languages": {
+    "en": {
+      "title": "Polycarp of Smyrna",
+      "names": [
+        "Polycarp",
+        "Saint Polycarp"
+      ],
+      "summary": "The old bishop who had known the apostles, and would not curse Christ to save his life.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Role",
+          "text": "Bishop of Smyrna, now Izmir in Turkey",
+          "sources": [
+            "ct-polycarp"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "At about 86, burned at the stake",
+          "sources": [
+            "ct-polycarp"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The first account of a martyr written after the New Testament",
+          "sources": [
+            "ct-polycarp"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A link with the apostles",
+          "passages": [
+            {
+              "text": "Polycarp grew up as a Christian at the end of the age of the apostles. An old tradition says that he was taught by the apostle John himself, and that apostles made him bishop of Smyrna, a port on the coast of what is now Turkey.",
+              "sources": [
+                "ct-polycarp"
+              ]
+            },
+            {
+              "text": "One letter of his survives, to the church in Philippi. It is the work of a plain man without much schooling, humble and direct.",
+              "sources": [
+                "ct-polycarp"
+              ]
+            },
+            {
+              "text": "He welcomed Ignatius of Antioch, who came through Smyrna as a prisoner on the way to his death in Rome. Among his own pupils was a boy named Irenaeus of Lyons, who would become the great teacher of the next generation.",
+              "sources": [
+                "vatican-ignatius",
+                "vatican-irenaeus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The arrest",
+          "passages": [
+            {
+              "text": "He was in his eighties when the order came. Friends persuaded him to hide on a small farm outside the city. While he prayed there he had a vision, and told them that he would be burned alive.",
+              "sources": [
+                "ct-polycarp"
+              ]
+            },
+            {
+              "text": "When the soldiers found him, his friends urged him to run. He answered, “God’s will be done”, and let the soldiers in.",
+              "sources": [
+                "ct-polycarp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The fire",
+          "passages": [
+            {
+              "text": "The governor questioned him before a crowd, and threatened him with wild animals and with fire. Polycarp replied that the governor’s fire burns for a little while and goes out. “But why do you delay?” he said. “Come, do what you will.”",
+              "sources": [
+                "ct-polycarp"
+              ]
+            },
+            {
+              "text": "They were going to nail him to the stake. He told them to leave him as he was, because God would give him the strength to stay in the fire without nails. He prayed aloud, and the fire was lit.",
+              "sources": [
+                "ct-polycarp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A quarrel, and how to have one",
+          "passages": [
+            {
+              "text": "Polycarp could be fierce. When he met Marcion, a teacher who cut the Old Testament out of the Bible, he is said to have called him the first-born of Satan. He won back many who had followed teachers like that.",
+              "sources": [
+                "ct-polycarp",
+                "vatican-origen"
+              ]
+            },
+            {
+              "text": "But in old age he also worked to settle an argument among Christians over the right day to keep Easter.",
+              "sources": [
+                "ct-polycarp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "Christians in Smyrna wrote down what they had seen within a year of his death. It is the oldest account of a martyrdom after those in the New Testament, and it became a pattern for many that followed.",
+              "sources": [
+                "ct-polycarp"
+              ]
+            },
+            {
+              "text": "He matters for another reason. Through him, Christians late in the second century could say that they had been taught by someone who had been taught by an apostle. Irenaeus built much of his case for the true faith on that chain.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

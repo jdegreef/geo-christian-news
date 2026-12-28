@@ -1,0 +1,131 @@
+{
+  "kind": "person",
+  "year": 1870,
+  "countries": [
+    "india",
+    "united-states"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/vellore-hospital",
+  "languages": {
+    "en": {
+      "title": "Ida Scudder",
+      "names": [
+        "Ida S. Scudder"
+      ],
+      "summary": "The doctor who meant never to be a missionary, until three women died in one night.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1870, India",
+          "sources": [
+            "bu-scudder"
+          ]
+        },
+        {
+          "label": "Trained at",
+          "text": "Cornell, in its first medical class open to women",
+          "sources": [
+            "bu-scudder"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "The Christian Medical College at Vellore, 1918",
+          "sources": [
+            "bu-scudder"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1960, Vellore",
+          "sources": [
+            "bu-scudder"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Not one of those",
+          "passages": [
+            {
+              "text": "Ida Scudder’s grandfather was the first American medical missionary, and all seven of his sons became missionaries. She was born in India and sent to school in Massachusetts. She was sure of one thing. She would not be one of those missionary Scudders.",
+              "sources": [
+                "bu-scudder"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Three knocks",
+          "passages": [
+            {
+              "text": "In 1894 she was in India on a visit to her parents. In a single night, she said, there were three knocks at the door. Three young women were in trouble in childbirth. There was no woman doctor to treat them, and all three died.",
+              "sources": [
+                "bu-scudder"
+              ]
+            },
+            {
+              "text": "Ida went back to America and became a doctor.",
+              "sources": [
+                "bu-scudder"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The butler’s wife",
+          "passages": [
+            {
+              "text": "She began in her father’s house in Vellore. In 1902 she opened a hospital with money that she had raised herself. For her first operation she had no one to help her but the butler’s wife. In time she became a surgeon of note. By 1906 she was treating 40,000 patients a year.",
+              "sources": [
+                "bu-scudder"
+              ]
+            },
+            {
+              "text": "Many of the sick could not come to her. So in 1909 she began to go out along the country roads and treat people where they were.",
+              "sources": [
+                "bu-scudder"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Women doctors",
+          "passages": [
+            {
+              "text": "She saw that one doctor could never be enough. She trained nurses, which was almost unheard of in Asia. Then in 1918, with the help of women from many churches, she opened a medical school for women. There were seventeen students, and she taught all of them herself.",
+              "sources": [
+                "bu-scudder"
+              ]
+            },
+            {
+              "text": "Later, new government rules threatened to close the college. She was about seventy. In 1941 she travelled across the United States to raise money and find teachers, and saved it. After that it took men as well.",
+              "sources": [
+                "bu-scudder"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What grew from it",
+          "passages": [
+            {
+              "text": "Vellore became one of the largest medical centres in Asia. It was a pioneer in India in treating leprosy, in chest surgery, and in the care of country people. Thousands of doctors have trained there.",
+              "sources": [
+                "bu-scudder"
+              ]
+            },
+            {
+              "text": "She died in Vellore, the town she had not meant to stay in.",
+              "sources": [
+                "bu-scudder"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

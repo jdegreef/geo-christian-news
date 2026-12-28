@@ -1,0 +1,144 @@
+{
+  "kind": "person",
+  "year": 306,
+  "countries": [
+    "turkey",
+    "syria"
+  ],
+  "tradition": "",
+  "photo": "archive/ephrem-the-syrian",
+  "languages": {
+    "en": {
+      "title": "Ephrem the Syrian",
+      "names": [
+        "Ephrem",
+        "Saint Ephrem"
+      ],
+      "summary": "The deacon who taught the faith in songs, in a language close to the one Jesus spoke.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 306, in Nisibis, now in Turkey",
+          "sources": [
+            "vatican-ephrem"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "373, in Edessa",
+          "sources": [
+            "vatican-ephrem"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Deacon, teacher and poet",
+          "sources": [
+            "vatican-ephrem"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Hymns in Syriac",
+          "sources": [
+            "vatican-ephrem"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Christianity’s other language",
+          "passages": [
+            {
+              "text": "It is easy to think of the early church as Greek and Latin. But the faith also travelled east, as far as Persia and India, and there it spoke Syriac, a form of Aramaic. Ephrem was its greatest writer.",
+              "sources": [
+                "vatican-ephrem"
+              ]
+            },
+            {
+              "text": "He was born to Christian parents in Nisibis, on the border between Rome and Persia. He became a deacon, and with his bishop he founded a school of theology there. In 363 the city passed to the Persians. Ephrem left for Edessa and began again.",
+              "sources": [
+                "vatican-ephrem"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Theology in songs",
+          "passages": [
+            {
+              "text": "Others wrote arguments. Ephrem wrote poems, and people sang them at the feasts of the church. That way the faith was learned by heart.",
+              "sources": [
+                "vatican-ephrem"
+              ]
+            },
+            {
+              "text": "He loved to put opposites side by side. When God’s Son entered Mary, he wrote, the shepherd of all became a lamb. The one who gives food to all came to know hunger. The one who clothes everything came out naked.",
+              "sources": [
+                "vatican-ephrem"
+              ]
+            },
+            {
+              "text": "In another hymn he turns a pearl over in his palm. It looks the same from every side, and he cannot see into it, because it is all light. So it is, he says, with those who search for the Son of God.",
+              "sources": [
+                "vatican-ephrem"
+              ]
+            },
+            {
+              "text": "He said that nature is a kind of Bible beside the Bible.",
+              "sources": [
+                "vatican-ephrem"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "His death",
+          "passages": [
+            {
+              "text": "Ephrem never became a priest. He stayed a deacon, which means a servant. When plague came to Edessa he nursed the sick, caught the disease and died.",
+              "sources": [
+                "vatican-ephrem"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Fire in the bread",
+          "passages": [
+            {
+              "text": "His favourite picture for Holy Communion was a burning coal. In the Bible an angel touches the prophet Isaiah’s lips with a coal from the altar, and holds it in tongs because it is too hot to touch. We, says Ephrem, take the fire in our hands and eat it.",
+              "sources": [
+                "vatican-ephrem"
+              ]
+            },
+            {
+              "text": "He wrote about Adam and Christ in the same way. The way to the tree of life had been barred by a sword. Then the gardener himself became our food.",
+              "sources": [
+                "vatican-ephrem"
+              ]
+            },
+            {
+              "text": "He spoke of women with a respect that was not common. Without Mary, he said, God would not have been born among us, and her part had raised the honour of all women.",
+              "sources": [
+                "vatican-ephrem"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "Tradition calls him the harp of the Holy Spirit. His hymns belong to all the churches of the Syriac family, from the Middle East to the Saint Thomas Christians of India, and the Catholic Church counts him among its great teachers.",
+              "sources": [
+                "vatican-ephrem"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
