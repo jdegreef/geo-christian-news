@@ -11,7 +11,8 @@
 </script>
 
 {#if embedded}
-	<main>{@render children()}</main>
+	<!-- Named, to tell it from the main part of the page around it. -->
+	<main aria-label={m.site_name()}>{@render children()}</main>
 {:else}
 	<a class="skip btn btn-solid" href="#content">{m.skip()}</a>
 	<SiteHeader />

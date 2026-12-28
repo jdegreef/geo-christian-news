@@ -49,12 +49,12 @@
 	{#if chart.key === 'country'}
 		<form>
 			<input type="hidden" name="chart" value="country" />
-			<label>
-				{m.charts_country_choose()}
-				<select name="country" value={country.slug}>
+			<div>
+				<label for="country">{m.charts_country_choose()}</label>
+				<select id="country" name="country" value={country.slug}>
 					{#each data.countries as { slug, name } (slug)}<option value={slug}>{name}</option>{/each}
 				</select>
-			</label>
+			</div>
 			<button class="btn">{m.charts_show()}</button>
 		</form>
 	{/if}
