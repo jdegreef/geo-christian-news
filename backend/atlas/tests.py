@@ -223,12 +223,12 @@ class ContentTests(TestCase):
         self.assertLessEqual(chosen, held)
 
     def test_history_chapters_show_the_countrys_photos_and_the_archives(self):
-        body = self.client.get("/api/countries/ghana/history/").json()
+        body = self.client.get("/api/countries/germany/history/").json()
         shown = {c["photo"]["folder"] for c in body["chapters"] if c["photo"]}
-        self.assertEqual(shown, {"ghana", "archive"})
+        self.assertEqual(shown, {"germany", "archive"})
 
     def test_parts_of_guides_and_articles_carry_photos(self):
-        for page in ("guides/lutheran", "articles/azusa-street-revival"):
+        for page in ("guides/lutheran", "articles/china-inland-mission"):
             with self.subTest(page=page):
                 sections = self.client.get(f"/api/{page}/").json()["sections"]
                 photos = [section["photo"] for section in sections if section["photo"]]

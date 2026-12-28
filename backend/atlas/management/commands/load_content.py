@@ -211,7 +211,7 @@ class Command(BaseCommand):
             )
 
     def load_photos(self):
-        """Every country's photos, with or without a page, then the home page's and the archive's."""
+        """Every country's photos, with or without a page, then the two shelves."""
         Photo.objects.all().delete()
         countries = {c.slug: c for c in Country.objects.all()}
         for path in sorted((CONTENT / "photos").glob("*.json")):
