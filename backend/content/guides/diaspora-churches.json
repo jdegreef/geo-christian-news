@@ -1,0 +1,166 @@
+{
+  "kind": "stories",
+  "photo": "netherlands/maastricht-armenian-choir",
+  "languages": {
+    "en": {
+      "title": "Churches far from home",
+      "summary": "When Christians move, their churches move too. How migrants are changing the church in the places they settle.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "A faith on the move",
+          "passages": [
+            {
+              "text": "Christians are about 30% of the world’s people, but 47% of those who live outside the country where they were born. In 2020 that was 131 million people, up from 73 million in 1990.",
+              "sources": [
+                "pew-christian-migrants"
+              ]
+            },
+            {
+              "text": "Most live in Europe, 37%, or North America, 30%. The largest numbers were born in Mexico, Russia and the Philippines.",
+              "sources": [
+                "pew-christian-migrants"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Africa and the Caribbean",
+          "photo": "united-kingdom/bristol-first-born-church",
+          "passages": [
+            {
+              "name": "Nigerians in Britain",
+              "when": "Redeemed Christian Church of God",
+              "text": "Founded in Lagos in 1952, it has started more than 800 churches in the United Kingdom since 1993. In the west of London its aim was a church within ten minutes’ walk of everyone.",
+              "sources": [
+                "dacb-akindayomi",
+                "ct-uk-churches"
+              ]
+            },
+            {
+              "name": "The Windrush generation",
+              "when": "From 1948, Britain",
+              "text": "Christians who came from the Caribbean were at first turned away by white churches. They began their own, and many of these are now in their third or fourth generation.",
+              "sources": [
+                "ct-uk-churches"
+              ]
+            },
+            {
+              "name": "Congolese in Belgium",
+              "when": "From the 1980s, Brussels",
+              "text": "Students from Congo helped to begin the first migrant church in the city. People from Rwanda and West Africa followed. A pastor from Sierra Leone who teaches there thinks such churches may keep the faith alive in Western Europe.",
+              "sources": [
+                "ct-migrant-churches-belgium"
+              ]
+            },
+            {
+              "name": "Black immigrants in the United States",
+              "when": "Today",
+              "text": "More than 5 million Black people in the country were born abroad, about one in ten. They worship in churches of their own and in historic Black denominations.",
+              "sources": [
+                "ct-black-immigrants"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Asia",
+          "passages": [
+            {
+              "name": "Filipinos in the Gulf",
+              "when": "United Arab Emirates",
+              "text": "In 2019 an estimated one million Catholics lived there, most of them workers from the Philippines and India. In December 2025 more than 30,000 people in Dubai came to the Filipino dawn Masses before Christmas.",
+              "sources": [
+                "vn-uae-catholics",
+                "vn-dubai-tagle"
+              ]
+            },
+            {
+              "name": "Filipino workers abroad",
+              "when": "Worldwide",
+              "text": "More than two million Filipinos were working overseas in 2023. Church leaders at home have long prepared them to share their faith where they work.",
+              "sources": [
+                "ct-filipino-workers"
+              ]
+            },
+            {
+              "name": "Syro-Malabar Catholics",
+              "when": "From Kerala, India",
+              "text": "They trace their church to the apostle Thomas. A third of its members now live outside Kerala, and there are more than 150 communities in Europe alone.",
+              "sources": [
+                "vn-syro-malabar"
+              ]
+            },
+            {
+              "name": "Chinese churches in Italy",
+              "when": "Rome",
+              "text": "In 2022 a network of 57 Chinese churches in Italy helped to turn an old hotel in Rome into a seminary, with partners in Hong Kong and across Europe.",
+              "sources": [
+                "ct-migrants-europe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Latin America",
+          "passages": [
+            {
+              "name": "Latin Americans in Spain and Portugal",
+              "when": "Since about 1990",
+              "text": "Migrants have planted thousands of churches there. Few large cities in Europe are now without a Spanish-speaking or Brazilian congregation.",
+              "sources": [
+                "ct-europe-revival"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Middle East",
+          "passages": [
+            {
+              "name": "Armenians",
+              "when": "Worldwide",
+              "text": "The killings that began in 1915 scattered Armenians through the Middle East, Europe and the Americas. Their church went with them, and one of its two great centres is now in Lebanon.",
+              "sources": [
+                "wcc-cilicia",
+                "wcc-etchmiadzin"
+              ]
+            },
+            {
+              "name": "Church of the East",
+              "when": "From Iraq and Iran",
+              "text": "One of the oldest churches in the world is now spread thinly across it, with dioceses from Australia to Canada. Its patriarch, the World Council of Churches reports, lives in the United States.",
+              "sources": [
+                "wcc-assyrian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it changes",
+          "passages": [
+            {
+              "text": "Sunday sounds different. More than 50 languages are spoken in the churches of London, and about one service in seven is not in English.",
+              "sources": [
+                "ct-uk-churches"
+              ]
+            },
+            {
+              "text": "Older churches change too. A study in 22 countries of Europe looked at 74 Protestant congregations that serve migrants. By 2020, newcomers were the majority in about one in five.",
+              "sources": [
+                "ct-migrants-europe"
+              ]
+            },
+            {
+              "text": "It is not simple. Parents hold to the faith of the country they left, while their children grow up in another. In Denmark, different styles of worship have often kept newcomers and older churches apart.",
+              "sources": [
+                "ct-migrant-churches-belgium",
+                "ct-denmark-migrants"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

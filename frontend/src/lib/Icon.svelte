@@ -15,6 +15,7 @@
 		next: 'M9 5l7 7-7 7',
 		pause: 'M9 5v14M15 5v14',
 		play: 'M8 5l11 7-11 7z',
+		listen: 'M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H6a2 2 0 0 1-2-2zM20 14h-3v6h1a2 2 0 0 0 2-2z',
 		close: 'M6 6l12 12M18 6 6 18'
 	};
 	export type IconName = keyof typeof PATHS;

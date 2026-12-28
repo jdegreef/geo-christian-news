@@ -11,6 +11,10 @@
       "en": {
         "alt": "Worshippers singing with raised hands in a large hall",
         "caption": "Worshippers sing in Springfield, Missouri, United States"
+      },
+      "fr": {
+        "alt": "Des fidèles chantent les mains levées dans une grande salle",
+        "caption": "Des fidèles chantent à Springfield, dans le Missouri, aux États-Unis"
       }
     },
     "focus": "25% 15%"
@@ -27,6 +31,10 @@
       "en": {
         "alt": "Choir in red and white robes singing from red folders beside a keyboard player",
         "caption": "A choir sings praise in Rwanda"
+      },
+      "fr": {
+        "alt": "Un chœur en robes rouges et blanches chante, des classeurs rouges en main, près d’un joueur de clavier",
+        "caption": "Un chœur chante la louange au Rwanda"
       }
     },
     "focus": "80% 40%"
@@ -43,6 +51,10 @@
       "en": {
         "alt": "Rows of choir members in white, blue and brown robes singing outdoors",
         "caption": "Choirs celebrate Epiphany in Ethiopia"
+      },
+      "fr": {
+        "alt": "Des rangées de choristes en robes blanches, bleues et brunes chantent en plein air",
+        "caption": "Des chœurs célèbrent l’Épiphanie en Éthiopie"
       }
     },
     "focus": "50% 40%"
@@ -59,6 +71,10 @@
       "en": {
         "alt": "Church filled with worshippers holding lit candles in the dark",
         "caption": "Easter candles at an Orthodox church in Toronto, Canada"
+      },
+      "fr": {
+        "alt": "Une église remplie de fidèles tenant des bougies allumées dans l’obscurité",
+        "caption": "Les cierges de Pâques dans une église orthodoxe de Toronto, au Canada"
       }
     },
     "focus": "78% 35%"
@@ -75,6 +91,10 @@
       "en": {
         "alt": "Church members in red tops and white skirts walking together along a road",
         "caption": "Apostles Revelation Society church members in Ghana"
+      },
+      "fr": {
+        "alt": "Des membres d’une Église en hauts rouges et jupes blanches marchent ensemble le long d’une route",
+        "caption": "Des membres de l’Apostles Revelation Society au Ghana"
       }
     },
     "focus": "58% 60%"
@@ -91,6 +111,10 @@
       "en": {
         "alt": "Choir in red robes singing from books in front of an altar",
         "caption": "The choir of St James' Church in Sydney, Australia"
+      },
+      "fr": {
+        "alt": "Un chœur en robes rouges chante, des livres en main, devant un autel",
+        "caption": "Le chœur de l’église St James de Sydney, en Australie"
       }
     },
     "focus": "47% 55%"
@@ -107,6 +131,10 @@
       "en": {
         "alt": "Priest in a gold robe carrying a tall palm branch past a crowd",
         "caption": "Priests arrive for Palm Sunday Mass in Orizaba, Mexico"
+      },
+      "fr": {
+        "alt": "Un prêtre en chasuble dorée porte une haute palme devant une foule",
+        "caption": "Des prêtres arrivent pour la messe des Rameaux à Orizaba, au Mexique"
       }
     },
     "focus": "36% 80%"
@@ -123,6 +151,10 @@
       "en": {
         "alt": "Congregation before a golden icon screen on Palm Sunday",
         "caption": "Palm Sunday at the Orthodox cathedral in Warsaw, Poland"
+      },
+      "fr": {
+        "alt": "Une assemblée devant une iconostase dorée le dimanche des Rameaux",
+        "caption": "Le dimanche des Rameaux à la cathédrale orthodoxe de Varsovie, en Pologne"
       }
     },
     "focus": "50% 100%"
@@ -139,6 +171,10 @@
       "en": {
         "alt": "Altar servers with a cross leading clergy in green through a stone cathedral",
         "caption": "Mass at the cathedral in Santo Domingo, Dominican Republic"
+      },
+      "fr": {
+        "alt": "Des servants d’autel avec une croix précèdent un clergé en vert dans une cathédrale de pierre",
+        "caption": "Une messe à la cathédrale de Saint-Domingue, en République dominicaine"
       }
     },
     "focus": "30% 80%"
@@ -155,6 +191,10 @@
       "en": {
         "alt": "Priest at an altar in a large tent with people in Sami dress and a fire in front",
         "caption": "A Sami priest leads communion in Norway"
+      },
+      "fr": {
+        "alt": "Un prêtre à un autel dans une grande tente, avec des personnes en costume sami et un feu au premier plan",
+        "caption": "Un prêtre sami célèbre la communion en Norvège"
       }
     },
     "focus": "54% 30%"
@@ -171,6 +211,10 @@
       "en": {
         "alt": "Hands passing a tray of small communion cups",
         "caption": "Holy Communion at Easter in Kenya"
+      },
+      "fr": {
+        "alt": "Des mains se passent un plateau de petites coupes de communion",
+        "caption": "La sainte cène à Pâques, au Kenya"
       }
     },
     "focus": "36% 60%"
@@ -187,6 +231,10 @@
       "en": {
         "alt": "Priest in red walking between people holding palm branches",
         "caption": "Palm Sunday in Petaling Jaya, Malaysia"
+      },
+      "fr": {
+        "alt": "Un prêtre en rouge marche entre des personnes qui tiennent des palmes",
+        "caption": "Le dimanche des Rameaux à Petaling Jaya, en Malaisie"
       }
     },
     "focus": "38% 30%"
@@ -203,6 +251,10 @@
       "en": {
         "alt": "Choir in black robes and bright stoles singing beside musicians in a church",
         "caption": "Church of Saint Mary of the Angels, Singapore"
+      },
+      "fr": {
+        "alt": "Un chœur en robes noires et étoles vives chante près de musiciens dans une église",
+        "caption": "L’église St Mary of the Angels, à Singapour"
       }
     },
     "focus": "34% 60%"
@@ -219,6 +271,10 @@
       "en": {
         "alt": "Orthodox clergy with candles blessing water inside a cathedral",
         "caption": "Blessing of water at Uspenski Cathedral, Helsinki, Finland"
+      },
+      "fr": {
+        "alt": "Un clergé orthodoxe avec des cierges bénit l’eau dans une cathédrale",
+        "caption": "La bénédiction de l’eau à la cathédrale Ouspenski d’Helsinki, en Finlande"
       }
     },
     "focus": "68% 30%"
@@ -235,6 +291,10 @@
       "en": {
         "alt": "Rows of people in purple robes carrying a large float past a church",
         "caption": "A Holy Week procession in Guatemala"
+      },
+      "fr": {
+        "alt": "Des rangées de personnes en robes violettes portent un grand char de procession devant une église",
+        "caption": "Une procession de la Semaine sainte au Guatemala"
       }
     },
     "focus": "43% 25%"
@@ -251,6 +311,10 @@
       "en": {
         "alt": "Congregation seen from behind at Mass in a tall stone cathedral",
         "caption": "Mass in the cathedral in Nha Trang, Vietnam"
+      },
+      "fr": {
+        "alt": "Une assemblée vue de dos à la messe dans une haute cathédrale de pierre",
+        "caption": "Une messe à la cathédrale de Nha Trang, au Viêt Nam"
       }
     },
     "focus": "52% 80%"
@@ -267,6 +331,10 @@
       "en": {
         "alt": "Nurses in white singing at the front of a brick chapel",
         "caption": "Nurses sing together in Malawi"
+      },
+      "fr": {
+        "alt": "Des infirmières en blanc chantent à l’avant d’une chapelle en briques",
+        "caption": "Des infirmières chantent ensemble au Malawi"
       }
     },
     "focus": "50% 60%"
@@ -283,6 +351,10 @@
       "en": {
         "alt": "Choir singing at the front of a bright Baptist church",
         "caption": "First Baptist Church choir in Iași, Romania"
+      },
+      "fr": {
+        "alt": "Un chœur chante à l’avant d’une église baptiste lumineuse",
+        "caption": "Le chœur de la Première Église baptiste de Iași, en Roumanie"
       }
     },
     "focus": "66% 70%"
@@ -299,6 +371,10 @@
       "en": {
         "alt": "People in the pews of a white church decorated with tall palms",
         "caption": "Palm Sunday in Barranco, Lima, Peru"
+      },
+      "fr": {
+        "alt": "Des personnes sur les bancs d’une église blanche décorée de hautes palmes",
+        "caption": "Le dimanche des Rameaux à Barranco, Lima, au Pérou"
       }
     },
     "focus": "50% 70%"
@@ -315,6 +391,10 @@
       "en": {
         "alt": "Women's choir singing in a church under a round chandelier",
         "caption": "A choir sings at Christmas in Vitacura, Chile"
+      },
+      "fr": {
+        "alt": "Un chœur de femmes chante dans une église sous un lustre rond",
+        "caption": "Un chœur chante à Noël à Vitacura, au Chili"
       }
     },
     "focus": "55% 100%"
@@ -331,6 +411,10 @@
       "en": {
         "alt": "Full church on Easter Sunday below tall stained glass",
         "caption": "Easter at St James's, Piccadilly, London, United Kingdom"
+      },
+      "fr": {
+        "alt": "Une église pleine le dimanche de Pâques sous de hauts vitraux",
+        "caption": "Pâques à l’église St James de Piccadilly, à Londres, au Royaume-Uni"
       }
     },
     "focus": "48% 80%"
@@ -348,6 +432,10 @@
       "en": {
         "alt": "A choir in red robes sings in a cathedral, with worshippers seated in front",
         "caption": "The choir of the Cathedral Church of Christ in Lagos, Nigeria"
+      },
+      "fr": {
+        "alt": "Un chœur en robes rouges chante dans une cathédrale, devant des fidèles assis",
+        "caption": "Le chœur de la Cathedral Church of Christ à Lagos, au Nigeria"
       }
     }
   },
@@ -364,6 +452,10 @@
       "en": {
         "alt": "Women in white and red choir robes sing in church",
         "caption": "A choir sings at Christmas in a church in Taiwan"
+      },
+      "fr": {
+        "alt": "Des femmes en robes de chœur blanches et rouges chantent dans une église",
+        "caption": "Un chœur chante à Noël dans une église de Taïwan"
       }
     }
   },
@@ -380,6 +472,10 @@
       "en": {
         "alt": "A choir and orchestra perform in a painted church in front of a seated congregation",
         "caption": "An ecumenical Pentecost service in Idstein, Germany"
+      },
+      "fr": {
+        "alt": "Un chœur et un orchestre jouent dans une église peinte devant une assemblée assise",
+        "caption": "Un office œcuménique de Pentecôte à Idstein, en Allemagne"
       }
     }
   },
@@ -396,6 +492,10 @@
       "en": {
         "alt": "A preacher on a blue stage faces a hall filled with people on two levels",
         "caption": "A packed church in Kinshasa, DR Congo"
+      },
+      "fr": {
+        "alt": "Un prédicateur sur une scène bleue, face à une salle remplie de monde sur deux niveaux",
+        "caption": "Une église comble à Kinshasa, en RD Congo"
       }
     }
   },
@@ -412,6 +512,10 @@
       "en": {
         "alt": "A cross-shaped church cut down into solid rock, seen from above",
         "caption": "Bete Giyorgis, the Church of St George, cut from the rock at Lalibela, Ethiopia"
+      },
+      "fr": {
+        "alt": "Une église en forme de croix taillée dans la roche, vue d’en haut",
+        "caption": "Bete Giyorgis, l’église Saint-Georges, taillée dans la roche à Lalibela, en Éthiopie"
       }
     }
   },
@@ -428,6 +532,10 @@
       "en": {
         "alt": "A white church with a green spire rises above trees and palms, at the top of steep steps",
         "caption": "Oura Church in Nagasaki, Japan"
+      },
+      "fr": {
+        "alt": "Une église blanche à la flèche verte s’élève au-dessus d’arbres et de palmiers, en haut de marches raides",
+        "caption": "L’église d’Oura à Nagasaki, au Japon"
       }
     }
   },
@@ -444,6 +552,10 @@
       "en": {
         "alt": "A small stone and brick church on a cliff above a wide blue lake",
         "caption": "Church of St John at Kaneo, above Lake Ohrid, North Macedonia"
+      },
+      "fr": {
+        "alt": "Une petite église de pierre et de briques sur une falaise au-dessus d’un vaste lac bleu",
+        "caption": "L’église Saint-Jean de Kaneo, au-dessus du lac d’Ohrid, en Macédoine du Nord"
       }
     }
   },
@@ -459,6 +571,10 @@
       "en": {
         "alt": "A smiling congregation holds up books in front of a wooden cross",
         "caption": "A church gathering in Uganda"
+      },
+      "fr": {
+        "alt": "Une assemblée souriante brandit des livres devant une croix de bois",
+        "caption": "Une réunion d’église en Ouganda"
       }
     }
   },
@@ -475,6 +591,10 @@
       "en": {
         "alt": "A large choir in bright dresses sings on a stage",
         "caption": "The Watoto Church choir sings in Kampala, Uganda"
+      },
+      "fr": {
+        "alt": "Un grand chœur en robes de couleurs vives chante sur une scène",
+        "caption": "Le chœur de Watoto Church chante à Kampala, en Ouganda"
       }
     }
   }

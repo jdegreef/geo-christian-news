@@ -33,6 +33,7 @@
         },
         {
           "title": "How they worship",
+          "photo": "armenia/tatev-monastery-liturgy",
           "passages": [
             {
               "text": "Worship is ancient, long and rich, and shaped by the prayer of monasteries. Fasting and the daily remembrance of saints are part of ordinary life. In the Coptic Church most Wednesdays and Fridays are fast days.",
@@ -51,6 +52,7 @@
         },
         {
           "title": "Where they came from",
+          "photo": "egypt/cairo-hanging-church",
           "passages": [
             {
               "text": "Each of these churches looks back to the time of the apostles. Tradition says that Mark founded the church in Egypt. Armenia became the first Christian nation, by tradition in 301. Ethiopia received its first bishop from Alexandria in the 300s.",
@@ -77,6 +79,7 @@
         },
         {
           "title": "Where they live today",
+          "photo": "india/kerala-parumala-church",
           "passages": [
             {
               "text": "The World Council of Churches puts the family at about 60 million people. Most are in Ethiopia, Egypt, Eritrea, Armenia, India, Syria and Lebanon, with large communities abroad.",

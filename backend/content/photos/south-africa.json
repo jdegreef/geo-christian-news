@@ -11,6 +11,10 @@
       "en": {
         "alt": "Pale church with a stone arch on red earth under a deep blue sky",
         "caption": "The Methodist mission church in Leliefontein"
+      },
+      "fr": {
+        "alt": "Église claire avec un arc de pierre sur une terre rouge, sous un ciel d’un bleu profond",
+        "caption": "L’église de la mission méthodiste à Leliefontein"
       }
     }
   },
@@ -26,6 +30,10 @@
       "en": {
         "alt": "Very large congregation standing in a round hall",
         "caption": "Worship at the Word and Life Church in Boksburg"
+      },
+      "fr": {
+        "alt": "Une très grande assemblée debout dans une salle ronde",
+        "caption": "Un culte à l’église Word and Life à Boksburg"
       }
     }
   },
@@ -41,6 +49,10 @@
       "en": {
         "alt": "Bishop and two clergy at an altar inside a large tent",
         "caption": "A diocesan family day service in Kokstad"
+      },
+      "fr": {
+        "alt": "Un évêque et deux membres du clergé à un autel dans une grande tente",
+        "caption": "Un office lors de la journée diocésaine des familles à Kokstad"
       }
     }
   },
@@ -56,6 +68,10 @@
       "en": {
         "alt": "Long cream church interior with columns and wooden pews",
         "caption": "Inside the cathedral in Pella"
+      },
+      "fr": {
+        "alt": "Long intérieur d’église crème avec des colonnes et des bancs de bois",
+        "caption": "L’intérieur de la cathédrale de Pella"
       }
     }
   },
@@ -71,6 +87,10 @@
       "en": {
         "alt": "Red brick building with a sign for the Service Dining Rooms",
         "caption": "The Service Dining Rooms, which serve low-cost meals in Cape Town"
+      },
+      "fr": {
+        "alt": "Bâtiment de briques rouges avec l’enseigne des Service Dining Rooms",
+        "caption": "Les Service Dining Rooms, qui servent des repas à bas prix au Cap"
       }
     }
   },
@@ -86,6 +106,10 @@
       "en": {
         "alt": "Stone cathedral interior with a gold eagle stand and stained glass",
         "caption": "Inside St. George’s Cathedral in Cape Town"
+      },
+      "fr": {
+        "alt": "Intérieur d’une cathédrale de pierre avec un lutrin doré en forme d’aigle et des vitraux",
+        "caption": "L’intérieur de la cathédrale Saint-Georges au Cap"
       }
     }
   },
@@ -101,6 +125,10 @@
       "en": {
         "alt": "Simple church with a wooden cross on a white brick wall",
         "caption": "Inside the New Apostolic church in Barrydale"
+      },
+      "fr": {
+        "alt": "Église simple avec une croix de bois sur un mur de briques blanches",
+        "caption": "L’intérieur de l’église néo-apostolique de Barrydale"
       }
     }
   },
@@ -116,6 +144,10 @@
       "en": {
         "alt": "Curved wooden pews around a pulpit below a large chandelier",
         "caption": "The pulpit and galleries of the Grootkerk in Pretoria"
+      },
+      "fr": {
+        "alt": "Des bancs de bois courbes autour d’une chaire sous un grand lustre",
+        "caption": "La chaire et les galeries de la Grootkerk à Pretoria"
       }
     }
   },
@@ -131,6 +163,10 @@
       "en": {
         "alt": "Wide church hall with dark wood, tall windows and an organ",
         "caption": "Inside the Groote Kerk in Cape Town"
+      },
+      "fr": {
+        "alt": "Vaste salle d’église aux boiseries sombres, avec de hautes fenêtres et un orgue",
+        "caption": "L’intérieur de la Groote Kerk au Cap"
       }
     }
   },
@@ -146,6 +182,10 @@
       "en": {
         "alt": "Small church with painted words around the altar arch",
         "caption": "Inside the church at the Berlin Mission Station in Ladismith"
+      },
+      "fr": {
+        "alt": "Petite église avec des mots peints autour de l’arc de l’autel",
+        "caption": "L’intérieur de l’église de la Mission de Berlin à Ladismith"
       }
     }
   },
@@ -161,6 +201,10 @@
       "en": {
         "alt": "Long cream church with a small red and silver tower",
         "caption": "The old church in Genadendal"
+      },
+      "fr": {
+        "alt": "Longue église crème avec une petite tour rouge et argentée",
+        "caption": "L’ancienne église de Genadendal"
       }
     }
   },
@@ -176,6 +220,10 @@
       "en": {
         "alt": "Red brick church with a pointed spire",
         "caption": "Trinity Methodist Church in Kimberley"
+      },
+      "fr": {
+        "alt": "Église de briques rouges avec une flèche",
+        "caption": "L’église méthodiste Trinity à Kimberley"
       }
     }
   },
@@ -191,6 +239,10 @@
       "en": {
         "alt": "City buildings below a wide flat mountain in evening light",
         "caption": "Table Mountain and Cape Town"
+      },
+      "fr": {
+        "alt": "Des immeubles au pied d’une large montagne plate dans la lumière du soir",
+        "caption": "La montagne de la Table et Le Cap"
       }
     }
   },
@@ -206,6 +258,10 @@
       "en": {
         "alt": "Green hills and a mountain with low clouds",
         "caption": "The Northern Drakensberg in South Africa"
+      },
+      "fr": {
+        "alt": "Collines vertes et une montagne avec des nuages bas",
+        "caption": "Le nord du Drakensberg, en Afrique du Sud"
       }
     }
   }

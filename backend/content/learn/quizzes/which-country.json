@@ -1,0 +1,206 @@
+{
+  "order": 0,
+  "languages": {
+    "en": {
+      "title": "Which country is this?",
+      "summary": "Fifteen photos of churches and the places around them. Can you tell where in the world you are?",
+      "questions": [
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "Jordan",
+            "Ethiopia",
+            "Peru",
+            "Turkey"
+          ],
+          "answer": 1,
+          "reply": "This is Lalibela, where eleven churches were cut down into solid rock.",
+          "source": "unesco-lalibela",
+          "photo": "ethiopia/lalibela-cross-roof"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "Armenia",
+            "Chile",
+            "Japan",
+            "Kenya"
+          ],
+          "answer": 0,
+          "reply": "By tradition Armenia became the first officially Christian nation, in 301. The mountain is Ararat.",
+          "source": "vatican-armenia",
+          "photo": "armenia/khor-virap-mount-ararat"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "China",
+            "Brazil",
+            "Greece",
+            "Norway"
+          ],
+          "answer": 2,
+          "reply": "This is Meteora. The name means “hanging in the air”, and visitors were once pulled up in a net.",
+          "source": "unesco-meteora",
+          "photo": "greece/meteora-rousanou-monastery"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "Vietnam",
+            "South Korea",
+            "Mongolia",
+            "Thailand"
+          ],
+          "answer": 1,
+          "reply": "Lay people founded the church in Korea. Scholars read Christian books, and sent a friend to Beijing to be baptised in 1784.",
+          "source": "vatican-korea-1984",
+          "photo": "south-korea/ganghwa-anglican-church"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "Romania",
+            "Ireland",
+            "Portugal",
+            "Finland"
+          ],
+          "answer": 0,
+          "reply": "The outside walls of this monastery church are covered in old paintings. Romanian tradition says that the apostle Andrew preached near the Black Sea.",
+          "source": "wcc-romania-orthodox",
+          "photo": "romania/humor-monastery"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "Spain",
+            "The Philippines",
+            "Italy",
+            "Guatemala"
+          ],
+          "answer": 3,
+          "reply": "People lay carpets of flowers on the street for the processions of Holy Week. Many of Guatemala’s Christians are Pentecostals, whose first missionaries came in the early 1900s.",
+          "source": "pew-pentecostal-guatemala",
+          "photo": "guatemala/antigua-flower-carpet"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "Iceland",
+            "Russia",
+            "Scotland",
+            "Greece"
+          ],
+          "answer": 1,
+          "reply": "Russia’s church traces its beginning to the baptism of Prince Vladimir, who ruled from Kyiv.",
+          "source": "wcc-russia",
+          "photo": "russia/moscow-wooden-st-george"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "The Philippines",
+            "Mexico",
+            "Malta",
+            "India"
+          ],
+          "answer": 0,
+          "reply": "This is the old church at Paoay. The first Mass in the Philippines was said at Easter in 1521.",
+          "source": "vn-philippines",
+          "photo": "philippines/paoay-church"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "Sweden",
+            "Poland",
+            "Chile",
+            "New Zealand"
+          ],
+          "answer": 2,
+          "reply": "In 1909 a revival in the Methodist Church in Chile began a Pentecostal movement of its own.",
+          "source": "wcc-chile-methodist",
+          "photo": "chile/castro-san-francisco"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "Canada",
+            "Finland",
+            "Russia",
+            "Mongolia"
+          ],
+          "answer": 0,
+          "reply": "This round church is at Inuvik, in the far north. Canada’s Christian story also holds pain: churches ran residential schools that cut Indigenous children off from their families and languages.",
+          "source": "wcc-canada",
+          "photo": "canada/inuvik-our-lady-of-victory"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "The Netherlands",
+            "Portugal",
+            "Morocco",
+            "China"
+          ],
+          "answer": 1,
+          "reply": "Blue and white tiles cover the wall of this church in Porto. Portuguese ships once carried traders, soldiers and missionaries across the world.",
+          "source": "wcc-portugal",
+          "photo": "portugal/porto-carmo-tiles"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "Canada",
+            "Japan",
+            "South Africa",
+            "New Zealand"
+          ],
+          "answer": 3,
+          "reply": "This is the “cardboard cathedral” in Christchurch. The first Anglican sermon in New Zealand was preached on Christmas Day 1814.",
+          "source": "wcc-new-zealand",
+          "photo": "new-zealand/christchurch-cardboard-cathedral"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "Cuba",
+            "Papua New Guinea",
+            "Ireland",
+            "Nepal"
+          ],
+          "answer": 1,
+          "reply": "From 1872 Christians from other Pacific islands came with the London Missionary Society to share the gospel here.",
+          "source": "wcc-papua",
+          "photo": "papua-new-guinea/enga-thatched-church"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "Mexico",
+            "Egypt",
+            "Italy",
+            "Cambodia"
+          ],
+          "answer": 0,
+          "reply": "An old church stands beside the ruins of a city that was there before the Spanish came. Only the United States and Brazil have more Christians than Mexico.",
+          "source": "pew-global-change",
+          "photo": "mexico/mexico-city-santiago-tlatelolco"
+        },
+        {
+          "question": "Which country is this?",
+          "answers": [
+            "Greece",
+            "Uganda",
+            "Egypt",
+            "Argentina"
+          ],
+          "answer": 2,
+          "reply": "These churches stand below the cliffs at the edge of Cairo. Egypt’s Coptic Church is the largest Christian community in the Middle East.",
+          "source": "wcc-coptic",
+          "photo": "egypt/cairo-st-simon-monastery"
+        }
+      ]
+    }
+  }
+}

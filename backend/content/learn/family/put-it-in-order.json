@@ -1,0 +1,88 @@
+{
+  "order": 5,
+  "kind": "timeline",
+  "languages": {
+    "en": {
+      "title": "Put the story in order",
+      "summary": "Ten moments in the story of the church, all mixed up. Can you put them right?",
+      "ages": "8 and up",
+      "steps": [
+        "Print the sheet and cut out the ten cards.",
+        "Mix them up. Then work together to put them in order, from the oldest to the newest.",
+        "Look at the answers on the second page. Were any a surprise?"
+      ],
+      "content": {
+        "events": [
+          {
+            "when": "About AD 30",
+            "text": "At Pentecost, people from many countries hear about Jesus in their own languages."
+          },
+          {
+            "when": "301",
+            "text": "By tradition, Armenia becomes the first Christian country."
+          },
+          {
+            "when": "About 636",
+            "text": "Christians from Persia bring the good news to China."
+          },
+          {
+            "when": "863",
+            "text": "Cyril and Methodius go to the Slavs, and make an alphabet for them."
+          },
+          {
+            "when": "1517",
+            "text": "Martin Luther writes his 95 theses, and the Reformation begins."
+          },
+          {
+            "when": "1611",
+            "text": "The King James Bible comes out in England."
+          },
+          {
+            "when": "1784",
+            "text": "Friends in Korea read about Jesus in books, and start a church."
+          },
+          {
+            "when": "1864",
+            "text": "Samuel Ajayi Crowther, who was once a slave, becomes a bishop."
+          },
+          {
+            "when": "1947",
+            "text": "Four kinds of churches in South India become one church."
+          },
+          {
+            "when": "2020",
+            "text": "More Christians live in Africa south of the Sahara than anywhere else."
+          }
+        ],
+        "order": [
+          6,
+          2,
+          8,
+          0,
+          4,
+          9,
+          1,
+          7,
+          5,
+          3
+        ]
+      },
+      "talk": [
+        "Which of these moments would you like to have seen?",
+        "What is happening in the church now that people might remember in a hundred years?"
+      ],
+      "sources": [
+        "acts-2",
+        "vatican-armenia",
+        "wcc-china",
+        "vatican-slavs",
+        "ct-luther-people",
+        "ct-kjv",
+        "vatican-korea-1984",
+        "bu-crowther",
+        "wcc-csi",
+        "pew-christian-change"
+      ]
+    }
+  }
+}

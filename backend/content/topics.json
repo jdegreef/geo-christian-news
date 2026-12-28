@@ -8,6 +8,12 @@
         "headline": "Where following Jesus is costly",
         "summary": "In some places Christians face threats, unfair laws or attack because of their faith. Here is where the pressure is greatest, how it has come before, and how to pray.",
         "finished": false
+      },
+      "fr": {
+        "name": "Les chrétiens sous pression",
+        "headline": "Là où suivre Jésus coûte cher",
+        "summary": "Dans certains lieux, des chrétiens subissent des menaces, des lois injustes ou des attaques à cause de leur foi. Voici où la pression est la plus forte, comment elle s’est manifestée autrefois et comment prier.",
+        "finished": false
       }
     }
   },
@@ -20,6 +26,12 @@
         "headline": "And where it is shrinking",
         "summary": "The number of Christians is rising quickly in some countries and falling in others. These figures and stories show both.",
         "finished": false
+      },
+      "fr": {
+        "name": "Là où l’Église grandit",
+        "headline": "Et là où elle diminue",
+        "summary": "Le nombre de chrétiens augmente vite dans certains pays et baisse dans d’autres. Ces chiffres et ces récits montrent les deux.",
+        "finished": false
       }
     }
   },
@@ -30,6 +42,12 @@
         "name": "The Bible in every language",
         "headline": "From the first translations to this year’s",
         "summary": "People have worked for centuries to put Scripture into the languages people speak at home. The work goes on.",
+        "finished": false
+      },
+      "fr": {
+        "name": "La Bible dans chaque langue",
+        "headline": "Des premières traductions à celles de cette année",
+        "summary": "Depuis des siècles, des gens travaillent à mettre l’Écriture dans les langues que l’on parle à la maison. Ce travail continue.",
         "finished": false
       }
     }
@@ -42,6 +60,12 @@
         "headline": "Mission from everywhere to everywhere",
         "summary": "The good news has travelled with friars, scattered believers and freed slaves. Today countries that once received missionaries send them too.",
         "finished": false
+      },
+      "fr": {
+        "name": "Envoyés vers les nations",
+        "headline": "La mission, de partout vers partout",
+        "summary": "La bonne nouvelle a voyagé avec des frères, des croyants dispersés et des esclaves affranchis. Aujourd’hui, des pays qui recevaient des missionnaires en envoient aussi.",
+        "finished": false
       }
     }
   },
@@ -52,6 +76,12 @@
         "name": "How Christians worship and pray",
         "headline": "Sunday, and the days between",
         "summary": "How often do Christians go to church, pray, fast and give? Surveys give some answers, country by country.",
+        "finished": false
+      },
+      "fr": {
+        "name": "Comment les chrétiens célèbrent et prient",
+        "headline": "Le dimanche, et les jours entre deux",
+        "summary": "À quelle fréquence les chrétiens vont-ils à l’église, prient-ils, jeûnent-ils et donnent-ils ? Des enquêtes apportent quelques réponses, pays par pays.",
         "finished": false
       }
     }
@@ -64,6 +94,12 @@
         "headline": "Catholic, Orthodox, Protestant, Pentecostal and more",
         "summary": "Christians belong to many traditions. Some have divided, and some have found their way back to one another.",
         "finished": false
+      },
+      "fr": {
+        "name": "Beaucoup d’Églises, un seul Seigneur",
+        "headline": "Catholiques, orthodoxes, protestants, pentecôtistes et d’autres",
+        "summary": "Les chrétiens appartiennent à de nombreuses traditions. Certaines se sont divisées, et certaines ont retrouvé le chemin les unes des autres.",
+        "finished": false
       }
     }
   },
@@ -74,6 +110,12 @@
         "name": "Caring for those in need",
         "headline": "Schools, clinics and homes",
         "summary": "Churches run schools, hospitals and homes, and feed and shelter people in trouble. Here is some of that work, and how to pray for it.",
+        "finished": false
+      },
+      "fr": {
+        "name": "Prendre soin de ceux qui sont dans le besoin",
+        "headline": "Écoles, dispensaires et foyers",
+        "summary": "Les Églises tiennent des écoles, des hôpitaux et des foyers, et nourrissent et abritent des personnes en difficulté. Voici une partie de ce travail, et comment prier pour lui.",
         "finished": false
       }
     }
@@ -86,6 +128,12 @@
         "headline": "Where Christians have faced war and wrong",
         "summary": "Christians have worked for peace and freedom, and some have helped to do harm. These lines tell of both.",
         "finished": false
+      },
+      "fr": {
+        "name": "Paix et justice",
+        "headline": "Là où des chrétiens ont affronté la guerre et l’injustice",
+        "summary": "Des chrétiens ont travaillé pour la paix et la liberté, et certains ont contribué à faire du mal. Ces lignes parlent des deux.",
+        "finished": false
       }
     }
   },
@@ -96,6 +144,12 @@
         "name": "Living beside other faiths",
         "headline": "Christians and their neighbours",
         "summary": "In many countries Christians live next door to Muslims, Hindus and others. Here is how many, and how to pray for good friendships.",
+        "finished": false
+      },
+      "fr": {
+        "name": "Vivre à côté d’autres religions",
+        "headline": "Les chrétiens et leurs voisins",
+        "summary": "Dans beaucoup de pays, des chrétiens vivent à côté de musulmans, d’hindous et d’autres. Voici combien ils sont, et comment prier pour de bonnes amitiés.",
         "finished": false
       }
     }

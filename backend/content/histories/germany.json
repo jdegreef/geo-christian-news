@@ -37,6 +37,7 @@
       {
         "period": "1517 to 1555",
         "title": "Luther and the Reformation",
+        "photo": "archive/martin-luther",
         "passages": [
           {
             "text": "Martin Luther, a friar and professor at Wittenberg, was terrified of God’s judgement. In Paul’s letter to the Romans he found that people are made right with God by faith, as a gift. In 1517 he wrote 95 theses against the sale of indulgences, and they spread across Germany.",
@@ -111,6 +112,7 @@
       {
         "period": "1933 to 1945",
         "title": "Under Hitler",
+        "photo": "archive/dietrich-bonhoeffer",
         "passages": [
           {
             "text": "Many Germans saw Hitler as an answer to prayer when he came to power in 1933. A movement called the German Christians wanted Nazi ideas in the church.",
@@ -143,6 +145,7 @@
       {
         "period": "1945 to 1990",
         "title": "Guilt, and prayers for peace",
+        "photo": "archive/leipzig-nikolaikirche",
         "passages": [
           {
             "text": "In October 1945 Protestant leaders met at Stuttgart with visitors from churches abroad. They confessed that infinite wrong had been brought on many peoples, and that they had not stood up for their beliefs with more courage. Many Germans protested. A later bishop pointed out that it did not name guilt towards the Jews.",

@@ -1,5 +1,6 @@
 import { api } from '#lib/server/api.ts';
-import { SITE_URL } from '#lib/site.ts';
+import { localizeHref, type Locale } from '#lib/paraglide/runtime.js';
+import { LISTED_LANGUAGES, SITE_URL } from '#lib/site.ts';
 import type {
 	ArticleCard,
 	ChildrensCard,
@@ -10,22 +11,22 @@ import type {
 	TopicCard
 } from '#lib/types.ts';
 
-/** Lists finished pages only. Unfinished ones also carry a noindex tag. */
-export const GET = async ({ fetch }) => {
+/** The finished pages of one language. Unfinished ones carry a noindex tag. */
+async function pathsIn(language: Locale, fetch: typeof globalThis.fetch): Promise<string[]> {
 	const [countries, children, guides, articles, worship, regions, topics] = await Promise.all([
-		api<CountryCard[]>(fetch, 'countries/'),
-		api<ChildrensCard[]>(fetch, 'children/'),
-		api<GuideCard[]>(fetch, 'guides/'),
-		api<ArticleCard[]>(fetch, 'articles/'),
-		api<PageCard[]>(fetch, 'worship/'),
-		api<RegionCard[]>(fetch, 'regions/'),
-		api<TopicCard[]>(fetch, 'topics/')
+		api<CountryCard[]>(fetch, 'countries/', { language }),
+		api<ChildrensCard[]>(fetch, 'children/', { language }),
+		api<GuideCard[]>(fetch, 'guides/', { language }),
+		api<ArticleCard[]>(fetch, 'articles/', { language }),
+		api<PageCard[]>(fetch, 'worship/', { language }),
+		api<RegionCard[]>(fetch, 'regions/', { language }),
+		api<TopicCard[]>(fetch, 'topics/', { language })
 	]);
 	const finished = children.filter((c) => c.finished);
 	const read = guides.filter((g) => g.finished);
 	const checked = articles.filter((a) => a.finished);
 	const worshipped = worship.filter((w) => w.finished);
-	const paths = [
+	return [
 		'/',
 		'/about',
 		...countries
@@ -45,7 +46,12 @@ export const GET = async ({ fetch }) => {
 		...regions.filter((r) => r.finished).map((r) => `/regions/${r.slug}`),
 		...(topics.some((t) => t.finished) ? ['/topics'] : []),
 		...topics.filter((t) => t.finished).map((t) => `/topics/${t.slug}`)
-	];
+	].map((path) => localizeHref(path, { locale: language }));
+}
+
+/** One sitemap for every language that search engines may list. */
+export const GET = async ({ fetch }) => {
+	const paths = (await Promise.all(LISTED_LANGUAGES.map((l) => pathsIn(l, fetch)))).flat();
 	const urls = paths.map((path) => `<url><loc>${SITE_URL}${path}</loc></url>`).join('');
 	return new Response(
 		`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`,

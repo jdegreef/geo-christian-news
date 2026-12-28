@@ -1,0 +1,85 @@
+{
+  "kind": "headline",
+  "photo": "sudan/faras-nativity",
+  "stories": [
+    "sudan-old-dongola-church"
+  ],
+  "languages": {
+    "en": {
+      "title": "How was there a cathedral in the desert of Sudan?",
+      "summary": "For about 900 years there were Christian kingdoms along the Nile in what is now Sudan. They built churches, painted them, and kept their independence for centuries.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "Three kingdoms on the Nile",
+          "passages": [
+            {
+              "text": "Three kingdoms, Nobatia, Makuria and Alodia, took shape in Nubia in the 500s. Missionaries sent from Constantinople brought them the Christian faith in the middle of that century. The Empress Theodora supported one of the first, a monk named Julian.",
+              "sources": [
+                "dacb-sudan"
+              ]
+            },
+            {
+              "text": "Old Dongola was the capital of Makuria. In about 700 Makuria and Nobatia became one kingdom.",
+              "sources": [
+                "dacb-sudan",
+                "archaeology-dongola"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A treaty that lasted",
+          "passages": [
+            {
+              "text": "When Arab armies came south from Egypt, Nubian archers held them back. In 652 the two sides made a treaty, called the Baqt. Neither would attack the other, and they would trade.",
+              "sources": [
+                "dacb-sudan"
+              ]
+            },
+            {
+              "text": "The treaty had a dark side. Each year Nubia sent slaves to Egypt, and received grain, cloth and other goods.",
+              "sources": [
+                "dacb-sudan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Churches full of colour",
+          "passages": [
+            {
+              "text": "Christian Nubia was at its height from the 700s to the 1200s. Archaeologists have found more than a hundred churches. The paintings from the cathedral at Faras were saved in the 1960s, before the lake behind the new dam at Aswan covered the place.",
+              "sources": [
+                "dacb-sudan"
+              ]
+            },
+            {
+              "text": "Nubians prayed in Greek, and later in their own language, Old Nubian. Pilgrims went as far as Jerusalem, where they had a chapel of their own.",
+              "sources": [
+                "dacb-sudan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How it ended",
+          "passages": [
+            {
+              "text": "From 1172, and above all under the Mamluk rulers of Egypt, war wore the kingdoms down. A Muslim ruled at Dongola by 1323. A small Christian kingdom lived on until at least 1484, and Soba, the capital of Alodia, fell in 1504.",
+              "sources": [
+                "dacb-sudan"
+              ]
+            },
+            {
+              "text": "The faith did not vanish at once. A priest who was in Ethiopia in the 1520s wrote that the people of Nubia lived “in the desire of being Christians”.",
+              "sources": [
+                "dacb-sudan"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "en": [
+    {
+      "key": "start-here",
+      "title": "Start here",
+      "summary": "Never read a Christian classic? Begin with one of these. None of them is hard to follow.",
+      "books": [
+        {
+          "slug": "hurlbuts-life-of-christ",
+          "note": "The life of Jesus told as one story. Easy to read aloud."
+        },
+        {
+          "slug": "pilgrims-progress",
+          "note": "A man leaves home with a burden on his back and sets out for the Celestial City. Bunyan began it in prison."
+        },
+        {
+          "slug": "answers-to-prayer",
+          "note": "George Müller cared for thousands of orphans and asked nobody but God for money. This is his record of what happened."
+        },
+        {
+          "slug": "life-of-antony",
+          "note": "A young Egyptian sells everything and walks into the desert to pray."
+        },
+        {
+          "slug": "a-retrospect",
+          "note": "Hudson Taylor looks back on the years that led to the China Inland Mission."
+        }
+      ]
+    },
+    {
+      "key": "early-church",
+      "title": "Voices of the early church",
+      "summary": "Christians of the first five centuries, in their own words. Read these beside our church history lessons.",
+      "books": [
+        {
+          "slug": "acts-of-the-apostles",
+          "note": "Where the story begins: Jerusalem, Antioch, Rome."
+        },
+        {
+          "slug": "epistles-of-ignatius",
+          "note": "Seven letters by a bishop on his way to be put to death in Rome."
+        },
+        {
+          "slug": "epistle-and-martyrdom-of-polycarp",
+          "note": "A letter by the bishop of Smyrna, and his church’s account of how he died."
+        },
+        {
+          "slug": "the-apology-of-tertullian",
+          "note": "A North African writer defends Christians to the governors of the empire."
+        },
+        {
+          "slug": "church-history",
+          "note": "Eusebius wrote the first history of the church, down to the peace under Constantine. It is long, so dip in."
+        },
+        {
+          "slug": "on-the-incarnation",
+          "note": "Why did God become human? Athanasius of Alexandria gives a short, great answer."
+        },
+        {
+          "slug": "confessions",
+          "note": "Augustine tells God the story of his own life. Many people start here."
+        },
+        {
+          "slug": "letters-of-jerome",
+          "note": "Fifty years of letters from the man who gave the West its Latin Bible."
+        }
+      ]
+    },
+    {
+      "key": "africa-and-asia",
+      "title": "Voices from Africa and Asia",
+      "summary": "Books by African and Asian Christians, and books about them.",
+      "books": [
+        {
+          "slug": "samuel-ajayi-crowther-a-life",
+          "note": "The boy who was stolen as a slave and became a bishop."
+        },
+        {
+          "slug": "journal-of-an-expedition-up-the-niger",
+          "note": "Crowther’s own diary of a journey up the river in 1854."
+        },
+        {
+          "slug": "tukutendereza",
+          "note": "Ten lives from the East African Revival."
+        },
+        {
+          "slug": "prayer-the-pulse-of-life",
+          "note": "A book on prayer by Hannah Buyinza."
+        },
+        {
+          "slug": "pandita-ramabai-a-life",
+          "note": "The Indian scholar who opened a home for thousands."
+        },
+        {
+          "slug": "at-the-masters-feet",
+          "note": "Sadhu Sundar Singh writes a conversation between a disciple and his Master."
+        },
+        {
+          "slug": "with-and-without-christ",
+          "note": "True stories that Sundar Singh gathered on his travels."
+        },
+        {
+          "slug": "how-i-became-a-christian",
+          "note": "Kanzo Uchimura, a samurai’s son, tells how he came to faith in Japan. He writes as people did in the 1800s."
+        }
+      ]
+    },
+    {
+      "key": "reformation",
+      "title": "The Reformation and after",
+      "summary": "The books that divided and renewed the church in the West.",
+      "books": [
+        {
+          "slug": "first-principles-of-the-reformation",
+          "note": "The 95 theses, and Luther’s three great works of 1520."
+        },
+        {
+          "slug": "small-catechism",
+          "note": "Luther’s little book for families, with questions and short answers."
+        },
+        {
+          "slug": "institutes-of-the-christian-religion",
+          "note": "Calvin’s great summary of the faith. Very long. Try one chapter."
+        },
+        {
+          "slug": "foxes-book-of-martyrs",
+          "note": "Stories of Christians who died for their faith. It was written in anger as well as faith, and is hard on Catholics."
+        },
+        {
+          "slug": "plain-account-christian-perfection",
+          "note": "John Wesley on a heart filled with love for God and neighbour."
+        },
+        {
+          "slug": "susanna-wesley-clarke",
+          "note": "The mother of John and Charles Wesley, and how she taught her family."
+        }
+      ]
+    },
+    {
+      "key": "mission",
+      "title": "To the ends of the earth",
+      "summary": "Missionaries, their courage and their mistakes. Some of these writers speak of other peoples in ways that we would not.",
+      "books": [
+        {
+          "slug": "david-livingstone-a-life",
+          "note": "The mill boy who crossed Africa and spoke out against the slave trade."
+        },
+        {
+          "slug": "mary-slessor-a-life",
+          "note": "A factory girl from Dundee who spent almost forty years in Nigeria."
+        },
+        {
+          "slug": "amy-carmichael-a-life",
+          "note": "She went to South India in 1895 and never came home."
+        },
+        {
+          "slug": "things-as-they-are",
+          "note": "Amy Carmichael’s own account of mission in India, with nothing made to look better than it was."
+        },
+        {
+          "slug": "evangelization-of-the-world",
+          "note": "John Mott’s book of 1900, written ten years before he led the Edinburgh conference."
+        }
+      ]
+    },
+    {
+      "key": "black-american-voices",
+      "title": "Black American voices",
+      "summary": "Preachers who were told to keep quiet, and did not.",
+      "books": [
+        {
+          "slug": "life-experience-gospel-labours",
+          "note": "Richard Allen was born a slave, bought his freedom, and founded the African Methodist Episcopal Church."
+        },
+        {
+          "slug": "religious-experience-and-journal",
+          "note": "Jarena Lee was the first woman authorised to preach in that church."
+        },
+        {
+          "slug": "amanda-smith-autobiography",
+          "note": "Born in slavery in Maryland, Amanda Smith preached in America, Britain, India and West Africa."
+        }
+      ]
+    },
+    {
+      "key": "prayer",
+      "title": "Learning to pray",
+      "summary": "Four books on prayer to read slowly, alone or with a group.",
+      "books": [
+        {
+          "slug": "school-of-prayer",
+          "note": "Andrew Murray, a South African pastor, gives thirty-one short lessons on what Jesus said about prayer. One for each day of a month."
+        },
+        {
+          "slug": "how-to-pray",
+          "note": "A plain guide by R. A. Torrey, first published in 1900."
+        },
+        {
+          "slug": "ministry-of-intercession",
+          "note": "Andrew Murray on praying for other people."
+        },
+        {
+          "slug": "every-tribe-and-tongue",
+          "note": "Twenty short chapters on the praying church around the world since 1950."
+        }
+      ]
+    },
+    {
+      "key": "children-and-teens",
+      "title": "For children and teenagers",
+      "summary": "Read these aloud, or leave them where they will be found.",
+      "books": [
+        {
+          "slug": "tell-me-the-story-7",
+          "note": "Twenty Bible stories about the first Christians. Ages 6 to 10."
+        },
+        {
+          "slug": "brave-for-god",
+          "note": "Six true stories, among them the boy from a slave ship who gave his people the Bible."
+        },
+        {
+          "slug": "brave-for-god-2",
+          "note": "Six more, from India, Uganda and other places."
+        },
+        {
+          "slug": "pilgrims-progress-words-of-one-syllable",
+          "note": "Bunyan’s story told with only short words, for the youngest readers."
+        },
+        {
+          "slug": "the-big-story",
+          "note": "The whole Bible as one story. Ages 13 to 17."
+        },
+        {
+          "slug": "they-were-young-1",
+          "note": "Six people who met God before they were grown up. Ages 13 to 17."
+        }
+      ]
+    }
+  ]
+}

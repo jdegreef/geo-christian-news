@@ -1,6 +1,6 @@
 <script lang="ts">
 	import PageHead from '#lib/PageHead.svelte';
-	import TraditionCards from '#lib/TraditionCards.svelte';
+	import PictureCards from '#lib/PictureCards.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 
 	let { data } = $props();
@@ -20,6 +20,6 @@
 				<p class="muted">{m.worship_intro()}</p>
 			</div>
 		</div>
-		<TraditionCards guides={data.pages} folder="worship" />
+		<PictureCards guides={data.pages} under="/worship" />
 	</div>
 </section>

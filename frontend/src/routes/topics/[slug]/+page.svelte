@@ -6,6 +6,8 @@
 	import Pills from '#lib/Pills.svelte';
 	import StoryList from '#lib/StoryList.svelte';
 	import Timeline from '#lib/Timeline.svelte';
+	import { hasSection } from '#lib/languages.ts';
+	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
@@ -27,7 +29,10 @@
 		unity: { path: '/countries?by=tradition', text: m.topic_see_tradition },
 		care: { path: '/needs', text: m.topic_see_needs }
 	};
-	const more = $derived(further[topic.slug]);
+	const more = $derived.by(() => {
+		const found = further[topic.slug];
+		return found && hasSection(found.path, getLocale()) ? found : undefined;
+	});
 
 	const plain = $derived(new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }));
 	const rankings: Record<
@@ -42,7 +47,7 @@
 		christian_growth: {
 			name: m.topic_ranking_christian_growth,
 			note: m.rank_christian_growth_note,
-			show: (n) => m.rank_growth_value({ n: plain.format(n) })
+			show: (n) => m.rank_growth_value({ share: percent(n) })
 		}
 	};
 	const ranked = $derived(data.ranking && rankings[data.ranking.measure]);
@@ -90,7 +95,7 @@
 <PageHead title={topic.name} description={topic.summary} listed={topic.finished} />
 
 {#if topic.photo}
-	<PhotoHero photos={[topic.photo]} folder="{PHOTOS}/{topic.photo_country}" children={words} />
+	<PhotoHero photos={[topic.photo]} folder="{PHOTOS}/{topic.photo.folder}" children={words} />
 {:else}
 	<section class="section band"><div class="col">{@render words()}</div></section>
 {/if}

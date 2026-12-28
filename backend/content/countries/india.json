@@ -246,6 +246,177 @@
           "topics": ["bible"]
         }
       ]
+    },
+    "fr": {
+      "name": "Inde",
+      "finished": false,
+      "other_names": ["Indien", "Indienne", "Indiens", "Bharat"],
+      "headline": "Une petite part de l’Inde, et des millions de chrétiens",
+      "summary": "Les chrétiens étaient environ 2 % des habitants de l’Inde en 2020. Selon la tradition, l’Église y a commencé avec l’apôtre Thomas en l’an 52. Environ la moitié des chrétiens indiens vivent dans le sud.",
+      "history": [
+        {
+          "label": "52",
+          "text": "Selon la tradition, l’apôtre Thomas apporte l’Évangile sur la côte sud-ouest.",
+          "source": "wcc-mar-thoma"
+        },
+        {
+          "label": "1498",
+          "text": "Arrivée des Portugais. Leurs missionnaires commencent à pousser l’ancienne Église à suivre Rome.",
+          "source": "wcc-malankara"
+        },
+        {
+          "label": "1653",
+          "text": "À la Croix penchée de Cochin, des chrétiens de saint Thomas jurent de se libérer de l’autorité portugaise et romaine.",
+          "source": "wcc-malankara"
+        },
+        {
+          "label": "Années 1700",
+          "text": "Des luthériens allemands et des baptistes britanniques lancent des missions protestantes.",
+          "topics": ["mission"],
+          "source": "pew-pentecostal-india"
+        },
+        {
+          "label": "1828",
+          "text": "La Bible est traduite en malayalam.",
+          "topics": ["bible"],
+          "source": "wcc-mar-thoma"
+        },
+        {
+          "label": "1836",
+          "text": "Un mouvement de réforme commence, d’où naîtra l’Église Mar Thoma.",
+          "source": "wcc-mar-thoma"
+        },
+        {
+          "label": "1836",
+          "text": "Des baptistes américains se mettent à l’œuvre dans le nord-est.",
+          "topics": ["mission"],
+          "source": "wcc-cbcnei"
+        },
+        {
+          "label": "1905",
+          "text": "Un réveil dans les collines de l’actuel Meghalaya aide le christianisme à grandir parmi les peuples tribaux.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-india"
+        },
+        {
+          "label": "1912",
+          "text": "L’Église orthodoxe malankare obtient son propre catholicos.",
+          "source": "wcc-malankara"
+        },
+        {
+          "label": "1947",
+          "text": "Anglicans, méthodistes, presbytériens et congrégationalistes s’unissent pour former l’Église de l’Inde du Sud.",
+          "topics": ["unity"],
+          "source": "wcc-csi"
+        },
+        {
+          "label": "1950",
+          "text": "Les Missionnaires de la Charité de Mère Teresa sont établies à Calcutta.",
+          "topics": ["care"],
+          "source": "vatican-teresa"
+        },
+        {
+          "label": "1970",
+          "text": "Six Églises s’unissent pour former l’Église de l’Inde du Nord.",
+          "topics": ["unity"],
+          "source": "wcc-cni"
+        },
+        {
+          "label": "2008",
+          "text": "Sœur Alphonsa, du Kerala, est canonisée.",
+          "source": "vatican-alphonsa"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Les sources ne s’accordent pas sur le nombre de chrétiens en Inde. Pew compte 2,2 % de la population en 2020. Portes Ouvertes compte 72 millions de chrétiens, soit 5 %, en 2026.",
+          "source": "open-doors-india"
+        },
+        {
+          "text": "Environ la moitié des chrétiens de l’Inde vivent dans le sud.",
+          "source": "pew-india"
+        },
+        {
+          "text": "37 % des chrétiens indiens sont catholiques et 13 % baptistes. L’Église de l’Inde du Nord et l’Église de l’Inde du Sud en réunissent 7 % chacune (enquête de 2019-2020).",
+          "topics": ["unity"],
+          "source": "pew-india"
+        },
+        {
+          "text": "77 % des chrétiens indiens prient chaque jour, et 55 % vont à l’église chaque semaine (enquête de 2019-2020).",
+          "topics": ["worship"],
+          "source": "pew-india"
+        },
+        {
+          "text": "89 % des chrétiens indiens donnent de l’argent à une église (enquête de 2019-2020).",
+          "topics": ["worship"],
+          "source": "pew-india"
+        },
+        {
+          "text": "76 % des chrétiens indiens disent que la religion est très importante dans leur vie (enquête de 2019-2020).",
+          "topics": ["worship"],
+          "source": "pew-india"
+        },
+        {
+          "text": "La conversion est rare en Inde : 0,4 % des adultes sont des hindous devenus chrétiens (enquête de 2019-2020).",
+          "topics": ["growth"],
+          "source": "pew-india"
+        },
+        {
+          "text": "Le Nagaland avait une majorité chrétienne en 1961, le Mizoram et le Meghalaya en 1991.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-india"
+        },
+        {
+          "text": "Depuis 1950, les dalits chrétiens sont exclus des places réservées aux dalits dans l’enseignement, les emplois publics et le parlement.",
+          "topics": ["peace"],
+          "source": "pew-pentecostal-india"
+        },
+        {
+          "text": "Portes Ouvertes classe l’Inde au 12e rang de sa liste 2026 des pays où les chrétiens sont le plus persécutés.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Des lois contre la conversion sont en vigueur dans 12 États indiens. Selon Portes Ouvertes, une fausse dénonciation fondée sur ces lois peut mener à une arrestation ou à des violences collectives.",
+          "topics": ["persecution"],
+          "source": "open-doors-india"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour une Église qui vit en Inde depuis de nombreux siècles. Demandez-lui de la garder fidèle, humble et pleine de joie."
+        },
+        {
+          "title": "Pour ceux qui subissent des pressions",
+          "text": "Priez pour les chrétiens qui font face à des menaces, à de fausses accusations ou à des attaques. Demandez à Dieu de les protéger et de leur donner courage et grâce.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Pour ceux que l’on méprise",
+          "text": "Priez pour les chrétiens dalits et tribaux, pour qu’ils soient traités en égaux devant la loi et dans l’Église, et pour que leurs dons soient honorés.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pour les voisins",
+          "text": "Priez pour l’amitié et la confiance entre hindous, musulmans, chrétiens, sikhs et autres dans les villes et les villages.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Pour ceux qui servent",
+          "text": "Priez pour les écoles, les hôpitaux et les foyers chrétiens pour les pauvres, et pour tous ceux qui y travaillent.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pour les dirigeants",
+          "text": "Priez pour des lois justes, des tribunaux équitables et une police qui protège tout le monde de la même façon."
+        },
+        {
+          "title": "Pour la Bible dans chaque langue",
+          "text": "L’Inde a des centaines de langues. Priez pour les traducteurs, et pour ceux qui entendent l’Écriture dans leur propre langue.",
+          "topics": ["bible"]
+        }
+      ]
     }
   }
 }

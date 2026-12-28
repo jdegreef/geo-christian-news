@@ -182,6 +182,34 @@
     }
   },
   {
+    "key": "dinka-songs",
+    "countries": [
+      "south-sudan"
+    ],
+    "languages": {
+      "en": {
+        "group": "Africa",
+        "title": "Dinka songs from the years of war",
+        "place": "South Sudan",
+        "when": "From the 1980s",
+        "passages": [
+          {
+            "text": "Mary Aluel Garang began writing hymns in Dinka in the middle of the 1980s, during the war in Sudan. A teacher who met her remembers her singing beside a big drum, beating it with two sticks.",
+            "sources": [
+              "calvin-dinka"
+            ]
+          },
+          {
+            "text": "People who had fled their homes asked whether God had left them behind. Her best-known song answers that God has not forgotten them. The Dinka hymnal prints words only, with no notes. People sing in unison, with clapping and drums.",
+            "sources": [
+              "calvin-dinka"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
     "key": "canaan-hymns",
     "countries": [
       "china"
@@ -209,6 +237,168 @@
             "text": "In 2002 the composer An-lun Huang wrote full scores for them, and they spread further among Chinese churches at home and abroad.",
             "sources": [
               "ct-lu-xiaomin"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "punjabi-psalms",
+    "countries": [
+      "pakistan",
+      "india"
+    ],
+    "photo": "pakistan/lahore-sacred-heart-cathedral",
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "The psalms in Punjabi",
+        "place": "Pakistan and India",
+        "when": "From the late 1800s",
+        "passages": [
+          {
+            "text": "I. D. Shahbaz, a poet and Anglican pastor, was asked to put the psalms into Urdu for Western tunes. They did not catch on in the villages. His Punjabi psalms, set to folk tunes, did so at once.",
+            "sources": [
+              "calvin-psalms"
+            ]
+          },
+          {
+            "text": "He divided the 150 psalms into 405 parts, and lost his sight over the work. A helper then read the psalms aloud to him so that he could finish.",
+            "sources": [
+              "calvin-psalms"
+            ]
+          },
+          {
+            "text": "Two thousand copies were printed for a church convention at Sialkot in 1905 and sold out quickly. Protestants and Catholics in Pakistan still sing them.",
+            "sources": [
+              "calvin-psalms"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "tamil-keerthanai",
+    "countries": [
+      "india"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "Tamil keerthanais",
+        "place": "South India",
+        "when": "From the late 1700s",
+        "passages": [
+          {
+            "text": "A keerthanai is a song of praise in the classical music of South India. Vedanayagam Sastriar (1774–1864), a Christian who became court poet at Tanjore, wrote more than five hundred of them.",
+            "sources": [
+              "calvin-keerthanai"
+            ]
+          },
+          {
+            "text": "He taught them to eight Indian teachers of the faith, who carried them from town to village by ear. A book with more than a hundred of them came out in 1853.",
+            "sources": [
+              "calvin-keerthanai"
+            ]
+          },
+          {
+            "text": "Later, organs and Western hymns took their place in many churches. Village churches that could not afford an organ kept them alive, and other churches are now learning them again.",
+            "sources": [
+              "calvin-keerthanai"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "ososo",
+    "countries": [
+      "south-korea",
+      "north-korea"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "Ososo: Come now, O Prince of Peace",
+        "place": "South Korea",
+        "when": "1900s",
+        "passages": [
+          {
+            "text": "Geon-yong Lee, a Korean Anglican, wrote this song as a plea to God to reunite Korea. Its tune joins a Korean five-note scale to Western harmony.",
+            "sources": [
+              "calvin-korean-songs"
+            ]
+          },
+          {
+            "text": "It is sung at church gatherings around the world and is in at least 24 hymnals in the United States. Yet in South Korea few people know it outside Anglican churches.",
+            "sources": [
+              "calvin-korean-songs"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "midnight-stars",
+    "countries": [
+      "china"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "Midnight stars make bright the skies",
+        "place": "China",
+        "when": "1930",
+        "passages": [
+          {
+            "text": "This Christmas hymn came out in 1930, with words by Ching-chiu Yang. Chi-Fang Liang’s tune for it won a hymn contest.",
+            "sources": [
+              "calvin-hymn-stories"
+            ]
+          },
+          {
+            "text": "It was put into English by Mildred Wiant. She and her husband Bliss had gone to China in 1923, hoping for hymns that would not sound foreign to Chinese Christians. Bliss Wiant was the main force behind the hymnal Hymns of Universal Praise, published in 1936.",
+            "sources": [
+              "calvin-hymn-stories"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "fiji-harmony",
+    "countries": [
+      "fiji"
+    ],
+    "photo": "fiji/lautoka-methodist-church",
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "Four-part harmony in Fiji",
+        "place": "Fiji",
+        "when": "From 1835",
+        "passages": [
+          {
+            "text": "Many Christian children in Fiji learn harmony at family prayers, morning and evening. When the country’s Olympic team sang hymns in Paris in 2024, millions watched the videos.",
+            "sources": [
+              "ct-fiji-hymns"
+            ]
+          },
+          {
+            "text": "Methodist missionaries came in 1835. Fijians put Christian words to their own chants, and changed the hymns so much that one missionary wrote that he scarcely knew which tunes they were singing.",
+            "sources": [
+              "ct-fiji-hymns"
+            ]
+          },
+          {
+            "text": "Many churches still sing the psalms to old call-and-answer chants. Their hymnals often have words but no notes, because the music is learned by ear.",
+            "sources": [
+              "ct-fiji-hymns"
             ]
           }
         ]
@@ -398,6 +588,70 @@
     }
   },
   {
+    "key": "byzantine-chant",
+    "countries": [
+      "greece",
+      "cyprus"
+    ],
+    "photo": "cyprus/st-lazarus-cathedral-larnaca",
+    "languages": {
+      "en": {
+        "group": "Europe",
+        "title": "Byzantine chant",
+        "place": "Greece and Cyprus",
+        "passages": [
+          {
+            "text": "Byzantine chant is for voices alone, and nearly always a single line of melody. Its music is ordered by eight modes. It exists to carry the words of the service.",
+            "sources": [
+              "unesco-byzantine-chant"
+            ]
+          },
+          {
+            "text": "It has been handed down by ear from one generation to the next. Most chanters are men, but women chant in convents and in some parishes.",
+            "sources": [
+              "unesco-byzantine-chant"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "o-come-emmanuel",
+    "countries": [
+      "united-kingdom",
+      "france"
+    ],
+    "languages": {
+      "en": {
+        "group": "Europe",
+        "title": "O come, O come, Emmanuel",
+        "place": "England and France",
+        "when": "About 1100, and 1851",
+        "passages": [
+          {
+            "text": "For more than twelve centuries, monks and nuns have sung seven short verses in the last days before Christmas. Each calls on Christ by a different name from Scripture, such as Key of David or Dayspring.",
+            "sources": [
+              "chi-emmanuel"
+            ]
+          },
+          {
+            "text": "About 1100 an unknown writer made a Latin poem of them. John Mason Neale, an English priest too ill to run a parish, put it into English in 1851.",
+            "sources": [
+              "chi-emmanuel"
+            ]
+          },
+          {
+            "text": "The tune was long a puzzle. It was traced at last to a funeral hymn for French Franciscan nuns, in a manuscript of the 1400s.",
+            "sources": [
+              "chi-emmanuel"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
     "key": "spirituals",
     "countries": [
       "united-states"
@@ -447,6 +701,34 @@
             "text": "For more than a century Black churches, schools and marches have sung it as a prayer of thanks and endurance, and many call it the Black national anthem.",
             "sources": [
               "ct-lift-every-voice"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "pablo-sosa",
+    "countries": [
+      "argentina"
+    ],
+    "languages": {
+      "en": {
+        "group": "The Americas",
+        "title": "Pablo Sosa and the fiesta of the faithful",
+        "place": "Argentina",
+        "when": "1900s",
+        "passages": [
+          {
+            "text": "Pablo Sosa, a Methodist minister in Buenos Aires, wrote songs, led choirs and edited hymnals. He called worship “the fiesta of the faithful”, where everyone is welcome.",
+            "sources": [
+              "calvin-sosa"
+            ]
+          },
+          {
+            "text": "Two young women from his church were among the disappeared of Argentina’s “dirty war”. Hard years after that changed how he thought about song, and whose voices count. His first rule was to let the people sing, with nobody at the front for them to watch.",
+            "sources": [
+              "calvin-sosa"
             ]
           }
         ]

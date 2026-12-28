@@ -7,7 +7,7 @@
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import References from '#lib/References.svelte';
-	import TraditionCards from '#lib/TraditionCards.svelte';
+	import PictureCards from '#lib/PictureCards.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { numbered } from '#lib/references.ts';
@@ -118,7 +118,7 @@
 <section class="section band">
 	<div class="col">
 		<div class="section-head"><h2>{m.worship_all()}</h2></div>
-		<TraditionCards guides={data.others} folder="worship" />
+		<PictureCards guides={data.others} under="/worship" />
 	</div>
 </section>
 

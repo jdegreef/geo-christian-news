@@ -10,6 +10,7 @@ export const load = async ({ fetch, params }) => {
 	// The next one here is the next history to read. The nearest open their own pages.
 	const written = countries.filter((c) => c.has_history_page);
 	return {
+		languages: history.languages,
 		history,
 		where: {
 			next: whereNext(history.slug, written).next,

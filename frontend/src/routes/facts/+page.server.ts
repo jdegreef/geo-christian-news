@@ -10,8 +10,8 @@ function factsOn(day: number, countries: CountryFacts[]): Line[] {
 	const count = Math.min(TODAY, countries.length);
 	const gap = Math.floor(countries.length / count);
 	return Array.from({ length: count }, (_, i) => {
-		const { slug, name, facts } = countries[(day + i * gap) % countries.length];
-		return { ...facts[day % facts.length], country: { slug, name } };
+		const { slug, name, facts, photo } = countries[(day + i * gap) % countries.length];
+		return { ...facts[day % facts.length], country: { slug, name }, photo };
 	});
 }
 

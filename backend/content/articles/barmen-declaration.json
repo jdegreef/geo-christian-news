@@ -5,6 +5,7 @@
     "germany"
   ],
   "tradition": "protestant",
+  "photo": "archive/barmen-memorial",
   "languages": {
     "en": {
       "title": "The Barmen Declaration",
@@ -65,6 +66,7 @@
         },
         {
           "title": "What it said",
+          "photo": "archive/gemarke-church-wuppertal",
           "passages": [
             {
               "text": "Delegates met at Barmen for three days. Their declaration said that Jesus Christ is the one Word of God, and that the church must not treat any other power or person as if it spoke for God.",
