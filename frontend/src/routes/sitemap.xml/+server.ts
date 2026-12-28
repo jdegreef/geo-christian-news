@@ -7,23 +7,26 @@ import type {
 	ChildrensCard,
 	CountryCard,
 	GuideCard,
+	PageCard,
 	RegionCard,
 	TopicCard
 } from '#lib/types.ts';
 
 /** The finished pages of one language. Unfinished ones carry a noindex tag. */
 async function pathsIn(language: Locale, fetch: typeof globalThis.fetch): Promise<string[]> {
-	const [countries, children, guides, articles, regions, topics] = await Promise.all([
+	const [countries, children, guides, articles, worship, regions, topics] = await Promise.all([
 		api<CountryCard[]>(fetch, 'countries/', { language }),
 		api<ChildrensCard[]>(fetch, 'children/', { language }),
 		api<GuideCard[]>(fetch, 'guides/', { language }),
 		api<ArticleCard[]>(fetch, 'articles/', { language }),
+		api<PageCard[]>(fetch, 'worship/', { language }),
 		api<RegionCard[]>(fetch, 'regions/', { language }),
 		api<TopicCard[]>(fetch, 'topics/', { language })
 	]);
 	const finished = children.filter((c) => c.finished);
 	const read = guides.filter((g) => g.finished);
 	const checked = articles.filter((a) => a.finished);
+	const worshipped = worship.filter((w) => w.finished);
 	return [
 		'/',
 		'/about',
@@ -40,6 +43,8 @@ async function pathsIn(language: Locale, fetch: typeof globalThis.fetch): Promis
 		...(checked.length ? ['/articles'] : []),
 		...COLLECTIONS.filter((c) => checked.some((a) => a.kind === c.kind)).map((c) => c.path),
 		...checked.map((a) => `/articles/${a.key}`),
+		...(worshipped.length ? ['/worship'] : []),
+		...worshipped.map((w) => `/worship/${w.key}`),
 		...regions.filter((r) => r.finished).map((r) => `/regions/${r.slug}`),
 		...(topics.some((t) => t.finished) ? ['/topics'] : []),
 		...topics.filter((t) => t.finished).map((t) => `/topics/${t.slug}`)

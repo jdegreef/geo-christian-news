@@ -39,6 +39,7 @@ from .models import (
     Story,
     TopicText,
     WorldFigure,
+    WorshipPage,
 )
 from .photo_wall import Wall
 from .prayer_year import EPOCH, prayers_from
@@ -425,6 +426,9 @@ def country(request, slug):
             "photos": _photos(place, language),
             "stories": _stories(place.stories, language)[:10],
             "articles": _article_cards(place.articles.filter(language=language), language),
+            "worship": place.worship.filter(page__language=language)
+            .order_by("page__order", "order")
+            .values("key", "title", page_key=F("page__key"), page_title=F("page__title")),
         }
     )
 
@@ -824,6 +828,74 @@ def article(request, key):
                 },
             },
             "stories": _stories(Story.objects.filter(pk__in=stories), language)[:5],
+        }
+    )
+
+
+def _worship_card(page, photos) -> dict:
+    return {
+        "key": page.key,
+        "title": page.title,
+        "summary": page.summary,
+        "finished": page.finished,
+        "photo": photos.get(page.photo),
+    }
+
+
+@api_view(["GET"])
+def worship(request):
+    """The pages on worship around the world, in order."""
+    pages = WorshipPage.objects.filter(language=_language(request))
+    photos = _chosen_photos([page.photo for page in pages], _language(request))
+    return Response([_worship_card(page, photos) for page in pages])
+
+
+@api_view(["GET"])
+def worship_page(request, key):
+    """One page in full: its entries, every passage sourced, or the Lord's Prayer."""
+    page = WorshipPage.objects.filter(key=key, language=_language(request)).first()
+    if page is None:
+        raise Http404
+    linker, seen, names = Linker(page.language), set(), _names(page.language)
+    entries = page.entries.select_related("words_source").prefetch_related(
+        "countries", "passages__source", "passages__also"
+    )
+    photos = _chosen_photos([page.photo, *(e.photo for e in entries)], page.language)
+    return Response(
+        {
+            **_worship_card(page, photos),
+            "entries": [
+                {
+                    **{name: getattr(e, name) for name in ("key", "group", "title", "place")},
+                    "when": e.when,
+                    # Only countries with a page of their own to go on to.
+                    "countries": [
+                        {"slug": c.slug, "name": names[c.pk]}
+                        for c in e.countries.all()
+                        if c.pk in names
+                    ],
+                    "photo": photos.get(e.photo),
+                    "words": {
+                        "text": e.words,
+                        "language": e.words_language,
+                        "english": e.words_english,
+                        "note": e.words_note,
+                        "source": _source(e.words_source),
+                    }
+                    if e.words
+                    else None,
+                    "passages": [_passage(p, linker, seen) for p in e.passages.all()],
+                }
+                for e in entries
+            ],
+            "prayers": [
+                {
+                    **{name: getattr(p, name) for name in ("tag", "rtl", "name", "own_name")},
+                    **{name: getattr(p, name) for name in ("where", "text", "version", "rights")},
+                    "source": _source(p.source),
+                }
+                for p in page.prayers.select_related("source")
+            ],
         }
     )
 

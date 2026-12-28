@@ -45,6 +45,7 @@ from .models import (
     Story,
     Topic,
     WorldFigure,
+    WorshipEntry,
 )
 from .prayer_year import prayers_from
 from .timeline import years_of
@@ -377,6 +378,50 @@ class ContentTests(TestCase):
         with self.assertRaises(IntegrityError), transaction.atomic():
             Branch.objects.create(key="x", language="en", order=99, year=1, name="x", text="x")
         self.assertEqual(self.client.get("/api/family-tree/?language=fr").json(), [])
+
+    def test_every_worship_page_is_sourced_and_finds_its_photos(self):
+        folder = settings.BASE_DIR / "content" / "worship"
+        listed = load_content.read(folder.with_suffix(".json"))
+        self.assertEqual(sorted(listed), sorted(path.stem for path in folder.glob("*.json")))
+        cards = self.client.get("/api/worship/").json()
+        self.assertEqual([card["key"] for card in cards], list(listed))
+        for card in cards:
+            with self.subTest(page=card["key"]):
+                self.assertIs(card["finished"], False)
+                self.assertTrue(card["photo"]["credit"] and card["photo"]["license"])
+                body = self.client.get(f"/api/worship/{card['key']}/").json()
+                self.assertTrue(body["entries"] or body["prayers"])
+                for entry in body["entries"]:
+                    self.assertTrue(
+                        entry["passages"] and all(p["sources"] for p in entry["passages"])
+                    )
+                    self.assertTrue(entry["words"] is None or entry["words"]["note"])
+        chosen = {e.pk: e.photo for e in WorshipEntry.objects.exclude(photo="")}
+        held = {photo.key for photo in Photo.objects.all()}
+        self.assertEqual(set(chosen.values()) - held, set())
+        entry = WorshipEntry.objects.first()
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            entry.passages.create(order=99, text="Unsourced")
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            WorshipEntry.objects.filter(pk=entry.pk).update(words="Unsourced", words_source=None)
+
+    def test_the_lords_prayer_is_in_a_hundred_languages_we_may_quote(self):
+        prayers = self.client.get("/api/worship/lords-prayer/").json()["prayers"]
+        self.assertEqual(len({prayer["name"] for prayer in prayers}), 100)
+        for prayer in prayers:
+            with self.subTest(language=prayer["name"]):
+                self.assertTrue(prayer["text"] and prayer["version"])
+                self.assertRegex(prayer["rights"], r"CC0|CC BY|[Pp]ublic domain")
+                self.assertNotIn("NC", prayer["rights"])
+                self.assertTrue(prayer["source"]["url"].startswith("https://"))
+
+    def test_worship_is_found_by_country_and_by_search_but_only_in_its_language(self):
+        here = self.client.get("/api/countries/fiji/").json()["worship"]
+        self.assertIn("songs", {entry["page_key"] for entry in here})
+        found = self.client.get("/api/search/?q=khachkar&type=worship").json()
+        self.assertEqual([hit["page"] for hit in found["hits"]][:1], ["worship/art"])
+        self.assertEqual(self.client.get("/api/worship/?language=fr").json(), [])
+        self.assertEqual(self.client.get("/api/worship/songs/?language=fr").status_code, 404)
 
     def test_no_guides_in_a_language_without_them(self):
         self.assertEqual(self.client.get("/api/guides/?language=xx").json(), [])

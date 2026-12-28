@@ -66,6 +66,22 @@ test('a reader finds out how stories are chosen, checked and corrected', async (
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
 });
 
+test('a reader goes from the worship pages to a prayer and a country', async ({ page }) => {
+	await page.goto('/worship');
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await expect(page.locator('main li h2')).toHaveCount(5);
+	await page
+		.getByRole('link', { name: /Lord’s Prayer/ })
+		.first()
+		.click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText(/100 languages/);
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await page.goto('/worship/songs');
+	await page.locator('#fiji-harmony').getByRole('link', { name: 'Fiji', exact: true }).click();
+	await expect(page.getByRole('heading', { name: 'How Fiji worships' })).toBeVisible();
+	expect((await page.goto('/worship/atlantis'))?.status()).toBe(404);
+});
+
 test('search engines may list the finished countries and nothing else', async ({
 	page,
 	request

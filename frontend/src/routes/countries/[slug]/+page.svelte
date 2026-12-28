@@ -270,6 +270,25 @@
 	</section>
 {/if}
 
+{#if country.worship.length}
+	<section id="worship" class="section">
+		<div class="col">
+			<div class="section-head">
+				<h2>{m.worship_country({ name: country.name })}</h2>
+				<a href={localizeHref('/worship')}>{m.worship_title()}</a>
+			</div>
+			<ul class="worship">
+				{#each country.worship as { key, title, page_key, page_title } (page_key + key)}
+					<li>
+						<a href="{localizeHref(`/worship/${page_key}`)}#{key}">{title}</a>
+						<span class="small muted">{page_title}</span>
+					</li>
+				{/each}
+			</ul>
+		</div>
+	</section>
+{/if}
+
 {#if country.facts.length}
 	<section id="facts" class="section band">
 		<div class="col">
@@ -410,5 +429,14 @@
 		outline: 2px solid var(--gold);
 		outline-offset: 4px;
 		border-radius: var(--radius-sm);
+	}
+	.worship {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
+		gap: 1rem 1.5rem;
+	}
+	.worship a {
+		display: block;
+		font-weight: 600;
 	}
 </style>

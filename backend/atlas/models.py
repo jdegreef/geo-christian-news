@@ -607,6 +607,124 @@ class ArticlePassage(models.Model):
         return self.text[:60]
 
 
+class WorshipPage(models.Model):
+    """A page on how Christians worship around the world: songs, Christmas, art and so on.
+
+    It holds sourced entries, or, for the Lord's Prayer, the prayer in many languages.
+    """
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    title = models.CharField(max_length=120)
+    summary = models.TextField()
+    photo = models.CharField(
+        max_length=100, blank=True, help_text='A photo we hold, as "ghana/kumasi-wesley".'
+    )
+    finished = models.BooleanField(
+        default=False, help_text="Search engines may list this page. Set in its content file."
+    )
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_worship_page_a_language"),
+        ]
+
+    def __str__(self):
+        return f"{self.title} ({self.language})"
+
+
+class WorshipEntry(models.Model):
+    """One song, custom or work of art. Its passages are sourced, like any we publish.
+
+    ``words`` quotes a song. Only words out of copyright, or that we may reuse, belong there,
+    and ``words_source`` says where they were checked.
+    """
+
+    page = models.ForeignKey(WorshipPage, on_delete=models.CASCADE, related_name="entries")
+    key = models.SlugField(help_text="Its anchor on the page.")
+    order = models.PositiveSmallIntegerField()
+    group = models.CharField(max_length=60, help_text='The heading it sits under, as "Africa".')
+    title = models.CharField(max_length=120)
+    place = models.CharField(max_length=80, help_text="As readers see it.")
+    when = models.CharField(max_length=80, blank=True)
+    countries = models.ManyToManyField(Country, blank=True, related_name="worship")
+    photo = models.CharField(max_length=100, blank=True, help_text="A photo we hold.")
+    words = models.TextField(blank=True)
+    words_language = models.CharField(max_length=20, blank=True, help_text='Such as "de".')
+    words_english = models.TextField(blank=True, help_text="What they mean, in the page's tongue.")
+    words_note = models.CharField(max_length=200, blank=True, help_text="Who wrote or put them so.")
+    words_source = models.ForeignKey(
+        Source, null=True, blank=True, on_delete=models.PROTECT, related_name="worship_words"
+    )
+
+    class Meta:
+        ordering = ["order"]
+        verbose_name_plural = "worship entries"
+        constraints = [
+            models.UniqueConstraint(fields=["page", "key"], name="one_worship_entry_per_key"),
+            models.UniqueConstraint(fields=["page", "order"], name="one_worship_entry_per_place"),
+            models.CheckConstraint(
+                condition=Q(words="") | (Q(words_source__isnull=False) & ~Q(words_language="")),
+                name="quoted_words_have_a_source_and_language",
+            ),
+        ]
+
+    def __str__(self):
+        return self.title
+
+
+class WorshipPassage(models.Model):
+    """A paragraph of an entry. ``source`` is required; ``also`` holds any further ones."""
+
+    entry = models.ForeignKey(WorshipEntry, on_delete=models.CASCADE, related_name="passages")
+    order = models.PositiveSmallIntegerField()
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="worship_passages")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_worship_passages")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["entry", "order"], name="one_worship_passage_per_place")
+        ]
+
+    def __str__(self):
+        return self.text[:60]
+
+
+class LordsPrayer(models.Model):
+    """The Lord's Prayer in one language, word for word from a Bible we may quote.
+
+    ``tag`` is the language's web code, which tells a browser how to show and speak it.
+    """
+
+    page = models.ForeignKey(WorshipPage, on_delete=models.CASCADE, related_name="prayers")
+    order = models.PositiveSmallIntegerField()
+    tag = models.CharField(max_length=20)
+    rtl = models.BooleanField(default=False, help_text="Written from right to left.")
+    name = models.CharField(max_length=80)
+    own_name = models.CharField(max_length=80, blank=True)
+    where = models.CharField(max_length=120, blank=True, help_text="Where it is spoken.")
+    text = models.TextField()
+    version = models.CharField(max_length=200, help_text="The Bible it is from, and its year.")
+    rights = models.CharField(max_length=100, help_text="Why we may quote it.")
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="lords_prayers")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["page", "tag"], name="one_lords_prayer_a_language"),
+            models.CheckConstraint(
+                condition=~Q(text="") & ~Q(rights=""), name="lords_prayer_has_rights"
+            ),
+        ]
+
+    def __str__(self):
+        return self.name
+
+
 class Milestone(models.Model):
     """A moment in the spread of Christianity, for the animated map.
 

@@ -45,6 +45,7 @@ export const SECTIONS: (Link & { icon: IconName; hue: string; holds?: string[] }
 		holds: [
 			'/guides',
 			'/articles',
+			'/worship',
 			'/family-tree',
 			'/children',
 			...COLLECTIONS.map(({ path }) => path)
@@ -64,6 +65,7 @@ export const MORE: Card[] = [
 export const READ: Card[] = [
 	{ path: '/guides', label: m.guides_title, intro: m.guides_intro },
 	{ path: '/articles', label: m.articles, intro: m.articles_intro },
+	{ path: '/worship', label: m.worship_title, intro: m.worship_intro },
 	{ path: '/family-tree', label: m.tree_title, intro: m.tree_intro },
 	...COLLECTIONS.map(({ path, title, intro }) => ({ path, label: title, intro }))
 ];

@@ -39,9 +39,21 @@ from .models import (
     RegionText,
     Story,
     TopicText,
+    WorshipEntry,
 )
 
-KINDS = ("country", "article", "guide", "lesson", "topic", "story", "fact", "history", "prayer")
+KINDS = (
+    "country",
+    "article",
+    "guide",
+    "worship",
+    "lesson",
+    "topic",
+    "story",
+    "fact",
+    "history",
+    "prayer",
+)
 MAX_QUERY = 100
 MAX_LIMIT = 500
 MAX_NAMED = 3
@@ -210,6 +222,17 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
             Item(
                 *("article", None, set(), "", a.title, a.summary, searched),
                 page=f"articles/{a.key}",
+            )
+        )
+    customs = WorshipEntry.objects.filter(page__language=language).select_related("page")
+    for w in customs.prefetch_related("passages").order_by("page__order", "order"):
+        body = " ".join([w.when, w.words_english, *(p.text for p in w.passages.all())])
+        searched = [(TITLE, w.title), (COUNTRY, f"{w.place} {w.page.title}"), (BODY, body)]
+        searched.append((BODY, kinds.get("worship", "")))
+        items.append(
+            Item(
+                *("worship", None, set(), w.key, w.title, f"{w.page.title}: {w.place}", searched),
+                page=f"worship/{w.page.key}",
             )
         )
     items += _lessons(language, kinds.get("lesson", ""))
