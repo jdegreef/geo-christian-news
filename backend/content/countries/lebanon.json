@@ -109,7 +109,7 @@
           "label": "1848",
           "text": "The Ottoman rulers recognise Protestants, and the first churches are founded.",
           "topics": ["mission"],
-          "source": "wcc-lebanon-evangelical"
+          "source": "wcc-syria-synod"
         },
         {
           "label": "1916",
@@ -184,7 +184,7 @@
         {
           "text": "A Protestant group of churches in Lebanon and Syria teaches about 12,500 pupils from all religious backgrounds.",
           "topics": ["care", "neighbours"],
-          "source": "wcc-lebanon-evangelical",
+          "source": "wcc-syria-synod",
           "moment": {
             "prayer": 3,
             "photo": "harissa-saint-paul"
