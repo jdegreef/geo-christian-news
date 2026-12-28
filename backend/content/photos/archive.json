@@ -1950,5 +1950,101 @@
         "caption": "Dexter Avenue King Memorial Baptist Church in Montgomery, Alabama, where Martin Luther King Jr. was pastor"
       }
     }
+  },
+  {
+    "file": "egypt-virgin-tapestry",
+    "width": 1008,
+    "height": 1600,
+    "focus": "50% 40%",
+    "credit": "The Cleveland Museum of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clevelandart_1967.144.jpg",
+    "languages": {
+      "en": {
+        "alt": "Woven picture in many colours of Mary on a throne with the child Jesus, between two angels, inside a border of fruit and leaves",
+        "caption": "Mary and Jesus with angels, woven in wool in Egypt in the 500s"
+      }
+    }
+  },
+  {
+    "file": "beth-misona-chalice",
+    "width": 1280,
+    "height": 1484,
+    "focus": "50% 40%",
+    "credit": "The Cleveland Museum of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clevelandart_1950.378.jpg",
+    "languages": {
+      "en": {
+        "alt": "Silver cup on a round foot, with a haloed figure on its side",
+        "caption": "A silver Communion cup from the village of Beth Misona, Syria"
+      }
+    }
+  },
+  {
+    "file": "cretan-virgin-icon",
+    "width": 1198,
+    "height": 1600,
+    "focus": "50% 25%",
+    "credit": "The Cleveland Museum of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clevelandart_2010.154.jpg",
+    "languages": {
+      "en": {
+        "alt": "Icon on gold of Mary in a dark red cloak, her cheek against the face of the child Jesus",
+        "caption": "Mary and Jesus, painted on Crete by Angelos Akotantos"
+      }
+    }
+  },
+  {
+    "file": "kongo-crucifix-braids",
+    "width": 1054,
+    "height": 1600,
+    "focus": "50% 35%",
+    "credit": "The Cleveland Museum of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clevelandart_2010.444.jpg",
+    "languages": {
+      "en": {
+        "alt": "Dark metal cross with a figure of Christ, and a smaller figure below his feet",
+        "caption": "A crucifix made in the Kongo Kingdom"
+      }
+    }
+  },
+  {
+    "file": "japan-baptism-bowl",
+    "width": 1280,
+    "height": 1055,
+    "focus": "50% 50%",
+    "credit": "The Cleveland Museum of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Japan,_Yamaguchi_Prefecture,_Momoyama_Period,_1573-1615_-_Baptismal_Bowl_with_Christian_Design_of_Cross_and_Insignia_of_the_Society_o_-_1962.211_-_Cleveland_Museum_of_Art.tif",
+    "languages": {
+      "en": {
+        "alt": "Pale pottery bowl marked with a cross",
+        "caption": "A bowl for baptism, made in Japan about 1600"
+      }
+    }
+  },
+  {
+    "file": "guadalupe-four-scenes",
+    "width": 1199,
+    "height": 1600,
+    "focus": "50% 40%",
+    "credit": "The Metropolitan Museum of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Virgin_of_Guadalupe_with_the_Four_Apparitions_MET_DP356939.jpg",
+    "languages": {
+      "en": {
+        "alt": "Painting of the Virgin of Guadalupe in a green cloak with stars, among golden rays, with four small scenes around her",
+        "caption": "The Virgin of Guadalupe, painted in Mexico by Nicolás Enríquez in 1773"
+      }
+    }
   }
 ]
