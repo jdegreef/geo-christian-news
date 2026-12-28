@@ -1,6 +1,7 @@
 import logging
 from datetime import timedelta
 from itertools import groupby
+from math import ceil
 from urllib.parse import urljoin
 
 from django.core.exceptions import ValidationError
@@ -8,6 +9,7 @@ from django.core.validators import validate_email
 from django.db import connection
 from django.db.models import Exists, F, OuterRef
 from django.http import Http404
+from django.utils import timezone
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
@@ -15,6 +17,7 @@ from . import emails
 from .feeds import feeds
 from .links import Linker
 from .models import (
+    Album,
     Article,
     Chapter,
     ChildrensPage,
@@ -34,6 +37,7 @@ from .models import (
     TopicText,
     WorldFigure,
 )
+from .photo_wall import Wall
 from .prayer_year import EPOCH, prayers_from
 from .search import KINDS, find
 from .timeline import years_of
@@ -41,6 +45,8 @@ from .timeline import years_of
 logger = logging.getLogger(__name__)
 
 
+PHOTOS_PER_PAGE = 48
+MORE_PHOTOS = 12
 # How many places each ranking shows. Pew's terms allow excerpts, not whole tables.
 RANKINGS = {"christians": 20, "christian_growth": 20, "christian_share": 20, "pressure": 50}
 NEEDS = ("poverty", "literacy", "internet_share")
@@ -240,6 +246,103 @@ def health(request):
 @api_view(["GET"])
 def home_photos(request):
     return Response(_photos(None, _language(request)))
+
+
+def _wall_photo(text, place, names) -> dict:
+    """A photo with its folder and the country it was taken in, if we know it."""
+    return {
+        **_photo(text),
+        "folder": text.photo.folder,
+        "country": place and {"slug": place.slug, "iso2": place.iso2, "name": names.get(place.pk)},
+    }
+
+
+def _whole_wall(language) -> tuple[Wall, dict]:
+    """Every photo we hold with words in this language, and the names of countries with a page."""
+    texts = PhotoText.objects.filter(language=language).select_related("photo__country__region")
+    albums = [a for a in Album.objects.all() if language in a.names]
+    wall = Wall(texts, Country.objects.select_related("region"), albums)
+    names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
+    return wall, names
+
+
+@api_view(["GET"])
+def photos(request):
+    """The photos page: one page of photos, and the albums and places to choose from.
+
+    ``place`` is a region or a country. Each count is of what the reader would see on choosing it.
+    """
+    language = _language(request)
+    wall, names = _whole_wall(language)
+    album = request.query_params.get("album", "")
+    place = request.query_params.get("place", "")
+    chosen = wall.chosen(album, place)
+    if not chosen:
+        raise Http404
+    # The photo of the week opens the page, so the wall leaves it out.
+    lead = None if album or place else wall.of_the_week(timezone.localdate())
+    shown = [t for t in chosen if not lead or t.photo.source_url != lead.photo.source_url]
+    number = request.query_params.get("page", "1")
+    number = int(number) if number.isdecimal() else 1
+    here = shown[(number - 1) * PHOTOS_PER_PAGE :][:PHOTOS_PER_PAGE] if number else []
+    if not here:
+        raise Http404
+
+    def card(text):
+        return _wall_photo(text, wall.place(text), names)
+
+    regions = dict(RegionText.objects.filter(language=language).values_list("region__slug", "name"))
+    counts = wall.places(album)
+    return Response(
+        {
+            "total": len(chosen),
+            "pages": ceil(len(shown) / PHOTOS_PER_PAGE),
+            "page": number,
+            "lead": lead and card(lead),
+            "photos": [card(t) for t in here],
+            "albums": [
+                {
+                    "slug": a.slug,
+                    "name": a.names[language],
+                    "count": len(wall.chosen(a.slug, place)),
+                    "cover": card(wall.by_key[a.cover]) if a.cover in wall.by_key else None,
+                }
+                for a in wall.albums
+            ],
+            "regions": [
+                {
+                    "slug": region.slug,
+                    "name": regions[region.slug],
+                    "count": sum(n for _, n in places),
+                    "countries": [
+                        {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk), "count": n}
+                        for c, n in places
+                    ],
+                }
+                for region, places in counts
+                if region.slug in regions
+            ],
+        }
+    )
+
+
+@api_view(["GET"])
+def photo(request, folder, file):
+    """One photo, and more from the same country."""
+    wall, names = _whole_wall(_language(request))
+    text = wall.by_key.get(f"{folder}/{file}")
+    if text is None:
+        raise Http404
+    place = wall.place(text)
+    more = [t for t in wall.chosen("", place.slug) if t is not text] if place else []
+    # The home page may hold its own copy of a country's photo.
+    more = [t for t in more if t.photo.source_url != text.photo.source_url]
+    return Response(
+        {
+            "photo": _wall_photo(text, place, names),
+            "more": [_wall_photo(t, place, names) for t in more[:MORE_PHOTOS]],
+        }
+    )
 
 
 @api_view(["GET"])

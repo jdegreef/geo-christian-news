@@ -679,3 +679,35 @@ test('a fact on a region or topic page makes a picture of that same fact', async
 		await expect(page.getByRole('img', { name: words, exact: true })).toBeVisible();
 	}
 });
+
+test('photos open on the whole screen, and Back returns to the wall', async ({ page }) => {
+	await page.goto('/photos');
+	await page.waitForLoadState('networkidle');
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	const tile = page.locator('main li a:has(img)').first();
+	const address = await tile.getAttribute('href');
+	await tile.click();
+	const viewer = page.getByRole('dialog', { name: 'Photo viewer' });
+	await expect(viewer).toContainText('Photo:');
+	expect(new URL(page.url()).pathname).toBe(address);
+	await page.keyboard.press('ArrowRight');
+	await expect(viewer).toContainText('2 of');
+	expect(new URL(page.url()).pathname).not.toBe(address);
+	await page.goBack();
+	await expect(viewer).toBeHidden();
+	expect(new URL(page.url()).pathname).toBe('/photos');
+
+	// The same address opens the photo's own page.
+	await page.goto(address!);
+	await expect(page.locator('article')).toContainText('Photo:');
+});
+
+test('choosing an album and a place shows those photos', async ({ page }) => {
+	await page.goto('/photos');
+	await page.waitForLoadState('networkidle');
+	await page.getByRole('navigation', { name: 'Albums' }).getByText('Choirs and song').click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Choirs and song');
+	await page.getByLabel('Place').selectOption('east-africa');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Choirs and song: East Africa');
+	await expect(page).toHaveURL('/photos?album=singing&place=east-africa');
+});
