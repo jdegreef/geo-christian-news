@@ -89,8 +89,6 @@ export interface TopicCard extends Named {
 	/** Search engines may list the page. */
 	finished: boolean;
 	photo: Photo | null;
-	/** The country the photo is from, which names its folder. */
-	photo_country: string;
 }
 
 interface Total {
@@ -152,6 +150,8 @@ export interface Prayer {
 }
 
 export interface Photo {
+	/** Where its files are, under /photos: a country's slug, 'home' or 'archive'. */
+	folder: string;
 	/** The file name, without its size and ending. */
 	file: string;
 	width: number;
@@ -209,6 +209,8 @@ export interface DayPrayer {
 export interface CountryFacts {
 	slug: string;
 	name: string;
+	/** The country's lead photo, if it has one. */
+	photo: Photo | null;
 	/** Search engines may list the country. */
 	finished: boolean;
 	facts: Line[];
@@ -238,7 +240,7 @@ export interface History {
 	chapters: {
 		period: string;
 		title: string;
-		/** One of the country's photos that goes with this part of the story. */
+		/** A photo that goes with this part of the story. */
 		photo: Photo | null;
 		passages: Passage[];
 	}[];
@@ -319,8 +321,7 @@ export interface GuideCard {
 	/** For a question, the short answer. */
 	summary: string;
 	finished: boolean;
-	/** One of our photos. `folder` is where its files are, under /photos. */
-	photo: (Photo & { folder: string }) | null;
+	photo: Photo | null;
 }
 
 export interface GuideChart {
@@ -334,6 +335,7 @@ export interface GuideChart {
 export interface Guide extends GuideCard {
 	sections: {
 		title: string;
+		photo: Photo | null;
 		passages: Passage[];
 		chart: GuideChart | null;
 	}[];
@@ -345,17 +347,17 @@ export interface ArticleCard extends Titled {
 	summary: string;
 	/** Search engines may list the page. */
 	finished: boolean;
+	photo: Photo | null;
 }
 
 export interface Article extends ArticleCard {
-	photo: GuideCard['photo'];
 	facts: { label: string; text: string; sources: Source[] }[];
 	countries: Place[];
 	/** The guide to its family of churches. */
 	tradition: Titled | null;
 	/** Those it names who have an article of their own. */
 	people: Titled[];
-	sections: { title: string; passages: Passage[] }[];
+	sections: { title: string; photo: Photo | null; passages: Passage[] }[];
 	/** Every page that mentions it. */
 	linked_from: {
 		articles: Titled[];

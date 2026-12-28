@@ -2,15 +2,19 @@
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
-	import type { GuideCard } from '#lib/types.ts';
+	import type { ArticleCard, GuideCard } from '#lib/types.ts';
 
-	let { guides }: { guides: GuideCard[] } = $props();
+	/** Guides or articles, each with its photo and its summary. */
+	let {
+		guides,
+		folder = 'guides'
+	}: { guides: (GuideCard | ArticleCard)[]; folder?: 'guides' | 'articles' } = $props();
 </script>
 
 <ul>
 	{#each guides as { key, title, summary, photo } (key)}
 		<li>
-			<a class="card" href={localizeHref(`/guides/${key}`)}>
+			<a class="card" href={localizeHref(`/${folder}/${key}`)}>
 				{#if photo}
 					<img
 						src="{PHOTOS}/{photo.folder}/{photo.file}-800.webp"

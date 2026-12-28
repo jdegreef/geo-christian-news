@@ -40,6 +40,7 @@
         },
         {
           "title": "How they worship",
+          "photo": "home/kenya-communion",
           "passages": [
             {
               "text": "There are seven sacraments: baptism, confirmation, the Eucharist, reconciliation, anointing of the sick, holy orders and marriage.",
@@ -64,6 +65,7 @@
         },
         {
           "title": "Where it came from",
+          "photo": "italy/rome-st-paul-outside-the-walls",
           "passages": [
             {
               "text": "Catholics trace their church to the apostles. The break with the Eastern churches grew over centuries and is usually dated to 1054. The Protestant Reformation followed in the 1500s.",
@@ -84,6 +86,7 @@
         },
         {
           "title": "Where Catholics live today",
+          "photo": "brazil/rio-copacabana-mass",
           "passages": [
             {
               "text": "The church counted 1.42 billion baptised Catholics in mid-2024, about 18% of everyone on earth. Nearly half live in the Americas.",
@@ -128,6 +131,7 @@
         },
         {
           "title": "With other Christians",
+          "photo": "archive/vatican-council",
           "passages": [
             {
               "text": "The council taught that people baptised in other churches are in real, though imperfect, communion with the Catholic Church, and are rightly called brothers. It said that people on both sides had been to blame for the divisions.",

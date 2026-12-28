@@ -4,6 +4,7 @@
 	import Linked from '#lib/Linked.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
+	import Picture from '#lib/Picture.svelte';
 	import References from '#lib/References.svelte';
 	import StoryList from '#lib/StoryList.svelte';
 	import { m } from '#lib/paraglide/messages.js';
@@ -23,6 +24,11 @@
 			bible: m.articles_bibles,
 			society: m.articles_societies
 		}[article.kind]()
+	);
+	/** A portrait, or a picture too small to fill the screen, goes beside the title, whole. */
+	const framed = $derived(
+		!!article.photo &&
+			(article.photo.width / article.photo.height < 1.3 || article.photo.width < 1400)
 	);
 	const references = $derived(
 		numbered([
@@ -67,10 +73,15 @@
 
 <PageHead title={article.title} description={article.summary} listed={article.finished} />
 
-{#if article.photo}
+{#if article.photo && !framed}
 	<PhotoHero photos={[article.photo]} folder="{PHOTOS}/{article.photo.folder}" children={words} />
 {:else}
-	<section class="section band"><div class="col plain">{@render words()}</div></section>
+	<section class="section band">
+		<div class={['col', 'plain', { framed }]}>
+			<div>{@render words()}</div>
+			{#if article.photo}<Picture photo={article.photo} aside={false} eager />{/if}
+		</div>
+	</section>
 {/if}
 
 <div class="section col layout">
@@ -126,6 +137,7 @@
 		{#each article.sections as section, i (i)}
 			<section id="part-{i}" class="words">
 				<h2>{section.title}</h2>
+				{#if section.photo}<Picture photo={section.photo} />{/if}
 				{#each section.passages as passage (passage)}
 					<p><Linked words={passage.text} /><Cite sources={passage.sources} {references} /></p>
 				{/each}
@@ -168,6 +180,23 @@
 		margin-block-start: 0.75rem;
 		font-size: 1.125rem;
 	}
+	.framed {
+		display: grid;
+		align-items: center;
+		gap: 1.5rem 4rem;
+	}
+	.framed > :global(figure) {
+		max-width: min(100%, calc(var(--ratio) * 27rem));
+		margin-block: 0;
+	}
+	@media (min-width: 768px) {
+		.framed {
+			grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+		}
+		.framed > :global(figure) {
+			justify-self: end;
+		}
+	}
 	.layout {
 		display: grid;
 		gap: 2.5rem;
@@ -183,6 +212,10 @@
 	}
 	.card {
 		padding: 1.5rem;
+	}
+	/* Keeps a photo at the side inside its own part. */
+	.words {
+		display: flow-root;
 	}
 	.words p {
 		margin-block-start: 1rem;

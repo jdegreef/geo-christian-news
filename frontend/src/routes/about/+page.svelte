@@ -1,8 +1,11 @@
 <script lang="ts">
 	import PageHead from '#lib/PageHead.svelte';
+	import PhotoHero from '#lib/PhotoHero.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { PHOTOS } from '#lib/site.ts';
 
+	let { data } = $props();
 	const promises = [
 		{ hue: 'indigo', title: m.about_sources_h, text: m.about_sources },
 		{ hue: 'ochre', title: m.about_disagree_h, text: m.about_disagree },
@@ -12,9 +15,16 @@
 </script>
 
 <PageHead title={m.about_title()} description={m.about_intro()} />
-<div class="section col">
+{#snippet words()}
 	<h1>{m.about_title()}</h1>
 	<p class="lead">{m.about_intro()}</p>
+{/snippet}
+{#if data.photo}
+	<PhotoHero photos={[data.photo]} folder="{PHOTOS}/home" children={words} />
+{:else}
+	<div class="section col">{@render words()}</div>
+{/if}
+<div class="section col">
 	<ul>
 		{#each promises as promise (promise.hue)}
 			<li style:--ink="var(--hue-{promise.hue})" style:--ground="var(--hue-{promise.hue}-soft)">
@@ -29,10 +39,6 @@
 </div>
 
 <style>
-	.lead {
-		margin-block: 0.75rem 2rem;
-		font-size: 1.125rem;
-	}
 	ul {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr));

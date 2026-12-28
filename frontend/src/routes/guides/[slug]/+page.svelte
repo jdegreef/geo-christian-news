@@ -5,7 +5,8 @@
 	import Linked from '#lib/Linked.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
-	import QuestionList from '#lib/QuestionList.svelte';
+	import Picture from '#lib/Picture.svelte';
+	import PictureCards from '#lib/PictureCards.svelte';
 	import References from '#lib/References.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
@@ -64,6 +65,7 @@
 		{#each guide.sections as section, i (i)}
 			<section id="part-{i}" class="words">
 				<h2>{section.title}</h2>
+				{#if section.photo}<Picture photo={section.photo} />{/if}
 				{#each section.passages as passage (passage)}
 					<p><Linked words={passage.text} /><Cite sources={passage.sources} {references} /></p>
 				{/each}
@@ -97,7 +99,7 @@
 		{#if questions.length}
 			<div>
 				<h2>{guide.kind === 'start' ? m.guides_questions() : m.guides_more_questions()}</h2>
-				<QuestionList guides={questions} />
+				<PictureCards guides={questions} />
 			</div>
 		{/if}
 		<p><a href={localizeHref('/guides')}>{m.guides_all()}</a></p>
@@ -121,6 +123,10 @@
 	}
 	article > :global(* + *) {
 		margin-block-start: 3.25rem;
+	}
+	/* Keeps a photo at the side inside its own part. */
+	.words {
+		display: flow-root;
 	}
 	.words p {
 		margin-block-start: 1rem;

@@ -1,8 +1,7 @@
 <script lang="ts">
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
-	import QuestionList from '#lib/QuestionList.svelte';
-	import TraditionCards from '#lib/TraditionCards.svelte';
+	import PictureCards from '#lib/PictureCards.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
@@ -65,7 +64,7 @@
 					<p class="muted">{m.guides_questions_intro()}</p>
 				</div>
 			</div>
-			<QuestionList guides={questions} />
+			<PictureCards guides={questions} />
 		</div>
 	</section>
 {/if}
@@ -79,7 +78,7 @@
 					<p class="muted">{m.guides_traditions_intro()}</p>
 				</div>
 			</div>
-			<TraditionCards guides={traditions} />
+			<PictureCards guides={traditions} />
 		</div>
 	</section>
 {/if}

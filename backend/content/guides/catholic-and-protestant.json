@@ -20,6 +20,7 @@
         },
         {
           "title": "Authority",
+          "photo": "archive/luther-bible",
           "passages": [
             {
               "text": "Protestants hold that the Bible is the final authority. Catholics receive God’s word in Scripture and Tradition together, taught by the bishops in union with the Pope.",
@@ -64,6 +65,7 @@
         },
         {
           "title": "Mary and the saints",
+          "photo": "mexico/mexico-city-guadalupe-church",
           "passages": [
             {
               "text": "Catholics ask Mary and the saints to pray for them, and distinguish this from the worship that belongs to God.",
@@ -76,6 +78,7 @@
         },
         {
           "title": "Ministers",
+          "photo": "united-kingdom/london-soho-sunday-mass",
           "passages": [
             {
               "text": "Catholic priests are ordained by bishops in a line believed to go back to the apostles. In the Latin church they are as a rule unmarried. Most Protestants stress the priesthood of all believers.",
@@ -89,6 +92,7 @@
         },
         {
           "title": "Today",
+          "photo": "sweden/lund-cathedral-inside",
           "passages": [
             {
               "text": "In 2016 the Pope and the leaders of the Lutheran World Federation prayed together and said that what unites them is greater than what divides them. Catholics and Lutherans still do not share communion.",

@@ -7,8 +7,8 @@
 	import Linked from '#lib/Linked.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
+	import PictureCards from '#lib/PictureCards.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
-	import QuestionList from '#lib/QuestionList.svelte';
 	import StoryList from '#lib/StoryList.svelte';
 	import WhereNext from '#lib/WhereNext.svelte';
 	import { localDay } from '#lib/dates.svelte.ts';
@@ -246,7 +246,7 @@
 				<h2>{m.articles_country({ name: country.name })}</h2>
 				<a href={localizeHref('/articles')}>{m.articles_all()}</a>
 			</div>
-			<QuestionList guides={country.articles} folder="articles" />
+			<PictureCards guides={country.articles} folder="articles" />
 		</div>
 	</section>
 {/if}

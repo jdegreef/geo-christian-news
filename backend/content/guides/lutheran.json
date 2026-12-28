@@ -26,6 +26,7 @@
         },
         {
           "title": "How they worship",
+          "photo": "sweden/glimakra-service",
           "passages": [
             {
               "text": "Lutheran worship tries to keep continuity with the ancient church. It centres on the reading and preaching of the Bible and on two sacraments, baptism and holy communion. Its forms vary with local culture.",
@@ -43,6 +44,7 @@
         },
         {
           "title": "Where they came from",
+          "photo": "archive/martin-luther",
           "passages": [
             {
               "text": "The movement began within the Catholic Church in Europe in the 1500s, in debates that Martin Luther set in motion. For centuries most Lutherans lived in Germany, the Nordic and Baltic countries and, later, the United States.",
@@ -56,6 +58,7 @@
         },
         {
           "title": "Where they live today",
+          "photo": "tanzania/dar-es-salaam-azania-front",
           "passages": [
             {
               "text": "The Lutheran World Federation has 153 member churches in 99 countries, with more than 78 million people.",
@@ -74,6 +77,7 @@
         },
         {
           "title": "With other Christians",
+          "photo": "sweden/lund-cathedral-inside",
           "passages": [
             {
               "text": "In 1999 the federation and the Catholic Church signed a joint declaration that they agree on the basic truths of justification. Methodists joined it in 2006, Anglicans affirmed it in 2016 and Reformed churches joined in 2017.",

@@ -71,10 +71,9 @@ class Command(BaseCommand):
         for path in country_files:
             self.load_country(path.stem, read(path))
             country = Country.objects.get(slug=path.stem)
-            self.load_photos(path.stem, country)
             self.load_history(path.stem, country)
             self.load_childrens_page(path.stem, country)
-        self.load_photos("home", None)
+        self.load_photos()
         self.load_prayer_year(read(CONTENT / "prayer-year.json"))
         self.load_milestones(read(CONTENT / "spread.json"))
         self.load_guides()
@@ -211,13 +210,20 @@ class Command(BaseCommand):
                 for place, slug in enumerate(written)
             )
 
-    def load_photos(self, name, country):
-        """Photos of a country, or of the home page if `country` is None."""
-        path = CONTENT / "photos" / f"{name}.json"
-        Photo.objects.filter(country=country).delete()
-        for order, fields in enumerate(read(path) if path.exists() else []):
+    def load_photos(self):
+        """Every country's photos, with or without a page, then the home page's and the archive's."""
+        Photo.objects.all().delete()
+        countries = {c.slug: c for c in Country.objects.all()}
+        for path in sorted((CONTENT / "photos").glob("*.json")):
+            if path.stem in Photo.Shelf.values:
+                self.load_shelf(path, shelf=path.stem)
+            else:
+                self.load_shelf(path, country=countries[path.stem])
+
+    def load_shelf(self, path, **place):
+        for order, fields in enumerate(read(path)):
             texts = fields.pop("languages")
-            photo = Photo.objects.create(country=country, order=order, **fields)
+            photo = Photo.objects.create(order=order, **place, **fields)
             PhotoText.objects.bulk_create(
                 PhotoText(photo=photo, language=language, **text)
                 for language, text in texts.items()
@@ -296,6 +302,7 @@ class Command(BaseCommand):
             guide=guide,
             order=order,
             title=fields["title"],
+            photo=fields.get("photo", ""),
             **{
                 "chart_title": chart["title"],
                 "chart_unit": chart["unit"],
@@ -346,7 +353,10 @@ class Command(BaseCommand):
                     ).also.set(also)
                 for order, section in enumerate(sections):
                     part = ArticleSection.objects.create(
-                        article=article, order=order, title=section["title"]
+                        article=article,
+                        order=order,
+                        title=section["title"],
+                        photo=section.get("photo", ""),
                     )
                     for place, passage in enumerate(section["passages"]):
                         first, *also = [self.sources[key] for key in passage["sources"]]

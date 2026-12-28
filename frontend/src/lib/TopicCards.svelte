@@ -12,7 +12,7 @@
 		<li class="card">
 			{#if topic.photo}
 				<img
-					src="{PHOTOS}/{topic.photo_country}/{topic.photo.file}-800.webp"
+					src="{PHOTOS}/{topic.photo.folder}/{topic.photo.file}-800.webp"
 					width={topic.photo.width}
 					height={topic.photo.height}
 					alt={topic.photo.alt}

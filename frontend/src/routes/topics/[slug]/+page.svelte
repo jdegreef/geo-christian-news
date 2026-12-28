@@ -90,7 +90,7 @@
 <PageHead title={topic.name} description={topic.summary} listed={topic.finished} />
 
 {#if topic.photo}
-	<PhotoHero photos={[topic.photo]} folder="{PHOTOS}/{topic.photo_country}" children={words} />
+	<PhotoHero photos={[topic.photo]} folder="{PHOTOS}/{topic.photo.folder}" children={words} />
 {:else}
 	<section class="section band"><div class="col">{@render words()}</div></section>
 {/if}
