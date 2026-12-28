@@ -17,3 +17,10 @@ export const MORE: { path: string; label: () => string; intro: () => string }[] 
 	{ path: '/rankings', label: m.rank_title, intro: m.rank_intro },
 	{ path: '/needs', label: m.needs_title, intro: m.needs_intro }
 ];
+
+/** What a visitor can do here, for the footer. */
+export const TOOLS: { path: string; label: () => string }[] = [
+	{ path: '/ask', label: m.ask_title },
+	{ path: '/follow', label: m.follow_title },
+	{ path: '/church-map', label: m.churchmap_title }
+];

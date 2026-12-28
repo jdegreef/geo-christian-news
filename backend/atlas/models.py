@@ -884,6 +884,26 @@ class StoryLink(models.Model):
         return self.publisher
 
 
+class Report(models.Model):
+    """A mistake a reader told us about. Never public, and holds nothing about the reader."""
+
+    class Status(models.TextChoices):
+        NEW = "new", "New"
+        FIXED = "fixed", "Fixed"
+        DISMISSED = "dismissed", "Not a mistake"
+
+    page = models.CharField(max_length=300, blank=True, help_text="The page's address on our site.")
+    text = models.TextField()
+    sent_at = models.DateTimeField(auto_now_add=True)
+    status = models.CharField(max_length=10, choices=Status.choices, default=Status.NEW)
+
+    class Meta:
+        ordering = ["-sent_at"]
+
+    def __str__(self):
+        return self.text[:60]
+
+
 class Lead(models.Model):
     """A headline found by ``find_news``: something an editor might look into.
 
