@@ -3,6 +3,7 @@
 	import { page } from '$app/state';
 	import Icon from '#lib/Icon.svelte';
 	import Search from '#lib/Search.svelte';
+	import LanguageMenu from '#lib/LanguageMenu.svelte';
 	import SiteLogo from '#lib/SiteLogo.svelte';
 	import { SECTIONS } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
@@ -52,6 +53,7 @@
 		</div>
 		<div class="navctl">
 			<Search />
+			<LanguageMenu />
 			<button
 				class="toggle"
 				aria-label={m.menu()}
@@ -145,7 +147,8 @@
 			padding-inline: 0.6rem;
 		}
 	}
-	@media (min-width: 900px) and (max-width: 1023.98px) {
+	/* Without this the icons shrink to dots. */
+	@media (min-width: 900px) and (max-width: 1199.98px) {
 		.links :global(svg) {
 			display: none;
 		}

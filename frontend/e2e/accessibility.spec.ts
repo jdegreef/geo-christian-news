@@ -42,6 +42,12 @@ const PAGES = [
 	'/spread',
 	'/topics',
 	'/topics/persecution',
+	'/fr',
+	'/fr/countries',
+	'/fr/countries/kenya',
+	'/fr/countries/kenya/history',
+	'/fr/pray',
+	'/fr/topics/persecution',
 	'/countries/atlantis'
 ];
 

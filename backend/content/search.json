@@ -25,5 +25,33 @@
       "youth young children",
       "government leaders politics elections"
     ]
+  },
+  "fr": {
+    "ignore": [
+      "a", "à", "au", "aux", "avec", "c", "ce", "ces", "cette", "combien", "comment", "comparer",
+      "d", "dans", "de", "des", "du", "elle", "en", "entre", "est", "et", "être", "il", "ils", "j",
+      "je", "l", "la", "le", "les", "leur", "leurs", "mais", "n", "ne", "nous", "on", "ou", "où",
+      "par", "pas", "plus", "pour", "pourquoi", "qu", "quand", "que", "quel", "quelle", "quels",
+      "qui", "quoi", "s", "sa", "se", "ses", "son", "sont", "sur", "tous", "tout", "un", "une",
+      "vs", "y"
+    ],
+    "kinds": {
+      "article": "article articles biographie",
+      "guide": "guide guides",
+      "topic": "thème thèmes région régions",
+      "story": "actualité actualités nouvelles",
+      "fact": "fait faits chiffres statistiques prédication",
+      "history": "histoire chronologie",
+      "prayer": "prière prières prier intercession"
+    },
+    "synonyms": [
+      "persécution persécutions persécuté persécutés pression violence tué tués massacre attaque martyr martyrs",
+      "missionnaire missionnaires mission missions",
+      "bible écriture écritures traduction",
+      "église églises chrétien chrétiens chrétienne christianisme croyants",
+      "musulman musulmans musulmane islam islamique",
+      "jeunes jeunesse enfants",
+      "gouvernement dirigeants politique élections"
+    ]
   }
 }

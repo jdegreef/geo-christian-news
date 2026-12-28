@@ -2,7 +2,17 @@
 	import SiteLogo from '#lib/SiteLogo.svelte';
 	import { MORE, SECTIONS } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
-	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { hasSection } from '#lib/languages.ts';
+	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
+
+	const links = [
+		...[...SECTIONS, ...MORE].map(({ path, label }) => ({ path, label })),
+		{ path: '/guides', label: m.guides_title },
+		{ path: '/articles', label: m.articles },
+		{ path: '/mission-moment', label: m.moment },
+		{ path: '/children', label: m.children_title },
+		{ path: '/news/how-we-check', label: m.check_link }
+	].filter(({ path }) => hasSection(path, getLocale()));
 </script>
 
 <footer>
@@ -15,14 +25,9 @@
 		<nav aria-labelledby="footer-explore">
 			<h2 id="footer-explore">{m.footer_explore()}</h2>
 			<ul class="long">
-				{#each [...SECTIONS, ...MORE] as section (section.path)}
-					<li><a href={localizeHref(section.path)}>{section.label()}</a></li>
+				{#each links as { path, label } (path)}
+					<li><a href={localizeHref(path)}>{label()}</a></li>
 				{/each}
-				<li><a href={localizeHref('/guides')}>{m.guides_title()}</a></li>
-				<li><a href={localizeHref('/articles')}>{m.articles()}</a></li>
-				<li><a href={localizeHref('/mission-moment')}>{m.moment()}</a></li>
-				<li><a href={localizeHref('/children')}>{m.children_title()}</a></li>
-				<li><a href={localizeHref('/news/how-we-check')}>{m.check_link()}</a></li>
 			</ul>
 		</nav>
 		<nav aria-labelledby="footer-family">

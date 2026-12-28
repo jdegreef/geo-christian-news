@@ -2,6 +2,7 @@
 	import { page } from '$app/state';
 	import PageHead from '#lib/PageHead.svelte';
 	import Pills from '#lib/Pills.svelte';
+	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import type { Ranking } from '#lib/types.ts';
@@ -29,12 +30,12 @@
 		christian_growth: {
 			name: m.rank_christian_growth,
 			note: m.rank_christian_growth_note,
-			show: (n) => m.rank_growth_value({ n: plain.format(n) })
+			show: (n) => m.rank_growth_value({ share: percent(n) })
 		},
 		christian_share: {
 			name: m.rank_christian_share,
 			note: m.rank_christian_share_note,
-			show: (n) => `${plain.format(n)}%`,
+			show: percent,
 			full: 100
 		},
 		pressure: {

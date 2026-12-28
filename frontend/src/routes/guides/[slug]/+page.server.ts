@@ -6,5 +6,5 @@ export const load = async ({ fetch, params }) => {
 		api<Guide>(fetch, `guides/${encodeURIComponent(params.slug)}/`),
 		api<GuideCard[]>(fetch, 'guides/')
 	]);
-	return { guide, others: guides.filter((g) => g.key !== guide.key) };
+	return { languages: guide.languages, guide, others: guides.filter((g) => g.key !== guide.key) };
 };

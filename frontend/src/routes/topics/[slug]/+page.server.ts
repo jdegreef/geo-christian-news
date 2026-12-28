@@ -12,6 +12,7 @@ export const load = async ({ fetch, params }) => {
 	]);
 	const locale = getLocale();
 	return {
+		languages: topic.languages,
 		topic,
 		topics: topics.map(({ slug, name }) => ({ slug, name })),
 		ranking: topic.ranking && {

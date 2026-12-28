@@ -200,5 +200,207 @@
         "source": "wcc-brazil-files"
       }
     ]
+  },
+  "fr": {
+    "summary": "La domination portugaise a rendu le Brésil catholique, et les Africains réduits en esclavage ont fait leur cette foi. Les protestants sont arrivés au XIXe siècle. Depuis, les pentecôtistes ont changé la carte religieuse du pays.",
+    "chapters": [
+      {
+        "period": "De 1549 aux années 1700",
+        "title": "Les jésuites et les peuples de la côte",
+        "photo": "ouro-preto-sao-francisco",
+        "passages": [
+          {
+            "text": "Les Portugais colonisèrent le Brésil au XVIe siècle, et la plupart de ses habitants devinrent catholiques. Manuel da Nóbrega dirigea la première mission jésuite.",
+            "sources": [
+              "pew-brazil",
+              "vn-anchieta"
+            ]
+          },
+          {
+            "text": "José de Anchieta avait 19 ans à son arrivée en 1553. Il apprit la langue tupi et en écrivit une grammaire. En 1554, il était présent à l’ouverture de l’école autour de laquelle grandit la ville de São Paulo.",
+            "sources": [
+              "vn-anchieta",
+              "vatican-anchieta"
+            ]
+          },
+          {
+            "text": "En 1563, le peuple tamoio se souleva contre la domination portugaise. Anchieta se livra en otage pendant cinq mois, tandis que Nóbrega travaillait à la paix.",
+            "sources": [
+              "vn-anchieta"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Des années 1700 à 1888",
+        "title": "Les confréries des esclaves",
+        "photo": "salvador-pelourinho",
+        "passages": [
+          {
+            "text": "L’Église justifia l’esclavage pendant des siècles. Les esclaves n’avaient le droit de former aucun groupe à eux, à une exception près : les confréries catholiques, qui aidaient leurs membres dans la maladie et à la mort.",
+            "sources": [
+              "irsh-brotherhoods"
+            ]
+          },
+          {
+            "text": "Beaucoup de catholiques noirs entrèrent dans les confréries de Notre-Dame du Rosaire. Dans le Minas Gerais, on raconte encore que Marie refusa de sortir de la mer pour les maîtres et pour les prêtres. Elle ne vint sur le rivage que pour la musique et la danse des esclaves africains.",
+            "sources": [
+              "amer-rosary",
+              "irsh-brotherhoods"
+            ]
+          },
+          {
+            "text": "Certaines confréries luttèrent contre l’esclavage. L’une d’elles, à São Paulo, abrita un journal abolitionniste et aida à racheter la liberté d’esclaves.",
+            "sources": [
+              "irsh-brotherhoods"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1810 à 1891",
+        "title": "L’arrivée des protestants",
+        "passages": [
+          {
+            "text": "Des aumôniers anglicans vinrent pour les étrangers en 1810, et des colons allemands apportèrent leur foi protestante en 1824.",
+            "sources": [
+              "wcc-anglican-brazil",
+              "wcc-lutheran-brazil"
+            ]
+          },
+          {
+            "text": "Une première mission méthodiste échoua en 1835, mais des églises prirent racine à partir de 1867. Les missions presbytériennes commencèrent vers le milieu du siècle.",
+            "sources": [
+              "wcc-methodist-brazil",
+              "bu-braga"
+            ]
+          },
+          {
+            "text": "Une loi de 1881 permit aux non-catholiques de siéger au parlement. La constitution de 1891 sépara l’Église et l’État.",
+            "sources": [
+              "pew-pentecostal-brazil"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1903 à 1932",
+        "title": "Les Brésiliens prennent la direction",
+        "passages": [
+          {
+            "text": "En 1903, sept pasteurs et quinze anciens formèrent l’Église presbytérienne indépendante, libre de la tutelle des missionnaires nord-américains. Eduardo Carlos Pereira était à leur tête.",
+            "sources": [
+              "wcc-ipib"
+            ]
+          },
+          {
+            "text": "Erasmo Braga rapprocha les Églises protestantes. À partir de 1920, il dirigea un comité grâce auquel elles travaillèrent côte à côte dans l’enseignement, l’édition et la mission. Il fut le protestant le plus connu du Brésil jusqu’à sa mort en 1932.",
+            "sources": [
+              "bu-braga"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1910 aux années 1980",
+        "title": "Trois vagues pentecôtistes",
+        "photo": "aracaju-baptism",
+        "passages": [
+          {
+            "text": "Un missionnaire italien fonda la Congrégation chrétienne parmi les immigrés de São Paulo en 1910. En 1911, des missionnaires suédois fondèrent à Belém l’Église qui devint les Assemblées de Dieu. Des Brésiliens en prirent la direction en 1930.",
+            "sources": [
+              "pew-pentecostal-brazil"
+            ]
+          },
+          {
+            "text": "Une deuxième vague arriva dans les années 1950. Manoel de Mello fonda Le Brésil pour le Christ, la première grande Église pentecôtiste créée par un Brésilien.",
+            "sources": [
+              "pew-pentecostal-brazil"
+            ]
+          },
+          {
+            "text": "Une troisième vague suivit. Edir Macedo fonda l’Église universelle du Royaume de Dieu en 1977. En 1990, elle possédait 14 stations de radio et une chaîne de télévision.",
+            "sources": [
+              "pew-pentecostal-brazil"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1964 à 1985",
+        "title": "Les Églises sous le régime militaire",
+        "passages": [
+          {
+            "text": "Le régime militaire divisa les catholiques comme les évangéliques. Certains responsables d’Église le soutinrent, d’autres s’y opposèrent.",
+            "sources": [
+              "ct-brazil-truth"
+            ]
+          },
+          {
+            "text": "À partir de 1979, des collaborateurs des Églises et des avocats copièrent en secret les dossiers judiciaires de l’armée elle-même, qui faisaient état de tortures. Des copies furent mises en sécurité au Conseil œcuménique des Églises à Genève.",
+            "sources": [
+              "wcc-brazil-files"
+            ]
+          },
+          {
+            "text": "Le cardinal Paulo Evaristo Arns et le pasteur presbytérien Jaime Wright sont honorés parmi ceux qui ont conservé ces preuves. En 1985, elles parurent dans un livre, « Brasil: Nunca Mais » (« Brésil, plus jamais ça »), qui devint un best-seller.",
+            "sources": [
+              "wcc-brazil-files"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1991 à aujourd’hui",
+        "title": "Une carte qui change",
+        "photo": "rio-copacabana-mass",
+        "passages": [
+          {
+            "text": "Frei Galvão devint le premier saint né au Brésil en 2007.",
+            "sources": [
+              "vatican-galvao"
+            ]
+          },
+          {
+            "text": "Les catholiques passèrent de 74 % de la population en 2000 à 65 % en 2010, et les protestants de 15 % à 22 %. Selon Pew, l’essentiel de ce changement venait de personnes qui avaient changé d’Église.",
+            "sources": [
+              "pew-brazil"
+            ]
+          },
+          {
+            "text": "Au recensement de 2022, 56,7 % des personnes de dix ans et plus étaient catholiques et 26,9 % évangéliques. Les évangéliques étaient plus nombreux que les catholiques dans deux États d’Amazonie. Leur croissance est plus lente qu’avant.",
+            "sources": [
+              "ct-brazil-census"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "José de Anchieta",
+        "years": "1534 – 1597",
+        "text": "Le jésuite qui écrivit la première grammaire du tupi et participa à la fondation de São Paulo.",
+        "source": "vn-anchieta"
+      },
+      {
+        "name": "Erasmo Braga",
+        "years": "1877 – 1932",
+        "text": "Le pasteur presbytérien qui apprit aux Églises protestantes à travailler ensemble.",
+        "source": "bu-braga"
+      },
+      {
+        "name": "Manoel de Mello",
+        "years": "",
+        "text": "Le fondateur de l’Église Le Brésil pour le Christ.",
+        "source": "pew-pentecostal-brazil"
+      },
+      {
+        "name": "Paulo Evaristo Arns",
+        "years": "",
+        "text": "Le cardinal de São Paulo qui aida à publier les preuves de la torture sous le régime militaire.",
+        "source": "wcc-brazil-files"
+      }
+    ]
   }
 }

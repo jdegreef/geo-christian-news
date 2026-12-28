@@ -8,5 +8,11 @@ export const load = async ({ fetch, params }) => {
 		api<Country>(fetch, `countries/${encodeURIComponent(params.slug)}/`),
 		api<CountryCard[]>(fetch, 'countries/')
 	]);
-	return { country, countries, where: whereNext(country.slug, countries), day: utcDay() };
+	return {
+		languages: country.languages,
+		country,
+		countries,
+		where: whereNext(country.slug, countries),
+		day: utcDay()
+	};
 };

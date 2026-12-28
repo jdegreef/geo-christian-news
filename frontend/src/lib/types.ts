@@ -77,6 +77,9 @@ export interface Browse {
 	sources: Record<string, Source>;
 }
 
+/** The languages a page exists in, and whether search engines may list each one. */
+export type Languages = Record<string, boolean>;
+
 /** A region or topic in a list. */
 export interface RegionCard extends Named {
 	/** Search engines may list the page. */
@@ -103,6 +106,7 @@ interface Total {
 
 /** A part of the world, on its own page. */
 export interface RegionPage extends RegionCard {
+	languages: Languages;
 	/** The name after "in", such as "the Caribbean". */
 	in_sentence: string;
 	/** What its map shows: west, south, east and north, in degrees. */
@@ -122,6 +126,7 @@ export interface RegionPage extends RegionCard {
 
 /** Everything the site has on one subject. */
 export interface TopicPage extends TopicCard {
+	languages: Languages;
 	ranking: Ranking | null;
 	facts: Line[];
 	history: HistoryLine[];
@@ -215,6 +220,7 @@ export interface CountryFacts {
 }
 
 export interface Country extends CountryCard {
+	languages: Languages;
 	region: Named | null;
 	/** There is a page at /countries/<slug>/children. */
 	has_childrens_page: boolean;
@@ -231,6 +237,7 @@ export interface Country extends CountryCard {
 
 /** A country's Christian history, on its own page. */
 export interface History {
+	languages: Languages;
 	slug: string;
 	name: string;
 	summary: string;
@@ -270,6 +277,7 @@ export interface ChildrensFact {
 
 /** A country's page for children. */
 export interface ChildrensPage extends ChildrensCard {
+	languages: Languages;
 	/** The name inside a sentence, such as "the Philippines". */
 	in_sentence: string;
 	capital: string;
@@ -332,6 +340,7 @@ export interface GuideChart {
 }
 
 export interface Guide extends GuideCard {
+	languages: Languages;
 	sections: {
 		title: string;
 		passages: Passage[];
@@ -348,6 +357,7 @@ export interface ArticleCard extends Titled {
 }
 
 export interface Article extends ArticleCard {
+	languages: Languages;
 	photo: GuideCard['photo'];
 	facts: { label: string; text: string; sources: Source[] }[];
 	countries: Place[];

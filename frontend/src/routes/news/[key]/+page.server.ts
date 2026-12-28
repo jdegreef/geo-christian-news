@@ -1,6 +1,10 @@
 import { api } from '#lib/server/api.ts';
-import type { Story } from '#lib/types.ts';
+import type { Languages, Story } from '#lib/types.ts';
 
-export const load = async ({ fetch, params }) => ({
-	story: await api<Story>(fetch, `news/${encodeURIComponent(params.key)}/`)
-});
+export const load = async ({ fetch, params }) => {
+	const story = await api<Story & { languages: Languages }>(
+		fetch,
+		`news/${encodeURIComponent(params.key)}/`
+	);
+	return { languages: story.languages, story };
+};

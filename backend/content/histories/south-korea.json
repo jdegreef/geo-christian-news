@@ -218,5 +218,225 @@
         "source": "ct-korea"
       }
     ]
+  },
+  "fr": {
+    "summary": "Des laïcs coréens ont fondé leur propre Église catholique avant l’arrivée du moindre prêtre. Les protestants ont grandi ensuite par l’étude de la Bible, le réveil et leur part dans les luttes de la nation, d’abord pour l’indépendance, puis pour la démocratie.",
+    "chapters": [
+      {
+        "period": "De 1784 à 1836",
+        "title": "Une Église née de lecteurs",
+        "photo": "seoul-chungdong-methodist",
+        "passages": [
+          {
+            "text": "Le christianisme atteignit la Corée par les livres, avant la venue des missionnaires. En 1784, un lettré, Yi Seung-hun, fut baptisé à Pékin. Il rentra chez lui et baptisa ses amis. Des laïcs dirigèrent eux-mêmes la première Église catholique de Corée.",
+            "sources": [
+              "ct-korea",
+              "vatican-korea-1984"
+            ]
+          },
+          {
+            "text": "La nouvelle foi bousculait les règles de la société coréenne. Nobles et parias, hommes et femmes, priaient ensemble. En 1790, l’interdiction par le pape des rites en l’honneur des ancêtres parvint en Corée, et fit passer les catholiques pour des ennemis de la famille et de l’État.",
+            "sources": [
+              "ct-korea",
+              "vatican-korea-2014"
+            ]
+          },
+          {
+            "text": "Un prêtre chinois entra clandestinement dans le pays en 1795. Kang Wan-suk, une femme baptisée sous le nom de Columba, le cacha chez elle. Elle fut décapitée lors de la persécution de 1801.",
+            "sources": [
+              "ct-korea"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1791 à 1866",
+        "title": "Un siècle de martyrs",
+        "photo": "ganghwa-anglican-church",
+        "passages": [
+          {
+            "text": "La persécution frappa en 1791, 1801, 1827, 1839, 1846 et 1866. Des croyants chassés de chez eux devinrent potiers et colporteurs, et emportèrent la foi avec eux.",
+            "sources": [
+              "vatican-korea-1984",
+              "ct-korea"
+            ]
+          },
+          {
+            "text": "André Kim Dae-geon, le premier prêtre coréen, fut ordonné en 1845 et exécuté peu après.",
+            "sources": [
+              "ct-korea",
+              "vatican-korea-1984"
+            ]
+          },
+          {
+            "text": "Les chiffres ne peuvent être qu’estimés. Le pape Jean-Paul II parla de quelque dix mille martyrs en moins d’un siècle. Un historien évalue les morts de la seule persécution de 1866 à environ 8 000, soit la moitié des catholiques de Corée.",
+            "sources": [
+              "vatican-korea-1984",
+              "ct-korea"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Des années 1870 aux années 1890",
+        "title": "La Bible arrive la première",
+        "passages": [
+          {
+            "text": "Dans les années 1870, de jeunes Coréens en voyage d’affaires en Mandchourie aidèrent deux missionnaires écossais, John Ross et John McIntyre, à traduire le Nouveau Testament. Plusieurs y furent baptisés, rentrèrent chez eux et fondèrent une église.",
+            "sources": [
+              "ct-korea"
+            ]
+          },
+          {
+            "text": "Suh Sang-ryun apporta l’Évangile de Luc dans sa ville natale, Sorae. Elle devint connue comme le berceau du christianisme protestant en Corée. Quand des missionnaires presbytériens arrivèrent en 1884, les Coréens avaient déjà le Nouveau Testament dans leur langue.",
+            "sources": [
+              "ct-korea",
+              "wcc-pck"
+            ]
+          },
+          {
+            "text": "Horace Underwood, un presbytérien, et Henry Appenzeller, un méthodiste, débarquèrent ensemble le dimanche de Pâques 1885. Ils fondèrent des églises et des écoles. L’une de ces écoles devint l’université Yonsei.",
+            "sources": [
+              "bu-underwood",
+              "bu-appenzeller"
+            ]
+          },
+          {
+            "text": "Des Coréennes appelées « femmes de la Bible » enseignaient là où les missionnaires hommes ne pouvaient pas aller. L’une d’elles, Kim Gang, disait que le baptême lui avait donné un nom à elle, Dorcas. Sa tournée de prédication couvrait 1 450 miles (plus de deux mille kilomètres) de montagnes.",
+            "sources": [
+              "ct-korea"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1895 à 1910",
+        "title": "Croissance et réveil",
+        "photo": "ganghwa-anglican-interior",
+        "passages": [
+          {
+            "text": "Il y avait environ 800 protestants en 1895 et plus de 167 000 en 1914. Un auteur issu d’une famille missionnaire l’attribua aux cours bibliques, à l’apprentissage de la lecture et aux simples membres qui partageaient leur foi.",
+            "sources": [
+              "ct-korea-growth"
+            ]
+          },
+          {
+            "text": "Le réveil de Pyongyang éclata en 1907 dans l’église de Kil Sun-ju, qui confessa ses propres péchés en public. Il fut parmi les premiers Coréens ordonnés pasteurs presbytériens plus tard cette année-là.",
+            "sources": [
+              "ct-korea",
+              "ct-pyongyang-kil"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1910 à 1945",
+        "title": "Sous la domination japonaise",
+        "passages": [
+          {
+            "text": "Le Japon annexa la Corée en 1910. Le 1er mars 1919, des Coréens proclamèrent leur indépendance, et 16 des 33 signataires étaient chrétiens. Les chrétiens étaient moins de 2 % de la population.",
+            "sources": [
+              "ct-korea",
+              "pew-pentecostal-korea",
+              "ct-march-first"
+            ]
+          },
+          {
+            "text": "Le mouvement fut écrasé. Un ouvrage d’histoire donne plus de 7 500 Coréens tués et 47 églises détruites. Les missionnaires n’avaient pas été informés des projets, mais ils consignèrent ce qu’ils voyaient et envoyèrent des rapports à l’étranger.",
+            "sources": [
+              "ct-march-first"
+            ]
+          },
+          {
+            "text": "Dans les années 1930, les chrétiens reçurent l’ordre de s’incliner dans les sanctuaires shinto. Beaucoup résistèrent, et certains furent emprisonnés. Pour finir, toutes les dénominations furent contraintes d’obéir.",
+            "sources": [
+              "pew-pentecostal-korea",
+              "wcc-pck"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1945 à 1987",
+        "title": "Guerre, division et démocratie",
+        "photo": "seoul-yoido-cross",
+        "passages": [
+          {
+            "text": "En 1945, il y avait environ 500 000 chrétiens dans le Nord. Quand les chrétiens y furent persécutés, beaucoup s’enfuirent vers le sud.",
+            "sources": [
+              "ct-north-korea",
+              "pew-pentecostal-korea"
+            ]
+          },
+          {
+            "text": "En 1958, Cho Yonggi et Choi Jashil fondèrent une église sous une tente. En 1988, l’église du Plein Évangile de Yoido comptait plus de 500 000 membres.",
+            "sources": [
+              "pew-pentecostal-korea"
+            ]
+          },
+          {
+            "text": "Les chrétiens furent en désaccord sur les gouvernements militaires qui suivirent. La plupart des évangéliques travaillèrent avec eux. D’autres, avec beaucoup de catholiques, s’y opposèrent et élaborèrent la théologie minjung, qui part de la souffrance des gens ordinaires.",
+            "sources": [
+              "pew-pentecostal-korea",
+              "wcc-korea"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1984 à aujourd’hui",
+        "title": "Une Église aux visages multiples",
+        "photo": "gwacheon-christmas-choir",
+        "passages": [
+          {
+            "text": "Le pape Jean-Paul II canonisa 103 martyrs coréens à Séoul en 1984. Le pape François y béatifia Paul Yun Ji-chung et 123 autres martyrs en 2014.",
+            "sources": [
+              "vatican-korea-1984",
+              "vatican-korea-2014"
+            ]
+          },
+          {
+            "text": "Les catholiques passèrent de 5 % de la population en 1985 à 11 % en 2005. De 2010 à 2020, la part de l’ensemble des chrétiens est restée stable, à 32 %.",
+            "sources": [
+              "pew-korea",
+              "pew-composition"
+            ]
+          },
+          {
+            "text": "Depuis les années 1980, des Églises du Sud travaillent pour la paix et rencontrent des chrétiens du Nord. Portes Ouvertes estime que le Nord compte environ 300 000 chrétiens, et que des dizaines de milliers d’entre eux sont dans des camps de prisonniers.",
+            "sources": [
+              "wcc-korea",
+              "ct-north-korea"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Kang Wan-suk",
+        "years": "Morte en 1801",
+        "text": "Une responsable laïque catholique, baptisée sous le nom de Columba. Elle abrita un prêtre chinois et refusa de le trahir, même sous la torture.",
+        "source": "ct-korea"
+      },
+      {
+        "name": "André Kim Dae-geon",
+        "years": "",
+        "text": "Le premier prêtre coréen, exécuté peu après son ordination.",
+        "source": "ct-korea"
+      },
+      {
+        "name": "Suh Sang-ryun",
+        "years": "1848 – 1926",
+        "text": "Il vendit des livres chrétiens et apporta l’Évangile de Luc à Sorae, sa ville natale.",
+        "source": "ct-korea"
+      },
+      {
+        "name": "Kil Sun-ju",
+        "years": "1865 – 1935",
+        "text": "Un ancien taoïste venu à la foi alors qu’il perdait la vue, et qui mena le réveil de 1907.",
+        "source": "ct-korea"
+      }
+    ]
   }
 }

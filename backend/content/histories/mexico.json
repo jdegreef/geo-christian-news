@@ -169,5 +169,176 @@
         "source": "vatican-mexico-martyrs"
       }
     ]
+  },
+  "fr": {
+    "summary": "Le christianisme est arrivé au Mexique avec la conquête. Les chrétiens autochtones l’ont fait leur, et la foi a survécu plus tard à une lutte acharnée entre l’Église et l’État. Aujourd’hui, le pays a l’une des plus grandes populations chrétiennes du monde.",
+    "chapters": [
+      {
+        "period": "De 1519 aux années 1540",
+        "title": "Conquête et baptêmes de masse",
+        "photo": "mexico-city-santiago-tlatelolco",
+        "passages": [
+          {
+            "text": "Quatre membres du clergé vinrent avec Hernán Cortés en 1519. En 1524, douze franciscains arrivèrent pour prêcher, conduits par Martín de Valencia. Ils étaient peu nombreux et, au début, ne connaissaient pas les langues.",
+            "sources": [
+              "mx-lengua"
+            ]
+          },
+          {
+            "text": "Des millions d’autochtones furent baptisés dans les années qui suivirent la conquête. Les frères y virent un grand retour vers Dieu. L’historien Ryan Crewe estime que les causes étaient mêlées : des alliances avec les souverains, la destruction violente de l’ancienne religion et l’espoir que les missions protégeraient la population de l’esclavage et des colons espagnols.",
+            "sources": [
+              "mx-colon"
+            ]
+          },
+          {
+            "text": "Des chrétiens autochtones assurèrent une grande partie de l’enseignement, comme interprètes et comme auxiliaires. Certains confessaient leurs péchés à l’aide de dessins peints. Des catéchismes en images, faits pour enseigner, existent encore.",
+            "sources": [
+              "mx-lengua"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1531",
+        "title": "Juan Diego et Guadalupe",
+        "photo": "mexico-city-guadalupe-church",
+        "passages": [
+          {
+            "text": "Selon la tradition, Marie apparut en décembre 1531 à Juan Diego, un chrétien du peuple chichimèque, à Tepeyac, près de Mexico. Le plus ancien récit autochtone, le Nican Mopohua, fut écrit en nahuatl en 1556.",
+            "sources": [
+              "vatican-juan-diego"
+            ]
+          },
+          {
+            "text": "L’image conservée au sanctuaire montre une femme aux traits et aux vêtements autochtones. On sait peu de choses de la vie de Juan Diego avant sa conversion. Il fut canonisé en 2002.",
+            "sources": [
+              "vatican-juan-diego"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1524 à 1585",
+        "title": "La langue de qui ?",
+        "photo": "puebla-chapel-of-the-rosary",
+        "passages": [
+          {
+            "text": "Les responsables de l’Église durent choisir dans quelle langue enseigner. Martín de Valencia voulait d’abord que tous apprennent l’espagnol. En 1532, il louait les frères qui prêchaient dans les langues du peuple.",
+            "sources": [
+              "mx-lengua"
+            ]
+          },
+          {
+            "text": "Trois conciles d’évêques, en 1555, 1565 et 1585, demandèrent aux prêtres d’apprendre les langues locales, tout en admettant l’espagnol. Les deux vécurent donc côte à côte dans l’Église. Ils voulaient aussi que des chrétiens autochtones de confiance enseignent là où il n’y avait pas de prêtre.",
+            "sources": [
+              "mx-lengua"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1821 à 1930",
+        "title": "Une nouvelle nation, de nouvelles Églises",
+        "photo": "mexico-city-methodist-church",
+        "passages": [
+          {
+            "text": "Le Mexique devint indépendant en 1821. Les missions protestantes vinrent plus tard au XIXe siècle.",
+            "sources": [
+              "wcc-mexico"
+            ]
+          },
+          {
+            "text": "L’œuvre méthodiste fut commencée par un Mexicain. Converti aux États-Unis, il rentra chez lui en 1871 pour partager sa foi. Des missionnaires suivirent en 1873. L’Église méthodiste du Mexique se gouverne elle-même depuis 1930.",
+            "sources": [
+              "wcc-methodist-mexico"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1926 à 1938",
+        "title": "L’Église et l’État en guerre",
+        "passages": [
+          {
+            "text": "Après la révolution mexicaine, les gouvernements entreprirent de briser le pouvoir de l’Église catholique. Des prêtres furent arrêtés ou expulsés, des églises fermées et des images brûlées.",
+            "sources": [
+              "mx-martyrs"
+            ]
+          },
+          {
+            "text": "Beaucoup de catholiques prirent les armes dans la guerre des Cristeros, de 1926 à 1929. Les historiens ne s’accordent toujours pas sur ses causes. Certains mettent en avant la foi, d’autres des intérêts matériels et politiques.",
+            "sources": [
+              "mx-martyrs",
+              "mx-cris"
+            ]
+          },
+          {
+            "text": "La violence vint des deux côtés. Dans les années 1930, un prêtre fut tué devant des enfants venus pour une leçon de catéchisme. Des militants catholiques, de leur côté, lynchèrent des gens et tuèrent des instituteurs ruraux.",
+            "sources": [
+              "mx-martyrs"
+            ]
+          },
+          {
+            "text": "Après 1929, les évêques rejetèrent ouvertement la violence. Beaucoup de prêtres et de laïcs avaient toujours choisi d’autres voies, comme des messes secrètes, des pétitions et des campagnes menées par des femmes et des jeunes.",
+            "sources": [
+              "mx-martyrs"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1979 à aujourd’hui",
+        "title": "Un pays chrétien qui change",
+        "photo": "oaxaca-santo-domingo",
+        "passages": [
+          {
+            "text": "Jean-Paul II célébra la messe à la basilique de Guadalupe en 1979. En 2000, il canonisa Cristóbal Magallanes et 24 compagnons. C’étaient 22 prêtres et trois laïcs, tués dans les persécutions du début du XXe siècle.",
+            "sources": [
+              "vatican-guadalupe",
+              "vatican-mexico-martyrs"
+            ]
+          },
+          {
+            "text": "Le Mexique comptait environ 113 millions de chrétiens en 2020, le troisième nombre le plus élevé du monde.",
+            "sources": [
+              "pew-global-change"
+            ]
+          },
+          {
+            "text": "Au recensement de 2020, 77,7 % des habitants étaient catholiques et 11,2 % protestants ou évangéliques. L’Église presbytérienne est la plus grande Église protestante, et il existe une Union des Églises évangéliques autochtones.",
+            "sources": [
+              "census-mexico-2020",
+              "wcc-mexico"
+            ]
+          },
+          {
+            "text": "En 2016, on s’attendait à ce que le pape François autorise l’usage des langues autochtones à la messe, près de 500 ans après que les premiers frères eurent commencé à les apprendre.",
+            "sources": [
+              "mx-pew"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Martín de Valencia",
+        "years": "",
+        "text": "Il conduisit les douze premiers franciscains au Mexique en 1524.",
+        "source": "mx-lengua"
+      },
+      {
+        "name": "Juan Diego",
+        "years": "1474 – 1548",
+        "text": "Un chrétien autochtone dont l’histoire est au cœur du sanctuaire de Guadalupe.",
+        "source": "vatican-juan-diego"
+      },
+      {
+        "name": "Cristóbal Magallanes",
+        "years": "",
+        "text": "Un prêtre tué dans les persécutions du début du XXe siècle, et canonisé en 2000 avec 24 autres.",
+        "source": "vatican-mexico-martyrs"
+      }
+    ]
   }
 }

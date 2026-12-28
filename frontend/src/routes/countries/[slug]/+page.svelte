@@ -12,6 +12,7 @@
 	import StoryList from '#lib/StoryList.svelte';
 	import WhereNext from '#lib/WhereNext.svelte';
 	import { localDay } from '#lib/dates.svelte.ts';
+	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
@@ -44,25 +45,29 @@
 						return {
 							f,
 							hue: 'slate',
-							value: `${f.value}%`,
+							value: percent(f.value),
 							label: f.projection ? m.projected_share({ year }) : m.christian_share({ year })
 						};
 					case 'christian_growth':
 						return {
 							f,
 							hue: 'cypress',
-							value: `+${f.value}%`,
+							value: `+${percent(f.value)}`,
 							label: m.christian_growth({ year })
 						};
 					case 'muslim_growth':
-						return { f, hue: 'ochre', value: `+${f.value}%`, label: m.muslim_growth({ year }) };
+						return {
+							f,
+							hue: 'ochre',
+							value: `+${percent(f.value)}`,
+							label: m.muslim_growth({ year })
+						};
 					default:
 						return [];
 				}
 			})
 	);
 
-	const percent = $derived(new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }));
 	const lifeOrder = [
 		'population',
 		'child_share',
@@ -76,7 +81,7 @@
 			.toSorted((a, b) => lifeOrder.indexOf(a.measure) - lifeOrder.indexOf(b.measure))
 			.flatMap((f) => {
 				const year = String(f.year);
-				const value = `${percent.format(f.value)}%`;
+				const value = percent(f.value);
 				switch (f.measure) {
 					case 'population':
 						return {
@@ -97,7 +102,9 @@
 						return {
 							f,
 							hue: 'oxblood',
-							value: percent.format(f.value),
+							value: new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }).format(
+								f.value
+							),
 							label: m.life_expectancy({ year })
 						};
 					default:

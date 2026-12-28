@@ -214,6 +214,151 @@
           "text": "Pray for honest leaders, brave judges and police who protect the weak."
         }
       ]
+    },
+    "fr": {
+      "name": "Mexique",
+      "finished": false,
+      "other_names": ["México", "Mexico", "Mexicain", "Mexicaine", "Mexicains"],
+      "headline": "Le Mexique compte 113 millions de chrétiens, le troisième total du monde",
+      "summary": "Au recensement de 2020, 78 % des Mexicains étaient catholiques et 11 % protestants ou évangéliques. La part des personnes sans religion augmente.",
+      "history": [
+        {
+          "label": "Années 1500",
+          "text": "L’Église catholique arrive avec la domination espagnole.",
+          "source": "wcc-mexico"
+        },
+        {
+          "label": "Vers 1524",
+          "text": "Juan Diego, âgé d’environ 50 ans, est baptisé par l’un des premiers missionnaires franciscains.",
+          "topics": ["mission"],
+          "source": "vatican-juan-diego"
+        },
+        {
+          "label": "1531",
+          "text": "Selon la tradition, Marie apparaît à Juan Diego à Tepeyac. Le sanctuaire de Guadalupe y est construit.",
+          "source": "vatican-juan-diego"
+        },
+        {
+          "label": "1871",
+          "text": "Un jeune Mexicain devenu méthodiste aux États-Unis rentre chez lui pour partager sa foi.",
+          "topics": ["mission"],
+          "source": "wcc-methodist-mexico"
+        },
+        {
+          "label": "1873",
+          "text": "Des missionnaires méthodistes arrivent des États-Unis.",
+          "topics": ["mission"],
+          "source": "wcc-methodist-mexico"
+        },
+        {
+          "label": "1930",
+          "text": "L’Église méthodiste du Mexique devient indépendante.",
+          "source": "wcc-methodist-mexico"
+        },
+        {
+          "label": "1979",
+          "text": "Le pape Jean-Paul II célèbre la messe à la basilique de Guadalupe.",
+          "source": "vatican-guadalupe"
+        },
+        {
+          "label": "2000",
+          "text": "Cristóbal Magallanes et 24 autres martyrs, prêtres et laïcs, sont canonisés.",
+          "topics": ["persecution"],
+          "source": "vatican-mexico-martyrs"
+        },
+        {
+          "label": "2002",
+          "text": "Juan Diego est canonisé.",
+          "source": "vatican-juan-diego"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Le Mexique comptait environ 113 millions de chrétiens en 2020, le troisième nombre le plus élevé du monde.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "Au recensement de 2020, 77,7 % des habitants du Mexique étaient catholiques et 11,2 % protestants ou évangéliques.",
+          "topics": ["unity"],
+          "source": "census-mexico-2020"
+        },
+        {
+          "text": "8,1 % des habitants du Mexique étaient sans religion au recensement de 2020. Par ailleurs, 2,5 % se disaient croyants mais sans Église.",
+          "topics": ["growth"],
+          "source": "census-mexico-2020"
+        },
+        {
+          "text": "Dans une enquête de 2024, 67 % des adultes mexicains étaient catholiques et 20 % sans religion.",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "59 % des adultes mexicains vont à un office au moins une fois par mois (2024).",
+          "topics": ["worship"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "45 % des adultes mexicains portent sur eux un objet religieux (2024).",
+          "topics": ["worship"],
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "Environ trois quarts des Mexicains sans religion disent croire en Dieu (2024).",
+          "source": "pew-latin-america"
+        },
+        {
+          "text": "L’Église presbytérienne est la plus grande Église protestante du Mexique.",
+          "source": "wcc-mexico"
+        },
+        {
+          "text": "Portes Ouvertes classe le Mexique au 30e rang de sa liste 2026 des pays où les chrétiens sont le plus persécutés.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Au Mexique, les responsables d’Église qui travaillent pour la paix peuvent devenir la cible de groupes criminels, selon Portes Ouvertes.",
+          "topics": ["persecution"],
+          "source": "open-doors-mexico"
+        },
+        {
+          "text": "Dans certaines communautés autochtones, les chrétiens qui abandonnent les rites locaux risquent des amendes, la prison ou la perte de leur maison, selon Portes Ouvertes.",
+          "topics": ["persecution"],
+          "source": "open-doors-mexico"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour la foi gardée vivante dans les maisons, les rues et les églises. Demandez qu’elle grandisse dans la connaissance de Jésus."
+        },
+        {
+          "title": "Pour la paix",
+          "text": "Priez pour les villes où règne la peur des groupes criminels, pour les familles des disparus et pour la fin de la violence.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pour les prêtres et les pasteurs",
+          "text": "Certains risquent leur vie en défendant la paix. Priez pour leur sécurité et leur courage.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Pour les peuples autochtones",
+          "text": "Priez pour les chrétiens autochtones, pour la Bible dans leurs langues et pour des villages où des croyants d’Églises différentes puissent vivre en paix.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "Pour les migrants",
+          "text": "Priez pour ceux qui traversent le Mexique vers le nord, et pour les refuges et les églises qui leur donnent nourriture et repos.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pour les jeunes",
+          "text": "Priez pour que les jeunes trouvent un bon travail, de vrais amis et une foi qui soit la leur."
+        },
+        {
+          "title": "Pour les dirigeants",
+          "text": "Priez pour des dirigeants honnêtes, des juges courageux et une police qui protège les faibles."
+        }
+      ]
     }
   }
 }
