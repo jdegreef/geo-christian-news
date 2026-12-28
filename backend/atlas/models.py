@@ -805,6 +805,12 @@ class Story(models.Model):
         related_name="stories",
         help_text="Articles that explain this story. Any it mentions by name are added for you.",
     )
+    photo = models.CharField(
+        max_length=200,
+        blank=True,
+        help_text='A photo we hold, as "ghana/kumasi-wesley". Readers are told it is not from the '
+        "event. If the story's file names a photo, change it there.",
+    )
     date = models.DateField()
     headline = models.CharField(max_length=200)
     summary = models.TextField(help_text="What happened, and who says so.")

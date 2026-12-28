@@ -13,5 +13,20 @@
         "caption": "People at the procession of the Divina Pastora in Venezuela"
       }
     }
+  },
+  {
+    "file": "merida-cathedral-inside",
+    "width": 1600,
+    "height": 1231,
+    "credit": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_de_Merida,_Venezuela.jpg",
+    "languages": {
+      "en": {
+        "alt": "Wide cathedral interior with stone arches",
+        "caption": "Inside the cathedral in Mérida"
+      }
+    }
   }
 ]

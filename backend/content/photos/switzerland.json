@@ -13,5 +13,20 @@
         "caption": "The church of S-charl in the mountains of Graubünden, Switzerland"
       }
     }
+  },
+  {
+    "file": "zurich-grossmunster",
+    "width": 1600,
+    "height": 998,
+    "credit": "Jochen Teufel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blick_vom_Z%C3%BCrichsee_auf_Quaibr%C3%BCcke_und_Grossm%C3%BCnster_(2009).jpg",
+    "languages": {
+      "en": {
+        "alt": "Church with two towers above a city river",
+        "caption": "The Grossmünster in Zurich"
+      }
+    }
   }
 ]
