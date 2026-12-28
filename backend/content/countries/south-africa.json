@@ -254,6 +254,185 @@
           "text": "Pray for migrants who have come to live and work here, that they would be safe and made welcome."
         }
       ]
+    },
+    "fr": {
+      "name": "Afrique du Sud",
+      "finished": false,
+      "other_names": ["Sud-Africain", "Sud-Africaine", "Sud-Africains"],
+      "headline": "Plus de huit Sud-Africains sur dix sont chrétiens",
+      "summary": "La part des chrétiens est restée stable de 2010 à 2020, à environ 85 %. Les Églises y ont à la fois défendu l’apartheid et aidé à y mettre fin.",
+      "history": [
+        {
+          "label": "1652",
+          "text": "Les Néerlandais arrivent au Cap. Ils y introduisent l’esclavage et ouvrent une école pour enseigner la religion chrétienne aux esclaves.",
+          "source": "wcc-urcsa"
+        },
+        {
+          "label": "1738",
+          "text": "Georg Schmidt, un morave, fonde parmi les Khoïkhoï la mission appelée plus tard Genadendal.",
+          "topics": ["mission"],
+          "source": "dacb-schmidt"
+        },
+        {
+          "label": "1744",
+          "text": "Schmidt s’en va. Magdalena Tikhuie, une chrétienne khoï, continue à réunir les gens pour prier.",
+          "source": "dacb-tikhuie"
+        },
+        {
+          "label": "1799",
+          "text": "Johannes van der Kemp devient le premier missionnaire parmi les Xhosas.",
+          "topics": ["mission"],
+          "source": "dacb-vanderkemp"
+        },
+        {
+          "label": "1821",
+          "text": "Mort de Ntsikana. Ce prophète xhosa laisse les premiers cantiques écrits dans sa langue.",
+          "topics": ["worship"],
+          "source": "dacb-ntsikana"
+        },
+        {
+          "label": "1824",
+          "text": "Robert Moffat fonde une mission à Kuruman. Son travail aide à faire du tswana une langue écrite.",
+          "topics": ["mission"],
+          "source": "dacb-moffat"
+        },
+        {
+          "label": "1856",
+          "text": "Tiyo Soga est ordonné. Il est le premier pasteur noir sud-africain.",
+          "source": "dacb-soga"
+        },
+        {
+          "label": "1857",
+          "text": "Le synode réformé néerlandais autorise des cultes séparés selon la race. Une Église séparée suit en 1881.",
+          "topics": ["peace"],
+          "source": "wcc-urcsa"
+        },
+        {
+          "label": "1892",
+          "text": "Mangena Mokone quitte les méthodistes à cause de la séparation raciale et fonde l’Église éthiopienne.",
+          "topics": ["peace"],
+          "source": "dacb-mokone"
+        },
+        {
+          "label": "1911",
+          "text": "Isaiah Shembe fonde l’Église baptiste nazirite parmi les Zoulous.",
+          "source": "dacb-shembe"
+        },
+        {
+          "label": "1925",
+          "text": "Engenas Lekganyane forme l’Église chrétienne de Sion.",
+          "source": "pew-pentecostal-south-africa"
+        },
+        {
+          "label": "1960",
+          "text": "Albert Luthuli, un chrétien zoulou et dirigeant de l’ANC, reçoit le prix Nobel de la paix.",
+          "topics": ["peace"],
+          "source": "dacb-luthuli"
+        },
+        {
+          "label": "1963",
+          "text": "Beyers Naudé, un pasteur réformé néerlandais, fonde l’Institut chrétien pour lutter contre l’apartheid.",
+          "topics": ["peace"],
+          "source": "dacb-naude"
+        },
+        {
+          "label": "1984",
+          "text": "Desmond Tutu, bientôt archevêque du Cap, reçoit le prix Nobel de la paix pour son combat contre l’apartheid.",
+          "topics": ["peace"],
+          "source": "wcc-tutu-tribute"
+        },
+        {
+          "label": "1986",
+          "text": "L’Église réformée néerlandaise rejette le racisme et s’ouvre à tous.",
+          "topics": ["peace"],
+          "source": "wcc-drc-sa"
+        },
+        {
+          "label": "1994",
+          "text": "Deux Églises autrefois séparées selon la race s’unissent dans l’Uniting Reformed Church.",
+          "topics": ["unity", "peace"],
+          "source": "wcc-urcsa"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Au recensement de 2022, 85,3 % des Sud-Africains étaient chrétiens.",
+          "source": "census-south-africa-2022"
+        },
+        {
+          "text": "7,8 % des Sud-Africains suivent des religions traditionnelles africaines, 1,6 % sont musulmans et 1,1 % hindous. 2,9 % sont sans religion (recensement de 2022).",
+          "topics": ["neighbours"],
+          "source": "census-south-africa-2022"
+        },
+        {
+          "text": "Le Cap-Nord a la plus grande part de chrétiens, 97,8 %. Le KwaZulu-Natal a la plus faible, 74,9 % (recensement de 2022).",
+          "source": "census-south-africa-2022"
+        },
+        {
+          "text": "Un tiers des Sud-Africains indiens et asiatiques sont chrétiens (recensement de 2022).",
+          "source": "census-south-africa-2022"
+        },
+        {
+          "text": "L’Afrique du Sud comptait environ 52 millions de chrétiens en 2020, le neuvième nombre le plus élevé du monde.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "La part des chrétiens a légèrement augmenté, de 84,3 % en 2010 à 85,3 % en 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "L’Église chrétienne de Sion est la plus grande Église née en Afrique du Sud. Elle compte environ huit millions de membres.",
+          "source": "wcc-south-africa"
+        },
+        {
+          "text": "En 1990, l’Afrique du Sud comptait plus de 6 000 Églises pentecôtistes africaines indépendantes.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-south-africa"
+        },
+        {
+          "text": "79 % des adultes sud-africains croient que les esprits des ancêtres peuvent les aider ou leur nuire (2024).",
+          "source": "pew-spirits"
+        },
+        {
+          "text": "12 % des adultes sud-africains sont passés d’une religion à une autre (2024).",
+          "source": "pew-switching"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour les chants, la prière et le courage des Églises d’Afrique du Sud. Demandez qu’elles soient une en Christ.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Pour la guérison",
+          "text": "Les blessures de l’apartheid se font encore sentir. Priez pour la vérité, la justice et l’amitié par-delà les races et les langues.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pour ceux qui sont sans travail",
+          "text": "Priez pour les nombreuses personnes qui ne trouvent pas d’emploi, surtout les jeunes, et pour une espérance qui ne s’épuise pas."
+        },
+        {
+          "title": "Pour la sécurité",
+          "text": "Priez pour des maisons et des rues sans violence, et pour que les femmes et les enfants soient protégés.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pour les malades",
+          "text": "Priez pour les personnes atteintes du VIH et de la tuberculose, et pour les dispensaires et les églises qui prennent soin d’elles.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pour les dirigeants",
+          "text": "Priez pour des dirigeants honnêtes au service des pauvres, et pour que les Églises disent la vérité avec bonté et clarté."
+        },
+        {
+          "title": "Pour les voisins venus d’autres pays",
+          "text": "Priez pour que les migrants venus vivre et travailler ici soient en sécurité et bien accueillis."
+        }
+      ]
     }
   }
 }

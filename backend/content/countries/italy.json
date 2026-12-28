@@ -233,6 +233,164 @@
           "text": "Pray for wisdom, honesty and love for those whose words are heard around the world."
         }
       ]
+    },
+    "fr": {
+      "name": "Italie",
+      "finished": false,
+      "other_names": ["Italia", "Italien", "Italienne", "Italiens"],
+      "headline": "Quatre Italiens sur cinq sont chrétiens, et leur part diminue",
+      "summary": "Environ 48 millions d’habitants de l’Italie étaient chrétiens en 2020, catholiques pour la plupart. Selon une tradition ancienne, Pierre et Paul sont morts à Rome.",
+      "history": [
+        {
+          "label": "Ier siècle",
+          "text": "Selon une tradition ancienne, Pierre et Paul meurent en martyrs à Rome.",
+          "source": "vatican-paul"
+        },
+        {
+          "label": "529",
+          "text": "Benoît s’installe au mont Cassin. Sa règle de vie façonnera les monastères d’Europe.",
+          "topics": ["worship"],
+          "source": "vatican-benedict"
+        },
+        {
+          "label": "1184",
+          "text": "Les vaudois, qui prêchent l’Évangile parmi les pauvres, sont excommuniés. Ils se répandent dans le Piémont, où se trouvent encore la plupart de leurs églises.",
+          "topics": ["persecution"],
+          "source": "wcc-waldensian"
+        },
+        {
+          "label": "1208",
+          "text": "François d’Assise entend une lecture de l’Évangile qui l’envoie prêcher dans la pauvreté.",
+          "topics": ["care"],
+          "source": "vatican-francis"
+        },
+        {
+          "label": "1226",
+          "text": "François meurt à la Portioncule, près d’Assise.",
+          "source": "vatican-francis"
+        },
+        {
+          "label": "1848",
+          "text": "Les vaudois obtiennent la liberté politique et religieuse.",
+          "topics": ["peace"],
+          "source": "wcc-waldensian"
+        },
+        {
+          "label": "1863",
+          "text": "Arrivée de missionnaires baptistes britanniques.",
+          "source": "wcc-baptist-italy"
+        },
+        {
+          "label": "1929",
+          "text": "Les accords du Latran règlent les relations entre l’Italie et le Saint-Siège.",
+          "source": "vatican-lateran"
+        },
+        {
+          "label": "1946",
+          "text": "Les deux Églises méthodistes d’Italie s’unissent.",
+          "topics": ["unity"],
+          "source": "wcc-methodist-italy"
+        },
+        {
+          "label": "1975",
+          "text": "Vaudois et méthodistes s’unissent en une seule Église.",
+          "topics": ["unity"],
+          "source": "wcc-waldensian"
+        },
+        {
+          "label": "1984",
+          "text": "L’Église catholique n’est plus l’Église d’État.",
+          "source": "wcc-italy"
+        },
+        {
+          "label": "2015",
+          "text": "Le pape François rend visite aux vaudois à Turin et leur demande pardon.",
+          "topics": ["unity"],
+          "source": "vatican-waldensians"
+        }
+      ],
+      "fact": [
+        {
+          "text": "L’Italie comptait environ 48 millions de chrétiens en 2020, le dixième nombre le plus élevé du monde.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "La part des chrétiens parmi les habitants de l’Italie est passée de 88,5 % en 2010 à 80,5 % en 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "13 % des habitants de l’Italie étaient sans religion en 2020, contre 7 % en 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Selon les projections, l’Italie et la Russie ne feront plus partie des dix pays comptant le plus de chrétiens d’ici 2070.",
+          "topics": ["growth"],
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "43 % des adultes d’Italie allaient à un office au moins une fois par mois dans une enquête de 2017, la part la plus élevée d’Europe de l’Ouest.",
+          "topics": ["worship"],
+          "source": "pew-western-europe-practice"
+        },
+        {
+          "text": "Parmi les pays d’Europe de l’Ouest étudiés en 2017, l’Italie était le seul où les chrétiens pratiquants étaient plus nombreux que ceux qui vont rarement à l’église.",
+          "topics": ["worship"],
+          "source": "pew-western-europe"
+        },
+        {
+          "text": "74 % des chrétiens pratiquants d’Italie disaient que les Églises jouent un rôle important dans l’aide aux pauvres (2017).",
+          "topics": ["care"],
+          "source": "pew-western-europe"
+        },
+        {
+          "text": "Le mouvement vaudois est né plus de trois siècles avant la Réforme protestante.",
+          "source": "wcc-waldensian"
+        },
+        {
+          "text": "Les baptistes italiens ont signé avec l’État un accord sur la liberté religieuse en 1995 et n’ont demandé aucun argent public.",
+          "source": "wcc-baptist-italy"
+        },
+        {
+          "text": "Selon les projections, les chrétiens seront 58 % de la population en 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour la longue histoire de la foi en Italie, des premiers martyrs à aujourd’hui. Demandez-lui de la renouveler."
+        },
+        {
+          "title": "Pour ceux qui ne vont plus à l’église",
+          "text": "Beaucoup ont été baptisés mais viennent rarement à l’église. Priez pour qu’ils entendent la bonne nouvelle comme pour la première fois.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Pour les prêtres et les pasteurs",
+          "text": "Priez pour que ceux qui servent de nombreuses paroisses, ou des églises petites et dispersées, reçoivent joie et force."
+        },
+        {
+          "title": "Pour l’unité",
+          "text": "Priez pour que catholiques, vaudois, pentecôtistes, orthodoxes et autres servent le Christ ensemble.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Pour ceux qui arrivent par la mer",
+          "text": "Priez pour ceux qui traversent la Méditerranée, pour ceux qui sont morts en chemin et pour tous ceux qui accueillent.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pour les familles et les jeunes",
+          "text": "Priez pour les jeunes qui ne trouvent pas de travail, et pour les familles qui s’occupent de petits enfants et de parents âgés."
+        },
+        {
+          "title": "Pour le pape et tous les responsables d’Église",
+          "text": "Priez pour que ceux dont les paroles sont entendues dans le monde entier aient sagesse, honnêteté et amour."
+        }
+      ]
     }
   }
 }

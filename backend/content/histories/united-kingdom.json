@@ -219,5 +219,226 @@
         "source": "ct-wilberforce"
       }
     ]
+  },
+  "fr": {
+    "summary": "Une foi ancienne, implantée depuis l’Irlande, Rome et la Bretagne elle-même. La Réforme l’a divisée, le réveil l’a renouvelée, et ses missionnaires sont partis dans le monde entier. Aujourd’hui, des Églises venues d’Afrique et des Caraïbes font partie de sa vie.",
+    "chapters": [
+      {
+        "period": "Des années 300 à 664",
+        "title": "Avant et après Augustin",
+        "photo": "durham-cathedral",
+        "passages": [
+          {
+            "text": "Le christianisme était là bien avant toute mission venue de Rome. Trois évêques bretons, d’York, de Londres et de Lincoln, assistèrent au concile d’Arles en 314. Au pays de Galles, la foi date probablement du IIe siècle.",
+            "sources": [
+              "ct-celtic",
+              "wcc-wales"
+            ]
+          },
+          {
+            "text": "Patrick, un Breton de l’île de Bretagne, avait été emmené enfant en Irlande comme esclave. Il y retourna comme missionnaire. En 444, il avait fondé une église à Armagh, dans l’actuelle Irlande du Nord.",
+            "sources": [
+              "ct-celtic"
+            ]
+          },
+          {
+            "text": "Au siècle suivant, Colomba vint d’Irlande avec douze compagnons et construisit un monastère à Iona. L’Église nationale d’Écosse le compte, avec Ninian, parmi ses fondateurs.",
+            "sources": [
+              "ct-celtic",
+              "wcc-scotland"
+            ]
+          },
+          {
+            "text": "Augustin vint de Rome et devint le premier archevêque de Canterbury en 597. Dans le nord, Aidan d’Iona allait à pied de lieu en lieu pour prêcher, et achetait des esclaves pour les former comme prêtres. Les deux traditions célébraient Pâques à des dates différentes. En 664, une assemblée réunie à Whitby trancha la question plus profonde de l’autorité, et choisit Rome.",
+            "sources": [
+              "wcc-england",
+              "ct-celtic"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Des années 1370 à 1539",
+        "title": "La Bible en anglais",
+        "passages": [
+          {
+            "text": "John Wycliffe enseignait à Oxford que le pape était soumis à l’Écriture. Il pensait que chacun devait pouvoir lire la Bible, et commença à la traduire en anglais. Les responsables de l’Église s’y opposèrent, et 43 ans après sa mort ses os furent déterrés et brûlés.",
+            "sources": [
+              "ct-wycliffe"
+            ]
+          },
+          {
+            "text": "William Tyndale ne put obtenir l’autorisation de traduire la Bible en Angleterre. Son Nouveau Testament fut imprimé à Worms en 1525 et introduit clandestinement au pays. Il fut trahi, puis mis à mort aux Pays-Bas en 1536.",
+            "sources": [
+              "ct-tyndale"
+            ]
+          },
+          {
+            "text": "Deux ans plus tard, le roi Henri VIII ordonna de placer une Bible en anglais dans chaque église. Une grande partie en était l’œuvre de Tyndale.",
+            "sources": [
+              "ct-cranmer"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Des années 1530 à 1690",
+        "title": "Une Réforme divisée",
+        "passages": [
+          {
+            "text": "Dans les années 1530, l’Église d’Angleterre rejeta l’autorité du pape. Henri VIII voulait la doctrine catholique sans le pape. Il fit mettre à mort des protestants comme des catholiques qui niaient qu’il fût le chef de l’Église.",
+            "sources": [
+              "wcc-england",
+              "ct-cranmer"
+            ]
+          },
+          {
+            "text": "Thomas Cranmer donna à l’Église son Livre de la prière commune, en anglais. Des milliers de personnes se révoltèrent contre lui. Sous la reine Marie, une catholique, Cranmer fut mis à mort, ainsi que les évêques Hugh Latimer et Nicholas Ridley.",
+            "sources": [
+              "ct-cranmer",
+              "ct-ridley-latimer"
+            ]
+          },
+          {
+            "text": "John Knox rentra en Écosse en 1559 après des années d’exil. Sa prédication à Perth déclencha une émeute au cours de laquelle des autels furent brisés. Le Parlement chargea ensuite Knox et cinq autres d’écrire une nouvelle confession de foi. Après une longue lutte, l’Église d’Écosse fut définitivement établie comme presbytérienne en 1690.",
+            "sources": [
+              "ct-knox",
+              "wcc-scotland"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1611 à 1791",
+        "title": "Églises libres et réveil",
+        "passages": [
+          {
+            "text": "Certains pensaient que l’État ne devait pas gouverner l’Église. Les baptistes généraux sont issus d’un groupe revenu en 1611 des Pays-Bas, où il avait cherché la liberté religieuse.",
+            "sources": [
+              "wcc-baptist-gb"
+            ]
+          },
+          {
+            "text": "John Wesley, un prêtre de l’Église d’Angleterre, parcourut les îles Britanniques pour prêcher que le salut est pour tous. Son frère Charles donna au mouvement ses cantiques. L’Église méthodiste naquit de leur œuvre.",
+            "sources": [
+              "wcc-methodist-gb"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1787 à 1910",
+        "title": "L’esclavage et la mission dans le monde",
+        "photo": "edinburgh-calton-hill",
+        "passages": [
+          {
+            "text": "Les marchands anglais emmenaient chaque année des dizaines de milliers d’Africains en esclavage. William Wilberforce, un député venu à une foi vivante, déposa projet de loi sur projet de loi contre la traite. Le Parlement y mit fin en 1807. Certains historiens disent que Thomas Clarkson et d’autres en firent tout autant.",
+            "sources": [
+              "ct-wilberforce"
+            ]
+          },
+          {
+            "text": "La Baptist Missionary Society fut fondée en 1792 et envoya bientôt William Carey en Inde.",
+            "sources": [
+              "wcc-baptist-gb",
+              "bu-carey"
+            ]
+          },
+          {
+            "text": "En 1910, la Conférence missionnaire mondiale se réunit à Édimbourg. Sur 1 215 délégués, 18 seulement venaient d’Asie et un seul d’Afrique. Elle contribua à la naissance du Conseil œcuménique des Églises.",
+            "sources": [
+              "wcc-1920",
+              "wcc-history"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1920 à 1998",
+        "title": "Nouvelles formes, vieilles blessures",
+        "photo": "brecon-cathedral-choir",
+        "passages": [
+          {
+            "text": "L’Église au pays de Galles se sépara de l’Église d’Angleterre en 1920. Les principales Églises méthodistes s’unirent en 1932.",
+            "sources": [
+              "wcc-wales",
+              "wcc-methodist-gb"
+            ]
+          },
+          {
+            "text": "En Irlande du Nord, la plupart de ceux qui voulaient une Irlande unie étaient catholiques, et la plupart de ceux qui voulaient rester dans le Royaume-Uni étaient protestants. Les violences, de la fin des années 1960 aux années 1990, tuèrent plusieurs milliers de personnes.",
+            "sources": [
+              "ct-northern-ireland"
+            ]
+          },
+          {
+            "text": "En 1976, un rapport commun de protestants et de catholiques reconnut la part des Églises elles-mêmes dans cette amertume. Des membres du clergé des deux côtés aidèrent à organiser des cessez-le-feu, et le centre de Corrymeela offrit un lieu sûr pour se parler. Un accord de paix fut signé le 10 avril 1998.",
+            "sources": [
+              "cup-northern-ireland",
+              "vn-good-friday"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1948 à aujourd’hui",
+        "title": "Des Églises venues de partout",
+        "photo": "bristol-first-born-church",
+        "passages": [
+          {
+            "text": "Beaucoup de chrétiens arrivèrent des Caraïbes à partir de 1948. Au début, les Églises blanches les repoussèrent souvent, et ils formèrent donc les leurs.",
+            "sources": [
+              "ct-uk-churches"
+            ]
+          },
+          {
+            "text": "Des Églises d’Afrique de l’Ouest suivirent. La Redeemed Christian Church of God, venue du Nigeria, comptait environ 1 000 communautés au Royaume-Uni en 2020. À Londres, le nombre de pratiquants est passé de 620 000 en 2005 à 720 000 en 2012.",
+            "sources": [
+              "ef-world-christians",
+              "ct-uk-churches"
+            ]
+          },
+          {
+            "text": "Ailleurs, les Églises plus anciennes ont diminué. En 2021, pour la première fois lors d’un recensement de l’Angleterre et du pays de Galles, moins de la moitié des habitants (46,2 %) se disaient chrétiens.",
+            "sources": [
+              "ct-uk-churches",
+              "census-ew-2021"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Colomba",
+        "years": "Vers 521 – 597",
+        "text": "Le moine irlandais qui fonda le monastère d’Iona.",
+        "source": "ct-celtic"
+      },
+      {
+        "name": "William Tyndale",
+        "years": "1494 – 1536",
+        "text": "Le premier à traduire le Nouveau Testament du grec en anglais.",
+        "source": "ct-tyndale"
+      },
+      {
+        "name": "John Knox",
+        "years": "Vers 1514 – 1572",
+        "text": "Le prédicateur qui mena la Réforme en Écosse.",
+        "source": "ct-knox"
+      },
+      {
+        "name": "John Wesley",
+        "years": "1703 – 1791",
+        "text": "Le prédicateur itinérant dont l’œuvre devint l’Église méthodiste.",
+        "source": "wcc-methodist-gb"
+      },
+      {
+        "name": "William Wilberforce",
+        "years": "1759 – 1833",
+        "text": "Le député qui combattit la traite des esclaves pendant près de vingt ans.",
+        "source": "ct-wilberforce"
+      }
+    ]
   }
 }

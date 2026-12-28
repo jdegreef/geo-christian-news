@@ -2,11 +2,11 @@
 	import NewsMore from '#lib/NewsMore.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import StoryList from '#lib/StoryList.svelte';
+	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
-	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
+	import { localizeHref } from '#lib/paraglide/runtime.js';
 
 	let { data } = $props();
-	const plain = $derived(new Intl.NumberFormat(getLocale()));
 </script>
 
 <PageHead title={m.good_title()} description={m.good_intro()} listed={false} />
@@ -38,7 +38,7 @@
 				<li>
 					{#if hasPage}<a href={localizeHref(`/countries/${slug}`)}>{name}</a>
 					{:else}<span>{name}</span>{/if}
-					<b>{m.rank_growth_value({ n: plain.format(value) })}</b>
+					<b>{m.rank_growth_value({ share: percent(value) })}</b>
 				</li>
 			{/each}
 		</ol>

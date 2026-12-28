@@ -8,6 +8,7 @@ export const load = async ({ fetch, params }) => {
 		api<ChildrensCard[]>(fetch, 'children/')
 	]);
 	return {
+		languages: country.languages,
 		country,
 		others: countries.filter((c) => c.slug !== country.slug),
 		map: countryMap(country.slug)

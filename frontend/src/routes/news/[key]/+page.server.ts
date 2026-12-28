@@ -1,9 +1,9 @@
 import { api } from '#lib/server/api.ts';
-import type { CountryCard, Story } from '#lib/types.ts';
+import type { CountryCard, Languages, Story } from '#lib/types.ts';
 
 export const load = async ({ fetch, params }) => {
 	const [story, all, countries] = await Promise.all([
-		api<Story>(fetch, `news/${encodeURIComponent(params.key)}/`),
+		api<Story & { languages: Languages }>(fetch, `news/${encodeURIComponent(params.key)}/`),
 		api<Story[]>(fetch, 'news/'),
 		api<CountryCard[]>(fetch, 'countries/')
 	]);
@@ -17,6 +17,7 @@ export const load = async ({ fetch, params }) => {
 				? 1
 				: 0;
 	return {
+		languages: story.languages,
 		story,
 		more: all
 			.filter((other) => other.key !== story.key)
