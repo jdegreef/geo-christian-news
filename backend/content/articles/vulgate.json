@@ -1,0 +1,119 @@
+{
+  "kind": "bible",
+  "year": 405,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "catholic",
+  "languages": {
+    "en": {
+      "title": "The Vulgate",
+      "names": [
+        "Vulgate"
+      ],
+      "summary": "Jerome’s Latin Bible, more than twenty years in the making, which western Christians read for a thousand years.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Language",
+          "text": "Latin",
+          "sources": [
+            "ct-vulgate"
+          ]
+        },
+        {
+          "label": "Translator",
+          "text": "Jerome, with later helpers",
+          "sources": [
+            "ct-vulgate",
+            "vatican-jerome-1"
+          ]
+        },
+        {
+          "label": "Made",
+          "text": "382 to about 405",
+          "sources": [
+            "ct-vulgate"
+          ]
+        },
+        {
+          "label": "Name means",
+          "text": "Common",
+          "sources": [
+            "ct-vulgate"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Too many versions",
+          "passages": [
+            {
+              "text": "In the 4th century many Latin versions of the Bible were in use, and they often disagreed. In 382 Pope Damasus took on a scholar named Jerome as his secretary, and asked him for a better one.",
+              "sources": [
+                "ct-vulgate",
+                "vatican-jerome-1"
+              ]
+            },
+            {
+              "text": "Jerome came from Stridon in Dalmatia. The Vatican gives the year of his birth as about 347, and Christian History magazine says 345. He was learned, strict with himself and sharp with everyone else.",
+              "sources": [
+                "vatican-jerome-1",
+                "ct-vulgate",
+                "ct-jerome"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Back to the Hebrew",
+          "passages": [
+            {
+              "text": "After Damasus died, Jerome left Rome. From 386 he lived in Bethlehem, in a monastery paid for by Paula, a Roman noblewoman who had studied Scripture with him.",
+              "sources": [
+                "vatican-jerome-1"
+              ]
+            },
+            {
+              "text": "He began the Old Testament from the Greek version, then decided that it must be translated from the Hebrew. He asked Jewish rabbis for help.",
+              "sources": [
+                "ct-vulgate"
+              ]
+            },
+            {
+              "text": "He noticed that some books in the Greek Old Testament were not in the Hebrew one. In his view they were good to read in church, but not a basis for doctrine. More than a thousand years later, Protestants took up that view.",
+              "sources": [
+                "ct-vulgate"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A thousand years",
+          "passages": [
+            {
+              "text": "The Vulgate became the standard Bible of the western church, and for a thousand years translations into other languages were made from it. In 1546 the Council of Trent declared it the authentic Latin text.",
+              "sources": [
+                "ct-vulgate"
+              ]
+            },
+            {
+              "text": "It had been made so that ordinary people could understand the Bible. In time it helped to keep Latin as the language of the church, long after most people had ceased to know it. Martin Luther and William Tyndale went back to the Greek and Hebrew, as Jerome had done.",
+              "sources": [
+                "ct-vulgate",
+                "ct-tyndale",
+                "ct-luther-bible"
+              ]
+            },
+            {
+              "text": "“Ignorance of the Scriptures is ignorance of Christ,” Jerome wrote.",
+              "sources": [
+                "vatican-jerome-1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

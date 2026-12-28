@@ -1,0 +1,123 @@
+{
+  "kind": "society",
+  "year": 1868,
+  "countries": [
+    "algeria",
+    "uganda",
+    "dr-congo",
+    "ghana"
+  ],
+  "tradition": "catholic",
+  "photo": "ghana/navrongo-cathedral",
+  "languages": {
+    "en": {
+      "title": "The White Fathers",
+      "names": [
+        "White Fathers",
+        "Missionaries of Africa",
+        "Cardinal Lavigerie",
+        "Charles Lavigerie"
+      ],
+      "summary": "The Catholic society that a French archbishop founded in Algiers in 1868, named after the Arab dress its members wore.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1868, Algiers",
+          "sources": [
+            "dacb-lavigerie",
+            "vaticannews-white"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Cardinal Charles Lavigerie",
+          "sources": [
+            "dacb-lavigerie"
+          ]
+        },
+        {
+          "label": "Official name",
+          "text": "Society of Missionaries of Africa",
+          "sources": [
+            "dacb-lavigerie"
+          ]
+        },
+        {
+          "label": "Sister society",
+          "text": "Missionary Sisters of Our Lady of Africa, 1869",
+          "sources": [
+            "vaticannews-white"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "An archbishop with a wide view",
+          "passages": [
+            {
+              "text": "Charles Lavigerie turned down a leading post in France and asked for Algiers instead. Until then the church there had served only French Catholics. He said that he had come for the whole population, and that he had the whole of Africa in mind.",
+              "sources": [
+                "dacb-lavigerie",
+                "dacb-lavigerie-c"
+              ]
+            },
+            {
+              "text": "Famine and cholera struck in his first years there, and he opened orphanages and schools for the children. His concern for the Arab people made the French government hostile to him.",
+              "sources": [
+                "dacb-lavigerie",
+                "dacb-lavigerie-c"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "White robes",
+          "passages": [
+            {
+              "text": "The new missionaries wore the gandoura, a robe that Arabs wore, with a rosary round the neck like a necklace. The robe earned them the name White Fathers.",
+              "sources": [
+                "vaticannews-white"
+              ]
+            },
+            {
+              "text": "The first years were hard, and in 1876 three of the priests were killed.",
+              "sources": [
+                "dacb-lavigerie-c"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Into the heart of the continent",
+          "passages": [
+            {
+              "text": "From 1878 they worked in the region of the great lakes of East Africa. In Buganda one of them, Father Simeon Lourdel, baptised Charles Lwanga, who became the best known of the Uganda Martyrs.",
+              "sources": [
+                "dacb-lavigerie",
+                "dacb-lwanga"
+              ]
+            },
+            {
+              "text": "Others went on to Lake Tanganyika and the Congo. Victor Roelens became the first Catholic bishop there in 1895. Between 1903 and 1907, epidemics killed 19 of his 42 missionaries.",
+              "sources": [
+                "dacb-roelens"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Against the slave trade",
+          "passages": [
+            {
+              "text": "In 1888 Lavigerie went from capital to capital in Europe to speak against slavery, using what his missionaries had seen. His campaign led to conferences against it in Brussels and Paris.",
+              "sources": [
+                "dacb-lavigerie"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

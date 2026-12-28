@@ -1,0 +1,114 @@
+{
+  "kind": "church",
+  "year": 52,
+  "countries": [
+    "india"
+  ],
+  "tradition": "oriental-orthodox",
+  "photo": "india/kerala-parumala-church",
+  "languages": {
+    "en": {
+      "title": "The Saint Thomas Christians",
+      "names": [
+        "Saint Thomas Christians",
+        "St Thomas Christians",
+        "Thomas Christians"
+      ],
+      "summary": "The old Christian community of Kerala, in south-west India, which traces its faith to the apostle Thomas.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Kerala, south-west India",
+          "sources": [
+            "wcc-malankara"
+          ]
+        },
+        {
+          "label": "Began",
+          "text": "AD 52, by tradition",
+          "sources": [
+            "wcc-malankara",
+            "wcc-mar-thoma"
+          ]
+        },
+        {
+          "label": "Ties by the 3rd century",
+          "text": "The churches of Persia",
+          "sources": [
+            "wcc-malankara"
+          ]
+        },
+        {
+          "label": "Today",
+          "text": "Several churches with one root",
+          "sources": [
+            "wcc-mar-thoma",
+            "wcc-malankara"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The apostle on the coast",
+          "passages": [
+            {
+              "text": "The churches of Kerala tell how the apostle Thomas landed there in AD 52. In twenty years, the story says, he brought several families to faith and set up seven places of worship.",
+              "sources": [
+                "wcc-malankara"
+              ]
+            },
+            {
+              "text": "The date rests on tradition. The link with the churches of the Persian empire, from the 3rd century on, was one of faith and of trade.",
+              "sources": [
+                "wcc-malankara"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The oath at the bent cross",
+          "passages": [
+            {
+              "text": "The Portuguese came in 1498. They made the old church accept the pope, and pressed it to worship in the Latin way.",
+              "sources": [
+                "wcc-malankara",
+                "wcc-mar-thoma"
+              ]
+            },
+            {
+              "text": "In 1653, at a leaning cross in Cochin, the people swore that they would no longer obey the foreign church authorities. The community was divided from then on. One part returned to the Catholic Church, and others turned to the Syrian Orthodox Church of Antioch.",
+              "sources": [
+                "wcc-malankara"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "One root, many branches",
+          "passages": [
+            {
+              "text": "The Malankara Orthodox Syrian Church chose its own head in 1912, but others stayed loyal to the patriarch in Antioch. The two sides went to court, and in 1958 India’s Supreme Court ruled for the Indian head. The quarrel has not fully ended.",
+              "sources": [
+                "wcc-malankara"
+              ]
+            },
+            {
+              "text": "The Mar Thoma Church grew out of a movement for reform that began in 1836. It keeps many eastern customs, and is in full communion with the Anglican churches.",
+              "sources": [
+                "wcc-mar-thoma"
+              ]
+            },
+            {
+              "text": "The Mar Thoma Church, the Church of South India and the Church of North India now work together as the Communion of Churches in India. The churches’ own accounts give its date as 2000 and as 2003.",
+              "sources": [
+                "wcc-mar-thoma",
+                "wcc-csi"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

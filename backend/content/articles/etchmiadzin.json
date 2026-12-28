@@ -1,0 +1,112 @@
+{
+  "kind": "place",
+  "year": 301,
+  "countries": [
+    "armenia"
+  ],
+  "tradition": "oriental-orthodox",
+  "photo": "armenia/echmiadzin-cathedral-choir",
+  "languages": {
+    "en": {
+      "title": "Etchmiadzin",
+      "names": [
+        "Holy Etchmiadzin",
+        "Echmiadzin",
+        "Echmiatsin"
+      ],
+      "summary": "The mother church of the Armenians, founded when their king became a Christian, and still the centre of their church.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Near Yerevan, Armenia",
+          "sources": [
+            "wcc-etchmiadzin"
+          ]
+        },
+        {
+          "label": "Cathedral built",
+          "text": "301 to 303",
+          "sources": [
+            "unesco-echmiatsin"
+          ]
+        },
+        {
+          "label": "Founders",
+          "text": "King Tiridates III and Gregory the Illuminator",
+          "sources": [
+            "unesco-echmiatsin"
+          ]
+        },
+        {
+          "label": "Name means",
+          "text": "The place where the Only-begotten came down",
+          "sources": [
+            "vatican-armenia"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A king and a vision",
+          "passages": [
+            {
+              "text": "The Armenian church counts 301 as the year when Christianity became the religion of the state. King Tiridates III and Gregory the Illuminator are named as the builders of the cathedral.",
+              "sources": [
+                "wcc-etchmiadzin",
+                "unesco-echmiatsin"
+              ]
+            },
+            {
+              "text": "The town was then called Vagharshapat. Tradition says that the Son of God appeared in a vision, that a church was built there, and that the name Etchmiadzin comes from that event.",
+              "sources": [
+                "vatican-armenia",
+                "unesco-echmiatsin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A new shape for a church",
+          "passages": [
+            {
+              "text": "The cathedral has a cross-shaped plan, with a dome in the middle resting on four pillars. UNESCO calls this Armenia’s outstanding gift to Christian building. The idea spread to Byzantium, and from there to central and western Europe.",
+              "sources": [
+                "unesco-echmiatsin"
+              ]
+            },
+            {
+              "text": "Two early neighbours still stand. The church of Saint Hripsime dates from 618, and that of Saint Gayane from 630.",
+              "sources": [
+                "unesco-echmiatsin"
+              ]
+            },
+            {
+              "text": "In the 18th and 19th centuries, several generations of one family of painters, the Hovnatanyans, decorated the inside of the cathedral.",
+              "sources": [
+                "unesco-echmiatsin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The centre of a scattered people",
+          "passages": [
+            {
+              "text": "Etchmiadzin is the Mother See of the Armenian Apostolic Church. Millions of Armenians live outside the country, and for the church the see stands for their unity in faith, language and culture.",
+              "sources": [
+                "wcc-etchmiadzin"
+              ]
+            },
+            {
+              "text": "The church has patriarchs in Jerusalem and Constantinople too. In recent decades it has restored many old churches and monasteries, and its seminary at Etchmiadzin has trained hundreds of deacons.",
+              "sources": [
+                "wcc-etchmiadzin"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

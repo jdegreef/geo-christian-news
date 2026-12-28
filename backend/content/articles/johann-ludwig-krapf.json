@@ -1,0 +1,120 @@
+{
+  "kind": "person",
+  "year": 1810,
+  "countries": [
+    "kenya",
+    "ethiopia",
+    "germany"
+  ],
+  "tradition": "lutheran",
+  "photo": "kenya/mombasa-memorial-cathedral",
+  "languages": {
+    "en": {
+      "title": "Johann Ludwig Krapf",
+      "names": [
+        "Johann Krapf",
+        "J.L. Krapf",
+        "Ludwig Krapf",
+        "Krapf"
+      ],
+      "summary": "The German linguist who began Protestant mission in East Africa, won very few converts, and is remembered as a founder.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1810, near Tübingen, Germany",
+          "sources": [
+            "dacb-krapf"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1881, Kornthal, Germany",
+          "sources": [
+            "dacb-krapf"
+          ]
+        },
+        {
+          "label": "Sent by",
+          "text": "The Church Missionary Society",
+          "sources": [
+            "dacb-krapf"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Work in Ethiopian and East African languages",
+          "sources": [
+            "dacb-krapf"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Turned out of Ethiopia",
+          "passages": [
+            {
+              "text": "Krapf was a Lutheran, trained by the Basel Mission, who went out for the Anglican Church Missionary Society. He worked in Ethiopia from 1837 to 1842. He argued a great deal with priests and scholars, who kept coming back to talk to him.",
+              "sources": [
+                "dacb-krapf"
+              ]
+            },
+            {
+              "text": "He found it hard to value the old church of the country, and could not see why people loved a Bible in Ge’ez that they could not follow. Politics finally closed the door to him.",
+              "sources": [
+                "dacb-krapf"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mombasa",
+          "passages": [
+            {
+              "text": "In 1844 he reached Mombasa, on the coast of what is now Kenya. His wife, Rosina, and their newborn child died there. He then settled at Rabai, a few miles inland, where Johannes Rebmann joined him in 1846.",
+              "sources": [
+                "dacb-krapf",
+                "dacb-rebmann"
+              ]
+            },
+            {
+              "text": "The two became famous for something else. In 1848 Rebmann saw snow on Kilimanjaro, and the next year Krapf saw Mount Kenya. Geographers in Britain who had never been to Africa argued about whether it could be true.",
+              "sources": [
+                "dacb-krapf",
+                "dacb-rebmann"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A man of words",
+          "passages": [
+            {
+              "text": "He studied Swahili, Oromo, Maasai and several other languages, and wrote grammars and dictionaries. He translated much of the Bible into Oromo, and saw an Amharic Old Testament through the press.",
+              "sources": [
+                "dacb-krapf"
+              ]
+            },
+            {
+              "text": "He dreamed of a chain of mission stations from the east coast of Africa to the west. It was never built.",
+              "sources": [
+                "dacb-krapf"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How he is judged",
+          "passages": [
+            {
+              "text": "He made only a handful of converts, and historians disagree about him. One wrote that he was rather impractical, but had vision, tenacity and boundless courage. The Anglican Church of Kenya looks back to him as its founder.",
+              "sources": [
+                "dacb-krapf"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

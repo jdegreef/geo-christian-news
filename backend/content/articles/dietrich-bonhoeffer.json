@@ -1,0 +1,110 @@
+{
+  "kind": "person",
+  "year": 1906,
+  "countries": [
+    "germany"
+  ],
+  "tradition": "lutheran",
+  "languages": {
+    "en": {
+      "title": "Dietrich Bonhoeffer",
+      "names": [
+        "Bonhoeffer"
+      ],
+      "summary": "The German pastor who said that grace is costly, joined the resistance to Hitler, and was hanged a month before the war in Europe ended.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1906",
+          "sources": [
+            "ct-bonhoeffer"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "9 April 1945, Flossenbürg, Germany",
+          "sources": [
+            "ct-bonhoeffer"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Cost of Discipleship, 1937",
+          "sources": [
+            "ct-bonhoeffer"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "The Confessing Church",
+          "sources": [
+            "ct-bonhoeffer"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A different kind of pastor",
+          "passages": [
+            {
+              "text": "Bonhoeffer grew up in a distinguished Berlin family who went to church little. At 14 he told them that he meant to be a minister, and they were not pleased. He graduated from the University of Berlin at 21.",
+              "sources": [
+                "ct-bonhoeffer"
+              ]
+            },
+            {
+              "text": "When Hitler came to power in 1933, many pastors welcomed him. Bonhoeffer did not. He helped to build the Confessing Church, which set out its faith in the Barmen Declaration.",
+              "sources": [
+                "ct-bonhoeffer"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Costly grace",
+          "passages": [
+            {
+              "text": "He trained its pastors in a seminary at Finkenwalde until the secret police closed it in 1937. In the same year he published The Cost of Discipleship, which warned against “cheap grace”: forgiveness without any change of life.",
+              "sources": [
+                "ct-bonhoeffer",
+                "ct-bonhoeffer-barmen"
+              ]
+            },
+            {
+              "text": "In 1939 he was invited to America, where he would have been safe. He soon went home. He would have no right to help rebuild Christian life in Germany, he wrote, if he did not share its trials.",
+              "sources": [
+                "ct-bonhoeffer",
+                "ct-bonhoeffer-barmen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Resistance",
+          "passages": [
+            {
+              "text": "He had been a pacifist. Now he took a post in German military intelligence as a cover, helped Jews to escape to Switzerland, and joined those who were plotting to kill Hitler.",
+              "sources": [
+                "ct-bonhoeffer",
+                "ct-bonhoeffer-barmen"
+              ]
+            },
+            {
+              "text": "He was arrested in April 1943. In prison he cared for other prisoners and wrote letters that became famous after the war. “Only the suffering God can help,” he said in one.",
+              "sources": [
+                "ct-bonhoeffer"
+              ]
+            },
+            {
+              "text": "He was hanged at Flossenbürg with six others. The camp doctor remembered seeing him kneel in prayer beforehand.",
+              "sources": [
+                "ct-bonhoeffer"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

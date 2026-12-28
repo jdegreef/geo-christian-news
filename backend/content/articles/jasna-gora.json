@@ -1,0 +1,102 @@
+{
+  "kind": "place",
+  "year": 1382,
+  "countries": [
+    "poland"
+  ],
+  "tradition": "catholic",
+  "languages": {
+    "en": {
+      "title": "Jasna Góra",
+      "names": [
+        "Jasna Gora",
+        "Częstochowa"
+      ],
+      "summary": "The hilltop shrine at Częstochowa where Poles have brought their joys and troubles for some six hundred years.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Częstochowa, Poland",
+          "sources": [
+            "vatican-jasna-1979"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "A revered image of Mary",
+          "sources": [
+            "vatican-jasna-1979"
+          ]
+        },
+        {
+          "label": "Name means",
+          "text": "Bright Mountain",
+          "sources": [
+            "vatican-warsaw-1979"
+          ]
+        },
+        {
+          "label": "Often called",
+          "text": "The spiritual capital of Poland",
+          "sources": [
+            "vatican-czestochowa"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "An image and a people",
+          "passages": [
+            {
+              "text": "The shrine keeps an image of Mary that is among the best known and most honoured in the world. John Paul II said that the Polish way of praying to her here went back some 600 years, to the time of Queen Hedwig.",
+              "sources": [
+                "vatican-jasna-1979"
+              ]
+            },
+            {
+              "text": "He said that Poles bring the turning points of their lives to Jasna Góra: a choice of work or calling, the birth of a child, a final school exam.",
+              "sources": [
+                "vatican-jasna-1979"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A nation’s vows",
+          "passages": [
+            {
+              "text": "In the 17th century, after a Swedish invasion that is remembered as “the deluge”, King Jan Kazimierz proclaimed Mary to be Queen of Poland. His vows were renewed at Jasna Góra 300 years later, in 1956.",
+              "sources": [
+                "vatican-jasna-1979"
+              ]
+            },
+            {
+              "text": "On 3 May 1966, in the year that marked a thousand years since the baptism of Poland, the bishops gathered here and prayed for the freedom of the church in Poland and in the whole world.",
+              "sources": [
+                "vatican-jasna-1979"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Popes on the hill",
+          "passages": [
+            {
+              "text": "John Paul II came in June 1979, eight months after he was elected, and renewed the bishops’ act. He said that he had carried this “holy habit of the heart” with him from Poland to Rome.",
+              "sources": [
+                "vatican-jasna-1979"
+              ]
+            },
+            {
+              "text": "Pope Francis celebrated Mass near the shrine on 28 July 2016, for the 1,050th anniversary of the baptism of Poland, and called it the spiritual capital of the country.",
+              "sources": [
+                "vatican-czestochowa"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
