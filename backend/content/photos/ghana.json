@@ -15,6 +15,10 @@
       "fr": {
         "alt": "Une cathédrale brune et blanche à deux hautes tours sous un ciel nuageux",
         "caption": "La basilique-cathédrale Saint-Pierre à Kumasi"
+      },
+      "es": {
+        "alt": "Catedral marrón y blanca con dos torres altas bajo un cielo nublado",
+        "caption": "La basílica catedral de San Pedro en Kumasi"
       }
     },
     "focus": "56% 0%"
@@ -35,6 +39,10 @@
       "fr": {
         "alt": "Une église crème avec une tour carrée et un toit pointu rouge foncé",
         "caption": "Christ Church, la cathédrale anglicane de Cape Coast"
+      },
+      "es": {
+        "alt": "Iglesia de color crema con una torre cuadrada y un tejado puntiagudo rojo oscuro",
+        "caption": "Christ Church, la catedral anglicana de Cape Coast"
       }
     }
   },
@@ -54,6 +62,10 @@
       "fr": {
         "alt": "Une longue cathédrale brune avec une tour carrée et des portes bleues, sur une terre rouge",
         "caption": "La cathédrale de Navrongo, dans la région du Haut Ghana oriental"
+      },
+      "es": {
+        "alt": "Catedral larga y marrón con una torre cuadrada y puertas azules, sobre tierra roja",
+        "caption": "La catedral de Navrongo, en la región Alta Oriental de Ghana"
       }
     }
   },
@@ -73,6 +85,10 @@
       "fr": {
         "alt": "Des bancs de bois et des piliers décorés dans une église, face à un autel simple",
         "caption": "L’intérieur de la cathédrale de Navrongo"
+      },
+      "es": {
+        "alt": "Bancos de madera y pilares decorados dentro de una iglesia, frente a un altar sencillo",
+        "caption": "Interior de la catedral de Navrongo"
       }
     }
   },
@@ -92,6 +108,10 @@
       "fr": {
         "alt": "Une église claire au toit vert avec une haute tour carrée au bord d’une route",
         "caption": "L’église méthodiste Wesley à Cape Coast"
+      },
+      "es": {
+        "alt": "Iglesia de color claro con tejado verde y una alta torre cuadrada junto a una carretera",
+        "caption": "La iglesia metodista Wesley en Cape Coast"
       }
     }
   },
@@ -111,6 +131,10 @@
       "fr": {
         "alt": "Une église de pierre aux fenêtres bleues avec une tour pointue jaune et verte",
         "caption": "Une église presbytérienne à Aburi, dans les collines au nord d’Accra"
+      },
+      "es": {
+        "alt": "Iglesia de piedra con ventanas azules y una torre puntiaguda amarilla y verde",
+        "caption": "Una iglesia presbiteriana en Aburi, en las colinas al norte de Acra"
       }
     }
   },
@@ -130,6 +154,10 @@
       "fr": {
         "alt": "Une église crème et brune avec un petit clocher à l’angle d’une rue",
         "caption": "L’église méthodiste d’Elmina"
+      },
+      "es": {
+        "alt": "Iglesia crema y marrón con un pequeño campanario en una esquina",
+        "caption": "La iglesia metodista de Elmina"
       }
     }
   },
@@ -149,6 +177,10 @@
       "fr": {
         "alt": "Une longue église de pierre brun-rouge aux fenêtres en arc avec une tour carrée",
         "caption": "La cathédrale méthodiste Wesley à Accra"
+      },
+      "es": {
+        "alt": "Iglesia larga de piedra marrón rojiza con ventanas en arco y una torre cuadrada",
+        "caption": "La catedral metodista Wesley en Acra"
       }
     }
   },
@@ -168,6 +200,10 @@
       "fr": {
         "alt": "Une église rouge foncé aux bordures blanches avec une haute tour carrée",
         "caption": "La cathédrale méthodiste Wesley à Kumasi"
+      },
+      "es": {
+        "alt": "Iglesia rojo oscuro con bordes blancos y una alta torre cuadrada",
+        "caption": "La catedral metodista Wesley en Kumasi"
       }
     }
   },
@@ -187,6 +223,10 @@
       "fr": {
         "alt": "Une cathédrale crème avec une flèche sur une colline au-dessus des toits",
         "caption": "Saint-François-de-Sales, la cathédrale catholique de Cape Coast"
+      },
+      "es": {
+        "alt": "Catedral de color crema con una aguja puntiaguda en una colina sobre los tejados",
+        "caption": "San Francisco de Sales, la catedral católica de Cape Coast"
       }
     }
   }

@@ -340,5 +340,176 @@
         "source": "vatican-mexico-martyrs"
       }
     ]
+  },
+  "es": {
+    "summary": "El cristianismo llegó a México con la conquista. Los cristianos indígenas lo hicieron suyo, y la fe sobrevivió más tarde a una amarga lucha entre la Iglesia y el Estado. Hoy el país tiene una de las poblaciones cristianas más grandes del mundo.",
+    "chapters": [
+      {
+        "period": "De 1519 a la década de 1540",
+        "title": "Conquista y bautismos en masa",
+        "photo": "mexico-city-santiago-tlatelolco",
+        "passages": [
+          {
+            "text": "Cuatro clérigos llegaron con Hernán Cortés en 1519. En 1524 llegaron doce franciscanos para predicar, dirigidos por Martín de Valencia. Eran pocos, y al principio no conocían las lenguas.",
+            "sources": [
+              "mx-lengua"
+            ]
+          },
+          {
+            "text": "Millones de indígenas fueron bautizados en los años posteriores a la conquista. Los frailes lo llamaron una gran conversión a Dios. El historiador Ryan Crewe dice que las causas fueron varias: las alianzas con los gobernantes, la destrucción violenta de la antigua religión y la esperanza de que las misiones protegieran a la gente de la esclavitud y de los colonos españoles.",
+            "sources": [
+              "mx-colon"
+            ]
+          },
+          {
+            "text": "Los cristianos indígenas hicieron gran parte de la enseñanza, como intérpretes y ayudantes. Algunos confesaban sus pecados con dibujos pintados. Todavía se conservan catecismos en imágenes hechos para enseñar.",
+            "sources": [
+              "mx-lengua"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1531",
+        "title": "Juan Diego y Guadalupe",
+        "photo": "mexico-city-guadalupe-church",
+        "passages": [
+          {
+            "text": "Según la tradición, María se apareció en diciembre de 1531 a Juan Diego, un cristiano del pueblo chichimeca, en el Tepeyac, cerca de la Ciudad de México. El relato indígena más antiguo, el Nican Mopohua, se escribió en náhuatl en 1556.",
+            "sources": [
+              "vatican-juan-diego"
+            ]
+          },
+          {
+            "text": "La imagen que se guarda en el santuario muestra a una mujer con rasgos y vestido indígenas. Se sabe poco de la vida de Juan Diego antes de su conversión. Fue declarado santo en 2002.",
+            "sources": [
+              "vatican-juan-diego"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1524 a 1585",
+        "title": "¿La lengua de quién?",
+        "photo": "puebla-chapel-of-the-rosary",
+        "passages": [
+          {
+            "text": "Los líderes de la Iglesia tuvieron que elegir en qué lengua enseñar. Martín de Valencia quiso primero que todos aprendieran español. En 1532 ya elogiaba a los frailes que predicaban en las lenguas del pueblo.",
+            "sources": [
+              "mx-lengua"
+            ]
+          },
+          {
+            "text": "Tres concilios de obispos, en 1555, 1565 y 1585, dijeron a los sacerdotes que aprendieran las lenguas locales, y admitieron también el español. Así, las dos cosas convivieron en la Iglesia. También querían que indígenas cristianos de confianza enseñaran donde no había sacerdote.",
+            "sources": [
+              "mx-lengua"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1821 a 1930",
+        "title": "Nueva nación, nuevas Iglesias",
+        "photo": "mexico-city-methodist-church",
+        "passages": [
+          {
+            "text": "México se independizó en 1821. Las misiones protestantes llegaron más tarde, en el siglo XIX.",
+            "sources": [
+              "wcc-mexico"
+            ]
+          },
+          {
+            "text": "Un mexicano empezó la obra metodista. Se convirtió en Estados Unidos y volvió a casa en 1871 para compartir su fe. En 1873 lo siguieron misioneros. La Iglesia Metodista de México se gobierna a sí misma desde 1930.",
+            "sources": [
+              "wcc-methodist-mexico"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1926 a 1938",
+        "title": "La Iglesia y el Estado en guerra",
+        "passages": [
+          {
+            "text": "Los gobiernos posteriores a la Revolución mexicana se propusieron quebrar el poder de la Iglesia católica. Se detuvo o expulsó a sacerdotes, se cerraron iglesias y se quemaron imágenes.",
+            "sources": [
+              "mx-martyrs"
+            ]
+          },
+          {
+            "text": "Muchos católicos se levantaron en armas en la Guerra Cristera, de 1926 a 1929. Los historiadores todavía no se ponen de acuerdo sobre sus causas. Unos señalan la fe, y otros los intereses materiales y políticos.",
+            "sources": [
+              "mx-martyrs",
+              "mx-cris"
+            ]
+          },
+          {
+            "text": "Hubo violencia de ambos lados. En la década de 1930 un sacerdote fue asesinado delante de unos niños que habían ido a una clase de catecismo. Militantes católicos, por su parte, lincharon a personas y mataron a maestros rurales.",
+            "sources": [
+              "mx-martyrs"
+            ]
+          },
+          {
+            "text": "Después de 1929 los obispos rechazaron abiertamente la violencia. Muchos sacerdotes y laicos habían elegido siempre otros caminos, como las misas secretas, las peticiones y las campañas de mujeres y jóvenes.",
+            "sources": [
+              "mx-martyrs"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1979 a hoy",
+        "title": "Un país cristiano que cambia",
+        "photo": "oaxaca-santo-domingo",
+        "passages": [
+          {
+            "text": "Juan Pablo II celebró la misa en la basílica de Guadalupe en 1979. En 2000 declaró santos a Cristóbal Magallanes y a 24 compañeros. Eran 22 sacerdotes y tres laicos, asesinados en las persecuciones de principios del siglo XX.",
+            "sources": [
+              "vatican-guadalupe",
+              "vatican-mexico-martyrs"
+            ]
+          },
+          {
+            "text": "México tenía unos 113 millones de cristianos en 2020, la tercera cifra más alta del mundo.",
+            "sources": [
+              "pew-global-change"
+            ]
+          },
+          {
+            "text": "En el censo de 2020 el 77,7 % de las personas eran católicas y el 11,2 % protestantes o evangélicas. La Iglesia presbiteriana es la Iglesia protestante más grande, y existe una Unión de Iglesias Evangélicas Indígenas.",
+            "sources": [
+              "census-mexico-2020",
+              "wcc-mexico"
+            ]
+          },
+          {
+            "text": "En 2016 se esperaba que el papa Francisco autorizara el uso de las lenguas indígenas en la misa, casi 500 años después de que los primeros frailes empezaran a aprenderlas.",
+            "sources": [
+              "mx-pew"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Martín de Valencia",
+        "years": "",
+        "text": "Dirigió a los primeros doce franciscanos a México en 1524.",
+        "source": "mx-lengua"
+      },
+      {
+        "name": "Juan Diego",
+        "years": "De 1474 a 1548",
+        "text": "Un cristiano indígena cuya historia está en el corazón del santuario de Guadalupe.",
+        "source": "vatican-juan-diego"
+      },
+      {
+        "name": "Cristóbal Magallanes",
+        "years": "",
+        "text": "Un sacerdote asesinado en las persecuciones de principios del siglo XX, y declarado santo en 2000 junto con otros 24.",
+        "source": "vatican-mexico-martyrs"
+      }
+    ]
   }
 }

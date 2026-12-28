@@ -513,5 +513,262 @@
         "source": "dacb-gudina"
       }
     ]
+  },
+  "es": {
+    "summary": "Una de las naciones cristianas más antiguas del mundo. Sus reyes se hicieron cristianos en el siglo cuarto, y su Iglesia ha sobrevivido a la invasión, la ocupación y la revolución.",
+    "chapters": [
+      {
+        "period": "Siglo IV",
+        "title": "Un reino se hace cristiano",
+        "passages": [
+          {
+            "text": "La Iglesia ortodoxa etíope recuerda al funcionario bautizado por Felipe en Hechos 8 como el primero que llevó la fe a su tierra. Esta es la tradición de la Iglesia, y no hay ningún otro testimonio de ello.",
+            "sources": [
+              "eotc-origins"
+            ]
+          },
+          {
+            "text": "El primer cristiano que podemos situar en la historia es Frumencio, de Tiro. Lo llevaron de niño a la corte de Aksum y más tarde fue a Alejandría, donde el obispo Atanasio lo hizo primer obispo de Aksum.",
+            "sources": [
+              "dacb-frumentius"
+            ]
+          },
+          {
+            "text": "Se conserva una carta de la época. Hacia 356 el emperador romano Constancio escribió a Ezana y Sazana, los gobernantes de Aksum. Quería que enviaran a Frumencio a Egipto para ser examinado, porque Atanasio era su adversario.",
+            "sources": [
+              "npnf-constantius",
+              "aethiopica-ezana"
+            ]
+          },
+          {
+            "text": "Las monedas del rey Ezana cuentan la misma historia. Algunas llevan una media luna y un disco, signos de la antigua religión, y otras una cruz.",
+            "sources": [
+              "aethiopica-ezana"
+            ]
+          },
+          {
+            "text": "Se debate cómo ocurrió el cambio. Muchos estudiosos aceptan el relato del escritor romano Rufino, en el que el rey fue el primero. Un estudio de 2025 sostiene que Rufino escribió mucho después y muy lejos, y que los testimonios de la propia Aksum deberían pesar más.",
+            "sources": [
+              "aethiopica-ezana"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Siglos V al XV",
+        "title": "Monjes, libros e iglesias de roca",
+        "photo": "lalibela-courtyard",
+        "passages": [
+          {
+            "text": "La tradición etíope habla de nueve santos que llegaron del extranjero hacia 480 y difundieron la fe.",
+            "sources": [
+              "eotc-origins"
+            ]
+          },
+          {
+            "text": "Los Evangelios de Garima muestran lo pronto que la Iglesia tuvo libros propios. Las pruebas fechan el pergamino de estos dos evangeliarios ilustrados entre los siglos IV y VII, más antiguo de lo que se creía.",
+            "sources": [
+              "aethiopica-bible"
+            ]
+          },
+          {
+            "text": "En Lalibela se tallaron once iglesias en la roca maciza. La tradición dice que el rey Lalibela las hizo como una nueva Jerusalén, para los peregrinos que ya no podían llegar a la antigua. Investigaciones recientes sugieren que surgieron de una práctica local más antigua de tallar en la roca.",
+            "sources": [
+              "unesco-lalibela",
+              "antiquity-lalibela"
+            ]
+          },
+          {
+            "text": "A finales del siglo XIII el monje Tekle Haymanot fundó un monasterio en Shewa. Con el nombre de Debre Libanos, llegó a ser el centro cristiano más influyente del país.",
+            "sources": [
+              "dacb-tekle",
+              "dacb-tekle-d"
+            ]
+          },
+          {
+            "text": "En el siglo XV el emperador Zara Yaqob dirigió el primer esfuerzo organizado para difundir la fe desde Tekle Haymanot. También fue duro. Castigaba con la muerte la adoración de ídolos, incluso en su propia familia.",
+            "sources": [
+              "dacb-zara",
+              "dacb-zara-b"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1529 a 1632",
+        "title": "La guerra, y un conflicto con Roma",
+        "passages": [
+          {
+            "text": "Desde la década de 1520 el líder musulmán Ahmad ibn Ibrahim, conocido como Gragn, hizo la guerra al reino cristiano. En todas las partes del país se destruyeron iglesias y monasterios, donde se guardaban los libros del reino.",
+            "sources": [
+              "dacb-enbaqom"
+            ]
+          },
+          {
+            "text": "La guerra duró hasta la muerte de Ahmad en 1543.",
+            "sources": [
+              "antiquity-medieval",
+              "dacb-enbaqom"
+            ]
+          },
+          {
+            "text": "También llegaron misioneros jesuitas. El emperador Susenyos se hizo católico, y en 1622 hizo de esa la religión del Estado. Estallaron rebeliones.",
+            "sources": [
+              "dacb-susenyos",
+              "brill-jesuits-ethiopia"
+            ]
+          },
+          {
+            "text": "El 24 de junio de 1632 Susenyos abandonó el intento y restauró la fe ortodoxa. Murió ese septiembre. Su hijo Fasilides fue emperador y expulsó a los jesuitas.",
+            "sources": [
+              "dacb-susenyos",
+              "dacb-fasilides",
+              "brill-jesuits-ethiopia"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Siglo XIX",
+        "title": "La Biblia en las lenguas del pueblo",
+        "passages": [
+          {
+            "text": "La Biblia de la Iglesia estaba en ge’ez, que pocos podían entender. En El Cairo, a principios del siglo XIX, un etíope llamado Abu Rumi la tradujo entera al amárico. La Biblia completa se imprimió en 1840.",
+            "sources": [
+              "dacb-abu-rumi"
+            ]
+          },
+          {
+            "text": "Onesimos Nesib había sido esclavizado de niño y después liberado. Con Aster Ganno, que conocía la lengua y sus dichos mucho mejor que él, puso la Biblia en oromo. Se imprimió en 1899.",
+            "sources": [
+              "dacb-onesimos",
+              "lwf-pentecostal-dialogue"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1936 a 1941",
+        "title": "Bajo la ocupación italiana",
+        "photo": "debre-libanos-cross",
+        "passages": [
+          {
+            "text": "Italia invadió el país en 1935. El Abuna Petros, un obispo, se unió a la resistencia y fue capturado durante un ataque a Adís Abeba en julio de 1936. Fue juzgado en público y fusilado.",
+            "sources": [
+              "dacb-petros"
+            ]
+          },
+          {
+            "text": "En mayo de 1937 tropas italianas atacaron el monasterio de Debre Libanos, por orden del mariscal Graziani de ejecutar a todos sus monjes. El historiador Ian Campbell calcula que entre 1200 y 1600 monjes, sacerdotes y peregrinos fueron fusilados en un lugar, y cientos más en otro unos días después.",
+            "sources": [
+              "lrb-debre-libanos",
+              "aethiopica-debre-libanos"
+            ]
+          },
+          {
+            "text": "En el sur, los misioneros extranjeros tuvieron que dejar Wolaitta en abril de 1937. La joven Iglesia de allí tenía 49 miembros bautizados.",
+            "sources": [
+              "dacb-dubala"
+            ]
+          },
+          {
+            "text": "Dirigida por etíopes que fueron golpeados y encarcelados por ello, esa Iglesia creció. Los misioneros habían dejado unos 100 creyentes bautizados en Wolaitta. Al volver encontraron unos 10 000 en todo el sur.",
+            "sources": [
+              "dacb-wandaro",
+              "iirf-overcomers"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1959 a 1991",
+        "title": "Un patriarca, y luego una revolución",
+        "passages": [
+          {
+            "text": "Durante unos dieciséis siglos el obispo principal de Etiopía fue enviado desde Egipto. Los primeros obispos etíopes fueron consagrados a finales de la década de 1920, cuatro o cinco según distintos relatos. En 1959 el Abuna Basilios fue el primer patriarca etíope.",
+            "sources": [
+              "eotc-hierarchy",
+              "dacb-petros"
+            ]
+          },
+          {
+            "text": "En 1974 un consejo militar, el Derg, derrocó al emperador Haile Selassie. El patriarca Teófilos fue detenido en 1976 y asesinado en 1979. Durante años nadie supo dónde ni cómo había muerto.",
+            "sources": [
+              "dacb-tewoflos"
+            ]
+          },
+          {
+            "text": "Gudina Tumsa dirigía la Iglesia Mekane Yesus, que es luterana. Amigos del extranjero le ofrecieron ayuda para escapar. Se quedó con su Iglesia y fue asesinado en julio de 1979.",
+            "sources": [
+              "dacb-gudina"
+            ]
+          },
+          {
+            "text": "Muchas iglesias protestantes fueron cerradas. La Iglesia Meserete Kristos, que es menonita, tenía unos 5000 miembros cuando sus 14 iglesias fueron cerradas en 1982. Sus líderes pasaron años en prisión.",
+            "sources": [
+              "iirf-overcomers",
+              "ct-ethiopia-1985"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1991 a hoy",
+        "title": "Divididos y reconciliados",
+        "photo": "lalibela-priest",
+        "passages": [
+          {
+            "text": "Cuando cayó el Derg en 1991, el patriarca ortodoxo, Abune Merkorios, se exilió y la Iglesia se dividió. Las dos partes se reconciliaron en julio de 2018 y acordaron que él regresaría.",
+            "sources": [
+              "wcc-ethiopia-schism"
+            ]
+          },
+          {
+            "text": "Las Iglesias protestantes han crecido rápido. En 2016 Mekane Yesus informó de casi 7,9 millones de miembros, lo que la hacía la Iglesia más grande de la Federación Luterana Mundial.",
+            "sources": [
+              "lwf-mekane-yesus"
+            ]
+          },
+          {
+            "text": "Etiopía tenía unos 73 millones de cristianos en 2020, la octava cifra más alta de todos los países.",
+            "sources": [
+              "pew-global-change"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Frumencio",
+        "years": "Siglo IV",
+        "text": "Llevado a Aksum de niño, fue su primer obispo. Los etíopes lo llaman Abba Salama, Revelador de la Luz.",
+        "source": "dacb-frumentius"
+      },
+      {
+        "name": "Tekle Haymanot",
+        "years": "Siglo XIII",
+        "text": "El monje cuyo monasterio llegó a ser Debre Libanos. Gran parte del relato de su vida es leyenda.",
+        "source": "dacb-tekle"
+      },
+      {
+        "name": "Aster Ganno",
+        "years": "De 1874 a 1964",
+        "text": "Una mujer oromo que reunió las palabras y los dichos en que se apoyó la primera Biblia en oromo.",
+        "source": "dacb-onesimos"
+      },
+      {
+        "name": "Abuna Petros",
+        "years": "De 1882 a 1936",
+        "text": "El obispo fusilado por fuerzas italianas en Adís Abeba, recordado como mártir.",
+        "source": "dacb-petros"
+      },
+      {
+        "name": "Gudina Tumsa",
+        "years": "De 1929 a 1979",
+        "text": "El líder luterano que se negó a dejar Etiopía bajo el Derg y fue asesinado.",
+        "source": "dacb-gudina"
+      }
+    ]
   }
 }

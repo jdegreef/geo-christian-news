@@ -15,6 +15,10 @@
       "fr": {
         "alt": "Vieille église de pierre à deux tours au-dessus de ruines anciennes et d’herbe verte",
         "caption": "L’église de Santiago Tlatelolco à Mexico"
+      },
+      "es": {
+        "alt": "Antigua iglesia de piedra con dos torres sobre ruinas antiguas y hierba verde",
+        "caption": "La iglesia de Santiago Tlatelolco en la Ciudad de México"
       }
     }
   },
@@ -34,6 +38,10 @@
       "fr": {
         "alt": "Un prêtre en chasuble dorée porte une haute palme devant une foule",
         "caption": "Des prêtres arrivent pour la messe des Rameaux à Orizaba"
+      },
+      "es": {
+        "alt": "Sacerdote con vestidura dorada que lleva una palma alta ante una multitud",
+        "caption": "Sacerdotes llegan a la misa del Domingo de Ramos en Orizaba"
       }
     }
   },
@@ -53,6 +61,10 @@
       "fr": {
         "alt": "Cathédrale de pierre sombre à deux hauts clochers, sur une place",
         "caption": "La cathédrale de Puebla, au Mexique"
+      },
+      "es": {
+        "alt": "Catedral de piedra oscura con dos campanarios altos en una plaza",
+        "caption": "La catedral de Puebla, en México"
       }
     }
   },
@@ -72,6 +84,10 @@
       "fr": {
         "alt": "Des familles vues de dos, debout dans une église aux arcs blancs",
         "caption": "Le dimanche des Rameaux dans la cathédrale San Juan Bautista à Tuxtepec, dans l’Oaxaca"
+      },
+      "es": {
+        "alt": "Familias vistas de espaldas, de pie en una iglesia con arcos blancos",
+        "caption": "Domingo de Ramos en la catedral de San Juan Bautista en Tuxtepec, Oaxaca"
       }
     }
   },
@@ -91,6 +107,10 @@
       "fr": {
         "alt": "Intérieur d’église avec un haut autel doré et des murs sculptés",
         "caption": "L’intérieur de l’église Santo Domingo de Guzmán à Oaxaca"
+      },
+      "es": {
+        "alt": "Interior de una iglesia con un alto altar dorado y paredes talladas",
+        "caption": "Interior de la iglesia de Santo Domingo de Guzmán en Oaxaca"
       }
     }
   },
@@ -110,6 +130,10 @@
       "fr": {
         "alt": "Intérieur d’église simple avec une grande croix de bois sur un mur clair",
         "caption": "L’intérieur de l’église méthodiste El Buen Pastor à Mexico"
+      },
+      "es": {
+        "alt": "Interior sencillo de una iglesia con una gran cruz de madera en una pared clara",
+        "caption": "Interior de la iglesia metodista El Buen Pastor en la Ciudad de México"
       }
     }
   },
@@ -129,6 +153,10 @@
       "fr": {
         "alt": "Église blanche avec des palmiers et une statue de Marie sur le toit",
         "caption": "L’église de l’Immaculée-Conception à Isla Mujeres"
+      },
+      "es": {
+        "alt": "Iglesia blanca con palmeras y una estatua de María en el tejado",
+        "caption": "La iglesia de la Inmaculada Concepción en Isla Mujeres"
       }
     }
   },
@@ -148,6 +176,10 @@
       "fr": {
         "alt": "Des personnes sur des bancs de bois dans une église aux hautes fenêtres et aux fleurs blanches",
         "caption": "L’intérieur de l’église Notre-Dame de Guadalupe à Mexico"
+      },
+      "es": {
+        "alt": "Personas en bancos de madera en una iglesia con ventanas altas y flores blancas",
+        "caption": "Interior de la iglesia de Nuestra Señora de Guadalupe en la Ciudad de México"
       }
     }
   },
@@ -167,6 +199,10 @@
       "fr": {
         "alt": "Long intérieur d’église au plafond peint en bleu et or",
         "caption": "L’intérieur de l’église paroissiale Sainte-Claire d’Assise à Puebla"
+      },
+      "es": {
+        "alt": "Interior largo de una iglesia con techo pintado de azul y oro",
+        "caption": "Interior de la parroquia de Santa Clara de Asís en Puebla"
       }
     }
   },
@@ -186,6 +222,10 @@
       "fr": {
         "alt": "Chapelle rouge et blanche au dôme carrelé",
         "caption": "La chapelle du Rosaire à Puebla"
+      },
+      "es": {
+        "alt": "Capilla roja y blanca con una cúpula de azulejos",
+        "caption": "La capilla del Rosario en Puebla"
       }
     }
   },
@@ -205,6 +245,10 @@
       "fr": {
         "alt": "Intérieur d’église moderne aux murs inclinés et aux vitraux",
         "caption": "L’intérieur de l’église Notre-Dame de Lourdes à Mexico"
+      },
+      "es": {
+        "alt": "Interior moderno de una iglesia con paredes inclinadas y vitrales",
+        "caption": "Interior de la iglesia de Nuestra Señora de Lourdes en la Ciudad de México"
       }
     }
   },
@@ -224,6 +268,10 @@
       "fr": {
         "alt": "Église rouge et blanche avec une tour pointue derrière des arbres",
         "caption": "La Première Église baptiste Dios es Amor à Aguascalientes"
+      },
+      "es": {
+        "alt": "Iglesia roja y blanca con una torre puntiaguda detrás de árboles",
+        "caption": "La Primera Iglesia Bautista Dios es Amor en Aguascalientes"
       }
     }
   },
@@ -243,6 +291,10 @@
       "fr": {
         "alt": "Volcan au sommet enneigé au-dessus de champs et de pins",
         "caption": "Le volcan Popocatépetl"
+      },
+      "es": {
+        "alt": "Volcán con la cima nevada sobre campos y pinos",
+        "caption": "El volcán Popocatépetl"
       }
     }
   },
@@ -262,6 +314,10 @@
       "fr": {
         "alt": "Des maisons colorées couvrent une colline au-dessus d’une route sinueuse",
         "caption": "Des maisons à Guanajuato"
+      },
+      "es": {
+        "alt": "Casas de colores que cubren una ladera sobre un camino sinuoso",
+        "caption": "Casas en Guanajuato"
       }
     }
   }

@@ -15,6 +15,10 @@
       "fr": {
         "alt": "Des enfants traversent un terrain vert devant une grande église moderne au toit de tuiles très pentu",
         "caption": "La cathédrale du Sacré-Cœur à Kericho"
+      },
+      "es": {
+        "alt": "Niños cruzan un campo verde frente a una gran iglesia moderna con un tejado empinado",
+        "caption": "La catedral del Sagrado Corazón en Kericho"
       }
     },
     "focus": "85% 30%"
@@ -35,6 +39,10 @@
       "fr": {
         "alt": "Un centre-ville aux hauts immeubles, avec une longue église basse au premier plan",
         "caption": "La basilique de la Sainte-Famille au centre de Nairobi"
+      },
+      "es": {
+        "alt": "Centro de una ciudad con edificios altos y una iglesia larga y baja delante",
+        "caption": "La basílica de la Sagrada Familia, en el centro de Nairobi"
       }
     }
   },
@@ -54,6 +62,10 @@
       "fr": {
         "alt": "Des rangées de bancs mènent à un haut vitrail coloré dans une église lumineuse",
         "caption": "L’intérieur de la basilique de la Sainte-Famille à Nairobi"
+      },
+      "es": {
+        "alt": "Hileras de bancos llevan a un alto vitral en una iglesia luminosa",
+        "caption": "Interior de la basílica de la Sagrada Familia en Nairobi"
       }
     }
   },
@@ -73,6 +85,10 @@
       "fr": {
         "alt": "Une cathédrale blanche et jaune avec un dôme doré et de petites tours",
         "caption": "La Mombasa Memorial Cathedral, une église anglicane"
+      },
+      "es": {
+        "alt": "Catedral blanca y amarilla con una cúpula dorada y torres pequeñas",
+        "caption": "La Mombasa Memorial Cathedral, una iglesia anglicana"
       }
     }
   },
@@ -92,6 +108,10 @@
       "fr": {
         "alt": "Une cathédrale de pierre grise à deux tours derrière des arbres verts",
         "caption": "La cathédrale du Saint-Esprit, une église catholique à Mombasa"
+      },
+      "es": {
+        "alt": "Catedral de piedra gris con dos torres detrás de árboles verdes",
+        "caption": "La catedral del Espíritu Santo, una iglesia católica en Mombasa"
       }
     }
   },
@@ -111,6 +131,10 @@
       "fr": {
         "alt": "Une église de pierre basse au toit pentu avec une fenêtre en ogive",
         "caption": "L’église anglicane Saint-Pierre à Nyeri"
+      },
+      "es": {
+        "alt": "Iglesia baja de piedra con un tejado empinado y una ventana apuntada",
+        "caption": "La iglesia anglicana de San Pedro en Nyeri"
       }
     }
   },
@@ -130,6 +154,10 @@
       "fr": {
         "alt": "Une petite église de pierre avec une fenêtre ronde et des portes bleu pâle",
         "caption": "Une petite église presbytérienne à la ferme de Ndarugo"
+      },
+      "es": {
+        "alt": "Pequeña iglesia de piedra con una ventana redonda y puertas celestes",
+        "caption": "Una pequeña iglesia presbiteriana en la finca Ndarugo"
       }
     }
   },
@@ -149,6 +177,10 @@
       "fr": {
         "alt": "Une église au toit rouge avec une petite tour, parmi des palmiers et des marches",
         "caption": "La cathédrale anglicane Saint-Pierre à Voi"
+      },
+      "es": {
+        "alt": "Iglesia con tejado rojo y una torre pequeña entre palmeras y escalones",
+        "caption": "La catedral anglicana de San Pedro en Voi"
       }
     }
   },
@@ -168,6 +200,10 @@
       "fr": {
         "alt": "Une église moderne et sombre aux larges toits inclinés avec une haute tour",
         "caption": "L’église de la Consolata à Nairobi"
+      },
+      "es": {
+        "alt": "Iglesia moderna oscura con amplios tejados inclinados y una torre alta",
+        "caption": "La iglesia de la Consolata en Nairobi"
       }
     }
   },
@@ -187,6 +223,10 @@
       "fr": {
         "alt": "Une église de briques à l’entrée blanche, derrière des voitures dans une rue mouillée",
         "caption": "Sainte-Thérèse-de-Lisieux, la cathédrale catholique de Kisumu"
+      },
+      "es": {
+        "alt": "Iglesia de ladrillo con una puerta blanca detrás de autos en una calle mojada",
+        "caption": "Santa Teresa de Lisieux, la catedral católica de Kisumu"
       }
     }
   }

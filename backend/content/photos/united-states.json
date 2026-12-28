@@ -15,6 +15,10 @@
       "fr": {
         "alt": "Église en adobe à deux clochers sous un ciel bleu",
         "caption": "L’église de la mission San Francisco de Asís à Ranchos de Taos, au Nouveau-Mexique"
+      },
+      "es": {
+        "alt": "Iglesia de adobe con dos campanarios bajo un cielo azul",
+        "caption": "La iglesia de la misión de San Francisco de Asís en Ranchos de Taos, Nuevo México"
       }
     },
     "focus": "82% 50%"
@@ -35,6 +39,10 @@
       "fr": {
         "alt": "Une grande assemblée face à une scène vivement éclairée",
         "caption": "Un culte à la Lakewood Church, aux États-Unis"
+      },
+      "es": {
+        "alt": "Gran congregación frente a un escenario muy iluminado",
+        "caption": "Un culto en la Lakewood Church, en Estados Unidos"
       }
     }
   },
@@ -54,6 +62,10 @@
       "fr": {
         "alt": "Une assemblée devant une iconostase dorée dans une église peinte en bleu",
         "caption": "Une liturgie du dimanche à la cathédrale orthodoxe Sainte-Marie de Minneapolis"
+      },
+      "es": {
+        "alt": "Congregación ante un iconostasio dorado en una iglesia pintada de azul",
+        "caption": "Una liturgia dominical en la catedral ortodoxa de Santa María en Mineápolis"
       }
     }
   },
@@ -73,6 +85,10 @@
       "fr": {
         "alt": "Un prêtre dépose des cendres sur le front d’une femme en plein air",
         "caption": "Une église épiscopale propose l’imposition des cendres en plein air, en Floride"
+      },
+      "es": {
+        "alt": "Sacerdote que pone ceniza en la frente de una mujer al aire libre",
+        "caption": "Una iglesia episcopal ofrece la ceniza al aire libre en Florida"
       }
     }
   },
@@ -92,6 +108,10 @@
       "fr": {
         "alt": "Des bénévoles en chemises et casquettes jaunes remuent de grandes marmites de ragoût sous une tente",
         "caption": "Des bénévoles baptistes préparent du ragoût pour des repas à Galveston, au Texas"
+      },
+      "es": {
+        "alt": "Voluntarios con camisas y gorras amarillas remueven grandes ollas de guiso bajo una carpa",
+        "caption": "Voluntarios bautistas preparan un guiso para dar comidas en Galveston, Texas"
       }
     }
   },
@@ -111,6 +131,10 @@
       "fr": {
         "alt": "Un pasteur en robe noire et étole verte parle devant un chœur",
         "caption": "Un pasteur prêche dans une église méthodiste unie à Signal Mountain, dans le Tennessee"
+      },
+      "es": {
+        "alt": "Pastor con toga negra y estola verde que habla delante de un coro",
+        "caption": "Un pastor predica en una iglesia metodista unida en Signal Mountain, Tennessee"
       }
     }
   },
@@ -130,6 +154,10 @@
       "fr": {
         "alt": "Église pleine avec des bougies, des couronnes et un autel doré",
         "caption": "La veille de Noël à l’église St. James de New York"
+      },
+      "es": {
+        "alt": "Iglesia llena con velas, coronas y un altar dorado",
+        "caption": "Nochebuena en la iglesia de Santiago en la ciudad de Nueva York"
       }
     }
   },
@@ -149,6 +177,10 @@
       "fr": {
         "alt": "Intérieur d’église avec des bancs de bois, une allée en damier et une abside peinte en bleu",
         "caption": "L’intérieur de l’église catholique St. Andrew à Roanoke, en Virginie"
+      },
+      "es": {
+        "alt": "Interior de una iglesia con bancos de madera, pasillo a cuadros y un ábside pintado de azul",
+        "caption": "Interior de la iglesia católica de San Andrés en Roanoke, Virginia"
       }
     }
   },
@@ -168,6 +200,10 @@
       "fr": {
         "alt": "Petite église de bois blanche avec un clocher et une croix",
         "caption": "L’église luthérienne Grace Rocky Hill à Woodsboro, dans le Maryland"
+      },
+      "es": {
+        "alt": "Pequeña iglesia blanca de madera con campanario y cruz",
+        "caption": "La iglesia luterana Grace Rocky Hill en Woodsboro, Maryland"
       }
     }
   },
@@ -187,6 +223,10 @@
       "fr": {
         "alt": "Une assemblée assise dans une église blanche aux murs peints",
         "caption": "Un office des Rameaux à l’abbaye Saint-Joseph, en Louisiane"
+      },
+      "es": {
+        "alt": "Congregación sentada en una iglesia blanca con paredes pintadas",
+        "caption": "Un culto del Domingo de Ramos en la abadía de San José, en Luisiana"
       }
     }
   },
@@ -206,6 +246,10 @@
       "fr": {
         "alt": "Grand bâtiment de bois jaune à trois tours avec une croix blanche",
         "caption": "Le Great Auditorium d’Ocean Grove, dans le New Jersey"
+      },
+      "es": {
+        "alt": "Gran edificio amarillo de madera con tres torres y una cruz blanca",
+        "caption": "El Great Auditorium en Ocean Grove, Nueva Jersey"
       }
     }
   },
@@ -225,6 +269,10 @@
       "fr": {
         "alt": "Un pont suspendu éclairé au-dessus d’un fleuve la nuit",
         "caption": "Le pont de Brooklyn la nuit à New York"
+      },
+      "es": {
+        "alt": "Puente colgante iluminado sobre un río, de noche",
+        "caption": "El puente de Brooklyn de noche en Nueva York"
       }
     }
   },
@@ -244,6 +292,10 @@
       "fr": {
         "alt": "Une rangée de maisons de bois peintes devant les immeubles d’une ville",
         "caption": "Alamo Square à San Francisco, en Californie"
+      },
+      "es": {
+        "alt": "Hilera de casas de madera pintadas ante los rascacielos de una ciudad",
+        "caption": "Alamo Square en San Francisco, California"
       }
     }
   }

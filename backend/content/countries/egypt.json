@@ -419,6 +419,178 @@
           "text": "Priez pour un gouvernement sage et juste, pour l’égalité devant la loi et pour l’unité entre les Églises."
         }
       ]
+    },
+    "es": {
+      "name": "Egipto",
+      "finished": false,
+      "other_names": ["Egypt", "egipcio", "egipcia", "egipcios", "coptos", "copto", "copta"],
+      "headline": "Una de las Iglesias más antiguas del mundo, y una minoría en su tierra",
+      "summary": "Según la tradición, san Marcos fundó la Iglesia en Egipto. La mayoría de los cristianos aquí son ortodoxos coptos. Los recuentos de su número varían mucho, desde cerca del 5 % de la población hasta el 10 % o más.",
+      "history": [
+        {
+          "label": "Siglo I",
+          "text": "Según la tradición, san Marcos funda la Iglesia en Egipto.",
+          "source": "wcc-coptic"
+        },
+        {
+          "label": "Siglo II",
+          "text": "Panteno dirige una famosa escuela cristiana en Alejandría.",
+          "source": "dacb-pantaenus"
+        },
+        {
+          "label": "Hacia 294",
+          "text": "Antonio se va a vivir a solas con Dios en el desierto, cerca del mar Rojo.",
+          "topics": ["worship"],
+          "source": "dacb-anthony"
+        },
+        {
+          "label": "328",
+          "text": "Atanasio es nombrado obispo de Alejandría. Dedica su vida a defender la verdad de que Jesús es plenamente Dios.",
+          "source": "dacb-athanasius"
+        },
+        {
+          "label": "346",
+          "text": "Muere Pacomio. Más de 5000 monjes viven en las comunidades que inició.",
+          "topics": ["worship"],
+          "source": "dacb-pachomius"
+        },
+        {
+          "label": "527",
+          "text": "El emperador Justiniano funda un monasterio en el monte Sinaí.",
+          "source": "dacb-catherine"
+        },
+        {
+          "label": "642",
+          "text": "Ejércitos árabes conquistan Egipto. Largos períodos de paz se ven interrumpidos por tiempos de persecución.",
+          "topics": ["persecution", "neighbours"],
+          "source": "wcc-coptic"
+        },
+        {
+          "label": "1854",
+          "text": "Misioneros estadounidenses inician lo que llega a ser la Iglesia Evangélica Presbiteriana.",
+          "topics": ["mission"],
+          "source": "wcc-epc-egypt"
+        },
+        {
+          "label": "1911",
+          "text": "Lillian Trasher abre un hogar para niños abandonados en Asiut.",
+          "topics": ["care"],
+          "source": "dacb-trasher"
+        },
+        {
+          "label": "1926",
+          "text": "La Iglesia Evangélica Presbiteriana se hace independiente.",
+          "source": "wcc-epc-egypt"
+        },
+        {
+          "label": "1960",
+          "text": "Samuel Habib es el primer director de un servicio evangélico copto para los pobres.",
+          "topics": ["care"],
+          "source": "dacb-habib"
+        },
+        {
+          "label": "1973",
+          "text": "El papa Pablo VI y el papa copto, Shenouda III, firman una declaración común de fe.",
+          "topics": ["unity"],
+          "source": "vatican-tawadros"
+        },
+        {
+          "label": "2017",
+          "text": "El papa Francisco visita al papa copto, Tawadros II, en El Cairo.",
+          "topics": ["unity"],
+          "source": "vatican-tawadros"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Los recuentos de cristianos en Egipto difieren. Pew los sitúa en el 4,8 % de la población en 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Es posible que los censos y las encuestas hayan contado de menos a los cristianos de Egipto, dice Pew.",
+          "source": "pew-egypt"
+        },
+        {
+          "text": "Puertas Abiertas cuenta unos 10,2 millones de cristianos en Egipto, el 8,8 % de la población (2026).",
+          "source": "open-doors-egypt"
+        },
+        {
+          "text": "Algunas autoridades de la Iglesia ortodoxa copta han dicho que los cristianos son el 10 % o más de la población. Pew no encontró ningún censo que lo muestre.",
+          "source": "pew-egypt"
+        },
+        {
+          "text": "En el censo de 1927, el 8,3 % de los habitantes de Egipto eran cristianos. En 1996 eran el 5,7 %.",
+          "topics": ["growth"],
+          "source": "pew-egypt"
+        },
+        {
+          "text": "Egipto no ha publicado cifras sobre religión de su censo de 2006.",
+          "source": "pew-egypt"
+        },
+        {
+          "text": "La Iglesia ortodoxa copta es la comunidad cristiana más grande de Oriente Medio.",
+          "source": "wcc-coptic"
+        },
+        {
+          "text": "Los coptos descienden de los antiguos egipcios. Su antigua lengua, el copto, todavía se usa en la iglesia.",
+          "topics": ["worship"],
+          "source": "wcc-coptic"
+        },
+        {
+          "text": "Más de 5000 monjes en nueve monasterios seguían a Pacomio en 346, junto con dos conventos de monjas.",
+          "source": "dacb-pachomius"
+        },
+        {
+          "text": "Puertas Abiertas sitúa a Egipto en el puesto 42 de su lista de 2026 de los países donde los cristianos sufren más persecución.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "La construcción de iglesias nuevas sigue limitada en Egipto, informa Puertas Abiertas, aunque el presidente ha prometido una iglesia en cada barrio nuevo.",
+          "topics": ["persecution"],
+          "source": "open-doors-egypt"
+        },
+        {
+          "text": "La mayoría de los problemas de los cristianos ocurren en las aldeas y los barrios, sobre todo en el Alto Egipto rural, informa Puertas Abiertas.",
+          "topics": ["persecution"],
+          "source": "open-doors-egypt"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Por la Iglesia",
+          "text": "Da gracias a Dios por una Iglesia que ha guardado la fe durante tantos siglos. Pídele que la fortalezca hoy."
+        },
+        {
+          "title": "Por quienes están bajo presión",
+          "text": "Ora por los cristianos que sufren amenazas o un trato injusto, sobre todo en lugares pobres y rurales. Pide a Dios que los guarde.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Por quienes están de luto",
+          "text": "Ora por las familias que han perdido a seres queridos en ataques contra cristianos. Pide a Dios que las consuele y sane su miedo.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Por los vecinos",
+          "text": "Da gracias a Dios por los musulmanes y cristianos que se protegen y se ayudan unos a otros. Ora por más amistades así.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Por los monjes y las monjas",
+          "text": "Ora por quienes llevan una vida de oración en el desierto y por los muchos peregrinos que los visitan.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Por quienes sirven",
+          "text": "Ora por las escuelas, las clínicas y los hogares para niños de las Iglesias, y por todos los que trabajan con los pobres.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Por los líderes",
+          "text": "Ora por un gobierno sabio y justo, por la igualdad ante la ley y por la unidad entre las Iglesias."
+        }
+      ]
     }
   }
 }

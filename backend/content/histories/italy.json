@@ -400,5 +400,205 @@
         "source": "vatican-john-xxiii"
       }
     ]
+  },
+  "es": {
+    "summary": "Roma ha sido un centro de la Iglesia desde los días de Pedro y Pablo. La historia de Italia trata de papas, monjes y reformadores, y también de una pequeña minoría que guardó su fe en las montañas.",
+    "chapters": [
+      {
+        "period": "Siglo I",
+        "title": "Pedro y Pablo en Roma",
+        "photo": "rome-st-paul-outside-the-walls",
+        "passages": [
+          {
+            "text": "Pablo escribió a los cristianos de Roma, y más tarde llegó allí como prisionero. La tradición antigua coincide en que murió allí como mártir, y Pedro también, bajo el emperador Nerón. El Nuevo Testamento no describe sus muertes.",
+            "sources": [
+              "vatican-paul"
+            ]
+          },
+          {
+            "text": "El primer testimonio claro es una carta de la Iglesia de Roma, escrita unos 30 años después. Un antiguo sacerdote romano llamado Gayo podía señalar sus tumbas, en el Vaticano y en el camino de Ostia.",
+            "sources": [
+              "vatican-paul"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 374 a 604",
+        "title": "Obispos en un imperio que cae",
+        "passages": [
+          {
+            "text": "Ambrosio gobernaba el norte de Italia en nombre del emperador. El pueblo de Milán lo pidió como obispo antes incluso de que fuera bautizado. La fe y los cantos de su Iglesia ayudaron a llevar a Agustín de Hipona a Cristo.",
+            "sources": [
+              "vatican-ambrose"
+            ]
+          },
+          {
+            "text": "León Magno se reunió con Atila, el huno, en 452 y lo convenció de dar media vuelta. En 455 no pudo impedir que los vándalos entraran en Roma, pero la ciudad no fue quemada. Su enseñanza sobre Cristo marcó el Concilio de Calcedonia.",
+            "sources": [
+              "vatican-leo-great",
+              "ct-chalcedon"
+            ]
+          },
+          {
+            "text": "Gregorio Magno fue papa desde 590, en un tiempo de inundaciones, hambre y peste. Hizo la paz con los lombardos, que habían invadido Italia, y envió misioneros a Inglaterra.",
+            "sources": [
+              "vatican-gregory"
+            ]
+          },
+          {
+            "text": "Benito de Nursia dejó sus estudios en Roma para vivir solo en una cueva en Subiaco. En 529 se estableció en Montecasino. La Regla que escribió para los monjes se extendió por Europa.",
+            "sources": [
+              "vatican-benedict"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1179 a 1380",
+        "title": "Pobreza y reforma",
+        "photo": "assisi-san-francesco",
+        "passages": [
+          {
+            "text": "Los valdenses empezaron con Valdo, un comerciante de Lyon que renunció a su riqueza para predicar a los pobres. La Iglesia les dijo que no predicaran sin permiso. Se negaron, y fueron proscritos en 1184. Se extendieron al Piamonte y a Lombardía.",
+            "sources": [
+              "wcc-waldensian"
+            ]
+          },
+          {
+            "text": "Francisco de Asís, hijo de un comerciante de telas, también eligió la pobreza y la predicación. Llevó su plan al papa Inocencio III en 1209 y fue bien recibido. Clara de Asís siguió el mismo camino, y con ella empezaron las clarisas.",
+            "sources": [
+              "vatican-francis"
+            ]
+          },
+          {
+            "text": "En 1219, en tiempo de guerra entre cristianos y musulmanes, Francisco fue a hablar con el sultán Malik al-Kamil. Las crónicas dicen que lo recibió con amabilidad.",
+            "sources": [
+              "vatican-francis"
+            ]
+          },
+          {
+            "text": "Catalina de Siena no aprendió a escribir hasta la edad adulta, pero aconsejó a gobernantes y papas. Instó al papa Gregorio XI a dejar Aviñón y volver a Roma. En 1970 fue nombrada doctora de la Iglesia.",
+            "sources": [
+              "vatican-catherine"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1655 a 1848",
+        "title": "Los valles valdenses",
+        "passages": [
+          {
+            "text": "En el siglo XVII los valdenses vivían en unos pocos valles alpinos del Piamonte. En la Pascua de 1655 las fuerzas del duque de Saboya, con tropas francesas, los atacaron. Una historia cuenta 1712 muertos. La noticia conmocionó a la Europa protestante.",
+            "sources": [
+              "ct-waldensians"
+            ]
+          },
+          {
+            "text": "En 1686 el duque ordenó quemar sus iglesias y poner fin a su culto. Miles murieron en combate o en prisión, y los supervivientes se exiliaron. En 1689 volvieron a su tierra luchando, un hecho que llaman el Glorioso Retorno.",
+            "sources": [
+              "ct-waldensians"
+            ]
+          },
+          {
+            "text": "Estuvieron confinados en sus valles hasta 1848, cuando se les dio libertad civil y religiosa.",
+            "sources": [
+              "wcc-waldensian"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1861 a 1945",
+        "title": "Una sola nación, una Iglesia de Estado",
+        "photo": "messina-cathedral-choir",
+        "passages": [
+          {
+            "text": "Italia se convirtió en un solo reino en 1861 y tomó Roma al papa en 1870. El conflicto duró hasta 1929, cuando los Pactos de Letrán crearon la Ciudad del Vaticano. También confirmaron el catolicismo como única religión del Estado.",
+            "sources": [
+              "wcc-italy",
+              "vatican-lateran"
+            ]
+          },
+          {
+            "text": "En la nueva Italia habían crecido misiones bautistas y metodistas. Bajo el fascismo estas Iglesias pasaron grandes dificultades. La escuela teológica bautista fue cerrada en 1932, y en 1935 el gobierno dictó una orden contra los pentecostales.",
+            "sources": [
+              "wcc-baptist-italy",
+              "wcc-methodist-italy",
+              "ef-italy-freedom"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1958 a hoy",
+        "title": "Concilio, perdón y nuevos vecinos",
+        "photo": "venice-grand-canal",
+        "passages": [
+          {
+            "text": "El papa Juan XXIII, hijo de un aparcero, tenía 76 años cuando fue elegido. Sorprendió a la Iglesia al convocar el Concilio Vaticano II. Se reunió en Roma de 1962 a 1965 y abrió el camino al culto en las lenguas de cada pueblo.",
+            "sources": [
+              "vatican-john-xxiii",
+              "vn-vatican-ii"
+            ]
+          },
+          {
+            "text": "Valdenses y metodistas se unieron en 1975. El catolicismo dejó de ser la religión del Estado en 1984. En 2015 el papa Francisco visitó a los valdenses en Turín y les pidió perdón por lo que los católicos les habían hecho.",
+            "sources": [
+              "wcc-waldensian",
+              "wcc-italy",
+              "vatican-waldensians"
+            ]
+          },
+          {
+            "text": "Inmigrantes de África, Asia y América Latina están cambiando las Iglesias. Las Iglesias minoritarias siguen pidiendo una ley general sobre libertad religiosa.",
+            "sources": [
+              "wcc-waldensian",
+              "wcc-baptist-italy",
+              "ef-italy-freedom"
+            ]
+          },
+          {
+            "text": "La proporción de cristianos en la población bajó del 88,5 % en 2010 al 80,5 % en 2020.",
+            "sources": [
+              "pew-composition"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Ambrosio de Milán",
+        "years": "Hacia 340 a 397",
+        "text": "Gobernador que llegó a ser obispo, cuya predicación y ejemplo tocaron a Agustín de Hipona.",
+        "source": "vatican-ambrose"
+      },
+      {
+        "name": "Francisco de Asís",
+        "years": "1181 o 1182 a 1226",
+        "text": "Renunció a la riqueza para vivir y predicar en pobreza, y atrajo a muchos otros a hacer lo mismo.",
+        "source": "vatican-francis"
+      },
+      {
+        "name": "Catalina de Siena",
+        "years": "De 1347 a 1380",
+        "text": "Una dominica laica que llamó a los líderes de la Iglesia a la reforma.",
+        "source": "vatican-catherine"
+      },
+      {
+        "name": "Josué Gianavello",
+        "years": "",
+        "text": "Dirigió la defensa valdense de los valles en 1655, y después fue obligado a exiliarse.",
+        "source": "ct-waldensians"
+      },
+      {
+        "name": "Juan XXIII",
+        "years": "De 1881 a 1963",
+        "text": "El papa que convocó el Concilio Vaticano II.",
+        "source": "vatican-john-xxiii"
+      }
+    ]
   }
 }

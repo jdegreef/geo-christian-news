@@ -2,25 +2,29 @@ import { page } from '$app/state';
 import { locales, type Locale } from '#lib/paraglide/runtime.js';
 
 /** Each language by its own name, as the menu shows it. */
-export const LANGUAGE_NAMES: Record<Locale, string> = { en: 'English', fr: 'Français' };
-
-/** Sections with nothing in them yet, by language. No menu or page there links to them. */
-const NOT_YET: Partial<Record<Locale, string[]>> = {
-	fr: [
-		'/guides',
-		'/articles',
-		'/children',
-		'/learn',
-		'/family-tree',
-		'/spread',
-		'/pray/calendar',
-		'/news',
-		'/on-this-day',
-		'/church-calendar',
-		'/follow',
-		'/ask'
-	]
+export const LANGUAGE_NAMES: Record<Locale, string> = {
+	en: 'English',
+	fr: 'Français',
+	es: 'Español'
 };
+
+/** Sections written only in English so far. */
+const ONLY_ENGLISH = [
+	'/guides',
+	'/articles',
+	'/children',
+	'/learn',
+	'/family-tree',
+	'/spread',
+	'/pray/calendar',
+	'/news',
+	'/on-this-day',
+	'/church-calendar',
+	'/follow',
+	'/ask'
+];
+/** Sections with nothing in them yet, by language. No menu or page there links to them. */
+const NOT_YET: Partial<Record<Locale, string[]>> = { fr: ONLY_ENGLISH, es: ONLY_ENGLISH };
 
 /** How we choose the news is about the whole site, so it is there even before the news is. */
 export const hasSection = (path: string, locale: Locale) =>
