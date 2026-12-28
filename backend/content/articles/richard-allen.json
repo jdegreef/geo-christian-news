@@ -1,0 +1,119 @@
+{
+  "kind": "person",
+  "year": 1760,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "methodist",
+  "photo": "archive/richard-allen-portrait",
+  "languages": {
+    "en": {
+      "title": "Richard Allen",
+      "names": [
+        "African Methodist Episcopal Church",
+        "AME Church"
+      ],
+      "summary": "The man who bought his own freedom, and then built a church where Black Christians could kneel in peace.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1760, in slavery, in Philadelphia",
+          "sources": [
+            "ct-allen"
+          ]
+        },
+        {
+          "label": "Work",
+          "text": "Preacher, then the first Black bishop in the United States",
+          "sources": [
+            "ct-allen"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The African Methodist Episcopal Church",
+          "sources": [
+            "ct-allen"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Free",
+          "passages": [
+            {
+              "text": "Richard Allen was born enslaved. He came to faith at 17 and began to preach. The man who owned him was one of the first to be converted, and let Allen buy his freedom.",
+              "sources": [
+                "ct-allen"
+              ]
+            },
+            {
+              "text": "He travelled as a Methodist preacher. When his clothes wore out he stopped and worked until he could go on. The Methodist leader Francis Asbury helped him to find places to preach.",
+              "sources": [
+                "ct-allen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Get up",
+          "passages": [
+            {
+              "text": "In 1786 Allen came back to Philadelphia and joined St George’s Church. So many Black people came to his prayer meetings that the white leaders grew uneasy, and told them to sit apart.",
+              "sources": [
+                "ct-allen"
+              ]
+            },
+            {
+              "text": "One Sunday in 1787 some of them knelt in seats that had been kept for white people, though nobody had told them. A white official pulled at Allen’s friend Absalom Jones in the middle of a prayer. You must get up, he said, you must not kneel here. They finished the prayer, stood up and walked out together.",
+              "sources": [
+                "ct-allen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The fever",
+          "passages": [
+            {
+              "text": "In 1793 yellow fever struck Philadelphia. The city asked the Black community to nurse the sick and bury the dead. Allen and Jones knew very well what kind of request it was. They said yes, out of compassion, and also to show that they were anybody’s equals.",
+              "sources": [
+                "ct-allen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A church of their own",
+          "photo": "archive/richard-allen",
+          "passages": [
+            {
+              "text": "Allen loved the Methodist way, with its plain and simple gospel, and did not want to leave it. In 1794 he bought an old blacksmith’s shop and made it a church, called Bethel. For years the white leaders tried to keep control of it. On the first day of 1816 the highest court in Pennsylvania ruled that it belonged to Allen and his people.",
+              "sources": [
+                "ct-allen"
+              ]
+            },
+            {
+              "text": "That April, Black Methodists from several towns came together and formed the African Methodist Episcopal Church. Allen was made its bishop. No Black person in America had held such an office before.",
+              "sources": [
+                "ct-allen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "In the nineteenth century there was no more important Black institution in America. Today the church has more than two million members, and others that began in the same way stand beside it.",
+              "sources": [
+                "ct-allen"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

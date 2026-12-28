@@ -1,0 +1,130 @@
+{
+  "kind": "person",
+  "year": 1898,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "anglican",
+  "photo": "archive/c-s-lewis",
+  "languages": {
+    "en": {
+      "title": "C. S. Lewis",
+      "names": [
+        "Narnia",
+        "Mere Christianity"
+      ],
+      "summary": "The Oxford scholar who did not want to believe in God, and helped millions of others to do so.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Belfast, Ireland",
+          "sources": [
+            "ct-lewis"
+          ]
+        },
+        {
+          "label": "Work",
+          "text": "Teacher of English literature at Oxford, then Cambridge",
+          "sources": [
+            "ct-lewis"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Mere Christianity, and the Chronicles of Narnia",
+          "sources": [
+            "ct-lewis"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A house full of books",
+          "passages": [
+            {
+              "text": "Clive Staples Lewis, whom his friends called Jack, grew up in Belfast in a house with books in every room, stacked as high as his shoulder in the attic. When he was nine his mother died of cancer. His father never got over it, and home was never warm again. In his teens Lewis stopped believing in God.",
+              "sources": [
+                "ct-lewis"
+              ]
+            },
+            {
+              "text": "He was wounded in the First World War and then taught at Oxford.",
+              "sources": [
+                "ct-lewis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Surrounded",
+          "passages": [
+            {
+              "text": "The trouble was that the writers he liked best turned out to be Christians, and so did his cleverest friends. One of them was J. R. R. Tolkien. They argued. In 1929 he gave in, admitted that God was God, and knelt and prayed. It took him two more years to become a Christian.",
+              "sources": [
+                "ct-lewis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Books for everybody",
+          "passages": [
+            {
+              "text": "He then wrote about faith for ordinary people. In the war years he spoke on the radio. The Screwtape Letters is written as letters from an old devil to a young one. Mere Christianity sets out what Christians of all churches have in common. The Narnia stories are for children. His books have sold in the millions.",
+              "sources": [
+                "ct-lewis"
+              ]
+            },
+            {
+              "text": "Many colleagues at Oxford thought this beneath a scholar. He was passed over for a professor’s chair more than once. Cambridge gave him one in 1955.",
+              "sources": [
+                "ct-lewis"
+              ]
+            },
+            {
+              "text": "He went on living simply in shabby clothes, and gave away what the books earned to poor families, orphans and students.",
+              "sources": [
+                "ct-lewis"
+              ]
+            },
+            {
+              "text": "One of his friends was Dorothy L. Sayers, who wrote detective stories and, like him, explained the faith to people who had stopped listening.",
+              "sources": [
+                "ct-sayers"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Joy",
+          "passages": [
+            {
+              "text": "Late in life he became friends with an American writer, Joy Davidman, who had come to faith partly through his books. They were married in 1956. She was already very ill, and she died of cancer within four years.",
+              "sources": [
+                "ct-lewis"
+              ]
+            },
+            {
+              "text": "It nearly broke him. He wrote down his anger and his doubts, and the notes became A Grief Observed.",
+              "sources": [
+                "ct-lewis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "Lewis said that thinking is not the only road to God, nor the safest. It was the one that he had been given. For many people who find faith hard to square with reason, his books have been the way in.",
+              "sources": [
+                "ct-lewis"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

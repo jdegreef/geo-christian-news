@@ -1,0 +1,119 @@
+{
+  "kind": "person",
+  "year": 1703,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/jonathan-edwards",
+  "languages": {
+    "en": {
+      "title": "Jonathan Edwards",
+      "names": [
+        "Sinners in the Hands of an Angry God"
+      ],
+      "summary": "The quiet scholar of New England whose sermons set a revival going, and whose own church sent him away.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "East Windsor, Connecticut",
+          "sources": [
+            "ct-edwards"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1758, at about 55",
+          "sources": [
+            "ct-edwards"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Sinners in the Hands of an Angry God, and his books on revival",
+          "sources": [
+            "ct-edwards"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Beauty",
+          "passages": [
+            {
+              "text": "At 14 Jonathan Edwards was a student at Yale, and read philosophy with more delight, he said, than a miser finds in gold. At 17 he had an experience of the holiness of God as something ravishingly beautiful. He wanted to be nothing, so that God might be all.",
+              "sources": [
+                "ct-edwards"
+              ]
+            },
+            {
+              "text": "He became the pastor at Northampton in Massachusetts. He and his wife, Sarah, had 11 children, and called their marriage an uncommon union.",
+              "sources": [
+                "ct-edwards"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Surprised by revival",
+          "passages": [
+            {
+              "text": "In the winter of 1734 people in his church began to be converted, a few at first, and by spring about 30 a week. He was no showman. He hardly moved while he preached. He wrote down what he saw, and the book was read on both sides of the Atlantic.",
+              "sources": [
+                "ct-edwards"
+              ]
+            },
+            {
+              "text": "A few years later came the Great Awakening. George Whitefield preached in his church, and Edwards wept.",
+              "sources": [
+                "ct-edwards"
+              ]
+            },
+            {
+              "text": "His most famous sermon says that sinners hang over hell like a spider over a fire. It has given him a name for harshness. Yet he preached it as calmly as any other.",
+              "sources": [
+                "ct-edwards",
+                "edwards-sinners"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The heart",
+          "passages": [
+            {
+              "text": "Some said that all the weeping and shouting of the revival was false. Others thought that it was the whole of faith. Edwards gave a careful answer. True religion lives in the affections, the deep loves of the heart, and not only in ideas. So he defended the strong feelings that others mocked.",
+              "sources": [
+                "ct-edwards"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sent away",
+          "passages": [
+            {
+              "text": "He decided that only people who could tell of a real faith should take Communion. His church disagreed, and in 1750 it dismissed him. He went to a mission among Native Americans at Stockbridge, and there wrote some of his greatest books.",
+              "sources": [
+                "ct-edwards"
+              ]
+            },
+            {
+              "text": "He also owned enslaved people, and once drafted a letter defending it. Those who love his books have had to face that.",
+              "sources": [
+                "princeton-edwards-slavery"
+              ]
+            },
+            {
+              "text": "In 1758 he became head of the college that is now Princeton. Weeks later he was vaccinated against smallpox, and died of it.",
+              "sources": [
+                "ct-edwards"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

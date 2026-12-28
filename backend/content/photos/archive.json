@@ -500,14 +500,14 @@
     "width": 1600,
     "height": 979,
     "focus": "50% 30%",
-    "credit": "Unknown author",
+    "credit": "Unknown photographer",
     "license": "Public domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Lammermuirparty.jpg",
     "languages": {
       "en": {
-        "alt": "Old photograph of about twenty men, women and children in Victorian clothes",
-        "caption": "The Lammermuir party, the first large group of the China Inland Mission, in 1866"
+        "alt": "An old photograph of a large group of men, women and children in front of a house",
+        "caption": "The first large group of the China Inland Mission in 1866, before they sailed on the ship Lammermuir"
       }
     }
   },
@@ -516,14 +516,14 @@
     "width": 1128,
     "height": 1600,
     "focus": "50% 15%",
-    "credit": "Morgan & Scott, London",
+    "credit": "Morgan & Scott",
     "license": "Public domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:HudsonTaylorin1893.jpg",
     "languages": {
       "en": {
-        "alt": "Portrait of a man with a white beard, with his signature below",
-        "caption": "Hudson Taylor, who founded the China Inland Mission, from a book of 1893"
+        "alt": "An engraving of a man with a long white beard, with his signature below",
+        "caption": "Hudson Taylor in 1893"
       }
     }
   },
@@ -1876,14 +1876,14 @@
     "width": 1280,
     "height": 1534,
     "focus": "50% 15%",
-    "credit": "Henry Augustus Loop after Joseph Badger",
+    "credit": "Henry Augustus Loop, after Joseph Badger",
     "license": "Public domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Jonathan_Edwards_(Princeton_Portrait).jpg",
     "languages": {
       "en": {
-        "alt": "Painted portrait of a man in a wig and white preaching bands",
-        "caption": "Jonathan Edwards, painted by Henry Augustus Loop after an older portrait"
+        "alt": "A painting of a clergyman in a pale wig and white bands",
+        "caption": "Jonathan Edwards, in a copy made in 1860 of a painting from his lifetime"
       }
     }
   },
@@ -3124,6 +3124,546 @@
       "en": {
         "alt": "A black and white photograph of a young nun looking straight at the camera",
         "caption": "Thérèse in April 1895, photographed by her sister Céline"
+      }
+    }
+  },
+  {
+    "file": "john-bunyan",
+    "width": 500,
+    "height": 599,
+    "credit": "Thomas Sadler",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Bunyan_by_Thomas_Sadler_1684.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a man with a moustache in a dark red coat, holding a book",
+        "caption": "John Bunyan, painted by Thomas Sadler in 1684"
+      }
+    }
+  },
+  {
+    "file": "george-fox",
+    "width": 500,
+    "height": 656,
+    "credit": "Attributed to Peter Lely",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fox_by_Lely_2.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old portrait of a man with long hair and a plain coat",
+        "caption": "A portrait said to be of George Fox, once thought to be by Peter Lely"
+      }
+    }
+  },
+  {
+    "file": "blaise-pascal",
+    "width": 1360,
+    "height": 1600,
+    "credit": "Unknown artist, Musée Carnavalet",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Portrait_pr%C3%A9sum%C3%A9_de_Blaise_Pascal_(1623-1662),_savant_et_%C3%A9crivain._-_P1800_-_Mus%C3%A9e_Carnavalet.jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark painting of a young man with long hair and a white collar",
+        "caption": "A painting from about 1650, thought to show Blaise Pascal"
+      }
+    }
+  },
+  {
+    "file": "brother-lawrence",
+    "width": 330,
+    "height": 364,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brother_Lawrence_in_the_kitchen.jpg",
+    "languages": {
+      "en": {
+        "alt": "A drawing of a monk in an apron, standing at a stove",
+        "caption": "Brother Lawrence in the kitchen, in an old engraving"
+      }
+    }
+  },
+  {
+    "file": "isaac-watts",
+    "width": 1067,
+    "height": 1600,
+    "credit": "Ethan Doyle White",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frontal_View_of_the_Isaac_Watts_Statue_in_Southampton.jpg",
+    "languages": {
+      "en": {
+        "alt": "A white stone statue of a man in a gown, among green trees",
+        "caption": "The statue of Isaac Watts in Watts Park, Southampton"
+      }
+    }
+  },
+  {
+    "file": "johann-sebastian-bach",
+    "width": 1177,
+    "height": 1600,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bach_1740.jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark portrait of a man in a curled wig",
+        "caption": "Johann Sebastian Bach, in a painting from about 1740"
+      }
+    }
+  },
+  {
+    "file": "nikolaus-von-zinzendorf",
+    "width": 1177,
+    "height": 1600,
+    "credit": "Rijksmuseum",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Nikolaus_Ludwig,_graaf_von_Zinzendorff,_RP-P-1920-2174.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a seated man in a plain coat, in an ornamental frame",
+        "caption": "Count Zinzendorf, in a print from the 1700s"
+      }
+    }
+  },
+  {
+    "file": "charles-wesley",
+    "width": 500,
+    "height": 659,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Wesley.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a clergyman in a white wig, with his hand on a book",
+        "caption": "Charles Wesley"
+      }
+    }
+  },
+  {
+    "file": "george-whitefield",
+    "width": 1183,
+    "height": 1600,
+    "credit": "John Russell",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:George_Whitefield_by_John_Russell.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a clergyman in a white wig, looking down",
+        "caption": "George Whitefield, painted by John Russell in about 1770"
+      }
+    }
+  },
+  {
+    "file": "john-newton",
+    "width": 500,
+    "height": 579,
+    "credit": "William Ridley, National Library of Wales",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_John_Newton_(4672661).jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a clergyman in a wig",
+        "caption": "John Newton, in an engraving from about 1788"
+      }
+    }
+  },
+  {
+    "file": "william-wilberforce",
+    "width": 500,
+    "height": 439,
+    "credit": "Thomas Lawrence",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:William_Wilberforce_by_Thomas_Lawrence_1828.jpg",
+    "languages": {
+      "en": {
+        "alt": "An unfinished painting of an old man, with only the face and collar in colour",
+        "caption": "William Wilberforce in 1828. Thomas Lawrence never finished the painting"
+      }
+    }
+  },
+  {
+    "file": "elizabeth-fry",
+    "width": 500,
+    "height": 322,
+    "credit": "After Jerry Barrett",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mrs._Fry_reading_to_the_prisoners_in_Newgate_John_Johnson.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a woman in a white cap reading to a room full of women and children",
+        "caption": "Elizabeth Fry reading to the prisoners in Newgate, in an engraving from the 1860s"
+      }
+    }
+  },
+  {
+    "file": "john-eliot",
+    "width": 1213,
+    "height": 1600,
+    "credit": "Houghton Library",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Houghton_AC6_E%E2%84%93452_663m_-_John_Eliot,_1663,_title.jpg",
+    "languages": {
+      "en": {
+        "alt": "The title page of an old Bible, in a decorated border",
+        "caption": "The title page of John Eliot’s Bible, printed in 1663"
+      }
+    }
+  },
+  {
+    "file": "charles-spurgeon",
+    "width": 1296,
+    "height": 1600,
+    "credit": "Alexander Melville",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Haddon_Spurgeon_by_Alexander_Melville.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a bearded man in a dark suit, sitting in a red chair",
+        "caption": "Charles Spurgeon, painted by Alexander Melville in 1885"
+      }
+    }
+  },
+  {
+    "file": "dwight-l-moody",
+    "width": 960,
+    "height": 1155,
+    "credit": "Charles Stanley Reinhart",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Moody_preaching_at_the_Hippodrome_in_New_York_City,_1876_(Hold_the_Fort!,_Scheips).jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a bearded man preaching with one arm raised, with people behind him",
+        "caption": "Moody preaching in New York in 1876, with Ira Sankey behind the organ"
+      }
+    }
+  },
+  {
+    "file": "fanny-crosby",
+    "width": 1155,
+    "height": 1600,
+    "credit": "Bain News Service, Library of Congress",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fannie_Crosby_LCCN2014686806.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white photograph of an old woman with small dark glasses, holding a book",
+        "caption": "Fanny Crosby in her later years"
+      }
+    }
+  },
+  {
+    "file": "phoebe-palmer",
+    "width": 992,
+    "height": 1600,
+    "credit": "H. B. Hall & Sons",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mrs._Phoebe_Palmer.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a woman in a bonnet and shawl",
+        "caption": "Phoebe Palmer"
+      }
+    }
+  },
+  {
+    "file": "william-booth",
+    "width": 1157,
+    "height": 1600,
+    "credit": "Bain News Service, Library of Congress",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gen._Booth_LCCN2014685085.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white photograph of an old man with a long white beard, seen from the side",
+        "caption": "William Booth in Salvation Army uniform"
+      }
+    }
+  },
+  {
+    "file": "catherine-booth",
+    "width": 960,
+    "height": 1514,
+    "credit": "From Woman Triumphant, by Rudolf Cronau",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:185-catherine_booth_the_mother_of_the_salvation_army.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white picture of a woman in a dark bonnet",
+        "caption": "Catherine Booth"
+      }
+    }
+  },
+  {
+    "file": "richard-allen",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Nick-philly",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mother_Bethel_AME_Church_6th_and_Lombard_Sts_Philadelphia_PA_(DSC_3506).jpg",
+    "languages": {
+      "en": {
+        "alt": "A large red-brick church with a tower, under a blue sky",
+        "caption": "Mother Bethel Church in Philadelphia, the church that Richard Allen began"
+      }
+    }
+  },
+  {
+    "file": "francis-asbury",
+    "width": 500,
+    "height": 628,
+    "credit": "John Paradise",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Paradise_-_Francis_Asbury_-_NPG.90.82_-_National_Portrait_Gallery.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of an old man with white hair in a dark coat",
+        "caption": "Francis Asbury, painted by John Paradise in 1813"
+      }
+    }
+  },
+  {
+    "file": "sojourner-truth",
+    "width": 958,
+    "height": 1600,
+    "credit": "Unknown photographer, National Gallery of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:American_19th_Century,_Sojourner_Truth,_1864,_NGA_164108.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old photograph of a woman in a white cap and shawl, sitting with her knitting",
+        "caption": "Sojourner Truth in 1864. She sold photographs like this one to support her work"
+      }
+    }
+  },
+  {
+    "file": "harriet-tubman",
+    "width": 992,
+    "height": 1600,
+    "credit": "Benjamin F. Powelson",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carte-de-visite_portrait_of_Harriet_Tubman.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old photograph of a woman in a checked skirt, seated with one arm on a chair",
+        "caption": "Harriet Tubman in about 1868"
+      }
+    }
+  },
+  {
+    "file": "soren-kierkegaard",
+    "width": 500,
+    "height": 686,
+    "credit": "Niels Christian Kierkegaard",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1838_drawing_of_Kierkegaard.jpg",
+    "languages": {
+      "en": {
+        "alt": "A line drawing of a young man with thick hair, seen from the side",
+        "caption": "Søren Kierkegaard at 24, in a drawing of 1838"
+      }
+    }
+  },
+  {
+    "file": "francis-xavier",
+    "width": 1180,
+    "height": 1600,
+    "credit": "Miguel Cabrera",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Miguel_Cabrera_-_Saint_Francis_Xavier_-_Google_Art_Project.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a man in a dark robe holding a staff, with people below him",
+        "caption": "Francis Xavier, painted in Mexico in the 1700s by Miguel Cabrera"
+      }
+    }
+  },
+  {
+    "file": "karl-barth",
+    "width": 500,
+    "height": 773,
+    "credit": "Lachmann, Hans",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_194-1283-23A,_Wuppertal,_Evangelische_Gesellschaft,_Jahrestagung.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white photograph of an old man with glasses, smiling at a lectern",
+        "caption": "Karl Barth speaking in Wuppertal, Germany, in 1956"
+      }
+    }
+  },
+  {
+    "file": "aimee-semple-mcpherson",
+    "width": 1162,
+    "height": 1600,
+    "credit": "Bain News Service, Library of Congress",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aimee_McPherson_LCCN2014711803.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white photograph of a woman in white with both arms raised, a Bible in one hand",
+        "caption": "Aimee Semple McPherson"
+      }
+    }
+  },
+  {
+    "file": "c-s-lewis",
+    "width": 500,
+    "height": 339,
+    "credit": "jschroe",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Kilns_1997.jpg",
+    "languages": {
+      "en": {
+        "alt": "A low red-brick house with tiled roofs behind a garden full of flowers",
+        "caption": "The Kilns, the house near Oxford where C. S. Lewis lived, in 1997"
+      }
+    }
+  },
+  {
+    "file": "dorothy-l-sayers",
+    "width": 500,
+    "height": 666,
+    "credit": "Boni and Liveright",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dorothy_L._Sayers.png",
+    "languages": {
+      "en": {
+        "alt": "A soft brown photograph of a young woman looking down",
+        "caption": "Dorothy L. Sayers in the 1920s"
+      }
+    }
+  },
+  {
+    "file": "richard-allen-portrait",
+    "width": 320,
+    "height": 443,
+    "credit": "From a book by Daniel Minort Baxter",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bishop_Richard_Allen_and_His_Spirit_-_Bishop_Richard_Allen.png",
+    "languages": {
+      "en": {
+        "alt": "An old engraving of a man in a dark coat and white neckcloth, in an oval",
+        "caption": "Richard Allen, in a picture from a book of 1923"
+      }
+    }
+  },
+  {
+    "file": "amazing-grace-1779",
+    "width": 330,
+    "height": 500,
+    "credit": "John Newton",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amazing_Grace-Olney_1779.jpg",
+    "languages": {
+      "en": {
+        "alt": "The words of a hymn in old print, beginning Amazing grace",
+        "caption": "Amazing Grace as it was first printed, in the Olney Hymns of 1779"
+      }
+    }
+  },
+  {
+    "file": "angelus-temple-1942",
+    "width": 1600,
+    "height": 1228,
+    "credit": "Los Angeles Times",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Angelus_Temple_worship_service_1942.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white photograph of a packed hall, with people raising their hands",
+        "caption": "A service led by Aimee Semple McPherson at Angelus Temple in 1942"
+      }
+    }
+  },
+  {
+    "file": "bunyan-in-prison",
+    "width": 960,
+    "height": 714,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bunyan_in_prison.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a man and a young girl in a prison cell, with a guard at the door",
+        "caption": "John Bunyan in jail with his blind daughter, as an artist imagined it later"
+      }
+    }
+  },
+  {
+    "file": "elizabeth-fry-portrait",
+    "width": 1205,
+    "height": 1600,
+    "credit": "After Charles Robert Leslie",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Fry_by_Charles_Robert_Leslie.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a woman with red hair in a thin white cap and shawl",
+        "caption": "Elizabeth Fry, after a painting by Charles Robert Leslie"
+      }
+    }
+  },
+  {
+    "file": "william-and-catherine-booth",
+    "width": 1600,
+    "height": 1159,
+    "credit": "After photographs by Elliott & Fry",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mme_Catherine_Booth,_M._William_Booth,_PA04138.jpg",
+    "languages": {
+      "en": {
+        "alt": "Two engravings side by side, of a woman in a bonnet and a man with a long dark beard",
+        "caption": "Catherine and William Booth"
+      }
+    }
+  },
+  {
+    "file": "herrnhut-first-stone",
+    "width": 960,
+    "height": 1393,
+    "credit": "Rijksmuseum",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Zinzendorf_legt_de_eerste_steen_voor_de_gemeenschap_Herrnhut,_RP-P-OB-115.695.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of people standing around a stone under tall trees",
+        "caption": "Laying the first stone at Herrnhut, in a print from about 1800"
       }
     }
   }

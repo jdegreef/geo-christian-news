@@ -1,0 +1,135 @@
+{
+  "kind": "person",
+  "year": 1628,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "baptist",
+  "photo": "archive/john-bunyan",
+  "languages": {
+    "en": {
+      "title": "John Bunyan",
+      "names": [
+        "The Pilgrim’s Progress"
+      ],
+      "summary": "The mender of pots who went to prison for preaching, and there wrote one of the most read books in the world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Home",
+          "text": "Bedford, England",
+          "sources": [
+            "ct-bunyan"
+          ]
+        },
+        {
+          "label": "Trade",
+          "text": "Tinker, a travelling mender of pots",
+          "sources": [
+            "ct-bunyan"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "August 1688",
+          "sources": [
+            "ct-bunyan"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Pilgrim’s Progress",
+          "sources": [
+            "ct-bunyan"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "As poor as poor might be",
+          "passages": [
+            {
+              "text": "John Bunyan mended pots and pans, as his father had. When he married, he and his wife did not own a dish or a spoon between them. What she did have was two Christian books, and he began to read them.",
+              "sources": [
+                "ct-bunyan"
+              ]
+            },
+            {
+              "text": "One day in Bedford he passed three or four poor women sitting at a door in the sun, talking about what God had done for them. They spoke, he said, as if joy made them speak. He knew that they had something he did not.",
+              "sources": [
+                "ct-bunyan",
+                "bunyan-grace-abounding"
+              ]
+            },
+            {
+              "text": "Faith did not come easily. For a long time he was tormented by a voice in his mind telling him to sell Christ. He wrote about it so honestly that people with troubled minds have found comfort in it since.",
+              "sources": [
+                "ct-bunyan",
+                "bunyan-grace-abounding"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Twelve years in jail",
+          "photo": "archive/bunyan-in-prison",
+          "passages": [
+            {
+              "text": "He joined a free church in Bedford and began to preach, and crowds came. Then the king returned to England and only the official church was allowed. In 1661 Bunyan was put in the county jail. He could walk out as soon as he promised not to preach. He would sooner stay, he said, until moss grew on his eyelids.",
+              "sources": [
+                "ct-bunyan"
+              ]
+            },
+            {
+              "text": "He stayed 12 years. He made shoelaces to help feed his family. Being parted from his wife and children, he wrote, was like pulling the flesh from his bones. He feared most for his blind child, who lay nearer to his heart than all the rest.",
+              "sources": [
+                "ct-bunyan",
+                "bunyan-grace-abounding"
+              ]
+            },
+            {
+              "text": "The jail was not as strict as some have imagined. He had visitors, and now and then a night at home.",
+              "sources": [
+                "ct-bunyan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A man with a burden",
+          "passages": [
+            {
+              "text": "In jail he wrote. The Pilgrim’s Progress begins with a man in rags, a book in his hand and a great load on his back. He sets out from the City of Destruction for the Celestial City. On the way he falls into the Slough of Despond and passes through Vanity Fair.",
+              "sources": [
+                "ct-bunyan"
+              ]
+            },
+            {
+              "text": "Rich and poor read it at once. About 100,000 copies had been printed by 1692. In time it became one of the best-selling books ever printed.",
+              "sources": [
+                "ct-bunyan"
+              ]
+            },
+            {
+              "text": "Two hundred years later it was among the first books that Charles Spurgeon could remember. As a small boy he used to look at the pictures.",
+              "sources": [
+                "ct-spurgeon"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The end",
+          "passages": [
+            {
+              "text": "Bunyan was set free and became the pastor of his church. He stayed there, though he was now famous and often preached in London. In 1688 he rode through heavy rain to make peace between a father and a son. He caught a fever and died.",
+              "sources": [
+                "ct-bunyan"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

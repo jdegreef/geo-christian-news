@@ -1,0 +1,125 @@
+{
+  "kind": "person",
+  "year": 1725,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "anglican",
+  "photo": "archive/john-newton",
+  "languages": {
+    "en": {
+      "title": "John Newton",
+      "names": [
+        "Amazing Grace"
+      ],
+      "summary": "The slave trader who became a pastor, and wrote Amazing Grace.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Work",
+          "text": "Sailor, slave ship captain, then priest",
+          "sources": [
+            "ct-newton"
+          ]
+        },
+        {
+          "label": "Parish",
+          "text": "Olney, England, from 1764",
+          "sources": [
+            "ct-newton"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Amazing Grace",
+          "sources": [
+            "ct-newton"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A lost boy",
+          "passages": [
+            {
+              "text": "John Newton’s mother taught him the Bible, but she died when he was about seven. At 11 he went to sea with his father. He was forced into the navy, ran away, was caught and was flogged. He threw off his faith and tried to talk others out of theirs.",
+              "sources": [
+                "ct-newton"
+              ]
+            },
+            {
+              "text": "He ended up in West Africa, working for a slave trader who treated him so badly that he had to beg for food.",
+              "sources": [
+                "ct-newton"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The storm",
+          "passages": [
+            {
+              "text": "On the way home his ship was caught in a terrible storm. He turned to God in the middle of it. But he said later that he had not yet been a believer in the full sense.",
+              "sources": [
+                "ct-newton"
+              ]
+            },
+            {
+              "text": "That is important, because of what came next. He went back to the slave trade, and became captain of slave ships. He hoped, as a Christian, to hold back the worst cruelty. It took him years to see the evil of the trade itself.",
+              "sources": [
+                "ct-newton"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Olney",
+          "photo": "archive/amazing-grace-1779",
+          "passages": [
+            {
+              "text": "He left the sea in 1755, came to know the Wesleys and George Whitefield, and in time was ordained. In the small town of Olney he started a weekly prayer meeting and wrote a new hymn for it almost every week. One of them was Amazing Grace. When he called himself a wretch in it, he meant it.",
+              "sources": [
+                "ct-newton"
+              ]
+            },
+            {
+              "text": "His friend William Cowper, a fine poet who suffered from deep depression, wrote with him. Their Olney Hymns, 280 by Newton and 68 by Cowper, became very popular.",
+              "sources": [
+                "ct-newton"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "My heart now shudders",
+          "passages": [
+            {
+              "text": "More than 30 years after he left the sea, Newton printed what he thought of the slave trade. It was a business, he wrote, at which his heart now shuddered. He wrote it to help William Wilberforce in the fight to end it.",
+              "sources": [
+                "ct-newton"
+              ]
+            },
+            {
+              "text": "He said what he had seen. People lay in rows on shelves below deck, close to each other, like books. A man on one ship threw a crying baby into the sea. His confession, he wrote, came too late to undo the misery that he had helped to cause.",
+              "sources": [
+                "newton-slave-trade"
+              ]
+            },
+            {
+              "text": "He was honest about his own mind as well. As a captain he had never had a doubt about the trade, and no friend had ever raised one.",
+              "sources": [
+                "newton-slave-trade"
+              ]
+            },
+            {
+              "text": "When he was old and weak, it was suggested that he should stop preaching. “I cannot stop,” he said. “What? Shall the old African blasphemer stop while he can speak?”",
+              "sources": [
+                "ct-newton"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

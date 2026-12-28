@@ -1,0 +1,137 @@
+{
+  "kind": "person",
+  "year": 1797,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "",
+  "photo": "archive/sojourner-truth",
+  "languages": {
+    "en": {
+      "title": "Sojourner Truth",
+      "summary": "The woman who walked out of slavery, took her son’s case to court, and travelled the country telling the truth.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1797 to 1800, in Ulster County, New York",
+          "sources": [
+            "truth-narrative"
+          ]
+        },
+        {
+          "label": "First name",
+          "text": "Isabella",
+          "sources": [
+            "truth-narrative",
+            "ct-sojourner-truth"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Speaking against slavery and for women’s rights",
+          "sources": [
+            "ct-sojourner-truth"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Isabella",
+          "passages": [
+            {
+              "text": "She was born enslaved in the state of New York and named Isabella. When she was about nine her owner died, and she was sold with other goods at an auction. She was sold again and again.",
+              "sources": [
+                "truth-narrative",
+                "ct-sojourner-truth"
+              ]
+            },
+            {
+              "text": "When she was grown she walked away. A Quaker couple named Van Wagener took her in. When her master came to fetch her, they paid him so that he would leave.",
+              "sources": [
+                "ct-sojourner-truth",
+                "truth-narrative"
+              ]
+            },
+            {
+              "text": "Then she learned that her small son had been sold to a planter in Alabama. That was against the law of New York. She went to court, a poor woman whom nobody expected to win, and got him back.",
+              "sources": [
+                "truth-narrative"
+              ]
+            },
+            {
+              "text": "Her lawyer told her to wait some months for the next court. She would not. He offered her the thought of 300 dollars if the boy was never found. She did not want money, she said. She wanted her son.",
+              "sources": [
+                "truth-narrative"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Jesus loved me",
+          "passages": [
+            {
+              "text": "One day, she said, God showed himself to her like a flash of lightning, and she saw that there was no place where he was not. She went about as if in a dream. “Jesus loved me! I knowed it, I felt it.”",
+              "sources": [
+                "ct-sojourner-truth"
+              ]
+            },
+            {
+              "text": "Not all of her path was straight. For a while she belonged to a group whose leader turned out to be dangerous.",
+              "sources": [
+                "ct-sojourner-truth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A new name",
+          "passages": [
+            {
+              "text": "She asked God for a new name. He called her Sojourner, she said, because she was to travel up and down the land, and Truth, because she was to tell it. She could not read. She said that she always preached on one text: when I found Jesus.",
+              "sources": [
+                "ct-sojourner-truth"
+              ]
+            },
+            {
+              "text": "She spoke against slavery and for the rights of women. Someone threatened to burn the hall where she was to speak. “Then I will speak to the ashes,” she said. A mob once hurt her so badly that she walked with a stick from then on.",
+              "sources": [
+                "ct-sojourner-truth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What did she say?",
+          "passages": [
+            {
+              "text": "She is best known for a speech in Akron, Ohio, in 1851, with the words “Ain’t I a woman?” It is not certain that she said them. They come from a version written down 12 years later. A report printed within weeks of the speech does not have them, though its message is much the same.",
+              "sources": [
+                "nps-sojourner-truth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Later years",
+          "passages": [
+            {
+              "text": "In the Civil War years she met President Lincoln. She asked the government to give land to people who had been freed. A streetcar conductor once put her arm out of joint. She died at home in Michigan.",
+              "sources": [
+                "ct-sojourner-truth"
+              ]
+            },
+            {
+              "text": "She and Harriet Tubman, who led people out of slavery by night, are the two women most often remembered from that struggle. Neither had been taught to read, and both said that God had sent them.",
+              "sources": [
+                "ct-sojourner-truth",
+                "ct-tubman",
+                "tubman-moses"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

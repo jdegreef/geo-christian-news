@@ -1,0 +1,126 @@
+{
+  "kind": "person",
+  "year": 1714,
+  "countries": [
+    "united-kingdom",
+    "united-states"
+  ],
+  "tradition": "",
+  "photo": "archive/george-whitefield",
+  "languages": {
+    "en": {
+      "title": "George Whitefield",
+      "names": [
+        "Whitefield",
+        "Great Awakening"
+      ],
+      "summary": "The preacher with the actor’s voice, who was the most famous man in America before there was a United States.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "In Gloucester, England",
+          "sources": [
+            "ct-whitefield"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1770, at 55, on a preaching tour",
+          "sources": [
+            "ct-whitefield"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Open-air preaching, and the Great Awakening",
+          "sources": [
+            "ct-whitefield"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The boy who loved plays",
+          "passages": [
+            {
+              "text": "George Whitefield used to miss school to practise for the stage. Later he turned against the theatre, but he never lost what he had learned there.",
+              "sources": [
+                "ct-whitefield"
+              ]
+            },
+            {
+              "text": "He paid his way through Oxford by waiting on richer students. There he met John and Charles Wesley and their little group. He came to believe that a person must be born again, and it was his message for the rest of his life.",
+              "sources": [
+                "ct-whitefield"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Out of doors",
+          "passages": [
+            {
+              "text": "When churches closed their doors to him, he preached in fields. He wept, danced and cried out. He made people see the men and women of the Bible. The greatest actor of the day said that he would give a hundred guineas to be able to say “Oh!” like Mr Whitefield.",
+              "sources": [
+                "ct-whitefield"
+              ]
+            },
+            {
+              "text": "In 1739 he sailed for America. In town after town the crowd was bigger than the town. His farewell sermon in Boston was heard by about 23,000 people. The revival became known as the Great Awakening, and it shaped the country that was soon to be born.",
+              "sources": [
+                "ct-whitefield"
+              ]
+            },
+            {
+              "text": "He preached some 18,000 times in all. He made 14 journeys to Scotland, and in one small town there, people prayed in the fields all night.",
+              "sources": [
+                "ct-whitefield"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Two friends who disagreed",
+          "passages": [
+            {
+              "text": "Whitefield believed, with John Calvin, that God chooses those who are saved. John Wesley could not accept it, and in the end the two parted ways. In New England he made a point of visiting Jonathan Edwards, whose book on revival he had read.",
+              "sources": [
+                "ct-wesley",
+                "ct-edwards"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Slavery",
+          "passages": [
+            {
+              "text": "He preached to enslaved people, wrote on their behalf, and many of them came to faith. Some historians see in this the beginning of the African American church. But he was far from being an opponent of slavery itself, and that has to be told along with the rest.",
+              "sources": [
+                "ct-whitefield"
+              ]
+            },
+            {
+              "text": "It went further than that. In a letter he wrote that he had no doubt that Christians may keep slaves, and that Georgia, where he had an orphanage, could not do well without them. The trade was wrong, he said, but as it would go on in any case, he would be glad to buy a good number of people and treat them kindly. It is hard to read, and it was written by a man who had preached to them of new life.",
+              "sources": [
+                "tyerman-whitefield"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Worn out",
+          "passages": [
+            {
+              "text": "He had trouble breathing, and took no notice. He would rather wear out than rust out, he said. He preached his last sermon in the fields, standing on a large barrel.",
+              "sources": [
+                "ct-whitefield"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

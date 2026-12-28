@@ -1,0 +1,131 @@
+{
+  "kind": "person",
+  "year": 1832,
+  "countries": [
+    "china",
+    "united-kingdom"
+  ],
+  "tradition": "",
+  "photo": "archive/hudson-taylor",
+  "languages": {
+    "en": {
+      "title": "Hudson Taylor",
+      "names": [
+        "James Hudson Taylor"
+      ],
+      "summary": "The young man from England who put on Chinese clothes, and asked God for everything else.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Sailed for China",
+          "text": "September 1853, at 21",
+          "sources": [
+            "ct-hudson-taylor"
+          ]
+        },
+        {
+          "label": "Trained in",
+          "text": "Medicine and Chinese",
+          "sources": [
+            "ct-hudson-taylor"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Starting the China Inland Mission in 1865",
+          "sources": [
+            "ct-hudson-taylor"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Chinese clothes",
+          "passages": [
+            {
+              "text": "Hudson Taylor’s parents were Methodists. Before he was born, they prayed that their child would work for God in China. He studied some medicine and some Chinese, and sailed at 21.",
+              "sources": [
+                "ct-hudson-taylor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The last coin",
+          "passages": [
+            {
+              "text": "While he was training in Hull he tried to learn to trust God for money. One night a poor man asked him to come and pray with his sick wife. The family was starving. Taylor had one coin left in the world, and he scolded the man instead. Then he felt that his prayers were worth nothing, and gave the coin away. His joy came back.",
+              "sources": [
+                "taylor-retrospect"
+              ]
+            },
+            {
+              "text": "On Monday the postman brought a pair of gloves from someone unknown, with four times as much money inside.",
+              "sources": [
+                "taylor-retrospect"
+              ]
+            },
+            {
+              "text": "China had opened a few ports to foreigners after losing a war with Britain, and the missionaries lived there. Taylor thought that many of them were too comfortable. He put on Chinese dress and wore his hair in a plait, as Chinese men did. Other missionaries were shocked or laughed.",
+              "sources": [
+                "ct-hudson-taylor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Brighton beach",
+          "photo": "archive/lammermuir-party",
+          "passages": [
+            {
+              "text": "He fell ill and had to go home. But he could not forget the millions of people in the inland provinces, where there were no missionaries at all. He wanted to send some, and was afraid of what might happen to them. For months the struggle was so hard that he thought he would lose his mind.",
+              "sources": [
+                "ct-hudson-taylor"
+              ]
+            },
+            {
+              "text": "In 1865, on the beach at Brighton, he gave it over to God. The responsibility was God’s, he said, and it was his own part to obey. That was the beginning of the China Inland Mission.",
+              "sources": [
+                "ct-hudson-taylor"
+              ]
+            },
+            {
+              "text": "Its missionaries had no fixed salary and were not to ask for money. They were to dress as the Chinese did and go inland. Taylor sent unmarried women too, which many thought wrong. In 1886 he prayed for 100 new workers within a year. 102 were accepted.",
+              "sources": [
+                "ct-hudson-taylor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The price",
+          "passages": [
+            {
+              "text": "His first wife, Maria, died at 33. Four of their eight children died before they were ten. He himself was often ill and depressed, and in 1900 he broke down completely.",
+              "sources": [
+                "ct-hudson-taylor"
+              ]
+            },
+            {
+              "text": "He asked as much of others as of himself. Some of his missionaries found him a tyrant, and some left. The mission’s council in London thought that he kept too much power in his own hands.",
+              "sources": [
+                "ct-hudson-taylor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What came of it",
+          "passages": [
+            {
+              "text": "Thousands went to China because of him. The mission had to leave after the Communists took power in 1949, and works on under another name.",
+              "sources": [
+                "ct-hudson-taylor"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

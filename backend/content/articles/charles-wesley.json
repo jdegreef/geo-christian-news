@@ -1,0 +1,119 @@
+{
+  "kind": "person",
+  "year": 1707,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "methodist",
+  "photo": "archive/charles-wesley",
+  "languages": {
+    "en": {
+      "title": "Charles Wesley",
+      "names": [
+        "Hark! The Herald Angels Sing"
+      ],
+      "summary": "The brother who gave the Methodists their songs, nearly 9,000 of them.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "December 1707",
+          "sources": [
+            "ct-charles-wesley"
+          ]
+        },
+        {
+          "label": "Hymns",
+          "text": "8,989, by one count",
+          "sources": [
+            "ct-charles-wesley"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Hark! The Herald Angels Sing, Love Divine, All Loves Excelling",
+          "sources": [
+            "ct-charles-wesley"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The eighteenth child",
+          "passages": [
+            {
+              "text": "Charles Wesley was born weeks too early, and seemed to be dead. He was wrapped in wool, and lay silent for weeks. He was the eighteenth of 19 children, of whom ten grew up.",
+              "sources": [
+                "ct-charles-wesley"
+              ]
+            },
+            {
+              "text": "His mother, Susanna Wesley, taught them for six hours a day. At Oxford he gathered a few friends to pray, study and visit prisoners. Their strict habits won them the name of Methodists.",
+              "sources": [
+                "ct-charles-wesley"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A bad year and a good one",
+          "passages": [
+            {
+              "text": "The two brothers went to the American colony of Georgia as missionaries. It was a disaster. Charles was ill, was slandered and was even shot at, and the next year they went home.",
+              "sources": [
+                "ct-charles-wesley"
+              ]
+            },
+            {
+              "text": "In London he got to know the Moravians. In May 1738, sick in bed and reading Martin Luther, he found peace with God. Two days later he began a hymn about it. His brother John Wesley had the same experience that week.",
+              "sources": [
+                "ct-charles-wesley",
+                "ct-wesley"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ten lines a day",
+          "passages": [
+            {
+              "text": "He is thought to have written about ten lines of verse a day for 50 years. Most of it was meant for Methodist meetings, and his brother called it a full account of the Christian faith.",
+              "sources": [
+                "ct-charles-wesley"
+              ]
+            },
+            {
+              "text": "One observer called the singing of the Methodists the most beautiful he had ever heard. A historian said that they were led by Charles’s hymns as much as by John’s sermons.",
+              "sources": [
+                "ct-charles-wesley"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Preacher and husband",
+          "passages": [
+            {
+              "text": "He was a powerful preacher too, and spoke to crowds of 10,000 in the open air. At about 40 he married Sally Gwynne, who was much younger, and by all accounts they were happy. He went on travelling, and John complained that he never knew where Charles was going. After 1756 he settled down to preach in Bristol and London.",
+              "sources": [
+                "ct-charles-wesley"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "Isaac Watts had opened the door for hymns in English, and Charles Wesley filled the house. Hark! The Herald Angels Sing is his, and so is Christ the Lord Is Risen Today.",
+              "sources": [
+                "ct-charles-wesley",
+                "ct-watts"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

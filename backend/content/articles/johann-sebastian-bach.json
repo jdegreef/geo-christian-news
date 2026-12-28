@@ -1,0 +1,136 @@
+{
+  "kind": "person",
+  "year": 1685,
+  "countries": [
+    "germany"
+  ],
+  "tradition": "lutheran",
+  "photo": "archive/johann-sebastian-bach",
+  "languages": {
+    "en": {
+      "title": "Johann Sebastian Bach",
+      "names": [
+        "J. S. Bach",
+        "Bach"
+      ],
+      "summary": "The church musician whose town thought him old-fashioned, and whose music has preached to the world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "In Eisenach, Germany",
+          "sources": [
+            "ct-bach-life"
+          ]
+        },
+        {
+          "label": "Worked in",
+          "text": "Leipzig, from 1723",
+          "sources": [
+            "ct-bach-life"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The St Matthew Passion, the Christmas Oratorio and some 200 church cantatas",
+          "sources": [
+            "ct-bach-life"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A family of musicians",
+          "passages": [
+            {
+              "text": "Bach was born in Eisenach and went to the same school as Martin Luther had. There were 53 musicians in his family over seven generations. By the age of ten he had lost both his parents, and an older brother, an organist, took him in.",
+              "sources": [
+                "ct-bach-life"
+              ]
+            },
+            {
+              "text": "He sang, he played the violin, and above all he played the organ. As a young man he was given a month’s leave to hear a famous organist, and stayed for two. His church was not pleased.",
+              "sources": [
+                "ct-bach-life"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Leipzig",
+          "passages": [
+            {
+              "text": "In 1723 he took charge of the music at Saint Thomas’s church in Leipzig, and he stayed until he died. For a time he wrote a new cantata, a work for choir and orchestra, almost every week, to go with the Bible readings of the day.",
+              "sources": [
+                "ct-bach-life"
+              ]
+            },
+            {
+              "text": "He was badly paid, and he quarrelled with the town council. Many found his music heavy and out of date.",
+              "sources": [
+                "ct-bach-life"
+              ]
+            },
+            {
+              "text": "His first wife died suddenly. With his second, the singer Anna Magdalena, who copied much of his music, he had 13 more children.",
+              "sources": [
+                "ct-bach-life"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A Bible with notes in it",
+          "passages": [
+            {
+              "text": "At 48 Bach bought Luther’s Bible in three volumes, with a commentary, and he wrote in it. He corrected mistakes and underlined verses. Beside a passage about music in the temple he noted that where music is played with reverence, God is always present in his grace.",
+              "sources": [
+                "ct-bach-life"
+              ]
+            },
+            {
+              "text": "His setting of the story of Christ’s death, the St Matthew Passion, was written for worship and not for a concert. Even the philosopher Nietzsche, no friend of the faith, said that a person who had forgotten Christianity could hear it there as good news.",
+              "sources": [
+                "ct-bach-life"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Forgotten and found",
+          "passages": [
+            {
+              "text": "After his death most of his music was put aside. Then, in 1829, the young composer Felix Mendelssohn conducted the St Matthew Passion, and people began to understand what they had lost.",
+              "sources": [
+                "ct-bach-life"
+              ]
+            },
+            {
+              "text": "Some call Bach the fifth evangelist, after Matthew, Mark, Luke and John.",
+              "sources": [
+                "ct-bach-life"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The end",
+          "passages": [
+            {
+              "text": "Bach was modest about his gift. I was made to work, he used to say. If you work as hard, you will do as well.",
+              "sources": [
+                "forkel-bach"
+              ]
+            },
+            {
+              "text": "His eyes failed, and a visiting eye doctor operated on him twice. It left him blind and ruined his health. The first person to write a book about him, who knew two of his sons, tells that ten days before he died he could suddenly see again.",
+              "sources": [
+                "forkel-bach"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

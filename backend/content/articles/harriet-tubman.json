@@ -1,0 +1,125 @@
+{
+  "kind": "person",
+  "year": 1822,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "",
+  "photo": "archive/harriet-tubman",
+  "languages": {
+    "en": {
+      "title": "Harriet Tubman",
+      "summary": "The woman who escaped from slavery, and went back again and again to bring others out.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Escaped",
+          "text": "1849, from Maryland",
+          "sources": [
+            "ct-tubman"
+          ]
+        },
+        {
+          "label": "Called",
+          "text": "Moses",
+          "sources": [
+            "ct-tubman"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Leading people out of slavery",
+          "sources": [
+            "ct-tubman"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Out",
+          "passages": [
+            {
+              "text": "Harriet Tubman was born into slavery in Maryland. As a girl she was struck on the head, and for the rest of her life she would suddenly fall asleep.",
+              "sources": [
+                "tubman-moses"
+              ]
+            },
+            {
+              "text": "In 1849 she escaped. When she reached the free states she looked at her hands to see if she was the same person. The sun came like gold through the trees, she said, and she felt as if she were in heaven.",
+              "sources": [
+                "ct-tubman"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Back",
+          "passages": [
+            {
+              "text": "Then she went back for others. She came in winter, when the nights are long. She sent word, and waited some miles from the farms. People set out on a Saturday night, because nobody would miss them until Monday.",
+              "sources": [
+                "ct-tubman"
+              ]
+            },
+            {
+              "text": "She sang to pass on messages. To those who worked beside her, a hymn about the promised land could mean more than the masters guessed. She carried a gun, and would not let anyone turn back and put the rest in danger.",
+              "sources": [
+                "tubman-moses",
+                "ct-tubman"
+              ]
+            },
+            {
+              "text": "How many did she lead out? An early book about her says more than 300 people in 19 journeys, and many have repeated it. The National Park Service, which looks after her home, says that it was about 70 people in about 13 journeys. She helped still more by telling them the way. She never lost anyone.",
+              "sources": [
+                "tubman-moses",
+                "ct-tubman",
+                "nps-tubman"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "He has to see me through",
+          "passages": [
+            {
+              "text": "Her friends said that her strength came from her faith. She listened for God’s voice and went where it sent her. “I always told God,” she said, “I’m going to hold steady on to you, and you’ve got to see me through.”",
+              "sources": [
+                "ct-tubman"
+              ]
+            },
+            {
+              "text": "Thomas Garrett, who hid many people who were escaping, said that he had never met anyone of any colour with more trust in the voice of God.",
+              "sources": [
+                "ct-tubman"
+              ]
+            },
+            {
+              "text": "Another woman who had been enslaved, Sojourner Truth, was travelling the North in the same years and saying the same thing in public: that God was on the side of her people.",
+              "sources": [
+                "ct-sojourner-truth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "War and after",
+          "passages": [
+            {
+              "text": "In the Civil War she was a nurse and a spy for the army of the North. She guided gunboats up a river in South Carolina, and hundreds of enslaved people were set free.",
+              "sources": [
+                "ct-tubman",
+                "tubman-moses"
+              ]
+            },
+            {
+              "text": "She was not paid for it at the time, and it took the government 30 years to give her a pension. She spent her last years, poor and honoured, in Auburn, New York.",
+              "sources": [
+                "ct-tubman"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

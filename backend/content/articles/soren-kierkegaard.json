@@ -1,0 +1,123 @@
+{
+  "kind": "person",
+  "year": 1813,
+  "countries": [
+    "denmark"
+  ],
+  "tradition": "lutheran",
+  "photo": "archive/soren-kierkegaard",
+  "languages": {
+    "en": {
+      "title": "Søren Kierkegaard",
+      "names": [
+        "Kierkegaard"
+      ],
+      "summary": "The lonely writer of Copenhagen who said that the hardest place to become a Christian is a Christian country.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Home",
+          "text": "Copenhagen, Denmark",
+          "sources": [
+            "ct-kierkegaard"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Lutheran",
+          "sources": [
+            "ct-kierkegaard"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Fear and Trembling, and Works of Love",
+          "sources": [
+            "ct-kierkegaard"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A sad young man",
+          "passages": [
+            {
+              "text": "Kierkegaard grew up in a strict Lutheran home, with a rich and gloomy father. He was thin and a little crooked, and people made fun of him all his life. He studied for ten years to become a pastor and never became one. He did not need to earn a living, so he wrote.",
+              "sources": [
+                "ct-kierkegaard"
+              ]
+            },
+            {
+              "text": "He was engaged to Regine Olsen, and he loved her. He broke it off, because he did not think that he could ever share with her what went on inside him. He never got over it. He compared it to Abraham, who was ready to give up Isaac.",
+              "sources": [
+                "ct-kierkegaard"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "You have to choose",
+          "passages": [
+            {
+              "text": "The great philosopher of the day, Hegel, had built a system to explain everything. Kierkegaard said that it left out the main thing: what it is like to be a person. No system can help you when someone you love has died, or when you are guilty or afraid.",
+              "sources": [
+                "ct-kierkegaard"
+              ]
+            },
+            {
+              "text": "You have to choose how to live, and nobody can do it for you. Faith is not a list of beliefs, and it is not a warm feeling. It is giving yourself to God with your whole heart while you are still not certain. It is a risk.",
+              "sources": [
+                "ct-kierkegaard"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Making it difficult",
+          "passages": [
+            {
+              "text": "In Denmark everyone was a Christian, more or less from birth. To Kierkegaard that was the trouble. It had become easy and respectable, and cost nothing. People were playing at Christianity, he said, as armies play at war, with a lot of noise and no danger.",
+              "sources": [
+                "ct-kierkegaard"
+              ]
+            },
+            {
+              "text": "We are what is called a Christian nation, he wrote, but not one of us is like the Christians of the New Testament. Others tried to make faith easier. He saw it as his task to make it difficult again.",
+              "sources": [
+                "ct-kierkegaard"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Prayers",
+          "passages": [
+            {
+              "text": "He could be bitter. He could also pray like this: that when the thought of God wakes in our hearts, it may not wake like a frightened bird, but like a child who wakes from sleep with a smile.",
+              "sources": [
+                "ct-kierkegaard"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "After him",
+          "passages": [
+            {
+              "text": "Later thinkers who ask what it means to exist, many of them without any faith, look back to him as the first of their kind.",
+              "sources": [
+                "ct-kierkegaard"
+              ]
+            },
+            {
+              "text": "Nearly a hundred years later Dietrich Bonhoeffer wrote in much the same way against “cheap grace”, a faith that costs nothing.",
+              "sources": [
+                "ct-bonhoeffer"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
