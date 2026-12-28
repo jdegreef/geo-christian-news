@@ -325,6 +325,9 @@ export interface Story {
 	/** What we got wrong and put right. Usually empty. */
 	correction: string;
 	countries: Place[];
+	topics: Named[];
+	/** From our library, never of the event itself. `folder` is where its files are, under /photos. */
+	photo: (Photo & { folder: string }) | null;
 	links: { publisher: string; url: string }[];
 	/** The articles that explain it. */
 	articles: Titled[];
