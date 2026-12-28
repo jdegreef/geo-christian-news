@@ -5,6 +5,7 @@
     "turkey",
     "italy"
   ],
+  "photo": "archive/hagia-sophia",
   "languages": {
     "en": {
       "title": "The East-West Schism",
@@ -88,6 +89,7 @@
         },
         {
           "title": "Taking back the words",
+          "photo": "archive/hagia-sophia-christ-mosaic",
           "passages": [
             {
               "text": "On 7 December 1965, as the Second Vatican Council was ending, Pope Paul VI and Patriarch Athenagoras I had a joint statement read in Rome and Istanbul. They regretted the insults of 1054 and removed the bans “from memory”.",

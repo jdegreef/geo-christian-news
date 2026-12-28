@@ -1,7 +1,7 @@
 <script lang="ts">
 	import NewsMore from '#lib/NewsMore.svelte';
 	import PageHead from '#lib/PageHead.svelte';
-	import TraditionCards from '#lib/TraditionCards.svelte';
+	import PictureCards from '#lib/PictureCards.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 
 	let { data } = $props();
@@ -15,6 +15,6 @@
 			<p class="muted">{m.behind_intro()}</p>
 		</div>
 	</div>
-	<TraditionCards guides={data.guides} heading="h2" />
+	<PictureCards guides={data.guides} heading="h2" />
 </div>
 <div class="band"><NewsMore /></div>

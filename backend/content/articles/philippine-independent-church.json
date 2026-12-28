@@ -4,6 +4,7 @@
   "countries": [
     "philippines"
   ],
+  "photo": "archive/aglipayan-cathedral-manila",
   "languages": {
     "en": {
       "title": "The Philippine Independent Church",
@@ -46,6 +47,7 @@
       "sections": [
         {
           "title": "Friars and Filipinos",
+          "photo": "archive/tondo-first-aglipayan-cathedral",
           "passages": [
             {
               "text": "Catholic missionaries came to the Philippines with the Spanish army in 1565, and the church became part of the colonial government. By the 1800s Filipinos in the church were organising to be heard.",
@@ -63,6 +65,7 @@
         },
         {
           "title": "A church of our own",
+          "photo": "archive/gregorio-aglipay",
           "passages": [
             {
               "text": "The United States took the islands that same year, and by 1902 it had defeated the Filipino army. In that year the new church was born, separate from Rome. About two million Catholics joined it.",

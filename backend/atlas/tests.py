@@ -22,6 +22,7 @@ from .management.commands import load_content
 from .models import (
     Anniversary,
     Article,
+    ArticleSection,
     Branch,
     Chapter,
     ChildrensPage,
@@ -31,6 +32,7 @@ from .models import (
     Entry,
     Figure,
     Guide,
+    GuideSection,
     Lead,
     LongStory,
     Milestone,
@@ -252,14 +254,34 @@ class ContentTests(TestCase):
                 self.assertTrue(moment["photo"]["credit"] and moment["photo"]["license"])
         self.assertEqual(self.client.get("/api/moments/?language=xx").json(), [])
 
-    def test_a_history_photo_is_one_of_the_countrys_own(self):
-        chosen = {(c.country.slug, c.photo) for c in Chapter.objects.exclude(photo="")}
-        theirs = set(Photo.objects.values_list("country__slug", "file"))
-        self.assertTrue(chosen)
-        self.assertLessEqual(chosen, theirs)
-        body = self.client.get("/api/countries/ghana/history/").json()
-        shown = [c["photo"]["file"] for c in body["chapters"] if c["photo"]]
-        self.assertIn("navrongo-cathedral", shown)
+    def test_every_photo_a_page_names_is_one_we_hold(self):
+        held = {photo.key for photo in Photo.objects.select_related("country")}
+        chosen = {
+            c.photo if "/" in c.photo else f"{c.country.slug}/{c.photo}"
+            for c in Chapter.objects.exclude(photo="").select_related("country")
+        }
+        for model in (Guide, GuideSection, Article, ArticleSection):
+            chosen |= set(model.objects.exclude(photo="").values_list("photo", flat=True))
+        self.assertTrue(any(name.startswith("archive/") for name in chosen))
+        self.assertLessEqual(chosen, held)
+
+    def test_history_chapters_show_the_countrys_photos_and_the_archives(self):
+        body = self.client.get("/api/countries/germany/history/").json()
+        shown = {c["photo"]["folder"] for c in body["chapters"] if c["photo"]}
+        self.assertEqual(shown, {"germany", "archive"})
+
+    def test_the_archive_stays_off_the_photos_page(self):
+        archived = Photo.objects.filter(shelf=Photo.Shelf.ARCHIVE).first()
+        self.assertEqual(self.client.get(f"/api/photos/{archived.key}/").status_code, 404)
+        shown = Photo.objects.exclude(shelf=Photo.Shelf.ARCHIVE).first()
+        self.assertEqual(self.client.get(f"/api/photos/{shown.key}/").status_code, 200)
+
+    def test_parts_of_guides_and_articles_carry_photos(self):
+        for page in ("guides/lutheran", "articles/china-inland-mission"):
+            with self.subTest(page=page):
+                sections = self.client.get(f"/api/{page}/").json()["sections"]
+                photos = [section["photo"] for section in sections if section["photo"]]
+                self.assertTrue(photos and all(p["credit"] and p["license"] for p in photos))
 
     def test_childrens_pages_are_sourced_and_their_quiz_can_be_answered(self):
         listed = self.client.get("/api/children/").json()
@@ -488,6 +510,8 @@ class ContentTests(TestCase):
         self.assertEqual(self.client.get("/api/home-photos/?language=xx").json(), [])
         with self.assertRaises(IntegrityError), transaction.atomic():
             Photo.objects.create(**{**fields, "order": 101, "credit": ""})
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            Photo.objects.create(**{**fields, "order": 101, "country": None})
 
     def test_home_photos_are_not_a_countrys(self):
         home = self.client.get("/api/home-photos/").json()
@@ -498,8 +522,8 @@ class ContentTests(TestCase):
         folder = settings.BASE_DIR.parent / "frontend/static/photos"
         for photo in Photo.objects.select_related("country"):
             for size in (800, 1600):
-                name = photo.country.slug if photo.country else "home"
-                self.assertTrue((folder / name / f"{photo.file}-{size}.webp").exists(), photo)
+                file = folder / photo.folder / f"{photo.file}-{size}.webp"
+                self.assertTrue(file.exists(), photo)
 
     def test_the_photos_page_shows_each_photo_once_a_page_at_a_time(self):
         first = self.client.get("/api/photos/").json()
@@ -511,7 +535,8 @@ class ContentTests(TestCase):
         self.assertEqual(len(seen), first["total"])
         addresses = {photo["source_url"] for photo in seen}
         self.assertEqual(len(addresses), len(seen))
-        self.assertEqual(addresses, set(Photo.objects.values_list("source_url", flat=True)))
+        shown = Photo.objects.exclude(shelf=Photo.Shelf.ARCHIVE)
+        self.assertEqual(addresses, set(shown.values_list("source_url", flat=True)))
         self.assertTrue(all(photo["country"] for photo in seen))
         for wrong in ("page=99", "page=0", "album=nonsense", "place=nonsense"):
             self.assertEqual(self.client.get(f"/api/photos/?{wrong}").status_code, 404, wrong)

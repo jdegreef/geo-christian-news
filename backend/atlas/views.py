@@ -136,6 +136,7 @@ def _prayers(country, language) -> list[dict]:
 def _photo(text) -> dict:
     photo = text.photo
     return {
+        "folder": photo.folder,
         "file": photo.file,
         "width": photo.width,
         "height": photo.height,
@@ -151,38 +152,33 @@ def _photo(text) -> dict:
 
 def _photos(country, language) -> list[dict]:
     """A country's photos, or the home page's if `country` is None."""
+    place = {"country": country} if country else {"shelf": Photo.Shelf.HOME}
     texts = (
-        PhotoText.objects.filter(photo__in=Photo.objects.filter(country=country), language=language)
-        .select_related("photo")
+        PhotoText.objects.filter(photo__in=Photo.objects.filter(**place), language=language)
+        .select_related("photo__country")
         .order_by("photo__order")
     )
     return [_photo(t) for t in texts]
+
+
+def _chosen_photos(chosen, language) -> dict[str, dict]:
+    """The photos that pages name as "folder/file", by that name, in one search."""
+    files = {name.split("/")[1] for name in chosen if name}
+    texts = PhotoText.objects.filter(photo__file__in=files, language=language)
+    return {text.photo.key: _photo(text) for text in texts.select_related("photo__country")}
 
 
 def _lead_photos(language) -> dict[int, dict]:
     """Each country's first photo, by the country's id."""
     texts = (
         PhotoText.objects.filter(photo__country__isnull=False, language=language)
-        .select_related("photo")
+        .select_related("photo__country")
         .order_by("photo__order")
     )
     photos = {}
     for text in texts:
         photos.setdefault(text.photo.country_id, text)
     return {country: _photo(text) for country, text in photos.items()}
-
-
-def _named_photos(names, language) -> dict[str, dict]:
-    """The photos with these names, such as "ghana/kumasi-wesley", by name."""
-    texts = PhotoText.objects.filter(
-        language=language, photo__file__in={name.split("/")[-1] for name in names}
-    ).select_related("photo__country")
-    found = {}
-    for text in texts:
-        folder = text.photo.country.slug if text.photo.country else "home"
-        if (name := f"{folder}/{text.photo.file}") in names:
-            found[name] = {**_photo(text), "folder": folder}
-    return found
 
 
 def _moments(country, language) -> list[dict]:
@@ -219,7 +215,7 @@ def _stories(stories, language) -> list[dict]:
     linker = Linker(language)
     names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
     topics = dict(TopicText.objects.filter(language=language).values_list("topic_id", "name"))
-    photos = _named_photos({s.photo for s in stories if s.photo}, language)
+    photos = _chosen_photos([s.photo for s in stories], language)
     explained = list(Guide.objects.filter(language=language).exclude(stories=[]))
     timelines = list(LongStory.objects.filter(language=language))
     return [
@@ -271,8 +267,15 @@ def _wall_photo(text, place, names) -> dict:
 
 
 def _whole_wall(language) -> tuple[Wall, dict]:
-    """Every photo we hold with words in this language, and the names of countries with a page."""
-    texts = PhotoText.objects.filter(language=language).select_related("photo__country__region")
+    """Every photo we hold with words in this language, and the names of countries with a page.
+
+    The archive's portraits and paintings stay out: the wall shows the church today.
+    """
+    texts = (
+        PhotoText.objects.filter(language=language)
+        .exclude(photo__shelf=Photo.Shelf.ARCHIVE)
+        .select_related("photo__country__region")
+    )
     albums = [a for a in Album.objects.all() if language in a.names]
     wall = Wall(texts, Country.objects.select_related("region"), albums)
     names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
@@ -421,7 +424,7 @@ def country(request, slug):
             "moments": _moments(place, language),
             "photos": _photos(place, language),
             "stories": _stories(place.stories, language)[:10],
-            "articles": [_article_card(a) for a in place.articles.filter(language=language)],
+            "articles": _article_cards(place.articles.filter(language=language), language),
         }
     )
 
@@ -438,7 +441,8 @@ def history(request, slug):
     if not chapters:
         raise Http404
     photos = _photos(place, language)
-    by_file = {photo["file"]: photo for photo in photos}
+    by_name = {photo["file"]: photo for photo in photos}
+    by_name |= _chosen_photos([c.photo for c in chapters if "/" in c.photo], language)
     linker, seen = Linker(language), set()
     return Response(
         {
@@ -453,7 +457,7 @@ def history(request, slug):
                 {
                     "period": c.period,
                     "title": c.title,
-                    "photo": by_file.get(c.photo),
+                    "photo": by_name.get(c.photo),
                     "passages": [_passage(p, linker, seen) for p in c.passages.all()],
                 }
                 for c in chapters
@@ -629,29 +633,14 @@ def _passage(passage, linker, seen) -> dict:
     }
 
 
-def _borrowed_photo(page) -> dict | None:
-    """A guide or article borrows one of our photos. ``folder`` says where its file is."""
-    if not page.photo:
-        return None
-    folder, file = page.photo.split("/")
-    texts = PhotoText.objects.filter(language=page.language, photo__file=file)
-    text = (
-        texts.filter(photo__country=None)
-        if folder == "home"
-        else texts.filter(photo__country__slug=folder)
-    )
-    text = text.select_related("photo").first()
-    return {**_photo(text), "folder": folder} if text else None
-
-
-def _guide_card(guide) -> dict:
+def _guide_card(guide, photos) -> dict:
     return {
         "key": guide.key,
         "kind": guide.kind,
         "title": guide.title,
         "summary": guide.summary,
         "finished": guide.finished,
-        "photo": _borrowed_photo(guide),
+        "photo": photos.get(guide.photo),
         "stories": guide.stories,
     }
 
@@ -660,7 +649,8 @@ def _guide_card(guide) -> dict:
 def guides(request):
     """Every guide to the world church in this language, in order."""
     found = Guide.objects.filter(language=_language(request))
-    return Response([_guide_card(guide) for guide in found])
+    photos = _chosen_photos([guide.photo for guide in found], _language(request))
+    return Response([_guide_card(guide, photos) for guide in found])
 
 
 @api_view(["GET"])
@@ -673,13 +663,15 @@ def guide(request, key):
         "passages__source", "passages__also"
     )
     linker, seen = Linker(found.language), set()
+    photos = _chosen_photos([found.photo, *[s.photo for s in sections]], found.language)
     return Response(
         {
-            **_guide_card(found),
+            **_guide_card(found, photos),
             "languages": _languages(Guide.objects.filter(key=key)),
             "sections": [
                 {
                     "title": s.title,
+                    "photo": photos.get(s.photo),
                     "passages": [
                         # The name comes first on the page, so it takes the link.
                         {
@@ -723,13 +715,20 @@ def family_tree(request):
     )
 
 
-def _article_card(article) -> dict:
+def _article_cards(found, language) -> list[dict]:
+    found = list(found)
+    photos = _chosen_photos([article.photo for article in found], language)
+    return [_article_card(article, photos) for article in found]
+
+
+def _article_card(article, photos) -> dict:
     return {
         "key": article.key,
         "kind": article.kind,
         "title": article.title,
         "summary": article.summary,
         "finished": article.finished,
+        "photo": photos.get(article.photo),
     }
 
 
@@ -737,7 +736,7 @@ def _article_card(article) -> dict:
 def articles(request):
     """Every article in this language, the oldest subject first."""
     found = Article.objects.filter(language=_language(request))
-    return Response([_article_card(article) for article in found])
+    return Response(_article_cards(found, _language(request)))
 
 
 @api_view(["GET"])
@@ -755,11 +754,11 @@ def article(request, key):
     here = linker.to(key)
     stories = [s.pk for s in _published(language) if found in linker.for_story(s)]
     names = _names(language)
+    photos = _chosen_photos([found.photo, *[s.photo for s in sections]], language)
     return Response(
         {
-            **_article_card(found),
+            **_article_card(found, photos),
             "languages": _languages(Article.objects.filter(key=key)),
-            "photo": _borrowed_photo(found),
             "facts": [
                 {
                     "label": f.label,
@@ -783,6 +782,7 @@ def article(request, key):
             "sections": [
                 {
                     "title": s.title,
+                    "photo": photos.get(s.photo),
                     "passages": [_passage(p, linker, seen) for p in s.passages.all()],
                 }
                 for s in sections
@@ -930,20 +930,13 @@ def topics(request):
 
 
 def _topic(text, language) -> dict:
-    slug, file = text.topic.photo.split("/")
-    photo = (
-        PhotoText.objects.filter(photo__country__slug=slug, photo__file=file, language=language)
-        .select_related("photo")
-        .first()
-    )
     return {
         "slug": text.topic.slug,
         "name": text.name,
         "headline": text.headline,
         "summary": text.summary,
         "finished": text.finished,
-        "photo": photo and _photo(photo),
-        "photo_country": slug,
+        "photo": _chosen_photos([text.topic.photo], language).get(text.topic.photo),
     }
 
 
@@ -1312,12 +1305,14 @@ def facts(request):
     for entry in entries.select_related("source"):
         lines.setdefault(entry.country_id, []).append(_line(entry))
     texts = CountryText.objects.filter(language=language, country__in=lines)
+    photos = _lead_photos(language)
     return Response(
         [
             {
                 "slug": text.country.slug,
                 "name": text.name,
                 "finished": text.finished,
+                "photo": photos.get(text.country_id),
                 "facts": lines[text.country_id],
             }
             for text in _by_name(texts.select_related("country"))
