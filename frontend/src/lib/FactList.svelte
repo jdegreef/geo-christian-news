@@ -1,6 +1,6 @@
 <script lang="ts" module>
 	import { m } from '#lib/paraglide/messages.js';
-	import type { Line } from '#lib/types.ts';
+	import type { Line, Photo } from '#lib/types.ts';
 
 	export const withSource = ({ text, source, country }: Line) =>
 		`${country ? `${country.name}: ` : ''}${text}\n${m.source()} ${source.publisher}, ${source.title}, ${source.url}`;
@@ -9,8 +9,10 @@
 <script lang="ts">
 	import { tick } from 'svelte';
 	import { afterNavigate } from '$app/navigation';
+	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import CopyButton from '#lib/CopyButton.svelte';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { PHOTOS } from '#lib/site.ts';
 
 	let {
 		facts,
@@ -19,7 +21,8 @@
 		limit = Infinity,
 		step = Infinity
 	}: {
-		facts: Line[];
+		/** Each may carry a photo of its country. */
+		facts: (Line & { photo?: Photo | null })[];
 		/** The country they are about, unless each fact names its own. */
 		slug?: string;
 		/** Give each fact an id. Only for a page with one country on it. */
@@ -56,6 +59,20 @@
 	{#each facts as fact, i (`${fact.country?.slug}-${fact.place}`)}
 		{const home = $derived(fact.country?.slug ?? slug)}
 		<li class="card" id={linkable ? `fact-${i}` : undefined} hidden={i >= shown} tabindex="-1">
+			{#if fact.photo}
+				{const photo = $derived(fact.photo)}
+				<figure>
+					<img
+						src="{PHOTOS}/{photo.folder}/{photo.file}-800.webp"
+						width={photo.width}
+						height={photo.height}
+						alt={photo.alt}
+						style:object-position={photo.focus}
+						loading="lazy"
+					/>
+					<figcaption class="muted">{photo.caption}. <PhotoCredit {photo} /></figcaption>
+				</figure>
+			{/if}
 			{#if fact.country}
 				<a class="eyebrow" href={localizeHref(`/countries/${fact.country.slug}`)}>
 					{fact.country.name}
@@ -109,6 +126,23 @@
 		flex-wrap: wrap;
 		gap: 0.5rem;
 		margin-block-start: auto;
+	}
+	figure {
+		align-self: stretch;
+	}
+	img {
+		display: block;
+		width: 100%;
+		height: auto;
+		aspect-ratio: 16 / 10;
+		object-fit: cover;
+		border-radius: var(--radius-sm);
+		background: var(--surface-2);
+	}
+	figcaption {
+		padding-block-start: 0.4rem;
+		font-size: var(--fs-eyebrow);
+		line-height: 1.4;
 	}
 	/* The fact a search result or a shared link points at. */
 	li:target {

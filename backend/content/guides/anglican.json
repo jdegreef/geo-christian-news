@@ -26,6 +26,7 @@
         },
         {
           "title": "How they worship",
+          "photo": "united-kingdom/brecon-cathedral-choir",
           "passages": [
             {
               "text": "Common prayer is at the heart of it. The Book of Common Prayer, adapted in many countries, gives Anglicans shared words for Sunday, for daily prayer and for the turning points of life.",
@@ -44,6 +45,7 @@
         },
         {
           "title": "Where they came from",
+          "photo": "archive/thomas-cranmer",
           "passages": [
             {
               "text": "There were Christians in Britain long before Augustine arrived from Rome in 597. The Church of England became separate from Rome in the 1500s, under King Henry VIII.",
@@ -62,6 +64,7 @@
         },
         {
           "title": "Where they live today",
+          "photo": "uganda/kampala-namirembe-cathedral-inside",
           "passages": [
             {
               "text": "The communion is usually put at about 85 million people in some 165 countries.",
@@ -98,6 +101,7 @@
         },
         {
           "title": "With other Christians",
+          "photo": "pakistan/lahore-cathedral-of-the-resurrection",
           "passages": [
             {
               "text": "In South Asia, Anglicans joined with other Protestants to form united churches, which also belong to the communion.",

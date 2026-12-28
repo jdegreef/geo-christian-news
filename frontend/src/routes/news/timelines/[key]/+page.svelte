@@ -4,7 +4,7 @@
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import References from '#lib/References.svelte';
-	import TraditionCards from '#lib/TraditionCards.svelte';
+	import PictureCards from '#lib/PictureCards.svelte';
 	import { shortDate } from '#lib/dates.svelte.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
@@ -64,7 +64,7 @@
 			<h2>{m.timelines_more()}</h2>
 			<a href={localizeHref('/news/timelines')}>{m.timelines_all()}</a>
 		</div>
-		<TraditionCards guides={data.others} under="/news/timelines" />
+		<PictureCards guides={data.others} under="/news/timelines" />
 	</div>
 </section>
 

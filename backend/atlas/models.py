@@ -288,8 +288,11 @@ class Chapter(models.Model):
     order = models.PositiveSmallIntegerField()
     period = models.CharField(max_length=50)
     title = models.CharField(max_length=120)
-    photo = models.SlugField(
-        blank=True, help_text="The file name of one of the country's photos, to go with the text."
+    photo = models.CharField(
+        max_length=100,
+        blank=True,
+        help_text="The file name of one of the country's photos, or one from the archive, "
+        'as "archive/martin-luther".',
     )
 
     class Meta:
@@ -408,6 +411,9 @@ class GuideSection(models.Model):
     )
     chart_source = models.ForeignKey(
         Source, null=True, blank=True, on_delete=models.PROTECT, related_name="guide_charts"
+    )
+    photo = models.CharField(
+        max_length=100, blank=True, help_text="A photo we hold, to go with the text."
     )
 
     class Meta:
@@ -557,6 +563,9 @@ class ArticleSection(models.Model):
     article = models.ForeignKey(Article, on_delete=models.CASCADE, related_name="sections")
     order = models.PositiveSmallIntegerField()
     title = models.CharField(max_length=120)
+    photo = models.CharField(
+        max_length=100, blank=True, help_text="A photo we hold, to go with the text."
+    )
 
     class Meta:
         ordering = ["order"]
@@ -756,13 +765,21 @@ class ChildrensFact(models.Model):
 
 
 class Photo(models.Model):
-    """A photo on a country page, or on the home page if it has no country.
+    """A country's photo or, if it has no country, one of the home page's or the archive's.
 
-    The files are in frontend/static/photos/<slug>/, or in home/.
+    The archive holds pictures of the people, places and events that our articles and
+    histories tell of. The files are in frontend/static/photos/<folder>/.
     """
+
+    class Shelf(models.TextChoices):
+        HOME = "home", "Home page"
+        ARCHIVE = "archive", "Archive"
 
     country = models.ForeignKey(
         Country, null=True, blank=True, on_delete=models.CASCADE, related_name="photos"
+    )
+    shelf = models.CharField(
+        max_length=10, choices=Shelf.choices, blank=True, help_text="Only if it has no country."
     )
     order = models.PositiveSmallIntegerField()
     file = models.SlugField(help_text="The file name, without its size and ending.")
@@ -783,9 +800,14 @@ class Photo(models.Model):
         constraints = [
             models.UniqueConstraint(fields=["country", "order"], name="one_photo_per_place"),
             models.UniqueConstraint(
-                fields=["order"],
+                fields=["shelf", "order"],
                 condition=Q(country__isnull=True),
-                name="one_home_photo_per_place",
+                name="one_shelved_photo_per_place",
+            ),
+            models.CheckConstraint(
+                condition=Q(country__isnull=True, shelf__in=["home", "archive"])
+                | Q(country__isnull=False, shelf=""),
+                name="photo_has_a_country_or_a_shelf",
             ),
             models.CheckConstraint(
                 condition=~Q(credit="") & ~Q(license="") & ~Q(source_url=""),
@@ -794,14 +816,14 @@ class Photo(models.Model):
         ]
 
     def __str__(self):
-        return f"{self.country or 'home'} {self.file}"
+        return self.key
 
     @property
-    def folder(self):
-        return self.country.slug if self.country else "home"
+    def folder(self) -> str:
+        return self.country.slug if self.country else self.shelf
 
     @property
-    def key(self):
+    def key(self) -> str:
         return f"{self.folder}/{self.file}"
 
 
