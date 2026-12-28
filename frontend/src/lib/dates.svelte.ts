@@ -19,6 +19,19 @@ export const longDay = dayFormat({ weekday: 'long', month: 'long', day: 'numeric
 export const dayAndMonth = dayFormat({ month: 'short', day: 'numeric' });
 export const monthName = dayFormat({ month: 'long', year: 'numeric' });
 
+export const calendarDay = dayFormat({ month: 'long', day: 'numeric' });
+/** The month's name alone; 1 is January. */
+export const monthOf = (month: number) =>
+	new Intl.DateTimeFormat(getLocale(), { month: 'long', timeZone: 'UTC' }).format(
+		Date.UTC(1970, month - 1, 1)
+	);
+/** Two dates as a reader would write them: "December 21 – 27, 2026", or one date alone. */
+export const dateRange = (from: string, to: string) =>
+	new Intl.DateTimeFormat(getLocale(), { dateStyle: 'long', timeZone: 'UTC' }).formatRange(
+		new Date(from),
+		new Date(to)
+	);
+
 /** Days are counted from 1 January 1970, so a day has the same number everywhere. */
 const DAY = 24 * 60 * 60 * 1000;
 export const utcDay = () => Math.floor(Date.now() / DAY);

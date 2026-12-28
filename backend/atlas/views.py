@@ -29,6 +29,7 @@ from .models import (
     Entry,
     Figure,
     Guide,
+    LongStory,
     Milestone,
     Photo,
     PhotoText,
@@ -219,6 +220,8 @@ def _stories(stories, language) -> list[dict]:
     names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
     topics = dict(TopicText.objects.filter(language=language).values_list("topic_id", "name"))
     photos = _named_photos({s.photo for s in stories if s.photo}, language)
+    explained = list(Guide.objects.filter(language=language).exclude(stories=[]))
+    timelines = list(LongStory.objects.filter(language=language))
     return [
         {
             "key": s.key,
@@ -235,7 +238,12 @@ def _stories(stories, language) -> list[dict]:
                 {"slug": t.slug, "name": topics[t.pk]} for t in s.topics.all() if t.pk in topics
             ],
             "photo": photos.get(s.photo),
+            "good_news": s.good_news,
             "articles": [{"key": a.key, "title": a.title} for a in linker.for_story(s)],
+            "behind": [{"key": g.key, "title": g.title} for g in explained if s.key in g.stories],
+            "timelines": [
+                {"key": t.key, "title": t.title} for t in timelines if s.key in t.stories
+            ],
             "links": [{"publisher": x.publisher, "url": x.url} for x in s.links.all()],
         }
         for s in stories
@@ -644,6 +652,7 @@ def _guide_card(guide) -> dict:
         "summary": guide.summary,
         "finished": guide.finished,
         "photo": _borrowed_photo(guide),
+        "stories": guide.stories,
     }
 
 

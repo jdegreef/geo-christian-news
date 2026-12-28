@@ -52,9 +52,11 @@ test('a country with no page yet leads to its region', async ({ page }) => {
 
 test('draft news is not in the results', async ({ page }) => {
 	await page.goto('/search?q=plateau');
-	// The word is close to Argentina's River Plate, so the page has results, but no news.
-	await expect(page.locator('main a[href*="/argentina"]').first()).toBeVisible();
-	await expect(page.locator('main a[href*="/news/"]')).toHaveCount(0);
+	// The history behind the news is found, and so is its timeline, but no story.
+	await expect(page.locator('main a[href*="/guides/why-plateau"]').first()).toBeVisible();
+	await expect(page.locator('main a[href*="/news/"]:not([href*="/news/timelines/"])')).toHaveCount(
+		0
+	);
 });
 
 test.describe('without scripts', () => {
