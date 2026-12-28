@@ -1,0 +1,310 @@
+{
+  "iso2": "SD",
+  "figures": [
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 0.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 0.3,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 92,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 0.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 99.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 98.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 51662147,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 40.2,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 34.9,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2017,
+      "value": 18.6,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 66.5,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Sudan",
+      "other_names": [
+        "Sudanese",
+        "Nubia",
+        "Khartoum",
+        "Darfur"
+      ],
+      "headline": "A thousand years of Nubian Christianity, and a church in the middle of war",
+      "summary": "Christian kingdoms once lined the Nile in Sudan. Christians are now a small minority, and since 2023 they have shared in the suffering of a terrible war. In Khartoum some churches are opening their doors again.",
+      "history": [
+        {
+          "label": "About 543–580",
+          "text": "The three kingdoms of Nubia, along the Nile, become Christian.",
+          "topics": [
+            "mission",
+            "growth"
+          ],
+          "source": "dacb-sudan"
+        },
+        {
+          "label": "652",
+          "text": "Nubia and Muslim Egypt make a treaty.",
+          "topics": [
+            "neighbours",
+            "peace"
+          ],
+          "source": "dacb-sudan"
+        },
+        {
+          "label": "1323",
+          "text": "A Muslim ruler takes the throne at Dongola, in the kingdom of Makuria.",
+          "source": "dacb-sudan"
+        },
+        {
+          "label": "1504",
+          "text": "Soba, capital of the Nubian kingdom of Alodia, falls to Arab forces.",
+          "source": "dacb-sudan"
+        },
+        {
+          "label": "1840s",
+          "text": "Catholic missionaries reach Khartoum.",
+          "topics": [
+            "mission"
+          ],
+          "source": "dacb-sudan"
+        },
+        {
+          "label": "1873",
+          "text": "Daniel Comboni arrives in Khartoum to lead the Catholic mission. He dies there in 1881.",
+          "topics": [
+            "mission"
+          ],
+          "source": "dacb-sudan"
+        },
+        {
+          "label": "1890",
+          "text": "Josephine Bakhita, born in Sudan and once a slave, is baptised.",
+          "source": "vatican-bakhita"
+        },
+        {
+          "label": "1976",
+          "text": "The Episcopal Church of the Sudan becomes a self-governing Anglican church.",
+          "source": "dacb-sudan"
+        },
+        {
+          "label": "1983",
+          "text": "The government brings in Islamic law. Church leaders speak out against harsh punishments.",
+          "topics": [
+            "peace",
+            "neighbours"
+          ],
+          "source": "dacb-sudan"
+        },
+        {
+          "label": "2023",
+          "text": "War breaks out in April between the army and the Rapid Support Forces.",
+          "topics": [
+            "peace"
+          ],
+          "source": "rns-sudan-2026"
+        },
+        {
+          "label": "2025",
+          "text": "All Saints Cathedral in Khartoum, used as a base by fighters, holds services again for a small congregation.",
+          "topics": [
+            "worship"
+          ],
+          "source": "ens-khartoum"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Open Doors places Sudan fourth on its 2026 list of countries where Christians face the most persecution. Its score, 92, is the highest it has had.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-sudan"
+        },
+        {
+          "text": "Counts of Christians in Sudan differ widely. Open Doors gives 2.2 million, 4.3% of the people.",
+          "source": "od-sudan"
+        },
+        {
+          "text": "Pew puts Christians at 0.5% of Sudan’s people in 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "By about the year 600 the Nile valley in Sudan was largely Christian.",
+          "topics": [
+            "growth"
+          ],
+          "source": "dacb-sudan",
+          "moment": {
+            "prayer": 0,
+            "photo": "faras-nativity"
+          }
+        },
+        {
+          "text": "The great cathedral at Old Dongola, in northern Sudan, was 57 metres long and more than six storeys high.",
+          "topics": [
+            "worship"
+          ],
+          "source": "archaeology-dongola"
+        },
+        {
+          "text": "At least 150 churches have been damaged or attacked in Sudan’s war.",
+          "topics": [
+            "persecution",
+            "peace"
+          ],
+          "source": "ens-khartoum",
+          "moment": {
+            "prayer": 3,
+            "photo": "khartoum-st-matthews-cathedral"
+          }
+        },
+        {
+          "text": "Fighters chopped up the pews of Khartoum’s Anglican cathedral for firewood.",
+          "topics": [
+            "worship"
+          ],
+          "source": "ens-khartoum"
+        },
+        {
+          "text": "In April 2026 more than 5,000 Christians gathered in Omdurman, on the site of a church that was bombed in 2023.",
+          "topics": [
+            "worship",
+            "peace"
+          ],
+          "source": "rns-sudan-2026"
+        },
+        {
+          "text": "33.7 million people in Sudan needed help in 2026, about two-thirds of the population.",
+          "topics": [
+            "care"
+          ],
+          "source": "ens-khartoum"
+        },
+        {
+          "text": "Nearly 14 million people have been forced from their homes by Sudan’s war.",
+          "topics": [
+            "care",
+            "peace"
+          ],
+          "source": "rns-sudan-2026",
+          "moment": {
+            "prayer": 2,
+            "photo": "old-dongola-throne-hall"
+          }
+        },
+        {
+          "text": "Mosques as well as churches have been damaged in the war.",
+          "topics": [
+            "neighbours",
+            "peace"
+          ],
+          "source": "aljazeera-khartoum",
+          "moment": {
+            "prayer": 0,
+            "photo": "khartoum-greek-church"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For peace",
+          "text": "Pray that the guns would fall silent, and that those who command them would choose peace.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For the hungry",
+          "text": "Pray for the millions who do not have enough to eat, and for those who cook and share with their neighbours.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For those far from home",
+          "text": "Pray for families who have fled inside Sudan and across its borders.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For churches opening again",
+          "text": "Thank God for Christians who are returning to damaged churches. Pray for strength to rebuild.",
+          "topics": [
+            "worship"
+          ]
+        },
+        {
+          "title": "For Christians under pressure",
+          "text": "Pray for believers who are threatened or refused help because of their faith.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For children",
+          "text": "Millions of children are out of school. Pray that they would be safe, and learn again.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For justice",
+          "text": "Pray for those who have suffered cruelty in the war. Ask God for healing, truth and justice.",
+          "topics": [
+            "peace"
+          ]
+        }
+      ]
+    }
+  }
+}

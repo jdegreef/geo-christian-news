@@ -1,0 +1,136 @@
+{
+  "kind": "person",
+  "year": 1761,
+  "countries": [
+    "india",
+    "united-kingdom"
+  ],
+  "tradition": "baptist",
+  "photo": "india/kolkata-st-pauls-interior",
+  "languages": {
+    "en": {
+      "title": "William Carey",
+      "names": [],
+      "summary": "The village shoemaker who went to India, stayed for 41 years, and helped to put the Bible into dozens of its languages.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1761, Northamptonshire, England",
+          "sources": [
+            "bu-carey"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1834, Serampore, India",
+          "sources": [
+            "bu-carey"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Bible translation, and the mission at Serampore",
+          "sources": [
+            "ct-carey",
+            "bu-carey"
+          ]
+        },
+        {
+          "label": "First convert",
+          "text": "Krishna Pal, December 1800",
+          "sources": [
+            "ct-carey"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The shoemaker’s argument",
+          "passages": [
+            {
+              "text": "Carey mended shoes, taught himself Greek and Hebrew, and became a Baptist pastor. In 1792 he published a short book arguing that Jesus’ command to go to all nations was still in force. The Baptist Missionary Society was formed that year.",
+              "sources": [
+                "ct-carey",
+                "bu-carey"
+              ]
+            },
+            {
+              "text": "He had long been curious about other countries, and admired the first missionaries of the Moravian Church. It troubled him that other Protestants took so little interest.",
+              "sources": [
+                "ct-carey"
+              ]
+            },
+            {
+              "text": "He reached Calcutta in November 1793 with his family and no permit.",
+              "sources": [
+                "bu-carey"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Years of sorrow",
+          "passages": [
+            {
+              "text": "The first years were miserable. Money ran out, and Carey managed an indigo plantation to feed the family. His five-year-old son Peter died. His wife, Dorothy, became so mentally ill that she had to be confined.",
+              "sources": [
+                "ct-carey",
+                "bu-carey"
+              ]
+            },
+            {
+              "text": "“This is indeed the valley of the shadow of death to me,” he wrote.",
+              "sources": [
+                "ct-carey"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Serampore",
+          "passages": [
+            {
+              "text": "In 1799 he moved to the Danish colony of Serampore, and worked there with Joshua and Hannah Marshman and William Ward. Krishna Pal was baptised in December 1800, and the Bengali New Testament followed within months.",
+              "sources": [
+                "ct-carey",
+                "bu-carey"
+              ]
+            },
+            {
+              "text": "With Indian scholars he translated the whole Bible into six languages and parts of it into many more. He taught Bengali and Sanskrit at a college in Calcutta, and in 1818 the three men founded Serampore College.",
+              "sources": [
+                "ct-carey",
+                "bu-carey"
+              ]
+            },
+            {
+              "text": "He also campaigned against the burning of widows and the killing of infants.",
+              "sources": [
+                "ct-carey"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he left",
+          "passages": [
+            {
+              "text": "There were only about 700 converts when he died. His example sent thousands of others out, and many Bengalis honour him for what he did for their language.",
+              "sources": [
+                "ct-carey",
+                "bu-carey"
+              ]
+            },
+            {
+              "text": "Hudson Taylor and David Livingstone were among those his example inspired.",
+              "sources": [
+                "ct-carey"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

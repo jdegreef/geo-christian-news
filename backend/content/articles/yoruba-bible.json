@@ -1,0 +1,105 @@
+{
+  "kind": "bible",
+  "year": 1884,
+  "countries": [
+    "nigeria"
+  ],
+  "tradition": "anglican",
+  "photo": "nigeria/abeokuta-st-peters",
+  "languages": {
+    "en": {
+      "title": "The Yoruba Bible",
+      "names": [
+        "Yoruba Bible",
+        "Bible into Yoruba"
+      ],
+      "summary": "The Bible that Samuel Ajayi Crowther and his colleagues gave to the Yoruba people in their own language.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Language",
+          "text": "Yoruba, of western Nigeria",
+          "sources": [
+            "bu-crowther"
+          ]
+        },
+        {
+          "label": "Main translator",
+          "text": "Samuel Ajayi Crowther",
+          "sources": [
+            "dacb-crowther-e",
+            "bu-crowther"
+          ]
+        },
+        {
+          "label": "Fellow translator",
+          "text": "Thomas King",
+          "sources": [
+            "dacb-crowther-e"
+          ]
+        },
+        {
+          "label": "Mission",
+          "text": "Church Missionary Society",
+          "sources": [
+            "bu-crowther"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A stolen boy",
+          "passages": [
+            {
+              "text": "Ajayi was a Yoruba boy of about 13 when raiders carried him off as a slave. A British navy ship stopped the slave ship, and he was set free in Sierra Leone. There he learned to read, became a Christian and took the name Samuel Crowther.",
+              "sources": [
+                "bu-crowther"
+              ]
+            },
+            {
+              "text": "In Sierra Leone he helped a missionary to collect Yoruba words. After he was ordained in 1843 he preached there first in English, and then in Yoruba.",
+              "sources": [
+                "dacb-crowther-e"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Making a written language",
+          "passages": [
+            {
+              "text": "At Abeokuta, among his own people, Crowther worked out how to spell Yoruba, and wrote a grammar and a word list. Among the first books of the Bible to appear were Luke, Acts and the letters of James and Peter.",
+              "sources": [
+                "dacb-crowther-e",
+                "bu-crowther"
+              ]
+            },
+            {
+              "text": "Thomas King, who had studied at Fourah Bay College, worked with him on the Bible and the Prayer Book. Both are still valued as fine writing.",
+              "sources": [
+                "dacb-crowther-e"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why it matters",
+          "passages": [
+            {
+              "text": "Crowther had spoken the language from birth. The historian Andrew Walls says that his part in the Yoruba Bible was crucial, and that it set new standards for later African translations.",
+              "sources": [
+                "bu-crowther"
+              ]
+            },
+            {
+              "text": "In Abeokuta, Crowther also found his mother and sister again, and both became Christians.",
+              "sources": [
+                "bu-crowther"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

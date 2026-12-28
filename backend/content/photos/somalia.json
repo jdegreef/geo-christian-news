@@ -1,0 +1,92 @@
+[
+  {
+    "file": "mogadishu-cathedral-inside",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Dan Sloan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Mogadiscio_2023.jpg",
+    "languages": {
+      "en": {
+        "alt": "Roofless church with pale stone arches and a carved crucifixion",
+        "caption": "Inside the ruins of Mogadishu’s Catholic cathedral, in 2023"
+      }
+    }
+  },
+  {
+    "file": "mogadishu-cathedral-front",
+    "width": 1280,
+    "height": 1600,
+    "credit": "Mar Sharb",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Mogadiscio.jpg",
+    "languages": {
+      "en": {
+        "alt": "Ruined stone church front with one broken tower and rubble on the steps",
+        "caption": "The front of Mogadishu’s ruined cathedral, in 2022"
+      }
+    }
+  },
+  {
+    "file": "mogadishu-from-the-air",
+    "width": 1600,
+    "height": 1064,
+    "credit": "U.S. Department of State from United States",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_View_of_Somalia,_As_Seen_From_the_Aircraft_Carrying_Secretary_Kerry_on_May_6,_2015_(17193204170).jpg",
+    "languages": {
+      "en": {
+        "alt": "Green and orange land beside the sea, with a city in the distance",
+        "caption": "The coast at Mogadishu, seen from the air"
+      }
+    }
+  },
+  {
+    "file": "berbera-boats",
+    "width": 1600,
+    "height": 1200,
+    "credit": "YoTuT from United States",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berbera,_Somaliland_(5816114103)_(2).jpg",
+    "languages": {
+      "en": {
+        "alt": "Two small white boats on an empty sandy beach",
+        "caption": "Boats on the beach at Berbera, on the Gulf of Aden"
+      }
+    }
+  },
+  {
+    "file": "kismayo-coast",
+    "width": 1600,
+    "height": 859,
+    "credit": "AMISOM Public Information",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Kismayo_07_(8071381457).jpg",
+    "languages": {
+      "en": {
+        "alt": "Turquoise sea and rocky headland under scattered clouds",
+        "caption": "The coast at Kismayo in southern Somalia"
+      }
+    }
+  },
+  {
+    "file": "somali-dry-hills",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Vladimir Lysenko (I.)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Somalia_(Somaliland)(169).jpg",
+    "languages": {
+      "en": {
+        "alt": "Dry, rocky hills with cactus and one green tree",
+        "caption": "Dry hills in Somaliland, in the north"
+      }
+    }
+  }
+]

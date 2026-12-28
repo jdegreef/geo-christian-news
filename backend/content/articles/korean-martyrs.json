@@ -1,0 +1,118 @@
+{
+  "kind": "event",
+  "year": 1791,
+  "countries": [
+    "south-korea",
+    "north-korea"
+  ],
+  "tradition": "catholic",
+  "photo": "south-korea/jeondong-church-night",
+  "languages": {
+    "en": {
+      "title": "The Korean Martyrs",
+      "names": [
+        "Korean Martyrs",
+        "Martyrs of Korea"
+      ],
+      "summary": "The Catholics of Korea who died in a century of persecution, in a church that lay people had started for themselves.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "When",
+          "text": "From 1791 to 1866",
+          "sources": [
+            "vatican-korea-1984"
+          ]
+        },
+        {
+          "label": "How many",
+          "text": "About ten thousand",
+          "sources": [
+            "vatican-korea-1984"
+          ]
+        },
+        {
+          "label": "Named saints",
+          "text": "103, on 6 May 1984",
+          "sources": [
+            "vatican-korea-1984"
+          ]
+        },
+        {
+          "label": "Beatified",
+          "text": "124 more, on 16 August 2014",
+          "sources": [
+            "vatican-korea-2014"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A church that began with books",
+          "passages": [
+            {
+              "text": "Korea’s first Catholics were scholars who read Christian books brought from China. In 1784 they sent one of their number to Beijing, where he was baptised.",
+              "sources": [
+                "vatican-korea-1984"
+              ]
+            },
+            {
+              "text": "The church they started was unlike any other, because it was founded entirely by lay people. In its first fifty years it had only two priests, both from China and only for a time. The first French missionaries came in 1836.",
+              "sources": [
+                "vatican-korea-1984"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why they were killed",
+          "passages": [
+            {
+              "text": "People of every rank prayed together as equals and shared what they had. That broke the strict social order of the time.",
+              "sources": [
+                "vatican-korea-1984",
+                "vatican-korea-2014"
+              ]
+            },
+            {
+              "text": "There were waves of persecution in 1791, 1801, 1827, 1839, 1846 and 1866. Many Christians fled to the mountains and lived there in villages of their own.",
+              "sources": [
+                "vatican-korea-1984",
+                "vatican-korea-2014"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Young and old",
+          "passages": [
+            {
+              "text": "The youngest of the 103 saints was Peter Yu, who was thirteen, and the oldest was Mark Chong, who was seventy-two.",
+              "sources": [
+                "vatican-korea-1984"
+              ]
+            },
+            {
+              "text": "Agatha Yi, aged seventeen, was told falsely that her parents had given up their faith. That was their affair, she answered. She could not betray the Lord whom she had always served.",
+              "sources": [
+                "vatican-korea-1984"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How they are remembered",
+          "passages": [
+            {
+              "text": "John Paul II named the 103 as saints in Korea in 1984. In 2014, in Seoul, Pope Francis beatified Paul Yun Ji-chung and 123 companions.",
+              "sources": [
+                "vatican-korea-1984",
+                "vatican-korea-2014"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
