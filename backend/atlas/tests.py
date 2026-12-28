@@ -33,6 +33,7 @@ from .models import (
     Milestone,
     Photo,
     Prayer,
+    Region,
     Source,
     Story,
     Topic,
@@ -424,6 +425,44 @@ class ContentTests(TestCase):
             for size in (800, 1600):
                 name = photo.country.slug if photo.country else "home"
                 self.assertTrue((folder / name / f"{photo.file}-{size}.webp").exists(), photo)
+
+    def test_the_photos_page_shows_each_photo_once_a_page_at_a_time(self):
+        first = self.client.get("/api/photos/").json()
+        self.assertEqual(first["lead"]["folder"], "home")
+        seen = [first["lead"]]
+        for number in range(1, first["pages"] + 1):
+            page = self.client.get(f"/api/photos/?page={number}").json()
+            seen += page["photos"]
+        self.assertEqual(len(seen), first["total"])
+        addresses = {photo["source_url"] for photo in seen}
+        self.assertEqual(len(addresses), len(seen))
+        self.assertEqual(addresses, set(Photo.objects.values_list("source_url", flat=True)))
+        self.assertTrue(all(photo["country"] for photo in seen))
+        for wrong in ("page=99", "page=0", "album=nonsense", "place=nonsense"):
+            self.assertEqual(self.client.get(f"/api/photos/?{wrong}").status_code, 404, wrong)
+
+    def test_the_photos_page_counts_what_a_choice_would_show(self):
+        def total(**choice):
+            return self.client.get("/api/photos/", choice).json()["total"]
+
+        page = self.client.get("/api/photos/").json()
+        for album in page["albums"]:
+            self.assertEqual(album["count"], total(album=album["slug"]))
+            self.assertTrue(album["cover"])
+        page = self.client.get("/api/photos/?album=singing").json()
+        for region in page["regions"]:
+            self.assertEqual(region["count"], total(album="singing", place=region["slug"]))
+            country = region["countries"][0]
+            self.assertEqual(country["count"], total(album="singing", place=country["slug"]))
+        # One address names either, so no two may share a name.
+        self.assertFalse(Region.objects.filter(slug__in=Country.objects.values("slug")).exists())
+
+    def test_one_photo_and_more_from_its_country(self):
+        body = self.client.get("/api/photos/home/kenya-communion/").json()
+        self.assertEqual(body["photo"]["country"]["name"], "Kenya")
+        self.assertTrue(body["more"])
+        self.assertTrue(all(photo["country"]["slug"] == "kenya" for photo in body["more"]))
+        self.assertEqual(self.client.get("/api/photos/kenya/nonsense/").status_code, 404)
 
     def test_every_country_has_sourced_facts_and_valid_figures(self):
         for country in Country.objects.filter(texts__language="en"):
