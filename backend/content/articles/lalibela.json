@@ -1,0 +1,123 @@
+{
+  "kind": "place",
+  "year": 1200,
+  "countries": [
+    "ethiopia"
+  ],
+  "tradition": "oriental-orthodox",
+  "photo": "ethiopia/lalibela-cross-roof",
+  "languages": {
+    "en": {
+      "title": "Lalibela",
+      "names": [],
+      "summary": "Eleven churches cut down into the rock of the Ethiopian highlands, made as a new Jerusalem and still a place of pilgrimage.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Ethiopian highlands, about 645 km from Addis Ababa",
+          "sources": [
+            "unesco-lalibela"
+          ]
+        },
+        {
+          "label": "Built",
+          "text": "12th to 13th century, by tradition",
+          "sources": [
+            "unesco-lalibela"
+          ]
+        },
+        {
+          "label": "Churches",
+          "text": "Eleven, carved from solid rock",
+          "sources": [
+            "unesco-lalibela"
+          ]
+        },
+        {
+          "label": "Best known",
+          "text": "Biete Ghiorgis, the House of Saint George",
+          "sources": [
+            "unesco-lalibela"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A new Jerusalem",
+          "passages": [
+            {
+              "text": "Tradition credits the churches to a king named Lalibela, whose name the town now carries. When Muslim conquests had stopped Christians from making the journey to the Holy Land, he set out to build a Jerusalem at home.",
+              "sources": [
+                "unesco-lalibela"
+              ]
+            },
+            {
+              "text": "The stream that divides the two main groups of churches is called the Jordan. One church holds copies of the tomb of Christ and of the crib at Bethlehem.",
+              "sources": [
+                "unesco-lalibela"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Carved, not built",
+          "passages": [
+            {
+              "text": "The churches were not built up from the ground. Each was cut out of a single block of living rock, which was then carved into doors, windows, columns and roofs. Drains, trenches and passages run between them.",
+              "sources": [
+                "unesco-lalibela"
+              ]
+            },
+            {
+              "text": "Biete Medhani Alem, the House of the Saviour of the World, has five aisles and is thought to be the largest church in the world cut from a single rock. Biete Ghiorgis stands apart from the rest, in the shape of a cross.",
+              "sources": [
+                "unesco-lalibela"
+              ]
+            },
+            {
+              "text": "Two of the eleven may have begun as royal houses, and only later become churches.",
+              "sources": [
+                "unesco-lalibela"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How old are they?",
+          "passages": [
+            {
+              "text": "The usual account places the churches in the king’s reign, and UNESCO speaks of both the 12th and the 13th century.",
+              "sources": [
+                "unesco-lalibela"
+              ]
+            },
+            {
+              "text": "Archaeologists now think the story is longer. They have found signs of an older, local way of life in spaces cut into the rock, and say that the churches grew out of it and were not made from nothing.",
+              "sources": [
+                "antiquity-lalibela"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A living holy place",
+          "passages": [
+            {
+              "text": "Lalibela is still a place of worship and devotion. Pilgrims have come here since the 12th century, and it has had a deep influence on Ethiopian Christianity.",
+              "sources": [
+                "unesco-lalibela"
+              ]
+            },
+            {
+              "text": "Services in the Ethiopian Orthodox Church are still held in Geez, the country’s ancient language.",
+              "sources": [
+                "wcc-ethiopian"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

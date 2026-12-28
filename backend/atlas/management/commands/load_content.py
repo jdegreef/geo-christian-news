@@ -312,7 +312,7 @@ class Command(BaseCommand):
             ).also.set(also)
 
     def load_articles(self):
-        """Articles on people, churches and events: one file for each."""
+        """Articles on people, churches, places and more: one file for each."""
         countries = {c.slug: c for c in Country.objects.all()}
         kept = []
         for path in sorted((CONTENT / "articles").glob("*.json")):

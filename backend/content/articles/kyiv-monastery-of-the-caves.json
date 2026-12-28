@@ -1,0 +1,99 @@
+{
+  "kind": "place",
+  "year": 1051,
+  "countries": [
+    "ukraine"
+  ],
+  "tradition": "orthodox",
+  "photo": "ukraine/kyiv-monastery-of-the-caves",
+  "languages": {
+    "en": {
+      "title": "The Kyiv Monastery of the Caves",
+      "names": [
+        "Kyiv Monastery of the Caves",
+        "Kyiv-Pechersk Lavra",
+        "Monastery of the Caves",
+        "Pechersk Lavra"
+      ],
+      "summary": "A monastery with churches in caves above the Dnieper, which became one of the great centres of Orthodox prayer.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Kyiv, Ukraine, above the Dnieper river",
+          "sources": [
+            "unesco-kyiv"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "11th century",
+          "sources": [
+            "unesco-kyiv"
+          ]
+        },
+        {
+          "label": "Founders",
+          "text": "Saints Anthony and Theodosius",
+          "sources": [
+            "unesco-kyiv"
+          ]
+        },
+        {
+          "label": "Caves",
+          "text": "More than 600 metres of passages",
+          "sources": [
+            "unesco-kyiv"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Under the hill",
+          "passages": [
+            {
+              "text": "Kyiv had been Christian for less than a century, since the baptism of Rus in 988, when Saints Anthony and Theodosius founded the monastery.",
+              "sources": [
+                "unesco-kyiv"
+              ]
+            },
+            {
+              "text": "Its name comes from its caves. There are two sets, the Near Caves of Saint Anthony and the Far Caves of Saint Theodosius. Saints are buried there, and for centuries the caves have drawn pilgrims.",
+              "sources": [
+                "unesco-kyiv"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A place of learning",
+          "passages": [
+            {
+              "text": "The monastery grew into a centre of education, art and medicine. Its main church, the Dormition Cathedral, was a model for other churches in eastern Europe from the 12th to the 15th century.",
+              "sources": [
+                "unesco-kyiv"
+              ]
+            },
+            {
+              "text": "From the 17th to the 19th century its influence helped to spread Orthodox teaching widely. Much of what stands above ground today took shape in the 17th and 18th centuries, in the style called Ukrainian Baroque.",
+              "sources": [
+                "unesco-kyiv"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Two halves of one treasure",
+          "passages": [
+            {
+              "text": "UNESCO lists the monastery together with Saint Sophia, the cathedral built in the early 11th century under Prince Yaroslav the Wise. Saint Sophia was designed to rival Hagia Sophia in Constantinople, and it keeps the largest surviving set of mosaics and wall paintings of its time.",
+              "sources": [
+                "unesco-kyiv"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

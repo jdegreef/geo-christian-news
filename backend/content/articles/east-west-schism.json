@@ -1,0 +1,110 @@
+{
+  "kind": "event",
+  "year": 1054,
+  "countries": [
+    "turkey",
+    "italy"
+  ],
+  "languages": {
+    "en": {
+      "title": "The East-West Schism",
+      "names": [
+        "East-West Schism",
+        "schism of 1054",
+        "Great Schism of 1054"
+      ],
+      "summary": "The slow parting of Catholic and Orthodox Christians, which people date to one angry afternoon in 1054.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Usual date",
+          "text": "16 July 1054",
+          "sources": [
+            "ct-schism"
+          ]
+        },
+        {
+          "label": "Place",
+          "text": "Hagia Sophia, Constantinople",
+          "sources": [
+            "ct-schism"
+          ]
+        },
+        {
+          "label": "Divided",
+          "text": "The Catholic and Orthodox churches",
+          "sources": [
+            "ct-schism"
+          ]
+        },
+        {
+          "label": "Mutual bans lifted",
+          "text": "7 December 1965",
+          "sources": [
+            "vatican-1054"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "An afternoon in July",
+          "passages": [
+            {
+              "text": "On 16 July 1054 Cardinal Humbert, sent by Pope Leo IX, walked into Hagia Sophia as prayers were about to begin. He left on the altar a document that put Patriarch Michael Cerularius out of the church. A week later the patriarch condemned him in return.",
+              "sources": [
+                "ct-schism"
+              ]
+            },
+            {
+              "text": "The quarrel had begun over customs. Should the bread at communion be made with yeast? Could priests marry? Normans in southern Italy had put western bishops in place of Greek ones, and the patriarch had closed the western churches in his city.",
+              "sources": [
+                "ct-schism"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Not in one day",
+          "passages": [
+            {
+              "text": "People at the time hardly noticed, and the churches went on dealing with each other. Historians no longer think that the split began in 1054.",
+              "sources": [
+                "ct-schism"
+              ]
+            },
+            {
+              "text": "Beneath the quarrel lay deeper questions. The pope claimed authority over the whole church. In the East, councils and the emperor held that place. The West had also added a word to the Nicene Creed, saying that the Holy Spirit comes from the Father “and the Son”, and the East objected.",
+              "sources": [
+                "ct-schism"
+              ]
+            },
+            {
+              "text": "The breach became real in the years that followed, above all when western knights sacked Constantinople in 1204. By 1234 it was plain that there were two churches.",
+              "sources": [
+                "ct-schism"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Taking back the words",
+          "passages": [
+            {
+              "text": "On 7 December 1965, as the Second Vatican Council was ending, Pope Paul VI and Patriarch Athenagoras I had a joint statement read in Rome and Istanbul. They regretted the insults of 1054 and removed the bans “from memory”.",
+              "sources": [
+                "vatican-1054"
+              ]
+            },
+            {
+              "text": "They said that this could not by itself end the differences between them. Catholics and Orthodox still do not share communion.",
+              "sources": [
+                "vatican-1054",
+                "ct-schism"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
