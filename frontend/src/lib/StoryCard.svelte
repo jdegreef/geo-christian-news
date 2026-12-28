@@ -146,6 +146,7 @@
 	}
 	.row img {
 		flex: none;
+		align-self: start;
 		width: clamp(6.5rem, 26vw, 8.5rem);
 		aspect-ratio: 1;
 		border-radius: var(--radius-sm);

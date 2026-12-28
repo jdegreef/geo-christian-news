@@ -4,14 +4,16 @@
 	import StoryCard from '#lib/StoryCard.svelte';
 	import StoryList from '#lib/StoryList.svelte';
 	import { m } from '#lib/paraglide/messages.js';
-	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
+	import { placeName, type Place } from '#lib/types.ts';
 
 	let { data } = $props();
+	const nameOf = (place: Place) => placeName(place, getLocale()) ?? place.iso2;
 	const stories = $derived(data.stories);
 	const chosen = $derived(data.place ?? data.subject);
 	const title = $derived(
 		data.place
-			? m.news_from({ name: data.place.name })
+			? m.news_from({ name: nameOf(data.place) })
 			: data.subject
 				? m.news_about_topic({ name: data.subject.name })
 				: m.news_title()
@@ -25,7 +27,7 @@
 	});
 	const prayers = $derived(stories.filter((story) => story.prayer).slice(0, 3));
 	const pills = $derived([
-		{ key: '', text: m.news_topics_all(), href: localizeHref('/news'), on: !chosen },
+		{ key: '', text: m.news_all(), href: localizeHref('/news'), on: !chosen },
 		...data.topics.map(({ slug, name }) => ({
 			key: slug,
 			text: name,
@@ -41,9 +43,9 @@
 <div class="top col">
 	<header>
 		<h1>{title}</h1>
-		{#if data.place?.has_page}
+		{#if data.place?.name}
 			<a class="btn" href={localizeHref(`/countries/${data.place.slug}`)}>
-				{m.news_country_page({ name: data.place.name })}
+				{m.news_country_page({ name: nameOf(data.place) })}
 			</a>
 		{:else if !chosen}
 			<p class="muted">
@@ -135,7 +137,7 @@
 							href={localizeHref(`/news?country=${place.slug}`)}
 							aria-current={place.slug === data.place?.slug ? 'true' : undefined}
 						>
-							{place.name}
+							{nameOf(place)}
 							<span class="count" aria-hidden="true">{place.count}</span>
 							<span class="unseen">{m.news_country_count({ n: String(place.count) })}</span>
 						</a>
@@ -163,6 +165,22 @@
 		margin-block-start: 1.5rem;
 		padding-block-start: 1.5rem;
 		border-block-start: 1px solid var(--border);
+	}
+	/* On a phone the subjects are one row that slides sideways, so the news starts sooner. */
+	@media (max-width: 639.98px) {
+		.choose {
+			display: grid;
+		}
+		.choose :global(nav) {
+			flex-wrap: nowrap;
+			overflow-x: auto;
+			margin-inline: -1.25rem;
+			padding: 4px 1.25rem;
+			scrollbar-width: none;
+		}
+		.choose :global(nav a) {
+			flex: none;
+		}
 	}
 	.jump {
 		padding-block: 0.6rem;

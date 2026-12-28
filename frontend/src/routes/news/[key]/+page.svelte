@@ -198,6 +198,7 @@
 		font-size: var(--fs-h3);
 	}
 	.text p {
+		max-width: none;
 		font-size: 1.0625rem;
 		line-height: 1.75;
 	}
