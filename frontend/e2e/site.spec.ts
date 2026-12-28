@@ -4,7 +4,10 @@ import { expect, test } from '@playwright/test';
 test('a reader goes from the home page to a country and compares it', async ({ page }) => {
 	await page.goto('/');
 	// The home page shows a few countries, and leads to the rest.
-	await expect(page.locator('main li h3')).toHaveCount(6);
+	const countries = page
+		.locator('main section')
+		.filter({ has: page.locator('h2:text-is("Countries")') });
+	await expect(countries.locator('li h3')).toHaveCount(6);
 	await page.getByRole('link', { name: /^See all \d+ countries$/ }).click();
 	await page.getByRole('main').getByRole('listitem').getByRole('link', { name: 'Nigeria' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
@@ -220,7 +223,7 @@ test('a country page shows its words and figures, and an unknown one is a 404', 
 test('the menu reaches every section, and opens and closes on a phone', async ({ page }) => {
 	await page.goto('/');
 	const menu = page.getByRole('navigation', { name: 'Main menu' });
-	for (const name of ['Countries', 'Topics', 'News', 'Compare', 'Pray', 'Facts', 'About']) {
+	for (const name of ['Countries', 'News', 'Topics', 'Compare', 'Pray', 'Learn', 'Photos']) {
 		await menu.getByRole('link', { name }).click();
 		await expect(menu.getByRole('link', { name })).toHaveAttribute('aria-current', 'page');
 		await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
@@ -236,6 +239,39 @@ test('the menu reaches every section, and opens and closes on a phone', async ({
 	await menu.getByRole('link', { name: 'Compare' }).click();
 	await expect(page).toHaveURL(/\/compare$/);
 	await expect(button).toHaveAttribute('aria-expanded', 'false');
+});
+
+test('the footer lists the rest of the site, and the menu shows which section a page is in', async ({
+	page
+}) => {
+	await page.goto('/');
+	const footer = page.getByRole('contentinfo');
+	const menu = page.getByRole('navigation', { name: 'Main menu' });
+	for (const [link, section] of [
+		['Facts for Sunday', 'Compare'],
+		['On this day', 'News'],
+		['The family tree of the churches', 'Learn']
+	]) {
+		await footer.getByRole('link', { name: link }).click();
+		await expect(menu.locator('[aria-current=page]')).toHaveText(section);
+	}
+	await expect(footer.getByRole('link', { name: 'How we work' })).toBeVisible();
+	await expect(footer.getByRole('link', { name: 'Report a mistake' })).toBeVisible();
+});
+
+test('the home page leads to a question, the week, the day and the 30 days of prayer', async ({
+	page
+}) => {
+	const main = page.getByRole('main');
+	await page.goto('/');
+	await main.getByLabel('Your question').fill('How many Christians are in Kenya?');
+	await main.getByRole('button', { name: 'Ask', exact: true }).click();
+	await expect(page).toHaveURL(/\/ask\?q=How/);
+	await page.goto('/');
+	await main.getByRole('link', { name: 'Pray for 30 days, one country a day' }).click();
+	await expect(page).toHaveURL('/learn/thirty-days');
+	await page.goto('/');
+	await expect(main.getByRole('heading', { name: 'On this day' })).toBeVisible();
 });
 
 test('the home page photos move by themselves, and stop when the reader takes over', async ({
