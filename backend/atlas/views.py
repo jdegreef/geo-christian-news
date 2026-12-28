@@ -483,11 +483,14 @@ def _passage(passage, linker, seen) -> dict:
 
 
 def _borrowed_photo(page) -> dict | None:
-    """A guide or article borrows one of our photos. ``folder`` says where its file is."""
-    if not page.photo:
-        return None
-    folder, file = page.photo.split("/")
-    texts = PhotoText.objects.filter(language=page.language, photo__file=file)
+    """A guide or article borrows one of our photos, as "folder/file"."""
+    return _held_photo(page.photo, page.language) if page.photo else None
+
+
+def _held_photo(name, language) -> dict | None:
+    """A photo we hold by its name. ``folder`` says where its file is."""
+    folder, file = name.split("/")
+    texts = PhotoText.objects.filter(language=language, photo__file=file)
     text = (
         texts.filter(photo__country=None)
         if folder == "home"
@@ -559,9 +562,32 @@ def _article_card(article) -> dict:
 
 @api_view(["GET"])
 def articles(request):
-    """Every article in this language, the oldest subject first."""
-    found = Article.objects.filter(language=_language(request))
-    return Response([_article_card(article) for article in found])
+    """Every article in this language, the oldest subject first.
+
+    ``?kind=city`` gives one kind only, each with its lead photo and its countries.
+    """
+    language = _language(request)
+    found = Article.objects.filter(language=language)
+    kind = request.query_params.get("kind")
+    if not kind:
+        return Response([_article_card(article) for article in found])
+    names = _names(language)
+    return Response(
+        [
+            {
+                **_article_card(article),
+                "photo": _borrowed_photo(article),
+                "countries": _article_countries(article, names),
+            }
+            for article in found.filter(kind=kind).prefetch_related("countries")
+        ]
+    )
+
+
+def _article_countries(article, names) -> list[dict]:
+    return [
+        {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)} for c in article.countries.all()
+    ]
 
 
 @api_view(["GET"])
@@ -583,6 +609,9 @@ def article(request, key):
         {
             **_article_card(found),
             "photo": _borrowed_photo(found),
+            "gallery": [
+                photo for name in found.gallery if (photo := _held_photo(name, language))
+            ],
             "facts": [
                 {
                     "label": f.label,
@@ -591,10 +620,7 @@ def article(request, key):
                 }
                 for f in facts
             ],
-            "countries": [
-                {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)}
-                for c in found.countries.all()
-            ],
+            "countries": _article_countries(found, names),
             "tradition": Guide.objects.filter(key=found.tradition, language=language)
             .values("key", "title")
             .first(),

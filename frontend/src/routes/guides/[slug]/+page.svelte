@@ -18,7 +18,8 @@
 		{
 			start: m.guides_start,
 			tradition: m.guides_traditions,
-			question: m.guides_questions
+			question: m.guides_questions,
+			practical: m.guides_practical
 		}[guide.kind]()
 	);
 	const references = $derived(
@@ -36,7 +37,9 @@
 
 	// The newcomer's guide leads on to both kinds, any other to more of its own.
 	const traditions = $derived(
-		guide.kind === 'question' ? [] : data.others.filter((g) => g.kind === 'tradition')
+		guide.kind === 'question' || guide.kind === 'practical'
+			? []
+			: data.others.filter((g) => g.kind === 'tradition')
 	);
 	const questions = $derived(
 		guide.kind === 'tradition' ? [] : data.others.filter((g) => g.kind === 'question')

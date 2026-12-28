@@ -9,8 +9,8 @@ import re
 
 from .models import Article, ArticlePassage, Entry, GuidePassage, Passage, Person, Story
 
-# Other people whose names begin with an article's title. They are never linked.
-SOMEONE_ELSE = ["Martin Luther King"]
+# Other names that begin with an article's title. They are never linked.
+SOMEONE_ELSE = ["Martin Luther King", "London Missionary Society"]
 
 
 class Linker:

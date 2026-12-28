@@ -1,5 +1,6 @@
 <script lang="ts">
 	import SiteLogo from '#lib/SiteLogo.svelte';
+	import { COLLECTIONS } from '#lib/collections.ts';
 	import { MORE, SECTIONS } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
@@ -20,6 +21,9 @@
 				{/each}
 				<li><a href={localizeHref('/guides')}>{m.guides_title()}</a></li>
 				<li><a href={localizeHref('/articles')}>{m.articles()}</a></li>
+				{#each COLLECTIONS as { path, title } (path)}
+					<li><a href={localizeHref(path)}>{title()}</a></li>
+				{/each}
 				<li><a href={localizeHref('/mission-moment')}>{m.moment()}</a></li>
 				<li><a href={localizeHref('/children')}>{m.children_title()}</a></li>
 				<li><a href={localizeHref('/news/how-we-check')}>{m.check_link()}</a></li>

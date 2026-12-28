@@ -1,4 +1,5 @@
 import { api } from '#lib/server/api.ts';
+import { COLLECTIONS } from '#lib/collections.ts';
 import { SITE_URL } from '#lib/site.ts';
 import type {
 	ArticleCard,
@@ -36,6 +37,7 @@ export const GET = async ({ fetch }) => {
 		...(read.length ? ['/guides'] : []),
 		...read.map((g) => `/guides/${g.key}`),
 		...(checked.length ? ['/articles'] : []),
+		...COLLECTIONS.filter((c) => checked.some((a) => a.kind === c.kind)).map((c) => c.path),
 		...checked.map((a) => `/articles/${a.key}`),
 		...regions.filter((r) => r.finished).map((r) => `/regions/${r.slug}`),
 		...(topics.some((t) => t.finished) ? ['/topics'] : []),
