@@ -1,0 +1,132 @@
+{
+  "kind": "person",
+  "year": 1682,
+  "countries": [
+    "india",
+    "germany"
+  ],
+  "tradition": "lutheran",
+  "photo": "archive/ziegenbalg-print",
+  "languages": {
+    "en": {
+      "title": "Bartholomäus Ziegenbalg",
+      "names": [
+        "Ziegenbalg"
+      ],
+      "summary": "The first Protestant missionary in India, who printed the first New Testament in an Indian language.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Pulsnitz, Saxony",
+          "sources": [
+            "bu-ziegenbalg"
+          ]
+        },
+        {
+          "label": "Reached India",
+          "text": "9 July 1706, Tranquebar",
+          "sources": [
+            "bu-ziegenbalg"
+          ]
+        },
+        {
+          "label": "Translated",
+          "text": "The New Testament into Tamil",
+          "sources": [
+            "bu-ziegenbalg"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1719, aged 35",
+          "sources": [
+            "bu-ziegenbalg"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A king with nobody to send",
+          "passages": [
+            {
+              "text": "King Frederick IV of Denmark had a small trading post at Tranquebar in South India. He wanted to send missionaries there, and could not find any Danes who would go. His chaplain looked in Germany and found two students from Halle, Bartholomäus Ziegenbalg and Heinrich Plütschau. They landed on 9 July 1706.",
+              "sources": [
+                "bu-ziegenbalg"
+              ]
+            },
+            {
+              "text": "Ziegenbalg was an orphan, often ill, and troubled in his mind. He had studied at Halle, where the Pietists taught a warm faith and hard work.",
+              "sources": [
+                "bu-ziegenbalg"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Learning to listen",
+          "passages": [
+            {
+              "text": "With the help of Indian teachers he soon spoke Tamil. He collected Tamil books and wrote a grammar and dictionaries.",
+              "sources": [
+                "bu-ziegenbalg"
+              ]
+            },
+            {
+              "text": "He wanted to know what the people around him believed, and wrote two large works on the religion of South India. His teachers in Halle did not approve, and the books lay unprinted for many years. Today he is seen as a pioneer in the study of South India.",
+              "sources": [
+                "bu-ziegenbalg"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Tamil Bible",
+          "passages": [
+            {
+              "text": "Halle sent out a printing press with Tamil letters. On it he printed the New Testament. No Indian language had had one before. He had got as far as the book of Ruth in the Old Testament when he died.",
+              "sources": [
+                "bu-ziegenbalg"
+              ]
+            },
+            {
+              "text": "He opened schools for boys, and for girls too, and a college to train Indian helpers. The church, he believed, should be Lutheran in its faith and Indian in its character.",
+              "sources": [
+                "bu-ziegenbalg"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Trouble",
+          "passages": [
+            {
+              "text": "He was quick to anger, and his life was full of quarrels, some of them his own fault. The worst was with the man in Copenhagen who ran the mission. The strain of it helped to kill him. He died in 1719, not yet 36.",
+              "sources": [
+                "bu-ziegenbalg"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A new age",
+          "passages": [
+            {
+              "text": "The best known name in Indian missions is William Carey. Ziegenbalg came 87 years before him. A historian of missions wrote that with him a new age had begun.",
+              "sources": [
+                "bu-ziegenbalg",
+                "bu-carey"
+              ]
+            },
+            {
+              "text": "Two centuries later a village boy from the same Tamil country, V. S. Azariah, became the first Indian bishop of the Anglican church.",
+              "sources": [
+                "bu-azariah"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

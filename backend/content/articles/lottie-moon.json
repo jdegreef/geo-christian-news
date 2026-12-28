@@ -1,0 +1,126 @@
+{
+  "kind": "person",
+  "year": 1840,
+  "countries": [
+    "china",
+    "united-states"
+  ],
+  "tradition": "baptist",
+  "photo": "archive/lottie-moon",
+  "languages": {
+    "en": {
+      "title": "Lottie Moon",
+      "names": [
+        "Charlotte Diggs Moon"
+      ],
+      "summary": "The Virginia teacher who gave forty years to China, and taught Baptist women at home to give.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1840, Virginia",
+          "sources": [
+            "bu-moon"
+          ]
+        },
+        {
+          "label": "In China",
+          "text": "For 40 years, from the early 1870s",
+          "sources": [
+            "bu-moon"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "24 December 1912, on a ship at Kobe, Japan",
+          "sources": [
+            "bu-moon"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Christmas offering for missions",
+          "sources": [
+            "bu-moon"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A teacher",
+          "passages": [
+            {
+              "text": "Charlotte Moon, called Lottie, had more schooling than most women of her time. In 1861 she took a master’s degree in classics. After the American Civil War she taught in three states.",
+              "sources": [
+                "bu-moon"
+              ]
+            },
+            {
+              "text": "In 1872 the Southern Baptists appointed her as a missionary to China. She was one of the first single women they sent.",
+              "sources": [
+                "bu-moon"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "More than a schoolroom",
+          "passages": [
+            {
+              "text": "She worked in the north of China, first at Tengchow and later at Pingtu. The mission expected her to teach children. She thought that this was not enough. Chinese women could best be reached by other women, and she went out to them and told them about Jesus. She argued that the board should let women do such work, and it came to agree.",
+              "sources": [
+                "bu-moon"
+              ]
+            },
+            {
+              "text": "Some of her fellow missionaries looked down on the Chinese. She did not. It is fairly easy to give yourself to mission work, she once said. It is much harder to give yourself to a people who are not your own, and it is better and truer.",
+              "sources": [
+                "bu-moon"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Letters home",
+          "passages": [
+            {
+              "text": "She wrote letter after letter to the churches in the American South. Send more people, she asked, and send the money to keep them. She told Baptist women to form a society of their own. In 1888 they took up a Christmas offering for missions, and it came to about $3,000.",
+              "sources": [
+                "bu-moon"
+              ]
+            },
+            {
+              "text": "The offering now carries her name. In 1993 it brought in more than $82 million.",
+              "sources": [
+                "bu-moon"
+              ]
+            },
+            {
+              "text": "She could be sharp. She asked her church how it could send missionaries to Africa, and oppress or ignore Black people at home.",
+              "sources": [
+                "bu-moon"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Christmas Eve",
+          "passages": [
+            {
+              "text": "She lived through the Boxer Rebellion of 1900. Later there was famine. She was ill, alone and very low in spirits, and had not been eating enough. Her friends saw how weak she was, and put her on a ship for America.",
+              "sources": [
+                "bu-moon"
+              ]
+            },
+            {
+              "text": "She died on board on Christmas Eve 1912, in the harbour of Kobe. She was 72.",
+              "sources": [
+                "bu-moon"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "kind": "person",
+  "year": 1915,
+  "countries": [
+    "south-africa"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/beyers-naude",
+  "languages": {
+    "en": {
+      "title": "Beyers Naudé",
+      "summary": "The Afrikaner minister who read his Bible again after Sharpeville, and lost his church for what he found.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Ordained",
+          "text": "1939, Dutch Reformed Church",
+          "sources": [
+            "dacb-naude"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "The Christian Institute, 1963",
+          "sources": [
+            "dacb-naude"
+          ]
+        },
+        {
+          "label": "Banned",
+          "text": "1977, for five years",
+          "sources": [
+            "dacb-naude"
+          ]
+        },
+        {
+          "label": "Led",
+          "text": "The South African Council of Churches, 1984 to 1987",
+          "sources": [
+            "dacb-naude"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "At the heart of things",
+          "passages": [
+            {
+              "text": "Few people were more at home among the Afrikaners than Beyers Naudé. His father was a Dutch Reformed minister who fought for the Afrikaans language. He was also a founder of the Broederbond, a secret society of leading Afrikaners. The son was named after a general.",
+              "sources": [
+                "dacb-naude"
+              ]
+            },
+            {
+              "text": "In 1939 he was ordained, and in the same year he became the youngest member of the Broederbond. For twenty years he was a respected pastor who believed that the Bible supported apartheid. Members of the government sat in his church in Pretoria.",
+              "sources": [
+                "dacb-naude"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sharpeville",
+          "passages": [
+            {
+              "text": "In March 1960 police killed 69 Black South Africans who were protesting peacefully at Sharpeville. Naudé was shaken. He sat down to study what the Bible said about race, and came to the conclusion that apartheid was unjust and had no support there.",
+              "sources": [
+                "dacb-naude"
+              ]
+            },
+            {
+              "text": "That year the World Council of Churches brought the churches together to talk about it. Naudé helped to win his own church’s delegates for a statement that rejected apartheid. The prime minister was furious. The synod turned against the statement, and the church left the World Council. Naudé would not take back his support.",
+              "sources": [
+                "dacb-naude"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ten years in the wilderness",
+          "passages": [
+            {
+              "text": "In 1963 he founded the Christian Institute, where Christians of all races could work together. His church took away his standing as a minister. He left the Broederbond. He told his wife that they must prepare for ten years in the wilderness.",
+              "sources": [
+                "dacb-naude"
+              ]
+            },
+            {
+              "text": "It was longer. The police searched his home and his office. When he came to speak at a meeting of young people from his old church, he was dragged out of the building. The Institute moved closer to Steve Biko and the Black Consciousness movement, and many of its staff were banned.",
+              "sources": [
+                "dacb-naude"
+              ]
+            },
+            {
+              "text": "If blood ran in the streets, he said, it would be because the churches of South Africa had done nothing. In 1973 he refused to give evidence to an inquiry into his work. In 1977 he was banned for five years.",
+              "sources": [
+                "dacb-naude"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Another church",
+          "passages": [
+            {
+              "text": "In 1980 he left the white church and joined its Black sister church, which gave him a pulpit. In 1984 he followed Desmond Tutu as head of the South African Council of Churches.",
+              "sources": [
+                "dacb-naude"
+              ]
+            },
+            {
+              "text": "He never joined the African National Congress. Yet in the talks that ended apartheid, it asked him to be on its team.",
+              "sources": [
+                "dacb-naude"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

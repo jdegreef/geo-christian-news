@@ -1,0 +1,124 @@
+{
+  "kind": "person",
+  "year": 505,
+  "countries": [
+    "ethiopia"
+  ],
+  "tradition": "oriental-orthodox",
+  "photo": "archive/yared",
+  "languages": {
+    "en": {
+      "title": "Saint Yared",
+      "names": [
+        "Yared"
+      ],
+      "summary": "The boy who could not learn his psalms, and gave the Ethiopian church its music.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Lived",
+          "text": "Near Aksum, in the time of Emperor Gebre Meskel",
+          "sources": [
+            "dacb-yared"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Ethiopia’s first composer of church music",
+          "sources": [
+            "dacb-yared"
+          ]
+        },
+        {
+          "label": "His book",
+          "text": "The Degwa, a collection of hymns for the whole year",
+          "sources": [
+            "dacb-yared"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The caterpillar",
+          "passages": [
+            {
+              "text": "Yared was born near Aksum, the old capital of Ethiopia. A kinsman who was a priest taught him, or, in another telling, one of the Nine Saints. He was a poor pupil. He could not get the psalms into his head.",
+              "sources": [
+                "dacb-yared"
+              ]
+            },
+            {
+              "text": "He went off into the wilds, the story goes, and sat down by a tomb. A caterpillar was trying to climb a tree. It fell, and tried again, and fell again. In the end it reached the top. Yared went back to his teacher, and from then on he could remember what he learned.",
+              "sources": [
+                "dacb-yared"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A new sound",
+          "passages": [
+            {
+              "text": "He became a deacon. Until then, it seems, the prayers of the church had been murmured in a low voice. Yared gave them melody. He said himself that he had learned his music from God.",
+              "sources": [
+                "dacb-yared"
+              ]
+            },
+            {
+              "text": "He is credited with three ways of singing, called geez, ezel and araray. They are still in use in the Ethiopian Orthodox Church, and so are the hymns, which cover the whole year.",
+              "sources": [
+                "dacb-yared"
+              ]
+            },
+            {
+              "text": "The emperor, Gebre Meskel, and his family were deeply moved by his songs.",
+              "sources": [
+                "dacb-yared"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A teacher’s advice",
+          "passages": [
+            {
+              "text": "The hymn book that bears his name also gives advice about teaching. Young minds open slowly, it says, and a teacher must fit the lesson to the child. That is a kind thought from a man who was once a slow pupil. It also says that a teacher may use a stick to keep idleness away, which few would say today.",
+              "sources": [
+                "dacb-yared"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The mountains",
+          "passages": [
+            {
+              "text": "He did not stay at court. The emperor let him go, and he crossed the Tekeze river to live as a hermit. Some say that many pupils went with him to the Simien mountains. Tradition says that he died there on 19 May, in a year that nobody recorded.",
+              "sources": [
+                "dacb-yared"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What we can be sure of",
+          "passages": [
+            {
+              "text": "All this comes from oral tradition and from a life of the saint, and it cannot all be checked. One story has him receive hymns to Mary from a Syrian called Simeon the Potter. Historians think that unlikely, though much of what carries Yared’s name does show the influence of Syriac, the language of Ephrem the Syrian.",
+              "sources": [
+                "dacb-yared"
+              ]
+            },
+            {
+              "text": "What can be heard is the music. Learned singers who are not priests still lead the chant in Ethiopian churches, in Geez, the ancient language.",
+              "sources": [
+                "dacb-yared",
+                "wcc-ethiopian"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

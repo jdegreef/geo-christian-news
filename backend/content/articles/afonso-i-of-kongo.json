@@ -1,0 +1,133 @@
+{
+  "kind": "person",
+  "year": 1461,
+  "countries": [
+    "dr-congo"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/kongo-crucifix-b",
+  "languages": {
+    "en": {
+      "title": "Afonso I of Kongo",
+      "names": [
+        "Afonso I",
+        "Mvemba Nzinga"
+      ],
+      "summary": "The king who wanted priests, teachers and doctors from Portugal, and was sent slave traders as well.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1461",
+          "sources": [
+            "dacb-afonso"
+          ]
+        },
+        {
+          "label": "Baptised",
+          "text": "1491",
+          "sources": [
+            "dacb-afonso"
+          ]
+        },
+        {
+          "label": "Reigned",
+          "text": "1506 to 1543",
+          "sources": [
+            "dacb-afonso"
+          ]
+        },
+        {
+          "label": "Kingdom",
+          "text": "Kongo, around the mouth of the Congo river",
+          "sources": [
+            "dacb-afonso"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Father and son",
+          "passages": [
+            {
+              "text": "In 1482 a Portuguese ship reached the mouth of the great river. The king of Kongo, Nzinga Nkuwu, hoped to gain by the friendship of these strangers, and in 1491 he was baptised. So was his son, Mvemba Nzinga, who took the name Afonso.",
+              "sources": [
+                "dacb-afonso"
+              ]
+            },
+            {
+              "text": "The king soon went back to the old ways. One reason was that he would not give up his many wives, who tied him to other powerful families. Afonso kept his new faith. He governed a province, and took in the priests whom his father had sent away. He also burned sacred objects, and many of his people were angry about it.",
+              "sources": [
+                "dacb-afonso"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The throne",
+          "passages": [
+            {
+              "text": "When the old king died in 1506, Afonso fought his brother for the crown and won. He and his friends said that God had given them the victory. A modern historian points to the Portuguese weapons.",
+              "sources": [
+                "dacb-afonso"
+              ]
+            },
+            {
+              "text": "He wanted to make Kongo Christian, and he wanted his people to have the learning of Europe. By 1516 he had founded schools for boys and for girls. He asked Portugal for teachers, doctors, carpenters and masons.",
+              "sources": [
+                "dacb-afonso"
+              ]
+            },
+            {
+              "text": "He sent young nobles to study in Portugal. One of them was his son Henrique, who was made a bishop in 1518.",
+              "sources": [
+                "dacb-afonso"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What Portugal sent",
+          "passages": [
+            {
+              "text": "Some priests and craftsmen came. Many of them did little work and ignored the king. Traders broke his laws. Portugal said that it treated Kongo as an equal, and looked for ways to make money from it.",
+              "sources": [
+                "dacb-afonso"
+              ]
+            },
+            {
+              "text": "The worst was the trade in people. Portuguese men who had been sent to teach went into the business of buying and selling slaves. Afonso tried to stop the trade, or at least to control it. The dealers on the island of São Tomé laughed at him.",
+              "sources": [
+                "dacb-afonso"
+              ]
+            },
+            {
+              "text": "On Easter Sunday in 1539 a group of Portuguese tried to kill him while he was at Mass. He barely escaped.",
+              "sources": [
+                "dacb-afonso"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How he is judged",
+          "passages": [
+            {
+              "text": "He died in about 1543, after nearly forty years as king. Historians have praised his vision and his sincerity. They have also said that he trusted Portugal too much, and that he left his kingdom weaker.",
+              "sources": [
+                "dacb-afonso"
+              ]
+            },
+            {
+              "text": "The faith took root all the same. It was in the same kingdom, 160 years later, that a young woman named Kimpa Vita preached a Christianity in which the saints were Africans.",
+              "sources": [
+                "dacb-afonso",
+                "dacb-kimpa"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

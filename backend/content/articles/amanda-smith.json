@@ -1,0 +1,113 @@
+{
+  "kind": "person",
+  "year": 1837,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "methodist",
+  "photo": "archive/amanda-smith",
+  "languages": {
+    "en": {
+      "title": "Amanda Smith",
+      "names": [
+        "Amanda Berry Smith"
+      ],
+      "summary": "The woman born in slavery who preached on four continents.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1837, Long Green, Maryland, as a slave",
+          "sources": [
+            "bu-amanda-smith"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "African Methodist Episcopal",
+          "sources": [
+            "bu-amanda-smith"
+          ]
+        },
+        {
+          "label": "Preached in",
+          "text": "America, Britain, India and Africa",
+          "sources": [
+            "bu-amanda-smith"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1915",
+          "sources": [
+            "bu-amanda-smith"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Sorrow",
+          "passages": [
+            {
+              "text": "Amanda Berry was born a slave in Maryland. She married at 17, and came to faith two years later. Her husband went to the Civil War and did not come back. She moved to Philadelphia and married James Smith, of the church that Richard Allen had founded. In 1869 he died too.",
+              "sources": [
+                "bu-amanda-smith"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A holy life",
+          "passages": [
+            {
+              "text": "One day she went to a church in Philadelphia to hear a preacher of holiness. The Methodists of that movement taught, as Phoebe Palmer did, that God can fill a person with love so that nothing else rules the heart. She said that it happened to her there.",
+              "sources": [
+                "bu-amanda-smith",
+                "ct-palmer"
+              ]
+            },
+            {
+              "text": "After her husband’s death she began to travel and speak. She spoke in many churches and at camp meetings, and was honoured by Black and white people alike.",
+              "sources": [
+                "bu-amanda-smith"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Across the sea",
+          "passages": [
+            {
+              "text": "In 1878 she went to England. From there she went on to India as a missionary. The Methodist bishop there admired her so much that he wrote the opening pages of her life story. Then she went to Africa, and worked beside the missionaries there.",
+              "sources": [
+                "bu-amanda-smith"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Harvey, Illinois",
+          "passages": [
+            {
+              "text": "In 1893 she published her Autobiography. She spent her last years on a home for Black children who had nobody, in Harvey, Illinois. She also had ties with the National Association for the Advancement of Colored People, which was founded to win equal rights.",
+              "sources": [
+                "bu-amanda-smith"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What she opened",
+          "passages": [
+            {
+              "text": "Her faith, her work abroad and her call for justice led Methodist churches to give more room to women. In the African Methodist Episcopal church above all, she made it harder to say that a woman could not preach.",
+              "sources": [
+                "bu-amanda-smith"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "kind": "person",
+  "year": 1567,
+  "countries": [
+    "france"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/francis-de-sales",
+  "languages": {
+    "en": {
+      "title": "Francis de Sales",
+      "names": [
+        "Saint Francis de Sales"
+      ],
+      "summary": "The gentle bishop who wrote that you can live wholly for God in a town, a workshop or a palace.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Priest",
+          "text": "18 December 1593",
+          "sources": [
+            "vatican-francis-sales"
+          ]
+        },
+        {
+          "label": "Bishop of Geneva",
+          "text": "From 1602, living at Annecy",
+          "sources": [
+            "vatican-francis-sales"
+          ]
+        },
+        {
+          "label": "Best known book",
+          "text": "Introduction to the Devout Life",
+          "sources": [
+            "vatican-francis-sales"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1622, aged 55",
+          "sources": [
+            "vatican-francis-sales"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The fear",
+          "passages": [
+            {
+              "text": "Francis de Sales came from an old and noble family in Savoy, on the edge of the Alps. As a student in Paris he read what great teachers had written about whom God has chosen to save. He became terrified that he was not among them. For weeks he could hardly eat or sleep.",
+              "sources": [
+                "vatican-francis-sales"
+              ]
+            },
+            {
+              "text": "One day he went into a church and prayed. Whatever happens, Lord, he said, I will love you here, and I will always hope in your mercy. The fear left him. He had stopped asking what God would do with him, and simply loved God.",
+              "sources": [
+                "vatican-francis-sales"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A bishop outside his city",
+          "passages": [
+            {
+              "text": "His father wanted him to be a lawyer. He took his degrees in law to please him, and then became a priest.",
+              "sources": [
+                "vatican-francis-sales"
+              ]
+            },
+            {
+              "text": "In 1602 he was made bishop of Geneva. The city of John Calvin was a stronghold of the Protestants, and a Catholic bishop could not live there. He lived in Annecy, in the mountains.",
+              "sources": [
+                "vatican-francis-sales"
+              ]
+            },
+            {
+              "text": "Francis debated with Protestants, and held firmly to Catholic teaching. But he came to see that friendship and love did more than argument.",
+              "sources": [
+                "vatican-francis-sales"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "For people in the world",
+          "passages": [
+            {
+              "text": "Out of his meeting with a young woman named Madame de Charmoisy grew a book, the Introduction to the Devout Life. Many people thought that holiness was for monks and nuns. He wrote for those who lived in towns, in marriage and at court. You could belong wholly to God there too. It became one of the most widely read books of modern times.",
+              "sources": [
+                "vatican-francis-sales"
+              ]
+            },
+            {
+              "text": "With his friend Jane Frances de Chantal he founded a community of women, the Visitation. He wanted them to do ordinary things extraordinarily well.",
+              "sources": [
+                "vatican-francis-sales"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Love",
+          "passages": [
+            {
+              "text": "His second great book was about the love of God. Love has no convicts and no slaves, he wrote. Nothing is so strong as love, and nothing is so sweet as its strength.",
+              "sources": [
+                "vatican-francis-sales"
+              ]
+            },
+            {
+              "text": "He died in 1622. The Second Vatican Council, more than three centuries later, said again what he had said, that every Christian is called to be holy.",
+              "sources": [
+                "vatican-francis-sales"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "kind": "person",
+  "year": 543,
+  "countries": [
+    "ireland",
+    "france",
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/bobbio-abbey",
+  "languages": {
+    "en": {
+      "title": "Columbanus",
+      "names": [
+        "Saint Columbanus"
+      ],
+      "summary": "The hot-headed Irish monk who crossed Europe and left monasteries behind him.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "543, Ireland",
+          "sources": [
+            "ct-columbanus"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "Annegray, Luxeuil, Fontaine and Bobbio",
+          "sources": [
+            "ct-columbanus"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "23 November 613, Bobbio, Italy",
+          "sources": [
+            "ct-columbanus"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Over his mother",
+          "passages": [
+            {
+              "text": "Columbanus was a handsome young man, and girls noticed. He was afraid of where it would lead. He asked advice of a woman who lived as a hermit. Away, O youth, away, she said.",
+              "sources": [
+                "ct-columbanus"
+              ]
+            },
+            {
+              "text": "He went home to pack. His mother was so upset that she blocked the doorway. He leapt over her and left.",
+              "sources": [
+                "ct-columbanus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bangor",
+          "passages": [
+            {
+              "text": "He became a monk at Bangor, a house known for its strictness, and later wrote two rules of his own. They were harsh. A monk who only wished to hit someone had 40 days on bread and water. If he drew blood it was three years.",
+              "sources": [
+                "ct-columbanus"
+              ]
+            },
+            {
+              "text": "Yet he had a sense of fun. He made puns on the names of popes, and in letters to popes at that. He is said to have written a song for monks to sing as they rowed up the Rhine.",
+              "sources": [
+                "ct-columbanus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Get out of your country",
+          "passages": [
+            {
+              "text": "In his forties he heard the call that had come to Abraham, to leave his own country. He crossed the sea with twelve companions to Gaul, now France. The old empire had fallen. In many places people had gone back to the old gods.",
+              "sources": [
+                "ct-columbanus"
+              ]
+            },
+            {
+              "text": "He founded three monasteries, one after another. Each was soon full. Then he told the king, who had several wives, what he thought of him. The king and Brunhilde, the great lady of the royal family, had him thrown out of the country.",
+              "sources": [
+                "ct-columbanus"
+              ]
+            },
+            {
+              "text": "He quarrelled with popes, bishops, and with his own men. Gall, one of his most faithful followers, fell ill and could go no further. Columbanus forbade him to say Mass, and lifted the ban only when he himself was dying.",
+              "sources": [
+                "ct-columbanus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bobbio",
+          "passages": [
+            {
+              "text": "He went on, through what are now Germany and Switzerland, and came to northern Italy. In his seventies he helped to build his last monastery, at Bobbio. He died there in 613.",
+              "sources": [
+                "ct-columbanus"
+              ]
+            },
+            {
+              "text": "He and his followers founded at least 60 monasteries, and perhaps more than 100.",
+              "sources": [
+                "ct-columbanus"
+              ]
+            },
+            {
+              "text": "A generation before him Columba had gone from Ireland to Scotland. The island to which Patrick had brought the gospel had begun to send out missionaries of its own.",
+              "sources": [
+                "ct-columbanus",
+                "adomnan-columba"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

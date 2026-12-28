@@ -1,0 +1,131 @@
+{
+  "kind": "person",
+  "year": 1811,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "protestant",
+  "photo": "archive/harriet-beecher-stowe",
+  "languages": {
+    "en": {
+      "title": "Harriet Beecher Stowe",
+      "names": [
+        "Uncle Tom’s Cabin"
+      ],
+      "summary": "The minister’s daughter and mother of seven whose novel shook a nation that lived by slavery.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1811, one of 12 children of a minister",
+          "sources": [
+            "ct-stowe"
+          ]
+        },
+        {
+          "label": "Wrote",
+          "text": "Uncle Tom’s Cabin, 1851 and 1852",
+          "sources": [
+            "ct-stowe"
+          ]
+        },
+        {
+          "label": "Sold",
+          "text": "A million copies before the Civil War",
+          "sources": [
+            "ct-stowe"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "July 1896",
+          "sources": [
+            "ct-stowe"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A family of preachers",
+          "passages": [
+            {
+              "text": "Harriet Beecher’s father was a well known preacher of revival. When her mother was dying, he spoke to her words from the Bible about the heavenly Jerusalem, where the living and the dead come together before God. The family never forgot them.",
+              "sources": [
+                "ct-stowe"
+              ]
+            },
+            {
+              "text": "In 1832 they moved to Cincinnati, on the Ohio river. Across the water was Kentucky, where people were bought and sold. Harriet heard the stories of those who had got away. She helped some of them herself.",
+              "sources": [
+                "ct-stowe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Babies and housekeeping",
+          "passages": [
+            {
+              "text": "At 25 she married Calvin Stowe, who taught the Bible. They had seven children and little money, and he was often ill. She called herself a drudge with few ideas beyond babies and housekeeping. But she wrote when she could, partly to pay the bills. Her husband told her that she could shape the mind of a generation.",
+              "sources": [
+                "ct-stowe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "At the Lord’s table",
+          "passages": [
+            {
+              "text": "In 1850 a new law said that slaves who had escaped to the North had to be sent back. She burned to do something. Then one Sunday, during Communion, there flashed into her mind the death of a slave named Tom, who is killed but not defeated. She went on to write the story that led up to it.",
+              "sources": [
+                "ct-stowe"
+              ]
+            },
+            {
+              "text": "Uncle Tom’s Cabin came out in a newspaper, in 40 parts, and then as a book. It was put into at least 23 languages. In the South her name was hated. When people said that she had made it up, she published a second book full of evidence.",
+              "sources": [
+                "ct-stowe"
+              ]
+            },
+            {
+              "text": "Its question was simple. If a slave can come to Jesus and stand among the saints, how can you sell him?",
+              "sources": [
+                "ct-stowe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The little woman",
+          "passages": [
+            {
+              "text": "It is said that President Lincoln, on meeting her, called her the little woman who wrote the book that made this great war. Nobody is sure that he did. The book may not have caused the war, but it shook both North and South.",
+              "sources": [
+                "ct-stowe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How it reads now",
+          "passages": [
+            {
+              "text": "It is not a perfect book. The plot is forced, and the slaves in it are too good to be real. And it was a story told by an outsider. Harriet Tubman and Sojourner Truth had lived through what she wrote about.",
+              "sources": [
+                "ct-stowe",
+                "ct-tubman"
+              ]
+            },
+            {
+              "text": "Even one of her sharpest critics called it perhaps the most influential novel ever published.",
+              "sources": [
+                "ct-stowe"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

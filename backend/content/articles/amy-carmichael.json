@@ -1,0 +1,135 @@
+{
+  "kind": "person",
+  "year": 1867,
+  "countries": [
+    "india",
+    "united-kingdom"
+  ],
+  "tradition": "anglican",
+  "photo": "archive/amy-carmichael",
+  "languages": {
+    "en": {
+      "title": "Amy Carmichael",
+      "summary": "The Belfast woman who went to India in 1895, never came back, and became a mother to children in danger.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1867, Ireland",
+          "sources": [
+            "bu-carmichael"
+          ]
+        },
+        {
+          "label": "In India",
+          "text": "1895 to 1951",
+          "sources": [
+            "bu-carmichael"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "The Dohnavur Fellowship",
+          "sources": [
+            "bu-carmichael"
+          ]
+        },
+        {
+          "label": "Wrote",
+          "text": "Nearly 40 books",
+          "sources": [
+            "bu-carmichael"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The eldest of seven",
+          "passages": [
+            {
+              "text": "Amy Carmichael was the eldest of seven children. Her father died when she was 18. She began to work among the poor of Belfast.",
+              "sources": [
+                "bu-carmichael"
+              ]
+            },
+            {
+              "text": "At the Keswick meetings, where Christians came together to seek a holy life, she met Robert Wilson. He took her into his home almost as a daughter. She heard a call to be a missionary. The China Inland Mission turned her down because of her health. She went to Japan in 1893, fell ill, and came home.",
+              "sources": [
+                "bu-carmichael"
+              ]
+            },
+            {
+              "text": "In November 1895 she landed in South India. She never left it again.",
+              "sources": [
+                "bu-carmichael"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The children",
+          "passages": [
+            {
+              "text": "She learned Tamil, and went from village to village with a band of Indian Christian women. On those journeys she heard of children, mostly girls, who had been given to temples. They were often used for prostitution. Few people would speak of it.",
+              "sources": [
+                "bu-carmichael"
+              ]
+            },
+            {
+              "text": "From 1901 she lived at Dohnavur, near the southern tip of India. Children who had been in danger were brought there, and she brought them up. Later there were boys as well as girls. They called her Amma, which is Tamil for mother.",
+              "sources": [
+                "bu-carmichael"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The truth about it",
+          "passages": [
+            {
+              "text": "Mission books of those days liked to tell of success. In 1903 she published one called Things as They Are, and told of doors that were shut and people who did not want to hear. Some in England doubted it. Missionaries across India wrote to say that it was true.",
+              "sources": [
+                "carmichael-things"
+              ]
+            },
+            {
+              "text": "Her pictures of Hindu life were dark, and she was writing as an outsider for readers in Britain. Readers today will want to hear Indian voices too, such as Pandita Ramabai, who also spoke up for girls and women.",
+              "sources": [
+                "carmichael-things",
+                "bu-ramabai"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "No appeals",
+          "passages": [
+            {
+              "text": "She never asked for money. She prayed, and gifts came. The work was named the Dohnavur Fellowship and became independent.",
+              "sources": [
+                "bu-carmichael"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Twenty years in one room",
+          "passages": [
+            {
+              "text": "In 1931 she had a bad fall. She was in pain, and was hardly able to leave her room for the last twenty years of her life. She wrote book after book there, and often quoted Julian of Norwich on suffering. She had chosen others, Indian and foreign, to lead in her place.",
+              "sources": [
+                "bu-carmichael"
+              ]
+            },
+            {
+              "text": "She died in 1951. On her grave is one Tamil word, Ammai, mother. The Fellowship is still at work.",
+              "sources": [
+                "bu-carmichael"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

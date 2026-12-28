@@ -1,0 +1,148 @@
+{
+  "kind": "person",
+  "year": 1848,
+  "countries": [
+    "nigeria",
+    "united-kingdom"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/mary-slessor",
+  "languages": {
+    "en": {
+      "title": "Mary Slessor",
+      "summary": "The mill girl from Dundee who went barefoot into the forests of Calabar, and was called everybody’s mother.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1848, Scotland",
+          "sources": [
+            "dacb-slessor"
+          ]
+        },
+        {
+          "label": "Went to Calabar",
+          "text": "1876",
+          "sources": [
+            "dacb-slessor"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "13 January 1915, Use Ikot Oku, Nigeria",
+          "sources": [
+            "dacb-slessor"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Saving twins, and settling quarrels as a judge",
+          "sources": [
+            "dacb-slessor"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Twelve hours a day",
+          "passages": [
+            {
+              "text": "Mary Slessor’s father drank, and the family was poor. They moved to Dundee and lived in its slums, where they knew what hunger was. By eleven she was at work in a textile mill.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            },
+            {
+              "text": "Later she worked twelve hours a day, and gave the rest of her time to church. She read whatever she could find, Milton among it. She took the young people of her club on outings, ran races with them and climbed trees. Some of the elders did not approve.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            },
+            {
+              "text": "Her mother loved to read about the Scottish mission in Calabar, in what is now Nigeria. When the news came in 1874 that David Livingstone was dead, Mary offered to go. She landed in September 1876.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "An Efik mouth",
+          "passages": [
+            {
+              "text": "She made the Efik language her first task. People said that she had an Efik mouth. She gave up the heavy clothes of her day, went without shoes or hat, and ate what the people around her ate. That was cheaper too, and she could send more of her pay home to her mother and sisters.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            },
+            {
+              "text": "Twins were feared there. Many believed that one of them was the child of an evil spirit. The babies were killed and the mother was driven out. Missionaries had long tried to save them, and Slessor took in one child after another. She brought up six girls and two boys as her own. One of the first, Jane, stayed with her until she died.",
+              "sources": [
+                "dacb-slessor",
+                "livingstone-slessor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Provided it be forward",
+          "passages": [
+            {
+              "text": "“I am ready to go anywhere,” she said, “provided it be forward.” In 1888 she went alone to live among the Okoyong, who had turned other visitors away. She wrote of a lump in her throat, and of courage that threatened to fly off.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            },
+            {
+              "text": "The chief’s sister, Ma Eme, became her friend and helped her to rescue women, babies and slaves. Ma Eme never became a Christian, which grieved her.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            },
+            {
+              "text": "She was once engaged to a younger missionary, Charles Morrison. The mission board would not let him join her in the forest, and she would not leave it. That was the end of the matter.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The judge",
+          "photo": "archive/slessor-court",
+          "passages": [
+            {
+              "text": "In 1892 the British made her a vice consul, with a court of her own. She was already settling the people’s quarrels. Her judgments were quick, fair and often unusual, and she was known to box a man’s ears.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            },
+            {
+              "text": "She worked inside an empire that took land by force, and she held office in it. Her own way was different. She tried to win people by living with them.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            },
+            {
+              "text": "Not everyone who admired her shared her faith. A British officer who said that he disapproved of all other missionaries ranked her first among the women he had known. He kept her letters, and in 1950 he gave them to the city of Dundee.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The last years",
+          "passages": [
+            {
+              "text": "She kept moving inland, to Itu and then beyond. In her last years she was often very ill, and sometimes crawled to the Sunday service. She died before dawn on 13 January 1915, praying in Efik that God would let her go.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

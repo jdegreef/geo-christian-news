@@ -1,0 +1,131 @@
+{
+  "kind": "person",
+  "year": 1864,
+  "countries": [
+    "uganda",
+    "dr-congo"
+  ],
+  "tradition": "anglican",
+  "photo": "archive/apolo-kivebulaya",
+  "languages": {
+    "en": {
+      "title": "Apolo Kivebulaya",
+      "names": [
+        "Canon Apolo"
+      ],
+      "summary": "The Ugandan who gave his life to the people on the far side of the mountains, and was buried facing the forest.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Between 1864 and 1870, Buganda",
+          "sources": [
+            "dacb-kivebulaya-f"
+          ]
+        },
+        {
+          "label": "Baptised",
+          "text": "1895",
+          "sources": [
+            "dacb-kivebulaya-f"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1933",
+          "sources": [
+            "dacb-kivebulaya-f"
+          ]
+        },
+        {
+          "label": "Honoured as",
+          "text": "Founder of the Anglican church in Congo",
+          "sources": [
+            "dacb-kivebulaya-f"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A man of many names",
+          "passages": [
+            {
+              "text": "He was born a twin and named Waswa. His sister died as a baby. He married young, and his wife died too. In the wars of his youth he probably fought first for the old religion and then for the Muslims. By the early 1890s he had joined the Protestants.",
+              "sources": [
+                "dacb-kivebulaya-f"
+              ]
+            },
+            {
+              "text": "At his baptism in 1895 he took the name Apolo. The other name came from his clothes. He liked to wear a British soldier’s jacket over his long white robe, and Kivebulaya means the thing from Europe.",
+              "sources": [
+                "dacb-kivebulaya-f"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Over the mountains",
+          "passages": [
+            {
+              "text": "That same year he went as a teacher to the kingdom of Tooro in the west. In 1896 he was sent on to Boga, beyond the Rwenzori mountains, in what is now Congo.",
+              "sources": [
+                "dacb-kivebulaya-f"
+              ]
+            },
+            {
+              "text": "People learned to read, and some were baptised within months. Then the king there, Tabaro, turned against him. His life was threatened, and he was taken away and locked up. He wrote that he was put in chains, and that through prayer he was let go. When he was free the king asked him to come back, and was baptised himself.",
+              "sources": [
+                "dacb-kivebulaya-f"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In their own words",
+          "passages": [
+            {
+              "text": "He was made a priest in 1903. Leaders in Buganda wanted everyone to read the Bible in Luganda. Apolo was a Muganda himself, and he disagreed. He had taught people in Luganda, he wrote, and they could not understand. He remembered being taught in Swahili and understanding nothing. So he learned their language, helped to translate Matthew, and asked for the whole Bible. It came out in 1912.",
+              "sources": [
+                "dacb-kivebulaya-f"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Back to Boga",
+          "passages": [
+            {
+              "text": "In 1916 he heard that the Christians at Boga had lost heart. He gave up a year’s rest to go to them, and stayed there for most of his remaining years.",
+              "sources": [
+                "dacb-kivebulaya-f"
+              ]
+            },
+            {
+              "text": "From 1921 he spent much time with the Mbuti, the hunters of the Ituri Forest, whom others looked down on. He loved to sit with them and hear their stories. He started a school, and made a point of teaching girls. By 1931 there were 42 churches with 1,426 baptised members, from six peoples.",
+              "sources": [
+                "dacb-kivebulaya-f"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "His head to the forest",
+          "passages": [
+            {
+              "text": "In 1933 the doctors in Uganda told him that he was dying. He went back to Boga. A Muganda was buried with his head towards home. He asked to be laid with his head towards the forest, where there was still work to do.",
+              "sources": [
+                "dacb-kivebulaya-f"
+              ]
+            },
+            {
+              "text": "British books made him into a perfect saint. A modern historian sees more than that. He was a man of his time, who was sent out by a powerful kingdom and moved among kings, and who learned to stand with people his own nation despised.",
+              "sources": [
+                "dacb-kivebulaya-f"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

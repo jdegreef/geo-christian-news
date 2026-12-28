@@ -1,0 +1,135 @@
+{
+  "kind": "person",
+  "year": 1215,
+  "countries": [
+    "ethiopia"
+  ],
+  "tradition": "oriental-orthodox",
+  "photo": "archive/lake-hayq",
+  "languages": {
+    "en": {
+      "title": "Tekle Haymanot",
+      "names": [
+        "Takla Haymanot",
+        "Täklä Haymanot"
+      ],
+      "summary": "The monk who carried the faith into central Ethiopia, and founded its most powerful monastery.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Lived",
+          "text": "In the 1200s",
+          "sources": [
+            "dacb-tekle-d"
+          ]
+        },
+        {
+          "label": "Born",
+          "text": "Shewa, central Ethiopia",
+          "sources": [
+            "dacb-tekle-d"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "The monastery now called Debre Libanos",
+          "sources": [
+            "dacb-tekle",
+            "dacb-tekle-d"
+          ]
+        },
+        {
+          "label": "Honoured as",
+          "text": "The New Apostle of Ethiopia",
+          "sources": [
+            "dacb-tekle-d"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A priest’s son",
+          "passages": [
+            {
+              "text": "Tekle Haymanot came from a Christian family that had settled in Shewa more than ten generations before. His father is said to have been a priest. Most people around them were not Christians, and the traditions tell of a king named Motelami who was hostile to the church.",
+              "sources": [
+                "dacb-tekle-d"
+              ]
+            },
+            {
+              "text": "He could have been a parish priest like his father. He went north to become a monk.",
+              "sources": [
+                "dacb-tekle",
+                "dacb-tekle-d"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Twenty years of learning",
+          "passages": [
+            {
+              "text": "First he joined a new monastery on an island in Lake Hayq. Its abbot, Iyasus Moa, was a learned man, and Tekle Haymanot studied the Bible under him for about ten years.",
+              "sources": [
+                "dacb-tekle-d"
+              ]
+            },
+            {
+              "text": "Then he set out for Tigray in the far north. He seems to have hoped to go on to Jerusalem, but he did not get there. He stayed for about twelve years at Debre Damo, an old monastery, and a small group of followers began to collect around him.",
+              "sources": [
+                "dacb-tekle-d"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Home again",
+          "passages": [
+            {
+              "text": "He went back to Shewa and began to preach from place to place. Many joined him. At last he settled at a place called Debre Asbo, which later took the name Debre Libanos.",
+              "sources": [
+                "dacb-tekle-d"
+              ]
+            },
+            {
+              "text": "It grew into a centre of teaching, and his disciples carried the faith on to the south and west. Most of the monasteries of Ethiopia trace their beginning to him, and together they are called the House of Tekle Haymanot.",
+              "sources": [
+                "dacb-tekle-d"
+              ]
+            },
+            {
+              "text": "The head of the Ethiopian church was always sent from Egypt. So the abbot of Debre Libanos became the highest churchman who was himself Ethiopian.",
+              "sources": [
+                "dacb-tekle"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History and legend",
+          "passages": [
+            {
+              "text": "Around the facts there grew a great many stories. He is said to have worked miracles, and to have won over King Motelami himself. The stories are some of the early works of Amharic writing.",
+              "sources": [
+                "dacb-tekle"
+              ]
+            },
+            {
+              "text": "The best known story says that he helped to put a new line of kings on the throne in 1270, kings who claimed to descend from Solomon and the Queen of Sheba. Here the scholars differ. One entry in the Dictionary of African Christian Biography says that he did play a part, as a peacemaker. Another counts the story among the legends that were told once his monastery had become powerful.",
+              "sources": [
+                "dacb-tekle",
+                "dacb-tekle-d"
+              ]
+            },
+            {
+              "text": "Nobody doubts what he did for the church. One historian gives his mission as a main reason why Christianity lived on in Ethiopia when it faded in the lands around.",
+              "sources": [
+                "dacb-tekle"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

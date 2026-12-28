@@ -1,0 +1,122 @@
+{
+  "kind": "person",
+  "year": 1929,
+  "countries": [
+    "ethiopia"
+  ],
+  "tradition": "lutheran",
+  "photo": "archive/gudina-tumsa-grave",
+  "languages": {
+    "en": {
+      "title": "Gudina Tumsa",
+      "summary": "The Ethiopian pastor who was offered a way out of the country, and would not leave his flock.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1929, Boji, western Ethiopia",
+          "sources": [
+            "dacb-gudina"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "The Ethiopian Evangelical Church Mekane Yesus",
+          "sources": [
+            "dacb-gudina"
+          ]
+        },
+        {
+          "label": "Office",
+          "text": "General secretary, 1966 to 1979",
+          "sources": [
+            "dacb-gudina"
+          ]
+        },
+        {
+          "label": "Killed",
+          "text": "28 July 1979",
+          "sources": [
+            "dacb-gudina"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Where he came from",
+          "passages": [
+            {
+              "text": "Gudina Tumsa was born among the Oromo of western Ethiopia. Most people there farmed land that belonged to others, and life was a daily struggle. They had had the Bible in their own language since the work of Onesimos Nesib. It gave many of them a new sense of their own worth.",
+              "sources": [
+                "dacb-gudina"
+              ]
+            },
+            {
+              "text": "In 1963 his church sent him to study in Minnesota, in the United States. The civil rights movement led by Martin Luther King was at its height. A student who shared a room with him remembered that he took the side of the Black protesters.",
+              "sources": [
+                "dacb-gudina"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A letter to rich churches",
+          "passages": [
+            {
+              "text": "In 1966 he became general secretary of his church, which is Lutheran. He soon saw a problem. The churches in the West that paid for its work gave money for development more readily than for preaching the gospel.",
+              "sources": [
+                "dacb-gudina"
+              ]
+            },
+            {
+              "text": "In 1972 the church sent out a letter which bears the marks of his thinking. It said that a person is one whole. You cannot care for the body and leave out the soul, or care for the soul and leave out the body. The letter became famous.",
+              "sources": [
+                "dacb-gudina"
+              ]
+            },
+            {
+              "text": "He also wanted the church in Africa to stand on its own feet. Those who paid, he saw, were still deciding what was done. Theology, he wrote, has to grow out of daily life as people live it.",
+              "sources": [
+                "dacb-gudina"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Here is my church",
+          "passages": [
+            {
+              "text": "In 1974 a revolution brought soldiers to power in Ethiopia, and soon the churches were under pressure. In June 1979 he was arrested. President Nyerere of Tanzania was asked to help, and got him released. He was offered a way to leave.",
+              "sources": [
+                "dacb-gudina"
+              ]
+            },
+            {
+              "text": "He said no. “Here is my church and my congregation,” he said. How could he, a leader of the church, leave his flock at such a moment? He had told his pastors again and again to stay.",
+              "sources": [
+                "dacb-gudina"
+              ]
+            },
+            {
+              "text": "On 28 July 1979 he was abducted and killed.",
+              "sources": [
+                "dacb-gudina"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How he is remembered",
+          "passages": [
+            {
+              "text": "A scholar of his work calls him a prophet, and traces some of his ideas back to Dietrich Bonhoeffer. His theology grew out of African soil, the same writer says, and it still has much to give.",
+              "sources": [
+                "dacb-gudina"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "kind": "person",
+  "year": 1919,
+  "countries": [
+    "uganda"
+  ],
+  "tradition": "anglican",
+  "photo": "archive/lake-bunyonyi",
+  "languages": {
+    "en": {
+      "title": "Festo Kivengere",
+      "names": [
+        "Bishop Kivengere"
+      ],
+      "summary": "The herd boy who became a bishop, fled from Idi Amin, and wrote that he loved him.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1919, south-west Uganda",
+          "sources": [
+            "dacb-kivengere"
+          ]
+        },
+        {
+          "label": "Office",
+          "text": "Anglican bishop of Kigezi",
+          "sources": [
+            "dacb-kivengere"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1988",
+          "sources": [
+            "dacb-kivengere"
+          ]
+        },
+        {
+          "label": "Book",
+          "text": "I Love Idi Amin",
+          "sources": [
+            "dacb-kivengere"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "With the calves",
+          "passages": [
+            {
+              "text": "Festo Kivengere came from a ruling family among the cattle people of south-west Uganda. They were not Christians. As a boy he watched the calves, and while he watched he read children’s books about Jesus. When he was about ten a mission school opened in his village.",
+              "sources": [
+                "dacb-kivengere"
+              ]
+            },
+            {
+              "text": "He was sent away to study and came back as a teacher. Then the East African Revival reached him, and at one of its meetings he was converted.",
+              "sources": [
+                "dacb-kivengere"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The interpreter",
+          "passages": [
+            {
+              "text": "When the American evangelist Billy Graham preached in East Africa, Kivengere turned his sermons into Swahili. Graham trusted him. He told him not to bother with the exact words. “You know what I mean, get that across.”",
+              "sources": [
+                "dacb-kivengere"
+              ]
+            },
+            {
+              "text": "They were friends for life. Kivengere went on to preach at Graham’s meetings in America, and founded an organisation of his own to preach across Africa. He became the bishop of Kigezi.",
+              "sources": [
+                "dacb-kivengere"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "At the stadium",
+          "passages": [
+            {
+              "text": "Idi Amin took power in Uganda in 1971, and his soldiers were soon killing people.",
+              "sources": [
+                "dacb-luwum",
+                "dacb-uganda"
+              ]
+            },
+            {
+              "text": "In February 1973 three men from Kivengere’s diocese were to be shot in a stadium on a false charge. People were ordered to come and watch. He got leave to speak to the men first.",
+              "sources": [
+                "dacb-kivengere"
+              ]
+            },
+            {
+              "text": "He did not know what to say to them. He found that they had something to say to him. One told him that he had given his life to Jesus in his cell, and asked him to tell his wife and children. The others said much the same. So Kivengere turned to the soldiers instead, and told them in their own language what the men had said.",
+              "sources": [
+                "dacb-kivengere"
+              ]
+            },
+            {
+              "text": "He went to Amin and protested against the killing.",
+              "sources": [
+                "dacb-kivengere"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Forgiving Amin",
+          "passages": [
+            {
+              "text": "In 1977 Archbishop Janani Luwum was murdered. Kivengere and his family fled from Uganda.",
+              "sources": [
+                "dacb-kivengere"
+              ]
+            },
+            {
+              "text": "Abroad he wrote a book with a title that shocked people, I Love Idi Amin. On the cross, he said, Jesus had asked his Father to forgive those who did not know what they were doing. How could he do less towards Amin? He did not call evil good. He would not let it make him bitter.",
+              "sources": [
+                "dacb-kivengere"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The last years",
+          "passages": [
+            {
+              "text": "When Amin had fallen he went home and took up his work again. He died of leukaemia in 1988. Preaching, forgiveness and making peace had been the heart of it.",
+              "sources": [
+                "dacb-kivengere"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

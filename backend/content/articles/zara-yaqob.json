@@ -1,0 +1,133 @@
+{
+  "kind": "person",
+  "year": 1399,
+  "countries": [
+    "ethiopia"
+  ],
+  "tradition": "oriental-orthodox",
+  "photo": "archive/ethiopian-gospel-1450",
+  "languages": {
+    "en": {
+      "title": "Zara Yaqob",
+      "names": [
+        "Zara Yakub",
+        "Zare’a Ya’eqob"
+      ],
+      "summary": "The emperor who wrote books of theology and ruled Ethiopia with a hard hand.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1399",
+          "sources": [
+            "dacb-zara-b"
+          ]
+        },
+        {
+          "label": "Reigned",
+          "text": "1434 to 1468",
+          "sources": [
+            "dacb-zara",
+            "dacb-zara-b"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Reforming the church and the state of Ethiopia",
+          "sources": [
+            "dacb-zara",
+            "dacb-zara-b"
+          ]
+        },
+        {
+          "label": "Wrote",
+          "text": "A creed and other works of theology",
+          "sources": [
+            "dacb-zara"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "From the monastery to the throne",
+          "passages": [
+            {
+              "text": "Zara Yaqob was the fourth son of Emperor Dawit. He was educated in a monastery, and all his life he cared about theology. He came to the throne in 1434, after his brothers had died, and found a country torn by quarrels.",
+              "sources": [
+                "dacb-zara",
+                "dacb-zara-b"
+              ]
+            },
+            {
+              "text": "He put the provinces, the army and the money under his own control. In 1445 the sultan of Adal invaded, and he defeated him.",
+              "sources": [
+                "dacb-zara",
+                "dacb-zara-b"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "An emperor and his church",
+          "passages": [
+            {
+              "text": "He set out to make the whole country Christian. It was the first planned mission of its kind since the days of Tekle Haymanot. He built churches and monasteries, put abbots he trusted in charge, and reformed the church’s calendar.",
+              "sources": [
+                "dacb-zara"
+              ]
+            },
+            {
+              "text": "He also wrote. A creed and five other works of theology are credited to him, and he encouraged other writers. It did not all go as he planned. The more people discussed the Trinity, the more they disagreed.",
+              "sources": [
+                "dacb-zara"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Letters to Europe",
+          "passages": [
+            {
+              "text": "At that time few in Europe knew much about Ethiopia. Ethiopian churchmen went in his name to the Council of Florence around 1440, where the pope was trying to bring the divided churches together. Not long after, a mapmaker in Venice drew the country on a map.",
+              "sources": [
+                "dacb-zara",
+                "dacb-zara-b"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A hard man",
+          "passages": [
+            {
+              "text": "His rule was harsh, and his own family felt it. He had some of his children put to death, accused of taking part in forbidden religious rites. His wife Tseyon Mogassa wanted her son to have the throne, and he had her flogged so badly that she died.",
+              "sources": [
+                "dacb-zara",
+                "dacb-zara-b"
+              ]
+            },
+            {
+              "text": "In the same years he made many women governors of provinces, which was remarkable for the time.",
+              "sources": [
+                "dacb-zara"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "Historians call him one of the greatest kings Ethiopia has had. The church that Walatta Petros defended two centuries later had been shaped in part by him. His story also shows the danger when one person holds both the sword and the creed.",
+              "sources": [
+                "dacb-zara",
+                "dacb-zara-b",
+                "dacb-walatta-petros"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

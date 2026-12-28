@@ -1,0 +1,121 @@
+{
+  "kind": "person",
+  "year": 1888,
+  "countries": [
+    "japan"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/kagawa-haru",
+  "languages": {
+    "en": {
+      "title": "Toyohiko Kagawa",
+      "summary": "The lonely boy who became a Christian, and went to live in the worst slum of Kobe.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1888, Kobe, Japan",
+          "sources": [
+            "bu-kagawa"
+          ]
+        },
+        {
+          "label": "Baptised",
+          "text": "14 February 1904",
+          "sources": [
+            "bu-kagawa"
+          ]
+        },
+        {
+          "label": "Lived in",
+          "text": "The Shinkawa slum in Kobe",
+          "sources": [
+            "bu-kagawa"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1960",
+          "sources": [
+            "bu-kagawa"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Alone",
+          "passages": [
+            {
+              "text": "Toyohiko Kagawa’s parents died when he was four. He was a lonely child. Then he met two American missionaries, Harry Myers and Charles Logan. In February 1904 Myers baptised him.",
+              "sources": [
+                "bu-kagawa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Shinkawa",
+          "passages": [
+            {
+              "text": "He went to study for the ministry. While he was still a student in Kobe he moved into Shinkawa, a slum where some 7,500 people lived. He wanted to help them in body and in soul, and he lived among them to do it.",
+              "sources": [
+                "bu-kagawa"
+              ]
+            },
+            {
+              "text": "From 1914 to 1917 he studied at Princeton in the United States. When he came back he helped workers in the cities, and then poor farmers, to organise and ask for their rights.",
+              "sources": [
+                "bu-kagawa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Friends of Jesus",
+          "passages": [
+            {
+              "text": "In 1921 he gathered a band of young people called the Friends of Jesus. It had something of the spirit of Francis of Assisi. They promised to pray, to care for the poor and to tell others about Christ.",
+              "sources": [
+                "bu-kagawa"
+              ]
+            },
+            {
+              "text": "In 1923 a great earthquake destroyed much of Tokyo. Kagawa moved there and gave himself to the work of relief.",
+              "sources": [
+                "bu-kagawa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Shops that belong to everyone",
+          "passages": [
+            {
+              "text": "He believed in cooperatives, shops and businesses owned by the people who use them. He worked for peace, both before the Second World War and after it.",
+              "sources": [
+                "bu-kagawa"
+              ]
+            },
+            {
+              "text": "He never stopped writing. His collected works fill 24 volumes. At their heart is the love of God, shown in the life of Jesus, a love that saves.",
+              "sources": [
+                "bu-kagawa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How he is remembered",
+          "passages": [
+            {
+              "text": "In Japan and abroad he was known more as a reformer than as a man of religion. He was an evangelist all his life. For him the two belonged together.",
+              "sources": [
+                "bu-kagawa"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
