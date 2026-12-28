@@ -20,6 +20,7 @@
 				{/each}
 				<li><a href={localizeHref('/guides')}>{m.guides_title()}</a></li>
 				<li><a href={localizeHref('/articles')}>{m.articles()}</a></li>
+				<li><a href={localizeHref('/photos')}>{m.nav_photos()}</a></li>
 				<li><a href={localizeHref('/mission-moment')}>{m.moment()}</a></li>
 				<li><a href={localizeHref('/children')}>{m.children_title()}</a></li>
 				<li><a href={localizeHref('/news/how-we-check')}>{m.check_link()}</a></li>
