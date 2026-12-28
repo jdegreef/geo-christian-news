@@ -1,0 +1,273 @@
+{
+  "iso2": "CM",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 18300000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 69.8,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 64.2,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 70,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 71.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 21.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 25.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 29879337,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 41.1,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 55.7,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 46.3,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2018,
+      "value": 72.6,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 64.0,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Cameroon",
+      "other_names": ["Cameroonian", "Cameroonians"],
+      "headline": "First reached by believers from Jamaica",
+      "summary": "About seven in ten Cameroonians are Christian and one in four is Muslim. Freed Jamaicans helped to bring the gospel in the 1840s. Today the church prays for peace in the north and the west.",
+      "history": [
+        {
+          "label": "1845",
+          "text": "Baptist missionaries, among them freed Jamaicans, settle at Douala.",
+          "topics": ["mission"],
+          "source": "dacb-johnson"
+        },
+        {
+          "label": "1849",
+          "text": "The first person in Cameroon is baptised, after four hard years.",
+          "topics": ["mission"],
+          "source": "dacb-saker"
+        },
+        {
+          "label": "1872",
+          "text": "The whole Bible is translated into Douala.",
+          "topics": ["bible"],
+          "source": "dacb-saker"
+        },
+        {
+          "label": "1884",
+          "text": "Germany takes control. The British Baptists have to leave, and the Basel Mission takes over.",
+          "source": "wcc-cameroon-native-baptist"
+        },
+        {
+          "label": "1897",
+          "text": "Believers who want to run their own church form the Native Baptist Church.",
+          "source": "wcc-cameroon-native-baptist"
+        },
+        {
+          "label": "1912",
+          "text": "Jacob Modi Din is ordained. He becomes a tireless evangelist.",
+          "topics": ["mission"],
+          "source": "dacb-modi-din"
+        },
+        {
+          "label": "1935",
+          "text": "The first eight Cameroonian Catholic priests are ordained.",
+          "source": "vatican-yaounde-1985"
+        },
+        {
+          "label": "1957",
+          "text": "Several Protestant churches become self-governing.",
+          "source": "wcc-cameroon-evangelical"
+        },
+        {
+          "label": "1961",
+          "text": "French Cameroon and part of British Cameroon join to become one country.",
+          "source": "wcc-cameroon"
+        },
+        {
+          "label": "1995",
+          "text": "Pope John Paul II comes to Yaoundé to share a letter on the church in Africa.",
+          "source": "vatican-yaounde-2009"
+        },
+        {
+          "label": "2005",
+          "text": "Protestant churches renew their national council.",
+          "topics": ["unity"],
+          "source": "wcc-cameroon"
+        },
+        {
+          "label": "2026",
+          "text": "Pope Leo XIV visits Yaoundé, Bamenda and Douala, and calls for peace.",
+          "topics": ["peace"],
+          "source": "vatican-bamenda-2026"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Cameroon had about 18 million Christians in 2020, up from about 14 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 69.8% of Cameroon’s people in 2020, and Muslims were 25.2%.",
+          "topics": ["neighbours"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 64.2% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Open Doors gives Cameroon 70 out of 100 for pressure on Christians, in its 2026 list.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Mammie Johnson was born a slave in Jamaica. In Cameroon she led work among women and helped to train local leaders.",
+          "topics": ["mission"],
+          "source": "dacb-johnson",
+          "moment": {
+            "prayer": 6,
+            "photo": "baleveng-saint-thomas"
+          }
+        },
+        {
+          "text": "Lydie Mengwelune was baptised at Foumban in 1909. She became one of the best-known believers among the Bamoun people.",
+          "topics": ["mission"],
+          "source": "dacb-mengwelune",
+          "moment": {
+            "prayer": 0,
+            "photo": "angon-saint-victor-chapel"
+          }
+        },
+        {
+          "text": "Violence in the north-west, south-west and far north has cost lives, driven out families and closed schools.",
+          "topics": ["peace"],
+          "source": "vatican-cameroon-2026"
+        },
+        {
+          "text": "The Presbyterian Church in Cameroon runs hospitals, health centres and a centre that helps people with leprosy.",
+          "topics": ["care"],
+          "source": "wcc-cameroon-pcc",
+          "moment": {
+            "prayer": 5,
+            "photo": "akok-catholic-mission"
+          }
+        },
+        {
+          "text": "The far north was long seen as a Muslim area. The Presbyterian Church of Cameroon now has mission work there.",
+          "topics": ["mission", "neighbours"],
+          "source": "wcc-cameroon-epc"
+        },
+        {
+          "text": "The Native Baptist Church sees itself as an African church. It has about 500 local churches.",
+          "source": "wcc-cameroon-native-baptist",
+          "moment": {
+            "prayer": 3,
+            "photo": "new-bell-sacred-heart"
+          }
+        },
+        {
+          "text": "Yaoundé has a Protestant theology school and a Christian publishing house, both important for West Africa.",
+          "topics": ["bible"],
+          "source": "wcc-cameroon"
+        },
+        {
+          "text": "About four in ten people in Cameroon are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for the men and women who first brought the gospel. Pray for churches that serve everyone.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "For peace in the north-west and south-west",
+          "text": "Pray for an end to the fighting, and for schools to be safe and open.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For the far north",
+          "text": "Pray for Christians and Muslims who face attacks, and for families who have had to flee.",
+          "topics": ["persecution", "neighbours"]
+        },
+        {
+          "title": "For unity",
+          "text": "Pray that churches from French-speaking and English-speaking regions would show the country a better way.",
+          "topics": ["unity", "peace"]
+        },
+        {
+          "title": "For children",
+          "text": "Pray for those who have missed years of school.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For the sick",
+          "text": "Pray for church hospitals and clinics, and for doctors and nurses.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for leaders who serve the people and seek what is right.",
+          "topics": ["peace"]
+        }
+      ]
+    }
+  }
+}

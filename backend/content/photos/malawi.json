@@ -1,0 +1,153 @@
+[
+  {
+    "file": "likoma-round-chapel",
+    "width": 1600,
+    "height": 777,
+    "focus": "60% 40%",
+    "credit": "GJU_Malawi",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Likoma_Island_church.jpg",
+    "languages": {
+      "en": {
+        "alt": "Round brick church building among palm trees",
+        "caption": "A church building on Likoma Island"
+      }
+    }
+  },
+  {
+    "file": "nurses-choir",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Hodge120",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nurses_singing.jpg",
+    "languages": {
+      "en": {
+        "alt": "Nurses in white singing at the front of a brick chapel",
+        "caption": "Nurses sing at a service in Malawi"
+      }
+    }
+  },
+  {
+    "file": "nurses-hymn",
+    "width": 1600,
+    "height": 899,
+    "credit": "Hodge120",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nurses_singing_in_Chapel_2.jpg",
+    "languages": {
+      "en": {
+        "alt": "Nurses in white singing from a red book in a chapel",
+        "caption": "Two nurses sing a hymn in a chapel"
+      }
+    }
+  },
+  {
+    "file": "likoma-cathedral",
+    "width": 1600,
+    "height": 1067,
+    "credit": "TravelingOtter",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Likoma_Island_Cathedral_-_Malawi.jpg",
+    "languages": {
+      "en": {
+        "alt": "Large stone cathedral on an island with a metal roof",
+        "caption": "Saint Peter’s Cathedral on Likoma Island"
+      }
+    }
+  },
+  {
+    "file": "hospital-chaplains",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Hodge120",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chaplain%27s_singing_to_hospital_patients.jpg",
+    "languages": {
+      "en": {
+        "alt": "Hospital chaplains and nurses singing to patients from hymn books",
+        "caption": "Hospital chaplains sing for patients"
+      }
+    }
+  },
+  {
+    "file": "nkhoma-church",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Michaelphoya",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nkhoma_Cathedral_of_the_Nkhoma_CCAP_Synod.JPG",
+    "languages": {
+      "en": {
+        "alt": "Brick church with a tower and a stone cross monument",
+        "caption": "The Presbyterian church at Nkhoma"
+      }
+    }
+  },
+  {
+    "file": "limbe-cathedral",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Malcolm Manners",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blantyre_Cathedral.jpg",
+    "languages": {
+      "en": {
+        "alt": "Orange brick cathedral with two square towers",
+        "caption": "The Catholic cathedral in Limbe, Blantyre"
+      }
+    }
+  },
+  {
+    "file": "blantyre-saint-michael",
+    "width": 1600,
+    "height": 1200,
+    "credit": "AndrewDressel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Michael_and_All_Angels_Church.JPG",
+    "languages": {
+      "en": {
+        "alt": "A large red-brick church with towers and a dome above a green lawn",
+        "caption": "Saint Michael and All Angels Church in Blantyre"
+      }
+    }
+  },
+  {
+    "file": "thondwe-church-inside",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Thondwephotos",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Interior_of_Thondwe_CCAP_in_Malawi.jpg",
+    "languages": {
+      "en": {
+        "alt": "Wooden benches under a tin roof in a plain church hall",
+        "caption": "Inside a Presbyterian church in Thondwe"
+      }
+    }
+  },
+  {
+    "file": "balaka-catholic-church",
+    "width": 1600,
+    "height": 945,
+    "credit": "Papphase",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St._Louis_Montfort_Parish,_Balaka,_Malawi.jpg",
+    "languages": {
+      "en": {
+        "alt": "A many-sided cream and yellow church with a cross on its roof",
+        "caption": "The Catholic church in Balaka"
+      }
+    }
+  }
+]

@@ -1,0 +1,255 @@
+{
+  "iso2": "ZW",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 13500000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 87.2,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 86.4,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 84.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 0.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 0.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 16950795,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 40.3,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 40.5,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 41.6,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2019,
+      "value": 93.2,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 63.1,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Zimbabwe",
+      "other_names": ["Zimbabwean", "Zimbabweans"],
+      "headline": "A praying people in hard times",
+      "summary": "Almost nine in ten Zimbabweans are Christian. Alongside the mission churches are large churches founded by African prophets, whose members meet in white robes in the open air.",
+      "history": [
+        {
+          "label": "1560",
+          "text": "Gonçalo da Silveira, a Jesuit, reaches the Shona court. The king is baptised, but Silveira is soon killed.",
+          "topics": ["mission", "persecution"],
+          "source": "dacb-silveira"
+        },
+        {
+          "label": "1879",
+          "text": "Lasting Catholic mission work begins.",
+          "topics": ["mission"],
+          "source": "vatican-bulawayo-1988"
+        },
+        {
+          "label": "1891",
+          "text": "Methodists begin work, and the Dutch Reformed mission opens at Morgenster.",
+          "topics": ["mission"],
+          "source": "wcc-zimbabwe-reformed"
+        },
+        {
+          "label": "1896",
+          "text": "Bernard Mizeki, an Anglican catechist from Mozambique, is killed after he refuses to leave his people.",
+          "topics": ["persecution", "mission"],
+          "source": "dacb-mizeki"
+        },
+        {
+          "label": "1903",
+          "text": "Lutherans from Sweden and South Africa begin their work.",
+          "topics": ["mission"],
+          "source": "wcc-zimbabwe-lutheran"
+        },
+        {
+          "label": "1932",
+          "text": "John Maranke and Johane Masowe each have a deep experience of God. Both found churches known as Apostles.",
+          "topics": ["worship", "mission"],
+          "source": "dacb-masowe"
+        },
+        {
+          "label": "1970s",
+          "text": "War brings great suffering. The Methodist church loses almost half its members.",
+          "topics": ["peace"],
+          "source": "wcc-zimbabwe-methodist"
+        },
+        {
+          "label": "1980",
+          "text": "Zimbabwe becomes independent.",
+          "source": "wcc-zimbabwe"
+        },
+        {
+          "label": "1988",
+          "text": "Pope John Paul II visits Harare and Bulawayo.",
+          "source": "vatican-bulawayo-1988"
+        },
+        {
+          "label": "1998",
+          "text": "The World Council of Churches holds its assembly in Harare, 50 years after it began.",
+          "topics": ["unity"],
+          "source": "wcc-harare-1998"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Zimbabwe had about 13.5 million Christians in 2020, up from about 11 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 87.2% of Zimbabwe’s people in 2020, up from 84.4% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 86.4% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Pilgrims come each year to pray at the place where Bernard Mizeki died.",
+          "topics": ["worship", "persecution"],
+          "source": "dacb-mizeki",
+          "moment": {
+            "prayer": 0,
+            "photo": "epworth-outdoor-worship"
+          }
+        },
+        {
+          "text": "Bernard Mizeki learned many languages, and used them to help translate the Bible.",
+          "topics": ["bible", "mission"],
+          "source": "dacb-mizeki"
+        },
+        {
+          "text": "John Maranke travelled for thirty years, often on foot, to preach across southern Africa.",
+          "topics": ["mission"],
+          "source": "dacb-maranke"
+        },
+        {
+          "text": "Members of the Apostles churches can be known by their dress. Women wear white dresses and scarves, and men shave their heads and grow beards.",
+          "topics": ["worship"],
+          "source": "dacb-masowe",
+          "moment": {
+            "prayer": 5,
+            "photo": "epworth-outdoor-worship"
+          }
+        },
+        {
+          "text": "The Lutheran church has nine schools with units for pupils who cannot see or hear well.",
+          "topics": ["care"],
+          "source": "wcc-zimbabwe-lutheran",
+          "moment": {
+            "prayer": 6,
+            "photo": "mutare-cathedral"
+          }
+        },
+        {
+          "text": "Churches in Zimbabwe have, at times, spoken out against abuses by the government.",
+          "topics": ["peace"],
+          "source": "wcc-zimbabwe"
+        },
+        {
+          "text": "Four in ten people in Zimbabwe are under 15.",
+          "source": "wb-children"
+        },
+        {
+          "text": "The Reformed Church in Zimbabwe runs a school for deaf children at Morgenster, and another for blind children.",
+          "topics": ["care"],
+          "source": "wcc-zimbabwe-reformed",
+          "moment": {
+            "prayer": 4,
+            "photo": "mutare-cathedral"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for believers who pray through hard years. Ask him to keep their hope strong.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "For daily bread",
+          "text": "Pray for families who struggle with prices, drought and lack of work.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For those far from home",
+          "text": "Many Zimbabweans work abroad. Pray for them, and for families living apart.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for justice, honest government and freedom to speak.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For healing",
+          "text": "Pray for all who carry wounds from war and political violence.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For unity",
+          "text": "Pray for mission churches, Pentecostals and Apostles to know and respect one another.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "For children",
+          "text": "Pray for orphans, and for the grandparents and churches who care for them.",
+          "topics": ["care"]
+        }
+      ]
+    }
+  }
+}

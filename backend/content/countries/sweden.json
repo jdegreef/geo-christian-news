@@ -1,0 +1,244 @@
+{
+  "iso2": "SE",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 6300000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 60.8,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 38.8,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 72.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 4.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 8.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 10596620,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 16.7,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 89.1,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 95.8,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 84.1,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Sweden",
+      "other_names": ["Swede", "Swedes", "Swedish"],
+      "headline": "A Lutheran land with free churches and new arrivals",
+      "summary": "About six in ten people in Sweden are Christian, down from almost three in four in 2010. Orthodox, Catholic and evangelical newcomers are changing the life of the church.",
+      "history": [
+        {
+          "label": "800s",
+          "text": "Ansgar, later called the apostle of Scandinavia, brings the gospel to Sweden.",
+          "topics": ["mission"],
+          "source": "wcc-church-of-sweden"
+        },
+        {
+          "label": "1000s",
+          "text": "German and English missionaries lead most people to the Christian faith.",
+          "topics": ["mission"],
+          "source": "wcc-church-of-sweden"
+        },
+        {
+          "label": "1300s",
+          "text": "Bridget founds a religious order at Vadstena.",
+          "topics": ["worship"],
+          "source": "wcc-church-of-sweden"
+        },
+        {
+          "label": "1527",
+          "text": "The Reformation begins under King Gustav Vasa. In 1593 the church declares itself Lutheran.",
+          "source": "wcc-church-of-sweden"
+        },
+        {
+          "label": "1855",
+          "text": "The first Mission Covenant congregation is founded, in a time of revival.",
+          "topics": ["growth"],
+          "source": "wcc-sweden-uniting"
+        },
+        {
+          "label": "1989",
+          "text": "John Paul II visits and prays with Lutherans in Uppsala cathedral.",
+          "topics": ["unity"],
+          "source": "vatican-uppsala-1989"
+        },
+        {
+          "label": "1993",
+          "text": "The Christian Council of Sweden is founded. It now brings 26 churches together.",
+          "topics": ["unity"],
+          "source": "wcc-sweden-council"
+        },
+        {
+          "label": "2000",
+          "text": "The Church of Sweden is separated from the state.",
+          "source": "wcc-church-of-sweden"
+        },
+        {
+          "label": "2011",
+          "text": "Baptists, Methodists and the Mission Covenant Church unite as the Uniting Church in Sweden.",
+          "topics": ["unity"],
+          "source": "wcc-sweden-uniting"
+        },
+        {
+          "label": "2016",
+          "text": "Pope Francis and Lutheran leaders pray together in Lund, to mark 500 years since the Reformation.",
+          "topics": ["unity", "worship"],
+          "source": "vatican-lund-country"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Sweden had about 6.3 million Christians in 2020, down from about 6.8 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians fell from 72.8% of Sweden’s people in 2010 to 60.8% in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 38.8% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "A 2024 survey gives a lower figure: 45% of Swedish adults called themselves Christian, though 70% were raised as Christians.",
+          "topics": ["growth"],
+          "source": "pew-switching-christianity"
+        },
+        {
+          "text": "In a 2017 survey, 72% of Swedish adults said religion was not important in their lives.",
+          "topics": ["growth"],
+          "source": "pew-western-europe-practice",
+          "moment": {
+            "prayer": 0,
+            "photo": "leksand-church-winter"
+          }
+        },
+        {
+          "text": "The Church of Sweden is a church for the whole country, with every place in a parish.",
+          "topics": ["care"],
+          "source": "wcc-church-of-sweden"
+        },
+        {
+          "text": "Every member of the Church of Sweden over 16 can vote in church elections, held every four years.",
+          "source": "wcc-church-of-sweden"
+        },
+        {
+          "text": "Migrants have brought Syrian, Serbian and other Orthodox churches to Sweden.",
+          "topics": ["growth"],
+          "source": "wcc-sweden",
+          "moment": {
+            "prayer": 1,
+            "photo": "gothenburg-cathedral-inside"
+          }
+        },
+        {
+          "text": "The Uniting Church in Sweden works with partner churches in the two Congos, Ecuador, India, Japan and Nicaragua.",
+          "topics": ["mission"],
+          "source": "wcc-sweden-uniting",
+          "moment": {
+            "prayer": 2,
+            "photo": "vargarda-advent-service"
+          }
+        },
+        {
+          "text": "The Christian Council of Sweden links four church families: Lutheran, Catholic, Orthodox and Free churches.",
+          "topics": ["unity"],
+          "source": "wcc-sweden",
+          "moment": {
+            "prayer": 4,
+            "photo": "lund-cathedral-inside"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Beyond habit",
+          "text": "Pray for people who belong to the church by custom, that they come to know Christ.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Middle Eastern Christians",
+          "text": "Thank God for Syrian and other Orthodox families. Pray that they feel at home and keep their faith.",
+          "topics": ["growth", "care"]
+        },
+        {
+          "title": "Free churches",
+          "text": "Pray for Pentecostal, Baptist and other free churches, and for a new love of the gospel.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "Safe neighbourhoods",
+          "text": "Pray for young people drawn into gangs, and for churches that offer them another way.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Unity",
+          "text": "Thank God for the prayer at Lund. Pray for churches to serve and speak together.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Lonely people",
+          "text": "Pray for people who live alone through the long winter, and for churches that open their doors.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Neighbours of other faiths",
+          "text": "Pray for kindness between Christians, Muslims and people with no faith.",
+          "topics": ["neighbours"]
+        }
+      ]
+    }
+  }
+}

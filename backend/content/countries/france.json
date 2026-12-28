@@ -1,0 +1,257 @@
+{
+  "iso2": "FR",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 30600000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 46.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 24.7,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 57.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 6.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 9.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 68997455,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 16.2,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 78.8,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 89.6,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 83.0,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "France",
+      "other_names": ["French"],
+      "headline": "An ancient church where thousands of adults ask to be baptised",
+      "summary": "A little under half of French people are Christian, down from 57% in 2010. Yet the number of adults baptised as Catholics each year has more than tripled since 2022.",
+      "history": [
+        {
+          "label": "100s",
+          "text": "Blandina, Pothinus and Irenaeus are among the first martyrs of France.",
+          "topics": ["persecution"],
+          "source": "vatican-paris-2026"
+        },
+        {
+          "label": "400s",
+          "text": "The land becomes largely Christian.",
+          "topics": ["growth"],
+          "source": "wcc-france"
+        },
+        {
+          "label": "1559",
+          "text": "French Reformed churches agree a statement of faith, in the tradition of John Calvin.",
+          "topics": ["mission"],
+          "source": "wcc-france-protestant"
+        },
+        {
+          "label": "1598",
+          "text": "The Edict of Nantes gives Protestants political rights.",
+          "topics": ["persecution"],
+          "source": "wcc-france-protestant"
+        },
+        {
+          "label": "1600s",
+          "text": "Vincent de Paul leads a new wave of care for the poor.",
+          "topics": ["care"],
+          "source": "vatican-france-authorities"
+        },
+        {
+          "label": "1685",
+          "text": "The king cancels the edict. Almost a quarter of France’s 900,000 Protestants leave the country.",
+          "topics": ["persecution"],
+          "source": "wcc-france-protestant"
+        },
+        {
+          "label": "1787",
+          "text": "Protestants regain their freedom.",
+          "topics": ["persecution"],
+          "source": "wcc-france-protestant"
+        },
+        {
+          "label": "1905",
+          "text": "Church and state are separated. Protestant churches form a national federation.",
+          "topics": ["unity"],
+          "source": "wcc-france-protestant"
+        },
+        {
+          "label": "1987",
+          "text": "Catholics, Protestants and Orthodox form the Council of Christian Churches in France.",
+          "topics": ["unity"],
+          "source": "wcc-france-council"
+        },
+        {
+          "label": "2013",
+          "text": "Reformed and Lutheran churches unite as the United Protestant Church of France.",
+          "topics": ["unity"],
+          "source": "wcc-france-protestant"
+        },
+        {
+          "label": "2026",
+          "text": "More than 13,000 adults are baptised as Catholics at Easter. Leo XIV visits in September.",
+          "topics": ["growth", "worship"],
+          "source": "vatican-news-france-newly-baptised"
+        }
+      ],
+      "fact": [
+        {
+          "text": "France had about 30.6 million Christians in 2020, down from about 36.2 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians fell from 57.1% of France’s people in 2010 to 46.5% in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 24.7% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "About 9% of people in France were Muslim in 2020, and about 43% had no religion.",
+          "topics": ["neighbours"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "The Catholic Church expected to baptise 13,234 adults in 2026, up from 4,278 in 2022.",
+          "topics": ["growth"],
+          "source": "vatican-news-france-baptisms",
+          "moment": {
+            "prayer": 0,
+            "photo": "paris-notre-dame-christmas"
+          }
+        },
+        {
+          "text": "Adult baptisms at Easter 2026 rose by 28% from the year before.",
+          "topics": ["growth"],
+          "source": "vatican-news-france-newly-baptised"
+        },
+        {
+          "text": "A 2006 survey found a small rise in the number of Protestants, mainly through evangelical churches, many of them African.",
+          "topics": ["growth"],
+          "source": "wcc-france",
+          "moment": {
+            "prayer": 4,
+            "photo": "pont-de-salars-church"
+          }
+        },
+        {
+          "text": "Islam is the second largest religion in France.",
+          "topics": ["neighbours"],
+          "source": "wcc-france"
+        },
+        {
+          "text": "France keeps religion and the state apart under a principle called “laïcité”.",
+          "source": "wcc-france",
+          "moment": {
+            "prayer": 6,
+            "photo": "chambery-palm-sunday"
+          }
+        },
+        {
+          "text": "A 14th-century statue of Mary and Jesus was not harmed by the fire at Notre-Dame in Paris.",
+          "topics": ["worship"],
+          "source": "vatican-notre-dame",
+          "moment": {
+            "prayer": 0,
+            "photo": "lourdes-grotto-prayer"
+          }
+        },
+        {
+          "text": "In 2026 Leo XIV told France’s bishops that they had faced the “painful scourge” of child abuse with determination.",
+          "topics": ["care"],
+          "source": "vatican-france-bishops"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "New believers",
+          "text": "Thank God for the adults who have come to faith. Pray that they find friends, teaching and a church home.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Those who have left",
+          "text": "Pray for people whose families once knew Christ, and for churches that speak their language.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "People hurt by abuse",
+          "text": "Pray for survivors of abuse in the church, for truth, justice and healing.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Muslim neighbours",
+          "text": "Pray for respect and friendship between Christians and Muslims.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "African and migrant churches",
+          "text": "Thank God for the energy of churches begun by newcomers. Pray for their leaders.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Quiet villages",
+          "text": "Pray for country churches where services are now few, and for those who keep the doors open.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Freedom and kindness",
+          "text": "Pray for a public life where people of every faith, and none, are treated fairly.",
+          "topics": ["peace"]
+        }
+      ]
+    }
+  }
+}

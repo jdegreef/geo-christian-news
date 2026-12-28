@@ -1,0 +1,251 @@
+{
+  "iso2": "NL",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 6200000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 35.1,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 21.9,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 42.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 5.0,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 5.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 18087118,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 14.9,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 95.9,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 97.0,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 82.0,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Netherlands",
+      "other_names": ["Dutch", "Holland"],
+      "headline": "A small church in a land that shaped the Reformation",
+      "summary": "About one in three people in the Netherlands is Christian, and more than half have no religion. Migrant churches are among the liveliest congregations in the country.",
+      "history": [
+        {
+          "label": "690",
+          "text": "Willibrord, a missionary monk, lands among the Frisians. In 695 the pope makes him archbishop.",
+          "topics": ["mission"],
+          "source": "vatican-willibrord"
+        },
+        {
+          "label": "1500s",
+          "text": "Menno Simons, a former priest from Friesland, gathers the people later called Mennonites. Many are persecuted.",
+          "topics": ["persecution"],
+          "source": "wcc-netherlands-mennonite"
+        },
+        {
+          "label": "1500s",
+          "text": "The new republic takes up the Reformed faith of John Calvin.",
+          "topics": ["mission"],
+          "source": "wcc-netherlands"
+        },
+        {
+          "label": "1583–1795",
+          "text": "The government puts harsh limits on Catholics.",
+          "topics": ["persecution"],
+          "source": "wcc-netherlands-old-catholic"
+        },
+        {
+          "label": "1735",
+          "text": "Mennonites open a school for pastors in Amsterdam.",
+          "source": "wcc-netherlands-mennonite"
+        },
+        {
+          "label": "1834",
+          "text": "The Reformed church splits, and again in 1886.",
+          "topics": ["unity"],
+          "source": "wcc-netherlands-protestant"
+        },
+        {
+          "label": "1940s",
+          "text": "Nazi Germany occupies the country.",
+          "topics": ["peace"],
+          "source": "wcc-netherlands"
+        },
+        {
+          "label": "1948",
+          "text": "The World Council of Churches holds its first assembly, in Amsterdam.",
+          "topics": ["unity"],
+          "source": "wcc-netherlands"
+        },
+        {
+          "label": "1997",
+          "text": "Migrant churches form a national network called SKIN.",
+          "topics": ["unity"],
+          "source": "wcc-skin"
+        },
+        {
+          "label": "2004",
+          "text": "Two Reformed churches and the Lutherans unite as the Protestant Church in the Netherlands.",
+          "topics": ["unity"],
+          "source": "wcc-netherlands-protestant"
+        }
+      ],
+      "fact": [
+        {
+          "text": "The Netherlands had about 6.2 million Christians in 2020, down from about 7.2 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians fell from 42.7% of the people in 2010 to 35.1% in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 21.9% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "About 54% of Dutch people had no religion in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "In a 2024 survey, 36% of Dutch adults no longer held the religion they grew up with.",
+          "topics": ["growth"],
+          "source": "pew-switching",
+          "moment": {
+            "prayer": 0,
+            "photo": "cornjum-church"
+          }
+        },
+        {
+          "text": "Dutch adults with more education are more likely to have changed religion: 42%, against 29% of others.",
+          "topics": ["growth"],
+          "source": "pew-switching"
+        },
+        {
+          "text": "Those who remain are often committed. In 2017, 35% of Dutch Christians were highly observant.",
+          "topics": ["worship"],
+          "source": "pew-western-europe-practice",
+          "moment": {
+            "prayer": 2,
+            "photo": "delfzijl-church"
+          }
+        },
+        {
+          "text": "Churches of African, Asian and Latin American people are described as new and vibrant.",
+          "topics": ["growth"],
+          "source": "wcc-netherlands",
+          "moment": {
+            "prayer": 1,
+            "photo": "breda-baptistry"
+          }
+        },
+        {
+          "text": "Christians from the Moluccas moved to the Netherlands when Indonesia became independent, and have their own churches.",
+          "topics": ["growth"],
+          "source": "wcc-netherlands"
+        },
+        {
+          "text": "After a long decline, the Dutch Mennonites were reported to be growing slightly.",
+          "topics": ["growth"],
+          "source": "wcc-netherlands-mennonite"
+        },
+        {
+          "text": "The Protestant Church in the Netherlands took more than 40 years of talks to come together.",
+          "topics": ["unity"],
+          "source": "wcc-netherlands-protestant",
+          "moment": {
+            "prayer": 3,
+            "photo": "dordrecht-organ"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "A people who no longer go",
+          "text": "Pray for the many Dutch people who have never been inside a church, that they meet Christians they can trust.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "Migrant churches",
+          "text": "Thank God for churches from Africa, Asia and Latin America. Pray for their life and their young people.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Faithful few",
+          "text": "Pray for small congregations that care for large buildings, that they keep their joy.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Unity",
+          "text": "Thank God for churches that came together after long division. Pray for others to do the same.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Peace in public life",
+          "text": "Pray for calm and respect in debates on migration and faith.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Refugees",
+          "text": "Pray for people seeking safety, and for churches that help them.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Bible and prayer",
+          "text": "Pray that people find a Bible, open it, and meet God there.",
+          "topics": ["bible"]
+        }
+      ]
+    }
+  }
+}
