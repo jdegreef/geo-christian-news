@@ -75,6 +75,11 @@ class Command(BaseCommand):
             self.load_history(path.stem, country)
             self.load_childrens_page(path.stem, country)
         self.load_photos("home", None)
+        # A place with no page yet can have photos too, for news about it.
+        with_pages = {path.stem for path in country_files}
+        for path in (CONTENT / "photos").glob("*.json"):
+            if path.stem != "home" and path.stem not in with_pages:
+                self.load_photos(path.stem, Country.objects.get(slug=path.stem))
         self.load_prayer_year(read(CONTENT / "prayer-year.json"))
         self.load_milestones(read(CONTENT / "spread.json"))
         self.load_guides()
@@ -390,4 +395,13 @@ class Command(BaseCommand):
                 Article.objects.get(key=name, language=story.language)
                 for name in data.get("articles", [])
             )
+        # A photo isn't the editors' words, so the file decides it even after publication.
+        photo = data.get("photo", "")
+        if photo and photo != story.photo:
+            folder, file = photo.split("/")
+            country = None if folder == "home" else Country.objects.get(slug=folder)
+            if not Photo.objects.filter(country=country, file=file).exists():
+                raise CommandError(f"No such photo: {photo}, in the story “{key}”")
+            story.photo = photo
+            story.save(update_fields=["photo"])
         return created
