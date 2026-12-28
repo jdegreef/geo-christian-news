@@ -1,0 +1,107 @@
+{
+  "photo": "sudan/khartoum-st-matthews-cathedral",
+  "countries": [
+    "sudan"
+  ],
+  "stories": [
+    "sudan-archbishop-christmas-appeal"
+  ],
+  "languages": {
+    "en": {
+      "title": "Sudan’s war and its churches",
+      "summary": "The army and the Rapid Support Forces have been at war since April 2023. Churches have been bombed, looted and closed, and Christians have fled with everyone else.",
+      "finished": false,
+      "events": [
+        {
+          "date": "2023-04-15",
+          "when": "15 April 2023",
+          "text": "War breaks out between the army and the Rapid Support Forces.",
+          "sources": [
+            "ct-sudan-churches"
+          ]
+        },
+        {
+          "date": "2023-05",
+          "when": "May 2023",
+          "text": "Fighters of the Rapid Support Forces attack a church in Omdurman, across the Nile from Khartoum.",
+          "sources": [
+            "ct-sudan-churches"
+          ]
+        },
+        {
+          "date": "2024-04",
+          "when": "April 2024",
+          "text": "The Rapid Support Forces surround El Fasher in Darfur. The siege lasts until October 2025.",
+          "sources": [
+            "wcc-sudan-tawila"
+          ]
+        },
+        {
+          "date": "2024-12",
+          "when": "December 2024",
+          "text": "An army air strike hits a church in Khartoum. Eleven people die, eight of them children.",
+          "sources": [
+            "ct-sudan-churches"
+          ]
+        },
+        {
+          "date": "2025-04-11",
+          "when": "April 2025",
+          "text": "Zamzam, a huge camp for displaced people in Darfur, is attacked.",
+          "sources": [
+            "vn-sudan-2026"
+          ]
+        },
+        {
+          "date": "2025-06",
+          "when": "June 2025",
+          "text": "Three churches in El Fasher are bombed within two days. A Catholic priest is killed there by a stray bullet.",
+          "sources": [
+            "ct-sudan-churches",
+            "wcc-sudan-tawila"
+          ]
+        },
+        {
+          "date": "2025-10-26",
+          "when": "October 2025",
+          "text": "El Fasher falls. An Anglican priest leads Christians to Tawila, where 117 families go on worshipping under a tree.",
+          "sources": [
+            "wcc-sudan-tawila"
+          ]
+        },
+        {
+          "date": "2026-01",
+          "when": "January 2026",
+          "text": "The Anglican cathedral in Khartoum holds worship again, three years after it closed.",
+          "sources": [
+            "ens-khartoum"
+          ]
+        },
+        {
+          "date": "2026-04",
+          "when": "April 2026",
+          "text": "A Sudanese bishop says that more than 60,000 people have died, and that fear has brought the churches together.",
+          "sources": [
+            "vn-sudan-2026"
+          ]
+        },
+        {
+          "date": "2026-05",
+          "when": "May 2026",
+          "text": "Christianity Today reports that at least 165 churches have closed since the war began.",
+          "sources": [
+            "ct-sudan-churches"
+          ]
+        },
+        {
+          "date": "2026-06-19",
+          "when": "June 2026",
+          "text": "A Catholic priest is killed in the Nuba Mountains. He had reported the theft of medicine.",
+          "sources": [
+            "vn-sudan-priest"
+          ]
+        }
+      ]
+    }
+  }
+}

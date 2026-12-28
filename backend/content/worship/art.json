@@ -1,0 +1,475 @@
+[
+  {
+    "key": "ethiopia-apostles",
+    "countries": [
+      "ethiopia"
+    ],
+    "languages": {
+      "en": {
+        "group": "Africa",
+        "title": "Apostles in Indian cloth",
+        "place": "Gondar, Ethiopia",
+        "when": "About 1700",
+        "passages": [
+          {
+            "text": "Twelve apostles and Paul fill these two painted panels. The painter, Wäldä Maryam or someone he trained, dressed them in the fashion of his own day, in cloth brought from India.",
+            "sources": [
+              "cma-ethiopia-diptych"
+            ]
+          },
+          {
+            "text": "Each has his own face and hair, and his name in Ge’ez, the old language of the Ethiopian Church.",
+            "sources": [
+              "cma-ethiopia-diptych"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "kongo-crucifix",
+    "countries": [
+      "dr-congo",
+      "congo",
+      "angola"
+    ],
+    "photo": "archive/kongo-crucifix-braids",
+    "languages": {
+      "en": {
+        "group": "Africa",
+        "title": "Christ with Kongo braids",
+        "place": "Kingdom of Kongo",
+        "when": "Late 1800s to early 1900s",
+        "passages": [
+          {
+            "text": "King Nzinga a Nkuwu of Kongo chose to become a Christian in 1491. Early pictures of Christ came from Portugal and Italy, and Kongo artists went on to make their own.",
+            "sources": [
+              "cma-kongo-crucifix"
+            ]
+          },
+          {
+            "text": "On this cross Jesus wears his hair in braids, like a Kongo man. The small figure below, Mary or someone at prayer, has been worn smooth by many hands.",
+            "sources": [
+              "cma-kongo-crucifix"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "egypt-tapestry",
+    "countries": [
+      "egypt"
+    ],
+    "photo": "archive/egypt-virgin-tapestry",
+    "languages": {
+      "en": {
+        "group": "Africa",
+        "title": "Mary in twenty colours of wool",
+        "place": "Egypt",
+        "when": "500s",
+        "passages": [
+          {
+            "text": "This picture of Mary and the child Jesus is woven in more than twenty colours of wool. When it was made it cost more than a painting. It hung on a wall, where people could honour Christ and his mother.",
+            "sources": [
+              "cma-virgin-tapestry"
+            ]
+          },
+          {
+            "text": "Angels and apostles stand around them, with their names in Greek. Fruit and leaves fill the border, though it was made in a desert land.",
+            "sources": [
+              "cma-virgin-tapestry"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "china-luke-hua",
+    "countries": [
+      "china"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "A Nativity in the snow",
+        "place": "Beijing, China",
+        "when": "1948",
+        "passages": [
+          {
+            "text": "From 1930 the art department of the Catholic University of Peking painted the Gospel in watercolour on silk. The government closed the university in 1952.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "In a hanging scroll by Luke Hua Xiaoxian, Mary and Joseph shelter in a cave among snowy mountains. Seven angels stand on wisps of cloud and play Chinese instruments.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "japan-watanabe",
+    "countries": [
+      "japan"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "Bible prints from cut paper",
+        "place": "Japan",
+        "when": "1913 to 1996",
+        "passages": [
+          {
+            "text": "Sadao Watanabe trained as a dyer of cloth and became a Christian at 17. He made prints with paper stencils and natural colours, and set out to tell the whole Bible in a Japanese way.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "In his Nativity of 1963 a long line of visitors winds over the hills to the child, and even a palm tree bends down.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "korea-kim-ki-chang",
+    "countries": [
+      "south-korea"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "The life of Christ in ink",
+        "place": "South Korea",
+        "when": "1952 to 1953",
+        "passages": [
+          {
+            "text": "Kim Ki-chang was a refugee from the Korean War when he painted 30 scenes from the life of Christ in ink and brush.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "Everyone wears the dress of old Korea. Mary has a hanbok and Joseph a wide horsehair hat, and it is women who come to the birth, with food and blankets.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "thailand-chinnawong",
+    "countries": [
+      "thailand"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "The Gospel in Thai colours",
+        "place": "Thailand",
+        "when": "Born 1959",
+        "passages": [
+          {
+            "text": "Sawai Chinnawong grew up in a Buddhist home and loved the paintings on temple walls. When he became a Christian, his pastor told him to give up that style.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "A year later a Christian artist from Sri Lanka assured him that Asian art could serve his faith. In his Nativity of 2004 the family rests in a roadside shelter and guests arrive on water buffalo.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "india-mughal",
+    "countries": [
+      "india"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "Mary at the Mughal court",
+        "place": "India",
+        "when": "1620 to 1630",
+        "passages": [
+          {
+            "text": "The Muslim emperor Jahangir invited Jesuits to his court and had his artists paint Christian subjects from the European prints they brought.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "In one painting Mary sits in a fine Mughal room, with rings on her fingers and an Indian mark on her forehead. The artist worked from a Flemish engraving.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "bali-turun",
+    "countries": [
+      "indonesia"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "Bethlehem in Bali",
+        "place": "Indonesia",
+        "when": "1958",
+        "passages": [
+          {
+            "text": "I Wayan Turun, a Hindu artist, painted this birth for two ministers who worked with the Christian Church of Bali.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "The child sleeps under a bamboo shelter in the forest. Farm workers come to see him, and so do bats, a monkey and cattle from the rice fields.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "mughal-magi",
+    "countries": [
+      "india"
+    ],
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "Wise men in Portuguese dress",
+        "place": "Allahabad, India",
+        "when": "1602 to 1604",
+        "passages": [
+          {
+            "text": "This page comes from a life of Christ by Jerome Xavier, a priest. It was painted by artists of the Mughal court. The wise men wear Portuguese clothes, to show that they are foreigners who believe in Christ.",
+            "sources": [
+              "cma-mughal-magi"
+            ]
+          },
+          {
+            "text": "In the corner are their three camels. One is so tired that its tongue hangs out, and the other two strain towards the water jugs.",
+            "sources": [
+              "cma-mughal-magi"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "japan-baptism-bowl",
+    "countries": [
+      "japan"
+    ],
+    "photo": "archive/japan-baptism-bowl",
+    "languages": {
+      "en": {
+        "group": "Asia and the Pacific",
+        "title": "A bowl for baptism",
+        "place": "Japan",
+        "when": "About 1600",
+        "passages": [
+          {
+            "text": "This stoneware bowl is Hagi ware, a Japanese kind of pottery. It carries a cross and the sign of the Jesuits, and was made for baptisms.",
+            "sources": [
+              "cma-japan-bowl"
+            ]
+          },
+          {
+            "text": "The first Catholic missionaries had come in 1549, and many people became Christians. Less than a century later Japan banned the faith and sent the missionaries away.",
+            "sources": [
+              "calvin-japan"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "syria-canteen",
+    "countries": [
+      "syria",
+      "iraq"
+    ],
+    "languages": {
+      "en": {
+        "group": "The Middle East",
+        "title": "The Gospel in silver",
+        "place": "Syria or northern Iraq",
+        "when": "About 1240 to 1250",
+        "passages": [
+          {
+            "text": "A large metal flask, now in Washington, shows Mary and her child among scenes from the life of Jesus. It was probably made for a Christian.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          },
+          {
+            "text": "Arabic words around the scenes wish the owner health and prosperity, and one of the wise men wears the fur hat of an emir.",
+            "sources": [
+              "ct-asian-nativity"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "armenia-khachkar",
+    "countries": [
+      "armenia"
+    ],
+    "languages": {
+      "en": {
+        "group": "The Middle East",
+        "title": "Crosses of stone",
+        "place": "Armenia",
+        "passages": [
+          {
+            "text": "A khachkar is a standing stone, up to a metre and a half tall. A cross is carved in the middle, among leaves and patterns, saints and animals. There are more than 50,000 in Armenia, and no two are the same.",
+            "sources": [
+              "unesco-khachkar"
+            ]
+          },
+          {
+            "text": "Once a stone is carved it is blessed and anointed. People believe that it can protect them and help the soul towards salvation.",
+            "sources": [
+              "unesco-khachkar"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "beth-misona-chalice",
+    "countries": [
+      "syria"
+    ],
+    "photo": "archive/beth-misona-chalice",
+    "languages": {
+      "en": {
+        "group": "The Middle East",
+        "title": "The silver of a Syrian village",
+        "place": "Northern Syria",
+        "when": "About 500 to 700",
+        "passages": [
+          {
+            "text": "This silver cup held the wine of Communion in the village of Beth Misona. It is one of three, decorated with portraits of Christ, Mary, Peter and Paul.",
+            "sources": [
+              "cma-beth-misona"
+            ]
+          },
+          {
+            "text": "How the silver was found is not known. The villagers probably had to bury it to hide it when armies conquered their land in the 600s.",
+            "sources": [
+              "cma-beth-misona"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "cretan-icon",
+    "countries": [
+      "greece",
+      "ethiopia"
+    ],
+    "photo": "archive/cretan-virgin-icon",
+    "languages": {
+      "en": {
+        "group": "Europe",
+        "title": "A Cretan icon, and its fame in Ethiopia",
+        "place": "Crete, Greece",
+        "when": "About 1425 to 1450",
+        "passages": [
+          {
+            "text": "Angelos Akotantos of Crete painted Mary holding her child cheek to cheek. The icon probably hung on the screen that stands between the people and the altar in an Orthodox church.",
+            "sources": [
+              "cma-eleousa"
+            ]
+          },
+          {
+            "text": "Icons from Crete were loved in Ethiopia as well. In the early 1500s its emperor sent two monks to bring some back, and Ethiopian churches still honour 29 of them.",
+            "sources": [
+              "cma-eleousa"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "russian-folding-icon",
+    "countries": [
+      "russia"
+    ],
+    "languages": {
+      "en": {
+        "group": "Europe",
+        "title": "An icon to fold and carry",
+        "place": "Russia",
+        "when": "1600s",
+        "passages": [
+          {
+            "text": "This small icon folds shut. It was probably made for someone to pray with at home or on the road. Its three panels show the crucifixion, the resurrection, and people honouring the icon of Our Lady of Vladimir.",
+            "sources": [
+              "cma-russian-triptych"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "guadalupe-enriquez",
+    "countries": [
+      "mexico"
+    ],
+    "photo": "archive/guadalupe-four-scenes",
+    "languages": {
+      "en": {
+        "group": "The Americas",
+        "title": "Our Lady of Guadalupe on copper",
+        "place": "Mexico",
+        "when": "1773",
+        "passages": [
+          {
+            "text": "Nicolás Enríquez painted this on a sheet of copper. Around the Virgin of Guadalupe are four small scenes of the times when, the story says, she appeared.",
+            "sources": [
+              "met-guadalupe"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

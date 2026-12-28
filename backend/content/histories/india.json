@@ -50,6 +50,7 @@
       {
         "period": "1706 to 1836",
         "title": "The Bible in India’s languages",
+        "photo": "archive/serampore-college",
         "passages": [
           {
             "text": "Bartholomäus Ziegenbalg and Heinrich Plütschau, two German Lutherans, landed at Tranquebar on 9 July 1706. Ziegenbalg gave India its first complete New Testament in one of its own languages, Tamil.",
@@ -193,6 +194,204 @@
         "name": "Mother Teresa",
         "years": "1910 to 1997",
         "text": "The nun who founded the Missionaries of Charity in Calcutta.",
+        "source": "vatican-teresa"
+      }
+    ]
+  },
+  "fr": {
+    "summary": "Selon sa propre tradition, l’Église de l’Inde est presque aussi ancienne que le christianisme. Elle a lutté pour rester libre de toute autorité étrangère, a surtout grandi parmi les dalits et les peuples tribaux, et vit aujourd’hui sous une pression croissante.",
+    "chapters": [
+      {
+        "period": "De 52 à 1498",
+        "title": "L’Église de Thomas",
+        "photo": "chennai-san-thome-basilica",
+        "passages": [
+          {
+            "text": "Les chrétiens du Kerala font remonter leur Église à l’apôtre Thomas. Selon la tradition, il débarqua en l’an 52, resta vingt ans et fonda sept lieux de culte.",
+            "sources": [
+              "wcc-malankara"
+            ]
+          },
+          {
+            "text": "Dès le IIIe siècle, ils eurent des liens de foi et de commerce avec les Églises de l’empire perse. Ils gardaient leurs propres coutumes et géraient leurs propres affaires.",
+            "sources": [
+              "wcc-malankara"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1498 à 1665",
+        "title": "Les Portugais et la Croix penchée",
+        "photo": "panaji-immaculate-conception",
+        "passages": [
+          {
+            "text": "Les Portugais arrivèrent en 1498. Ils contraignirent l’Église qu’ils trouvèrent à accepter le pape et à changer son culte.",
+            "sources": [
+              "wcc-malankara",
+              "wcc-mar-thoma"
+            ]
+          },
+          {
+            "text": "Le jésuite François Xavier fut envoyé à Goa à la demande du roi du Portugal. Il appelait les enfants à l’église avec une clochette et enseigna parmi les pêcheurs de perles du sud. Il respectait les langues locales, mais il approuva aussi la persécution des chrétiens orientaux.",
+            "sources": [
+              "ct-xavier"
+            ]
+          },
+          {
+            "text": "En 1653, des chrétiens de saint Thomas se réunirent à la Croix penchée de Cochin et jurèrent de se libérer de l’autorité portugaise et romaine. L’Église se divisa. Une partie resta avec Rome, et l’autre se tourna vers l’Église syriaque orthodoxe d’Antioche.",
+            "sources": [
+              "wcc-malankara"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1706 à 1836",
+        "title": "La Bible dans les langues de l’Inde",
+        "passages": [
+          {
+            "text": "Bartholomäus Ziegenbalg et Heinrich Plütschau, deux luthériens allemands, débarquèrent à Tranquebar le 9 juillet 1706. Ziegenbalg donna à l’Inde son premier Nouveau Testament complet dans l’une de ses propres langues, le tamoul.",
+            "sources": [
+              "bu-ziegenbalg"
+            ]
+          },
+          {
+            "text": "William Carey, un baptiste anglais, arriva à Calcutta en 1793. Avec des érudits indiens de Serampore, il traduisit la Bible dans des dizaines de langues. Un collège y ouvrit en 1818.",
+            "sources": [
+              "bu-carey"
+            ]
+          },
+          {
+            "text": "Au Kerala, la Bible parut en malayalam en 1828. En 1836, un groupe commença à réformer son ancienne Église à la lumière de la Bible. Il devint l’Église Mar Thoma.",
+            "sources": [
+              "wcc-mar-thoma"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Des années 1860 aux années 1930",
+        "title": "Les dalits, les tribus et les femmes",
+        "photo": "medak-cathedral",
+        "passages": [
+          {
+            "text": "À partir des années 1860, beaucoup de dalits, placés tout en bas du système des castes, rejoignirent des Églises dans le sud. Il en alla de même au Pendjab à partir des années 1880.",
+            "sources": [
+              "pew-pentecostal-india"
+            ]
+          },
+          {
+            "text": "Pandita Ramabai, une érudite issue de la plus haute caste, fut baptisée en 1883. Elle créa à Mukti un foyer pour les veuves et les jeunes filles dans le besoin. En 1905, un réveil y éclata.",
+            "sources": [
+              "bu-ramabai",
+              "pew-pentecostal-india"
+            ]
+          },
+          {
+            "text": "Des baptistes américains travaillaient dans le nord-est depuis 1836. En 1905, un réveil parmi les presbytériens gallois, dans l’actuel Meghalaya, aida la foi à se répandre parmi les tribus. Le Nagaland avait une majorité chrétienne en 1961.",
+            "sources": [
+              "wcc-cbcnei",
+              "pew-pentecostal-india"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1912 à 1970",
+        "title": "Des responsables indiens, une seule Église",
+        "photo": "kolkata-st-pauls-interior",
+        "passages": [
+          {
+            "text": "En 1912, l’Église orthodoxe malankare obtint son propre chef, le catholicos, en signe de sa liberté.",
+            "sources": [
+              "wcc-malankara"
+            ]
+          },
+          {
+            "text": "La même année, V. S. Azariah devint évêque de Dornakal. Environ 200 000 personnes issues des groupes les plus pauvres rejoignirent son Église. Jusqu’à sa mort, il fut le seul Indien à diriger un diocèse anglican.",
+            "sources": [
+              "bu-azariah"
+            ]
+          },
+          {
+            "text": "Anglicans, méthodistes, presbytériens et congrégationalistes s’unirent dans l’Église de l’Inde du Sud en 1947. Six Églises formèrent l’Église de l’Inde du Nord en 1970, après quarante ans de discussions.",
+            "sources": [
+              "wcc-csi",
+              "wcc-cni"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 1950 à aujourd’hui",
+        "title": "Droits, service et pression",
+        "photo": "bangalore-baptist-hospital",
+        "passages": [
+          {
+            "text": "La constitution de 1950 protège le droit de pratiquer et de propager une religion. Un décret de la même année a exclu les dalits chrétiens des places réservées aux dalits dans les emplois, les écoles et au parlement.",
+            "sources": [
+              "pew-pentecostal-india"
+            ]
+          },
+          {
+            "text": "Les Missionnaires de la Charité de Mère Teresa commencèrent à Calcutta en 1950, au service des plus pauvres. Sœur Alphonsa, du Kerala, fut canonisée en 2008.",
+            "sources": [
+              "vatican-teresa",
+              "vatican-alphonsa"
+            ]
+          },
+          {
+            "text": "En 2008, des foules attaquèrent des chrétiens à Kandhamal, en Odisha. Au moins 100 personnes furent tuées, et au moins 75 000 chassées de chez elles. Un journaliste, revenu sur place de nombreuses fois, a rencontré des agresseurs qui regrettent, et l’un d’eux avait aidé à reconstruire la maison qu’il avait démolie.",
+            "sources": [
+              "ct-india-displaced",
+              "ct-kandhamal"
+            ]
+          },
+          {
+            "text": "Dans plusieurs États, des lois limitent aujourd’hui la conversion. Selon Human Rights Watch, elles sont détournées contre les chrétiens et les musulmans. Des groupes chrétiens ont compté au moins 416 attaques de janvier à septembre 2026. Le gouvernement indien rejette ces rapports, qu’il juge injustes.",
+            "sources": [
+              "hrw-india-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "François Xavier",
+        "years": "1506 – 1552",
+        "text": "Le jésuite qui prêcha à Goa et parmi les pêcheurs de perles du sud.",
+        "source": "ct-xavier"
+      },
+      {
+        "name": "Bartholomäus Ziegenbalg",
+        "years": "1682 – 1719",
+        "text": "Le luthérien qui traduisit le Nouveau Testament en tamoul.",
+        "source": "bu-ziegenbalg"
+      },
+      {
+        "name": "William Carey",
+        "years": "1761 – 1834",
+        "text": "Le baptiste anglais qui travailla à Serampore à des Bibles dans des dizaines de langues.",
+        "source": "bu-carey"
+      },
+      {
+        "name": "Pandita Ramabai",
+        "years": "1858 – 1922",
+        "text": "L’érudite qui créa un foyer pour les veuves et les jeunes filles à Mukti.",
+        "source": "bu-ramabai"
+      },
+      {
+        "name": "V. S. Azariah",
+        "years": "1874 – 1945",
+        "text": "Le premier évêque indien de l’Église anglicane.",
+        "source": "bu-azariah"
+      },
+      {
+        "name": "Mère Teresa",
+        "years": "1910 – 1997",
+        "text": "La religieuse qui fonda les Missionnaires de la Charité à Calcutta.",
         "source": "vatican-teresa"
       }
     ]

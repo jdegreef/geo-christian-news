@@ -5,6 +5,7 @@
     "poland"
   ],
   "tradition": "catholic",
+  "photo": "archive/jasna-gora-monastery",
   "languages": {
     "en": {
       "title": "Jasna Góra",
@@ -47,6 +48,7 @@
       "sections": [
         {
           "title": "An image and a people",
+          "photo": "archive/black-madonna-czestochowa",
           "passages": [
             {
               "text": "The shrine keeps an image of Mary that is among the best known and most honoured in the world. John Paul II said that the Polish way of praying to her here went back some 600 years, to the time of Queen Hedwig.",

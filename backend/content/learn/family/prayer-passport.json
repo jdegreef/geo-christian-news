@@ -1,0 +1,59 @@
+{
+  "order": 1,
+  "kind": "passport",
+  "languages": {
+    "en": {
+      "title": "My prayer passport",
+      "summary": "Visit eight countries by praying for them, and draw a stamp for each one.",
+      "ages": "5 and up",
+      "steps": [
+        "Print the sheet and cut along the outside. Fold it down the middle to make a passport.",
+        "Pray for one country each day. The words can be the ones here, or your own.",
+        "When you have prayed, draw your own stamp in the circle."
+      ],
+      "content": {
+        "countries": [
+          {
+            "slug": "ethiopia",
+            "prayer": "Lord Jesus, thank you for the children who sing to you in Ethiopia. Please give everyone enough to eat."
+          },
+          {
+            "slug": "brazil",
+            "prayer": "Lord Jesus, please look after children in the big cities of Brazil, and keep them safe."
+          },
+          {
+            "slug": "india",
+            "prayer": "Lord Jesus, thank you for the many languages of India. Please help people to be kind to one another."
+          },
+          {
+            "slug": "ukraine",
+            "prayer": "Lord Jesus, please bring peace to Ukraine, and comfort everyone who is sad."
+          },
+          {
+            "slug": "fiji",
+            "prayer": "Lord Jesus, thank you for Fiji’s sea and islands. Please keep them safe in storms."
+          },
+          {
+            "slug": "mexico",
+            "prayer": "Lord Jesus, thank you for families in Mexico who love to celebrate. Please be close to those who are far from home."
+          },
+          {
+            "slug": "south-korea",
+            "prayer": "Lord Jesus, thank you for people in South Korea who get up early to pray. Please help students who are worried about school."
+          },
+          {
+            "slug": "united-kingdom",
+            "prayer": "Lord Jesus, thank you for churches in the United Kingdom where people from many countries pray together."
+          }
+        ]
+      },
+      "talk": [
+        "Which country would you like to visit? What would you want to ask a child there?",
+        "What could they pray for you?"
+      ],
+      "sources": [
+        "pew-pentecostal-korea"
+      ]
+    }
+  }
+}

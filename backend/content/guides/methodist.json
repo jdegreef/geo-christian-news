@@ -26,6 +26,7 @@
         },
         {
           "title": "How they worship",
+          "photo": "mexico/mexico-city-methodist-church",
           "passages": [
             {
               "text": "From the beginning Methodists met in small weekly classes to share their experience and to encourage one another.",
@@ -37,6 +38,7 @@
         },
         {
           "title": "Where they came from",
+          "photo": "archive/john-wesley",
           "passages": [
             {
               "text": "In the 1700s two brothers, John and Charles Wesley, set out to renew the Church of England. Their movement outgrew it and became a separate church.",
@@ -55,6 +57,7 @@
         },
         {
           "title": "Where they live today",
+          "photo": "south-korea/seoul-chungdong-methodist",
           "passages": [
             {
               "text": "Methodists live in more than 130 countries. The World Methodist Council gives a figure of 40 million believers in 76 member churches.",

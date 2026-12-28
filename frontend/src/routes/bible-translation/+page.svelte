@@ -72,7 +72,7 @@
 					<th scope="col">{m.bible_date()}</th>
 					<th scope="col">{m.bible_what()}</th>
 					<th scope="col">{m.country()}</th>
-					<th scope="col">{m.source()}</th>
+					<th scope="col">{m.sources()}</th>
 				</tr>
 			</thead>
 			<tbody>

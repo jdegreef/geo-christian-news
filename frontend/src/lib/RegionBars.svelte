@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { percent } from '#lib/numbers.ts';
 	import { getLocale } from '#lib/paraglide/runtime.js';
 	import type { RegionsThenAndNow } from '#lib/types.ts';
 
@@ -6,15 +7,13 @@
 	let { data, by = 'share' }: { data: RegionsThenAndNow; by?: 'share' | 'christians' } = $props();
 
 	const number = $derived(
-		by === 'share'
-			? new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 0 })
-			: new Intl.NumberFormat(getLocale(), {
-					notation: 'compact',
-					compactDisplay: 'long',
-					maximumSignificantDigits: 3
-				})
+		new Intl.NumberFormat(getLocale(), {
+			notation: 'compact',
+			compactDisplay: 'long',
+			maximumSignificantDigits: 3
+		})
 	);
-	const show = (n: number) => (by === 'share' ? `${number.format(n)}%` : number.format(n));
+	const show = (n: number) => (by === 'share' ? percent(Math.round(n)) : number.format(n));
 	// The whole world's count would leave every region's bar too short to read.
 	const rows = $derived(data.regions.filter((r) => by === 'share' || r.key !== 'world'));
 	const full = $derived(

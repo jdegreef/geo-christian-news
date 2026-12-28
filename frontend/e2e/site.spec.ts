@@ -4,7 +4,10 @@ import { expect, test } from '@playwright/test';
 test('a reader goes from the home page to a country and compares it', async ({ page }) => {
 	await page.goto('/');
 	// The home page shows a few countries, and leads to the rest.
-	await expect(page.locator('main li h3')).toHaveCount(6);
+	const countries = page
+		.locator('main section')
+		.filter({ has: page.locator('h2:text-is("Countries")') });
+	await expect(countries.locator('li h3')).toHaveCount(6);
 	await page.getByRole('link', { name: /^See all \d+ countries$/ }).click();
 	await page.getByRole('main').getByRole('listitem').getByRole('link', { name: 'Nigeria' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
@@ -23,6 +26,34 @@ test('draft news stays off the page', async ({ page }) => {
 	expect((await page.goto('/news/plateau-arrests'))?.status()).toBe(404);
 });
 
+test('a reader finds what happened on a day, and what the church keeps next', async ({ page }) => {
+	await page.goto('/on-this-day?day=2026-02-18');
+	const days = page.getByRole('main');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('February 18');
+	await expect(days.getByText('dies in Eisleben')).toBeVisible();
+	await page.getByRole('link', { name: 'The day after' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('February 19');
+	await page.getByRole('link', { name: 'October', exact: true }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('October in church history');
+	expect((await page.goto('/on-this-day/13'))?.status()).toBe(404);
+
+	await page.goto('/church-calendar');
+	await expect(page.getByRole('heading', { name: 'Easter', exact: true })).toHaveCount(1);
+	await expect(page.getByRole('heading', { name: 'Orthodox Easter' })).toHaveCount(1);
+});
+
+test('the pages that grow out of the news stay out of search engines', async ({ page }) => {
+	const news = ['week', 'behind', 'good', 'timelines', 'timelines/ukraine-war'];
+	const paths = [...news.map((name) => `/news/${name}`), '/on-this-day', '/on-this-day/3'];
+	for (const path of [...paths, '/church-calendar', '/guides/why-plateau-is-attacked']) {
+		await page.goto(path);
+		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
+	}
+	// With every story still a draft, no page may show one.
+	await page.goto('/news/timelines/plateau-violence');
+	await expect(page.getByText('Our report')).toHaveCount(0);
+});
+
 test('a reader finds out how stories are chosen, checked and corrected', async ({ page }) => {
 	const name = 'How we choose, check and correct stories';
 	for (const from of ['/about', '/news']) {
@@ -33,6 +64,22 @@ test('a reader finds out how stories are chosen, checked and corrected', async (
 	await expect(page.getByText('drafted by Claude')).toBeVisible();
 	await expect(page.getByRole('link', { name: 'Agenzia Fides' })).toBeVisible();
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+});
+
+test('a reader goes from the worship pages to a prayer and a country', async ({ page }) => {
+	await page.goto('/worship');
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await expect(page.locator('main li h2')).toHaveCount(5);
+	await page
+		.getByRole('link', { name: /Lord’s Prayer/ })
+		.first()
+		.click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText(/100 languages/);
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await page.goto('/worship/songs');
+	await page.locator('#fiji-harmony').getByRole('link', { name: 'Fiji', exact: true }).click();
+	await expect(page.getByRole('heading', { name: 'How Fiji worships' })).toBeVisible();
+	expect((await page.goto('/worship/atlantis'))?.status()).toBe(404);
 });
 
 test('search engines may list the finished countries and nothing else', async ({
@@ -52,8 +99,13 @@ test('search engines may list the finished countries and nothing else', async ({
 	}
 	const hidden = ['uganda', 'uganda/history', 'kenya/children', 'kenya/pack', 'kenya/share'];
 	const lists = ['countries', 'compare', 'pray', 'facts', 'mission-moment', 'children', 'news'];
+	const tools = ['ask', 'follow', 'church-map?c=kenya', 'report'];
 	const read = ['guides', 'guides/orthodox', 'articles', 'articles/frumentius', 'topics'];
-	for (const path of [...hidden.map((name) => `countries/${name}`), ...lists, ...read]) {
+	const learn = ['learn', 'learn/thirty-days', 'learn/thirty-days/1', 'learn/one-church/print'];
+	const play = ['learn/reading', 'learn/quizzes/who-am-i', 'learn/family/word-search'];
+	const stories = ['family-tree', 'guides/great-revivals'];
+	const more = [...lists, ...tools, ...read, ...learn, ...play, ...stories];
+	for (const path of [...hidden.map((name) => `countries/${name}`), ...more]) {
 		await page.goto(`/${path}`);
 		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
 	}
@@ -106,6 +158,65 @@ test('a reader follows links from a history to an article, and on to others', as
 	expect((await page.goto('/articles/atlantis'))?.status()).toBe(404);
 });
 
+test('a reader prays through a day of the journey, and the site remembers where they are', async ({
+	page
+}) => {
+	await page.goto('/pray');
+	await page.getByRole('link', { name: 'Pray for the world in 30 days' }).click();
+	await page.getByRole('link', { name: 'Begin', exact: true }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText(/^Egypt/);
+	await page.getByRole('button', { name: 'Mark as done' }).click();
+	await expect(page.getByRole('button', { name: 'Done' })).toBeVisible();
+	await page.getByRole('link', { name: /^Next: Ethiopia/ }).click();
+	await expect(page.getByRole('button', { name: 'Mark as done' })).toBeVisible();
+	await page.goto('/learn/thirty-days');
+	await expect(page.getByText('1 of 30 done.')).toBeVisible();
+	await page.getByRole('link', { name: /^Go on: Ethiopia/ }).click();
+	await expect(page).toHaveURL(/\/learn\/thirty-days\/2$/);
+	expect((await page.goto('/learn/thirty-days/31'))?.status()).toBe(404);
+	expect((await page.goto('/learn/atlantis'))?.status()).toBe(404);
+});
+
+test('a photo quiz names the place only after an answer, and gives its source', async ({
+	page
+}) => {
+	await page.goto('/learn/quizzes/which-country');
+	const first = page.getByRole('main').getByRole('listitem').first();
+	await expect(first.getByText('Lalibela')).toHaveCount(0);
+	await first.getByRole('button', { name: 'Peru' }).click();
+	await expect(first.getByText('The answer is: Ethiopia.')).toBeVisible();
+	await expect(first.getByRole('link', { name: /UNESCO/ })).toBeVisible();
+});
+
+test('every word on the word search can be found in its square', async ({ page }) => {
+	await page.goto('/learn/family/word-search');
+	const letters = await page
+		.getByRole('img', { name: /^A square/ })
+		.first()
+		.locator('span')
+		.allTextContents();
+	const size = Math.sqrt(letters.length);
+	const at = (x: number, y: number) => (x < size && y < size ? letters[y * size + x] : ' ');
+	const lines = letters.flatMap((_, i) =>
+		[
+			[1, 0],
+			[0, 1],
+			[1, 1]
+		].map(([dx, dy]) =>
+			Array.from({ length: size }, (_, n) =>
+				at((i % size) + n * dx, Math.floor(i / size) + n * dy)
+			).join('')
+		)
+	);
+	const words = await page.locator('ul.words b').allTextContents();
+	expect(words).toHaveLength(16);
+	for (const word of words)
+		expect(
+			lines.some((line) => line.startsWith(word)),
+			word
+		).toBe(true);
+});
+
 test('search answers a big question with its guide', async ({ page }) => {
 	await page.goto('/search?q=is+christianity+growing');
 	await page.getByRole('link', { name: /^Is Christianity growing/ }).click();
@@ -128,7 +239,7 @@ test('a country page shows its words and figures, and an unknown one is a 404', 
 test('the menu reaches every section, and opens and closes on a phone', async ({ page }) => {
 	await page.goto('/');
 	const menu = page.getByRole('navigation', { name: 'Main menu' });
-	for (const name of ['Countries', 'Topics', 'News', 'Compare', 'Pray', 'Facts', 'About']) {
+	for (const name of ['Countries', 'News', 'Topics', 'Numbers', 'Pray', 'Learn', 'Photos']) {
 		await menu.getByRole('link', { name }).click();
 		await expect(menu.getByRole('link', { name })).toHaveAttribute('aria-current', 'page');
 		await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
@@ -141,9 +252,46 @@ test('the menu reaches every section, and opens and closes on a phone', async ({
 	await page.keyboard.press('Escape');
 	await expect(button).toBeFocused();
 	await button.click();
-	await menu.getByRole('link', { name: 'Compare' }).click();
-	await expect(page).toHaveURL(/\/compare$/);
+	await menu.getByRole('link', { name: 'Numbers' }).click();
+	await expect(page).toHaveURL(/\/data$/);
 	await expect(button).toHaveAttribute('aria-expanded', 'false');
+});
+
+test('the footer lists the rest of the site, and the menu shows which section a page is in', async ({
+	page
+}) => {
+	await page.goto('/');
+	const footer = page.getByRole('contentinfo');
+	const menu = page.getByRole('navigation', { name: 'Main menu' });
+	for (const [link, section] of [
+		['Facts for Sunday', 'Numbers'],
+		['On this day', 'News'],
+		['The family tree of the churches', 'Learn']
+	]) {
+		await footer.getByRole('link', { name: link }).click();
+		await expect(menu.locator('[aria-current=page]')).toHaveText(section);
+	}
+	await expect(footer.getByRole('link', { name: 'How we work' })).toBeVisible();
+	await expect(footer.getByRole('link', { name: 'Report a mistake' })).toBeVisible();
+});
+
+test('the home page leads to a question, the week, the day and the 30 days of prayer', async ({
+	page
+}) => {
+	const main = page.getByRole('main');
+	await page.goto('/');
+	await main.getByLabel('Your question').fill('How many Christians are in Kenya?');
+	await main.getByRole('button', { name: 'Ask', exact: true }).click();
+	await expect(page).toHaveURL(/\/ask\?q=How/);
+	await page.goto('/');
+	await main.getByRole('link', { name: 'Pray for 30 days, one country a day' }).click();
+	await expect(page).toHaveURL('/learn/thirty-days');
+	await page.goto('/');
+	await expect(main.getByRole('heading', { name: 'On this day' })).toBeVisible();
+	const worship = main.locator('section').filter({ hasText: 'Worship around the world' });
+	await expect(worship.locator('li')).toHaveCount(4);
+	await worship.getByRole('link', { name: /Lord.s Prayer in 100 languages/ }).click();
+	await expect(page).toHaveURL('/worship/lords-prayer');
 });
 
 test('the home page photos move by themselves, and stop when the reader takes over', async ({
@@ -248,6 +396,22 @@ test('a reader finds a country in the prayer calendar and opens its day', async 
 	await expect(page.getByText('Friday, January 1')).toBeVisible();
 	await page.goto('/pray?day=2027-02-31');
 	await expect(page.getByText(', today').first()).toBeVisible();
+});
+
+test('a reader goes from a list of great churches to one of them and back', async ({ page }) => {
+	for (const path of ['/cities', '/great-churches', '/sundays', '/guides/mission-trips']) {
+		await page.goto(path);
+		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
+	}
+	await page.goto('/great-churches');
+	await page.getByRole('link', { name: 'The cave church of Saint Simon' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText(
+		'The cave church of Saint Simon'
+	);
+	await expect(page.getByRole('region', { name: 'Photos' }).getByRole('img')).toHaveCount(1);
+	await page.getByRole('link', { name: 'All church buildings' }).click();
+	await expect(page).toHaveURL(/\/great-churches$/);
+	expect((await page.goto('/fr/cities'))?.status()).toBe(200);
 });
 
 test('a comparison keeps the chosen countries in its address', async ({ page }) => {
@@ -650,4 +814,96 @@ test('a fact on a region or topic page makes a picture of that same fact', async
 		await expect(page).toHaveURL(/\/countries\/[a-z-]+\/share\?fact=\d+$/);
 		await expect(page.getByRole('img', { name: words, exact: true })).toBeVisible();
 	}
+});
+
+test('a reader changes to French and back, and unchecked French stays out of search engines', async ({
+	page,
+	request
+}) => {
+	const menu = page.locator('nav details').filter({ hasText: 'Français' });
+	await page.goto('/countries/kenya');
+	await expect(page.locator('link[rel=alternate][hreflang]')).toHaveCount(0);
+	await menu.locator('summary').click();
+	await menu.getByRole('link', { name: 'Français' }).click();
+	await expect(page).toHaveURL('/fr/countries/kenya');
+	await expect(page.locator('html')).toHaveAttribute('lang', 'fr');
+	await expect(page.getByText('Personne ne l’a encore relue')).toBeVisible();
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await menu.locator('summary').click();
+	await menu.getByRole('link', { name: 'English' }).click();
+	await expect(page).toHaveURL('/countries/kenya');
+
+	// A page that isn't in French leads to the French home page.
+	await page.goto('/countries/uganda');
+	await menu.locator('summary').click();
+	await menu.getByRole('link', { name: 'Français' }).click();
+	await expect(page).toHaveURL(/\/fr\/?$/);
+	expect(await (await request.get('/sitemap.xml')).text()).not.toContain('/fr');
+});
+
+test('no link on the main French pages leads to an empty or missing page', async ({
+	page,
+	request
+}) => {
+	const seen = new Set<string>();
+	for (const path of [
+		'',
+		'/countries',
+		'/countries/kenya',
+		'/countries/kenya/history',
+		'/pray',
+		'/topics/persecution',
+		'/regions/east-africa',
+		'/news/how-we-check',
+		'/photos',
+		'/church-map'
+	]) {
+		await page.goto(`/fr${path}`);
+		const links = await page
+			.locator('a[href^="/"]')
+			.evaluateAll((all) =>
+				all.filter((a) => !a.closest('nav details')).map((a) => a.getAttribute('href')!)
+			);
+		for (const link of links) seen.add(link.split('#')[0]);
+	}
+	expect(seen.size).toBeGreaterThan(20);
+	for (const link of seen) {
+		expect(link).toMatch(/^\/fr(\/|\?|$)/);
+		expect((await request.get(link)).status(), link).toBe(200);
+		expect(link).not.toMatch(
+			/^\/fr\/(guides|articles|children|learn|spread|follow|ask|news(?!\/how-we-check))/
+		);
+	}
+});
+
+test('photos open on the whole screen, and Back returns to the wall', async ({ page }) => {
+	await page.goto('/photos');
+	await page.waitForLoadState('networkidle');
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	const tile = page.locator('main li a:has(img)').first();
+	const address = await tile.getAttribute('href');
+	await tile.click();
+	const viewer = page.getByRole('dialog', { name: 'Photo viewer' });
+	await expect(viewer).toContainText('Photo:');
+	expect(new URL(page.url()).pathname).toBe(address);
+	await page.keyboard.press('ArrowRight');
+	await expect(viewer).toContainText('2 of');
+	expect(new URL(page.url()).pathname).not.toBe(address);
+	await page.goBack();
+	await expect(viewer).toBeHidden();
+	expect(new URL(page.url()).pathname).toBe('/photos');
+
+	// The same address opens the photo's own page.
+	await page.goto(address!);
+	await expect(page.locator('article')).toContainText('Photo:');
+});
+
+test('choosing an album and a place shows those photos', async ({ page }) => {
+	await page.goto('/photos');
+	await page.waitForLoadState('networkidle');
+	await page.getByRole('navigation', { name: 'Albums' }).getByText('Choirs and song').click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Choirs and song');
+	await page.getByLabel('Place').selectOption('east-africa');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Choirs and song: East Africa');
+	await expect(page).toHaveURL('/photos?album=singing&place=east-africa');
 });

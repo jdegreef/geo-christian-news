@@ -21,7 +21,11 @@
 </script>
 
 <PageHead {title} listed={false} />
-<Sheet slug={country.slug} name={country.name}>
+<Sheet
+	back="/countries/{country.slug}/pack"
+	label={m.pack_title({ name: country.name })}
+	more="/countries/{country.slug}"
+>
 	{#if photo}
 		<img
 			src="/photos/{country.slug}/{photo.file}-1600.webp"

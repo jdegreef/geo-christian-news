@@ -5,6 +5,7 @@
     "dr-congo",
     "angola"
   ],
+  "photo": "archive/kimpa-vita-statue",
   "languages": {
     "en": {
       "title": "Kimpa Vita",
@@ -51,6 +52,7 @@
       "sections": [
         {
           "title": "A kingdom at war with itself",
+          "photo": "archive/mbanza-kongo-old-view",
           "passages": [
             {
               "text": "Kongo had been a Catholic kingdom since 1491, and most of the teaching was done by its own lay people. After a defeat in 1665 its royal families fought each other for decades, and the capital, São Salvador, lay empty.",
@@ -69,6 +71,7 @@
         },
         {
           "title": "Saint Anthony’s voice",
+          "photo": "archive/kongo-crucifix",
           "passages": [
             {
               "text": "At about 20, after an illness that nearly killed her, she said that Saint Anthony of Padua had come to live in her and had sent her to reunite the kingdom. She walked to the ruined capital, and thousands of ordinary people followed her there.",

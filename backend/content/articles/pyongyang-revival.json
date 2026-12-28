@@ -5,7 +5,7 @@
     "north-korea",
     "south-korea"
   ],
-  "photo": "south-korea/seoul-myungsung-church",
+  "photo": "archive/jangdaehyun-church-pyongyang",
   "languages": {
     "en": {
       "title": "The Pyongyang revival",
@@ -50,6 +50,7 @@
       "sections": [
         {
           "title": "A country in crisis",
+          "photo": "archive/pyongyang-1900",
           "passages": [
             {
               "text": "Protestant missionaries had settled in Korea only in the 1880s. By 1905 war between Russia and Japan had left the country under Japan’s power, and in 1910 it was annexed. The revival came as people felt that they were losing their nation.",

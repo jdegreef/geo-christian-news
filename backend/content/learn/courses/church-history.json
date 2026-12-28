@@ -1,0 +1,1196 @@
+{
+  "kind": "lessons",
+  "order": 2,
+  "photo": "ethiopia/lalibela-courtyard",
+  "languages": {
+    "en": {
+      "title": "Church history in 20 short lessons",
+      "summary": "Two thousand years and every continent, in lessons of about five minutes. For anyone who wants the whole story and has never had it.",
+      "how": [
+        "Read one lesson a day, or one a week with a group. Each has a story, a verse, something to talk about and one question to test yourself.",
+        "Every paragraph has a small number that leads to its source. Words that are underlined lead to a longer article.",
+        "Where old traditions cannot be proved, or good historians disagree, we say so."
+      ],
+      "quiz": {
+        "key": "church-history",
+        "order": 1,
+        "title": "Church history: twenty questions",
+        "summary": "One question from each of our twenty lessons, from Pentecost to today."
+      },
+      "lessons": [
+        {
+          "title": "It begins in Jerusalem",
+          "summary": "From one city to the capital of an empire in thirty years.",
+          "verse": "But when the Holy Spirit comes upon you, you will receive power, and you will bear witness to me in Jerusalem, through all Judea and Samaria, and out to the farthest end of the earth.",
+          "verse_ref": "Acts 1:8",
+          "read": "Acts 2 and 11:19–26",
+          "passages": [
+            {
+              "heading": "A crowd from everywhere",
+              "text": "The story of the church opens at Pentecost, in Jerusalem. The first believers spoke to pilgrims from as far away as Parthia, Egypt, Libya and Rome.",
+              "sources": [
+                "acts-2"
+              ]
+            },
+            {
+              "heading": "Scattered like seed",
+              "text": "Persecution scattered them, and they talked as they went. At Antioch some shared the good news with Greeks as well as Jews. It was there that people first called them Christians.",
+              "sources": [
+                "acts-11"
+              ]
+            },
+            {
+              "heading": "On to Rome",
+              "text": "Paul crossed to Macedonia after he saw a man in a vision asking for help. A church began in Philippi, in the home of Lydia. Later he came to Rome as a prisoner, and found believers there before him.",
+              "sources": [
+                "acts-16",
+                "acts-28"
+              ]
+            },
+            {
+              "text": "Other places have their own memories of those years. Egypt looks back to Mark, and the Christians of south India to Thomas. These are old traditions that cannot now be proved.",
+              "sources": [
+                "wcc-coptic",
+                "wcc-mar-thoma"
+              ]
+            }
+          ],
+          "questions": [
+            "Who first carried the gospel to your country, or to your family?",
+            "The believers were scattered by trouble, and the message spread. Have you seen good come out of a hard time?"
+          ],
+          "prayers": [
+            "Lord, thank you for everyone who carried your good news until it reached me. Show me who comes next."
+          ],
+          "books": [
+            {
+              "slug": "acts-of-the-apostles"
+            },
+            {
+              "slug": "church-history"
+            }
+          ],
+          "question": {
+            "question": "Where were the followers of Jesus first called Christians?",
+            "answers": [
+              "Rome",
+              "Antioch",
+              "Bethlehem",
+              "Athens"
+            ],
+            "answer": 1,
+            "reply": "Antioch was a great city, in what is now Turkey. Believers there had begun to share the good news with Greeks as well as Jews.",
+            "source": "acts-11"
+          }
+        },
+        {
+          "title": "A church under suspicion",
+          "summary": "Small, often hated, and growing.",
+          "photo": "italy/rome-st-paul-outside-the-walls",
+          "verse": "Who can tear us away from the love of Christ? Trouble, or anguish, or persecution? Hunger, or lack of clothing, or danger, or the sword?",
+          "verse_ref": "Romans 8:35",
+          "read": "1 Peter 4:12–19",
+          "passages": [
+            {
+              "heading": "The cost",
+              "text": "By ancient tradition Peter and Paul both died for their faith in Rome. In 177 a mob turned on the young church at Lyon, in Gaul. At least 48 believers died, among them their bishop, who was ninety.",
+              "sources": [
+                "vatican-paul",
+                "vatican-irenaeus"
+              ]
+            },
+            {
+              "heading": "What people saw",
+              "text": "In Carthage, in North Africa, Tertullian seems to have been drawn to Christ by the courage of the martyrs. About the year 200 he began to write, and with him Christian literature in Latin begins.",
+              "sources": [
+                "vatican-tertullian"
+              ]
+            },
+            {
+              "heading": "The last storm",
+              "text": "The last great persecution in the Roman empire began in 303. The desert monk Antony went to Alexandria to help Christians in prison. Some of the teachers of the young Athanasius were killed.",
+              "sources": [
+                "ct-antony",
+                "dacb-athanasius"
+              ]
+            }
+          ],
+          "questions": [
+            "What do you think Tertullian saw in people who would rather die than deny Christ?",
+            "Christians are still persecuted today. What would you want others to pray for you, if you were one of them?"
+          ],
+          "prayers": [
+            "Lord Jesus, give your courage to every Christian who is afraid today, and make me faithful in small things."
+          ],
+          "books": [
+            {
+              "slug": "epistle-and-martyrdom-of-polycarp"
+            },
+            {
+              "slug": "the-apology-of-tertullian"
+            },
+            {
+              "slug": "faithful-unto-death"
+            }
+          ],
+          "question": {
+            "question": "Which writer from Carthage began Christian literature in Latin?",
+            "answers": [
+              "Tertullian",
+              "Benedict",
+              "Boniface",
+              "Francis"
+            ],
+            "answer": 0,
+            "reply": "He lived in North Africa about the year 200. It seems that the example of the martyrs drew him to Christ.",
+            "source": "vatican-tertullian"
+          }
+        },
+        {
+          "title": "East, not only west",
+          "summary": "While Paul’s churches grew in Europe, others grew in Persia and India.",
+          "verse": "The promise belongs to you and your children, and to all who are far away, everyone whom the Lord our God calls to himself.",
+          "verse_ref": "Acts 2:39",
+          "read": "Matthew 2:1–12",
+          "passages": [
+            {
+              "heading": "The other road",
+              "text": "We often follow the story west, from Jerusalem to Rome. It also went east. The Church of the East looks back to the apostles Thomas, Thaddeus and Bartholomew, and still prays in Aramaic.",
+              "sources": [
+                "wcc-assyrian"
+              ]
+            },
+            {
+              "heading": "A church in Persia",
+              "text": "In 280 it was organised under its own leader, near today’s Baghdad. By 300 it had bishops in nineteen cities. It lay outside the Roman empire, and so its history is its own.",
+              "sources": [
+                "wcc-assyrian"
+              ]
+            },
+            {
+              "heading": "And India",
+              "text": "In Kerala, in the south-west of India, Christians trace their church to the apostle Thomas. From the 200s it had ties with the churches of Persia.",
+              "sources": [
+                "wcc-malankara"
+              ]
+            }
+          ],
+          "questions": [
+            "Had you heard of these churches before? Why do you think their story is less well known in many places?",
+            "The wise men came from the east to look for Jesus. Who has surprised you by looking for him?"
+          ],
+          "prayers": [
+            "Father of all nations, thank you for the ancient churches of the East. Keep them and give them peace."
+          ],
+          "books": [
+            {
+              "slug": "every-tribe-and-tongue"
+            }
+          ],
+          "question": {
+            "question": "Which language do the old service books of the Church of the East use?",
+            "answers": [
+              "Latin",
+              "Greek",
+              "Aramaic",
+              "English"
+            ],
+            "answer": 2,
+            "reply": "Its people still pray in Aramaic. The church grew up outside the Roman empire, in what is now Iraq and western Iran.",
+            "source": "wcc-assyrian"
+          }
+        },
+        {
+          "title": "The first Christian kingdoms",
+          "summary": "Armenia, Georgia and Ethiopia believed before most of Europe did.",
+          "photo": "armenia/tatev-monastery",
+          "verse": "Every nation you formed will come and bow low before you, Lord, and give glory to your name.",
+          "verse_ref": "Psalm 86:9",
+          "read": "Daniel 3",
+          "passages": [
+            {
+              "heading": "Armenia",
+              "text": "King Tiridates of Armenia had persecuted Gregory. By tradition it was Gregory who won him to Christ, and in 301 Armenia became the first officially Christian nation. A Bible in Armenian followed early in the next century.",
+              "sources": [
+                "vatican-armenia",
+                "wcc-etchmiadzin"
+              ]
+            },
+            {
+              "heading": "Georgia",
+              "text": "In Georgia the story belongs to a woman. About 326 the preaching of Nino led the king and the people to faith.",
+              "sources": [
+                "vatican-georgia"
+              ]
+            },
+            {
+              "heading": "Ethiopia",
+              "text": "Frumentius served at the court of Aksum, in Ethiopia. He went to Alexandria to ask for a bishop. Athanasius sent him back as the bishop himself.",
+              "sources": [
+                "dacb-frumentius"
+              ]
+            }
+          ],
+          "questions": [
+            "A man his king had persecuted, a woman and a young foreigner: why might God choose people like these?",
+            "What is good, and what is dangerous, when a whole nation becomes Christian because its king does?"
+          ],
+          "prayers": [
+            "Lord, you use people whom others overlook. Here I am."
+          ],
+          "books": [],
+          "question": {
+            "question": "By tradition, which was the first country to become officially Christian?",
+            "answers": [
+              "Italy",
+              "Armenia",
+              "England",
+              "Greece"
+            ],
+            "answer": 1,
+            "reply": "The traditional date is 301, when King Tiridates was won over by Gregory the Illuminator.",
+            "source": "vatican-armenia"
+          }
+        },
+        {
+          "title": "Into the desert",
+          "summary": "A young man sold everything, and thousands followed him into the desert.",
+          "photo": "egypt/wadi-natrun-st-pishoy-church",
+          "verse": "Do not pile up treasures for yourselves on earth, where moths and rust ruin them and thieves dig through walls and steal them. Instead, pile up treasures for yourselves in heaven, where no moth or rust can ruin them and no thief can dig through and steal. Your heart will always be where your treasure is.",
+          "verse_ref": "Matthew 6:19-21",
+          "read": "Mark 10:17–31",
+          "passages": [
+            {
+              "heading": "Go and sell everything",
+              "text": "Antony was about twenty when his parents died and left him well off. In church he heard Jesus tell a rich young man to sell all he had and give to the poor. He did it.",
+              "sources": [
+                "ct-antony",
+                "dacb-anthony"
+              ]
+            },
+            {
+              "heading": "The desert fills up",
+              "text": "He prayed alone in the desert of Egypt for years. When he came out, many wanted to live as he did. Pachomius gathered monks into communities, and by 346 more than five thousand lived in them.",
+              "sources": [
+                "ct-antony",
+                "dacb-pachomius"
+              ]
+            },
+            {
+              "heading": "A way of life that spread",
+              "text": "Athanasius wrote Antony’s life, and the book travelled fast. In Italy Benedict settled at Monte Cassino in 529, and his way of life shaped the monasteries of Europe.",
+              "sources": [
+                "vatican-athanasius",
+                "vatican-benedict"
+              ]
+            }
+          ],
+          "questions": [
+            "What would be hardest for you to give up?",
+            "Where in your week is there silence with God? Where could there be?"
+          ],
+          "prayers": [
+            "Lord, teach me to be quiet with you, and free me from the things that own me."
+          ],
+          "books": [
+            {
+              "slug": "life-of-antony"
+            }
+          ],
+          "question": {
+            "question": "What did Antony do after he heard Jesus’ words to the rich young man?",
+            "answers": [
+              "He became a king",
+              "He built a cathedral",
+              "He gave away what he had",
+              "He sailed to China"
+            ],
+            "answer": 2,
+            "reply": "He took the words as meant for him. Later he went into the desert to pray, and thousands followed.",
+            "source": "ct-antony"
+          }
+        },
+        {
+          "title": "Who is Jesus? The Council of Nicaea",
+          "summary": "In 325 the bishops looked for words, and found some that lasted.",
+          "photo": "egypt/cairo-st-marks-cathedral",
+          "verse": "The Word became flesh and made his home among us. We have seen his glory, the glory of the one and only Son from the Father, full of grace and truth.",
+          "verse_ref": "John 1:14",
+          "read": "John 1:1–18",
+          "passages": [
+            {
+              "heading": "The question",
+              "text": "Arius, a priest in Alexandria, taught that the Son of God was greater than any creature but less than God. The quarrel spread. In 325 the emperor Constantine called the bishops together at Nicaea and paid for their journeys. Some still carried scars from the persecution.",
+              "sources": [
+                "vatican-nicaea",
+                "ct-nicaea"
+              ]
+            },
+            {
+              "heading": "The answer",
+              "text": "They answered that Jesus is “begotten, not made”, of one being with the Father. The key Greek word is not in the Bible. They chose it to make plain what they believed the Bible teaches.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            },
+            {
+              "heading": "A long argument",
+              "text": "That did not end the matter. Emperors changed sides, and Athanasius, who defended the creed, was driven from his city at least five times. With words added in 381, it is the creed that most churches still say.",
+              "sources": [
+                "vatican-athanasius",
+                "vatican-nicaea"
+              ]
+            }
+          ],
+          "questions": [
+            "Does your church say the Nicene Creed? Read it slowly. Which line means most to you?",
+            "Why does it matter whether Jesus is truly God?"
+          ],
+          "prayers": [
+            "Lord Jesus Christ, true God from true God, I worship you."
+          ],
+          "books": [
+            {
+              "slug": "on-the-incarnation"
+            },
+            {
+              "slug": "key-teachings-of-athanasius-of-alexandria"
+            }
+          ],
+          "question": {
+            "question": "What did the Council of Nicaea say about Jesus, in 325?",
+            "answers": [
+              "That he was an angel",
+              "That he is truly God",
+              "That he was only a teacher",
+              "That he never lived"
+            ],
+            "answer": 1,
+            "reply": "Its creed, with words added in 381, is still said in churches all over the world.",
+            "source": "vatican-nicaea"
+          }
+        },
+        {
+          "title": "Two great teachers",
+          "summary": "Augustine and Jerome shaped the Western church for a thousand years.",
+          "verse": "The night is almost over; the day is close. So let us take off the deeds that belong to darkness and put on the armor of light.",
+          "verse_ref": "Romans 13:12",
+          "read": "Romans 13:11–14",
+          "passages": [
+            {
+              "heading": "A restless heart",
+              "text": "Augustine grew up in Roman North Africa. His mother, Monica, prayed for him for years while he looked for truth elsewhere. In 386, in a garden, he heard a child’s voice say “Take up and read.” He opened Paul’s letter to the Romans, and his doubts went.",
+              "sources": [
+                "vatican-augustine-1",
+                "ct-augustine"
+              ]
+            },
+            {
+              "heading": "The preacher of grace",
+              "text": "He became bishop of Hippo and preached several times a week. He taught that everyone depends on the grace of God. When Rome was sacked in 410 and people blamed the Christians, he answered them in The City of God.",
+              "sources": [
+                "ct-augustine"
+              ]
+            },
+            {
+              "heading": "The translator",
+              "text": "Jerome gave the West its Bible. Living in Bethlehem, he went back to the Hebrew and asked Jewish teachers for help. His Latin Bible, the Vulgate, was read for a thousand years.",
+              "sources": [
+                "ct-vulgate",
+                "vatican-jerome-1"
+              ]
+            }
+          ],
+          "questions": [
+            "Monica prayed for years. Whom are you still praying for?",
+            "“Ignorance of the Scriptures is ignorance of Christ,” Jerome wrote. What helps you to read the Bible?"
+          ],
+          "prayers": [
+            "Lord, be patient with those who are still looking, and with those of us who wait and pray for them."
+          ],
+          "books": [
+            {
+              "slug": "confessions"
+            },
+            {
+              "slug": "on-christian-doctrine"
+            },
+            {
+              "slug": "letters-of-jerome"
+            }
+          ],
+          "question": {
+            "question": "What did Augustine hear in the garden?",
+            "answers": [
+              "“Take up and read”",
+              "“Go to Rome”",
+              "“Build an ark”",
+              "“Ring the bell”"
+            ],
+            "answer": 0,
+            "reply": "It was a child’s voice. He opened Paul’s letter to the Romans, and his life changed.",
+            "source": "ct-augustine"
+          }
+        },
+        {
+          "title": "The first lasting division",
+          "summary": "In 451 a council tried to unite the church, and split it.",
+          "photo": "egypt/cairo-hanging-church",
+          "verse": "There is one body and one Spirit, just as there is one hope that belongs to the call you received. There is one Lord, one faith, one baptism, one God and Father of all, who is over all and through all and in all.",
+          "verse_ref": "Ephesians 4:4-6",
+          "read": "Ephesians 4:1–16",
+          "passages": [
+            {
+              "heading": "The next question",
+              "text": "If Jesus is truly God, how can he also be truly human, and still be one person? In 451 the bishops at Chalcedon answered: one person, in two natures, “without confusion, without change, without division, without separation”.",
+              "sources": [
+                "ct-chalcedon"
+              ]
+            },
+            {
+              "heading": "Those who said no",
+              "text": "Many Christians in Egypt, Syria, Armenia and Ethiopia could not accept those words. To them, talk of two natures sounded like cutting Christ in two. Their churches are now called Oriental Orthodox.",
+              "sources": [
+                "ct-chalcedon",
+                "wcc-oriental-orthodox"
+              ]
+            },
+            {
+              "heading": "Fifteen centuries later",
+              "text": "In 1973 the pope and the head of the Coptic Church signed a statement of what they both believe about Christ. Since 1985 the two Orthodox families have reached agreements too. They still do not share communion.",
+              "sources": [
+                "vatican-coptic-1973",
+                "wcc-oriental-orthodox"
+              ]
+            }
+          ],
+          "questions": [
+            "Many people on both sides now think that the difference was largely one of words. Have you known a quarrel like that?",
+            "What would it take for you to visit a church from the other side of an old division?"
+          ],
+          "prayers": [
+            "Holy Spirit, heal what we have broken, and begin with me."
+          ],
+          "books": [],
+          "question": {
+            "question": "What do we call the churches that did not accept the Council of Chalcedon?",
+            "answers": [
+              "Lutheran",
+              "Oriental Orthodox",
+              "Pentecostal",
+              "Methodist"
+            ],
+            "answer": 1,
+            "reply": "The Coptic, Armenian, Syrian and Ethiopian churches are among them.",
+            "source": "wcc-oriental-orthodox"
+          }
+        },
+        {
+          "title": "The road to China",
+          "summary": "Christians from Persia reached the Chinese capital about 636.",
+          "verse": "What a welcome sight on the mountains, the feet of one who brings good news! He calls out peace, he brings word of good things, he announces salvation, and he tells Zion, “Your God reigns!”",
+          "verse_ref": "Isaiah 52:7",
+          "read": "Acts 8:26–40",
+          "passages": [
+            {
+              "heading": "A stone with a story",
+              "text": "The Church of the East sent missionaries along the trade routes into Central Asia. About 636 they reached Xi’an, the capital of China. A stone tablet found there tells the story.",
+              "sources": [
+                "wcc-assyrian",
+                "wcc-china"
+              ]
+            },
+            {
+              "heading": "Twice planted, twice lost",
+              "text": "The church did well for nearly two hundred years, and then declined. In 1294 a Franciscan friar, John of Montecorvino, came to Beijing and served there for thirty-four years. By 1400 that church too had almost gone.",
+              "sources": [
+                "vatican-asia",
+                "vatican-montecorvino"
+              ]
+            },
+            {
+              "heading": "What is left",
+              "text": "Persecution and conquest pushed the Church of the East back into the mountains. Today the Assyrian Church of the East reports about 323,000 members, spread across the world.",
+              "sources": [
+                "wcc-assyrian"
+              ]
+            }
+          ],
+          "questions": [
+            "A church can die out. How does that make you feel about your own?",
+            "Was the work of those missionaries wasted?"
+          ],
+          "prayers": [
+            "Lord, nothing done for you is lost. Bless the church in China today, and keep it."
+          ],
+          "books": [],
+          "question": {
+            "question": "When did Christians from Persia bring the gospel to China?",
+            "answers": [
+              "About 636",
+              "About 1492",
+              "About 1800",
+              "About 1950"
+            ],
+            "answer": 0,
+            "reply": "That is before Poland, Norway or Russia became Christian. A stone tablet at Xi’an records it.",
+            "source": "wcc-china"
+          }
+        },
+        {
+          "title": "In their own words",
+          "summary": "How the peoples of northern and eastern Europe came to faith.",
+          "photo": "greece/thessaloniki-church-interior",
+          "verse": "So how is it that each of us hears them in the language we grew up speaking?",
+          "verse_ref": "Acts 2:8",
+          "read": "Nehemiah 8:1–12",
+          "passages": [
+            {
+              "heading": "Monks on the move",
+              "text": "In the 400s Patrick’s mission brought Christianity to Ireland. In 597 Pope Gregory sent Augustine, with a group of monks, to Canterbury. An English monk, Boniface, preached across Germany and was killed on mission in 754.",
+              "sources": [
+                "wcc-ireland",
+                "wcc-england",
+                "vatican-boniface"
+              ]
+            },
+            {
+              "heading": "An alphabet for the Slavs",
+              "text": "In 863 two brothers from Thessalonica, Cyril and Methodius, went to the Slavs of Moravia. They made an alphabet and began to translate the Gospels, the Psalms and the liturgy.",
+              "sources": [
+                "vatican-slavs",
+                "vatican-cyril-methodius"
+              ]
+            },
+            {
+              "heading": "Only three languages?",
+              "text": "In Venice some told them that God should be praised only in Hebrew, Greek and Latin. They disagreed, and in Rome the pope took their side. Their books went on to Bulgaria and Kyiv.",
+              "sources": [
+                "vatican-cyril-methodius"
+              ]
+            }
+          ],
+          "questions": [
+            "In which language do you pray most easily? Why?",
+            "Are there words your church uses that a visitor would not understand?"
+          ],
+          "prayers": [
+            "Thank you, Lord, that you understand every language. Help me to speak of you in words my neighbour knows."
+          ],
+          "books": [],
+          "question": {
+            "question": "What did Cyril and Methodius make for the Slavs?",
+            "answers": [
+              "A great wall",
+              "An alphabet",
+              "A new calendar",
+              "A crown"
+            ],
+            "answer": 1,
+            "reply": "With it they could write down the Bible and the prayers in the people’s own language.",
+            "source": "vatican-cyril-methodius"
+          }
+        },
+        {
+          "title": "East and West drift apart",
+          "summary": "Kyiv is baptised, and Rome and Constantinople fall out.",
+          "photo": "ukraine/kyiv-monastery-of-the-caves",
+          "verse": "Father, I ask that all of them may be one. Just as you are in me and I am in you, so may they too be in us, so that the world may come to believe that you sent me.",
+          "verse_ref": "John 17:21",
+          "read": "John 17",
+          "passages": [
+            {
+              "heading": "Into the river",
+              "text": "In 988, by tradition, Prince Vladimir had the people of Kyiv baptised in the river Dnieper. It was a command, and it took far longer for a whole people to believe. Ukrainians and Russians, Orthodox and Greek Catholics, all look back to that day.",
+              "sources": [
+                "ct-rus",
+                "ct-rus-chronicle"
+              ]
+            },
+            {
+              "heading": "An angry afternoon",
+              "text": "On 16 July 1054 a cardinal from Rome laid on the altar of Hagia Sophia, in Constantinople, a document that put the patriarch out of the church. The patriarch condemned him in return. They had quarrelled about bread, about married priests and about power.",
+              "sources": [
+                "ct-schism"
+              ]
+            },
+            {
+              "heading": "A slow parting",
+              "text": "Hardly anyone noticed at the time. The real break came later, above all in 1204, when knights from the West sacked Constantinople. In 1965 the pope and the patriarch took back the words of 1054.",
+              "sources": [
+                "ct-schism",
+                "vatican-1054"
+              ]
+            }
+          ],
+          "questions": [
+            "Jesus prayed that his followers would be one. How do you pray for that?",
+            "Is there a bitter word that you could take back?"
+          ],
+          "prayers": [
+            "Lord Jesus, make us one, as you and the Father are one."
+          ],
+          "books": [],
+          "question": {
+            "question": "Which city did knights from the West sack in 1204?",
+            "answers": [
+              "Constantinople",
+              "London",
+              "Kyiv",
+              "Alexandria"
+            ],
+            "answer": 0,
+            "reply": "It did more than the quarrel of 1054 to divide Orthodox and Catholic Christians.",
+            "source": "ct-schism"
+          }
+        },
+        {
+          "title": "Stone and poverty",
+          "summary": "Two ways to rebuild the church, in Ethiopia and in Italy.",
+          "photo": "ethiopia/lalibela-cross-roof",
+          "verse": "Your people will build again the ruins left from long ago; you will raise up foundations laid generations back. You will be named the one who closes the gap in the wall, the one who makes the roads fit to live beside.",
+          "verse_ref": "Isaiah 58:12",
+          "read": "Matthew 10:5–15",
+          "passages": [
+            {
+              "heading": "A new Jerusalem",
+              "text": "In the highlands of Ethiopia, by tradition in the 1100s and 1200s, eleven churches were cut down into the living rock. King Lalibela wanted a Jerusalem at home, for people who could no longer make the journey. Pilgrims still come.",
+              "sources": [
+                "unesco-lalibela"
+              ]
+            },
+            {
+              "heading": "The poor man of Assisi",
+              "text": "In the same years a rich merchant’s son in Assisi heard Christ tell him to repair his church. Francis took off his fine clothes, gave up his inheritance and went to live among the poor. Clare followed the same path.",
+              "sources": [
+                "vatican-francis"
+              ]
+            },
+            {
+              "heading": "A visit to the enemy",
+              "text": "In 1219, in the middle of a war between Christian and Muslim armies, Francis went to talk to the sultan about Jesus. The chronicles say that he was received with courtesy.",
+              "sources": [
+                "vatican-francis"
+              ]
+            }
+          ],
+          "questions": [
+            "Which speaks to you more, a beautiful building or a simple life? Why?",
+            "To whom could you go in peace, as Francis went to the sultan?"
+          ],
+          "prayers": [
+            "Lord, make my life a place where others can find you."
+          ],
+          "books": [
+            {
+              "slug": "st-francis-of-assisi"
+            }
+          ],
+          "question": {
+            "question": "How were the churches of Lalibela made?",
+            "answers": [
+              "They were carved out of solid rock",
+              "They were built of ice",
+              "They were woven from reeds",
+              "They were brought by ship"
+            ],
+            "answer": 0,
+            "reply": "There are eleven of them, and people still worship there.",
+            "source": "unesco-lalibela"
+          }
+        },
+        {
+          "title": "The friar who asked for a debate",
+          "summary": "Martin Luther asked for a debate, and divided the West.",
+          "photo": "poland/chorzow-martin-luther-church",
+          "verse": "In it the righteousness of God is being revealed, from faith for faith. As it is written, “The one who is righteous will live by faith.”",
+          "verse_ref": "Romans 1:17",
+          "read": "Romans 3:21–28",
+          "passages": [
+            {
+              "heading": "No peace",
+              "text": "Martin Luther was a friar who prayed and fasted and found no peace. While he was teaching Paul’s letter to the Romans, he came to see that God’s righteousness is a gift, received by faith. He felt that he had been born again.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "heading": "Ninety-five theses",
+              "text": "On 31 October 1517 he challenged the selling of indulgences, papers that promised release from punishment for sins. His 95 theses ran through Germany. Did he nail them to the church door? Many books say so, but Luther never mentioned it.",
+              "sources": [
+                "ct-luther-people",
+                "ct-luther-legends"
+              ]
+            },
+            {
+              "heading": "What followed",
+              "text": "In 1521 he refused to take back what he had written. The Western church divided, and Lutheran, Reformed and other churches grew from the break. Luther could also be cruel. He wrote viciously about Jewish people.",
+              "sources": [
+                "ct-luther-people",
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "text": "In 1999 Catholics and Lutherans signed a joint statement on justification by faith, the question at the heart of the quarrel.",
+              "sources": [
+                "vatican-justification"
+              ]
+            }
+          ],
+          "questions": [
+            "Have you ever tried hard to earn God’s love? What changed?",
+            "How should we remember a person who did great good and real harm?"
+          ],
+          "prayers": [
+            "Father, thank you that your love is a gift. Forgive us for the wounds we have given each other."
+          ],
+          "books": [
+            {
+              "slug": "first-principles-of-the-reformation"
+            },
+            {
+              "slug": "small-catechism"
+            },
+            {
+              "slug": "key-teachings-of-martin-luther"
+            }
+          ],
+          "question": {
+            "question": "What was Martin Luther protesting against in 1517?",
+            "answers": [
+              "The price of bread",
+              "The selling of indulgences",
+              "A new kind of music",
+              "The length of sermons"
+            ],
+            "answer": 1,
+            "reply": "They were papers that promised release from the punishment due to sins.",
+            "source": "ct-luther-people"
+          }
+        },
+        {
+          "title": "The Bible comes home",
+          "summary": "Translators who risked everything so that people could read for themselves.",
+          "verse": "For this gospel I am suffering, even to the point of being chained like a criminal. But God’s word is not chained.",
+          "verse_ref": "2 Timothy 2:9",
+          "read": "Psalm 119:97–112",
+          "passages": [
+            {
+              "heading": "Eleven weeks in a castle",
+              "text": "Hidden in the Wartburg castle, Luther put the New Testament into German in eleven weeks. He wanted it to sound like speech. He even had a butcher cut up sheep, so that he could understand the sacrifices in the law of Moses.",
+              "sources": [
+                "ct-luther-bible"
+              ]
+            },
+            {
+              "heading": "Smuggled home",
+              "text": "William Tyndale wanted the same for England, and could not find a bishop to help him. He finished his New Testament abroad in 1525, and copies were smuggled home. He was betrayed, strangled and burned. His last words are reported as “Lord, open the King of England’s eyes!”",
+              "sources": [
+                "ct-tyndale"
+              ]
+            },
+            {
+              "heading": "His words live on",
+              "text": "In 1611 the King James Version came out in England. One account says that when its makers debated a wording, they agreed with Tyndale eight times out of ten.",
+              "sources": [
+                "ct-kjv",
+                "ct-tyndale"
+              ]
+            }
+          ],
+          "questions": [
+            "How many Bibles are there in your home? What would you do if you had none?",
+            "What has a Bible in your own language given you?"
+          ],
+          "prayers": [
+            "Lord, thank you for those who suffered so that I could read your word. Help me to open it."
+          ],
+          "books": [],
+          "question": {
+            "question": "What happened to the first copies of Tyndale’s English New Testament?",
+            "answers": [
+              "They were smuggled into England",
+              "They were lost at sea",
+              "They were given to the king",
+              "They were written on stone"
+            ],
+            "answer": 0,
+            "reply": "He finished it in Germany in 1525. The authorities bought up copies to get rid of them.",
+            "source": "ct-tyndale"
+          }
+        },
+        {
+          "title": "With the ships",
+          "summary": "The faith reached the Americas together with conquest and slavery.",
+          "photo": "colombia/cartagena-cathedral-interior",
+          "verse": "He has told you, mortal, what is good. And what does the LORD ask of you except to do justice, to love loyalty, and to walk humbly with your God?",
+          "verse_ref": "Micah 6:8",
+          "read": "Exodus 3:1–12",
+          "passages": [
+            {
+              "heading": "Cross and sword",
+              "text": "In 1492 Christianity came to the Americas with the Spanish. So did conquest. On the island of Hispaniola the people who lived there were wiped out.",
+              "sources": [
+                "vatican-america",
+                "wcc-haiti"
+              ]
+            },
+            {
+              "heading": "In their own likeness",
+              "text": "Yet people made the faith their own. In Mexico, Catholics tell how Mary appeared in 1531 to an Indigenous man, Juan Diego, looking like one of his own people. In Brazil José de Anchieta learned Tupi and wrote its grammar.",
+              "sources": [
+                "vatican-juan-diego",
+                "vn-anchieta"
+              ]
+            },
+            {
+              "heading": "Down into the hold",
+              "text": "At Cartagena, in Colombia, ships brought ten thousand enslaved Africans a year. Peter Claver went down into the holds with food, medicine and a cloak. “We must speak with our hands,” he said, “before we speak to them with our lips.”",
+              "sources": [
+                "vaticannews-claver"
+              ]
+            }
+          ],
+          "questions": [
+            "How can the same faith come with cruelty and with such love?",
+            "What would it mean for you to “speak with your hands” this week?"
+          ],
+          "prayers": [
+            "God of justice, forgive what was done in your name. Teach us to serve before we speak."
+          ],
+          "books": [],
+          "question": {
+            "question": "What did Peter Claver do when a slave ship came into Cartagena?",
+            "answers": [
+              "He hid",
+              "He rang the bells",
+              "He took food and medicine to the people on board",
+              "He sailed away on it"
+            ],
+            "answer": 2,
+            "reply": "He served them for some forty years, with a team of interpreters.",
+            "source": "vaticannews-claver"
+          }
+        },
+        {
+          "title": "Faith without a priest",
+          "summary": "In Japan and Korea ordinary people kept the church alive.",
+          "photo": "south-korea/ganghwa-anglican-church",
+          "verse": "But you are a chosen people, a royal priesthood, a holy nation, a people God has claimed as his own, so that you may declare the great deeds of the one who called you out of the darkness into his amazing light.",
+          "verse_ref": "1 Peter 2:9",
+          "read": "Daniel 6",
+          "passages": [
+            {
+              "heading": "Japan",
+              "text": "Francis Xavier brought the gospel to Japan in 1549, and in time there were more than 300,000 Catholics. In 1614 the rulers of Japan outlawed the faith. Tens of thousands were killed.",
+              "sources": [
+                "vn-japan",
+                "vatican-news-japan"
+              ]
+            },
+            {
+              "heading": "Hidden Christians",
+              "text": "Some families went on in secret. They handed down prayers from parent to child for about 250 years. When freedom came in the 1870s, missionaries found them still there.",
+              "sources": [
+                "vn-japan"
+              ]
+            },
+            {
+              "heading": "Korea",
+              "text": "In Korea the church began with books. Scholars read about Christ, and in 1784 sent a friend to Beijing to be baptised. In its first fifty years this church had only two priests, each for a short time. About ten thousand of its people died for their faith.",
+              "sources": [
+                "vatican-korea-1984"
+              ]
+            }
+          ],
+          "questions": [
+            "If your church had no pastor and no building for a year, what would you do?",
+            "What could you pass on to a child, so that they would remember it all their life?"
+          ],
+          "prayers": [
+            "Lord, make me able to pass on what I have been given."
+          ],
+          "books": [],
+          "question": {
+            "question": "How did the Catholic Church in Korea begin?",
+            "answers": [
+              "Korean scholars read Christian books",
+              "A king ordered it",
+              "A ship was wrecked there",
+              "Soldiers brought it"
+            ],
+            "answer": 0,
+            "reply": "In 1784 they sent one of their number to Beijing to be baptised. No missionary had come.",
+            "source": "vatican-korea-1984"
+          }
+        },
+        {
+          "title": "Hearts on fire",
+          "summary": "Moravians and Methodists, and a storm at sea.",
+          "photo": "south-africa/genadendal-church",
+          "verse": "Tell the nations of his glory, and all the peoples of the wonders he has done.",
+          "verse_ref": "Psalm 96:3",
+          "read": "Luke 24:13–35",
+          "passages": [
+            {
+              "heading": "A village that went everywhere",
+              "text": "From 1722 refugees from Moravia settled at Herrnhut, in Germany. They quarrelled, until in August 1727 the Holy Spirit drew them together. Five years later they sent missionaries to enslaved people in the Caribbean, and within ten years to Greenland, Suriname and South Africa.",
+              "sources": [
+                "wcc-moravian-family"
+              ]
+            },
+            {
+              "heading": "Singing in the storm",
+              "text": "In 1736 John Wesley, a young English priest, saw Moravian families singing through a storm at sea. He did not have their faith, and he knew it. In May 1738, at a meeting in London, he felt his heart “strangely warmed”.",
+              "sources": [
+                "ct-moravians",
+                "ct-wesley"
+              ]
+            },
+            {
+              "heading": "In the open air",
+              "text": "He began to preach in the open air, to working people. His followers met each week in small classes to pray and to ask after one another. Women as well as men could lead one. When he died there were more than 100,000 Methodists.",
+              "sources": [
+                "ct-wesley"
+              ]
+            }
+          ],
+          "questions": [
+            "Who has a faith that you would like to have?",
+            "Is there a small group where people ask how you really are?"
+          ],
+          "prayers": [
+            "Lord, warm my heart, and send me to someone who needs you."
+          ],
+          "books": [
+            {
+              "slug": "plain-account-christian-perfection"
+            },
+            {
+              "slug": "sermons-on-several-occasions"
+            },
+            {
+              "slug": "susanna-wesley-clarke"
+            }
+          ],
+          "question": {
+            "question": "What were the Moravian families doing in the storm that John Wesley never forgot?",
+            "answers": [
+              "Sleeping",
+              "Singing",
+              "Fishing",
+              "Arguing"
+            ],
+            "answer": 1,
+            "reply": "They told him that they were not afraid to die. He knew that he did not have their faith.",
+            "source": "ct-moravians"
+          }
+        },
+        {
+          "title": "To the ends of the earth",
+          "summary": "A shoemaker’s argument, and what it began.",
+          "photo": "india/kolkata-st-pauls-interior",
+          "verse": "Go, then, and make disciples of all the nations: baptize them into the name of the Father and of the Son and of the Holy Spirit, and teach them to keep everything I have commanded you. And remember this: I myself am with you every day, until the close of the age.",
+          "verse_ref": "Matthew 28:19-20",
+          "read": "Isaiah 54:1–5",
+          "passages": [
+            {
+              "heading": "A shoemaker’s argument",
+              "text": "William Carey mended shoes and taught himself Greek and Hebrew. In 1792 he argued in a short book that Jesus’ command to go to all nations was still in force. A Baptist missionary society was formed that year, and he sailed for India.",
+              "sources": [
+                "ct-carey",
+                "bu-carey"
+              ]
+            },
+            {
+              "heading": "The cost",
+              "text": "The first years were terrible. A son died, and his wife Dorothy became gravely ill in her mind. With Indian scholars he later translated the whole Bible into six languages and parts of it into many more.",
+              "sources": [
+                "ct-carey",
+                "bu-carey"
+              ]
+            },
+            {
+              "heading": "Those who followed",
+              "text": "Others followed. In 1865 Hudson Taylor founded the China Inland Mission, whose workers wore Chinese dress and were promised no salary. Pandita Ramabai, an Indian scholar who became a Christian, opened a home that sheltered some two thousand people.",
+              "sources": [
+                "ct-taylor",
+                "ct-ramabai"
+              ]
+            },
+            {
+              "text": "Missions in the colonial age often presented the faith in European form. That kept many people at a distance, in Africa above all.",
+              "sources": [
+                "wcc-aic-dictionary"
+              ]
+            }
+          ],
+          "questions": [
+            "What would you have found hardest in Carey’s life? What about Dorothy’s?",
+            "Where does your own culture get mixed up with your faith?"
+          ],
+          "prayers": [
+            "Lord, send workers into your harvest, and give them love, patience and humility."
+          ],
+          "books": [
+            {
+              "slug": "a-retrospect"
+            },
+            {
+              "slug": "pandita-ramabai-a-life"
+            },
+            {
+              "slug": "key-teachings-of-hudson-taylor"
+            }
+          ],
+          "question": {
+            "question": "What was William Carey’s trade before he became a pastor?",
+            "answers": [
+              "Sailor",
+              "Shoemaker",
+              "Printer",
+              "Baker"
+            ],
+            "answer": 1,
+            "reply": "He taught himself Greek and Hebrew, and served in India for 41 years.",
+            "source": "ct-carey"
+          }
+        },
+        {
+          "title": "African voices",
+          "summary": "Africans carried the gospel to their own people.",
+          "photo": "nigeria/abeokuta-st-peters",
+          "verse": "From one ancestor he made every nation of humankind to live over the whole face of the earth. He fixed the times set for them and the bounds of the places where they would live, so that they would seek God and perhaps grope their way toward him and find him. And yet he is not far away from any of us.",
+          "verse_ref": "Acts 17:26-27",
+          "read": "Acts 10",
+          "passages": [
+            {
+              "heading": "The boy who came home",
+              "text": "Samuel Ajayi Crowther was taken by slave raiders when he was about thirteen. Freed by the British navy, he became a pastor and found his mother again. In 1864 he was made a bishop, and he helped to give the Yoruba people their Bible.",
+              "sources": [
+                "bu-crowther",
+                "dacb-crowther-e"
+              ]
+            },
+            {
+              "heading": "The long walk",
+              "text": "In 1913 William Wadé Harris, a prophet from Liberia, walked along the coast of Ivory Coast with a cross, a Bible and a bowl for baptising. More than 100,000 people were baptised in about eighteen months.",
+              "sources": [
+                "dacb-harris"
+              ]
+            },
+            {
+              "heading": "A hundred years",
+              "text": "In 1910 about 9% of people in sub-Saharan Africa were Christian. By 2010 it was 63%.",
+              "sources": [
+                "pew-christianity-2011"
+              ]
+            }
+          ],
+          "questions": [
+            "Young Europeans pushed Crowther aside in his old age. Why does the church sometimes fail to trust the people it has reached?",
+            "Whose voice is missing in your church?"
+          ],
+          "prayers": [
+            "Thank you, Lord, for the church in Africa. Help us to listen to it."
+          ],
+          "books": [
+            {
+              "slug": "samuel-ajayi-crowther-a-life"
+            },
+            {
+              "slug": "journal-of-an-expedition-up-the-niger"
+            },
+            {
+              "slug": "tukutendereza"
+            }
+          ],
+          "question": {
+            "question": "What did the prophet Harris carry along the coast of West Africa?",
+            "answers": [
+              "A sword and a shield",
+              "A drum and a flag",
+              "A cross, a Bible and a bowl",
+              "A map and a clock"
+            ],
+            "answer": 2,
+            "reply": "The bowl was for baptising. More than 100,000 people were baptised in about eighteen months.",
+            "source": "dacb-harris"
+          }
+        },
+        {
+          "title": "A worldwide church",
+          "summary": "Revival, reunion and a new map.",
+          "photo": "home/dr-congo-kinshasa-worship",
+          "verse": "And afterward I will pour out my Spirit upon all people. Your sons and your daughters will prophesy; your old men will have dreams, and your young men will see visions.",
+          "verse_ref": "Joel 2:28",
+          "read": "Revelation 7:9–17",
+          "passages": [
+            {
+              "heading": "Fire in an old building",
+              "text": "In 1906 William Seymour led meetings in an old building on Azusa Street in Los Angeles. Black, white, Hispanic and Armenian Christians prayed side by side, which was rare then. The next year a revival at Pyongyang shaped how Koreans pray. Pentecostal churches are now found all over the world.",
+              "sources": [
+                "ct-seymour",
+                "ct-azusa-ends",
+                "ct-pyongyang",
+                "wcc-pentecostal"
+              ]
+            },
+            {
+              "heading": "“Give us friends”",
+              "text": "At Edinburgh in 1910 mission leaders met to plan together, but only 19 of the 1,215 delegates came from Asia and Africa. One of them, V. S. Azariah of India, asked for more than money and work. “Give us friends,” he said.",
+              "sources": [
+                "wcc-1920",
+                "ct-missions-1972"
+              ]
+            },
+            {
+              "heading": "Learning to talk",
+              "text": "The World Council of Churches was founded in 1948. From 1962 to 1965 about 2,400 Catholic bishops met in Rome for the Second Vatican Council, and called other Christians separated brethren.",
+              "sources": [
+                "wcc-history",
+                "ct-vatican-ii",
+                "vatican-ecumenism"
+              ]
+            },
+            {
+              "heading": "The new map",
+              "text": "In 1910 about two thirds of Christians lived in Europe. In 2020 sub-Saharan Africa had more than any other region, 31%.",
+              "sources": [
+                "pew-christianity-2011",
+                "pew-christian-change"
+              ]
+            }
+          ],
+          "questions": [
+            "Azariah asked for friends. Do you have a Christian friend from another country or another church?",
+            "Twenty lessons, two thousand years. What will you remember? What would you like to know more about?"
+          ],
+          "prayers": [
+            "Come, Holy Spirit. Do in our time what you have done before."
+          ],
+          "books": [
+            {
+              "slug": "revival-fires"
+            },
+            {
+              "slug": "baptism-with-the-holy-spirit"
+            }
+          ],
+          "question": {
+            "question": "Where did about two thirds of the world’s Christians live in 1910?",
+            "answers": [
+              "Africa",
+              "Asia",
+              "Europe",
+              "South America"
+            ],
+            "answer": 2,
+            "reply": "By 2020 sub-Saharan Africa had the largest share, 31%, and Europe had 22%.",
+            "source": "pew-christianity-2011"
+          }
+        }
+      ]
+    }
+  }
+}

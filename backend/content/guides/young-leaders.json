@@ -1,0 +1,123 @@
+{
+  "kind": "stories",
+  "photo": "italy/prettau-youth-pilgrimage",
+  "languages": {
+    "en": {
+      "title": "Young leaders to know",
+      "summary": "Pastors, organisers and advisers from a new generation. Each is described by the public work they did at the date we give.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "Leading now",
+          "passages": [
+            {
+              "name": "Karen Erina Puimera",
+              "when": "Indonesia",
+              "text": "A pastor of the Protestant Church in Western Indonesia. In 2026 she leads the youth commission of the World Council of Churches and sits on the council’s executive committee. She wants churches to stop treating young people as subjects for research, and to let them take part.",
+              "sources": [
+                "wcc-puimera"
+              ]
+            },
+            {
+              "name": "Mawuli Assimadi",
+              "when": "Togo",
+              "text": "From the Evangelical Presbyterian Church of Togo. Elected a vice moderator of the same commission in Ghana in November 2026. Assimadi asks churches to be safer and braver places for young people who are anxious about war, prices and the climate.",
+              "sources": [
+                "wcc-assimadi"
+              ]
+            },
+            {
+              "name": "Mesrawati Telaumbanua",
+              "when": "Nias, Indonesia",
+              "text": "She wanted to be a lawyer or a sports reporter, and did not speak to her parents for days when her mother suggested seminary. She was ordained in 2021, serves on the council of the Lutheran World Federation, and has written three story books for children.",
+              "sources": [
+                "lwf-telaumbanua"
+              ]
+            },
+            {
+              "name": "Mary Akosua Mantey",
+              "when": "Ghana",
+              "text": "From the Presbyterian Church of Ghana. At a youth gathering in Accra in November 2026 she led a workshop on what churches can do to protect children from climate change.",
+              "sources": [
+                "wcc-mantey"
+              ]
+            },
+            {
+              "name": "Hui Lan Wu",
+              "when": "Taiwan",
+              "text": "A pastor who works with young people and new churches. In 2025 she spoke on East Asia at a world mission conference in Panama, and asked for more room for women and for younger voices.",
+              "sources": [
+                "cd-wu"
+              ]
+            },
+            {
+              "name": "José Miguel Gutiérrez Carreón",
+              "when": "Mexico",
+              "text": "From the diocese of Toluca. One of twenty young advisers to the Vatican who met Pope Leo XIV in October 2025.",
+              "sources": [
+                "vn-iyab-2025"
+              ]
+            },
+            {
+              "name": "Jiun Anastasia Lee",
+              "when": "South Korea",
+              "text": "Another of the twenty advisers. Lee’s own country will host World Youth Day in Seoul in 2027. The family, Lee said, is the first place where faith grows.",
+              "sources": [
+                "vn-iyab-2025"
+              ]
+            },
+            {
+              "name": "Lorena Bonilla Garcia",
+              "when": "Colombia",
+              "text": "From the Mennonite Church of Colombia. Elected a vice moderator of the World Council’s youth commission in November 2024.",
+              "sources": [
+                "wcc-youth-commission"
+              ]
+            },
+            {
+              "name": "Bjorn Warde",
+              "when": "Trinidad and Tobago",
+              "text": "A Presbyterian minister, elected at the same meeting. Warde wants the voices of young people to be heard wherever the commission goes.",
+              "sources": [
+                "wcc-youth-commission"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Young, and remembered",
+          "passages": [
+            {
+              "name": "Pier Giorgio Frassati",
+              "when": "Early 1900s, Italy",
+              "text": "A student who climbed mountains and carried supplies through Turin to people in poverty. His friends nicknamed him the Frassati Transport Company. He was declared a saint in September 2025.",
+              "sources": [
+                "vatican-frassati-acutis"
+              ]
+            },
+            {
+              "name": "Carlo Acutis",
+              "when": "Our own time, Italy",
+              "text": "A teenager who was declared a saint on the same day. Pope Leo XIV spoke of both as young men in love with Jesus, whose illness did not stop them from loving.",
+              "sources": [
+                "vatican-frassati-acutis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Someone we should know?",
+          "passages": [
+            {
+              "text": "This list comes from what churches have published themselves, so it leans towards those with a world body to report on them. That is a limit of our sources, and not a judgement.",
+              "sources": [
+                "wcc-youth-commission",
+                "vn-iyab-2025"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -6,6 +6,7 @@
     "belgium"
   ],
   "tradition": "protestant",
+  "photo": "archive/william-tyndale",
   "languages": {
     "en": {
       "title": "William Tyndale",
@@ -70,6 +71,7 @@
         },
         {
           "title": "Smuggled home",
+          "photo": "archive/tyndale-new-testament",
           "passages": [
             {
               "text": "He finished the New Testament at Worms in 1525, and copies were smuggled into England. King Henry VIII and Thomas More were furious. The authorities bought up copies to get rid of them, and the money paid for more of Tyndale’s work.",

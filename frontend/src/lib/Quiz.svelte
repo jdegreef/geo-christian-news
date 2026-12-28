@@ -1,13 +1,15 @@
 <script lang="ts">
+	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import { m } from '#lib/paraglide/messages.js';
-	import type { ChildrensFact } from '#lib/types.ts';
+	import { PHOTOS } from '#lib/site.ts';
+	import type { Question } from '#lib/types.ts';
 
-	/** One question for each fact. Nothing a child does here is stored or sent. */
-	let { facts }: { facts: ChildrensFact[] } = $props();
+	/** Questions to answer one at a time. Nothing a reader does here is stored or sent. */
+	let { questions }: { questions: Question[] } = $props();
 
 	let chosen = $state<Record<number, number>>({});
-	const done = $derived(Object.keys(chosen).length === facts.length);
-	const score = $derived(facts.filter((fact, i) => chosen[i] === fact.answer).length);
+	const done = $derived(Object.keys(chosen).length === questions.length);
+	const score = $derived(questions.filter(({ answer }, i) => chosen[i] === answer).length);
 	let list: HTMLOListElement;
 
 	function again() {
@@ -17,18 +19,29 @@
 </script>
 
 <ol bind:this={list}>
-	{#each facts as fact, i (fact.question)}
+	{#each questions as { question, answers, answer: right, reply, photo, source }, i (i)}
 		{const answered = $derived(i in chosen)}
 		<li class="card">
-			<p class="eyebrow muted">{m.children_question({ n: String(i + 1) })}</p>
-			<h3 id="question-{i}">{fact.question}</h3>
+			{#if photo}
+				<img
+					src="{PHOTOS}/{photo.folder}/{photo.file}-800.webp"
+					width={photo.width}
+					height={photo.height}
+					alt={photo.alt}
+					style:object-position={photo.focus}
+					loading="lazy"
+				/>
+				<!-- The caption names the place, so it waits for an answer. -->
+				<p class="credit muted">{answered ? `${photo.caption}. ` : ''}<PhotoCredit {photo} /></p>
+			{/if}
+			{#if questions.length > 1}
+				<p class="eyebrow muted">{m.children_question({ n: String(i + 1) })}</p>
+			{/if}
+			<h3 id="question-{i}">{question}</h3>
 			<div class="answers" role="group" aria-labelledby="question-{i}">
-				{#each fact.answers as answer, a (answer)}
+				{#each answers as answer, a (answer)}
 					<button
-						class={{
-							right: answered && a === fact.answer,
-							wrong: chosen[i] === a && a !== fact.answer
-						}}
+						class={{ right: answered && a === right, wrong: chosen[i] === a && a !== right }}
 						aria-pressed={chosen[i] === a}
 						aria-disabled={answered}
 						onclick={() => {
@@ -39,22 +52,34 @@
 					</button>
 				{/each}
 			</div>
-			<p class="reply" role="status">
+			<div class="reply" role="status">
 				{#if answered}
-					{chosen[i] === fact.answer
-						? m.children_right()
-						: m.children_wrong({ answer: fact.answers[fact.answer] })}
+					<p>
+						<b>
+							{chosen[i] === right
+								? m.children_right()
+								: m.children_wrong({ answer: answers[right] })}
+						</b>
+						{reply}
+					</p>
+					{#if source}
+						<p>
+							<a class="source" href={source.url}>{source.publisher}, {source.title}</a>
+						</p>
+					{/if}
 				{/if}
-			</p>
+			</div>
 		</li>
 	{/each}
 </ol>
-<div class="score" role="status">
-	{#if done}
-		<p>{m.children_score({ n: String(score), total: String(facts.length) })}</p>
-		<button class="btn" onclick={again}>{m.children_again()}</button>
-	{/if}
-</div>
+{#if questions.length > 1}
+	<div class="score" role="status">
+		{#if done}
+			<p>{m.children_score({ n: String(score), total: String(questions.length) })}</p>
+			<button class="btn" onclick={again}>{m.children_again()}</button>
+		{/if}
+	</div>
+{/if}
 
 <style>
 	ol {
@@ -67,6 +92,22 @@
 		flex-direction: column;
 		padding: 1.25rem;
 		break-inside: avoid;
+	}
+	img {
+		display: block;
+		width: calc(100% + 2.5rem);
+		max-width: none;
+		height: auto;
+		margin: -1.25rem -1.25rem 0;
+		aspect-ratio: 3 / 2;
+		object-fit: cover;
+		border-radius: var(--radius-card) var(--radius-card) 0 0;
+		background: var(--surface-2);
+	}
+	.credit {
+		margin-block: 0.5rem 1rem;
+		font-size: var(--fs-eyebrow);
+		line-height: 1.4;
 	}
 	.answers {
 		display: grid;
@@ -107,8 +148,6 @@
 	}
 	.reply {
 		min-height: 1.65em;
-		margin-block-start: auto;
-		font-weight: 600;
 	}
 	.score {
 		display: flex;

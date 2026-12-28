@@ -1,0 +1,73 @@
+{
+  "kind": "building",
+  "year": 1694,
+  "countries": [
+    "philippines"
+  ],
+  "tradition": "catholic",
+  "photo": "philippines/paoay-church",
+  "gallery": [
+    "philippines/paoay-church-interior"
+  ],
+  "languages": {
+    "en": {
+      "title": "Paoay Church",
+      "names": [],
+      "summary": "A church in the north of the Philippines, built low, wide and heavy so that earthquakes would not bring it down.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Paoay, on the island of Luzon",
+          "sources": [
+            "unesco-philippines-churches"
+          ]
+        },
+        {
+          "label": "Listed with",
+          "text": "Three other churches, in Manila, Santa Maria and Miagao",
+          "sources": [
+            "unesco-philippines-churches"
+          ]
+        },
+        {
+          "label": "Style",
+          "text": "Baroque, reworked by Filipino and Chinese builders",
+          "sources": [
+            "unesco-philippines-churches"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Built for hard ground",
+          "passages": [
+            {
+              "text": "Paoay is one of four churches from the Spanish centuries on the World Heritage List. They look like fortresses for good reason: the builders expected both earthquakes and pirates.",
+              "sources": [
+                "unesco-philippines-churches"
+              ]
+            },
+            {
+              "text": "The bell tower stands apart from the church. Great curved supports hold up the walls, and small pyramids line the top of the front.",
+              "sources": [
+                "unesco-philippines-churches"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Europe through Filipino hands",
+          "passages": [
+            {
+              "text": "The plan came from Europe. The stone, the brick and much of the decoration were local. At Miagao, one of the other three, Saint Christopher wears local dress among palms and papayas.",
+              "sources": [
+                "unesco-philippines-churches"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

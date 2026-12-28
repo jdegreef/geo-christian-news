@@ -4,13 +4,13 @@
 	import Pills from '#lib/Pills.svelte';
 	import RegionBars from '#lib/RegionBars.svelte';
 	import SourceLine from '#lib/SourceLine.svelte';
+	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
-	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
+	import { localizeHref } from '#lib/paraglide/runtime.js';
 
 	let { data: loaded } = $props();
 	const data = $derived(loaded.data);
 	const by = $derived(page.url.searchParams.get('by') === 'christians' ? 'christians' : 'share');
-	const plain = $derived(new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }));
 </script>
 
 <!-- Out of search engines until the owner opens it. -->
@@ -45,7 +45,7 @@
 					{#if country.share !== null}
 						<span class="small muted">
 							{m.christian_share_short({
-								n: plain.format(country.share),
+								share: percent(country.share),
 								year: String(data.now)
 							})}
 						</span>

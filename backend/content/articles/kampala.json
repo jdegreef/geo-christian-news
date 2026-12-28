@@ -1,0 +1,93 @@
+{
+  "kind": "city",
+  "year": 1877,
+  "countries": [
+    "uganda"
+  ],
+  "photo": "uganda/kampala-namirembe-cathedral-hill",
+  "gallery": [
+    "uganda/kampala-namirembe-cathedral-inside",
+    "uganda/kampala-watoto-church-inside",
+    "archive/munyonyo-martyrs-site",
+    "uganda/watoto-church-choir"
+  ],
+  "languages": {
+    "en": {
+      "title": "Kampala",
+      "names": [],
+      "summary": "The city where Uganda’s first cathedral rose on a hill, and which welcomed the first pope to visit Africa.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "First cathedral",
+          "text": "Namirembe Hill, opened 31 July 1892",
+          "sources": [
+            "dacb-sebwato"
+          ]
+        },
+        {
+          "label": "First papal visit to Africa",
+          "text": "Paul VI, 1969",
+          "sources": [
+            "vatican-uganda-1969"
+          ]
+        },
+        {
+          "label": "Large Pentecostal church",
+          "text": "Watoto Church, founded in 1984",
+          "sources": [
+            "ru-watoto-2024"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The hill of Namirembe",
+          "passages": [
+            {
+              "text": "The first cathedral in Uganda opened on Namirembe Hill on 31 July 1892. Nikodemo Sebwato, a chief who had become a catechist, had a part in building it, though how large a part is debated. It collapsed, and a second opened in 1895.",
+              "sources": [
+                "dacb-sebwato"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A revival and a pope",
+          "passages": [
+            {
+              "text": "In 1929 Simeoni Nsibambi, a Ugandan who had given up a government job to preach, met Joe Church, a tired young missionary doctor. They read the Bible and prayed together. That meeting helped to start the East African Revival.",
+              "sources": [
+                "dacb-balokole"
+              ]
+            },
+            {
+              "text": "Pope Paul VI came to the city in 1969. He told African Christians that they were now missionaries to themselves.",
+              "sources": [
+                "vatican-uganda-1969"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "From cinema to church",
+          "passages": [
+            {
+              "text": "In 1984 a new Pentecostal church bought a cinema in the centre of the city. It is now Watoto Church. During and after the civil war of the 1980s it began to care for women and children who had lost everything.",
+              "sources": [
+                "ru-watoto-2023",
+                "ru-watoto-2024"
+              ]
+            },
+            {
+              "text": "On Good Friday Catholic, Anglican and Orthodox Christians walk the Way of the Cross together through the streets. Bishops, clergy and politicians take turns to carry the cross.",
+              "sources": [
+                "ru-way-of-the-cross"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

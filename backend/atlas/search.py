@@ -23,6 +23,8 @@ from functools import lru_cache
 import snowballstemmer
 from django.conf import settings
 
+from learn.models import Course, FamilySheet, Quiz, ReadingList
+
 from .models import (
     Article,
     Country,
@@ -30,15 +32,28 @@ from .models import (
     DayPrayer,
     Entry,
     Guide,
+    LongStory,
     Passage,
     Person,
     Prayer,
     RegionText,
     Story,
     TopicText,
+    WorshipEntry,
 )
 
-KINDS = ("country", "article", "guide", "topic", "story", "fact", "history", "prayer")
+KINDS = (
+    "country",
+    "article",
+    "guide",
+    "worship",
+    "lesson",
+    "topic",
+    "story",
+    "fact",
+    "history",
+    "prayer",
+)
 MAX_QUERY = 100
 MAX_LIMIT = 500
 MAX_NAMED = 3
@@ -175,12 +190,23 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
         body = " ".join(
             line
             for section in g.sections.all()
-            for line in [section.title, *(p.text for p in section.passages.all())]
+            for line in [section.title, *(f"{p.name} {p.text}" for p in section.passages.all())]
         )
         searched = [(TITLE, g.title), (COUNTRY, g.summary), (BODY, body)]
         searched.append((BODY, kinds.get("guide", "")))
         items.append(
             Item("guide", None, set(), "", g.title, g.summary, searched, page=f"guides/{g.key}")
+        )
+    timelines = LongStory.objects.filter(language=language).prefetch_related("events")
+    for t in timelines:
+        body = " ".join(event.text for event in t.events.all())
+        searched = [(TITLE, t.title), (COUNTRY, t.summary), (BODY, body)]
+        searched.append((BODY, kinds.get("guide", "")))
+        items.append(
+            Item(
+                *("guide", None, set(), "", t.title, t.summary, searched),
+                page=f"news/timelines/{t.key}",
+            )
         )
     articles = Article.objects.filter(language=language).prefetch_related(
         "facts", "sections__passages"
@@ -198,6 +224,18 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
                 page=f"articles/{a.key}",
             )
         )
+    customs = WorshipEntry.objects.filter(page__language=language).select_related("page")
+    for w in customs.prefetch_related("passages").order_by("page__order", "order"):
+        body = " ".join([w.when, w.words_english, *(p.text for p in w.passages.all())])
+        searched = [(TITLE, w.title), (COUNTRY, f"{w.place} {w.page.title}"), (BODY, body)]
+        searched.append((BODY, kinds.get("worship", "")))
+        items.append(
+            Item(
+                *("worship", None, set(), w.key, w.title, f"{w.page.title}: {w.place}", searched),
+                page=f"worship/{w.page.key}",
+            )
+        )
+    items += _lessons(language, kinds.get("lesson", ""))
     place, index = None, 0
     entries = Entry.objects.filter(language=language).select_related("source", "country")
     for e in entries.order_by("country__slug", "kind", "order"):
@@ -230,6 +268,29 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
     for p in prayers.order_by("country__slug", "weekday"):
         add("prayer", [p.country], f"prayer-{p.weekday}", p.title, p.text)
     return items
+
+
+def _lessons(language: str, extra: str) -> list[Item]:
+    """Courses, their lessons, quizzes, activity sheets and reading lists."""
+
+    def item(page, title, text, body=""):
+        searched = [(TITLE, title), (COUNTRY, text), (BODY, body), (BODY, extra)]
+        return Item("lesson", None, set(), "", title, text, searched, page=page)
+
+    found = []
+    for course in Course.objects.filter(language=language).prefetch_related("lessons__passages"):
+        found.append(item(f"learn/{course.key}", course.title, course.summary))
+        for lesson in course.lessons.all():
+            body = " ".join(p.text for p in lesson.passages.all())
+            page = f"learn/{course.key}/{lesson.number}"
+            found.append(item(page, lesson.title, lesson.summary, f"{course.title} {body}"))
+    for folder, model in (("quizzes", Quiz), ("family", FamilySheet)):
+        for page in model.objects.filter(language=language):
+            found.append(item(f"learn/{folder}/{page.key}", page.title, page.summary))
+    for books in ReadingList.objects.filter(language=language):
+        titles = " ".join(f"{b['title']} {b['author']}" for b in books.books)
+        found.append(item("learn/reading", books.title, books.summary, titles))
+    return found
 
 
 def _named(query: list[str], texts) -> tuple[list[CountryText], list[str]]:

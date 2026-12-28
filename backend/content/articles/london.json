@@ -1,0 +1,92 @@
+{
+  "kind": "city",
+  "year": 314,
+  "countries": [
+    "united-kingdom"
+  ],
+  "photo": "united-kingdom/london-st-pauls-celebration",
+  "gallery": [
+    "united-kingdom/london-soho-sunday-mass",
+    "united-kingdom/london-piccadilly-easter"
+  ],
+  "languages": {
+    "en": {
+      "title": "London",
+      "names": [],
+      "summary": "A city where Methodism and the Salvation Army began, and where churchgoing grew again as Christians arrived from across the world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "People",
+          "text": "About 10.4 million in 2025, by the United Nations’ count of the whole built-up area",
+          "sources": [
+            "un-cities-2025"
+          ]
+        },
+        {
+          "label": "Churchgoing",
+          "text": "620,000 people in 2005, and 720,000 in 2012",
+          "sources": [
+            "ct-uk-churches"
+          ]
+        },
+        {
+          "label": "Languages",
+          "text": "More than 50 in the city’s churches",
+          "sources": [
+            "ct-uk-churches"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Seventeen centuries",
+          "passages": [
+            {
+              "text": "A bishop from London was at the Council of Arles in 314, long before any mission from Rome.",
+              "sources": [
+                "ct-celtic"
+              ]
+            },
+            {
+              "text": "Thomas Helwys led a Baptist church in the city in 1612, and called for religious freedom for everyone. In 1738 John Wesley felt his heart “strangely warmed” at a meeting here. William and Catherine Booth began the work that became the Salvation Army in 1865.",
+              "sources": [
+                "wcc-baptist-family",
+                "ct-wesley",
+                "wcc-salvation-army-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Growing, against the trend",
+          "passages": [
+            {
+              "text": "The largest churches in the United Kingdom are shrinking. Between 2005 and 2012 London went the other way: churchgoing rose by 16%, and the number of churches from 4,100 to 4,800. Many of the new members had come from other countries.",
+              "sources": [
+                "ct-uk-churches"
+              ]
+            },
+            {
+              "text": "About one service in seven is not in English.",
+              "sources": [
+                "ct-uk-churches"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Lagos on a side street",
+          "passages": [
+            {
+              "text": "In 2025 a reporter visited a parish of the Celestial Church of Christ on an industrial street in south London. Worshippers in white robes sang Yoruba hymns to the sound of drums. It had begun with a few people meeting in homes.",
+              "sources": [
+                "ru-celestial-london"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

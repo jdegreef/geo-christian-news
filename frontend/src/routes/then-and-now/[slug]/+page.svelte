@@ -1,6 +1,7 @@
 <script lang="ts">
 	import PageHead from '#lib/PageHead.svelte';
 	import SourceLine from '#lib/SourceLine.svelte';
+	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import { sourcesOf, type Line } from '#lib/types.ts';
@@ -16,12 +17,11 @@
 			maximumSignificantDigits: 3
 		})
 	);
-	const plain = $derived(new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }));
 	const today = $derived(
 		country.figures.map((f) => {
 			const year = String(f.year);
 			if (f.measure === 'christian_share')
-				return { value: `${plain.format(f.value)}%`, label: m.christian_share({ year }) };
+				return { value: percent(f.value), label: m.christian_share({ year }) };
 			const label = f.measure === 'christians' ? m.then_christians : m.population;
 			return { value: long.format(f.value), label: label({ year }) };
 		})

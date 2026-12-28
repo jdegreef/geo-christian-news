@@ -11,11 +11,15 @@ from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
+from atlas.church_year import falls_in
 from atlas.models import (
+    Album,
+    Anniversary,
     Article,
     ArticleFact,
     ArticlePassage,
     ArticleSection,
+    Branch,
     Chapter,
     ChildrensFact,
     ChildrensPage,
@@ -23,10 +27,14 @@ from atlas.models import (
     CountryText,
     DayPrayer,
     Entry,
+    Feast,
     Figure,
     Guide,
     GuidePassage,
     GuideSection,
+    LongStory,
+    LongStoryEvent,
+    LordsPrayer,
     Milestone,
     Passage,
     Person,
@@ -41,7 +49,11 @@ from atlas.models import (
     Topic,
     TopicText,
     WorldFigure,
+    WorshipEntry,
+    WorshipPage,
+    WorshipPassage,
 )
+from learn import content as learn
 
 CONTENT = settings.BASE_DIR / "content"
 
@@ -71,25 +83,27 @@ class Command(BaseCommand):
         for path in country_files:
             self.load_country(path.stem, read(path))
             country = Country.objects.get(slug=path.stem)
-            self.load_photos(path.stem, country)
             self.load_history(path.stem, country)
             self.load_childrens_page(path.stem, country)
-        self.load_photos("home", None)
-        # A place with no page yet can have photos too, for news about it.
-        with_pages = {path.stem for path in country_files}
-        for path in (CONTENT / "photos").glob("*.json"):
-            if path.stem != "home" and path.stem not in with_pages:
-                self.load_photos(path.stem, Country.objects.get(slug=path.stem))
+        self.load_photos()
+        self.load_albums(read(CONTENT / "photo-albums.json"))
         self.load_prayer_year(read(CONTENT / "prayer-year.json"))
         self.load_milestones(read(CONTENT / "spread.json"))
         self.load_guides()
+        self.load_family_tree(read(CONTENT / "family-tree.json"))
         self.load_articles()
+        learn.load(self.sources)
+        self.load_worship()
 
         created = sum(
             self.load_story(path.stem, read(path))
             for path in sorted((CONTENT / "news").glob("*.json"))
         )
+        self.load_long_stories()
+        self.load_anniversaries(read(CONTENT / "on-this-day.json"))
+        self.load_feasts(read(CONTENT / "church-calendar.json"))
         self.check_topics()
+        self.check_story_keys()
         self.stdout.write(f"{len(country_files)} countries, {created} new draft stories")
 
     def load_regions(self, regions):
@@ -216,16 +230,38 @@ class Command(BaseCommand):
                 for place, slug in enumerate(written)
             )
 
-    def load_photos(self, name, country):
-        """Photos of a country, or of the home page if `country` is None."""
-        path = CONTENT / "photos" / f"{name}.json"
-        Photo.objects.filter(country=country).delete()
-        for order, fields in enumerate(read(path) if path.exists() else []):
+    def load_photos(self):
+        """Every country's photos, with or without a page, then the two shelves."""
+        Photo.objects.all().delete()
+        countries = {c.slug: c for c in Country.objects.all()}
+        for path in sorted((CONTENT / "photos").glob("*.json")):
+            if path.stem in Photo.Shelf.values:
+                self.load_shelf(path, shelf=path.stem)
+            else:
+                self.load_shelf(path, country=countries[path.stem])
+
+    def load_shelf(self, path, **place):
+        for order, fields in enumerate(read(path)):
             texts = fields.pop("languages")
-            photo = Photo.objects.create(country=country, order=order, **fields)
+            photo = Photo.objects.create(order=order, **place, **fields)
             PhotoText.objects.bulk_create(
                 PhotoText(photo=photo, language=language, **text)
                 for language, text in texts.items()
+            )
+
+    def load_albums(self, albums):
+        """The albums on the photos page, in order. A misspelt photo would quietly go missing."""
+        known = {photo.key for photo in Photo.objects.select_related("country")}
+        Album.objects.all().delete()
+        for order, (slug, data) in enumerate(albums.items()):
+            if unknown := {data["cover"], *data["photos"]} - known:
+                raise CommandError(f"Album {slug} names photos we don't hold: {sorted(unknown)}")
+            Album.objects.create(
+                slug=slug,
+                order=order,
+                names=data["languages"],
+                cover=data["cover"],
+                photos=data["photos"],
             )
 
     def load_history(self, name, country):
@@ -290,6 +326,7 @@ class Command(BaseCommand):
                     kind=data["kind"],
                     order=order,
                     photo=data.get("photo", ""),
+                    stories=data.get("stories", []),
                     **fields,
                 )
                 for place, section in enumerate(sections):
@@ -301,6 +338,7 @@ class Command(BaseCommand):
             guide=guide,
             order=order,
             title=fields["title"],
+            photo=fields.get("photo", ""),
             **{
                 "chart_title": chart["title"],
                 "chart_unit": chart["unit"],
@@ -313,8 +351,82 @@ class Command(BaseCommand):
         for place, passage in enumerate(fields["passages"]):
             first, *also = [self.sources[key] for key in passage["sources"]]
             GuidePassage.objects.create(
-                section=section, order=place, text=passage["text"], source=first
+                section=section,
+                order=place,
+                name=passage.get("name", ""),
+                when=passage.get("when", ""),
+                text=passage["text"],
+                source=first,
             ).also.set(also)
+
+    def load_worship(self):
+        """Worship around the world: its pages in order, and what each one holds."""
+        countries = {c.slug: c for c in Country.objects.all()}
+        WorshipPage.objects.all().delete()
+        for order, (key, data) in enumerate(read(CONTENT / "worship.json").items()):
+            rows = read(CONTENT / "worship" / f"{key}.json")
+            for language, fields in data["languages"].items():
+                page = WorshipPage.objects.create(
+                    key=key, language=language, order=order, photo=data["photo"], **fields
+                )
+                load = self.load_lords_prayer if key == "lords-prayer" else self.load_worship_entry
+                for place, row in enumerate(r for r in rows if language in r["languages"]):
+                    load(page, place, row, countries)
+
+    def load_worship_entry(self, page, order, row, countries):
+        text = dict(row["languages"][page.language])
+        passages, words = text.pop("passages"), row.get("words", {})
+        entry = WorshipEntry.objects.create(
+            page=page,
+            key=row["key"],
+            order=order,
+            photo=row.get("photo", ""),
+            words=words.get("text", ""),
+            words_language=words.get("language", ""),
+            words_source=self.sources[words["source"]] if words else None,
+            **text,
+        )
+        entry.countries.set([countries[slug] for slug in row["countries"]])
+        for place, passage in enumerate(passages):
+            first, *also = [self.sources[key] for key in passage["sources"]]
+            WorshipPassage.objects.create(
+                entry=entry, order=place, text=passage["text"], source=first
+            ).also.set(also)
+
+    def load_lords_prayer(self, page, order, row, countries):
+        LordsPrayer.objects.create(
+            page=page,
+            order=order,
+            source=self.sources[row["source"]],
+            **{
+                name: value
+                for name, value in row.items()
+                if name in ("tag", "rtl", "own_name", "text", "version", "rights")
+            },
+            **row["languages"][page.language],
+        )
+
+    def load_family_tree(self, branches):
+        """The family tree of the churches, in the order it is drawn, each after its parent."""
+        Branch.objects.all().delete()
+        placed = set()
+        for order, fields in enumerate(branches):
+            if missing := {fields.get("parent", ""), *fields.get("joins", {})} - {"", *placed}:
+                raise CommandError(f"{fields['key']} comes before {', '.join(missing)}")
+            placed.add(fields["key"])
+            first, *also = [self.sources[key] for key in fields["sources"]]
+            for language, text in fields["languages"].items():
+                Branch.objects.create(
+                    key=fields["key"],
+                    language=language,
+                    order=order,
+                    parent=fields.get("parent", ""),
+                    joins=fields.get("joins", {}),
+                    year=fields["year"],
+                    guide=fields.get("guide", ""),
+                    source=first,
+                    **text,
+                ).also.set(also)
 
     def load_articles(self):
         """Articles on people, churches, places and more: one file for each."""
@@ -333,6 +445,7 @@ class Command(BaseCommand):
                         "year": data["year"],
                         "tradition": data.get("tradition", ""),
                         "photo": data.get("photo", ""),
+                        "gallery": data.get("gallery", []),
                         **fields,
                     },
                 )
@@ -351,7 +464,10 @@ class Command(BaseCommand):
                     ).also.set(also)
                 for order, section in enumerate(sections):
                     part = ArticleSection.objects.create(
-                        article=article, order=order, title=section["title"]
+                        article=article,
+                        order=order,
+                        title=section["title"],
+                        photo=section.get("photo", ""),
                     )
                     for place, passage in enumerate(section["passages"]):
                         first, *also = [self.sources[key] for key in passage["sources"]]
@@ -375,13 +491,75 @@ class Command(BaseCommand):
                 for order, fact in enumerate(facts)
             )
 
+    def load_long_stories(self):
+        """The timelines of news that goes on for years, in the order their list gives."""
+        countries = {c.slug: c for c in Country.objects.all()}
+        LongStory.objects.all().delete()
+        for order, key in enumerate(read(CONTENT / "timelines.json")):
+            data = read(CONTENT / "timelines" / f"{key}.json")
+            for language, fields in data["languages"].items():
+                events = fields.pop("events")
+                long_story = LongStory.objects.create(
+                    key=key,
+                    language=language,
+                    order=order,
+                    photo=data.get("photo", ""),
+                    stories=data["stories"],
+                    **fields,
+                )
+                long_story.countries.set(countries[slug] for slug in data["countries"])
+                for event in events:
+                    first, *also = [self.sources[k] for k in event.pop("sources")]
+                    LongStoryEvent.objects.create(
+                        long_story=long_story, source=first, **event
+                    ).also.set(also)
+
+    def load_anniversaries(self, days):
+        """What happened on each day of the year."""
+        Anniversary.objects.all().delete()
+        for language, lines in days.items():
+            for line in lines:
+                month, day = map(int, line["day"].split("-"))
+                first, *also = [self.sources[k] for k in line["sources"]]
+                Anniversary.objects.create(
+                    language=language,
+                    month=month,
+                    day=day,
+                    year=line["year"],
+                    text=line["text"],
+                    page=line.get("page", ""),
+                    source=first,
+                ).also.set(also)
+
+    def load_feasts(self, feasts):
+        """The church's year: feasts, fasts and gatherings, and the rule for when each falls."""
+        countries = {c.slug: c for c in Country.objects.all()}
+        Feast.objects.all().delete()
+        for key, data in feasts.items():
+            falls_in(data["rule"], 2027)  # A rule we can't read stops the deploy here.
+            first, *also = [self.sources[k] for k in data["sources"]]
+            for language, text in data["languages"].items():
+                feast = Feast.objects.create(
+                    key=key, language=language, rule=data["rule"], source=first, **text
+                )
+                feast.also.set(also)
+                feast.countries.set(countries[slug] for slug in data.get("countries", []))
+
+    def check_story_keys(self):
+        """A misspelt key would quietly leave a story off its timeline or explainer."""
+        known = set(Story.objects.values_list("key", flat=True))
+        for page in [*LongStory.objects.all(), *Guide.objects.exclude(stories=[])]:
+            if unknown := set(page.stories) - known:
+                raise CommandError(f"No such story: {', '.join(unknown)}, in “{page}”")
+
     def load_story(self, key, data):
         extras = ("background", "prayer", "reviewer_note")
         story, created = Story.objects.get_or_create(
             key=key,
             language=data["language"],
             defaults={k: data[k] for k in ("date", "headline", "summary")}
-            | {k: data.get(k, "") for k in extras},
+            | {k: data.get(k, "") for k in extras}
+            | {"good_news": data.get("good_news", False)},
         )
         if created:
             story.countries.set(Country.objects.get(slug=slug) for slug in data["countries"])

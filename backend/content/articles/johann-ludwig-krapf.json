@@ -7,7 +7,7 @@
     "germany"
   ],
   "tradition": "lutheran",
-  "photo": "kenya/mombasa-memorial-cathedral",
+  "photo": "archive/rabai-first-church",
   "languages": {
     "en": {
       "title": "Johann Ludwig Krapf",
@@ -88,6 +88,7 @@
         },
         {
           "title": "A man of words",
+          "photo": "archive/krapf-genesis-swahili",
           "passages": [
             {
               "text": "He studied Swahili, Oromo, Maasai and several other languages, and wrote grammars and dictionaries. He translated much of the Bible into Oromo, and saw an Amharic Old Testament through the press.",

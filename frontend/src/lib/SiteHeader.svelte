@@ -2,21 +2,21 @@
 	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import Icon from '#lib/Icon.svelte';
+	import Listen from '#lib/Listen.svelte';
 	import Search from '#lib/Search.svelte';
+	import LanguageMenu from '#lib/LanguageMenu.svelte';
+	import { SHOWN_LANGUAGES, hasSection } from '#lib/languages.ts';
 	import SiteLogo from '#lib/SiteLogo.svelte';
 	import { SECTIONS } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
-	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 
 	let open = $state(false);
 	let nav: HTMLElement;
 	let toggle: HTMLButtonElement;
 
-	const isActive = (path: string) => {
-		// A region's page is part of the countries section.
-		const here = (page.route.id ?? '').replace(/^\/regions/, '/countries');
-		return here.startsWith(path);
-	};
+	const isActive = ({ path, holds = [] }: (typeof SECTIONS)[number]) =>
+		[path, ...holds].some((part) => page.route.id?.startsWith(part));
 
 	afterNavigate(() => {
 		open = false;
@@ -40,10 +40,10 @@
 			<SiteLogo />
 		</a>
 		<div id="site-menu" class={['links', { open }]}>
-			{#each SECTIONS as section (section.path)}
+			{#each SECTIONS.filter(({ path }) => hasSection(path, getLocale())) as section (section.path)}
 				<a
 					href={localizeHref(section.path)}
-					aria-current={isActive(section.path) ? 'page' : undefined}
+					aria-current={isActive(section) ? 'page' : undefined}
 					style:--section-hue="var(--hue-{section.hue})"
 				>
 					<Icon name={section.icon} />{section.label()}
@@ -52,6 +52,8 @@
 		</div>
 		<div class="navctl">
 			<Search />
+			<Listen />
+			{#if SHOWN_LANGUAGES.length > 1}<LanguageMenu />{/if}
 			<button
 				class="toggle"
 				aria-label={m.menu()}
@@ -145,7 +147,8 @@
 			padding-inline: 0.6rem;
 		}
 	}
-	@media (min-width: 900px) and (max-width: 1023.98px) {
+	/* Without this the icons shrink to dots. */
+	@media (min-width: 900px) and (max-width: 1199.98px) {
 		.links :global(svg) {
 			display: none;
 		}
@@ -156,6 +159,10 @@
 		}
 		.toggle {
 			display: grid;
+		}
+		/* The buttons are wide enough already, and the name needs the room. */
+		.navctl {
+			gap: 0;
 		}
 		.links {
 			display: none;

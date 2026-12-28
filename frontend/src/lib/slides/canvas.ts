@@ -22,7 +22,7 @@ async function loadImage(src: string) {
 }
 
 /** A canvas can't use a web font until the browser has fetched it. */
-const loadFonts = () =>
+export const loadFonts = () =>
 	Promise.all(
 		Object.values(SITE_FONT).flatMap((family) =>
 			[400, 600].map((weight) => document.fonts.load(`${weight} 20px ${family}`))

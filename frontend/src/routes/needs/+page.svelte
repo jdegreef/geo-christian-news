@@ -5,6 +5,7 @@
 	import Pills from '#lib/Pills.svelte';
 	import map from '#lib/map.json';
 	import { LAYERS, NEEDS, need, read, step, STEPS, type Layer, type Reading } from '#lib/needs.ts';
+	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 
@@ -39,7 +40,6 @@
 	);
 
 	const plain = $derived(new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }));
-	const percent = (n: number) => `${plain.format(n)}%`;
 	const counts = [m.needs_none, m.needs_one, m.needs_two, m.needs_three];
 	const amount = (n: number) => (layer === 'people_per_priest' ? plain.format(n) : percent(n));
 	function say(reading: Reading | undefined) {
@@ -137,7 +137,7 @@
 		<li><i data-chart style:background="var(--border)"></i>{m.needs_unknown()}</li>
 	</ul>
 	<p class="small muted">
-		{m.source()}:
+		{m.source()}
 		{#each sources as source, i (source.key)}
 			{i ? '; ' : ''}<a class="source" href={source.url}>{source.publisher}, {source.title}</a>
 		{/each}.

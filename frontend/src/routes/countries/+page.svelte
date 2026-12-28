@@ -91,7 +91,7 @@
 			</ul>
 			{#if data.sources.length}
 				<p class="small muted">
-					{m.source()}:
+					{m.source()}
 					{#each data.sources as source, i (source.key)}
 						{i ? '; ' : ''}<a class="source" href={source.url}>
 							{source.publisher}, {source.title}

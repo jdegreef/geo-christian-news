@@ -261,6 +261,25 @@ p > a:not([class]) {
 .btn-solid:hover {
 	background: color-mix(in srgb, var(--accent) 86%, var(--text));
 }
+/* A box to write in. */
+.field {
+	min-height: 44px;
+	padding: 0.5rem 0.8rem;
+	border: 1px solid var(--border-strong);
+	border-radius: var(--radius-sm);
+	background: var(--bg);
+	color: var(--text);
+	font: inherit;
+}
+/* People never see this one. Programs that fill in every field give themselves away. */
+.trap {
+	position: absolute;
+	inset-inline-start: 0;
+	width: 1px;
+	height: 1px;
+	opacity: 0;
+	pointer-events: none;
+}
 /* A button that can't be used just now. `aria-disabled` keeps the keyboard's place on it,
    which `disabled` would lose. */
 .btn[aria-disabled='true'] {

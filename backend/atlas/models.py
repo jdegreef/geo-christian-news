@@ -288,8 +288,11 @@ class Chapter(models.Model):
     order = models.PositiveSmallIntegerField()
     period = models.CharField(max_length=50)
     title = models.CharField(max_length=120)
-    photo = models.SlugField(
-        blank=True, help_text="The file name of one of the country's photos, to go with the text."
+    photo = models.CharField(
+        max_length=100,
+        blank=True,
+        help_text="The file name of one of the country's photos, or one from the archive, "
+        'as "archive/martin-luther".',
     )
 
     class Meta:
@@ -348,7 +351,8 @@ class Person(models.Model):
 
 
 class Guide(models.Model):
-    """A page that explains the world church: where to start, a tradition, or a big question.
+    """A page that explains the world church: where to start, a tradition, a big question, or
+    the stories of its people and movements.
 
     Its words are in sections of sourced passages, like a history page. Its own
     ``finished`` decides if search engines may list it.
@@ -358,6 +362,9 @@ class Guide(models.Model):
         START = "start", "Where to start"
         TRADITION = "tradition", "Tradition"
         QUESTION = "question", "Big question"
+        PRACTICAL = "practical", "Practical help"
+        HEADLINE = "headline", "Behind the headline"
+        STORIES = "stories", "People and movements"
 
     key = models.SlugField()
     language = models.CharField(max_length=10)
@@ -371,6 +378,11 @@ class Guide(models.Model):
         max_length=100,
         blank=True,
         help_text='A photo we hold, as "ghana/kumasi-wesley", or "home/…" for the home page\'s.',
+    )
+    stories = models.JSONField(
+        default=list,
+        blank=True,
+        help_text="Behind the headline: the keys of the stories it explains.",
     )
     finished = models.BooleanField(
         default=False, help_text="Search engines may list this page. Set in its content file."
@@ -401,6 +413,9 @@ class GuideSection(models.Model):
     chart_source = models.ForeignKey(
         Source, null=True, blank=True, on_delete=models.PROTECT, related_name="guide_charts"
     )
+    photo = models.CharField(
+        max_length=100, blank=True, help_text="A photo we hold, to go with the text."
+    )
 
     class Meta:
         ordering = ["order"]
@@ -417,10 +432,17 @@ class GuideSection(models.Model):
 
 
 class GuidePassage(models.Model):
-    """A paragraph of a guide. ``source`` is required; ``also`` holds any further ones."""
+    """A paragraph of a guide. ``source`` is required; ``also`` holds any further ones.
+
+    A guide to people or movements gives each its own passage, headed by ``name``.
+    """
 
     section = models.ForeignKey(GuideSection, on_delete=models.CASCADE, related_name="passages")
     order = models.PositiveSmallIntegerField()
+    name = models.CharField(max_length=120, blank=True, help_text="Who or what it is about.")
+    when = models.CharField(
+        max_length=120, blank=True, help_text='Under the name: when and where, as "203, Carthage".'
+    )
     text = models.TextField()
     source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="guide_passages")
     also = models.ManyToManyField(Source, blank=True, related_name="also_guide_passages")
@@ -433,6 +455,41 @@ class GuidePassage(models.Model):
 
     def __str__(self):
         return self.text[:60]
+
+
+class Branch(models.Model):
+    """A family of churches, for the family tree: when it became distinct, and from which.
+
+    The tree shows history, not rank: older families do not see themselves as branches.
+    """
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    parent = models.SlugField(blank=True, help_text="The key of the family it grew out of.")
+    joins = models.JSONField(
+        default=dict,
+        blank=True,
+        help_text='Other families that came together in it, and when: {"lutheran": 1817}.',
+    )
+    year = models.PositiveSmallIntegerField(help_text="Where it leaves its parent on the drawing.")
+    when = models.CharField(max_length=60, help_text="The date as readers see it.")
+    name = models.CharField(max_length=80)
+    text = models.TextField()
+    guide = models.SlugField(blank=True, help_text="The guide to this family, such as lutheran.")
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="branches")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_branches")
+
+    class Meta:
+        ordering = ["order"]
+        verbose_name_plural = "branches"
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_branch_per_language"),
+            models.UniqueConstraint(fields=["language", "order"], name="one_branch_per_place"),
+        ]
+
+    def __str__(self):
+        return self.name
 
 
 class Article(models.Model):
@@ -450,6 +507,9 @@ class Article(models.Model):
         PLACE = "place", "Place"
         BIBLE = "bible", "Bible translation"
         SOCIETY = "society", "Mission society"
+        CITY = "city", "City"
+        BUILDING = "building", "Church building"
+        SUNDAY = "sunday", "A Sunday with one church"
 
     key = models.SlugField()
     language = models.CharField(max_length=10)
@@ -468,6 +528,9 @@ class Article(models.Model):
     )
     photo = models.CharField(
         max_length=100, blank=True, help_text='A photo we hold, as "ghana/kumasi-wesley".'
+    )
+    gallery = models.JSONField(
+        default=list, blank=True, help_text="Further photos we hold, shown together on the page."
     )
     finished = models.BooleanField(
         default=False, help_text="Search engines may list this page. Set in its content file."
@@ -507,6 +570,9 @@ class ArticleSection(models.Model):
     article = models.ForeignKey(Article, on_delete=models.CASCADE, related_name="sections")
     order = models.PositiveSmallIntegerField()
     title = models.CharField(max_length=120)
+    photo = models.CharField(
+        max_length=100, blank=True, help_text="A photo we hold, to go with the text."
+    )
 
     class Meta:
         ordering = ["order"]
@@ -539,6 +605,124 @@ class ArticlePassage(models.Model):
 
     def __str__(self):
         return self.text[:60]
+
+
+class WorshipPage(models.Model):
+    """A page on how Christians worship around the world: songs, Christmas, art and so on.
+
+    It holds sourced entries, or, for the Lord's Prayer, the prayer in many languages.
+    """
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    title = models.CharField(max_length=120)
+    summary = models.TextField()
+    photo = models.CharField(
+        max_length=100, blank=True, help_text='A photo we hold, as "ghana/kumasi-wesley".'
+    )
+    finished = models.BooleanField(
+        default=False, help_text="Search engines may list this page. Set in its content file."
+    )
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_worship_page_a_language"),
+        ]
+
+    def __str__(self):
+        return f"{self.title} ({self.language})"
+
+
+class WorshipEntry(models.Model):
+    """One song, custom or work of art. Its passages are sourced, like any we publish.
+
+    ``words`` quotes a song. Only words out of copyright, or that we may reuse, belong there,
+    and ``words_source`` says where they were checked.
+    """
+
+    page = models.ForeignKey(WorshipPage, on_delete=models.CASCADE, related_name="entries")
+    key = models.SlugField(help_text="Its anchor on the page.")
+    order = models.PositiveSmallIntegerField()
+    group = models.CharField(max_length=60, help_text='The heading it sits under, as "Africa".')
+    title = models.CharField(max_length=120)
+    place = models.CharField(max_length=80, help_text="As readers see it.")
+    when = models.CharField(max_length=80, blank=True)
+    countries = models.ManyToManyField(Country, blank=True, related_name="worship")
+    photo = models.CharField(max_length=100, blank=True, help_text="A photo we hold.")
+    words = models.TextField(blank=True)
+    words_language = models.CharField(max_length=20, blank=True, help_text='Such as "de".')
+    words_english = models.TextField(blank=True, help_text="What they mean, in the page's tongue.")
+    words_note = models.CharField(max_length=200, blank=True, help_text="Who wrote or put them so.")
+    words_source = models.ForeignKey(
+        Source, null=True, blank=True, on_delete=models.PROTECT, related_name="worship_words"
+    )
+
+    class Meta:
+        ordering = ["order"]
+        verbose_name_plural = "worship entries"
+        constraints = [
+            models.UniqueConstraint(fields=["page", "key"], name="one_worship_entry_per_key"),
+            models.UniqueConstraint(fields=["page", "order"], name="one_worship_entry_per_place"),
+            models.CheckConstraint(
+                condition=Q(words="") | (Q(words_source__isnull=False) & ~Q(words_language="")),
+                name="quoted_words_have_a_source_and_language",
+            ),
+        ]
+
+    def __str__(self):
+        return self.title
+
+
+class WorshipPassage(models.Model):
+    """A paragraph of an entry. ``source`` is required; ``also`` holds any further ones."""
+
+    entry = models.ForeignKey(WorshipEntry, on_delete=models.CASCADE, related_name="passages")
+    order = models.PositiveSmallIntegerField()
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="worship_passages")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_worship_passages")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["entry", "order"], name="one_worship_passage_per_place")
+        ]
+
+    def __str__(self):
+        return self.text[:60]
+
+
+class LordsPrayer(models.Model):
+    """The Lord's Prayer in one language, word for word from a Bible we may quote.
+
+    ``tag`` is the language's web code, which tells a browser how to show and speak it.
+    """
+
+    page = models.ForeignKey(WorshipPage, on_delete=models.CASCADE, related_name="prayers")
+    order = models.PositiveSmallIntegerField()
+    tag = models.CharField(max_length=20)
+    rtl = models.BooleanField(default=False, help_text="Written from right to left.")
+    name = models.CharField(max_length=80)
+    own_name = models.CharField(max_length=80, blank=True)
+    where = models.CharField(max_length=120, blank=True, help_text="Where it is spoken.")
+    text = models.TextField()
+    version = models.CharField(max_length=200, help_text="The Bible it is from, and its year.")
+    rights = models.CharField(max_length=100, help_text="Why we may quote it.")
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="lords_prayers")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["page", "tag"], name="one_lords_prayer_a_language"),
+            models.CheckConstraint(
+                condition=~Q(text="") & ~Q(rights=""), name="lords_prayer_has_rights"
+            ),
+        ]
+
+    def __str__(self):
+        return self.name
 
 
 class Milestone(models.Model):
@@ -706,13 +890,21 @@ class ChildrensFact(models.Model):
 
 
 class Photo(models.Model):
-    """A photo on a country page, or on the home page if it has no country.
+    """A country's photo or, if it has no country, one of the home page's or the archive's.
 
-    The files are in frontend/static/photos/<slug>/, or in home/.
+    The archive holds pictures of the people, places and events that our articles and
+    histories tell of. The files are in frontend/static/photos/<folder>/.
     """
+
+    class Shelf(models.TextChoices):
+        HOME = "home", "Home page"
+        ARCHIVE = "archive", "Archive"
 
     country = models.ForeignKey(
         Country, null=True, blank=True, on_delete=models.CASCADE, related_name="photos"
+    )
+    shelf = models.CharField(
+        max_length=10, choices=Shelf.choices, blank=True, help_text="Only if it has no country."
     )
     order = models.PositiveSmallIntegerField()
     file = models.SlugField(help_text="The file name, without its size and ending.")
@@ -733,9 +925,14 @@ class Photo(models.Model):
         constraints = [
             models.UniqueConstraint(fields=["country", "order"], name="one_photo_per_place"),
             models.UniqueConstraint(
-                fields=["order"],
+                fields=["shelf", "order"],
                 condition=Q(country__isnull=True),
-                name="one_home_photo_per_place",
+                name="one_shelved_photo_per_place",
+            ),
+            models.CheckConstraint(
+                condition=Q(country__isnull=True, shelf__in=["home", "archive"])
+                | Q(country__isnull=False, shelf=""),
+                name="photo_has_a_country_or_a_shelf",
             ),
             models.CheckConstraint(
                 condition=~Q(credit="") & ~Q(license="") & ~Q(source_url=""),
@@ -744,7 +941,15 @@ class Photo(models.Model):
         ]
 
     def __str__(self):
-        return f"{self.country or 'home'} {self.file}"
+        return self.key
+
+    @property
+    def folder(self) -> str:
+        return self.country.slug if self.country else self.shelf
+
+    @property
+    def key(self) -> str:
+        return f"{self.folder}/{self.file}"
 
 
 class PhotoText(models.Model):
@@ -762,6 +967,22 @@ class PhotoText(models.Model):
 
     def __str__(self):
         return self.caption
+
+
+class Album(models.Model):
+    """A kind of photo to browse on the photos page, such as people at worship."""
+
+    slug = models.SlugField(unique=True)
+    order = models.PositiveSmallIntegerField()
+    names = models.JSONField(help_text="Its name in each language it is shown in.")
+    cover = models.CharField(max_length=200, help_text="One of its photos, as kenya/file-name.")
+    photos = models.JSONField(help_text="Its photos, each as kenya/file-name or home/file-name.")
+
+    class Meta:
+        ordering = ["order"]
+
+    def __str__(self):
+        return self.slug
 
 
 class Story(models.Model):
@@ -793,6 +1014,10 @@ class Story(models.Model):
         help_text="Why it matters: the history and numbers behind it, all from the links.",
     )
     prayer = models.TextField(blank=True, help_text="One sentence on how to pray.")
+    good_news = models.BooleanField(
+        default=False,
+        help_text="Show it with the good news: answered prayer, growth, care, reconciliation.",
+    )
     correction = models.TextField(
         blank=True,
         help_text="For a mistake readers may have seen: the date, what was wrong, what is right. "
@@ -836,6 +1061,126 @@ class StoryLink(models.Model):
 
     def __str__(self):
         return self.publisher
+
+
+class LongStory(models.Model):
+    """News that goes on for years, told as a timeline.
+
+    Its events come from its content file. The published stories it names join them by
+    their own dates, so a new story reaches the timeline when an editor publishes it.
+    """
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    title = models.CharField(max_length=120)
+    summary = models.TextField(help_text="Opens the page. Every event below it is sourced.")
+    countries = models.ManyToManyField(Country, related_name="long_stories")
+    photo = models.CharField(max_length=100, blank=True, help_text="Like a guide's photo.")
+    stories = models.JSONField(default=list, blank=True, help_text="The keys of its stories.")
+    finished = models.BooleanField(
+        default=False, help_text="Search engines may list this page. Set in its content file."
+    )
+
+    class Meta:
+        ordering = ["order"]
+        verbose_name_plural = "long stories"
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_long_story_per_language"),
+        ]
+
+    def __str__(self):
+        return f"{self.title} ({self.language})"
+
+
+class LongStoryEvent(models.Model):
+    """One event on a timeline. ``source`` is required; ``also`` holds any further ones."""
+
+    long_story = models.ForeignKey(LongStory, on_delete=models.CASCADE, related_name="events")
+    date = models.CharField(
+        max_length=10, help_text='As exact as we know it, to sort by: "2001", "2001-09".'
+    )
+    when = models.CharField(max_length=60, help_text='As readers see it: "September 2001".')
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="long_story_events")
+    also = models.ManyToManyField(Source, blank=True, related_name="+")
+
+    class Meta:
+        ordering = ["date", "pk"]
+
+    def __str__(self):
+        return f"{self.when}: {self.text}"
+
+
+class Anniversary(models.Model):
+    """Something that happened on this day in the history of the church."""
+
+    language = models.CharField(max_length=10)
+    month = models.PositiveSmallIntegerField()
+    day = models.PositiveSmallIntegerField()
+    year = models.PositiveSmallIntegerField()
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="anniversaries")
+    also = models.ManyToManyField(Source, blank=True, related_name="+")
+    page = models.URLField(
+        blank=True, max_length=500, help_text="The exact page, if the source has one for each day."
+    )
+
+    class Meta:
+        ordering = ["month", "day", "year"]
+        verbose_name_plural = "anniversaries"
+        constraints = [
+            models.CheckConstraint(
+                condition=Q(month__range=(1, 12), day__range=(1, 31)),
+                name="anniversary_is_a_day",
+            ),
+        ]
+
+    def __str__(self):
+        return f"{self.day}/{self.month} {self.year}: {self.text}"
+
+
+class Feast(models.Model):
+    """A feast, a fast or a gathering in the church's year. ``rule`` says when it falls."""
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    rule = models.CharField(max_length=40, help_text="See church_year.py for the ways to write it.")
+    name = models.CharField(max_length=120)
+    kept_by = models.CharField(max_length=120, help_text="Which churches keep it.")
+    text = models.TextField()
+    countries = models.ManyToManyField(Country, blank=True, related_name="feasts")
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="feasts")
+    also = models.ManyToManyField(Source, blank=True, related_name="+")
+
+    class Meta:
+        ordering = ["key"]
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_feast_per_language"),
+        ]
+
+    def __str__(self):
+        return self.name
+
+
+class Report(models.Model):
+    """A mistake a reader told us about. Never public, and holds nothing about the reader."""
+
+    class Status(models.TextChoices):
+        NEW = "new", "New"
+        FIXED = "fixed", "Fixed"
+        DISMISSED = "dismissed", "Not a mistake"
+
+    page = models.CharField(max_length=300, blank=True, help_text="The page's address on our site.")
+    text = models.TextField()
+    sent_at = models.DateTimeField(auto_now_add=True)
+    status = models.CharField(max_length=10, choices=Status.choices, default=Status.NEW)
+
+    class Meta:
+        ordering = ["-sent_at"]
+
+    def __str__(self):
+        return self.text[:60]
 
 
 class Lead(models.Model):

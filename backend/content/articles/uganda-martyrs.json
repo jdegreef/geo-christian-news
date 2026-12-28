@@ -4,7 +4,7 @@
   "countries": [
     "uganda"
   ],
-  "photo": "uganda/kampala-namirembe-cathedral-hill",
+  "photo": "archive/munyonyo-martyrs-site",
   "languages": {
     "en": {
       "title": "The Uganda Martyrs",
@@ -74,6 +74,7 @@
         },
         {
           "title": "The road to Namugongo",
+          "photo": "archive/munyonyo-martyrs-monument",
           "passages": [
             {
               "text": "Charles Lwanga was in charge of the young pages at the palace. He taught them the faith and protected them from the king’s sexual advances.",

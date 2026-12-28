@@ -26,7 +26,8 @@
 			pages: [
 				['/rankings', m.rank_title, m.rank_intro],
 				['/needs', m.needs_title, m.needs_intro],
-				['/compare', m.compare, m.compare_intro]
+				['/compare', m.compare, m.compare_intro],
+				['/facts', m.facts_title, m.facts_page_intro]
 			]
 		}
 	];

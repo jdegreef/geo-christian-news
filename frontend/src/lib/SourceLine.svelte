@@ -7,7 +7,7 @@
 </script>
 
 <p class="small muted">
-	{sources.length > 1 ? m.sources() : m.source()}:
+	{sources.length > 1 ? `${m.sources()}:` : m.source()}
 	{#each sources as source, i (source.key)}{i ? '; ' : ''}<a
 			class="source"
 			href={source.url}

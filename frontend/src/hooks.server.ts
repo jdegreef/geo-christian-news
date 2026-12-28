@@ -1,10 +1,18 @@
+import { redirect } from '@sveltejs/kit';
 import type { Handle } from '@sveltejs/kit/hooks';
+import { SHOWN_LANGUAGES } from '#lib/languages.ts';
 import { SITE_HOST } from '#lib/site.ts';
-import { getTextDirection } from '#lib/paraglide/runtime.js';
+import { deLocalizeUrl, getTextDirection } from '#lib/paraglide/runtime.js';
 import { paraglideMiddleware } from '#lib/paraglide/server.js';
 
 export const handle: Handle = ({ event, resolve }) =>
 	paraglideMiddleware(event.request, async ({ locale }) => {
+		// Not a permanent move: the page is there once its language is shown.
+		if (!SHOWN_LANGUAGES.includes(locale)) {
+			const { pathname, search } = deLocalizeUrl(event.url);
+			// One slash at the start: two would lead to another site.
+			redirect(302, pathname.replace(/^\/+/, '/') + search);
+		}
 		const response = await resolve(event, {
 			transformPageChunk: ({ html }) =>
 				html.replace('%lang%', locale).replace('%dir%', getTextDirection(locale))

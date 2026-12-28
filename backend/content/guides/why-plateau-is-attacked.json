@@ -1,0 +1,93 @@
+{
+  "kind": "headline",
+  "photo": "nigeria/freeman-memorial-cathedral",
+  "stories": [
+    "plateau-death-toll",
+    "plateau-arrests"
+  ],
+  "languages": {
+    "en": {
+      "title": "Why is Plateau State attacked again and again?",
+      "summary": "Land, power, faith and fear are tangled together there. Farming communities are mostly Christian, herding communities mostly Muslim, and few killers have ever faced a court.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "Who belongs here?",
+          "passages": [
+            {
+              "text": "Plateau State lies where Nigeria’s mostly Muslim north meets its mostly Christian south. Hausa and Fulani Muslims began to settle around Jos in the early 1900s, many of them to work in the tin mines. The peoples who were there before them, such as the Berom, are now mostly Christian.",
+              "sources": [
+                "hrw-nigeria-2013"
+              ]
+            },
+            {
+              "text": "Nigerian officials treat people as either “indigenes”, whose ancestors came from the place, or “settlers”, whose families came later. Settlers can be shut out of state jobs and scholarships, even after generations. In Jos the line between the two often runs along the line between the faiths.",
+              "sources": [
+                "hrw-nigeria-2013"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "From riots to raids",
+          "passages": [
+            {
+              "text": "The first big riots came in 1994, over who should lead part of the city. In 2001 at least 913 people died in six days. In 2004 at Yelwa, armed Muslims killed at least 78 Christians, and Christian fighters then killed hundreds of Muslims.",
+              "sources": [
+                "hrw-nigeria-2013"
+              ]
+            },
+            {
+              "text": "After 2010 the pattern changed. Armed men came to small villages at night, shot people and burned homes. Human Rights Watch counted more than 500 Christians killed in this way in less than four years. Witnesses said that the attackers were Fulani.",
+              "sources": [
+                "hrw-nigeria-2013"
+              ]
+            },
+            {
+              "text": "At Christmas in 2023 attackers struck at least 20 communities, and at least 140 people died. No group said that it had done it.",
+              "sources": [
+                "vn-plateau-2023"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Is it about faith or land?",
+          "passages": [
+            {
+              "text": "People who know the area well disagree. Some Nigerian church leaders speak of genocide against Christians. Others point to farmers and herders competing for less and less good land, as the population grows and the climate changes.",
+              "sources": [
+                "ct-plateau-2023",
+                "vn-plateau-2023"
+              ]
+            },
+            {
+              "text": "The two can both be true. A quarrel over land falls along lines of faith, and people are then killed for the side they are on. Muslims have also died in large numbers, and Muslim leaders have condemned the attacks on Christians.",
+              "sources": [
+                "hrw-nigeria-2013",
+                "ct-plateau-2023"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why it does not stop",
+          "passages": [
+            {
+              "text": "Human Rights Watch found in 2013 that almost no one had been punished, whichever side they were on. People who saw killers go free took revenge themselves, and the next attack followed.",
+              "sources": [
+                "hrw-nigeria-2013"
+              ]
+            },
+            {
+              "text": "Survivors were still waiting in 2026. In February nine suspects were brought to court in Abuja over an attack in nearby Benue State that killed about 150 people. Weeks later, on Palm Sunday, there was another attack in Plateau.",
+              "sources": [
+                "ct-nigeria-2026"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

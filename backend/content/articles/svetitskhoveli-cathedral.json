@@ -1,0 +1,80 @@
+{
+  "kind": "building",
+  "year": 1010,
+  "countries": [
+    "georgia"
+  ],
+  "tradition": "orthodox",
+  "photo": "georgia/mtskheta-svetitskhoveli-inside",
+  "gallery": [
+    "georgia/jvari-monastery",
+    "georgia/mtskheta-samtavro-door"
+  ],
+  "languages": {
+    "en": {
+      "title": "Svetitskhoveli Cathedral",
+      "names": [],
+      "summary": "In Georgia’s ancient capital, a cathedral of the 11th century stands where Christians have worshipped since the 5th.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Mtskheta, about 20 km from Tbilisi",
+          "sources": [
+            "unesco-mtskheta"
+          ]
+        },
+        {
+          "label": "Built",
+          "text": "11th century, on the site of churches from the 5th",
+          "sources": [
+            "unesco-mtskheta"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Georgian Orthodox",
+          "sources": [
+            "unesco-mtskheta"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Where Georgia became Christian",
+          "passages": [
+            {
+              "text": "Mtskheta was the capital of an eastern Georgian kingdom when Christianity became the official religion there in 337. King Mirian, who made that choice, is buried in the town, at Samtavro Monastery.",
+              "sources": [
+                "unesco-mtskheta"
+              ]
+            },
+            {
+              "text": "When the capital moved to Tbilisi, the church stayed. Mtskheta is still the seat of the Georgian Orthodox Church.",
+              "sources": [
+                "unesco-mtskheta"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The cathedral and the hill",
+          "passages": [
+            {
+              "text": "The cathedral is built in the shape of a cross, with a high dome where the arms meet. Its carved walls come from many centuries, and inside are the remains of old paintings.",
+              "sources": [
+                "unesco-mtskheta"
+              ]
+            },
+            {
+              "text": "Above the town is Jvari, the Monastery of the Holy Cross. UNESCO calls its 6th-century church the most sacred place in Georgia.",
+              "sources": [
+                "unesco-mtskheta"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

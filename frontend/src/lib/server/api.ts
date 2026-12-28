@@ -5,13 +5,14 @@ import { getLocale } from '#lib/paraglide/runtime.js';
 // Render's private network gives a bare host:port.
 const BASE = API_URL ?? `http://${API_HOSTPORT}`;
 
-/** Read from the Django API, in the reader's language. Runs on the server only. */
+/** Read from the Django API, in the reader's language unless `params` names one. Runs on the
+ *  server only. */
 export async function api<T>(
 	fetch: typeof globalThis.fetch,
 	path: string,
 	params: Record<string, string> = {}
 ): Promise<T> {
-	const query = new URLSearchParams({ ...params, language: getLocale() });
+	const query = new URLSearchParams({ language: getLocale(), ...params });
 	let response: Response;
 	try {
 		response = await fetch(`${BASE}/api/${path}?${query}`, {
@@ -33,7 +34,7 @@ export async function api<T>(
 export async function post(
 	fetch: typeof globalThis.fetch,
 	path: string,
-	body: Record<string, string>
+	body: Record<string, string | string[]>
 ): Promise<number> {
 	try {
 		const response = await fetch(`${BASE}/api/${path}`, {
