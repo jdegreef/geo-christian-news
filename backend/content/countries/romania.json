@@ -1,0 +1,255 @@
+{
+  "iso2": "RO",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 19100000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 98.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 96.3,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 99.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 0.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 0.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 19042237,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 15.6,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 52.2,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 93.2,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2021,
+      "value": 99.2,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 76.5,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Romania",
+      "other_names": ["Romanian", "Romanians"],
+      "headline": "A praying people whose martyrs came from many churches",
+      "summary": "Nearly everyone in Romania is Christian, and most are Orthodox. Under communism, believers of different churches shared the same prisons, and that memory still draws them together.",
+      "history": [
+        {
+          "label": "First centuries",
+          "text": "The gospel reaches the land near the Black Sea. Tradition says the apostle Andrew preached here.",
+          "topics": ["mission"],
+          "source": "wcc-romania-orthodox"
+        },
+        {
+          "label": "About 300",
+          "text": "Many Christians die under the emperor Diocletian. The names of several are still remembered.",
+          "topics": ["persecution"],
+          "source": "wcc-romania-orthodox"
+        },
+        {
+          "label": "1359",
+          "text": "The church in Wallachia receives its own metropolitan, or chief bishop. Moldavia follows in 1401.",
+          "source": "wcc-romania-orthodox"
+        },
+        {
+          "label": "1500s",
+          "text": "The Reformation spreads among German and Hungarian speakers in Transylvania.",
+          "topics": ["mission"],
+          "source": "wcc-romania-lutheran"
+        },
+        {
+          "label": "1568",
+          "text": "The Edict of Torda in Transylvania is one of the first laws in Europe to allow different faiths.",
+          "topics": ["neighbours"],
+          "source": "vatican-blaj"
+        },
+        {
+          "label": "1885",
+          "text": "The Romanian Orthodox Church is recognised as self-governing. It has its own patriarch from 1925.",
+          "source": "wcc-romania-orthodox"
+        },
+        {
+          "label": "1948",
+          "text": "Communists take power and harsh persecution begins. Church schools are taken and pastors are jailed.",
+          "topics": ["persecution"],
+          "source": "wcc-romania-reformed"
+        },
+        {
+          "label": "1989",
+          "text": "Communist rule ends. Many German-speaking Lutherans leave for the west.",
+          "source": "wcc-romania-lutheran"
+        },
+        {
+          "label": "1999",
+          "text": "John Paul II visits Bucharest. It is the first visit by a pope to a mainly Orthodox country.",
+          "topics": ["unity"],
+          "source": "vatican-romania-orthodox"
+        },
+        {
+          "label": "2019",
+          "text": "Pope Francis beatifies seven Greek Catholic bishops who suffered and died for their faith.",
+          "topics": ["persecution"],
+          "source": "vatican-blaj"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Romania had about 19.1 million Christians in 2020, down from about 20.3 million in 2010, as the whole population shrank.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 98.5% of Romania’s people in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 96.3% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "A Pew survey found that 86% of Romanian adults were Orthodox.",
+          "topics": ["growth"],
+          "source": "pew-eastern-europe-affiliation"
+        },
+        {
+          "text": "In the same survey, 95% of Romanian adults said they believed in God.",
+          "topics": ["worship"],
+          "source": "pew-eastern-europe",
+          "moment": {
+            "prayer": 4,
+            "photo": "iasi-saint-paraskeva"
+          }
+        },
+        {
+          "text": "Romania was the only country in that study where most Orthodox Christians, 62%, wanted unity with the Catholic Church.",
+          "topics": ["unity"],
+          "source": "pew-orthodox"
+        },
+        {
+          "text": "Thousands of monks and nuns were driven out and their monasteries closed under communism.",
+          "topics": ["persecution"],
+          "source": "wcc-romania-orthodox",
+          "moment": {
+            "prayer": 4,
+            "photo": "sinaia-monastery"
+          }
+        },
+        {
+          "text": "In prison, Bishop Iuliu Hossu said God had sent them there “to offer forgiveness and to pray for the conversion of all”.",
+          "topics": ["persecution"],
+          "source": "vatican-blaj",
+          "moment": {
+            "prayer": 0,
+            "photo": "comana-monastery"
+          }
+        },
+        {
+          "text": "The German-speaking Lutheran church had 190,000 members in 1945 and has about 14,000 now.",
+          "topics": ["growth"],
+          "source": "wcc-romania-lutheran"
+        },
+        {
+          "text": "There are Pentecostal, Baptist and Adventist churches, and an evangelical church among Roma people.",
+          "topics": ["growth"],
+          "source": "wcc-romania",
+          "moment": {
+            "prayer": 3,
+            "photo": "mirsid-pentecostal-church"
+          }
+        },
+        {
+          "text": "In 2019 Pope Francis asked Roma people for forgiveness for the wrongs done to them.",
+          "topics": ["peace"],
+          "source": "vatican-romania-roma"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "The faith of the martyrs",
+          "text": "Thank God for believers who forgave those who jailed them. Pray that their example is not forgotten.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Families divided by work",
+          "text": "Pray for parents who work abroad and the children and grandparents who wait for them.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Roma people",
+          "text": "Pray for an end to prejudice, and for Roma churches and leaders.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Unity",
+          "text": "Pray for trust between Orthodox, Catholic and Protestant Christians.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Monasteries and parishes",
+          "text": "Pray for monks, nuns and priests, that they lead people deeper in prayer.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Neighbours at war",
+          "text": "Pray for refugees from Ukraine, and for churches that care for them.",
+          "topics": ["care", "peace"]
+        },
+        {
+          "title": "Village churches",
+          "text": "Pray for villages that grow smaller each year, and for those who serve them.",
+          "topics": ["care"]
+        }
+      ]
+    }
+  }
+}

@@ -10,7 +10,7 @@ test('a reader goes from the home page to a country and compares it', async ({ p
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
 	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
 	await page.getByRole('button', { name: 'Pressure on Christians' }).click();
-	await expect(page.getByText('No score', { exact: true })).toHaveCount(18);
+	await expect(page.getByText('No score', { exact: true })).toHaveCount(47);
 });
 
 test('draft news stays off the page', async ({ page }) => {
@@ -235,10 +235,10 @@ test('a reader finds a country in the prayer calendar and opens its day', async 
 	await expect(page.locator('main li')).toHaveCount(199);
 	// Unfinished lists and single days stay out of Google.
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
-	await page.getByRole('link', { name: 'Netherlands' }).click();
+	await page.getByRole('link', { name: 'Bahamas' }).click();
 	await expect(page).toHaveURL(/\/pray\?day=20\d\d-\d\d-\d\d$/);
-	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pray for the Netherlands');
-	await expect(page.getByRole('link', { name: 'About the Netherlands' })).toHaveCount(0);
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pray for the Bahamas');
+	await expect(page.getByRole('link', { name: 'About the Bahamas' })).toHaveCount(0);
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
 	// Kiribati is the hardest to place: tiny islands on both edges of the map.
 	await page.goto('/pray/calendar');
@@ -432,7 +432,7 @@ test('a reader browses by region, opens one, and goes on to a country and the ne
 	await expect(groups).toHaveCount(19);
 	// Every country is in a group. One with no page yet opens its day of prayer.
 	await expect(groups.locator('li a')).toHaveCount(199);
-	await expect(page.getByRole('link', { name: 'Senegal' })).toHaveAttribute('href', /\/pray\?day=/);
+	await expect(page.getByRole('link', { name: 'Benin' })).toHaveAttribute('href', /\/pray\?day=/);
 	await page.getByRole('link', { name: 'West Africa' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('West Africa');
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
@@ -461,9 +461,9 @@ test('countries can be grouped by tradition, size and need, and the last leads t
 	await ways.getByRole('link', { name: 'Need' }).click();
 	await expect(group('All three').getByRole('link', { name: 'Nigeria' })).toBeVisible();
 	await page.goto('/countries?by=nonsense');
-	await expect(page.locator('main li h2').first()).toHaveText('Armenia');
-	await page.goto('/countries/yemen');
-	await expect(page.getByRole('link', { name: 'Next: Armenia' })).toBeVisible();
+	await expect(page.locator('main li h2').first()).toHaveText('Argentina');
+	await page.goto('/countries/zimbabwe');
+	await expect(page.getByRole('link', { name: 'Next: Argentina' })).toBeVisible();
 	await page.goto('/countries/nigeria/history');
 	await page.getByRole('link', { name: /^Next:/ }).click();
 	await expect(page).toHaveURL(/\/history$/);

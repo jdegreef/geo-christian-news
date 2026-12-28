@@ -1,0 +1,255 @@
+{
+  "iso2": "SG",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 1100000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 18.8,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 18.8,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 18.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 15.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 16.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 6111175,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 11.7,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 100,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 97.4,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2021,
+      "value": 97.7,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 83.3,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Singapore",
+      "other_names": ["Singaporean", "Singaporeans"],
+      "headline": "Many faiths in one city, and a church that keeps growing",
+      "summary": "Almost one in five people in Singapore is Christian. Many came to faith as adults, in a city where Buddhists, Muslims, Christians and Hindus live close together.",
+      "history": [
+        {
+          "label": "1552",
+          "text": "Francis Xavier stops here for the last time, on his way to China.",
+          "topics": ["mission"],
+          "source": "vatican-singapore-2024"
+        },
+        {
+          "label": "1819",
+          "text": "The British official Stamford Raffles founds modern Singapore. A Catholic priest settles two years later.",
+          "topics": ["mission"],
+          "source": "vatican-singapore-1986"
+        },
+        {
+          "label": "1886",
+          "text": "Methodists open a mission and a school. Many more schools follow.",
+          "topics": ["mission", "care"],
+          "source": "wcc-singapore-methodist"
+        },
+        {
+          "label": "1942–1945",
+          "text": "Japan occupies Singapore in the Second World War.",
+          "topics": ["peace"],
+          "source": "wcc-singapore"
+        },
+        {
+          "label": "1965",
+          "text": "Singapore becomes an independent country.",
+          "source": "wcc-singapore"
+        },
+        {
+          "label": "1972",
+          "text": "The Catholic Church makes Singapore an archdiocese of its own.",
+          "source": "vatican-singapore-1986"
+        },
+        {
+          "label": "1974",
+          "text": "The National Council of Churches of Singapore is founded.",
+          "topics": ["unity"],
+          "source": "wcc-singapore-council"
+        },
+        {
+          "label": "1976",
+          "text": "The Methodist Church in Singapore becomes separate from the church in Malaysia.",
+          "source": "wcc-singapore-methodist"
+        },
+        {
+          "label": "1991",
+          "text": "A new law on religious harmony sets limits on how faiths may act in public.",
+          "topics": ["neighbours"],
+          "source": "wcc-singapore"
+        },
+        {
+          "label": "2024",
+          "text": "Pope Francis visits and praises the harmony between Singapore’s peoples and faiths.",
+          "topics": ["neighbours"],
+          "source": "vatican-singapore-authorities"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Singapore had about 1.1 million Christians in 2020, up from about 930,000 in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 18.8% of Singapore’s people in 2020, a little more than in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to stay at 18.8% of the population in 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Nearly half of Christians in Singapore, 47%, were raised in another religion or in none.",
+          "topics": ["growth"],
+          "source": "pew-switching-christianity",
+          "moment": {
+            "prayer": 0,
+            "photo": "saint-josephs-church"
+          }
+        },
+        {
+          "text": "Singapore is by some measures the most religiously diverse society in the world.",
+          "topics": ["neighbours"],
+          "source": "pew-southeast-asia",
+          "moment": {
+            "prayer": 1,
+            "photo": "armenian-church"
+          }
+        },
+        {
+          "text": "In a Pew survey, 56% of adults said having many religions and cultures makes the country a better place.",
+          "topics": ["neighbours"],
+          "source": "pew-southeast-asia"
+        },
+        {
+          "text": "Nine in ten Christian parents in Singapore are raising their children as Christians.",
+          "topics": ["growth"],
+          "source": "pew-southeast-asia"
+        },
+        {
+          "text": "The Methodist Church is the largest Protestant church in Singapore. It worships in Chinese, Tamil and English.",
+          "topics": ["growth", "worship"],
+          "source": "wcc-singapore-methodist",
+          "moment": {
+            "prayer": 0,
+            "photo": "tamil-methodist-church"
+          }
+        },
+        {
+          "text": "Methodists run 15 schools with more than 22,000 students, and homes for older people.",
+          "topics": ["care"],
+          "source": "wcc-singapore-methodist"
+        },
+        {
+          "text": "Indian Christians have Mar Thoma and Orthodox Syrian churches in the city.",
+          "topics": ["growth"],
+          "source": "wcc-singapore"
+        },
+        {
+          "text": "Anglicans, Lutherans, Methodists, Presbyterians and others belong to the National Council of Churches.",
+          "topics": ["unity"],
+          "source": "wcc-singapore-council",
+          "moment": {
+            "prayer": 4,
+            "photo": "saint-andrews-inside"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "New believers",
+          "text": "Thank God for all who have come to faith. Pray for peace with family members who believe differently.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Good neighbours",
+          "text": "Pray that people of many faiths keep living together in peace and respect.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Busy lives",
+          "text": "Pray for Christians under pressure at school and work, that they make time for God.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Workers from abroad",
+          "text": "Pray for migrant workers far from home, and for churches that befriend them.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Churches that send",
+          "text": "Pray for missionaries sent from Singapore to other parts of Asia.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "Older people",
+          "text": "Pray for older people who live alone, and for the homes and helpers that care for them.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Wise use of wealth",
+          "text": "Pray that churches in a rich city are generous and humble.",
+          "topics": ["peace"]
+        }
+      ]
+    }
+  }
+}

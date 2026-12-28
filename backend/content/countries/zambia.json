@@ -1,0 +1,254 @@
+{
+  "iso2": "ZM",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 18700000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 98.3,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 98.1,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 97.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 0.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 0.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 21913874,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 41.0,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 45.9,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 29.7,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2024,
+      "value": 71.8,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 66.5,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Zambia",
+      "other_names": ["Zambian", "Zambians"],
+      "headline": "A nation where almost everyone is Christian",
+      "summary": "About 98 in 100 Zambians are Christian, one of the highest shares in the world. Zambia’s president declared it a Christian nation in 1991, and churches still discuss what that should mean.",
+      "history": [
+        {
+          "label": "16th and 17th centuries",
+          "text": "Portuguese missionaries come, but their work does not last.",
+          "topics": ["mission"],
+          "source": "vatican-kitwe-1989"
+        },
+        {
+          "label": "1888",
+          "text": "James Hemans, a Jamaican teacher, arrives near Lake Tanganyika with the London Missionary Society.",
+          "topics": ["mission"],
+          "source": "dacb-hemans"
+        },
+        {
+          "label": "1891",
+          "text": "The White Fathers open the first Catholic parish.",
+          "topics": ["mission"],
+          "source": "vatican-lusaka-1989"
+        },
+        {
+          "label": "1899",
+          "text": "A mission is founded at Chilubula, in Bemba country.",
+          "topics": ["mission"],
+          "source": "dacb-dupont"
+        },
+        {
+          "label": "1945",
+          "text": "Churches form a Christian council.",
+          "topics": ["unity"],
+          "source": "wcc-zambia-council"
+        },
+        {
+          "label": "1953",
+          "text": "Alice Lenshina has a vision and begins a movement in the north-east.",
+          "source": "dacb-lenshina"
+        },
+        {
+          "label": "1964",
+          "text": "Zambia becomes independent. More than 700 people die when the new government puts down Lenshina’s church.",
+          "topics": ["peace"],
+          "source": "dacb-lenshina"
+        },
+        {
+          "label": "1965",
+          "text": "Several Protestant churches join as the United Church of Zambia.",
+          "topics": ["unity"],
+          "source": "wcc-zambia-united"
+        },
+        {
+          "label": "1966",
+          "text": "The Reformed Church in Zambia becomes self-governing.",
+          "source": "wcc-zambia-reformed"
+        },
+        {
+          "label": "1989",
+          "text": "Pope John Paul II visits Kitwe and Lusaka.",
+          "source": "vatican-lusaka-1989"
+        },
+        {
+          "label": "1991",
+          "text": "The president declares Zambia a Christian nation.",
+          "source": "wcc-zambia"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Zambia had about 19 million Christians in 2020, up from about 14 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 98.3% of Zambia’s people in 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 98.1% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "The United Church of Zambia grew partly from the mining towns of the Copperbelt. Workers from different churches began to worship together there.",
+          "topics": ["unity", "worship"],
+          "source": "wcc-zambia-united",
+          "moment": {
+            "prayer": 5,
+            "photo": "lusaka-cathedral-inside"
+          }
+        },
+        {
+          "text": "The United Church is the largest Protestant church in Zambia. The Catholic Church is the largest of all.",
+          "source": "wcc-zambia-united",
+          "moment": {
+            "prayer": 0,
+            "photo": "lusaka-cathedral-outside"
+          }
+        },
+        {
+          "text": "James Hemans was the first Black missionary the London Missionary Society sent to Central Africa. White colleagues treated him badly, but local people trusted him.",
+          "topics": ["mission"],
+          "source": "dacb-hemans"
+        },
+        {
+          "text": "African evangelists and teachers did much to spread the Reformed Church in Zambia.",
+          "topics": ["mission"],
+          "source": "wcc-zambia-reformed",
+          "moment": {
+            "prayer": 4,
+            "photo": "brick-village-church"
+          }
+        },
+        {
+          "text": "Justo Mwale college began by training pastors for one church. It now trains them for many churches and countries.",
+          "topics": ["mission"],
+          "source": "wcc-zambia-reformed",
+          "moment": {
+            "prayer": 4,
+            "photo": "lusaka-dean-greeting"
+          }
+        },
+        {
+          "text": "Churches in Zambia have not all agreed about calling the country a Christian nation.",
+          "source": "wcc-zambia"
+        },
+        {
+          "text": "In 2000, about 35% of Zambia’s Christians were estimated to be Evangelical or Pentecostal.",
+          "topics": ["worship"],
+          "source": "wcc-zambia"
+        },
+        {
+          "text": "About four in ten people in Zambia are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Pray that a country called Christian would be known for love, honesty and mercy."
+        },
+        {
+          "title": "For daily bread",
+          "text": "Many families are poor, above all in the countryside. Pray for rain, work and fair pay.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For miners and their families",
+          "text": "Pray for safe work in the Copperbelt, and for clean water and land.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For the sick",
+          "text": "Pray for church hospitals and health workers, and for people living with HIV.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For pastors",
+          "text": "Pray for good training and sound teaching.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "For unity",
+          "text": "Pray for churches old and new to listen to one another.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "For children and young people",
+          "text": "Pray for schools, safe homes and a faith of their own."
+        }
+      ]
+    }
+  }
+}

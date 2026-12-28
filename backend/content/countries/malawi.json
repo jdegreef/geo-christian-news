@@ -1,0 +1,252 @@
+{
+  "iso2": "MW",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 17100000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 87.4,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 84.6,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 86.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 11.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 11.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 22216120,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 40.1,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 17.6,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 19.0,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2024,
+      "value": 74.9,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 67.6,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Malawi",
+      "other_names": ["Malawian", "Malawians"],
+      "headline": "The warm heart of a teaching church",
+      "summary": "Nearly nine in ten Malawians are Christian. Mission schools shaped the country, African evangelists carried the gospel from village to village, and churches have spoken up for freedom.",
+      "history": [
+        {
+          "label": "1875",
+          "text": "The Livingstonia Mission arrives from Scotland. William Koyi, a South African, soon joins it.",
+          "topics": ["mission"],
+          "source": "dacb-laws"
+        },
+        {
+          "label": "1889",
+          "text": "The first Catholic missionaries arrive at Mponda, near Lake Malawi.",
+          "topics": ["mission"],
+          "source": "vatican-blantyre-1989"
+        },
+        {
+          "label": "1891",
+          "text": "Robert Laws begins the Overtoun Institution, which trains teachers for a wide network of schools.",
+          "topics": ["care"],
+          "source": "dacb-laws"
+        },
+        {
+          "label": "1909",
+          "text": "Leonard Kamungu becomes the first Chewa Anglican priest.",
+          "topics": ["mission"],
+          "source": "dacb-kamungu"
+        },
+        {
+          "label": "1911",
+          "text": "Harry Matecheta is ordained, the first African minister of the Blantyre Mission.",
+          "topics": ["mission"],
+          "source": "dacb-matecheta"
+        },
+        {
+          "label": "1915",
+          "text": "John Chilembwe, a Baptist pastor, leads a rising against colonial rule. It is crushed.",
+          "topics": ["peace"],
+          "source": "dacb-domingo"
+        },
+        {
+          "label": "1924",
+          "text": "Presbyterian missions join in the Church of Central Africa Presbyterian.",
+          "topics": ["unity"],
+          "source": "dacb-laws"
+        },
+        {
+          "label": "1964",
+          "text": "Malawi becomes independent.",
+          "source": "wcc-malawi"
+        },
+        {
+          "label": "1989",
+          "text": "Pope John Paul II visits as Catholics mark a hundred years in Malawi.",
+          "source": "vatican-blantyre-1989"
+        },
+        {
+          "label": "1992",
+          "text": "Catholic bishops speak out against one-party rule in a letter for Lent. It helps to bring in multi-party democracy.",
+          "topics": ["peace"],
+          "source": "vatican-news-malawi"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Malawi had about 17 million Christians in 2020, up from about 13 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 87.4% of Malawi’s people in 2020, and Muslims were 11.6%.",
+          "topics": ["neighbours"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 84.6% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "By 1901 the Livingstonia Mission had more schools than all the other missions in Malawi and Zambia put together.",
+          "topics": ["care", "mission"],
+          "source": "dacb-laws",
+          "moment": {
+            "prayer": 2,
+            "photo": "likoma-cathedral"
+          }
+        },
+        {
+          "text": "William Koyi, from South Africa, won the trust of the Ngoni people. He spoke their language when no other missionary could.",
+          "topics": ["mission"],
+          "source": "dacb-koyi",
+          "moment": {
+            "prayer": 0,
+            "photo": "likoma-round-chapel"
+          }
+        },
+        {
+          "text": "Leonard Kamungu went on to begin a mission at Msoro, in what is now Zambia. Anglicans there still honour him.",
+          "topics": ["mission"],
+          "source": "dacb-kamungu"
+        },
+        {
+          "text": "The bishops’ letter of 1992 was the first public criticism of President Banda inside Malawi.",
+          "topics": ["peace"],
+          "source": "vatican-news-malawi"
+        },
+        {
+          "text": "The Blantyre Synod of the Presbyterian church has about 1.8 million members in 800 congregations.",
+          "source": "wcc-malawi-blantyre",
+          "moment": {
+            "prayer": 0,
+            "photo": "nkhoma-church"
+          }
+        },
+        {
+          "text": "The Catholic Church is the largest church in Malawi, followed by the Presbyterians.",
+          "source": "wcc-malawi",
+          "moment": {
+            "prayer": 4,
+            "photo": "limbe-cathedral"
+          }
+        },
+        {
+          "text": "John Chilembwe’s schools had about 1,000 pupils and 800 adult learners by 1912.",
+          "topics": ["care"],
+          "source": "dacb-chilembwe"
+        },
+        {
+          "text": "Four in ten people in Malawi are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for the African evangelists who carried the gospel on foot. Pray for new workers like them.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "For enough to eat",
+          "text": "Most families depend on what they grow. Pray for rain, good harvests and fair prices.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For schools",
+          "text": "Pray for teachers and pupils, and for girls who want to stay in school.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For the sick",
+          "text": "Pray for people living with HIV, and for church clinics and hospitals.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For Muslim neighbours",
+          "text": "Pray for good friendship between Christians and Muslims, above all by the lake.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for honest government, and for churches that speak the truth with love.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For young people",
+          "text": "Pray for a strong faith, good work and wise choices."
+        }
+      ]
+    }
+  }
+}
