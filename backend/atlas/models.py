@@ -362,6 +362,7 @@ class Guide(models.Model):
         START = "start", "Where to start"
         TRADITION = "tradition", "Tradition"
         QUESTION = "question", "Big question"
+        PRACTICAL = "practical", "Practical help"
         HEADLINE = "headline", "Behind the headline"
         STORIES = "stories", "People and movements"
 
@@ -506,6 +507,9 @@ class Article(models.Model):
         PLACE = "place", "Place"
         BIBLE = "bible", "Bible translation"
         SOCIETY = "society", "Mission society"
+        CITY = "city", "City"
+        BUILDING = "building", "Church building"
+        SUNDAY = "sunday", "A Sunday with one church"
 
     key = models.SlugField()
     language = models.CharField(max_length=10)
@@ -524,6 +528,9 @@ class Article(models.Model):
     )
     photo = models.CharField(
         max_length=100, blank=True, help_text='A photo we hold, as "ghana/kumasi-wesley".'
+    )
+    gallery = models.JSONField(
+        default=list, blank=True, help_text="Further photos we hold, shown together on the page."
     )
     finished = models.BooleanField(
         default=False, help_text="Search engines may list this page. Set in its content file."

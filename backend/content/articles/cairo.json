@@ -1,0 +1,108 @@
+{
+  "kind": "city",
+  "year": 970,
+  "countries": [
+    "egypt"
+  ],
+  "tradition": "oriental-orthodox",
+  "photo": "egypt/cairo-hanging-church",
+  "gallery": [
+    "egypt/coptic-cairo-church-interior",
+    "egypt/cairo-st-marks-cathedral",
+    "egypt/cairo-azbakeya-chapel",
+    "egypt/cairo-cave-church"
+  ],
+  "languages": {
+    "en": {
+      "title": "Cairo",
+      "names": [],
+      "summary": "One of the great cities of Islam is also home to the largest Christian community in the Middle East.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "People",
+          "text": "About 25.6 million in 2025, by the United Nations’ count of the whole built-up area",
+          "sources": [
+            "un-cities-2025"
+          ]
+        },
+        {
+          "label": "Old city",
+          "text": "Founded in the 10th century, one of the world’s oldest Islamic cities",
+          "sources": [
+            "unesco-cairo"
+          ]
+        },
+        {
+          "label": "Seat of",
+          "text": "The Coptic Orthodox pope, with Alexandria",
+          "sources": [
+            "wcc-coptic"
+          ]
+        },
+        {
+          "label": "Largest Protestant church",
+          "text": "Kasr El Dobara, near Tahrir Square",
+          "sources": [
+            "ct-kasr-el-dobara"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "An old church in a Muslim city",
+          "passages": [
+            {
+              "text": "The Copts trace their church to Saint Mark the Evangelist. Arab rule began in 642. Since then long stretches of peace have been broken by persecution.",
+              "sources": [
+                "wcc-coptic"
+              ]
+            },
+            {
+              "text": "The Coptic Church is the largest Christian community in the Middle East. It still prays partly in Coptic, the last form of the language of ancient Egypt, with Arabic printed beside it.",
+              "sources": [
+                "wcc-coptic"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "On the edge of the city",
+          "passages": [
+            {
+              "text": "Christians from Upper Egypt who collected Cairo’s rubbish settled under the Mokattam cliffs with no church and no priest. A printer who came to visit became their priest, and their church is in a cave.",
+              "sources": [
+                "ct-samaan",
+                "ru-cave-church"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In the revolution",
+          "passages": [
+            {
+              "text": "When crowds filled Tahrir Square in 2011, the Presbyterian church of Kasr El Dobara nearby opened its doors to injured protesters and people who needed shelter.",
+              "sources": [
+                "ct-kasr-el-dobara"
+              ]
+            },
+            {
+              "text": "That October soldiers fired on or ran over a crowd of mostly Coptic protesters, and at least two dozen people died. Human Rights Watch called for an independent inquiry.",
+              "sources": [
+                "hrw-egypt-2016",
+                "hrw-egypt-2011"
+              ]
+            },
+            {
+              "text": "In 2017 Pope Francis came to Cairo to visit the Coptic pope, Tawadros II.",
+              "sources": [
+                "vatican-tawadros"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

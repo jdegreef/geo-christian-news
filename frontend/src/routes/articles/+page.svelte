@@ -11,6 +11,9 @@
 			{ id: 'church', text: m.articles_churches() },
 			{ id: 'event', text: m.articles_events() },
 			{ id: 'place', text: m.articles_places() },
+			{ id: 'city', text: m.cities() },
+			{ id: 'building', text: m.buildings() },
+			{ id: 'sunday', text: m.sundays() },
 			{ id: 'bible', text: m.articles_bibles() },
 			{ id: 'society', text: m.articles_societies() }
 		]

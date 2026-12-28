@@ -9,6 +9,7 @@
 	let { data } = $props();
 	const start = $derived(data.guides.find((g) => g.kind === 'start'));
 	const traditions = $derived(data.guides.filter((g) => g.kind === 'tradition'));
+	const practical = $derived(data.guides.filter((g) => g.kind === 'practical'));
 	const stories = $derived(data.guides.filter((g) => g.kind === 'stories'));
 	const questions = $derived(data.guides.filter((g) => g.kind === 'question'));
 </script>
@@ -66,6 +67,20 @@
 				</div>
 			</div>
 			<PictureCards guides={questions} />
+		</div>
+	</section>
+{/if}
+
+{#if practical.length}
+	<section class="section" id="practical">
+		<div class="col">
+			<div class="section-head">
+				<div>
+					<h2>{m.guides_practical()}</h2>
+					<p class="muted">{m.guides_practical_intro()}</p>
+				</div>
+			</div>
+			<PictureCards guides={practical} />
 		</div>
 	</section>
 {/if}

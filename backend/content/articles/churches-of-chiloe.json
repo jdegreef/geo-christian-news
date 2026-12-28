@@ -1,0 +1,76 @@
+{
+  "kind": "building",
+  "year": 1608,
+  "countries": [
+    "chile"
+  ],
+  "tradition": "catholic",
+  "photo": "chile/castro-san-francisco",
+  "languages": {
+    "en": {
+      "title": "The wooden churches of Chiloé",
+      "names": [],
+      "summary": "On islands off the coast of Chile, farmers and fishermen built churches the way they built boats.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "The Chiloé islands, off southern Chile",
+          "sources": [
+            "unesco-chiloe"
+          ]
+        },
+        {
+          "label": "How many",
+          "text": "About 70, of which 16 are on the World Heritage List",
+          "sources": [
+            "unesco-chiloe"
+          ]
+        },
+        {
+          "label": "Pictured",
+          "text": "Saint Francis Church in Castro, one of the 16",
+          "sources": [
+            "unesco-chiloe"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A mission that travelled in circles",
+          "passages": [
+            {
+              "text": "Jesuits arrived in 1608. Each year they toured the islands, and stayed a few days at each church. For the rest of the year a trained local layperson looked after the people.",
+              "sources": [
+                "unesco-chiloe"
+              ]
+            },
+            {
+              "text": "Franciscans later carried on the same work.",
+              "sources": [
+                "unesco-chiloe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Built like boats",
+          "passages": [
+            {
+              "text": "The people of Chiloé knew wood, and how to join it for the sea. The towers and roofs of their churches show it.",
+              "sources": [
+                "unesco-chiloe"
+              ]
+            },
+            {
+              "text": "The churches stand on high ground, where sailors could see them and floods could not reach. The minga, unpaid work that neighbours do together, is part of the bond between the islanders and their churches.",
+              "sources": [
+                "unesco-chiloe"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

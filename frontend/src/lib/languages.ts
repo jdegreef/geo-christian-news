@@ -1,6 +1,7 @@
 import { SHOW_UNCHECKED_LANGUAGES } from '$app/env/public';
 import { page } from '$app/state';
 import { locales, type Locale } from '#lib/paraglide/runtime.js';
+import { COLLECTIONS } from '#lib/collections.ts';
 import { LISTED_LANGUAGES } from '#lib/site.ts';
 
 /** Each language by its own name, as the menu shows it. */
@@ -16,6 +17,8 @@ const NOT_YET: Partial<Record<Locale, string[]>> = {
 	fr: [
 		'/guides',
 		'/articles',
+		'/[collection=collection]',
+		...COLLECTIONS.map((c) => c.path),
 		'/family-tree',
 		'/children',
 		'/learn',

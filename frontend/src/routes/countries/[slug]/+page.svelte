@@ -206,7 +206,7 @@
 	<section id="photos" class="section">
 		<div class="col">
 			<div class="section-head"><h2>{m.gallery()}</h2></div>
-			<Gallery photos={gallery} {folder} label={m.gallery()} />
+			<Gallery photos={gallery} label={m.gallery()} />
 		</div>
 	</section>
 {/if}

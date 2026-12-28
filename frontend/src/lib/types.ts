@@ -401,7 +401,7 @@ export interface Titled {
 /** A page that explains the world church, as a list of guides shows it. */
 export interface GuideCard {
 	key: string;
-	kind: 'start' | 'tradition' | 'question' | 'stories' | 'headline';
+	kind: 'start' | 'tradition' | 'question' | 'practical' | 'stories' | 'headline';
 	title: string;
 	/** For a question, the short answer. */
 	summary: string;
@@ -449,17 +449,24 @@ export interface Branch {
 
 /** An article, as a list of articles shows it. */
 export interface ArticleCard extends Titled {
-	kind: 'person' | 'church' | 'event' | 'place' | 'bible' | 'society';
+	kind:
+		'person' | 'church' | 'event' | 'place' | 'bible' | 'society' | 'city' | 'building' | 'sunday';
 	summary: string;
 	/** Search engines may list the page. */
 	finished: boolean;
 	photo: Photo | null;
 }
 
-export interface Article extends ArticleCard {
-	languages: Languages;
-	facts: { label: string; text: string; sources: Source[] }[];
+/** A city, church building or Sunday, as the page that lists its kind shows it. */
+export interface PlacedArticle extends ArticleCard {
 	countries: Place[];
+}
+
+export interface Article extends PlacedArticle {
+	languages: Languages;
+	/** Further photos, shown together. */
+	gallery: Photo[];
+	facts: { label: string; text: string; sources: Source[] }[];
 	/** The guide to its family of churches. */
 	tradition: Titled | null;
 	/** Those it names who have an article of their own. */

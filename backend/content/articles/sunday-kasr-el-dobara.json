@@ -1,0 +1,102 @@
+{
+  "kind": "sunday",
+  "year": 1950,
+  "countries": [
+    "egypt"
+  ],
+  "tradition": "reformed",
+  "photo": "egypt/cairo-kasr-el-dobara-church",
+  "languages": {
+    "en": {
+      "title": "Worship at Kasr El Dobara, Cairo",
+      "names": [
+        "Kasr El Dobara"
+      ],
+      "summary": "Nine services a week, and broadcasts that reach people in places where churches are tightly restricted.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "How we know",
+          "text": "Ed Stetzer, an American writer on mission, visited in February 2026",
+          "sources": [
+            "biola-kasr-el-dobara"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Evangelical Presbyterian",
+          "sources": [
+            "ct-kasr-el-dobara"
+          ]
+        },
+        {
+          "label": "Attendance",
+          "text": "About 12,000 people a week, in nine services",
+          "sources": [
+            "biola-kasr-el-dobara"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "Near Tahrir Square, Cairo",
+          "sources": [
+            "ct-kasr-el-dobara"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Together, and at home",
+          "passages": [
+            {
+              "text": "The church holds nine services through the week, and about 12,000 people come in all. The visitor called it the largest church in the Arabic-speaking world.",
+              "sources": [
+                "biola-kasr-el-dobara"
+              ]
+            },
+            {
+              "text": "The services are also broadcast across the Middle East, and are followed in places where churches are tightly restricted. The senior pastor, Sameh Maurice, said that since the pandemic many people in Cairo have stayed at home to watch too, and he is sorry about it.",
+              "sources": [
+                "biola-kasr-el-dobara"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "During the week",
+          "passages": [
+            {
+              "text": "The pastor puts small groups at the centre. Without them, he said, a church will not grow or have true disciples. Other churches now come here to learn how to run them.",
+              "sources": [
+                "biola-kasr-el-dobara"
+              ]
+            },
+            {
+              "text": "The congregation had recently spent 21 days in prayer. It gives 30% of its income to mission.",
+              "sources": [
+                "biola-kasr-el-dobara"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Good neighbours",
+          "passages": [
+            {
+              "text": "In the revolution of 2011 the church took in injured protesters and people who needed shelter.",
+              "sources": [
+                "ct-kasr-el-dobara"
+              ]
+            },
+            {
+              "text": "Orthodox, Catholic and Anglican leaders came to the memorial service of an earlier pastor, Menes Abdul Noor, in 2015. So did a representative of Al-Azhar, the great centre of Sunni learning.",
+              "sources": [
+                "ct-kasr-el-dobara"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

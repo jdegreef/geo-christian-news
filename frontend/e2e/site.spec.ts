@@ -378,6 +378,22 @@ test('a reader finds a country in the prayer calendar and opens its day', async 
 	await expect(page.getByText(', today').first()).toBeVisible();
 });
 
+test('a reader goes from a list of great churches to one of them and back', async ({ page }) => {
+	for (const path of ['/cities', '/great-churches', '/sundays', '/guides/mission-trips']) {
+		await page.goto(path);
+		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
+	}
+	await page.goto('/great-churches');
+	await page.getByRole('link', { name: 'The cave church of Saint Simon' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText(
+		'The cave church of Saint Simon'
+	);
+	await expect(page.getByRole('region', { name: 'Photos' }).getByRole('img')).toHaveCount(1);
+	await page.getByRole('link', { name: 'All church buildings' }).click();
+	await expect(page).toHaveURL(/\/great-churches$/);
+	expect((await page.goto('/fr/cities'))?.status()).toBe(200);
+});
+
 test('a comparison keeps the chosen countries in its address', async ({ page }) => {
 	await page.goto('/compare?c=ghana,kenya');
 	const columns = page.locator('thead th');
