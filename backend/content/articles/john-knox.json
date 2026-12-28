@@ -1,0 +1,145 @@
+{
+  "kind": "person",
+  "year": 1514,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/john-knox-haddington",
+  "languages": {
+    "en": {
+      "title": "John Knox",
+      "summary": "The Scottish preacher who rowed as a galley slave, learned from Calvin, and helped to make Scotland Presbyterian.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1514, Haddington, Scotland",
+          "sources": [
+            "ct-knox"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Minister in Edinburgh",
+          "sources": [
+            "ct-knox"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Leading the Reformation in Scotland",
+          "sources": [
+            "ct-knox"
+          ]
+        },
+        {
+          "label": "Wrote",
+          "text": "The First Blast of the Trumpet, and a history of the Reformation in Scotland",
+          "sources": [
+            "ct-knox"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The bodyguard",
+          "passages": [
+            {
+              "text": "Knox trained as a priest and worked as a tutor. In the early 1540s he was won over to the reformers, and became a bodyguard to a fiery preacher, George Wishart.",
+              "sources": [
+                "ct-knox"
+              ]
+            },
+            {
+              "text": "Scotland’s church was rich and unloved. It owned more than half of the land and buildings, and Cardinal Beaton, who led it, had ten children. In 1546 Beaton had Wishart burned. A band of Protestant nobles then broke into the cardinal’s castle at St Andrews and murdered him. Knox had no part in the killing, but he approved of it, and later joined the men inside.",
+              "sources": [
+                "ct-knox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Called by surprise",
+          "passages": [
+            {
+              "text": "One Sunday in the castle the preacher turned to Knox and, before everyone, asked him to take up the work. The people agreed. Knox was shaken and wept. He refused at first, then came to believe that God had called him.",
+              "sources": [
+                "ct-knox"
+              ]
+            },
+            {
+              "text": "It did not last. In 1547 the castle fell to its attackers, and Knox was sent to row in the galleys as a slave. He was there for 19 months.",
+              "sources": [
+                "ct-knox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Exile",
+          "passages": [
+            {
+              "text": "Freed, he preached in England until the Catholic Queen Mary came to the throne. Then he fled to the Continent. In Geneva he met John Calvin, and found the kind of church he wanted for Scotland.",
+              "sources": [
+                "ct-knox"
+              ]
+            },
+            {
+              "text": "There he wrote his most notorious book, The First Blast of the Trumpet Against the Monstrous Regiment of Women. “Regiment” meant rule. He argued that it was against nature for a woman to govern a kingdom. He also taught that ordinary people had a duty to rise up against unjust rulers.",
+              "sources": [
+                "ct-knox",
+                "knox-first-blast"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Scotland turns",
+          "passages": [
+            {
+              "text": "Knox came home in 1559. His sermon at Perth against idols set off a riot, in which altars were broken and religious houses wrecked. War followed between the Protestant lords, helped by England, and the crown’s side, helped by France.",
+              "sources": [
+                "ct-knox"
+              ]
+            },
+            {
+              "text": "In 1560 the foreign armies agreed to leave. Parliament asked Knox and five others to write a statement of faith for the nation. Their work gave Scotland a church shaped by Calvin’s teaching, and led by ministers and elders.",
+              "sources": [
+                "ct-knox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In the pulpit",
+          "passages": [
+            {
+              "text": "Knox was minister of the main church in Edinburgh. He would explain a Bible passage calmly for half an hour, and then turn to the news of the day and pound the pulpit. One man who was trying to take notes shook so much that he could not hold his pen.",
+              "sources": [
+                "ct-knox"
+              ]
+            },
+            {
+              "text": "Someone who stood by his grave said that here lay a man who had never flattered or feared anyone.",
+              "sources": [
+                "ct-knox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he left",
+          "passages": [
+            {
+              "text": "Presbyterian churches around the world count him among their founders. Few of the reformers are so hard to judge, for his courage and his violence came from the same certainty.",
+              "sources": [
+                "ct-knox"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

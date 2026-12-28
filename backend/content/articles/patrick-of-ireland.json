@@ -1,0 +1,171 @@
+{
+  "kind": "person",
+  "year": 400,
+  "countries": [
+    "ireland"
+  ],
+  "tradition": "",
+  "photo": "archive/patrick-preaching",
+  "languages": {
+    "en": {
+      "title": "Patrick of Ireland",
+      "names": [
+        "Saint Patrick"
+      ],
+      "summary": "The British boy who was sold into slavery in Ireland, escaped, and chose to go back and tell the Irish about Christ.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Lived",
+          "text": "In the 400s",
+          "sources": [
+            "patrick-confession"
+          ]
+        },
+        {
+          "label": "Born",
+          "text": "In Britain, at a place he calls Bannavem Taburniae",
+          "sources": [
+            "patrick-confession"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Missionary bishop in Ireland",
+          "sources": [
+            "patrick-confession"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "His Confession, written in his own words in old age",
+          "sources": [
+            "patrick-confession"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "In his own words",
+          "passages": [
+            {
+              "text": "Almost everything we can be sure of about Patrick comes from Patrick. Near the end of his life he wrote a short account of himself, the Confession. It begins by calling its author a sinner and a simple countryman, the least of all believers.",
+              "sources": [
+                "patrick-confession"
+              ]
+            },
+            {
+              "text": "He was ashamed of his Latin and knew that educated people would laugh at it. He says so again and again.",
+              "sources": [
+                "patrick-confession"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Taken",
+          "passages": [
+            {
+              "text": "He was about 16 when raiders carried him off to Ireland, with, he says, thousands of others. His father was a deacon and his grandfather a priest. But Patrick had not taken God seriously.",
+              "sources": [
+                "patrick-confession"
+              ]
+            },
+            {
+              "text": "In Ireland he looked after animals. Out on the hills, cold and alone, he began to pray, up to a hundred prayers in a day and nearly as many at night. He got up before dawn to pray in snow, frost and rain. He felt no harm from it, he says, because the Spirit was burning in him.",
+              "sources": [
+                "patrick-confession"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Escape",
+          "passages": [
+            {
+              "text": "After six years he heard a voice in a dream telling him that his ship was ready. It was 200 miles away. He ran, found it, and was turned away by the captain. As he walked off he prayed, and before he had finished one of the crew was shouting for him to come back.",
+              "sources": [
+                "patrick-confession"
+              ]
+            },
+            {
+              "text": "It was some years before he saw his family again. They begged him never to leave them.",
+              "sources": [
+                "patrick-confession"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The voice of the Irish",
+          "passages": [
+            {
+              "text": "Then, one night, he saw a man coming from Ireland with a bundle of letters. He was handed one, and it was headed “The Voice of the Irish”. As he read he seemed to hear people he had known, by the forest near the western sea, asking him to come and walk among them again. It cut him to the heart, and he woke.",
+              "sources": [
+                "patrick-confession"
+              ]
+            },
+            {
+              "text": "Not everyone thought that he should go. Friends asked why he would put himself in danger among people who did not know God. An old friend told others about a sin that Patrick had confessed to him 30 years before. It hurt him deeply. He went all the same.",
+              "sources": [
+                "patrick-confession"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Among the Irish",
+          "photo": "archive/croagh-patrick",
+          "passages": [
+            {
+              "text": "He writes of baptising many thousands of people and ordaining clergy for them, and of going to places so remote that no one lived beyond them. He would not take presents, even when it gave offence, so that no one could say he did it for money.",
+              "sources": [
+                "patrick-confession"
+              ]
+            },
+            {
+              "text": "He gave gifts to kings so that he could travel. It did not always work. Once he and his companions were robbed and put in irons for two weeks. He expected every day to be killed, cheated or made a slave again.",
+              "sources": [
+                "patrick-confession"
+              ]
+            },
+            {
+              "text": "Some of those who followed Christ were women, who did so against their families’ wishes. He says that those held as slaves suffered most, and went on in spite of threats.",
+              "sources": [
+                "patrick-confession"
+              ]
+            },
+            {
+              "text": "He longed to see Britain again, and his friends in Gaul. He believed that God had told him to stay, and he stayed.",
+              "sources": [
+                "patrick-confession"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he does not say",
+          "passages": [
+            {
+              "text": "There is nothing in the Confession about snakes, or about a shamrock. Those stories are not in his own account. What he does leave is a creed near the start, which praises God the Father, his Son Jesus Christ and the Holy Spirit, three and yet one.",
+              "sources": [
+                "patrick-confession"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "After Patrick",
+          "passages": [
+            {
+              "text": "The church in Ireland grew strong in its monasteries, and Irish monks went on to carry the faith abroad. In the next century one of them, Columba, sailed to Scotland and settled on the island of Iona.",
+              "sources": [
+                "ct-celtic"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

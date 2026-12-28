@@ -1,0 +1,148 @@
+{
+  "kind": "person",
+  "year": 1491,
+  "countries": [
+    "spain",
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/ignatius-of-loyola",
+  "languages": {
+    "en": {
+      "title": "Ignatius of Loyola",
+      "names": [
+        "Saint Ignatius"
+      ],
+      "summary": "The proud soldier whose leg was broken by a cannon ball, and who went on to found the Jesuits.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "In Loyola, in the Basque country of Spain",
+          "sources": [
+            "ct-loyola"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Founder and first head of the Society of Jesus",
+          "sources": [
+            "ct-loyola"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Spiritual Exercises",
+          "sources": [
+            "ct-loyola"
+          ]
+        },
+        {
+          "label": "Named a saint",
+          "text": "1622",
+          "sources": [
+            "ct-loyola"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The cannon ball",
+          "passages": [
+            {
+              "text": "Íñigo de Loyola came from a noble family and grew up at court. By his own account he cared for nothing but weapons and a name for bravery.",
+              "sources": [
+                "ct-loyola",
+                "loyola-autobiography"
+              ]
+            },
+            {
+              "text": "He was defending Pamplona against the French when a cannon ball broke his leg. The French soldiers admired his courage and carried him home. The bone was set badly, and he had it broken and set again.",
+              "sources": [
+                "ct-loyola",
+                "loyola-autobiography"
+              ]
+            },
+            {
+              "text": "He lay in bed for weeks with little to read but books about Christ and the saints. He noticed something. Daydreams of knights and ladies pleased him for a while and left him dry. Thoughts of living like Francis of Assisi or Dominic left him glad. It was the start of a lifetime of watching how God moves the heart.",
+              "sources": [
+                "loyola-autobiography"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A cave by the river",
+          "passages": [
+            {
+              "text": "In 1522 he went to the shrine at Montserrat, confessed the sins of his whole life, and hung up his sword and dagger near the statue of Mary. He gave away his fine clothes and dressed in sackcloth.",
+              "sources": [
+                "ct-loyola",
+                "loyola-autobiography"
+              ]
+            },
+            {
+              "text": "For most of a year he lived as a beggar in the town of Manresa, praying for hours each day. Sitting one day beside a stream, he felt that he suddenly understood more than in all the rest of his life. There he began to write the Spiritual Exercises.",
+              "sources": [
+                "ct-loyola",
+                "loyola-autobiography"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Back to school",
+          "passages": [
+            {
+              "text": "He travelled to Jerusalem, but could not stay. So he decided to study, in order to be of use to others, and began with Latin grammar.",
+              "sources": [
+                "ct-loyola",
+                "loyola-autobiography"
+              ]
+            },
+            {
+              "text": "A layman who talked to people about their souls looked suspicious. The Inquisition arrested him more than once, and each time found nothing wrong.",
+              "sources": [
+                "ct-loyola"
+              ]
+            },
+            {
+              "text": "In Paris he shared his Exercises with fellow students. One was Francis Xavier, who would carry the faith to Asia. In 1534 he and a small band of friends took vows of poverty, chastity and obedience together.",
+              "sources": [
+                "ct-loyola"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Society of Jesus",
+          "passages": [
+            {
+              "text": "In 1540 the pope approved the new order, and the others chose Ignatius to lead it. Its members became known as Jesuits. They gave up much of the usual life of monks, such as singing the daily prayers together, so that they could go anywhere at short notice.",
+              "sources": [
+                "ct-loyola"
+              ]
+            },
+            {
+              "text": "Ignatius spent his last 15 years in Rome, running a movement that had reached Europe, India and the Americas. Jesuits opened schools, cared for orphans and the dying, and raised money for the poor.",
+              "sources": [
+                "ct-loyola"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Exercises",
+          "passages": [
+            {
+              "text": "The Spiritual Exercises is less a book to read than a plan to follow. Over four “weeks” a person looks at their sins, walks with Jesus through his life, stays with him in his death, and shares the joy of his rising. Usually someone more experienced goes with them. Christians of many churches still use it.",
+              "sources": [
+                "ct-loyola"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

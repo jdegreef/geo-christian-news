@@ -1,0 +1,165 @@
+{
+  "kind": "person",
+  "year": 1098,
+  "countries": [
+    "germany"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/hildegard-of-bingen",
+  "languages": {
+    "en": {
+      "title": "Hildegard of Bingen",
+      "names": [
+        "Saint Hildegard",
+        "Hildegard von Bingen"
+      ],
+      "summary": "The abbess on the Rhine who wrote down her visions, composed music, studied medicine, and told an emperor off.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1098, Bermersheim, Germany",
+          "sources": [
+            "vatican-hildegard",
+            "vatican-hildegard-2012"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1179",
+          "sources": [
+            "vatican-hildegard"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Abbess, writer and composer",
+          "sources": [
+            "vatican-hildegard-2012"
+          ]
+        },
+        {
+          "label": "Doctor of the Church",
+          "text": "2012",
+          "sources": [
+            "vatican-hildegard-2012"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Scivias, and her songs",
+          "sources": [
+            "vatican-hildegard-2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Given to God at eight",
+          "passages": [
+            {
+              "text": "Hildegard came from a noble family and was often ill. When she was eight her parents gave her to the church. She was brought up by a holy woman named Jutta, beside a monastery at Disibodenberg, and became a nun.",
+              "sources": [
+                "vatican-hildegard",
+                "vatican-hildegard-2012"
+              ]
+            },
+            {
+              "text": "When Jutta died in 1136 the sisters chose Hildegard to lead them.",
+              "sources": [
+                "vatican-hildegard"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The visions",
+          "photo": "archive/hildegard-scivias",
+          "passages": [
+            {
+              "text": "Since childhood she had seen things that others did not. She did not see them with her eyes, she said, but in her spirit, like a flame burning in her. She had been afraid to talk about it.",
+              "sources": [
+                "vatican-hildegard-2",
+                "vatican-hildegard-2012"
+              ]
+            },
+            {
+              "text": "At last she began to dictate what she saw to a monk named Volmar. She was not sure whether to trust it, and wrote to Bernard of Clairvaux, the best known churchman of the day. He encouraged her. In 1147 Pope Eugene III read some of her work to a meeting of bishops at Trier, and gave her leave to write and to speak in public.",
+              "sources": [
+                "vatican-hildegard"
+              ]
+            },
+            {
+              "text": "Her first book, Scivias, or “Know the Ways”, tells in 35 visions the story of God’s dealings with the world, from its making to its end.",
+              "sources": [
+                "vatican-hildegard-2"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A house of her own",
+          "passages": [
+            {
+              "text": "More and more women wanted to join her. Around 1150 she moved with twenty sisters to a hill near Bingen, away from the control of the monks. In 1165 she opened a second house across the river.",
+              "sources": [
+                "vatican-hildegard",
+                "vatican-hildegard-2012"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Music and medicine",
+          "passages": [
+            {
+              "text": "She wrote hymns and songs for her sisters to sing, and they are still sung and recorded. The whole creation, she thought, is a symphony of the Holy Spirit. She also wrote books on healing, plants and animals.",
+              "sources": [
+                "vatican-hildegard-2",
+                "vatican-hildegard-2012"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Speaking up",
+          "passages": [
+            {
+              "text": "About 400 of her letters survive, to ordinary people as well as to bishops, popes and kings. When the emperor Frederick Barbarossa set up rival popes, she warned him in God’s name that he would be sorry.",
+              "sources": [
+                "vatican-hildegard-2",
+                "vatican-hildegard-2012"
+              ]
+            },
+            {
+              "text": "In old age she did what women did not do. She travelled and preached in public, in cities such as Cologne, Trier and Mainz. She told monks and clergy to live up to their calling.",
+              "sources": [
+                "vatican-hildegard-2012",
+                "vatican-hildegard-2"
+              ]
+            },
+            {
+              "text": "She was hard on the Cathars, a movement that rejected the church because of the sins of its priests. Real renewal, she said, comes from changed hearts more than from changed structures.",
+              "sources": [
+                "vatican-hildegard-2"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What she left",
+          "passages": [
+            {
+              "text": "In 2012 Pope Benedict XVI named her a Doctor of the Church, one of very few women to have the title. The others include Catherine of Siena and Teresa of Ávila.",
+              "sources": [
+                "vatican-hildegard-2012",
+                "vatican-catherine",
+                "vatican-teresa-avila"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "kind": "person",
+  "year": 1193,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/clare-of-assisi",
+  "languages": {
+    "en": {
+      "title": "Clare of Assisi",
+      "names": [
+        "Saint Clare"
+      ],
+      "summary": "The young noblewoman who slipped away by night to follow Francis of Assisi, and won the right to own nothing.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1193, Assisi",
+          "sources": [
+            "vatican-clare"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1253, at San Damiano, near Assisi",
+          "sources": [
+            "vatican-clare"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "The Poor Clares",
+          "sources": [
+            "vatican-clare"
+          ]
+        },
+        {
+          "label": "Named a saint",
+          "text": "1255",
+          "sources": [
+            "vatican-clare"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The first rule for a religious community written by a woman",
+          "sources": [
+            "vatican-clare"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Palm Sunday night",
+          "passages": [
+            {
+              "text": "Clare was born into a rich and noble family in Assisi, who planned a good marriage for her. She had other plans. She had been moved by the way that Francis of Assisi lived.",
+              "sources": [
+                "vatican-clare"
+              ]
+            },
+            {
+              "text": "On the evening of Palm Sunday in 1211, aged 18, she left home in secret with a friend. The brothers were waiting for her at a small chapel, holding torches. Francis cut off her hair, and she put on a rough habit.",
+              "sources": [
+                "vatican-clare"
+              ]
+            },
+            {
+              "text": "Her family tried to make her change her mind. She would not.",
+              "sources": [
+                "vatican-clare"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "San Damiano",
+          "photo": "archive/san-damiano",
+          "passages": [
+            {
+              "text": "She settled with her first companions at San Damiano, the little church that Francis had repaired. She lived there for more than 40 years, until she died.",
+              "sources": [
+                "vatican-clare",
+                "vatican-francis"
+              ]
+            },
+            {
+              "text": "A bishop from Flanders, who visited in those early years, wrote about the women who had joined the movement. They took no gifts, he said. They lived by the work of their own hands, and were troubled at being honoured more than they wished.",
+              "sources": [
+                "vatican-clare"
+              ]
+            },
+            {
+              "text": "Clare was in charge, but she nursed the sick sisters herself and chose the humblest jobs.",
+              "sources": [
+                "vatican-clare"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The right to be poor",
+          "passages": [
+            {
+              "text": "Religious houses normally lived off land and rents. Clare wanted none of it. She asked the pope for something unheard of, a promise that no one could ever force her community to own property. It is known as the Privilege of Poverty, and she was given it.",
+              "sources": [
+                "vatican-clare"
+              ]
+            },
+            {
+              "text": "To protect that way of life after her, she wrote a rule for her sisters and sent it to the pope for approval. No woman is known to have done so before.",
+              "sources": [
+                "vatican-clare"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A friend, and a mirror",
+          "passages": [
+            {
+              "text": "Francis was her teacher and also her friend. The friendship between them is one of the best loved in Christian history.",
+              "sources": [
+                "vatican-clare"
+              ]
+            },
+            {
+              "text": "She made friends by letter too. Agnes, a king’s daughter in Prague, had also chosen a life of poverty. Clare told her to look at Christ every day as if into a mirror, and to see there poverty, humility and love beyond words.",
+              "sources": [
+                "vatican-clare"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The night of the soldiers",
+          "passages": [
+            {
+              "text": "Hired soldiers once came to attack the convent and the town. The story told of Clare is that she faced them holding up only the bread of Communion, and that they went away. Many paintings show her with it in her hands.",
+              "sources": [
+                "vatican-clare"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What she left",
+          "photo": "archive/santa-chiara-assisi",
+          "passages": [
+            {
+              "text": "Communities of Poor Clares still live by prayer and simple work. She was named a saint only two years after her death. The pope who did it, playing on her name, which means bright, wrote that her light had been hidden in a convent and had shone over the world.",
+              "sources": [
+                "vatican-clare"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

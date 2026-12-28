@@ -1,0 +1,163 @@
+{
+  "kind": "person",
+  "year": 1515,
+  "countries": [
+    "spain"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/teresa-of-avila",
+  "languages": {
+    "en": {
+      "title": "Teresa of Ávila",
+      "names": [
+        "Teresa of Avila",
+        "Teresa of Jesus"
+      ],
+      "summary": "The Spanish nun who found her way in prayer at 39, then crossed Spain founding convents and writing about friendship with God.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1515, Ávila, Spain",
+          "sources": [
+            "vatican-teresa-avila"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1582, Alba de Tormes",
+          "sources": [
+            "vatican-teresa-avila"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Nun, writer and reformer of the Carmelites",
+          "sources": [
+            "vatican-teresa-avila"
+          ]
+        },
+        {
+          "label": "Named a saint",
+          "text": "1622",
+          "sources": [
+            "vatican-teresa-avila"
+          ]
+        },
+        {
+          "label": "Doctor of the Church",
+          "text": "1970",
+          "sources": [
+            "vatican-teresa-avila"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Running away to God",
+          "photo": "archive/walls-of-avila",
+          "passages": [
+            {
+              "text": "Teresa grew up in a large family in the walled town of Ávila, with three sisters and nine brothers. Before she was nine she ran away from home, hoping to die as a martyr like the people in her books. She told her parents that she wanted to see God.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            },
+            {
+              "text": "Her mother died when she was about 12. As a teenager she preferred romances and good company.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Twenty slow years",
+          "passages": [
+            {
+              "text": "At 20 she became a Carmelite nun. Three years later she fell so ill that she lay for four days as if dead. She was a long time recovering, and for years afterwards felt that she was not really living, but wrestling with a shadow.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            },
+            {
+              "text": "In Lent 1554, when she was 39, she came upon a statue of Christ covered with wounds, and it moved her deeply. She was also reading the Confessions of Augustine of Hippo. After that she began to sense, without looking for it, that God was in her and all around her.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "On the road",
+          "passages": [
+            {
+              "text": "She longed for a simpler and stricter life than the one she saw around her. In 1562 she opened a small convent in Ávila where nuns could live it. She went on to found 17 houses across Spain.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            },
+            {
+              "text": "In 1568, with a young friar named John of the Cross, she began the same reform among the men. Her communities were called Discalced, which means without shoes. In 1580 Rome allowed them to govern themselves.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Books written to order",
+          "passages": [
+            {
+              "text": "Teresa had no formal schooling. She wrote from what she had lived. Her Life tells the story of her own soul. The Way of Perfection was written for the 12 novices of her first convent, to teach them to pray, with the Lord’s Prayer as their guide.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            },
+            {
+              "text": "The Interior Castle, from 1577, is the most famous. It pictures the soul as a castle, and prayer as a journey through seven sets of rooms to the centre, where God lives.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What prayer is",
+          "passages": [
+            {
+              "text": "Her best known definition is also her simplest. Prayer, she says, is being on terms of friendship with God, and talking often and alone with one who, as we know, loves us.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            },
+            {
+              "text": "A short poem of hers has comforted many people. Let nothing trouble you, it says. Everything passes, God does not change, and God alone is enough.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The end of the journey",
+          "passages": [
+            {
+              "text": "She died in October 1582 at Alba de Tormes, on her way home from founding one more convent. She said that she died a daughter of the church, and told Christ that it was time for them to meet.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            },
+            {
+              "text": "In 1970 she became a Doctor of the Church, in the same year as Catherine of Siena.",
+              "sources": [
+                "vatican-teresa-avila",
+                "vatican-catherine"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "kind": "person",
+  "year": 1509,
+  "countries": [
+    "france",
+    "switzerland"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/john-calvin",
+  "languages": {
+    "en": {
+      "title": "John Calvin",
+      "names": [
+        "Jean Calvin"
+      ],
+      "summary": "The French refugee who planned to spend one night in Geneva, and whose books and church order shaped Reformed Christians across the world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1509, Noyon, France",
+          "sources": [
+            "ct-calvin"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1564, Geneva",
+          "sources": [
+            "ct-calvin"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Pastor and teacher in Geneva",
+          "sources": [
+            "ct-calvin"
+          ]
+        },
+        {
+          "label": "Wife",
+          "text": "Idelette de Bure, a widow with two children",
+          "sources": [
+            "ct-calvin"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Institutes of the Christian Religion",
+          "sources": [
+            "ct-calvin"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "One night in Geneva",
+          "passages": [
+            {
+              "text": "In the summer of 1536 a young French scholar stopped at an inn in Geneva. He meant to leave in the morning. William Farel, who was trying to organise the city’s new Protestant church, heard that he was there and begged him to stay.",
+              "sources": [
+                "ct-calvin"
+              ]
+            },
+            {
+              "text": "Calvin said that he was a scholar and not a pastor. Farel swore that God would curse his studies if he went. Calvin was terrified. He felt, he said later, as if God had reached down from heaven and stopped him in the road.",
+              "sources": [
+                "ct-calvin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The making of a reformer",
+          "passages": [
+            {
+              "text": "His father first meant him for the church, then changed his mind and sent him to study law. Calvin learned Greek, read the classics, and published his first book at 22.",
+              "sources": [
+                "ct-calvin"
+              ]
+            },
+            {
+              "text": "Then Martin Luther’s ideas reached France. Calvin wrote very little about his own conversion. He said only that God had tamed a stubborn mind. When persecution broke out in Paris he fled to Basel.",
+              "sources": [
+                "ct-calvin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Institutes",
+          "photo": "archive/reformation-wall-geneva",
+          "passages": [
+            {
+              "text": "In Basel he wrote the first edition of the book that made his name. It was meant as a simple handbook for French people who were hungry for Christ and knew little about him. He went on adding to it for more than twenty years, until it had 80 chapters.",
+              "sources": [
+                "ct-calvin"
+              ]
+            },
+            {
+              "text": "It opens with the thought that nearly all true wisdom has two parts, knowing God and knowing ourselves, and that they are so joined that it is hard to say which comes first.",
+              "sources": [
+                "calvin-institutes"
+              ]
+            },
+            {
+              "text": "The thread that runs through it is that God is king over everything. Calvin taught that no one can even begin to believe unless God acts first, and that God chooses those who will be saved. This is called predestination. He meant it as a comfort, for those whom God holds will never be let go. Many Christians, then and since, have found it a hard teaching.",
+              "sources": [
+                "ct-calvin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Thrown out, and asked back",
+          "passages": [
+            {
+              "text": "Geneva banished him and Farel after only 18 months, for disagreeing with the council. Calvin spent three years in Strasbourg, leading a church of his own. There he married.",
+              "sources": [
+                "ct-calvin"
+              ]
+            },
+            {
+              "text": "In 1541 the city asked him to return, and he stayed for the rest of his life. He set out four kinds of ministry, which he found in the New Testament: pastors to preach, teachers to teach, elders to watch over people’s lives, and deacons to care for the poor and the sick. Many Reformed and Presbyterian churches are still led by pastors and elders together.",
+              "sources": [
+                "ct-calvin",
+                "wcc-reformed-family"
+              ]
+            },
+            {
+              "text": "John Knox, who came as a refugee, called the city the most perfect school of Christ since the days of the apostles.",
+              "sources": [
+                "ct-calvin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The death of Servetus",
+          "passages": [
+            {
+              "text": "In 1553 Michael Servetus, on the run from Catholic judges, came to Geneva. He had denied the Trinity, a crime that carried the death penalty across Europe. The city burned him at the stake. Calvin was not one of the judges, but he fully approved. It remains the darkest mark against his name.",
+              "sources": [
+                "ct-calvin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Worn out",
+          "passages": [
+            {
+              "text": "Calvin was never the ruler of Geneva. The council employed him and could dismiss him, and he became a citizen only near the end of his life. His power came from the pulpit. He preached twice each Sunday and, every other week, every day as well.",
+              "sources": [
+                "ct-calvin"
+              ]
+            },
+            {
+              "text": "He was often ill, and could be harsh and impatient. People coughed loudly to drown his sermons, and some set their dogs on him. When he could no longer walk to church he was carried there in a chair. Urged to rest, he asked whether they wanted the Lord to find him idle.",
+              "sources": [
+                "ct-calvin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he left",
+          "passages": [
+            {
+              "text": "Presbyterian and Reformed churches on every continent look back to him, from the Church of Scotland to churches in Indonesia, Congo and Madagascar.",
+              "sources": [
+                "ct-calvin",
+                "wcc-reformed-family"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

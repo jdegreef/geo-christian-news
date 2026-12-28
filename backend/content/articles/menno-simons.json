@@ -1,0 +1,146 @@
+{
+  "kind": "person",
+  "year": 1496,
+  "countries": [
+    "netherlands",
+    "germany"
+  ],
+  "tradition": "protestant",
+  "photo": "archive/menno-simons",
+  "languages": {
+    "en": {
+      "title": "Menno Simons",
+      "summary": "The Dutch priest who joined the hunted Anabaptists, turned them away from violence, and gave the Mennonites their name.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Lived",
+          "text": "In the 1500s, in the Netherlands and northern Germany",
+          "sources": [
+            "ct-menno"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "At 66, of illness",
+          "sources": [
+            "ct-menno"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Priest, then Anabaptist pastor and writer",
+          "sources": [
+            "ct-menno"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Teaching that Christians must not use the sword",
+          "sources": [
+            "ct-menno"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Afraid of the Bible",
+          "passages": [
+            {
+              "text": "Menno was made a priest at 28 without ever having read the Scriptures. He was afraid that they would lead him astray.",
+              "sources": [
+                "ct-menno"
+              ]
+            },
+            {
+              "text": "Doubts came to him at the altar. The bread and wine did not seem to him to change into Christ’s body and blood. He took the thought for a temptation, and prayed for it to leave him. When it would not, he opened the New Testament, and decided that he had been misled.",
+              "sources": [
+                "ct-menno"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Slow to change",
+          "passages": [
+            {
+              "text": "People began to praise him as a preacher of the Bible. He knew better. He was still gambling and drinking, he wrote, and spoke of God’s word without love.",
+              "sources": [
+                "ct-menno"
+              ]
+            },
+            {
+              "text": "Then a man was beheaded nearby for being baptised a second time. Menno had never heard of such a thing. He searched the Bible for the baptism of babies and could not find it. Still he stayed where he was.",
+              "sources": [
+                "ct-menno"
+              ]
+            },
+            {
+              "text": "What broke him was the death of 300 Anabaptists. They had taken up arms, seized a place close by, and been cut down. His brother Peter was among them. They were wrong, Menno thought, but they had given their lives for what they believed, while he kept his comforts and his silence. He wept and asked God to forgive him.",
+              "sources": [
+                "ct-menno"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Joining the hunted",
+          "passages": [
+            {
+              "text": "For nine months he preached his new beliefs from his Catholic pulpit. Then he walked away from it, and later joined a group of peaceful Anabaptists, who ordained him.",
+              "sources": [
+                "ct-menno"
+              ]
+            },
+            {
+              "text": "No one liked Anabaptists. Martin Luther and John Calvin called them fanatics. In 1535 one of their leaders had made himself tyrant of the city of Münster, until an army of Catholics and Protestants took it back in a bloody assault.",
+              "sources": [
+                "ct-menno"
+              ]
+            },
+            {
+              "text": "Menno spent the rest of his life trying to show that there was another way. Christians, he wrote, may not fight with weapons. Were they baptised on the sword, he asked, or on the cross?",
+              "sources": [
+                "ct-menno"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "On the run",
+          "passages": [
+            {
+              "text": "With his wife and children he moved from place to place through the Netherlands and northern Germany. The emperor offered 100 gold guilders for him. One man was put to death just for giving him a bed. Menno was never caught.",
+              "sources": [
+                "ct-menno"
+              ]
+            },
+            {
+              "text": "He set up a printing press and wrote more than 40 works that we still have. Each began with the same words of Paul, that no one can lay any foundation other than Jesus Christ.",
+              "sources": [
+                "ct-menno"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he left",
+          "passages": [
+            {
+              "text": "Menno was not the first Anabaptist, nor the deepest thinker among them. But his steadiness held the movement together, and it took his name. His last years were taken up with disputes about how strictly to shun members who had been put out of the church.",
+              "sources": [
+                "ct-menno"
+              ]
+            },
+            {
+              "text": "Mennonite churches still count peacemaking close to the heart of the faith.",
+              "sources": [
+                "wcc-netherlands-mennonite"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

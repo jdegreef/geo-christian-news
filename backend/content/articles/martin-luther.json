@@ -9,7 +9,6 @@
   "languages": {
     "en": {
       "title": "Martin Luther",
-      "names": [],
       "summary": "The German friar whose protest against the sale of forgiveness began the Reformation.",
       "finished": false,
       "facts": [
@@ -35,6 +34,13 @@
           ]
         },
         {
+          "label": "Wife",
+          "text": "Katharina von Bora, once a nun",
+          "sources": [
+            "ct-luther-people"
+          ]
+        },
+        {
           "label": "Known for",
           "text": "The 95 Theses and the German Bible",
           "sources": [
@@ -48,13 +54,19 @@
           "title": "A troubled friar",
           "passages": [
             {
-              "text": "In 1505 a bolt of lightning struck close to a young law student. Luther cried out that he would become a monk, and he kept his word. He prayed, fasted and went without sleep, but found no peace.",
+              "text": "Luther’s father worked in the copper mines at Mansfeld, and wanted his son to be a lawyer. In 1505 a bolt of lightning struck close to the young student. He cried out that he would become a monk, and he kept his word.",
               "sources": [
                 "ct-luther-people"
               ]
             },
             {
-              "text": "He was made to take a doctorate and teach the Bible at Wittenberg. Studying Paul’s letter to the Romans, he came to see God’s righteousness as a gift received by faith. He wrote that he felt he had been born again.",
+              "text": "He prayed, fasted and went without sleep and blankets, but found no peace. If anyone could have earned heaven by being a monk, he said later, it was he.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "He was made to take a doctorate and teach the Bible at Wittenberg. Paul’s words about the righteousness of God frightened him, for he knew that he was not righteous. Slowly he came to see that righteousness as a gift, received by faith. He wrote that he felt he had been born again, and had walked through open gates into paradise.",
               "sources": [
                 "ct-luther-people"
               ]
@@ -65,9 +77,15 @@
           "title": "Ninety-five theses",
           "passages": [
             {
-              "text": "On 31 October 1517 he challenged the selling of indulgences, papers that promised release from the punishment due to sins. He asked for a debate, and his 95 theses spread across Germany.",
+              "text": "A preacher named Johann Tetzel was selling indulgences. These were papers that promised release from the punishment due to sins, for the living or for the dead. On 31 October 1517 Luther challenged the trade and asked for a debate. His 95 theses spread across Germany.",
               "sources": [
                 "ct-luther-people"
+              ]
+            },
+            {
+              "text": "The first says that when Jesus told people to repent, he meant their whole lives. The 43rd says that someone who gives to the poor does better than someone who buys a pardon.",
+              "sources": [
+                "luther-95-theses"
               ]
             },
             {
@@ -80,24 +98,54 @@
           ]
         },
         {
+          "title": "Three books",
+          "passages": [
+            {
+              "text": "The argument soon moved from indulgences to a larger question: who has the last word? In a debate at Leipzig in 1519 Luther said that an ordinary believer with the Bible stood above popes and councils without it.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "Threatened with being put out of the church, he wrote three short books. One called on the princes to reform the church, and said that all Christians are priests. One cut the seven sacraments to two. The third began with a riddle: a Christian is perfectly free, subject to no one, and a Christian is everyone’s servant. Faith sets us free, he explained, and love makes us serve.",
+              "sources": [
+                "ct-luther-people",
+                "luther-freedom"
+              ]
+            }
+          ]
+        },
+        {
           "title": "Here I stand",
           "photo": "archive/luther-at-worms",
           "passages": [
             {
-              "text": "In 1521 he was called before the emperor at Worms and told to take back what he had written. He refused to go against his conscience and Scripture. Declared a heretic, he was hidden in the Wartburg castle.",
+              "text": "In 1521 he was called before the emperor at Worms and told to take back what he had written. He refused to go against his conscience and Scripture.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "Declared a heretic, he was hidden in the Wartburg castle. There he translated the New Testament into German in eleven weeks. It was printed in September 1522 and is thought to have sold about 5,000 copies in two months. The whole Luther Bible followed.",
               "sources": [
                 "ct-luther-people",
                 "ct-luther-bible"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "title": "Home and church",
+          "photo": "archive/katharina-von-bora",
+          "passages": [
             {
-              "text": "There he translated the New Testament into German in eleven weeks. It was printed in September 1522 and is thought to have sold about 5,000 copies in two months.",
+              "text": "In 1522 he went back to Wittenberg to lead the changes there. He married Katharina von Bora, a nun who had run away from her convent, and shocked many people by it. He joked that the strange thing was to wake up and find pigtails on the pillow beside him.",
               "sources": [
-                "ct-luther-bible"
+                "ct-luther-people"
               ]
             },
             {
-              "text": "He married Katharina von Bora, who had been a nun, and wrote hymns and catechisms that are still used.",
+              "text": "He wrote hymns, among them “A Mighty Fortress Is Our God”, and two catechisms that taught the faith simply. They are still used. He worked at a great pace even when he was ill. In 1531, sick for half the year, he preached 180 sermons.",
               "sources": [
                 "ct-luther-people"
               ]
@@ -108,9 +156,17 @@
           "title": "A mixed legacy",
           "passages": [
             {
-              "text": "Luther could be cruel in print. In the Peasants’ War he urged the princes to crush the revolt, and in his later years he wrote viciously about Jewish people.",
+              "text": "Luther could be cruel in print. When German peasants rose against their lords in 1524 and 1525, he urged the princes to crush them. In his later years he wrote viciously about Jewish people.",
               "sources": [
-                "ct-luther-people"
+                "ct-luther-people",
+                "ct-luther-jews"
+              ]
+            },
+            {
+              "text": "He also gave others courage. William Tyndale followed him in putting the Bible into everyday words. Two hundred years on, John Wesley’s heart was “strangely warmed” as he listened to something Luther had written.",
+              "sources": [
+                "ct-luther-bible",
+                "wesley-aldersgate"
               ]
             },
             {
