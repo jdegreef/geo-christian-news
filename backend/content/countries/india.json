@@ -2,6 +2,12 @@
   "iso2": "IN",
   "figures": [
     {
+      "measure": "weekly_churchgoers",
+      "year": 2020,
+      "value": 55,
+      "source": "pew-india"
+    },
+    {
       "measure": "christian_share",
       "year": 2020,
       "value": 2.2,

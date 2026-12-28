@@ -29,7 +29,20 @@
 
 	const follow = $derived(data.follow && hasSection('/follow', getLocale()));
 	const number = $derived(new Intl.NumberFormat(getLocale(), { notation: 'compact' }));
-	const order = ['christians', 'christian_share', 'christian_growth', 'muslim_growth'];
+	/** Churchgoing among all Christians or, where no survey gives that, in one tradition. */
+	const weekly: Record<string, typeof m.weekly_churchgoers> = {
+		weekly_churchgoers: m.weekly_churchgoers,
+		weekly_orthodox: m.weekly_orthodox,
+		weekly_catholics: m.weekly_catholics
+	};
+	const hasWeekly = $derived(country.figures.some((f) => f.measure in weekly));
+	const order = [
+		'christians',
+		...Object.keys(weekly),
+		'christian_share',
+		'christian_growth',
+		'muslim_growth'
+	];
 	const numbers = $derived(
 		country.figures
 			.toSorted((a, b) => order.indexOf(a.measure) - order.indexOf(b.measure))
@@ -42,6 +55,15 @@
 							hue: 'indigo',
 							value: number.format(f.value),
 							label: m.christians({ year })
+						};
+					case 'weekly_churchgoers':
+					case 'weekly_orthodox':
+					case 'weekly_catholics':
+						return {
+							f,
+							hue: 'oxblood',
+							value: percent(f.value),
+							label: weekly[f.measure]({ year })
 						};
 					case 'christian_share':
 						return {
@@ -195,6 +217,10 @@
 			{/if}
 			{@render tiles(numbers)}
 		</div>
+		<p class="small muted meaning">
+			{m.christian_meaning()}
+			{hasWeekly ? m.churchgoers_note() : m.churchgoers_unknown()}
+		</p>
 		{#if life.length}
 			<h3 class="life">{m.life_in({ name: country.name })}</h3>
 			{@render tiles(life)}
@@ -387,6 +413,10 @@
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
 		gap: 1.25rem;
+	}
+	.meaning {
+		max-width: 65ch;
+		margin-block-start: 1rem;
 	}
 	.life {
 		margin-block: 2rem 0.9rem;

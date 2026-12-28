@@ -2,6 +2,12 @@
   "iso2": "ET",
   "figures": [
     {
+      "measure": "weekly_churchgoers",
+      "year": 2009,
+      "value": 75,
+      "source": "pew-africa-topline"
+    },
+    {
       "measure": "christian_share",
       "year": 2020,
       "value": 61.6,

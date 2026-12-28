@@ -86,12 +86,14 @@ export function keyFigures(figures: Figure[]) {
 		switch (f.measure) {
 			case 'christians':
 				return { order: 0, value: compact.format(f.value), label: m.christians({ year }) };
+			case 'weekly_churchgoers':
+				return { order: 1, value: percent(f.value), label: m.weekly_churchgoers({ year }) };
 			case 'christian_share':
 				return f.projection
-					? { order: 2, value: percent(f.value), label: m.projected_share({ year }) }
-					: { order: 1, value: percent(f.value), label: m.christian_share({ year }) };
+					? { order: 3, value: percent(f.value), label: m.projected_share({ year }) }
+					: { order: 2, value: percent(f.value), label: m.christian_share({ year }) };
 			case 'pressure':
-				return { order: 3, value: String(f.value), label: m.pressure_score({ year }) };
+				return { order: 4, value: String(f.value), label: m.pressure_score({ year }) };
 		}
 	};
 	// Only the newest of each: earlier years are on the country page. Sources that

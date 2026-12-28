@@ -51,6 +51,7 @@
 			name: m.group_church,
 			rows: [
 				{ measure: 'christians', name: m.row_christians, show: count },
+				{ measure: 'weekly_churchgoers', name: m.row_churchgoers, show: percent },
 				{ measure: 'christian_share', year: 2010, name: m.row_share, show: percent },
 				{ measure: 'christian_share', year: 2020, name: m.row_share, show: percent },
 				{ measure: 'christian_share', year: 2070, name: m.row_projection, show: percent },

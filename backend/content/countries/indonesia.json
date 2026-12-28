@@ -2,6 +2,12 @@
   "iso2": "ID",
   "figures": [
     {
+      "measure": "weekly_churchgoers",
+      "year": 2022,
+      "value": 86,
+      "source": "pew-southeast-asia-topline"
+    },
+    {
       "measure": "christians",
       "year": 2020,
       "value": 28300000,

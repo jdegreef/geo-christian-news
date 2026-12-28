@@ -2,6 +2,18 @@
   "iso2": "GB",
   "figures": [
     {
+      "measure": "weekly_churchgoers",
+      "year": 2024,
+      "value": 25,
+      "source": "pew-practice-2024"
+    },
+    {
+      "measure": "weekly_churchgoers",
+      "year": 2017,
+      "value": 9,
+      "source": "pew-western-europe-topline"
+    },
+    {
       "measure": "christian_share",
       "year": 2020,
       "value": 49.4,

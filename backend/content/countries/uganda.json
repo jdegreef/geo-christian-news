@@ -2,6 +2,12 @@
   "iso2": "UG",
   "figures": [
     {
+      "measure": "weekly_churchgoers",
+      "year": 2009,
+      "value": 81,
+      "source": "pew-africa-topline"
+    },
+    {
       "measure": "christians",
       "year": 2020,
       "value": 39000000,
