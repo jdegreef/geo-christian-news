@@ -766,11 +766,15 @@ class Photo(models.Model):
         ]
 
     def __str__(self):
-        return f"{self.folder}/{self.file}"
+        return self.key
 
     @property
     def folder(self) -> str:
         return self.country.slug if self.country else self.shelf
+
+    @property
+    def key(self) -> str:
+        return f"{self.folder}/{self.file}"
 
 
 class PhotoText(models.Model):
@@ -788,6 +792,22 @@ class PhotoText(models.Model):
 
     def __str__(self):
         return self.caption
+
+
+class Album(models.Model):
+    """A kind of photo to browse on the photos page, such as people at worship."""
+
+    slug = models.SlugField(unique=True)
+    order = models.PositiveSmallIntegerField()
+    names = models.JSONField(help_text="Its name in each language it is shown in.")
+    cover = models.CharField(max_length=200, help_text="One of its photos, as kenya/file-name.")
+    photos = models.JSONField(help_text="Its photos, each as kenya/file-name or home/file-name.")
+
+    class Meta:
+        ordering = ["order"]
+
+    def __str__(self):
+        return self.slug
 
 
 class Story(models.Model):
