@@ -20,6 +20,7 @@ from .links import Linker
 from .models import (
     Album,
     Article,
+    Branch,
     Chapter,
     ChildrensPage,
     Country,
@@ -664,7 +665,15 @@ def guide(request, key):
             "sections": [
                 {
                     "title": s.title,
-                    "passages": [_passage(p, linker, seen) for p in s.passages.all()],
+                    "passages": [
+                        # The name comes first on the page, so it takes the link.
+                        {
+                            "name": linker.runs(p.name, seen),
+                            "when": p.when,
+                            **_passage(p, linker, seen),
+                        }
+                        for p in s.passages.all()
+                    ],
                     "chart": {
                         "title": s.chart_title,
                         "unit": s.chart_unit,
@@ -677,6 +686,25 @@ def guide(request, key):
                 for s in sections
             ],
         }
+    )
+
+
+@api_view(["GET"])
+def family_tree(request):
+    """The families of churches, each after the one it grew out of."""
+    language = _language(request)
+    guides = set(Guide.objects.filter(language=language).values_list("key", flat=True))
+    branches = Branch.objects.filter(language=language).select_related("source")
+    return Response(
+        [
+            {
+                **{k: getattr(b, k) for k in ("key", "joins", "year", "when", "name", "text")},
+                "parent": b.parent or None,
+                "guide": b.guide if b.guide in guides else None,
+                "sources": [_source(s) for s in [b.source, *b.also.all()]],
+            }
+            for b in branches.prefetch_related("also")
+        ]
     )
 
 

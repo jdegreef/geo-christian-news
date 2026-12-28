@@ -19,6 +19,7 @@ from atlas.models import (
     ArticleFact,
     ArticlePassage,
     ArticleSection,
+    Branch,
     Chapter,
     ChildrensFact,
     ChildrensPage,
@@ -91,6 +92,7 @@ class Command(BaseCommand):
         self.load_prayer_year(read(CONTENT / "prayer-year.json"))
         self.load_milestones(read(CONTENT / "spread.json"))
         self.load_guides()
+        self.load_family_tree(read(CONTENT / "family-tree.json"))
         self.load_articles()
         learn.load(self.sources)
 
@@ -342,8 +344,35 @@ class Command(BaseCommand):
         for place, passage in enumerate(fields["passages"]):
             first, *also = [self.sources[key] for key in passage["sources"]]
             GuidePassage.objects.create(
-                section=section, order=place, text=passage["text"], source=first
+                section=section,
+                order=place,
+                name=passage.get("name", ""),
+                when=passage.get("when", ""),
+                text=passage["text"],
+                source=first,
             ).also.set(also)
+
+    def load_family_tree(self, branches):
+        """The family tree of the churches, in the order it is drawn, each after its parent."""
+        Branch.objects.all().delete()
+        placed = set()
+        for order, fields in enumerate(branches):
+            if missing := {fields.get("parent", ""), *fields.get("joins", {})} - {"", *placed}:
+                raise CommandError(f"{fields['key']} comes before {', '.join(missing)}")
+            placed.add(fields["key"])
+            first, *also = [self.sources[key] for key in fields["sources"]]
+            for language, text in fields["languages"].items():
+                Branch.objects.create(
+                    key=fields["key"],
+                    language=language,
+                    order=order,
+                    parent=fields.get("parent", ""),
+                    joins=fields.get("joins", {}),
+                    year=fields["year"],
+                    guide=fields.get("guide", ""),
+                    source=first,
+                    **text,
+                ).also.set(also)
 
     def load_articles(self):
         """Articles on people, churches, places and more: one file for each."""

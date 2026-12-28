@@ -30,7 +30,7 @@ def mark_good_news(apps, schema_editor):
 class Migration(migrations.Migration):
 
     dependencies = [
-        ("atlas", "0025_reports"),
+        ("atlas", "0026_stories_and_family_tree"),
     ]
 
     operations = [
@@ -59,6 +59,7 @@ class Migration(migrations.Migration):
                     ("start", "Where to start"),
                     ("tradition", "Tradition"),
                     ("question", "Big question"),
+                    ("stories", "People and movements"),
                     ("headline", "Behind the headline"),
                 ],
                 max_length=10,

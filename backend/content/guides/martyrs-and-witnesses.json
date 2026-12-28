@@ -1,0 +1,244 @@
+{
+  "kind": "stories",
+  "photo": "uganda/kampala-namirembe-cathedral-hill",
+  "languages": {
+    "en": {
+      "title": "Martyrs and witnesses, century by century",
+      "summary": "Martyr is the Greek word for witness. These are some of those who kept faith at the cost of their lives.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "The first centuries",
+          "passages": [
+            {
+              "name": "Stephen",
+              "when": "Jerusalem, in the first years of the church",
+              "text": "The first Christian to die for the faith. He prayed for the people who were stoning him. A young man named Saul stood by. He would become the apostle Paul.",
+              "sources": [
+                "acts-7"
+              ]
+            },
+            {
+              "name": "Ignatius of Antioch",
+              "when": "About 107, on the road to Rome",
+              "text": "Ten soldiers took him from Syria to Rome. On the way he wrote seven letters to churches, which survive. How he died is not recorded.",
+              "sources": [
+                "ct-ignatius"
+              ]
+            },
+            {
+              "name": "Polycarp",
+              "when": "About 156, Smyrna, now Izmir in Turkey",
+              "text": "He was said to have been taught by the apostle John. At 86 he was arrested and pressed to give up his faith. He would not, and was burned. An account was written within a year.",
+              "sources": [
+                "ct-polycarp"
+              ]
+            },
+            {
+              "name": "Perpetua and Felicity",
+              "when": "203, Carthage, now in Tunisia",
+              "text": "A noblewoman and an enslaved woman, who died side by side in the arena. Augustine later preached four sermons about Perpetua.",
+              "sources": [
+                "ct-perpetua"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "300 to 1000",
+          "passages": [
+            {
+              "name": "The Era of the Martyrs",
+              "when": "From 303, Egypt",
+              "text": "So many died under the emperor Diocletian that the Coptic Church still counts its years from 284, in their memory.",
+              "sources": [
+                "ct-egypt-forgive",
+                "dacb-piamoun"
+              ]
+            },
+            {
+              "name": "Vardan and his companions",
+              "when": "451, Armenia",
+              "text": "The king of Persia tried to impose his own religion. Vardan Mamikonian and his companions died resisting him at Avarayr. The Armenian Church honours them as martyrs.",
+              "sources": [
+                "vatican-armenia",
+                "vatican-narek"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "1000 to 1500",
+          "passages": [
+            {
+              "name": "Jan Hus",
+              "when": "6 July 1415, Constance",
+              "text": "A Czech preacher who called for reform a century before Luther. He was promised safe conduct to a church council, then arrested and burned. Here it was Christians who killed a Christian.",
+              "sources": [
+                "ct-hus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The 1500s and 1600s",
+          "passages": [
+            {
+              "name": "Paul Miki and companions",
+              "when": "5 February 1597, Nagasaki, Japan",
+              "text": "Twenty-six Christians were crucified on a hill above the city. Miki, a Japanese preacher, forgave his killers from the cross and preached a last sermon.",
+              "sources": [
+                "vn-miki",
+                "vatican-nagasaki-martyrs"
+              ]
+            },
+            {
+              "name": "Mombasa Martyrs",
+              "when": "1631, now in Kenya",
+              "text": "Christians of the town, African and Portuguese, were killed when they refused to give up the faith.",
+              "sources": [
+                "dacb-mombasa-martyrs"
+              ]
+            },
+            {
+              "name": "Lorenzo Ruiz",
+              "when": "About 1637, Nagasaki, Japan",
+              "text": "A married man from Manila who had sailed with a group of missionaries. He is honoured as the first martyr of the Philippines.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The 1700s and 1800s",
+          "passages": [
+            {
+              "name": "Korean Martyrs",
+              "when": "1791 to 1866, Korea",
+              "text": "About ten thousand Catholics died in waves of persecution. Their church had been started by lay people who read about the faith in books.",
+              "sources": [
+                "vatican-korea-1984"
+              ]
+            },
+            {
+              "name": "Rasalama",
+              "when": "August 1837, Madagascar",
+              "text": "The first Malagasy Christian to be put to death. When the queen banned the faith she hid in a cave, and was found. She sang hymns on the way to the place where she was speared.",
+              "sources": [
+                "dacb-rasalama"
+              ]
+            },
+            {
+              "name": "Uganda Martyrs",
+              "when": "1885 and 1886, Buganda",
+              "text": "Young men at the king’s court, Catholic and Anglican, who died rather than deny Christ.",
+              "sources": [
+                "dacb-uganda",
+                "dacb-lwanga"
+              ]
+            },
+            {
+              "name": "Bernard Mizeki",
+              "when": "18 June 1896, now Zimbabwe",
+              "text": "A teacher of the faith from Mozambique. Warned to flee during a rising, he stayed with the Christians in his care, and was speared outside his hut.",
+              "sources": [
+                "dacb-mizeki"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The 1900s",
+          "passages": [
+            {
+              "name": "Armenian Christians",
+              "when": "From 1915, Ottoman Empire",
+              "text": "The World Council of Churches puts the dead at about one and a half million. Pope Francis called it the first genocide of the 20th century. Turkey denies that it was genocide.",
+              "sources": [
+                "wcc-cilicia",
+                "vatican-narek",
+                "ct-armenia"
+              ]
+            },
+            {
+              "name": "Maximilian Kolbe",
+              "when": "14 August 1941, Auschwitz",
+              "text": "A Franciscan priest who asked to die in the place of another prisoner, the father of a family.",
+              "sources": [
+                "vatican-kolbe"
+              ]
+            },
+            {
+              "name": "Dietrich Bonhoeffer",
+              "when": "9 April 1945, Flossenbürg, Germany",
+              "text": "A Lutheran pastor who opposed Hitler. He gave up a safe place in America to share the trials of his people.",
+              "sources": [
+                "ct-bonhoeffer"
+              ]
+            },
+            {
+              "name": "Anuarite Nengapeta",
+              "when": "1 December 1964, Congo",
+              "text": "A Catholic sister who was seized with others by rebel soldiers. She refused a colonel who wanted to force himself on her, and forgave him as he struck her. She was 24.",
+              "sources": [
+                "dacb-anuarite",
+                "vn-anuarite"
+              ]
+            },
+            {
+              "name": "Janani Luwum",
+              "when": "1977, Uganda",
+              "text": "The Anglican archbishop who spoke out against the killings of Idi Amin’s government.",
+              "sources": [
+                "dacb-luwum",
+                "dacb-uganda"
+              ]
+            },
+            {
+              "name": "Gudina Tumsa",
+              "when": "28 July 1979, Ethiopia",
+              "text": "Leader of the Mekane Yesus church. Offered a way out of the country, he would not leave his people. The military government had him abducted and killed.",
+              "sources": [
+                "dacb-gudina"
+              ]
+            },
+            {
+              "name": "Oscar Romero",
+              "when": "24 March 1980, El Salvador",
+              "text": "The Archbishop of San Salvador, who named the abductions and killings of his day in sermons on the radio. He was killed while saying Mass.",
+              "sources": [
+                "vn-romero"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The 2000s",
+          "passages": [
+            {
+              "name": "The 21 martyrs of Libya",
+              "when": "February 2015",
+              "text": "Twenty Egyptian Copts and a man from Ghana, killed on a beach by the so-called Islamic State. They were praying as they died. In 2023 the Catholic Church added these Orthodox Christians to its own list of martyrs.",
+              "sources": [
+                "vn-libya-martyrs"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How to read this list",
+          "passages": [
+            {
+              "text": "Churches do not all honour the same people, and some on this list died at the hands of other Christians. We name people whose stories have long been public. Where believers are in danger today, we leave names and places out.",
+              "sources": [
+                "vn-libya-martyrs",
+                "ct-hus"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

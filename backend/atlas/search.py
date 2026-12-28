@@ -178,7 +178,7 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
         body = " ".join(
             line
             for section in g.sections.all()
-            for line in [section.title, *(p.text for p in section.passages.all())]
+            for line in [section.title, *(f"{p.name} {p.text}" for p in section.passages.all())]
         )
         searched = [(TITLE, g.title), (COUNTRY, g.summary), (BODY, body)]
         searched.append((BODY, kinds.get("guide", "")))
