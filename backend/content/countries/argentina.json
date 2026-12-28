@@ -1,0 +1,268 @@
+{
+  "iso2": "AR",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 40000000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 88.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 77.0,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 88.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 1.0,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 0.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 45851378,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 21.0,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 92.4,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 89.7,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2025,
+      "value": 99.1,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 77.5,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Argentina",
+      "other_names": ["Argentine", "Argentines", "Argentinian"],
+      "headline": "The homeland of Pope Francis, shaped by many migrations",
+      "summary": "Almost nine in ten Argentines are Christian. Most are Catholic, with Lutherans, Methodists, Orthodox and Pentecostals whose churches often began among newcomers.",
+      "history": [
+        {
+          "label": "Late 1700s",
+          "text": "After the Jesuits are expelled, a laywoman known as Mama Antula carries their way of prayer across the country.",
+          "topics": ["worship", "mission"],
+          "source": "vatican-news-mama-antula"
+        },
+        {
+          "label": "1836",
+          "text": "Methodists decide to begin work in Buenos Aires.",
+          "topics": ["mission"],
+          "source": "wcc-argentina-methodist"
+        },
+        {
+          "label": "1840s",
+          "text": "Anglican missionaries go to Patagonia.",
+          "topics": ["mission"],
+          "source": "wcc-anglican-south-america"
+        },
+        {
+          "label": "1867",
+          "text": "Preaching in Spanish by Protestants, forbidden until now, is allowed. New churches spread across the country.",
+          "topics": ["mission"],
+          "source": "wcc-argentina-methodist"
+        },
+        {
+          "label": "1899",
+          "text": "German-speaking Protestants form a synod for the lands around the River Plate.",
+          "topics": ["unity"],
+          "source": "wcc-river-plate"
+        },
+        {
+          "label": "1916",
+          "text": "Italian Pentecostals from Chicago start churches among Italian migrants in Buenos Aires.",
+          "topics": ["mission", "growth"],
+          "source": "wcc-christian-biblical"
+        },
+        {
+          "label": "1965",
+          "text": "The Evangelical Church of the River Plate becomes independent of the church in Germany.",
+          "source": "wcc-river-plate"
+        },
+        {
+          "label": "1976",
+          "text": "During military rule, Bishop Enrique Angelelli, two priests and a layman are murdered in La Rioja.",
+          "topics": ["persecution", "peace"],
+          "source": "vatican-news-argentina-saints"
+        },
+        {
+          "label": "1991",
+          "text": "Anglican dioceses in Argentina and five neighbouring countries become a church province of their own.",
+          "topics": ["unity"],
+          "source": "wcc-anglican-south-america"
+        },
+        {
+          "label": "2013",
+          "text": "Jorge Mario Bergoglio, archbishop of Buenos Aires, becomes Pope Francis.",
+          "source": "vatican-francis-biography"
+        },
+        {
+          "label": "2024",
+          "text": "Mama Antula becomes Argentina’s first woman saint.",
+          "topics": ["worship"],
+          "source": "vatican-news-mama-antula"
+        },
+        {
+          "label": "2026",
+          "text": "Pope Leo XIV visits and celebrates Mass in Buenos Aires, Córdoba and Luján.",
+          "topics": ["worship"],
+          "source": "vatican-lujan-2026"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Argentina had about 40 million Christians in 2020, up from about 36.4 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 88.5% of Argentina’s people in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 77% of the population by 2070, as more people have no religion.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "A 2024 survey found that 58% of Argentine adults call themselves Catholic.",
+          "topics": ["growth"],
+          "source": "pew-latin-america-identity"
+        },
+        {
+          "text": "In the same survey, people with no religion outnumbered Protestants.",
+          "topics": ["growth"],
+          "source": "pew-latin-america-identity"
+        },
+        {
+          "text": "About 70% of the members of the Evangelical Church of the River Plate live in Argentina. The rest are in Uruguay and Paraguay.",
+          "topics": ["unity"],
+          "source": "wcc-river-plate"
+        },
+        {
+          "text": "That church has run mother and child centres and other missions in the poorest suburbs of Buenos Aires.",
+          "topics": ["care"],
+          "source": "wcc-river-plate",
+          "moment": {
+            "prayer": 1,
+            "photo": "obera-cathedral-inside"
+          }
+        },
+        {
+          "text": "Methodists work with Toba people in the north and Mapuche people in the south.",
+          "topics": ["mission", "care"],
+          "source": "wcc-argentina-methodist"
+        },
+        {
+          "text": "Migrants from Eastern Europe and the Middle East brought Orthodox Christianity to Argentina.",
+          "topics": ["unity"],
+          "source": "wcc-argentina",
+          "moment": {
+            "prayer": 5,
+            "photo": "buenos-aires-maronite-mass"
+          }
+        },
+        {
+          "text": "Saint José Gabriel Brochero, a country priest, kept serving his people when he was blind and ill with leprosy.",
+          "topics": ["care"],
+          "source": "vatican-cordoba-church-2026",
+          "moment": {
+            "prayer": 4,
+            "photo": "baradero-church-inside"
+          }
+        },
+        {
+          "text": "Catholics, Orthodox and Protestants meet in the Ecumenical Commission of Christian Churches.",
+          "topics": ["unity"],
+          "source": "wcc-argentina",
+          "moment": {
+            "prayer": 5,
+            "photo": "salta-cathedral-dusk"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Faith for today",
+          "text": "Pray that Argentines who have drifted from church may meet Christ afresh.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "People in poverty",
+          "text": "Pray for families hurt by rising prices and lost work, and for the church kitchens that feed them.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Indigenous communities",
+          "text": "Pray for Toba, Mapuche and other peoples, for their land, their languages and their churches.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Healing old wounds",
+          "text": "Pray for families of those who disappeared under military rule, and for truth and peace.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pastors and priests",
+          "text": "Pray for joy and stamina for those who serve in huge cities and far-off country parishes.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Unity among churches",
+          "text": "Thank God for Catholics, Orthodox and Protestants who work together. Pray for deeper friendship.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Young people",
+          "text": "Pray for young Argentines, that they find purpose, good work and a living faith.",
+          "topics": ["growth"]
+        }
+      ]
+    }
+  }
+}

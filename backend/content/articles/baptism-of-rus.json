@@ -6,7 +6,7 @@
     "russia"
   ],
   "tradition": "orthodox",
-  "photo": "ukraine/kyiv-st-sophia-winter",
+  "photo": "archive/baptism-of-kyiv-lebedev",
   "languages": {
     "en": {
       "title": "The baptism of Rus",
@@ -70,6 +70,7 @@
         },
         {
           "title": "How a prince chose",
+          "photo": "archive/baptism-of-vladimir",
           "passages": [
             {
               "text": "Vladimir had built temples to the old gods and was known for cruelty. The Primary Chronicle says that he sent envoys to look at Islam, Judaism and the Christianity of West and East. In the great church of Hagia Sophia in Constantinople, they said, they did not know whether they were in heaven or on earth.",
@@ -92,6 +93,12 @@
               "text": "Vladimir was baptised, and then ordered everyone in Kyiv to come to the Dnieper. Those who stayed away would be treated as his enemies. It was a command, and it took much longer for a whole people to become Christian. Monks did much of that work.",
               "sources": [
                 "ct-rus"
+              ]
+            },
+            {
+              "text": "In the next century Saints Anthony and Theodosius founded the Kyiv Monastery of the Caves. It became a centre of learning for the whole region.",
+              "sources": [
+                "unesco-kyiv"
               ]
             },
             {

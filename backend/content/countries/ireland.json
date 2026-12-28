@@ -1,0 +1,247 @@
+{
+  "iso2": "IE",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 4000000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 81.2,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 68.6,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 91.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 1.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 1.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 5475422,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 18.1,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 64.6,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 97.2,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 83.0,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Ireland",
+      "other_names": ["Irish", "Republic of Ireland"],
+      "headline": "From Patrick’s mission to a church learning to be humble",
+      "summary": "About four in five people in Ireland are Christian, most of them Catholic. Trust in the church was badly shaken by abuse, while newcomers are adding to its life.",
+      "history": [
+        {
+          "label": "400s",
+          "text": "Patrick brings the Christian faith to Ireland. Some sources say it was already arriving two centuries earlier.",
+          "topics": ["mission"],
+          "source": "wcc-ireland"
+        },
+        {
+          "label": "500s–600s",
+          "text": "Monks such as Columbanus carry the gospel to western Europe.",
+          "topics": ["mission"],
+          "source": "vatican-ireland-letter"
+        },
+        {
+          "label": "1500s",
+          "text": "Most of Ireland stays Catholic at the Reformation, and Catholics suffer a long time of persecution.",
+          "topics": ["persecution"],
+          "source": "vatican-ireland-letter"
+        },
+        {
+          "label": "1747",
+          "text": "John Wesley makes the first of many visits, and Methodist groups grow.",
+          "topics": ["mission"],
+          "source": "wcc-ireland-methodist"
+        },
+        {
+          "label": "1840s",
+          "text": "A great famine kills a million people, and millions more leave.",
+          "topics": ["care"],
+          "source": "wcc-ireland-country"
+        },
+        {
+          "label": "1879",
+          "text": "Fifteen people at Knock say they have seen Mary, Joseph and John. It becomes a place of pilgrimage.",
+          "topics": ["worship"],
+          "source": "vatican-news-knock"
+        },
+        {
+          "label": "1922",
+          "text": "The island is divided. Most of it becomes the Irish Free State, and later the Republic.",
+          "topics": ["peace"],
+          "source": "wcc-ireland-country"
+        },
+        {
+          "label": "1998",
+          "text": "The Good Friday Agreement helps to end the conflict in Northern Ireland. Churches had worked for peace.",
+          "topics": ["peace"],
+          "source": "wcc-ireland-country"
+        },
+        {
+          "label": "2010",
+          "text": "Benedict XVI writes to Irish Catholics about the abuse of children by priests and members of religious orders.",
+          "topics": ["care"],
+          "source": "vatican-ireland-letter"
+        },
+        {
+          "label": "2018",
+          "text": "Pope Francis visits Dublin and speaks of the “grave scandal” of abuse.",
+          "topics": ["care"],
+          "source": "vatican-dublin-2018"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Ireland had about 4 million Christians in 2020, slightly fewer than in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians fell from 91.9% of Ireland’s people in 2010 to 81.2% in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 68.6% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "About 16% of people in Ireland had no religion in 2020, up from about 6% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "In 2017, 24% of adults in Ireland were highly observant, one of the higher shares in western Europe.",
+          "topics": ["worship"],
+          "source": "pew-western-europe-practice"
+        },
+        {
+          "text": "Catholic, Anglican, Presbyterian and Methodist churches in Ireland each serve both sides of the border.",
+          "topics": ["unity"],
+          "source": "wcc-ireland-country",
+          "moment": {
+            "prayer": 2,
+            "photo": "dundalk-saint-patricks"
+          }
+        },
+        {
+          "text": "The Irish Inter-Church Meeting brings together the Catholic Church and the Irish Council of Churches.",
+          "topics": ["unity"],
+          "source": "wcc-ireland-country"
+        },
+        {
+          "text": "The Methodist Church in Ireland has grown because of refugees and people seeking asylum.",
+          "topics": ["growth", "care"],
+          "source": "wcc-ireland-methodist",
+          "moment": {
+            "prayer": 3,
+            "photo": "inch-saint-josephs"
+          }
+        },
+        {
+          "text": "Irish Methodists who left County Limerick in 1760 started a Methodist society in America and later built a chapel in New York.",
+          "topics": ["mission"],
+          "source": "wcc-ireland-methodist",
+          "moment": {
+            "prayer": 6,
+            "photo": "croagh-patrick-pilgrims"
+          }
+        },
+        {
+          "text": "The Church of Ireland has worked against sectarian hatred through a programme called “Hard Gospel”.",
+          "topics": ["peace"],
+          "source": "wcc-ireland",
+          "moment": {
+            "prayer": 2,
+            "photo": "tuam-cathedral-nave"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "People hurt by abuse",
+          "text": "Pray for all who were harmed as children in the care of the church. Pray for truth, justice and healing.",
+          "topics": ["care"]
+        },
+        {
+          "title": "A humble church",
+          "text": "Pray for leaders who serve rather than rule, and for trust to grow again.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Lasting peace",
+          "text": "Thank God for peace on the island. Pray that churches keep mending old divisions.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Newcomers",
+          "text": "Pray for people from Africa, Asia and eastern Europe who fill Irish churches with new life.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "The young",
+          "text": "Pray for young people who see the church as part of the past, that they meet the living Christ.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "Homes for all",
+          "text": "Pray for families without a home, and for Christians who work to help them.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Missionaries",
+          "text": "Thank God for the many Irish people who carried the gospel abroad, from the monks until today.",
+          "topics": ["mission"]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "iso2": "MG",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 21500000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 74.2,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 65.5,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 70.0,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 0.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 1.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 32740678,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 38.9,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 32.9,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 18.7,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2021,
+      "value": 74.7,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 63.8,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Madagascar",
+      "other_names": ["Malagasy"],
+      "headline": "The island church that grew in secret",
+      "summary": "Three in four people in Madagascar are Christian. When a queen banned the faith in 1835, believers met in secret for 26 years. When missionaries came back, they found a living church.",
+      "history": [
+        {
+          "label": "1648",
+          "text": "Two Catholic priests come to Fort-Dauphin, in the south. A Malagasy catechism follows in 1657.",
+          "topics": ["mission"],
+          "source": "dacb-nacquart"
+        },
+        {
+          "label": "1818",
+          "text": "The first missionaries of the London Missionary Society land on the coast.",
+          "topics": ["mission"],
+          "source": "wcc-madagascar"
+        },
+        {
+          "label": "1835",
+          "text": "The Bible is printed in Malagasy. In the same year Queen Ranavalona I bans Christianity.",
+          "topics": ["bible", "persecution"],
+          "source": "dacb-griffiths"
+        },
+        {
+          "label": "1837",
+          "text": "Rasalama, a young woman, is speared for her faith. She is the first Malagasy Christian martyr.",
+          "topics": ["persecution"],
+          "source": "dacb-rasalama"
+        },
+        {
+          "label": "1862",
+          "text": "Missionaries return, and find a very active local church.",
+          "topics": ["persecution", "growth"],
+          "source": "wcc-madagascar"
+        },
+        {
+          "label": "1869",
+          "text": "Queen Ranavalona II is baptised by a pastor who had once been hunted for his faith.",
+          "source": "dacb-ranavalona"
+        },
+        {
+          "label": "1883–1885",
+          "text": "With the French priests gone, Victoire Rasoamanarivo helps to hold the Catholic church together.",
+          "source": "dacb-rasoamanarivo"
+        },
+        {
+          "label": "1894",
+          "text": "Rainisoalambo, a healer, has a dream and turns to Christ. A revival movement begins.",
+          "topics": ["worship", "growth"],
+          "source": "dacb-rainisoalambo"
+        },
+        {
+          "label": "1950",
+          "text": "Lutherans form one self-governing church.",
+          "source": "wcc-madagascar-lutheran"
+        },
+        {
+          "label": "1968",
+          "text": "Three Protestant churches unite as the Church of Jesus Christ in Madagascar.",
+          "topics": ["unity"],
+          "source": "wcc-madagascar"
+        },
+        {
+          "label": "1980",
+          "text": "Catholic, Anglican, Lutheran and Reformed churches form a council.",
+          "topics": ["unity"],
+          "source": "wcc-madagascar"
+        },
+        {
+          "label": "1989",
+          "text": "Victoire Rasoamanarivo is the first Malagasy person to be declared blessed.",
+          "source": "vatican-antananarivo-1989"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Madagascar had about 21 million Christians in 2020, up from about 16 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 74.2% of Madagascar’s people in 2020, up from 70% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 65.5% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "The Malagasy Bible of 1835 was one of the first whole Bibles to be printed in an African language.",
+          "topics": ["bible"],
+          "source": "dacb-griffiths",
+          "moment": {
+            "prayer": 0,
+            "photo": "ambalavao-church-windows"
+          }
+        },
+        {
+          "text": "In Antananarivo, stone churches built from 1867 to 1870 honour the martyrs.",
+          "topics": ["persecution", "worship"],
+          "source": "dacb-ranavalona"
+        },
+        {
+          "text": "The Church of Jesus Christ in Madagascar has more than 550 schools.",
+          "topics": ["care"],
+          "source": "wcc-madagascar"
+        },
+        {
+          "text": "Madagascar has had four great revival movements. All of them have their roots in established churches.",
+          "topics": ["worship", "growth"],
+          "source": "dacb-nenilava",
+          "moment": {
+            "prayer": 1,
+            "photo": "antsiranana-lutheran-service"
+          }
+        },
+        {
+          "text": "Nenilava, who began the revival at Ankaramalaza in 1941, taught, prayed for the sick and cared for people in need.",
+          "topics": ["worship", "care"],
+          "source": "dacb-nenilava"
+        },
+        {
+          "text": "The Lutheran church runs seven hospitals, two leprosy hospitals and schools for the deaf.",
+          "topics": ["care"],
+          "source": "wcc-madagascar-lutheran",
+          "moment": {
+            "prayer": 4,
+            "photo": "toliara-cathedral"
+          }
+        },
+        {
+          "text": "Malagasy leaders completed the union of three churches in 1968, after 18 years of talks.",
+          "topics": ["unity"],
+          "source": "wcc-madagascar",
+          "moment": {
+            "prayer": 5,
+            "photo": "ranohira-church-inside"
+          }
+        },
+        {
+          "text": "Nearly four in ten people in Madagascar are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for the believers who kept the faith in secret. Pray for the same love of Scripture today.",
+          "topics": ["persecution", "bible"]
+        },
+        {
+          "title": "For the revival movements",
+          "text": "Pray for the shepherds who pray for the sick and welcome people in trouble.",
+          "topics": ["worship", "care"]
+        },
+        {
+          "title": "For daily bread",
+          "text": "Many families live from small farms. Pray for good rains, fair prices and enough to eat.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For those hit by storms",
+          "text": "Pray for people who lose homes and crops to cyclones and drought.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For schools",
+          "text": "Pray for church schools, their teachers and their pupils.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For unity",
+          "text": "Pray for the four churches that work together, and for newer churches too.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "For the nation’s leaders",
+          "text": "Pray for peace, honesty and care for the poor.",
+          "topics": ["peace"]
+        }
+      ]
+    }
+  }
+}

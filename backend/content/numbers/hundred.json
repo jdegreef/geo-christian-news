@@ -1,0 +1,194 @@
+{
+  "sets": {
+    "home": {
+      "sources": [
+        "pew-global-change"
+      ],
+      "values": [
+        31,
+        24,
+        22,
+        12,
+        10,
+        1
+      ]
+    },
+    "countries": {
+      "sources": [
+        "pew-global-change"
+      ],
+      "values": [
+        10,
+        7,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        2,
+        2,
+        53
+      ]
+    },
+    "families": {
+      "sources": [
+        "pew-traditions-2011"
+      ],
+      "values": [
+        50,
+        37,
+        12,
+        1
+      ]
+    },
+    "pentecostal": {
+      "sources": [
+        "pew-movements-2011"
+      ],
+      "values": [
+        27,
+        73
+      ]
+    },
+    "age": {
+      "sources": [
+        "pew-future-christians"
+      ],
+      "values": [
+        84,
+        16
+      ]
+    },
+    "pressure": {
+      "sources": [
+        "open-doors-list-2026"
+      ],
+      "values": [
+        14,
+        86
+      ]
+    },
+    "past": {
+      "sources": [
+        "pew-1910"
+      ],
+      "values": [
+        66,
+        27,
+        5,
+        1,
+        1
+      ]
+    },
+    "future": {
+      "sources": [
+        "pew-future-christians"
+      ],
+      "values": [
+        54,
+        24,
+        11,
+        10,
+        1
+      ]
+    }
+  },
+  "languages": {
+    "en": {
+      "home": {
+        "title": "Where they live",
+        "year": "2020",
+        "note": "Sub-Saharan Africa passed Europe as the home of the most Christians between 2010 and 2020.",
+        "labels": [
+          "live in sub-Saharan Africa",
+          "live in Latin America or the Caribbean",
+          "live in Europe",
+          "live in Asia or the Pacific",
+          "live in North America",
+          "lives in the Middle East or North Africa"
+        ]
+      },
+      "countries": {
+        "title": "The ten largest countries",
+        "year": "2020",
+        "note": "Almost half of the world’s Christians live in ten countries.",
+        "labels": [
+          "live in the United States",
+          "live in Brazil",
+          "live in Mexico",
+          "live in the Philippines",
+          "live in Russia",
+          "live in Nigeria",
+          "live in DR Congo",
+          "live in Ethiopia",
+          "live in South Africa",
+          "live in Italy",
+          "live in all the other countries"
+        ]
+      },
+      "families": {
+        "title": "The church they belong to",
+        "year": "2010",
+        "note": "This is the latest count we have found that covers every country. Protestant is meant broadly, and includes Anglicans and independent churches.",
+        "labels": [
+          "are Catholic",
+          "are Protestant",
+          "are Orthodox",
+          "belongs to another group"
+        ]
+      },
+      "pentecostal": {
+        "title": "Pentecostal and charismatic Christians",
+        "year": "2010",
+        "note": "They belong to many churches, so they are also counted in the families above.",
+        "labels": [
+          "are Pentecostal or charismatic",
+          "are not"
+        ]
+      },
+      "age": {
+        "title": "How old they are",
+        "year": "2020",
+        "note": "About half of all Christians are under 30. In sub-Saharan Africa the middle age is 20, and in Europe it is 45.",
+        "labels": [
+          "are under 60",
+          "are 60 or over"
+        ]
+      },
+      "pressure": {
+        "title": "Living under pressure",
+        "year": "2026",
+        "note": "Open Doors estimates that one Christian in seven, more than 388 million people, faces high levels of persecution and discrimination. That ratio is the charity’s own, and must count more Christians in the world than the 2.3 billion we use, of whom 388 million would be about one in six.",
+        "labels": [
+          "face high levels of persecution and discrimination",
+          "do not"
+        ]
+      },
+      "past": {
+        "title": "The same 100, a century ago",
+        "year": "1910",
+        "note": "A historical estimate. In 1910 two Christians in three lived in Europe.",
+        "labels": [
+          "lived in Europe",
+          "lived in the Americas",
+          "lived in Asia or the Pacific",
+          "lived in sub-Saharan Africa",
+          "lived in the Middle East or North Africa"
+        ]
+      },
+      "future": {
+        "title": "The same 100, looking ahead",
+        "year": "2070",
+        "note": "This is a projection, not a prediction. It shows what happens if today’s trends go on.",
+        "labels": [
+          "would live in sub-Saharan Africa",
+          "would live in the Americas",
+          "would live in Europe",
+          "would live in Asia or the Pacific",
+          "would live in the Middle East or North Africa"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "ludwigshafen-lake-baptism",
+    "capital": "Berlin",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "Nine neighbours",
+        "text": "Germany is in the middle of Europe. It has nine neighbours: Denmark, Poland, Czechia, Austria, Switzerland, France, Luxembourg, Belgium and the Netherlands.",
+        "source": "natural-earth",
+        "question": "How many neighbours does Germany have?",
+        "answers": [
+          "Two",
+          "Nine",
+          "Fifty"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "nature",
+        "title": "Where the sea goes away",
+        "text": "On the north coast of Germany is the Wadden Sea. When the tide goes out, the bottom of the sea is a huge field of mud and sand. Millions of birds stop there to eat on their long journeys. Seals live there too.",
+        "source": "unesco-wadden",
+        "question": "What do the birds do at the Wadden Sea?",
+        "answers": [
+          "They go to school",
+          "They build ships",
+          "They stop to eat"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "bible",
+        "title": "Eleven weeks",
+        "text": "About 500 years ago Martin Luther hid in a castle. While he was there he put the New Testament into German. It took him only eleven weeks! Then ordinary people could understand it.",
+        "source": "ct-luther-bible",
+        "question": "Where was Martin Luther when he put the New Testament into German?",
+        "answers": [
+          "In a castle",
+          "On a ship",
+          "In a school"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "person",
+        "title": "Bach and his music",
+        "text": "Johann Sebastian Bach was in charge of the music at a church in Leipzig. He wrote music that tells the story of Jesus. People all over the world still play it.",
+        "source": "ct-bach",
+        "photo": "leipzig-brass-festival-service",
+        "question": "What did Bach write?",
+        "answers": [
+          "Cookery books",
+          "Maps",
+          "Music"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "church",
+        "title": "Praying for peace",
+        "text": "Germany was once split in two, with a wall through Berlin. People met in a church in Leipzig to pray for peace. More and more people joined them. In 1989 the wall was opened.",
+        "source": "wcc-berlin-wall",
+        "question": "What did people pray for in the church in Leipzig?",
+        "answers": [
+          "Snow",
+          "Peace",
+          "New bells"
+        ],
+        "answer": 1
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Germany, and for music that tells us about you. Thank you that a wall came down. Help us to welcome people who are new. Amen.",
+    "talk": [
+      "Bach told the story of Jesus with music. What song about God do you like?",
+      "People prayed for peace for a long time. What would you like to pray for every week?"
+    ]
+  }
+}

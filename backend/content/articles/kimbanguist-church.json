@@ -5,6 +5,7 @@
     "dr-congo"
   ],
   "tradition": "african-instituted",
+  "photo": "archive/nkamba-celebration",
   "languages": {
     "en": {
       "title": "The Kimbanguist Church",
@@ -49,11 +50,18 @@
       "sections": [
         {
           "title": "An underground church",
+          "photo": "archive/kimbanguists-kinshasa",
           "passages": [
             {
               "text": "Simon Kimbangu preached for six months in 1921 and spent the rest of his life in prison. The Belgian authorities went on punishing his followers, and the movement lived in secret.",
               "sources": [
                 "dacb-kimbangu"
+              ]
+            },
+            {
+              "text": "Several groups grew up, each looking to Kimbangu as its father in the faith. In 1956 a church council was formed, led by his three sons.",
+              "sources": [
+                "dacb-kimbangu-b"
               ]
             },
             {
@@ -67,6 +75,7 @@
         },
         {
           "title": "How it lives",
+          "photo": "archive/nkamba-temple-crowd",
           "passages": [
             {
               "text": "Kimbanguists read the Bible constantly and reject witchcraft and polygamy. They raise their own money, so as not to depend on donors from abroad.",
@@ -76,9 +85,21 @@
               ]
             },
             {
+              "text": "Its members also try to live by Kimbangu’s moral rules, which put an end to the objects used in the old religion. By weakening the fear of magic, one writer says, the church helped people to trust one another.",
+              "sources": [
+                "dacb-kimbangu-b"
+              ]
+            },
+            {
               "text": "It was the first of the African independent churches to open a school of theology.",
               "sources": [
                 "dacb-kimbangu-b"
+              ]
+            },
+            {
+              "text": "The church has members who carry its message to Western countries. In Congo it has been close to the government since President Mobutu’s time.",
+              "sources": [
+                "dacb-kimbangu-f"
               ]
             }
           ]

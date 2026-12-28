@@ -1,0 +1,221 @@
+{
+  "source": "wycliffe-statistics",
+  "languages_in_the_world": 7394,
+  "ladder": {
+    "bible": 812,
+    "testament": 1879,
+    "portions": 1608,
+    "none": 3095
+  },
+  "working": 4342,
+  "none_and_no_work": 1720,
+  "waiting": 557,
+  "waiting_people": 39900000,
+  "waiting_before": 1892,
+  "milestones": [
+    {
+      "year": 405,
+      "has": "bible",
+      "country": "italy",
+      "article": "vulgate",
+      "source": "ct-vulgate"
+    },
+    {
+      "year": 410,
+      "has": "bible",
+      "country": "armenia",
+      "source": "wcc-etchmiadzin"
+    },
+    {
+      "year": 1522,
+      "has": "testament",
+      "country": "germany",
+      "article": "luther-bible",
+      "source": "ct-luther-bible"
+    },
+    {
+      "year": 1525,
+      "has": "testament",
+      "country": "united-kingdom",
+      "article": "william-tyndale",
+      "source": "ct-tyndale"
+    },
+    {
+      "year": 1819,
+      "has": "bible",
+      "country": "china",
+      "source": "bu-morrison"
+    },
+    {
+      "year": 1828,
+      "has": "bible",
+      "country": "india",
+      "source": "wcc-mar-thoma"
+    },
+    {
+      "year": 1835,
+      "has": "bible",
+      "country": "madagascar",
+      "source": "dacb-griffiths"
+    },
+    {
+      "year": 1840,
+      "has": "bible",
+      "country": "ethiopia",
+      "article": "amharic-bible",
+      "source": "dacb-abu-rumi"
+    },
+    {
+      "year": 1871,
+      "has": "bible",
+      "country": "ghana",
+      "article": "twi-bible",
+      "source": "dacb-christaller"
+    },
+    {
+      "year": 1872,
+      "has": "bible",
+      "country": "cameroon",
+      "source": "dacb-saker"
+    },
+    {
+      "year": 1876,
+      "has": "bible",
+      "country": "russia",
+      "source": "chi-russia-timeline"
+    },
+    {
+      "year": 1884,
+      "has": "bible",
+      "country": "nigeria",
+      "article": "yoruba-bible",
+      "source": "wycliffe-crowther"
+    },
+    {
+      "year": 1887,
+      "has": "testament",
+      "country": "south-korea",
+      "source": "bu-ross"
+    },
+    {
+      "year": 1899,
+      "has": "bible",
+      "country": "ethiopia",
+      "article": "oromo-bible",
+      "source": "dacb-onesimos"
+    },
+    {
+      "year": 1960,
+      "has": "bible",
+      "country": "indonesia",
+      "source": "wcc-toraja"
+    },
+    {
+      "year": 2025,
+      "has": "bible",
+      "country": "ethiopia",
+      "source": "ubs-listing-2025"
+    },
+    {
+      "year": 2025,
+      "has": "bible",
+      "country": "ghana",
+      "source": "ubs-report-2025"
+    },
+    {
+      "year": 2025,
+      "has": "testament",
+      "country": "nigeria",
+      "source": "ubs-listing-2025"
+    },
+    {
+      "year": 2025,
+      "has": "portions",
+      "country": "nigeria",
+      "source": "ubs-listing-2025"
+    }
+  ],
+  "languages": {
+    "en": {
+      "date": "December 2026",
+      "milestones": [
+        [
+          "Latin",
+          "About 405"
+        ],
+        [
+          "Armenian",
+          "Early 5th century"
+        ],
+        [
+          "German",
+          "1522"
+        ],
+        [
+          "English, from the Greek",
+          "1525"
+        ],
+        [
+          "Chinese",
+          "1819"
+        ],
+        [
+          "Malayalam",
+          "1828"
+        ],
+        [
+          "Malagasy",
+          "1835"
+        ],
+        [
+          "Amharic",
+          "1840"
+        ],
+        [
+          "Twi",
+          "1871"
+        ],
+        [
+          "Douala",
+          "1872"
+        ],
+        [
+          "Russian",
+          "1876"
+        ],
+        [
+          "Yoruba",
+          "1884"
+        ],
+        [
+          "Korean",
+          "1887"
+        ],
+        [
+          "Oromo",
+          "1899"
+        ],
+        [
+          "Toraja",
+          "1960"
+        ],
+        [
+          "East Oromo",
+          "2025"
+        ],
+        [
+          "Dagaare",
+          "2025"
+        ],
+        [
+          "Bena",
+          "2025"
+        ],
+        [
+          "Nigerian Sign Language",
+          "2025"
+        ]
+      ]
+    }
+  }
+}

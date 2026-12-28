@@ -1,0 +1,99 @@
+{
+  "kind": "city",
+  "year": 1867,
+  "countries": [
+    "nigeria"
+  ],
+  "photo": "nigeria/lagos-cathedral-marina",
+  "gallery": [
+    "nigeria/lagos-holy-cross",
+    "nigeria/lagos-assumption",
+    "nigeria/lagos-maryland"
+  ],
+  "languages": {
+    "en": {
+      "title": "Lagos",
+      "names": [],
+      "summary": "Nigeria’s largest city, where old cathedrals, churches that Nigerians founded and a congregation under a road bridge all meet on a Sunday.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "People",
+          "text": "About 12.8 million in 2025, by the United Nations’ count of the whole built-up area",
+          "sources": [
+            "un-cities-2025"
+          ]
+        },
+        {
+          "label": "Independent church",
+          "text": "Native Baptist Church, begun in 1888",
+          "sources": [
+            "bu-agbebi"
+          ]
+        },
+        {
+          "label": "Started here",
+          "text": "Redeemed Christian Church of God, 1952",
+          "sources": [
+            "dacb-akindayomi"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Whose church?",
+          "passages": [
+            {
+              "text": "The Anglican cathedral on the Marina, the Cathedral Church of Christ, has stood on that site since 1867. Its services were in English, for people from many places. The older church its first members came from worshipped in Yoruba.",
+              "sources": [
+                "diapason-lagos-choir",
+                "diapason-lagos-organs"
+              ]
+            },
+            {
+              "text": "In 1888 Mojola Agbebi and others left the American Baptist mission, which would not share power, and formed the Native Baptist Church. It is often called Nigeria’s first independent church.",
+              "sources": [
+                "dacb-agbebi",
+                "bu-agbebi"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "From nine people to the world",
+          "passages": [
+            {
+              "text": "In 1947 Josiah Akindayomi, a member of the Cherubim and Seraphim Church, started a prayer group in Ebute-Metta with nine people. In 1952 it became the Redeemed Christian Church of God.",
+              "sources": [
+                "dacb-akindayomi"
+              ]
+            },
+            {
+              "text": "That church has since started more than 800 congregations in the United Kingdom.",
+              "sources": [
+                "ct-uk-churches"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Church under a bridge",
+          "passages": [
+            {
+              "text": "In July 2024 a preacher named Emeka Eze took his loudspeaker to the road bridge at Jakande instead of going to his usual Sunday service. Three people were waiting. A later report counted 78 members, many of whom had been homeless, in debt or in prison.",
+              "sources": [
+                "ru-church-under-bridge"
+              ]
+            },
+            {
+              "text": "The church helps members to find a room or a job. The cost of rent in the city limits what it can do.",
+              "sources": [
+                "ru-church-under-bridge"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

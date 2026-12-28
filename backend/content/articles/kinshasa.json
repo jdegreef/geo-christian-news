@@ -1,0 +1,89 @@
+{
+  "kind": "city",
+  "year": 1881,
+  "countries": [
+    "dr-congo"
+  ],
+  "photo": "dr-congo/kinshasa-worship",
+  "gallery": [
+    "dr-congo/kinshasa-sunday-service",
+    "dr-congo/kinshasa-parish",
+    "dr-congo/kinshasa-cbco",
+    "archive/kimbanguists-kinshasa"
+  ],
+  "languages": {
+    "en": {
+      "title": "Kinshasa",
+      "names": [],
+      "summary": "More than a million people came to one Mass here in 2023. The city’s Christians have also marched for democracy, and paid for it.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "People",
+          "text": "About 10.9 million in 2025, by the United Nations’ count of the whole built-up area",
+          "sources": [
+            "un-cities-2025"
+          ]
+        },
+        {
+          "label": "Papal Mass",
+          "text": "More than a million people at Ndolo airport, 1 February 2023",
+          "sources": [
+            "vn-ndolo"
+          ]
+        },
+        {
+          "label": "March for democracy",
+          "text": "16 February 1992",
+          "sources": [
+            "okapi-1992"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A preacher looks for work",
+          "passages": [
+            {
+              "text": "Before he became known as a healer, Simon Kimbangu left his village for Kinshasa to look for work. One source says that he was trying to escape a call from God.",
+              "sources": [
+                "dacb-kimbangu",
+                "dacb-kimbangu-b",
+                "dacb-kimbangu-f"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The march of hope",
+          "passages": [
+            {
+              "text": "On 16 February 1992 Christians marched to demand that a national conference on democracy should reopen. Soldiers fired on them. The government counted 13 dead and a Congolese human rights group 35, while other accounts spoke of hundreds. The conference reopened that April.",
+              "sources": [
+                "okapi-1992",
+                "ja-1992"
+              ]
+            },
+            {
+              "text": "In 2017 security forces again fired on protests that Catholics had led in the city.",
+              "sources": [
+                "irf-drc-2017"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Lay down your arms",
+          "passages": [
+            {
+              "text": "Pope Francis said Mass at Ndolo airport on 1 February 2023. He began with the Lingala word “esengo”, joy, and asked the crowd to lay down their arms and be missionaries of peace.",
+              "sources": [
+                "vn-ndolo"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

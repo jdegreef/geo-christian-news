@@ -1,0 +1,100 @@
+{
+  "photo": "pakistan/lahore-sacred-heart-cathedral",
+  "countries": [
+    "pakistan"
+  ],
+  "stories": [
+    "pakistan-blasphemy-acquittal",
+    "pakistan-marriage-age-bill"
+  ],
+  "languages": {
+    "en": {
+      "title": "Christians and the law in Pakistan",
+      "summary": "Christians are about 1.4% of Pakistan’s people. Accusations of blasphemy have led to mob attacks and long years in prison, while campaigners press for better protection.",
+      "finished": false,
+      "events": [
+        {
+          "date": "2009-08",
+          "when": "August 2009",
+          "text": "A mob attacks Christian homes in Gojra, in Punjab. Nine people are killed.",
+          "sources": [
+            "hrw-pakistan-2025"
+          ]
+        },
+        {
+          "date": "2010-11-08",
+          "when": "November 2010",
+          "text": "Asia Bibi, a Christian farm worker, is sentenced to death for blasphemy after an argument the year before.",
+          "sources": [
+            "hrw-pakistan-2010"
+          ]
+        },
+        {
+          "date": "2011-01-04",
+          "when": "January 2011",
+          "text": "Salmaan Taseer, the governor of Punjab, is shot dead by his own guard. He had spoken against the blasphemy law.",
+          "sources": [
+            "hrw-pakistan-2025"
+          ]
+        },
+        {
+          "date": "2011-03-02",
+          "when": "March 2011",
+          "text": "Shahbaz Bhatti, a Christian in the government who wanted the law changed, is murdered.",
+          "sources": [
+            "hrw-pakistan-2019",
+            "vn-bhatti"
+          ]
+        },
+        {
+          "date": "2013-03",
+          "when": "March 2013",
+          "text": "A mob burns more than 100 houses in a Christian quarter of Lahore. The man accused of blasphemy is cleared seven years later.",
+          "sources": [
+            "hrw-pakistan-2025"
+          ]
+        },
+        {
+          "date": "2014-06",
+          "when": "June 2014",
+          "text": "The Supreme Court orders the government to protect minorities. Most of the order has still not been carried out.",
+          "sources": [
+            "hrw-pakistan-2025"
+          ]
+        },
+        {
+          "date": "2018-10-31",
+          "when": "October 2018",
+          "text": "The Supreme Court clears Asia Bibi, after eight years on death row.",
+          "sources": [
+            "hrw-pakistan-2019"
+          ]
+        },
+        {
+          "date": "2023-08",
+          "when": "August 2023",
+          "text": "Mobs attack more than 25 churches in one town in Punjab.",
+          "sources": [
+            "od-pakistan"
+          ]
+        },
+        {
+          "date": "2025-06",
+          "when": "June 2025",
+          "text": "Human Rights Watch reports that false accusations are being used to take land and money, and that the poor and minorities suffer most.",
+          "sources": [
+            "hrw-pakistan-2025"
+          ]
+        },
+        {
+          "date": "2026-05",
+          "when": "May 2026",
+          "text": "Punjab raises the lowest age for marriage to 18 for girls. Catholic bishops welcome it, and say that enforcing it will be the test.",
+          "sources": [
+            "ewtn-punjab-marriage"
+          ]
+        }
+      ]
+    }
+  }
+}

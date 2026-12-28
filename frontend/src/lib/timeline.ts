@@ -1,4 +1,4 @@
-import type { Line, Milestone, Source } from '#lib/types.ts';
+import type { HistoryLine, Milestone, Source } from '#lib/types.ts';
 
 export interface Moment {
 	year: number;
@@ -11,15 +11,8 @@ export interface Moment {
 	sources: Source[];
 }
 
-/** A year to sort a date such as "About 356", "1500s", "1791 to 1866" or "2nd century" by. */
-export function yearOf(label: string): number {
-	const century = label.match(/(\d+)(?:st|nd|rd|th) century/);
-	if (century) return (Number(century[1]) - 1) * 100;
-	return Number(label.match(/\d+/)?.[0] ?? 0);
-}
-
 /** Moments from the spread map and lines from countries' histories, oldest first. */
-export const timelineOf = (milestones: Milestone[], history: Line[] = []): Moment[] =>
+export const timelineOf = (milestones: Milestone[], history: HistoryLine[] = []): Moment[] =>
 	[
 		...milestones.map(({ year, when, place, text, sources }) => ({
 			year,
@@ -28,8 +21,8 @@ export const timelineOf = (milestones: Milestone[], history: Line[] = []): Momen
 			text,
 			sources
 		})),
-		...history.map(({ label, text, source, country }) => ({
-			year: yearOf(label),
+		...history.map(({ year, label, text, source, country }) => ({
+			year,
 			when: label,
 			place: country?.name ?? '',
 			slug: country?.slug,

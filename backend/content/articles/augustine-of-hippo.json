@@ -4,6 +4,7 @@
   "countries": [
     "algeria"
   ],
+  "photo": "archive/augustine-botticelli",
   "languages": {
     "en": {
       "title": "Augustine of Hippo",
@@ -66,6 +67,12 @@
           "title": "Take up and read",
           "passages": [
             {
+              "text": "In his Confessions he tells of two imperial officials whose lives were changed by the Life of Anthony, the book about Antony of Egypt. He put their story just before his own conversion.",
+              "sources": [
+                "vatican-athanasius"
+              ]
+            },
+            {
               "text": "In 386, in a garden, he heard a child’s voice repeating “Take up and read.” He opened Paul’s letter to the Romans and read a call to put on the Lord Jesus Christ. He wrote that the darkness of doubt vanished away.",
               "sources": [
                 "ct-augustine",
@@ -82,6 +89,7 @@
         },
         {
           "title": "Bishop of Hippo",
+          "photo": "archive/hippo-regius",
           "passages": [
             {
               "text": "Augustine meant to live quietly with friends, in prayer and study. In 391 the people of Hippo pressed him to become a priest, and by 395 he was a bishop. He preached several times a week, cared for the poor and orphans, and founded monasteries.",

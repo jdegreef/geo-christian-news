@@ -1,5 +1,6 @@
+import { percent } from '#lib/numbers.ts';
 import { m } from '#lib/paraglide/messages.js';
-import { getLocale } from '#lib/paraglide/runtime.js';
+import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 import { SITE_HOST } from '#lib/site.ts';
 import { figure, type Country, type Figure, type Moment, type Photo } from '#lib/types.ts';
 import { sourcesOf } from '#lib/types.ts';
@@ -53,11 +54,11 @@ export const creditRuns = (photo: Photo): Run[] => [
 ];
 
 const sourceRuns = ({ source }: { source: Figure['source'] }): Run[] => [
-	{ text: `${m.source()}: ` },
+	{ text: `${m.source()} ` },
 	{ text: source.publisher, link: source.url }
 ];
 const sourceNote = ({ source }: { source: Figure['source'] }) =>
-	`${m.source()}: ${source.publisher}, ${source.title}, ${source.url}`;
+	`${m.source()} ${source.publisher}, ${source.title}, ${source.url}`;
 
 export const runsText = (runs: Run[]) => runs.map((run) => run.text).join('');
 
@@ -69,10 +70,7 @@ const inGroups = <T>(items: T[], most: number): T[][] => {
 
 /** The few numbers that open a talk or a handout. */
 export function keyNumbers(figures: Figure[]) {
-	const locale = getLocale();
-	const compact = new Intl.NumberFormat(locale, { notation: 'compact' });
-	const percent = (n: number) =>
-		`${new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(n)}%`;
+	const compact = new Intl.NumberFormat(getLocale(), { notation: 'compact' });
 	const newest = (measure: string) =>
 		figures
 			.filter((f) => f.measure === measure && !f.projection)
@@ -123,7 +121,10 @@ function titleSlide(country: Country): Slide {
 			text(
 				{ x: MARGIN, y: 6.8, w: INNER, h: 0.3 },
 				[
-					{ text: SITE_HOST, link: `https://${SITE_HOST}/countries/${country.slug}` },
+					{
+						text: SITE_HOST,
+						link: `https://${SITE_HOST}${localizeHref(`/countries/${country.slug}`)}`
+					},
 					...(lead ? [{ text: '  |  ' }, ...creditRuns(lead)] : [])
 				],
 				{ ...SMALL, color }
@@ -168,11 +169,16 @@ function numbersSlide(country: Country): Slide {
 	};
 }
 
-/** The two figures behind "if it were 100 people", or nothing if either is missing. */
-export function hundred({ figures }: Country): [share: Figure, muslims: Figure] | undefined {
+/**
+ * The two figures behind "if it were 100 people". Nothing if either is missing, or if Christians
+ * are so few that they would round to none: a small church is not no church.
+ */
+export function hundred({
+	figures
+}: Pick<Country, 'figures'>): [share: Figure, muslims: Figure] | undefined {
 	const share = figure(figures, 'christian_share', 2020);
 	const muslims = figure(figures, 'muslim_share', 2020);
-	return share && muslims && [share, muslims];
+	return share && muslims && Math.round(share.value) > 0 ? [share, muslims] : undefined;
 }
 
 function hundredSlide(country: Country): Slide[] {
@@ -393,7 +399,7 @@ export function momentSlide(slug: string, name: string, moment: Moment): Slide {
 			text(
 				{ ...WORDS, y: 6.65, h: 0.45 },
 				[
-					{ text: SITE_HOST, link: `https://${SITE_HOST}` },
+					{ text: SITE_HOST, link: `https://${SITE_HOST}${localizeHref('/')}` },
 					{ text: '  |  ' },
 					...creditRuns(photo)
 				],

@@ -11,6 +11,14 @@
       "en": {
         "alt": "Children cross a green field in front of a large modern church with a steep tiled roof",
         "caption": "Sacred Heart Cathedral in Kericho"
+      },
+      "fr": {
+        "alt": "Des enfants traversent un terrain vert devant une grande église moderne au toit de tuiles très pentu",
+        "caption": "La cathédrale du Sacré-Cœur à Kericho"
+      },
+      "es": {
+        "alt": "Niños cruzan un campo verde frente a una gran iglesia moderna con un tejado empinado",
+        "caption": "La catedral del Sagrado Corazón en Kericho"
       }
     },
     "focus": "85% 30%"
@@ -27,6 +35,14 @@
       "en": {
         "alt": "A city centre of tall buildings, with a long low church in front",
         "caption": "Holy Family Basilica in the centre of Nairobi"
+      },
+      "fr": {
+        "alt": "Un centre-ville aux hauts immeubles, avec une longue église basse au premier plan",
+        "caption": "La basilique de la Sainte-Famille au centre de Nairobi"
+      },
+      "es": {
+        "alt": "Centro de una ciudad con edificios altos y una iglesia larga y baja delante",
+        "caption": "La basílica de la Sagrada Familia, en el centro de Nairobi"
       }
     }
   },
@@ -42,6 +58,14 @@
       "en": {
         "alt": "Rows of pews lead to a tall, coloured glass window in a bright church",
         "caption": "Inside Holy Family Basilica in Nairobi"
+      },
+      "fr": {
+        "alt": "Des rangées de bancs mènent à un haut vitrail coloré dans une église lumineuse",
+        "caption": "L’intérieur de la basilique de la Sainte-Famille à Nairobi"
+      },
+      "es": {
+        "alt": "Hileras de bancos llevan a un alto vitral en una iglesia luminosa",
+        "caption": "Interior de la basílica de la Sagrada Familia en Nairobi"
       }
     }
   },
@@ -57,6 +81,14 @@
       "en": {
         "alt": "A white and yellow cathedral with a gold dome and small towers",
         "caption": "Mombasa Memorial Cathedral, an Anglican church"
+      },
+      "fr": {
+        "alt": "Une cathédrale blanche et jaune avec un dôme doré et de petites tours",
+        "caption": "La Mombasa Memorial Cathedral, une église anglicane"
+      },
+      "es": {
+        "alt": "Catedral blanca y amarilla con una cúpula dorada y torres pequeñas",
+        "caption": "La Mombasa Memorial Cathedral, una iglesia anglicana"
       }
     }
   },
@@ -72,6 +104,14 @@
       "en": {
         "alt": "A grey stone cathedral with two towers behind green trees",
         "caption": "Holy Ghost Cathedral, a Catholic church in Mombasa"
+      },
+      "fr": {
+        "alt": "Une cathédrale de pierre grise à deux tours derrière des arbres verts",
+        "caption": "La cathédrale du Saint-Esprit, une église catholique à Mombasa"
+      },
+      "es": {
+        "alt": "Catedral de piedra gris con dos torres detrás de árboles verdes",
+        "caption": "La catedral del Espíritu Santo, una iglesia católica en Mombasa"
       }
     }
   },
@@ -87,6 +127,14 @@
       "en": {
         "alt": "A low stone church with a steep roof and a pointed window",
         "caption": "St Peter’s Anglican Church in Nyeri"
+      },
+      "fr": {
+        "alt": "Une église de pierre basse au toit pentu avec une fenêtre en ogive",
+        "caption": "L’église anglicane Saint-Pierre à Nyeri"
+      },
+      "es": {
+        "alt": "Iglesia baja de piedra con un tejado empinado y una ventana apuntada",
+        "caption": "La iglesia anglicana de San Pedro en Nyeri"
       }
     }
   },
@@ -102,6 +150,14 @@
       "en": {
         "alt": "A small stone church with a round window and pale blue doors",
         "caption": "A small Presbyterian church at Ndarugo farm"
+      },
+      "fr": {
+        "alt": "Une petite église de pierre avec une fenêtre ronde et des portes bleu pâle",
+        "caption": "Une petite église presbytérienne à la ferme de Ndarugo"
+      },
+      "es": {
+        "alt": "Pequeña iglesia de piedra con una ventana redonda y puertas celestes",
+        "caption": "Una pequeña iglesia presbiteriana en la finca Ndarugo"
       }
     }
   },
@@ -117,6 +173,14 @@
       "en": {
         "alt": "A church with a red roof and small tower among palms and steps",
         "caption": "St Peter’s Anglican Cathedral in Voi"
+      },
+      "fr": {
+        "alt": "Une église au toit rouge avec une petite tour, parmi des palmiers et des marches",
+        "caption": "La cathédrale anglicane Saint-Pierre à Voi"
+      },
+      "es": {
+        "alt": "Iglesia con tejado rojo y una torre pequeña entre palmeras y escalones",
+        "caption": "La catedral anglicana de San Pedro en Voi"
       }
     }
   },
@@ -132,6 +196,14 @@
       "en": {
         "alt": "A dark modern church with wide sloping roofs and a tall tower",
         "caption": "Consolata Church in Nairobi"
+      },
+      "fr": {
+        "alt": "Une église moderne et sombre aux larges toits inclinés avec une haute tour",
+        "caption": "L’église de la Consolata à Nairobi"
+      },
+      "es": {
+        "alt": "Iglesia moderna oscura con amplios tejados inclinados y una torre alta",
+        "caption": "La iglesia de la Consolata en Nairobi"
       }
     }
   },
@@ -147,6 +219,14 @@
       "en": {
         "alt": "A brick church with a white doorway behind cars on a wet street",
         "caption": "St Thérèse of Lisieux, the Catholic cathedral in Kisumu"
+      },
+      "fr": {
+        "alt": "Une église de briques à l’entrée blanche, derrière des voitures dans une rue mouillée",
+        "caption": "Sainte-Thérèse-de-Lisieux, la cathédrale catholique de Kisumu"
+      },
+      "es": {
+        "alt": "Iglesia de ladrillo con una puerta blanca detrás de autos en una calle mojada",
+        "caption": "Santa Teresa de Lisieux, la catedral católica de Kisumu"
       }
     }
   }

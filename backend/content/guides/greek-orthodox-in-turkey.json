@@ -1,0 +1,86 @@
+{
+  "kind": "headline",
+  "photo": "turkey/istanbul-holy-spirit-cathedral",
+  "stories": [
+    "turkey-greek-orthodox-property"
+  ],
+  "languages": {
+    "en": {
+      "title": "Why are so few Greek Orthodox left in Turkey?",
+      "summary": "Istanbul was the capital of Orthodox Christianity for more than a thousand years. Its patriarch still lives there, but nearly all of his people have gone.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "A great church in a small community",
+          "passages": [
+            {
+              "text": "As Constantinople, the city was the capital of the Christian Roman Empire of the East until the Ottoman army took it in 1453. Its patriarch is still the first in honour among Orthodox leaders.",
+              "sources": [
+                "wcc-eastern-orthodox",
+                "wcc-hagia"
+              ]
+            },
+            {
+              "text": "Around 1900 nearly two million Greek Orthodox Christians lived in the land that is now Turkey. In 2021 Christianity Today put the number at barely 5,000. A Christian legal group said in 2026 that about 2,000 are left.",
+              "sources": [
+                "ct-halki",
+                "cdi-turkey-property"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The quarrel over property",
+          "passages": [
+            {
+              "text": "Under Ottoman rule, churches could not own land in their own names. They often registered it under the name of a saint or of someone they trusted.",
+              "sources": [
+                "cdi-turkey-property"
+              ]
+            },
+            {
+              "text": "In 1936 every religious foundation had to list what it owned. In 1974 Turkey’s high court ruled that they could own nothing beyond that list, and much of what they had gained since was taken.",
+              "sources": [
+                "cdi-turkey-property"
+              ]
+            },
+            {
+              "text": "A law of 2008, widened in 2011, lets foundations ask for property back or for compensation. The case that the European court decided in December 2026 was about requests that had been turned down.",
+              "sources": [
+                "cdi-turkey-property"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The school on the island",
+          "passages": [
+            {
+              "text": "The seminary on Halki, an island near Istanbul, opened in 1844. It was closed in 1971, when Turkey put all higher education under the state. Since then the church has had nowhere in Turkey to train priests.",
+              "sources": [
+                "ct-halki"
+              ]
+            },
+            {
+              "text": "The patriarch and governments abroad have asked again and again for it to open. Turkey has said that the church would not accept state control.",
+              "sources": [
+                "ct-halki"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Signs of friendship",
+          "passages": [
+            {
+              "text": "In November 2025 Pope Leo XIV prayed with Patriarch Bartholomew at Iznik, the old Nicaea. It was 1,700 years since the council that wrote the first form of the Nicene Creed.",
+              "sources": [
+                "vn-nicaea-2025"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

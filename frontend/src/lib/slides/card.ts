@@ -67,7 +67,7 @@ export function factCard(
 			color: INK.text,
 			valign: 'middle'
 		}),
-		text(inches(source), `${m.source()}: ${fact.source.publisher}, ${fact.source.title}`, {
+		text(inches(source), `${m.source()} ${fact.source.publisher}, ${fact.source.title}`, {
 			...small,
 			size: 26,
 			valign: 'bottom'

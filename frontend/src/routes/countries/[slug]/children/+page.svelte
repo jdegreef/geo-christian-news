@@ -12,6 +12,7 @@
 	let { data } = $props();
 	const country = $derived(data.country);
 	const name = $derived(country.name);
+	const inSentence = $derived(country.in_sentence);
 	const map = $derived(data.map);
 
 	const people = $derived(figure(country.figures, 'population'));
@@ -42,6 +43,11 @@
 		oceania: m.map_oceania
 	};
 
+	// Only the questions: the facts, with their photos and sources, are already on the page.
+	const questions = $derived(
+		country.facts.map(({ question, answers, answer }) => ({ question, answers, answer }))
+	);
+
 	const sources = $derived([
 		...new Map<string, Source>(
 			[
@@ -55,7 +61,7 @@
 
 {#snippet title()}
 	<p class="eyebrow">{m.children_eyebrow()}</p>
-	<h1>{m.children_hello({ name })}</h1>
+	<h1>{m.children_hello({ name: inSentence })}</h1>
 {/snippet}
 
 <PageHead
@@ -65,7 +71,7 @@
 />
 
 <div class="childrens-page">
-	<p class="print-title">{m.children_hello({ name })}</p>
+	<p class="print-title">{m.children_hello({ name: inSentence })}</p>
 	{#if country.photo}
 		<PhotoHero photos={[country.photo]} folder="{PHOTOS}/{country.slug}" children={title} />
 	{:else}
@@ -74,14 +80,14 @@
 
 	<section class="section">
 		<div class="col">
-			<div class="section-head"><h2>{m.children_where({ name })}</h2></div>
+			<div class="section-head"><h2>{m.children_where({ name: inSentence })}</h2></div>
 			<div class="where">
 				{#if map}
 					<svg
 						class="map"
 						viewBox={map.view.join(' ')}
 						role="img"
-						aria-label={m.children_map({ place: regions[map.region](), name })}
+						aria-label={m.children_map({ place: regions[map.region](), name: inSentence })}
 					>
 						<path class="others" d={map.others} />
 						<path class="here" d={map.country} />
@@ -160,14 +166,14 @@
 					<p class="muted">{m.children_quiz_note()}</p>
 				</div>
 			</div>
-			{#key country.slug}<Quiz facts={country.facts} />{/key}
+			{#key country.slug}<Quiz {questions} />{/key}
 		</div>
 	</section>
 
 	<section class="section band">
 		<div class="col pray">
 			<div>
-				<h2>{m.children_pray({ name })}</h2>
+				<h2>{m.children_pray({ name: inSentence })}</h2>
 				<p class="prayer">{country.prayer}</p>
 			</div>
 			{#if country.talk.length}
@@ -186,16 +192,19 @@
 			<div class="col">
 				<div class="section-head">
 					<div>
-						<h2>{m.children_colour({ name })}</h2>
+						<h2>{m.children_colour({ name: inSentence })}</h2>
 						<p class="muted note">{m.children_colour_note()}</p>
 					</div>
-					<button class="btn" onclick={() => print()}>{m.children_print()}</button>
+					<div class="links">
+						<a href={localizeHref('/learn#family')}>{m.learn_family_link()}</a>
+						<button class="btn" onclick={() => print()}>{m.children_print()}</button>
+					</div>
 				</div>
 				<svg
 					class="outline"
 					viewBox={map.box.join(' ')}
 					role="img"
-					aria-label={m.children_outline({ name })}
+					aria-label={m.children_outline({ name: inSentence })}
 				>
 					<path d={map.country} />
 				</svg>
@@ -208,7 +217,9 @@
 			<div class="col">
 				<div class="section-head">
 					<h2>{m.children_more()}</h2>
-					<a href={localizeHref(`/countries/${country.slug}`)}>{m.history_back({ name })}</a>
+					<a href={localizeHref(`/countries/${country.slug}`)}>
+						{m.history_back({ name: inSentence })}
+					</a>
 				</div>
 				<ChildrensCards countries={data.others} />
 			</div>
@@ -356,6 +367,12 @@
 		padding-inline-start: 1rem;
 		border-inline-start: 2px solid var(--gold);
 	}
+	.links {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.5rem 1.25rem;
+	}
 	.outline {
 		display: block;
 		width: 100%;
@@ -391,7 +408,7 @@
 		:global(body:has(.childrens-page)) > :global(div > :is(nav, footer)),
 		.others-list,
 		.note,
-		.btn {
+		.links {
 			display: none;
 		}
 		.section {

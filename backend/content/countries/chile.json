@@ -1,0 +1,250 @@
+{
+  "iso2": "CL",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 13200000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 68.3,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 52.0,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 86.0,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 19859921,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 16.5,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 89.2,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 95.6,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2024,
+      "value": 98.0,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 81.4,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Chile",
+      "other_names": ["Chilean", "Chileans"],
+      "headline": "The birthplace of a Pentecostal movement of its own",
+      "summary": "About two in three people in Chile are Christian, down from more than four in five in 2010. Its Pentecostal churches began with a revival in 1909 and were led by Chileans from early on.",
+      "history": [
+        {
+          "label": "1500s",
+          "text": "Spain conquers the land of the Mapuche and other peoples, and Christianity comes with it.",
+          "topics": ["mission", "peace"],
+          "source": "wcc-chile"
+        },
+        {
+          "label": "1810",
+          "text": "Chile declares its independence.",
+          "source": "wcc-chile"
+        },
+        {
+          "label": "1893",
+          "text": "Methodist work in Chile joins the Methodist Episcopal Church.",
+          "topics": ["mission"],
+          "source": "wcc-chile-methodist"
+        },
+        {
+          "label": "1909",
+          "text": "A revival begins in the Methodist Church, and Pentecostal faith takes root.",
+          "topics": ["growth", "worship"],
+          "source": "wcc-chile-methodist"
+        },
+        {
+          "label": "1920",
+          "text": "Teresa of the Andes, a young nun, dies at 19. She later becomes the first Chilean saint.",
+          "topics": ["worship"],
+          "source": "vatican-teresa-andes"
+        },
+        {
+          "label": "1925",
+          "text": "A new constitution separates church and state, and churches other than the Catholic Church gain legal room.",
+          "source": "wcc-chile-lutheran"
+        },
+        {
+          "label": "1952",
+          "text": "Alberto Hurtado dies. The Jesuit founded Hogar de Cristo, now the country’s largest charity against poverty.",
+          "topics": ["care"],
+          "source": "vatican-news-hurtado"
+        },
+        {
+          "label": "1961",
+          "text": "Two Chilean churches are the first Pentecostals to join the World Council of Churches.",
+          "topics": ["unity"],
+          "source": "wcc-chile"
+        },
+        {
+          "label": "1973",
+          "text": "The army takes power. Some churches help its victims, while leaders of other churches support it.",
+          "topics": ["peace"],
+          "source": "wcc-chile"
+        },
+        {
+          "label": "1999",
+          "text": "A new law gives all churches and faiths equal status.",
+          "topics": ["neighbours"],
+          "source": "wcc-chile"
+        },
+        {
+          "label": "2018",
+          "text": "Pope Francis visits. In Santiago he speaks of his pain and shame at the abuse of children by clergy.",
+          "topics": ["care"],
+          "source": "vatican-santiago-2018"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Chile had about 13.2 million Christians in 2020, down from about 14.8 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians fell from 86% of Chile’s people in 2010 to 68.3% in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 52% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "In a 2024 survey, 46% of Chilean adults were Catholic, 19% Protestant and 33% had no religion.",
+          "topics": ["growth"],
+          "source": "pew-latin-america-identity",
+          "moment": {
+            "prayer": 0,
+            "photo": "calama-cathedral-inside"
+          }
+        },
+        {
+          "text": "About 26% of Chilean adults have left the Catholic Church, and 2% have joined it.",
+          "topics": ["growth"],
+          "source": "pew-latin-america-identity"
+        },
+        {
+          "text": "Protestants grew from 1.5% of Chileans in 1930 to 6.2% in 1970, by census figures.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-chile"
+        },
+        {
+          "text": "Most Christians in Chile who are not Catholic are Pentecostal.",
+          "topics": ["growth"],
+          "source": "wcc-chile",
+          "moment": {
+            "prayer": 2,
+            "photo": "toconao-church-inside"
+          }
+        },
+        {
+          "text": "Pentecostal churches from other countries came to Chile much later than its own.",
+          "topics": ["mission", "growth"],
+          "source": "wcc-chile"
+        },
+        {
+          "text": "The Pentecostal Church of Chile grew mainly among workers who moved from the countryside to the cities.",
+          "topics": ["growth", "care"],
+          "source": "wcc-chile-pentecostal"
+        },
+        {
+          "text": "Leaders of the Evangelical Lutheran Church in Chile spoke up for people persecuted under military rule.",
+          "topics": ["peace", "care"],
+          "source": "wcc-chile-lutheran",
+          "moment": {
+            "prayer": 6,
+            "photo": "providencia-lutheran-choir"
+          }
+        },
+        {
+          "text": "The Pentecostal Church of Chile runs a centre that teaches peacemaking and care for creation.",
+          "topics": ["peace", "care"],
+          "source": "wcc-chile-pentecostal",
+          "moment": {
+            "prayer": 2,
+            "photo": "chiu-chiu-church"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Those who have left",
+          "text": "Pray for the many Chileans who no longer go to church, that they may find Christ and a caring community.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "People hurt by abuse",
+          "text": "Pray for healing and justice for all who were harmed by clergy, and for churches that keep children safe.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pentecostal churches",
+          "text": "Thank God for churches that grew among the poor. Pray for wise leaders and deep teaching.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "The Mapuche people",
+          "text": "Pray for justice and peace in the south, and for Mapuche Christians.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Newcomers",
+          "text": "Pray for migrants looking for a safe life in Chile, and for churches that welcome them.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Work among the poor",
+          "text": "Ask God to strengthen those who serve homeless and elderly people.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Christians together",
+          "text": "Pray for trust between Catholic, Pentecostal and other churches.",
+          "topics": ["unity"]
+        }
+      ]
+    }
+  }
+}

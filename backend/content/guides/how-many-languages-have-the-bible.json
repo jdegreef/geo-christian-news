@@ -9,6 +9,7 @@
       "sections": [
         {
           "title": "How far it has come",
+          "photo": "archive/yoruba-bible",
           "passages": [
             {
               "text": "Wycliffe Global Alliance reported for 2024 that 99% of the world’s people had at least some of the Bible in their language. That can mean a few books and not the whole Bible.",
@@ -20,6 +21,7 @@
         },
         {
           "title": "Work still to do",
+          "photo": "papua-new-guinea/eastern-highlands-church",
           "passages": [
             {
               "text": "Translators were at work in 3,526 languages, in 173 countries. Another 544 languages, spoken by about 37 million people, still had no translation project.",
@@ -31,6 +33,7 @@
         },
         {
           "title": "Printing and listening",
+          "photo": "uganda/woman-writing-bible-notes",
           "passages": [
             {
               "text": "The United Bible Societies gave out 148 million printed Scriptures in 2025, among them 22.4 million whole Bibles. People also played audio Scripture 1.4 billion times.",

@@ -1,0 +1,259 @@
+{
+  "iso2": "LB",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 1600000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 27.9,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 18.5,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 33.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 62.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 67.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 5849421,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 25.6,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 91.0,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 80.6,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2019,
+      "value": 92.0,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 77.9,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Lebanon",
+      "other_names": ["Lebanese"],
+      "headline": "An ancient church that will not give up hope",
+      "summary": "The gospel reached Lebanon in the first century. More than a quarter of its people are Christian today, in many different churches. War and hardship have driven many away, and others have chosen to stay.",
+      "history": [
+        {
+          "label": "1st century",
+          "text": "The Christian faith comes to Lebanon.",
+          "topics": ["mission"],
+          "source": "wcc-lebanon"
+        },
+        {
+          "label": "4th century",
+          "text": "The Maronite Church traces its beginnings to this time. It is Lebanon’s largest church.",
+          "source": "wcc-lebanon"
+        },
+        {
+          "label": "7th century",
+          "text": "After the Arab conquest, Lebanon keeps a higher share of Christians than any other land in the region.",
+          "topics": ["neighbours"],
+          "source": "wcc-lebanon"
+        },
+        {
+          "label": "1808–1858",
+          "text": "The monk Nimatullah Al-Hardini teaches and prays through two civil wars. He was later declared a saint.",
+          "topics": ["worship"],
+          "source": "vatican-hardini"
+        },
+        {
+          "label": "1848",
+          "text": "The Ottoman rulers recognise Protestants, and the first churches are founded.",
+          "topics": ["mission"],
+          "source": "wcc-syria-synod"
+        },
+        {
+          "label": "1916",
+          "text": "During a great famine, the Maronite patriarch Elias Hoayek works to feed the hungry.",
+          "topics": ["care"],
+          "source": "vatican-news-hoayek"
+        },
+        {
+          "label": "1930",
+          "text": "After the killing of Armenians in the Ottoman Empire, the Armenian church’s Cilician centre settles at Antelias.",
+          "topics": ["persecution"],
+          "source": "wcc-cilicia"
+        },
+        {
+          "label": "1975–1990",
+          "text": "Civil war devastates the country.",
+          "topics": ["peace"],
+          "source": "wcc-lebanon"
+        },
+        {
+          "label": "2012",
+          "text": "Pope Benedict XVI visits Beirut.",
+          "source": "vatican-lebanon-2012"
+        },
+        {
+          "label": "2025",
+          "text": "Pope Leo XIV meets Christian, Muslim and Druze leaders in Martyrs’ Square, Beirut.",
+          "topics": ["neighbours", "peace"],
+          "source": "vatican-beirut-2025"
+        },
+        {
+          "label": "2026",
+          "text": "War returns in March. Convents take in families who have fled.",
+          "topics": ["peace", "care"],
+          "source": "vatican-news-lebanon-war"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Lebanon had about 1.6 million Christians in 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 27.9% of Lebanon’s people in 2020, down from 33.8% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 18.5% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Lebanon is home to Maronites, Greek Orthodox, Melkites, Armenians, Syriac Christians and Protestants, among others.",
+          "topics": ["unity"],
+          "source": "wcc-lebanon",
+          "moment": {
+            "prayer": 5,
+            "photo": "bsharri-cathedral"
+          }
+        },
+        {
+          "text": "Some 400,000 people in southern Lebanon were still away from their homes in December 2026.",
+          "topics": ["peace", "care"],
+          "source": "vatican-news-lebanon-christmas"
+        },
+        {
+          "text": "In the south, Christian schools held Christmas celebrations in 2026, even with fighting near by.",
+          "topics": ["care", "worship"],
+          "source": "vatican-news-lebanon-christmas"
+        },
+        {
+          "text": "A Protestant group of churches in Lebanon and Syria teaches about 12,500 pupils from all religious backgrounds.",
+          "topics": ["care", "neighbours"],
+          "source": "wcc-syria-synod",
+          "moment": {
+            "prayer": 3,
+            "photo": "harissa-saint-paul"
+          }
+        },
+        {
+          "text": "Armenian Evangelicals run Haigazian University, which they call the only university of the Armenians abroad.",
+          "topics": ["care"],
+          "source": "wcc-lebanon-armenian-evangelical"
+        },
+        {
+          "text": "Priests of the Greek Orthodox Church of Antioch are trained at St John of Damascus, near Tripoli in Lebanon.",
+          "source": "wcc-antioch",
+          "moment": {
+            "prayer": 5,
+            "photo": "harissa-saint-paul"
+          }
+        },
+        {
+          "text": "Pope Leo XIV went as a pilgrim to the tomb of Saint Charbel, a monk loved by many Lebanese.",
+          "topics": ["worship"],
+          "source": "vatican-charbel-2025",
+          "moment": {
+            "prayer": 0,
+            "photo": "worshippers-in-the-north"
+          }
+        },
+        {
+          "text": "Elias Hoayek, patriarch from 1899 to 1931, was declared blessed in July 2026.",
+          "source": "vatican-news-hoayek"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For peace",
+          "text": "Pray for an end to war, and for leaders who protect every life.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For the displaced",
+          "text": "Pray for families who long to go home, and for those who have opened their doors to them.",
+          "topics": ["care", "peace"]
+        },
+        {
+          "title": "For those who stay",
+          "text": "Many Christians have left. Pray for courage for those who stay, and for those far away.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "For schools",
+          "text": "Pray for the sisters, brothers and teachers who keep schools open to children of every faith.",
+          "topics": ["care", "neighbours"]
+        },
+        {
+          "title": "For friendship between faiths",
+          "text": "Pray for trust between Christians, Muslims and Druze.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "For the many churches",
+          "text": "Pray that Lebanon’s churches would serve together as one family.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "For people in need",
+          "text": "Pray for those who have lost savings, work or medicine.",
+          "topics": ["care"]
+        }
+      ]
+    }
+  }
+}

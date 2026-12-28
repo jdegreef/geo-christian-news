@@ -1,0 +1,316 @@
+{
+  "iso2": "LY",
+  "figures": [
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 0.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 1.4,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 87,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 2.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 96.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 99.0,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 7458555,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 26.8,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 87.9,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 82.0,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 71.1,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Libya",
+      "other_names": [
+        "Libyan",
+        "Libyans",
+        "Tripoli",
+        "Benghazi",
+        "Cyrene"
+      ],
+      "headline": "A Bible land where most Christians today are strangers",
+      "summary": "Libyans were in Jerusalem at Pentecost, and an early church grew along this coast. Today nearly all Christians in Libya are migrants and foreign workers. The few Libyans who follow Jesus must keep it secret.",
+      "history": [
+        {
+          "label": "1st century",
+          "text": "People from Libya, near Cyrene, are in Jerusalem at Pentecost.",
+          "topics": [
+            "mission"
+          ],
+          "source": "acts-2"
+        },
+        {
+          "label": "1st century",
+          "text": "Believers from Cyrene are among the first to tell Greeks in Antioch about Jesus.",
+          "topics": [
+            "mission"
+          ],
+          "source": "acts-11"
+        },
+        {
+          "label": "About 410",
+          "text": "Synesius, a scholar from Cyrene, becomes bishop of Ptolemais on the Libyan coast.",
+          "source": "livius-synesius"
+        },
+        {
+          "label": "1600s",
+          "text": "Franciscans settle in Tripoli to care for Catholics held as slaves.",
+          "topics": [
+            "care",
+            "mission"
+          ],
+          "source": "ofm-libya"
+        },
+        {
+          "label": "1858",
+          "text": "A church is founded in Benghazi, with the leave of the Ottoman sultan.",
+          "topics": [
+            "neighbours"
+          ],
+          "source": "vatican-libya"
+        },
+        {
+          "label": "1970",
+          "text": "The new government takes over church property. The cathedral in Tripoli becomes a mosque.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "ofm-libya"
+        },
+        {
+          "label": "1976",
+          "text": "Tripoli hosts a congress for dialogue between Muslims and Christians.",
+          "topics": [
+            "neighbours"
+          ],
+          "source": "vatican-libya"
+        },
+        {
+          "label": "1997",
+          "text": "Libya and the Holy See open diplomatic relations.",
+          "source": "vatican-libya"
+        },
+        {
+          "label": "2011",
+          "text": "War comes to Libya. Most Catholic sisters leave, but the Missionaries of Charity stay.",
+          "topics": [
+            "care",
+            "peace"
+          ],
+          "source": "ofm-libya"
+        },
+        {
+          "label": "2015",
+          "text": "Fighters of the Islamic State group kill 21 Christians on the coast, 20 Egyptians and a man from Ghana.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "vn-libya-martyrs"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Christians were 2.6% of the people in Libya in 2010 and 0.5% in 2020.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Libya has about 36,000 Christians. Almost all are foreigners, mostly from African countries south of the Sahara and the Philippines.",
+          "topics": [
+            "mission"
+          ],
+          "source": "irf-libya",
+          "moment": {
+            "prayer": 5,
+            "photo": "benghazi-old-cathedral"
+          }
+        },
+        {
+          "text": "Simon, who carried the cross of Jesus, came from Cyrene in today’s Libya.",
+          "topics": [
+            "bible"
+          ],
+          "source": "mark-15",
+          "moment": {
+            "prayer": 1,
+            "photo": "apollonia-east-basilica"
+          }
+        },
+        {
+          "text": "Archaeologists have recorded at least 35 ancient churches in Cyrenaica, in eastern Libya.",
+          "topics": [
+            "worship"
+          ],
+          "source": "oapen-cyrenaica"
+        },
+        {
+          "text": "Catholic, Anglican and other Protestant churches in Tripoli have held services for foreigners.",
+          "topics": [
+            "worship",
+            "unity"
+          ],
+          "source": "irf-libya"
+        },
+        {
+          "text": "The Catholic cathedral in Benghazi was damaged in fighting between 2013 and 2015.",
+          "topics": [
+            "worship",
+            "peace"
+          ],
+          "source": "irf-libya"
+        },
+        {
+          "text": "Libyans who become Christians have to keep their faith secret, Open Doors reports.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-libya",
+          "moment": {
+            "prayer": 1,
+            "photo": "erythron-church"
+          }
+        },
+        {
+          "text": "Christian migrants in Libya can suffer for both their race and their faith.",
+          "topics": [
+            "persecution",
+            "care"
+          ],
+          "source": "od-libya"
+        },
+        {
+          "text": "The church in Libya has visited prisoners every week and given health care to migrants.",
+          "topics": [
+            "care"
+          ],
+          "source": "vatican-libya",
+          "moment": {
+            "prayer": 0,
+            "photo": "qasr-libya-bird-mosaic"
+          }
+        },
+        {
+          "text": "Pope Francis added the 21 men killed in 2015 to the Catholic list of martyrs. The Coptic Church already honoured them.",
+          "topics": [
+            "unity",
+            "persecution"
+          ],
+          "source": "vn-libya-martyrs"
+        },
+        {
+          "text": "Open Doors places Libya ninth on its 2026 list of countries where Christians face the most persecution.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "open-doors-2026"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For migrants",
+          "text": "Pray for people who are held, sold or forced to work as they try to cross Libya. Ask God to free them.",
+          "topics": [
+            "care",
+            "peace"
+          ]
+        },
+        {
+          "title": "For Libyan believers",
+          "text": "Pray for Libyans who follow Jesus in secret. Ask God to give them courage and company.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For peace",
+          "text": "Pray for an end to division, and for one just government for all.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For the small churches",
+          "text": "Thank God for priests, sisters and pastors who have stayed. Pray for strength for their work.",
+          "topics": [
+            "worship",
+            "care"
+          ]
+        },
+        {
+          "title": "For those who grieve",
+          "text": "Pray for families in Egypt and Ghana whose sons were killed on the Libyan coast.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For workers far from home",
+          "text": "Pray for foreign workers in Libya, and for safe and fair work.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For neighbours",
+          "text": "Pray for friendship and respect between Muslims and Christians.",
+          "topics": [
+            "neighbours"
+          ]
+        }
+      ]
+    }
+  }
+}

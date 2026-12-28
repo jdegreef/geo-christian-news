@@ -20,11 +20,15 @@
 	const isToday = $derived(data.chosen === undefined || data.chosen === today.current);
 </script>
 
-<PageHead
-	title={m.nav_pray()}
-	description={m.pray_intro()}
-	listed={data.chosen === undefined && data.countries.some((c) => c.finished)}
-/>
+<PageHead title={m.nav_pray()} description={m.pray_intro()} listed={false} />
+{#snippet weeks()}
+	{#each data.countries as country (country.slug)}
+		<details class="card">
+			<summary>{country.name}</summary>
+			<PrayerWeek prayers={country.prayers} today={today.weekday} />
+		</details>
+	{/each}
+{/snippet}
 {#snippet prayer()}
 	{#if turn}
 		<p class="eyebrow">
@@ -73,46 +77,55 @@
 	</section>
 {/if}
 
-<div class="more col">
-	<details class="fold">
-		<summary>{m.pray_more()}</summary>
-		<section>
-			<div class="section-head">
-				<div>
-					<h2>{m.pray_next()}</h2>
-					<p class="muted">{m.pray_world_intro()}</p>
+{#if turn}
+	<div class="more col">
+		<p>
+			<a href={localizeHref('/learn/thirty-days')}>{m.learn_journey_link()}</a>
+			{m.learn_journey_intro()}
+		</p>
+		<details class="fold">
+			<summary>{m.pray_more()}</summary>
+			<section>
+				<div class="section-head">
+					<div>
+						<h2>{m.pray_next()}</h2>
+						<p class="muted">{m.pray_world_intro()}</p>
+					</div>
+					<a href={localizeHref('/pray/calendar')}>{m.pray_calendar_see()}</a>
 				</div>
-				<a href={localizeHref('/pray/calendar')}>{m.pray_calendar_see()}</a>
-			</div>
-			<ol class="next">
-				{#each next as day (day.day)}
-					<li class="card">
-						<p class="eyebrow muted">
-							{longDay(day.day)}{day.day === today.current + 1 ? `, ${m.tomorrow()}` : ''}
-						</p>
-						<h3><a href="?day={isoDay(day.day)}">{day.name}</a></h3>
-						<p class="about">{day.title}</p>
-						<p>{day.text}</p>
-					</li>
-				{/each}
-			</ol>
-		</section>
-		<section>
-			<div class="section-head">
-				<div>
-					<h2>{m.pray_weeks()}</h2>
-					<p class="muted">{m.pray_weeks_intro()}</p>
+				<ol class="next">
+					{#each next as day (day.day)}
+						<li class="card">
+							<p class="eyebrow muted">
+								{longDay(day.day)}{day.day === today.current + 1 ? `, ${m.tomorrow()}` : ''}
+							</p>
+							<h3><a href="?day={isoDay(day.day)}">{day.name}</a></h3>
+							<p class="about">{day.title}</p>
+							<p>{day.text}</p>
+						</li>
+					{/each}
+				</ol>
+			</section>
+			<section>
+				<div class="section-head">
+					<div>
+						<h2>{m.pray_weeks()}</h2>
+						<p class="muted">{m.pray_weeks_intro()}</p>
+					</div>
 				</div>
-			</div>
-			{#each data.countries as country (country.slug)}
-				<details class="card">
-					<summary>{country.name}</summary>
-					<PrayerWeek prayers={country.prayers} today={today.weekday} />
-				</details>
-			{/each}
-		</section>
-	</details>
-</div>
+				{@render weeks()}
+			</section>
+		</details>
+	</div>
+{:else}
+	<!-- This language has no prayers for the world round yet, only each country's week. -->
+	<section class="section col">
+		<h1>{m.pray_weeks()}</h1>
+		<p class="weeks-intro muted">{m.pray_weeks_intro()}</p>
+		<h2 class="unseen">{m.nav_countries()}</h2>
+		{@render weeks()}
+	</section>
+{/if}
 
 <style>
 	.placed {
@@ -157,6 +170,9 @@
 	}
 	.next h3 {
 		margin-block-start: 0.25rem;
+	}
+	.weeks-intro {
+		margin-block: 0.5rem 1.5rem;
 	}
 	.about {
 		margin-block-end: 0.4rem;

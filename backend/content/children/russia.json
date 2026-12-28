@@ -1,0 +1,80 @@
+{
+  "en": {
+    "finished": false,
+    "photo": "moscow-st-basils-cathedral",
+    "capital": "Moscow",
+    "capital_source": "wb-capitals",
+    "facts": [
+      {
+        "topic": "place",
+        "title": "The biggest country",
+        "text": "Russia is the biggest country in the world. It is so wide that one end is in Europe and the other end is in Asia.",
+        "source": "wb-area",
+        "question": "Which is the biggest country in the world?",
+        "answers": [
+          "Italy",
+          "Russia",
+          "Uganda"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "nature",
+        "title": "The deepest lake",
+        "text": "Lake Baikal is the deepest lake in the world. It is about 1,700 metres deep. It is also the oldest!",
+        "source": "unesco-baikal",
+        "question": "What is special about Lake Baikal?",
+        "answers": [
+          "It is the deepest lake",
+          "It is made of milk",
+          "It is on the moon"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "church",
+        "title": "Looking for the best way",
+        "text": "An old story says that Prince Vladimir sent people to see how others prayed. In one great church they were amazed. Later the prince was baptised. That was more than 1,000 years ago, in Kyiv, which is now in Ukraine.",
+        "source": "ct-rus",
+        "question": "How did the visitors feel in the great church?",
+        "answers": [
+          "Bored",
+          "Hungry",
+          "Amazed"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "bible",
+        "title": "The Bible in Russian",
+        "text": "For a long time people in Russia could not get the whole Bible in the language they spoke every day. It came out in 1876. At last they could read all of it.",
+        "source": "chi-russia-timeline",
+        "question": "What came out in 1876?",
+        "answers": [
+          "The first film",
+          "The whole Bible in Russian",
+          "A new kind of bread"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "person",
+        "title": "Mother Maria",
+        "text": "Maria Skobtsova came from Russia and went to live in Paris. She became a nun, and she cared for people who were poor.",
+        "source": "chi-russia-timeline",
+        "question": "Who did Maria care for?",
+        "answers": [
+          "Poor people",
+          "Penguins",
+          "Princes"
+        ],
+        "answer": 0
+      }
+    ],
+    "prayer": "Dear God, thank you for the children of Russia. Please bring the war to an end. Comfort everyone who is sad or afraid. Help people there who want to follow you and make peace. Amen.",
+    "talk": [
+      "Have you ever been amazed in a church? What did you see or hear?",
+      "Mother Maria cared for poor people. Who near you needs some help?"
+    ]
+  }
+}

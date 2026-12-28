@@ -45,6 +45,12 @@ export interface Line {
 	country?: Named;
 }
 
+/** A line from a country's history, on a timeline shared with other countries. */
+export interface HistoryLine extends Line {
+	/** The year to sort by; readers see the label. */
+	year: number;
+}
+
 export interface Named {
 	slug: string;
 	name: string;
@@ -71,6 +77,9 @@ export interface Browse {
 	sources: Record<string, Source>;
 }
 
+/** The languages a page exists in, and whether search engines may list each one. */
+export type Languages = Record<string, boolean>;
+
 /** A region or topic in a list. */
 export interface RegionCard extends Named {
 	/** Search engines may list the page. */
@@ -83,8 +92,6 @@ export interface TopicCard extends Named {
 	/** Search engines may list the page. */
 	finished: boolean;
 	photo: Photo | null;
-	/** The country the photo is from, which names its folder. */
-	photo_country: string;
 }
 
 interface Total {
@@ -97,6 +104,7 @@ interface Total {
 
 /** A part of the world, on its own page. */
 export interface RegionPage extends RegionCard {
+	languages: Languages;
 	/** The name after "in", such as "the Caribbean". */
 	in_sentence: string;
 	/** What its map shows: west, south, east and north, in degrees. */
@@ -116,9 +124,10 @@ export interface RegionPage extends RegionCard {
 
 /** Everything the site has on one subject. */
 export interface TopicPage extends TopicCard {
+	languages: Languages;
 	ranking: Ranking | null;
 	facts: Line[];
-	history: Line[];
+	history: HistoryLine[];
 	milestones: Milestone[];
 	prayers: { country: Named; title: string; text: string }[];
 	stories: Story[];
@@ -146,6 +155,8 @@ export interface Prayer {
 }
 
 export interface Photo {
+	/** Where its files are, under /photos: a country's slug, 'home' or 'archive'. */
+	folder: string;
 	/** The file name, without its size and ending. */
 	file: string;
 	width: number;
@@ -158,6 +169,31 @@ export interface Photo {
 	license: string;
 	license_url: string;
 	source_url: string;
+}
+
+/** A photo on the photos page. */
+export interface WallPhoto extends Photo {
+	/** Where its files are, under /photos. */
+	folder: string;
+	/** Where it was taken, if we know. `has_page`: we have a page about the country. */
+	country: { slug: string; name: string; has_page: boolean } | null;
+}
+
+/** Part of the photos page, with the albums and places a reader can choose. */
+export interface PhotoPage {
+	total: number;
+	page: number;
+	pages: number;
+	/** The photo of the week, when no album or place is chosen. */
+	lead: WallPhoto | null;
+	photos: WallPhoto[];
+	albums: { slug: string; name: string; count: number; cover: WallPhoto | null }[];
+	regions: {
+		slug: string;
+		name: string;
+		count: number;
+		countries: { slug: string; name: string; count: number }[];
+	}[];
 }
 
 /** A fact, a prayer and a photo that go together, for one slide in a service. */
@@ -203,12 +239,15 @@ export interface DayPrayer {
 export interface CountryFacts {
 	slug: string;
 	name: string;
+	/** The country's lead photo, if it has one. */
+	photo: Photo | null;
 	/** Search engines may list the country. */
 	finished: boolean;
 	facts: Line[];
 }
 
 export interface Country extends CountryCard {
+	languages: Languages;
 	region: Named | null;
 	/** There is a page at /countries/<slug>/children. */
 	has_childrens_page: boolean;
@@ -220,11 +259,14 @@ export interface Country extends CountryCard {
 	/** The first is the lead photo, at the top of the page. */
 	photos: Photo[];
 	articles: ArticleCard[];
+	/** Songs, customs and art from here, each on a page about worship. */
+	worship: (Titled & { page_key: string; page_title: string })[];
 	stories: Story[];
 }
 
 /** A country's Christian history, on its own page. */
 export interface History {
+	languages: Languages;
 	slug: string;
 	name: string;
 	summary: string;
@@ -232,7 +274,7 @@ export interface History {
 	chapters: {
 		period: string;
 		title: string;
-		/** One of the country's photos that goes with this part of the story. */
+		/** A photo that goes with this part of the story. */
 		photo: Photo | null;
 		passages: Passage[];
 	}[];
@@ -264,6 +306,9 @@ export interface ChildrensFact {
 
 /** A country's page for children. */
 export interface ChildrensPage extends ChildrensCard {
+	languages: Languages;
+	/** The name inside a sentence, such as "the Philippines". */
+	in_sentence: string;
 	capital: string;
 	capital_source: Source;
 	/** Its population, and its share of children. */
@@ -292,9 +337,61 @@ export interface Story {
 	/** What we got wrong and put right. Usually empty. */
 	correction: string;
 	countries: Place[];
+	topics: Named[];
+	/** From our library, never of the event itself. `folder` is where its files are, under /photos. */
+	photo: Photo | null;
 	links: { publisher: string; url: string }[];
-	/** The articles that explain it. */
+	good_news: boolean;
+	/** The articles that explain it, then the "Behind the headline" pages and the timelines. */
 	articles: Titled[];
+	behind: Titled[];
+	timelines: Titled[];
+}
+
+/** Our news of one week, from Monday, with the church's year around it. */
+export interface NewsWeek {
+	monday: string;
+	/** The Monday of every week that has news, newest first. */
+	weeks: string[];
+	stories: Story[];
+	also: Story[];
+	on_this_day: Anniversary[];
+	coming_up: Feast[];
+}
+
+/** Something that happened on a day like `date`, in `year`. */
+export interface Anniversary {
+	date: string;
+	year: number;
+	text: Words;
+	sources: Source[];
+}
+
+export interface Feast {
+	key: string;
+	name: string;
+	/** Which churches keep it. */
+	kept_by: string;
+	text: string;
+	start: string;
+	end: string;
+	countries: Place[];
+	sources: Source[];
+}
+
+/** News that goes on for years, as a list of timelines shows it. */
+export interface TimelineCard extends Titled {
+	summary: string;
+	finished: boolean;
+	photo: Photo | null;
+	countries: Place[];
+	/** The day of its newest story, if we have published any. */
+	updated: string | null;
+}
+
+export interface LongStory extends Omit<TimelineCard, 'updated'> {
+	/** Oldest first. One of our own stories has no `when` or text of its own. */
+	events: { date: string; when: string; text: Words; sources: Source[]; story: Story | null }[];
 }
 
 /** A guide or an article, as a link to it. */
@@ -303,16 +400,58 @@ export interface Titled {
 	title: string;
 }
 
-/** A page that explains the world church, as a list of guides shows it. */
-export interface GuideCard {
-	key: string;
-	kind: 'start' | 'tradition' | 'question';
-	title: string;
+/** A page as a card that leads to it. */
+export interface PageCard extends Titled {
 	/** For a question, the short answer. */
 	summary: string;
+	/** Search engines may list the page. */
 	finished: boolean;
-	/** One of our photos. `folder` is where its files are, under /photos. */
-	photo: (Photo & { folder: string }) | null;
+	photo: Photo | null;
+}
+
+/** A page that explains the world church, as a list of guides shows it. */
+export interface GuideCard extends PageCard {
+	kind: 'start' | 'tradition' | 'question' | 'practical' | 'stories' | 'headline';
+	/** Behind the headline: the keys of the stories it explains. */
+	stories: string[];
+}
+
+/** One song, custom or work of art on a page about worship. */
+export interface WorshipEntry extends Titled {
+	/** The heading it sits under. */
+	group: string;
+	place: string;
+	when: string;
+	countries: Named[];
+	photo: PageCard['photo'];
+	/** The words of a song that anyone may use. */
+	words: {
+		text: string;
+		language: string;
+		english: string;
+		note: string;
+		source: Source;
+	} | null;
+	passages: Passage[];
+}
+
+/** The Lord's Prayer in one language. `tag` is the language's web code. */
+export interface LordsPrayer {
+	tag: string;
+	rtl: boolean;
+	name: string;
+	own_name: string;
+	where: string;
+	text: string;
+	version: string;
+	rights: string;
+	source: Source;
+}
+
+/** A page on worship around the world. It has entries, or the Lord's Prayer in many languages. */
+export interface WorshipPage extends PageCard {
+	entries: WorshipEntry[];
+	prayers: LordsPrayer[];
 }
 
 export interface GuideChart {
@@ -324,30 +463,58 @@ export interface GuideChart {
 }
 
 export interface Guide extends GuideCard {
+	languages: Languages;
 	sections: {
 		title: string;
-		passages: Passage[];
+		photo: Photo | null;
+		/** In a guide to people or movements each has a name, and when and where it was. */
+		passages: (Passage & { name: Words; when: string })[];
 		chart: GuideChart | null;
 	}[];
 }
 
-/** An article on a person, a church or an event, as a list of articles shows it. */
+/** A family of churches, for the family tree. Each comes after the one it grew out of. */
+export interface Branch {
+	key: string;
+	/** Null for the first church, and for families with no single parent. */
+	parent: string | null;
+	/** Other families that came together in it, and the year each did. */
+	joins: Record<string, number>;
+	/** Where it starts on the drawing. `when` is the date in words. */
+	year: number;
+	when: string;
+	name: string;
+	text: string;
+	/** The guide to this family, if we have one. */
+	guide: string | null;
+	sources: Source[];
+}
+
+/** An article, as a list of articles shows it. */
 export interface ArticleCard extends Titled {
-	kind: 'person' | 'church' | 'event';
+	kind:
+		'person' | 'church' | 'event' | 'place' | 'bible' | 'society' | 'city' | 'building' | 'sunday';
 	summary: string;
 	/** Search engines may list the page. */
 	finished: boolean;
+	photo: Photo | null;
 }
 
-export interface Article extends ArticleCard {
-	photo: GuideCard['photo'];
-	facts: { label: string; text: string; sources: Source[] }[];
+/** A city, church building or Sunday, as the page that lists its kind shows it. */
+export interface PlacedArticle extends ArticleCard {
 	countries: Place[];
+}
+
+export interface Article extends PlacedArticle {
+	languages: Languages;
+	/** Further photos, shown together. */
+	gallery: Photo[];
+	facts: { label: string; text: string; sources: Source[] }[];
 	/** The guide to its family of churches. */
 	tradition: Titled | null;
 	/** Those it names who have an article of their own. */
 	people: Titled[];
-	sections: { title: string; passages: Passage[] }[];
+	sections: { title: string; photo: Photo | null; passages: Passage[] }[];
 	/** Every page that mentions it. */
 	linked_from: {
 		articles: Titled[];
@@ -386,6 +553,105 @@ export interface Needs {
 	sources: Record<string, Source>;
 }
 
+/** A question with a choice of answers. */
+export interface Question {
+	question: string;
+	answers: string[];
+	/** The right one, counted from 0. */
+	answer: number;
+	/** What the reader learns once they have answered. */
+	reply?: string;
+	photo?: Photo | null;
+	source?: Source;
+}
+
+/** Steps to take in order: days of prayer, weeks for a group, or lessons. */
+export interface CourseCard extends Titled {
+	kind: 'journey' | 'group' | 'lessons';
+	summary: string;
+	photo: Photo | null;
+	/** How many steps it has. */
+	count: number;
+}
+
+/** A free book on Ochorus. */
+export interface Book {
+	slug: string;
+	title: string;
+	author: string;
+	note?: string;
+}
+
+/** A day, a week or a lesson. What a kind of course has no use for is empty. */
+export interface Lesson {
+	number: number;
+	title: string;
+	summary: string;
+	photo: Photo | null;
+	country: Named | null;
+	verse: string;
+	verse_ref: string;
+	/** A longer Bible reading to look up. */
+	read: string;
+	welcome: string;
+	passages: (Passage & { heading: string })[];
+	question: Question | null;
+	questions: string[];
+	prayers: string[];
+	action: string;
+	leader: string[];
+	books: Book[];
+}
+
+export interface Course extends CourseCard {
+	how: string[];
+	lessons: Lesson[];
+}
+
+export interface QuizCard extends Titled {
+	summary: string;
+	/** How many questions it has. */
+	count: number;
+}
+
+export interface ReadingList extends Titled {
+	summary: string;
+	books: Book[];
+}
+
+interface SheetContent {
+	cards: { cards: string[] };
+	draw: { prompts: string[]; ideas: string[] };
+	map: { facts: string[] };
+	/** `order` is how the answers are mixed up, as places in the list. */
+	match: { pairs: { clue: string; match: string }[]; order: number[] };
+	message: { message: string; ref: string };
+	passport: { countries: (Named & { prayer: string })[] };
+	timeline: { events: { when: string; text: string }[]; order: number[] };
+	words: { words: { word: string; clue: string }[] };
+}
+
+/** A page to print and do together, as a list shows it. */
+export interface SheetCard extends Titled {
+	kind: keyof SheetContent;
+	summary: string;
+	ages: string;
+}
+
+export type FamilySheet = SheetCard & {
+	steps: string[];
+	/** Questions to talk about together. */
+	talk: string[];
+	sources: Source[];
+} & { [K in keyof SheetContent]: { kind: K; content: SheetContent[K] } }[keyof SheetContent];
+
+export interface Learn {
+	courses: CourseCard[];
+	quizzes: QuizCard[];
+	sheets: SheetCard[];
+	reading: ReadingList[];
+}
+
 export const placeName = (place: Place, locale: string) =>
 	place.name ?? new Intl.DisplayNames(locale, { type: 'region' }).of(place.iso2);
 
@@ -396,3 +662,84 @@ export const figure = (figures: Figure[], measure: string, year?: number) =>
 export const sourcesOf = (...groups: { source: Source }[][]): Source[] => [
 	...new Map(groups.flat().map(({ source }) => [source.key, source])).values()
 ];
+
+/** The world's Christians as 100 people, counted one way. */
+export interface Hundred {
+	key: string;
+	title: string;
+	year: string;
+	note: string;
+	groups: { n: number; label: string }[];
+	sources: Source[];
+}
+
+type RegionFigures = { christians: number; share: number };
+export interface RegionsThenAndNow {
+	then: number;
+	now: number;
+	sources: Source[];
+	regions: { key: string; name: string; then: RegionFigures; now: RegionFigures }[];
+}
+export interface ThenAndNow extends RegionsThenAndNow {
+	countries: { slug: string; name: string; share: number | null; photo: Photo | null }[];
+}
+export interface CountryThenAndNow {
+	slug: string;
+	name: string;
+	/** Few countries have a figure for so long ago. */
+	then: { year: number; christians: number; source: Source } | null;
+	figures: Omit<Figure, 'projection'>[];
+	before: Line[];
+	since: Line[];
+}
+
+export type Scripture = 'bible' | 'testament' | 'portions';
+export interface BibleProgress {
+	ladder: Record<Scripture | 'none', number>;
+	languages_in_the_world: number;
+	working: number;
+	none_and_no_work: number;
+	waiting: number;
+	waiting_people: number;
+	waiting_before: number;
+	date: string;
+	source: Source;
+	milestones: {
+		language: string;
+		when: string;
+		has: Scripture;
+		place: { slug: string; name: string };
+		article: string | null;
+		source: Source;
+	}[];
+}
+
+type Counted = { year: number; n: number; source: Source };
+export interface Missionaries {
+	year: number;
+	source: Source;
+	senders: { slug: string; name: string; n: number }[];
+	world: Counted[];
+	usa: { sent: Counted[]; received: Counted[] };
+	facts: { title: string; text: string; sources: Source[] }[];
+}
+
+export interface Freedom {
+	year: number;
+	article: Source;
+	source: Source;
+	world: { n: number; text: string; source: Source }[];
+	/** `government`: from 0, few restrictions, to 3, very high. */
+	countries: { slug: string; name: string; government: number | null }[];
+}
+export interface CountryFreedom {
+	slug: string;
+	name: string;
+	year: number;
+	source: Source;
+	levels_source: Source;
+	government: number | null;
+	society: number | null;
+	answers: { key: string; ask: string; answer: string }[];
+	pressure: { year: number; value: number; source: Source } | null;
+}

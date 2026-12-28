@@ -9,8 +9,8 @@ import re
 
 from .models import Article, ArticlePassage, Entry, GuidePassage, Passage, Person, Story
 
-# Other people whose names begin with an article's title. They are never linked.
-SOMEONE_ELSE = ["Martin Luther King"]
+# Other names that begin with an article's title. They are never linked.
+SOMEONE_ELSE = ["Martin Luther King", "London Missionary Society"]
 
 
 class Linker:
@@ -72,9 +72,10 @@ class Linker:
             )
             - {key},
             "guides": places(
-                GuidePassage.objects.filter(section__guide__language=language).values_list(
-                    "section__guide__key", "text"
-                )
+                (key, f"{name}. {text}")
+                for key, name, text in GuidePassage.objects.filter(
+                    section__guide__language=language
+                ).values_list("section__guide__key", "name", "text")
             ),
             "countries": places(
                 Entry.objects.filter(kind=Entry.Kind.HISTORY, language=language).values_list(

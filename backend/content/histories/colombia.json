@@ -1,0 +1,181 @@
+{
+  "en": {
+    "summary": "Catholic faith came to Colombia with Spanish conquest, and some priests spent their lives easing the suffering it caused. Protestants arrived in the 19th century and paid dearly for their faith in the 20th. Through decades of war, churches have buried the dead and worked for peace.",
+    "chapters": [
+      {
+        "period": "1536 to 1600s",
+        "title": "Conquest and mission",
+        "photo": "tunja-cathedral-interior",
+        "passages": [
+          {
+            "text": "The Muisca people lived in the highlands around what is now Bogotá. Europeans reached them in 1536, and the first bishop came in 1553. Within about seventy years most of the Muisca had died: their numbers fell by perhaps 80%.",
+            "sources": [
+              "cobo-muisca"
+            ]
+          },
+          {
+            "text": "Late in the 1570s colonial officials attacked Indigenous communities with great violence, and it did lasting damage.",
+            "sources": [
+              "cobo-muisca"
+            ]
+          },
+          {
+            "text": "Early in the 1600s an archbishop, a royal governor and a group of Jesuits tried another way. They wanted people taught in their own languages, and drew them in with festivals and brotherhoods. Indigenous Christians came to run brotherhoods of their own and to pay for many of their parishes.",
+            "sources": [
+              "cobo-muisca"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1600s",
+        "title": "The slave of the slaves",
+        "photo": "cartagena-cathedral-interior",
+        "passages": [
+          {
+            "text": "Ships full of enslaved Africans landed at Cartagena. Two Jesuits, Alonso de Sandoval and Peter Claver, went to meet them.",
+            "sources": [
+              "vatican-cartagena"
+            ]
+          },
+          {
+            "text": "Claver did this for about forty years. He thought little of his own gifts, and said that one must speak with hands and works, not with the tongue. He died on 8 September 1654.",
+            "sources": [
+              "vatican-cartagena"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1819 to 1937",
+        "title": "A Catholic state, and the first Protestants",
+        "passages": [
+          {
+            "text": "Colombia became independent in 1819. The constitution of 1853 promised freedom of religion. The one of 1886 made the Catholic Church the church of the state.",
+            "sources": [
+              "wcc-colombia",
+              "iclrs-colombia"
+            ]
+          },
+          {
+            "text": "The first Presbyterian missionary came in 1856. Congregations grew in the main cities and in the countryside, and in 1937 their synod took a first step towards running its own life.",
+            "sources": [
+              "wcc-colombia-presbyterian"
+            ]
+          },
+          {
+            "text": "Laura Montoya’s father was killed in a civil war when she was two, and she grew up poor. She became a teacher. In May 1914 she set out from Medellín with five companions and her mother to live among Indigenous people in the forest. Some leaders in church and state criticised her methods. She worked against contempt for Indigenous people.",
+            "sources": [
+              "vatican-laura"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1948 to 1958",
+        "title": "The Violence",
+        "passages": [
+          {
+            "text": "In April 1948 a politician, Jorge Eliécer Gaitán, was murdered, and Colombia fell into ten years of civil war. Catholics suffered. In Armero a mob killed the parish priest, Pedro María Ramírez, who had come back to his people after escaping.",
+            "sources": [
+              "america-colombia-martyrs",
+              "ct-colombia-2020"
+            ]
+          },
+          {
+            "text": "Protestants were attacked too. In 1957 an evangelical leader from the United States reported that 49 of their churches had been destroyed and 89 church leaders murdered, and that about 200 of their schools had been closed.",
+            "sources": [
+              "ct-colombia-1957"
+            ]
+          },
+          {
+            "text": "Catholic leaders at the time answered that this was political strife, not persecution. One Catholic office admitted that Catholics had used violence in some places. A leading newspaper, El Tiempo, called the attacks a national shame.",
+            "sources": [
+              "ct-colombia-1957"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1968 to 1991",
+        "title": "A continent’s bishops, and a new law",
+        "photo": "bogota-cathedral",
+        "passages": [
+          {
+            "text": "In August 1968 Paul VI became the first pope to visit Latin America. He told a crowd of about 300,000 country people that inequality was wrong, and that violence was not the answer. The bishops of the continent then met at Medellín to ask what the church should do about poverty and change.",
+            "sources": [
+              "vatican-news-medellin"
+            ]
+          },
+          {
+            "text": "War between the state, guerrillas and paramilitaries went on. Bishop Jesús Emilio Jaramillo of Arauca was kidnapped and killed by guerrillas in October 1989.",
+            "sources": [
+              "america-colombia-martyrs",
+              "wcc-colombia"
+            ]
+          },
+          {
+            "text": "Protestants helped to write the constitution of 1991. It ended the state church and made all churches equal before the law.",
+            "sources": [
+              "ct-colombia-2016",
+              "iclrs-colombia"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1991 to today",
+        "title": "The first step",
+        "photo": "villa-de-leyva-church",
+        "passages": [
+          {
+            "text": "More than eight million people have been driven from their homes in the past generation. Churches took many in. In 1996 one church in Tierralta gave shelter to 50 farming families.",
+            "sources": [
+              "ct-colombia-2020"
+            ]
+          },
+          {
+            "text": "The government and the FARC guerrillas made peace in 2016. Voters narrowly turned down the first agreement. Christians were divided, and many evangelicals voted no. The president then met evangelical pastors to hear their concerns.",
+            "sources": [
+              "ct-colombia-2016",
+              "ct-colombia-2020"
+            ]
+          },
+          {
+            "text": "Pope Francis came in 2017. In Cartagena, where Claver had worked, he said that laws alone do not make peace. People have to meet one another and take the first step.",
+            "sources": [
+              "vatican-cartagena"
+            ]
+          },
+          {
+            "text": "The churches themselves are changing. In 2024, 60% of adults were Catholic, down from 79% about ten years before. About half of Protestants are Pentecostal.",
+            "sources": [
+              "pew-latin-america",
+              "wcc-colombia"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Peter Claver",
+        "years": "Died 1654",
+        "text": "A Jesuit who met the slave ships at Cartagena for about forty years.",
+        "source": "vatican-cartagena"
+      },
+      {
+        "name": "Laura Montoya",
+        "years": "1874 to 1949",
+        "text": "A teacher who lived among Indigenous people, and Colombia’s first saint.",
+        "source": "vatican-laura"
+      },
+      {
+        "name": "Jesús Emilio Jaramillo",
+        "years": "1916 to 1989",
+        "text": "First bishop of Arauca, killed by guerrillas. His tombstone calls him a prophet and martyr of peace.",
+        "source": "america-colombia-martyrs"
+      }
+    ]
+  }
+}

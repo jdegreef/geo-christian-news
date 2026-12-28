@@ -1,0 +1,36 @@
+{
+  "order": 7,
+  "kind": "cards",
+  "languages": {
+    "en": {
+      "title": "Table talk cards",
+      "summary": "Twelve questions to cut out and keep on the table. Take one at a meal and let everyone answer.",
+      "ages": "All ages",
+      "steps": [
+        "Print the sheet and cut out the cards.",
+        "Put them face down in a bowl.",
+        "At a meal, one person picks a card. Everybody answers, and nobody is wrong."
+      ],
+      "content": {
+        "cards": [
+          "If you could go to church in any country next Sunday, where would you go?",
+          "What is your favourite song to sing to God? Can you teach it to us?",
+          "Who do you know who comes from another country? What do you like about them?",
+          "How do you say “thank you” in another language? Now thank God in that language.",
+          "What would you miss most if we had to leave home in a hurry?",
+          "Paul and Silas sang in prison. When is it hard to sing?",
+          "If you could ask a child on the other side of the world one question, what would it be?",
+          "What is something kind that somebody at church has done for you?",
+          "Christians in some places have to meet in secret. What could we pray for them?",
+          "What food would you cook for a guest from far away?",
+          "If you could give one Bible story to somebody who had never heard any, which would you choose?",
+          "What do you think heaven will sound like, with every language in it?"
+        ]
+      },
+      "talk": [],
+      "sources": [
+        "acts-16"
+      ]
+    }
+  }
+}

@@ -1,9 +1,19 @@
+import { percent } from '#lib/numbers.ts';
 import { m } from '#lib/paraglide/messages.js';
 import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 import type { CountryCard, Figure, Place } from '#lib/types.ts';
 
 export type Kind =
-	'country' | 'guide' | 'article' | 'topic' | 'story' | 'fact' | 'history' | 'prayer';
+	| 'country'
+	| 'guide'
+	| 'worship'
+	| 'lesson'
+	| 'article'
+	| 'topic'
+	| 'story'
+	| 'fact'
+	| 'history'
+	| 'prayer';
 
 /** A piece of text; `mark` says it matched the search. */
 export interface Run {
@@ -13,9 +23,9 @@ export interface Run {
 
 export interface Hit {
 	type: Kind;
-	/** Null for a guide, an article, a region or a topic, which are about no single country. */
+	/** Null for a guide, an article, a lesson, a custom, a region or a topic, which are about no single country. */
 	country: Place | null;
-	/** A page under the country's own, or '' for its own. With no country, the whole address. */
+	/** A page under the country's own, or '' for its own. For a story, or with no country, the whole address. */
 	page: string;
 	anchor: string;
 	title: Run[];
@@ -39,7 +49,9 @@ export interface Found {
 export const kinds: { type: Kind; label: () => string }[] = [
 	{ type: 'country', label: m.search_country },
 	{ type: 'guide', label: m.search_guide },
+	{ type: 'lesson', label: m.search_lesson },
 	{ type: 'article', label: m.search_article },
+	{ type: 'worship', label: m.search_worship },
 	{ type: 'topic', label: m.search_topic },
 	{ type: 'story', label: m.search_story },
 	{ type: 'fact', label: m.search_fact },
@@ -53,13 +65,11 @@ export const total = (found: Found) =>
 export const countryHref = (slug: string, anchor = '', page = '') =>
 	localizeHref(`/countries/${slug}${page && `/${page}`}`) + (anchor && `#${anchor}`);
 
-/** News is read on its own page, everything else on its country's. */
+/** A story is read on its own page, everything else about a country on the country's. */
 export const hitHref = (hit: Hit) =>
-	hit.type === 'story'
-		? `${localizeHref('/news')}#${hit.anchor}`
-		: hit.country
-			? countryHref(hit.country.slug, hit.anchor, hit.page)
-			: localizeHref(`/${hit.page}`);
+	hit.country && hit.type !== 'story'
+		? countryHref(hit.country.slug, hit.anchor, hit.page)
+		: localizeHref(`/${hit.page}`) + (hit.anchor && `#${hit.anchor}`);
 
 export function searchHref(q: string, type?: Kind, limit?: number) {
 	const params = new URLSearchParams({ q });
@@ -77,11 +87,11 @@ export function keyFigures(figures: Figure[]) {
 			case 'christians':
 				return { order: 0, value: compact.format(f.value), label: m.christians({ year }) };
 			case 'weekly_churchgoers':
-				return { order: 1, value: `${f.value}%`, label: m.weekly_churchgoers({ year }) };
+				return { order: 1, value: percent(f.value), label: m.weekly_churchgoers({ year }) };
 			case 'christian_share':
 				return f.projection
-					? { order: 3, value: `${f.value}%`, label: m.projected_share({ year }) }
-					: { order: 2, value: `${f.value}%`, label: m.christian_share({ year }) };
+					? { order: 3, value: percent(f.value), label: m.projected_share({ year }) }
+					: { order: 2, value: percent(f.value), label: m.christian_share({ year }) };
 			case 'pressure':
 				return { order: 4, value: String(f.value), label: m.pressure_score({ year }) };
 		}

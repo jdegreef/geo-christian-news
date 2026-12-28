@@ -12,6 +12,7 @@ from .models import (
     ArticleFact,
     ArticlePassage,
     ArticleSection,
+    Branch,
     Chapter,
     ChildrensFact,
     ChildrensPage,
@@ -24,13 +25,18 @@ from .models import (
     GuidePassage,
     GuideSection,
     Lead,
+    LordsPrayer,
     Milestone,
     Passage,
     Person,
     Prayer,
+    Report,
     Source,
     Story,
     StoryLink,
+    WorshipEntry,
+    WorshipPage,
+    WorshipPassage,
 )
 
 
@@ -142,6 +148,11 @@ class GuidePassageInline(admin.StackedInline):
 class GuideSectionAdmin(admin.ModelAdmin):
     list_display = ["title", "guide"]
     inlines = [GuidePassageInline]
+
+
+@admin.register(Branch)
+class BranchAdmin(admin.ModelAdmin):
+    list_display = ["name", "when", "parent", "language"]
 
 
 class ArticleFactInline(admin.TabularInline):
@@ -272,7 +283,53 @@ class LeadAdmin(admin.ModelAdmin):
         return redirect(reverse("admin:atlas_lead_changelist"))
 
 
+@admin.register(Report)
+class ReportAdmin(admin.ModelAdmin):
+    """Mistakes readers told us about."""
+
+    list_display = ["text", "page", "sent_at", "status"]
+    list_filter = ["status"]
+    list_editable = ["status"]
+    readonly_fields = ["page", "text", "sent_at"]
+
+    def has_add_permission(self, request):
+        return False
+
+
 @admin.register(Milestone)
 class MilestoneAdmin(admin.ModelAdmin):
     list_display = ["when", "place", "text", "language", "source"]
     list_filter = ["language", "faded"]
+
+
+class WorshipEntryInline(admin.TabularInline):
+    model = WorshipEntry
+    extra = 0
+    fields = ["order", "title", "place"]
+    show_change_link = True
+
+
+@admin.register(WorshipPage)
+class WorshipPageAdmin(admin.ModelAdmin):
+    list_display = ["title", "language", "finished"]
+    # A deploy would undo a change made here; the content file is where to set it.
+    readonly_fields = ["finished"]
+    inlines = [WorshipEntryInline]
+
+
+class WorshipPassageInline(admin.StackedInline):
+    model = WorshipPassage
+    extra = 0
+
+
+@admin.register(WorshipEntry)
+class WorshipEntryAdmin(admin.ModelAdmin):
+    list_display = ["title", "place", "page"]
+    list_filter = ["page"]
+    autocomplete_fields = ["countries"]
+    inlines = [WorshipPassageInline]
+
+
+@admin.register(LordsPrayer)
+class LordsPrayerAdmin(admin.ModelAdmin):
+    list_display = ["name", "own_name", "version", "rights"]

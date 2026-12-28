@@ -1,0 +1,188 @@
+{
+  "en": {
+    "summary": "The baptism of Kyiv around 988 brought Christianity to the eastern Slavs. Ukraine has stood between Rome, Constantinople and Moscow ever since. Its churches were driven underground in Soviet times, and today they serve a country at war.",
+    "chapters": [
+      {
+        "period": "10th and 11th centuries",
+        "title": "The baptism of Kyiv",
+        "photo": "kyiv-st-sophia-winter",
+        "passages": [
+          {
+            "text": "There was a church in Kyiv by the early 900s. Princess Olga was baptised in the 950s. Around 988 her grandson Vladimir, called Volodymyr in Ukrainian, was baptised, and the people of the city after him in the river Dnieper.",
+            "sources": [
+              "ct-rus"
+            ]
+          },
+          {
+            "text": "Prince Yaroslav the Wise built St Sophia’s Cathedral early in the 11th century, to rival Hagia Sophia in Constantinople. Its mosaics are still there.",
+            "sources": [
+              "unesco-kyiv"
+            ]
+          },
+          {
+            "text": "In the same century Anthony and Theodosius founded the Monastery of the Caves. Monks prayed in passages under the ground, and pilgrims still go down to them.",
+            "sources": [
+              "unesco-kyiv"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1240 to 1839",
+        "title": "Between Rome and Moscow",
+        "photo": "kyiv-monastery-of-the-caves",
+        "passages": [
+          {
+            "text": "Mongols destroyed Kyiv in 1240, and Poland and Lithuania came to rule much of the land. From 1458 Kyiv again had a metropolitan of its own, apart from Moscow.",
+            "sources": [
+              "chi-russia-timeline"
+            ]
+          },
+          {
+            "text": "In 1596, at Brest, bishops of the Kyiv church proclaimed union with Rome. They kept their Eastern worship. Others stayed Orthodox, and founded an academy in Kyiv in 1632 that became a home of learning.",
+            "sources": [
+              "vatican-brest",
+              "chi-russia-timeline"
+            ]
+          },
+          {
+            "text": "In 1686 the metropolitan of Kyiv was placed under the Patriarch of Moscow. In 1839 the Russian Empire did away with the church united with Rome in its lands, and made its people join the Orthodox.",
+            "sources": [
+              "chi-russia-timeline"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1869 to 1917",
+        "title": "Reading the Bible at home",
+        "photo": "zhovkva-wooden-church",
+        "passages": [
+          {
+            "text": "A new movement grew among peasants in the south, who were called Stundists. In June 1869 one of them, Efim Tsymbal, was baptised by a preacher in a German settlement with about thirty others. Ivan Riaboshapka baptised many more.",
+            "sources": [
+              "bhhs-ukraine"
+            ]
+          },
+          {
+            "text": "A conference in a southern village, Novo-Vasylivka, in 1884 is seen as the founding of the Baptist union in the Russian Empire. In 1894 the government banned Stundist meetings.",
+            "sources": [
+              "bhhs-ukraine"
+            ]
+          },
+          {
+            "text": "In the west, under Austria, Metropolitan Andrey Sheptytsky founded schools and supported sacred art. Ukrainians who went overseas took their churches to Canada, the United States and Brazil.",
+            "sources": [
+              "vatican-brest"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1918 to 1989",
+        "title": "A church in hiding",
+        "photo": "archive/josyf-slipyj",
+        "passages": [
+          {
+            "text": "In January 1918 Metropolitan Vladimir of Kyiv was the first bishop put to death after the Russian Revolution. Stalin’s terror of 1937 fell on clergy and believers across the Soviet Union.",
+            "sources": [
+              "oca-russia",
+              "chi-russia-persecution"
+            ]
+          },
+          {
+            "text": "In 1946 the Soviet state outlawed the Ukrainian Greek Catholic Church. Metropolitan Josyf Slipyj spent 18 years as a prisoner. His people worshipped in secret.",
+            "sources": [
+              "vatican-ukraine-2000",
+              "vatican-brest"
+            ]
+          },
+          {
+            "text": "Christians of other churches were killed for Christ too. In Lviv in 2001 Pope John Paul II named 27 martyrs blessed, and said that their shared suffering called Christians to forgive one another.",
+            "sources": [
+              "vatican-lviv-2001"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1991 to 2019",
+        "title": "Freedom, and two Orthodox churches",
+        "photo": "archive/metropolitan-epiphanius",
+        "passages": [
+          {
+            "text": "Ukraine became independent in 1991. The share of adults who called themselves Orthodox doubled, from 39% that year to 78% in 2015.",
+            "sources": [
+              "pew-ukraine"
+            ]
+          },
+          {
+            "text": "Churches and other faiths formed a joint council in 1996. It speaks for more than 90% of religious communities.",
+            "sources": [
+              "wcc-ukraine-2026"
+            ]
+          },
+          {
+            "text": "The Orthodox were divided about their ties to Moscow. In 2019 the Patriarch of Constantinople recognised an independent Orthodox Church of Ukraine. Another large church, the Ukrainian Orthodox Church, stayed linked to Moscow. In 2022 it said that it was independent.",
+            "sources": [
+              "pew-ukraine",
+              "wcc-ukraine-2023"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "2022 to today",
+        "title": "Praying in wartime",
+        "photo": "kyiv-st-michaels-monastery",
+        "passages": [
+          {
+            "text": "Russia invaded on 24 February 2022. Within six months close to 14 million people had left their homes.",
+            "sources": [
+              "wcc-war-2022"
+            ]
+          },
+          {
+            "text": "By early 2026 a Ukrainian research group had counted 643 damaged places of worship. Nearly 400 were Orthodox and 176 Protestant. Synagogues and mosques were hit as well.",
+            "sources": [
+              "deseret-ukraine"
+            ]
+          },
+          {
+            "text": "The two Orthodox churches are still apart. The state has moved to put the Ukrainian Orthodox Church out of the Monastery of the Caves. Visitors from the World Council of Churches heard worries about religious freedom, and the council of churches in Ukraine told them that new rules do not threaten it.",
+            "sources": [
+              "wcc-ukraine-2023",
+              "wcc-ukraine-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Olga of Kyiv",
+        "years": "10th century",
+        "text": "Princess who was baptised a generation before her people.",
+        "source": "ct-rus"
+      },
+      {
+        "name": "Anthony and Theodosius of the Caves",
+        "years": "11th century",
+        "text": "Founders of the great cave monastery in Kyiv.",
+        "source": "unesco-kyiv"
+      },
+      {
+        "name": "Andrey Sheptytsky",
+        "years": "20th century",
+        "text": "Greek Catholic metropolitan who founded schools and supported learning and art.",
+        "source": "vatican-brest"
+      },
+      {
+        "name": "Josyf Slipyj",
+        "years": "20th century",
+        "text": "Greek Catholic leader who came through 18 years of prison and exile.",
+        "source": "vatican-brest"
+      }
+    ]
+  }
+}

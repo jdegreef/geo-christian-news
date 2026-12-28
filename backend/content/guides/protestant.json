@@ -20,6 +20,7 @@
         },
         {
           "title": "How they worship",
+          "photo": "united-states/signal-mountain-methodist-preacher",
           "passages": [
             {
               "text": "There is no single pattern. Lutheran and Anglican services keep much of the ancient order. Reformed worship is simple and built around the sermon. Baptists baptise only people who can profess faith for themselves. Pentecostal services leave room for healing and prophecy.",
@@ -35,6 +36,7 @@
         },
         {
           "title": "Where they came from",
+          "photo": "archive/martin-luther",
           "passages": [
             {
               "text": "In the 1500s Martin Luther, John Calvin and others protested against teachings and practices of the Catholic Church of their day. New national churches took shape in Europe.",
@@ -54,6 +56,7 @@
         },
         {
           "title": "Where they live today",
+          "photo": "nigeria/lagos-cathedral-marina",
           "passages": [
             {
               "text": "Pew counted about 801 million Protestants in 2010, in a broad sense that includes Anglicans and independent churches. That was 37% of all Christians.",
@@ -101,6 +104,7 @@
         },
         {
           "title": "With other Christians",
+          "photo": "india/medak-cathedral",
           "passages": [
             {
               "text": "Churches that once split have also joined. There are about 50 united churches in the world, such as the Church of South India, formed in 1947 by Anglicans and other Protestants.",

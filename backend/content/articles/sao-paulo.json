@@ -1,0 +1,96 @@
+{
+  "kind": "city",
+  "year": 1554,
+  "countries": [
+    "brazil"
+  ],
+  "photo": "brazil/sao-paulo-street-preacher",
+  "gallery": [
+    "archive/cardinal-arns",
+    "archive/jose-de-anchieta"
+  ],
+  "languages": {
+    "en": {
+      "title": "São Paulo",
+      "names": [],
+      "summary": "The city that grew up around a Jesuit school became the birthplace of some of Brazil’s largest Pentecostal churches.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "People",
+          "text": "About 19 million in 2025, by the United Nations’ count of the whole built-up area",
+          "sources": [
+            "un-cities-2025"
+          ]
+        },
+        {
+          "label": "Began as",
+          "text": "A Jesuit school, opened in January 1554",
+          "sources": [
+            "vn-anchieta"
+          ]
+        },
+        {
+          "label": "Yearly gathering",
+          "text": "March for Jesus, held here since 1993",
+          "sources": [
+            "ef-march-2023"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A school at Piratininga",
+          "passages": [
+            {
+              "text": "José de Anchieta was a young Jesuit when a small school opened here in January 1554. The city grew around it.",
+              "sources": [
+                "vn-anchieta"
+              ]
+            },
+            {
+              "text": "Some of the city’s Catholic brotherhoods worked against slavery. One sheltered an abolitionist newspaper and helped to buy people’s freedom.",
+              "sources": [
+                "irsh-brotherhoods"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where Pentecostal churches began",
+          "passages": [
+            {
+              "text": "An Italian missionary started the Christian Congregation among immigrants here in 1910. Three more large churches began in the city: the Foursquare Gospel in 1951, Brazil for Christ in 1955 and God is Love in 1962.",
+              "sources": [
+                "pew-pentecostal-brazil"
+              ]
+            },
+            {
+              "text": "Manoel de Mello, who founded Brazil for Christ, was the first Brazilian to start a large Pentecostal church.",
+              "sources": [
+                "pew-pentecostal-brazil"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Faith in the street",
+          "passages": [
+            {
+              "text": "Every year the March for Jesus fills the streets. The organisers said that nearly two million people came in 2023. The Reborn in Christ church leads it, and other churches take part.",
+              "sources": [
+                "ef-march-2023"
+              ]
+            },
+            {
+              "text": "Under military rule Cardinal Paulo Evaristo Arns, the archbishop, helped to keep and publish the record of torture.",
+              "sources": [
+                "wcc-brazil-files"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

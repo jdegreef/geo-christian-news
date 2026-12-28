@@ -90,6 +90,7 @@
   "languages": {
     "en": {
       "name": "Ethiopia",
+      "finished": true,
       "other_names": ["Ethiopian", "Ethiopians"],
       "headline": "Ethiopia has about 73 million Christians, many of them Orthodox",
       "summary": "It had the world’s eighth-largest Christian population in 2020. In the 2007 census, the last to report religion, the Ethiopian Orthodox were the largest group, at 44% of the people.",
@@ -268,6 +269,374 @@
         {
           "title": "For the young",
           "text": "Pray for students and young families, for enough food, good schools and hope for the future."
+        }
+      ]
+    },
+    "fr": {
+      "name": "Éthiopie",
+      "finished": false,
+      "other_names": ["Éthiopien", "Éthiopienne", "Éthiopiens"],
+      "headline": "L’Éthiopie compte environ 73 millions de chrétiens, dont beaucoup d’orthodoxes",
+      "summary": "Elle avait la huitième population chrétienne du monde en 2020. Au recensement de 2007, le dernier à indiquer la religion, les orthodoxes éthiopiens formaient le groupe le plus nombreux, avec 44 % des habitants.",
+      "history": [
+        {
+          "label": "Vers 356",
+          "text": "Un empereur romain écrit aux souverains d’Aksoum au sujet de leur évêque, Frumence.",
+          "source": "npnf-constantius"
+        },
+        {
+          "label": "Années 300",
+          "text": "Le roi Ezana met la croix sur ses pièces de monnaie.",
+          "source": "aethiopica-ezana"
+        },
+        {
+          "label": "Années 1200",
+          "text": "Tekle Haymanot fonde le monastère appelé plus tard Debre Libanos.",
+          "source": "dacb-tekle-d"
+        },
+        {
+          "label": "1526",
+          "text": "La révolte d’Ahmad ibn Ibrahim commence. Beaucoup d’églises et de monastères sont détruits avant 1543.",
+          "topics": ["persecution"],
+          "source": "dacb-enbaqom"
+        },
+        {
+          "label": "1632",
+          "text": "L’empereur Susenyos met fin à sa tentative de rendre le pays catholique.",
+          "source": "dacb-susenyos"
+        },
+        {
+          "label": "1840",
+          "text": "La Bible entière est imprimée en amharique.",
+          "topics": ["bible"],
+          "source": "dacb-abu-rumi"
+        },
+        {
+          "label": "1899",
+          "text": "La Bible entière est imprimée en oromo.",
+          "topics": ["bible"],
+          "source": "dacb-onesimos"
+        },
+        {
+          "label": "1936",
+          "text": "Les forces italiennes fusillent l’abouna Petros à Addis-Abeba.",
+          "topics": ["persecution"],
+          "source": "dacb-petros"
+        },
+        {
+          "label": "1937",
+          "text": "Les troupes italiennes massacrent des moines et des pèlerins à Debre Libanos.",
+          "topics": ["persecution"],
+          "source": "lrb-debre-libanos"
+        },
+        {
+          "label": "1959",
+          "text": "L’abouna Basilios devient le premier patriarche éthiopien.",
+          "source": "eotc-hierarchy"
+        },
+        {
+          "label": "1979",
+          "text": "Le patriarche Theophilos est tué sous le Derg.",
+          "topics": ["persecution"],
+          "source": "dacb-tewoflos"
+        },
+        {
+          "label": "1982",
+          "text": "Le Derg ferme les 14 communautés de l’Église Meserete Kristos.",
+          "topics": ["persecution"],
+          "source": "iirf-overcomers"
+        },
+        {
+          "label": "2018",
+          "text": "L’Église orthodoxe met fin à un schisme commencé en 1991.",
+          "topics": ["unity"],
+          "source": "wcc-ethiopia-schism"
+        }
+      ],
+      "fact": [
+        {
+          "text": "L’Éthiopie comptait environ 73 millions de chrétiens en 2020, la huitième population chrétienne du monde.",
+          "topics": ["growth"],
+          "source": "pew-global-change",
+          "moment": { "prayer": 0, "photo": "lalibela-cross-roof" }
+        },
+        {
+          "text": "Les estimations diffèrent. Pew compte environ 73 millions de chrétiens en 2020. L’Index 2026 de Portes Ouvertes, qui s’appuie sur la World Christian Database, donne 81 millions.",
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Au dernier recensement indiquant la religion, en 2007, 44 % des Éthiopiens étaient orthodoxes éthiopiens, 34 % musulmans sunnites et 19 % évangéliques ou pentecôtistes.",
+          "topics": ["unity", "neighbours"],
+          "source": "irf-ethiopia",
+          "moment": { "prayer": 3, "photo": "addis-ababa-entoto-maryam" }
+        },
+        {
+          "text": "L’Éthiopie comptait environ 36 millions de chrétiens orthodoxes en 2010, contre environ 3 millions en 1910.",
+          "topics": ["growth"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "Environ un chrétien orthodoxe sur sept dans le monde était éthiopien en 2010.",
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "78 % des orthodoxes éthiopiens disent aller à l’église chaque semaine.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "98 % des orthodoxes éthiopiens disent que la religion est très importante pour eux.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "87 % des orthodoxes éthiopiens jeûnent pendant les temps sacrés comme le carême. Chez les chrétiens orthodoxes d’Europe centrale et orientale, le chiffre type (médian) est de 27 %.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "57 % des orthodoxes éthiopiens disent verser la dîme.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "90 % des Éthiopiens disaient faire assez ou très confiance aux chefs religieux, dans une enquête de 2019 et 2020. La moyenne de 34 pays africains était de 69 %.",
+          "source": "afrobarometer-leaders"
+        },
+        {
+          "text": "Deux personnes sur trois en Éthiopie disaient avoir été témoins d’un exorcisme, le taux le plus élevé de 19 pays africains étudiés, dans un rapport publié en 2010.",
+          "source": "pew-africa-commitment"
+        },
+        {
+          "text": "L’oromo oriental, parlé par environ 10,8 millions de personnes, a reçu sa première Bible complète en 2025.",
+          "topics": ["bible"],
+          "source": "ubs-listing-2025",
+          "moment": { "prayer": 4, "photo": "lalibela-courtyard" }
+        },
+        {
+          "text": "Portes Ouvertes classe l’Éthiopie au 36e rang de son Index mondial de persécution des chrétiens 2026, avec un score de 70 sur 100.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026",
+          "moment": { "prayer": 5, "photo": "debre-libanos-cross" }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour l’une des plus anciennes Églises du monde. Demandez que la foi ancienne reste une foi vivante à chaque génération."
+        },
+        {
+          "title": "Pour l’unité entre chrétiens",
+          "text": "Priez pour le respect et la bienveillance entre croyants orthodoxes, évangéliques et catholiques.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Pour la paix",
+          "text": "Priez pour la fin des combats, pour les personnes chassées de chez elles et pour que des voisins de peuples différents se pardonnent.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pour les voisins musulmans et chrétiens",
+          "text": "Priez pour des amitiés sincères, et pour le calme partout où il y a des tensions.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Pour l’Écriture dans chaque langue",
+          "text": "Remerciez Dieu pour les nouvelles traductions de la Bible. Priez pour ceux qui entendent l’Écriture dans leur langue pour la première fois.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "Pour les croyants sous pression",
+          "text": "Priez pour les chrétiens rejetés par leur famille ou leur communauté à cause de leur foi. Demandez à Dieu du courage, et des amis pour les soutenir.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Pour les jeunes",
+          "text": "Priez pour les étudiants et les jeunes familles, pour assez de nourriture, de bonnes écoles et l’espérance pour l’avenir."
+        }
+      ]
+    },
+    "es": {
+      "name": "Etiopía",
+      "finished": false,
+      "other_names": ["Ethiopia", "etíope", "etíopes", "Etiopia"],
+      "headline": "Etiopía tiene unos 73 millones de cristianos, muchos de ellos ortodoxos",
+      "summary": "Tenía la octava población cristiana más grande del mundo en 2020. En el censo de 2007, el último que informó sobre religión, los ortodoxos etíopes eran el grupo más numeroso, con el 44 % de la población.",
+      "history": [
+        {
+          "label": "Hacia 356",
+          "text": "Un emperador romano escribe a los gobernantes de Aksum sobre su obispo, Frumencio.",
+          "source": "npnf-constantius"
+        },
+        {
+          "label": "Siglo IV",
+          "text": "El rey Ezana pone la cruz en sus monedas.",
+          "source": "aethiopica-ezana"
+        },
+        {
+          "label": "Siglo XIII",
+          "text": "Tekle Haymanot funda el monasterio que después se llamará Debre Libanos.",
+          "source": "dacb-tekle-d"
+        },
+        {
+          "label": "1526",
+          "text": "Empieza la revuelta de Ahmad ibn Ibrahim. Muchas iglesias y monasterios son destruidos hasta 1543.",
+          "topics": ["persecution"],
+          "source": "dacb-enbaqom"
+        },
+        {
+          "label": "1632",
+          "text": "El emperador Susenyos abandona su intento de hacer católico el país.",
+          "source": "dacb-susenyos"
+        },
+        {
+          "label": "1840",
+          "text": "Se imprime la Biblia completa en amárico.",
+          "topics": ["bible"],
+          "source": "dacb-abu-rumi"
+        },
+        {
+          "label": "1899",
+          "text": "Se imprime la Biblia completa en oromo.",
+          "topics": ["bible"],
+          "source": "dacb-onesimos"
+        },
+        {
+          "label": "1936",
+          "text": "Fuerzas italianas fusilan al Abuna Petros en Adís Abeba.",
+          "topics": ["persecution"],
+          "source": "dacb-petros"
+        },
+        {
+          "label": "1937",
+          "text": "Tropas italianas masacran a monjes y peregrinos en Debre Libanos.",
+          "topics": ["persecution"],
+          "source": "lrb-debre-libanos"
+        },
+        {
+          "label": "1959",
+          "text": "El Abuna Basilios es el primer patriarca etíope.",
+          "source": "eotc-hierarchy"
+        },
+        {
+          "label": "1979",
+          "text": "El patriarca Teófilos es asesinado bajo el Derg.",
+          "topics": ["persecution"],
+          "source": "dacb-tewoflos"
+        },
+        {
+          "label": "1982",
+          "text": "El Derg cierra las 14 congregaciones de la Iglesia Meserete Kristos.",
+          "topics": ["persecution"],
+          "source": "iirf-overcomers"
+        },
+        {
+          "label": "2018",
+          "text": "La Iglesia ortodoxa sana una división que empezó en 1991.",
+          "topics": ["unity"],
+          "source": "wcc-ethiopia-schism"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Etiopía tenía unos 73 millones de cristianos en 2020, la octava población cristiana más grande del mundo.",
+          "topics": ["growth"],
+          "source": "pew-global-change",
+          "moment": { "prayer": 0, "photo": "lalibela-cross-roof" }
+        },
+        {
+          "text": "Las estimaciones difieren. Pew cuenta unos 73 millones de cristianos en 2020. La lista de 2026 de Puertas Abiertas, que usa la World Christian Database, dice 81 millones.",
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "En el último censo que informó sobre religión, en 2007, el 44 % de los etíopes eran ortodoxos etíopes, el 34 % musulmanes suníes y el 19 % evangélicos o pentecostales.",
+          "topics": ["unity", "neighbours"],
+          "source": "irf-ethiopia",
+          "moment": { "prayer": 3, "photo": "addis-ababa-entoto-maryam" }
+        },
+        {
+          "text": "Etiopía tenía unos 36 millones de cristianos ortodoxos en 2010, frente a unos 3 millones en 1910.",
+          "topics": ["growth"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "Cerca de uno de cada siete cristianos ortodoxos del mundo era etíope en 2010.",
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "El 78 % de los etíopes ortodoxos dice que va a la iglesia todas las semanas.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "El 98 % de los etíopes ortodoxos dice que la religión es muy importante para ellos.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "El 87 % de los etíopes ortodoxos ayuna en tiempos sagrados como la Cuaresma. Entre los cristianos ortodoxos de Europa central y oriental la cifra típica (mediana) es el 27 %.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "El 57 % de los etíopes ortodoxos dice que da el diezmo.",
+          "topics": ["worship"],
+          "source": "pew-ethiopia-orthodox"
+        },
+        {
+          "text": "El 90 % de los etíopes dijo que confía algo o mucho en los líderes religiosos, en una encuesta de 2019 y 2020. El promedio de 34 países africanos era el 69 %.",
+          "source": "afrobarometer-leaders"
+        },
+        {
+          "text": "Dos de cada tres personas en Etiopía dijeron haber presenciado un exorcismo, la proporción más alta de 19 países africanos encuestados, en un informe publicado en 2010.",
+          "source": "pew-africa-commitment"
+        },
+        {
+          "text": "El oromo oriental, que hablan unos 10,8 millones de personas, recibió su primera Biblia completa en 2025.",
+          "topics": ["bible"],
+          "source": "ubs-listing-2025",
+          "moment": { "prayer": 4, "photo": "lalibela-courtyard" }
+        },
+        {
+          "text": "Puertas Abiertas sitúa a Etiopía en el puesto 36 de su Lista Mundial de la Persecución 2026, con una puntuación de presión de 70 sobre 100.",
+          "topics": ["persecution"],
+          "source": "open-doors-2026",
+          "moment": { "prayer": 5, "photo": "debre-libanos-cross" }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Por la Iglesia",
+          "text": "Da gracias a Dios por una de las Iglesias más antiguas del mundo. Pide que la fe antigua siga siendo una fe viva en cada generación."
+        },
+        {
+          "title": "Por la unidad entre los cristianos",
+          "text": "Ora por el respeto y la bondad entre creyentes ortodoxos, evangélicos y católicos.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Por la paz",
+          "text": "Ora por el fin de los combates, por quienes han tenido que dejar su hogar y para que vecinos de distintos pueblos se perdonen unos a otros.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Por los vecinos musulmanes y cristianos",
+          "text": "Ora por una amistad sincera y por calma donde haya tensión.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Por la Escritura en cada lengua",
+          "text": "Da gracias a Dios por las nuevas traducciones de la Biblia. Ora por quienes oyen la Escritura en su propia lengua por primera vez.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "Por los creyentes bajo presión",
+          "text": "Ora por los cristianos rechazados por su familia o su comunidad a causa de su fe. Pide a Dios que les dé valor, y amigos que estén a su lado.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Por los jóvenes",
+          "text": "Ora por los estudiantes y las familias jóvenes, por comida suficiente, buenas escuelas y esperanza para el futuro."
         }
       ]
     }

@@ -1,0 +1,254 @@
+{
+  "iso2": "AU",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 12000000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 46.8,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 28.8,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 67.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 2.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 3.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 27611026,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 17.7,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 87.7,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 96.1,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 83.1,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Australia",
+      "other_names": ["Australian", "Australians"],
+      "headline": "An old land, a young church and a time of change",
+      "summary": "A little under half of Australians are Christian, down from two in three in 2010. Newcomers from Asia and the Pacific are bringing fresh life to many churches.",
+      "history": [
+        {
+          "label": "1788",
+          "text": "The First Fleet brings convicts and soldiers from Britain. An Anglican chaplain comes with them.",
+          "topics": ["mission"],
+          "source": "wcc-australia"
+        },
+        {
+          "label": "1836",
+          "text": "The first Anglican bishop of Australia is consecrated.",
+          "source": "wcc-australia"
+        },
+        {
+          "label": "1866",
+          "text": "Mary MacKillop opens her first school for poor children, on 19 March in South Australia.",
+          "topics": ["care"],
+          "source": "vatican-mackillop"
+        },
+        {
+          "label": "1872",
+          "text": "Australia’s Anglicans hold their first general synod.",
+          "source": "wcc-australia"
+        },
+        {
+          "label": "1901",
+          "text": "The colonies become one independent country.",
+          "source": "wcc-australia-country"
+        },
+        {
+          "label": "1977",
+          "text": "Congregational, Methodist and Presbyterian churches join to form the Uniting Church.",
+          "topics": ["unity"],
+          "source": "wcc-australia-uniting"
+        },
+        {
+          "label": "1980s",
+          "text": "The Uniting Aboriginal and Islander Christian Congress is set up, led by Indigenous Christians.",
+          "topics": ["mission", "peace"],
+          "source": "wcc-australia-uniting"
+        },
+        {
+          "label": "1986",
+          "text": "In Alice Springs, John Paul II tells Aboriginal people that their songs, stories and languages “must never be lost”.",
+          "topics": ["peace"],
+          "source": "vatican-alice-springs"
+        },
+        {
+          "label": "1992",
+          "text": "The Anglican Church ordains women as priests for the first time.",
+          "source": "wcc-australia"
+        },
+        {
+          "label": "1994",
+          "text": "The National Council of Churches in Australia is founded, and now includes the Catholic Church.",
+          "topics": ["unity"],
+          "source": "wcc-australia-council"
+        },
+        {
+          "label": "2010",
+          "text": "Mary MacKillop is declared a saint in Rome, the first from Australia.",
+          "topics": ["care"],
+          "source": "vatican-mackillop-canonisation"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Australia had about 12 million Christians in 2020, down from about 14.9 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians fell from 67.1% of Australia’s people in 2010 to 46.8% in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 28.8% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "About 42% of Australians had no religion in 2020, up from about 25% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "In a 2024 survey, 41% of Australian adults who grew up Christian now had no religion.",
+          "topics": ["growth"],
+          "source": "pew-switching-christianity",
+          "moment": {
+            "prayer": 0,
+            "photo": "melbourne-saint-patricks"
+          }
+        },
+        {
+          "text": "About one Australian in five is Catholic, but only about 8% go to Mass on a normal weekend.",
+          "topics": ["worship"],
+          "source": "vatican-news-australia"
+        },
+        {
+          "text": "Members of the Uniting Church worship in more than 35 languages.",
+          "topics": ["worship"],
+          "source": "wcc-australia-uniting",
+          "moment": {
+            "prayer": 3,
+            "photo": "melbourne-uniting-church"
+          }
+        },
+        {
+          "text": "The Uniting Church’s community services have employed over 70,000 people.",
+          "topics": ["care"],
+          "source": "wcc-australia-uniting"
+        },
+        {
+          "text": "Frontier Services sends ministers to people in the far outback, some of them by plane.",
+          "topics": ["mission", "care"],
+          "source": "wcc-australia-uniting",
+          "moment": {
+            "prayer": 4,
+            "photo": "morawa-lutheran-church"
+          }
+        },
+        {
+          "text": "Aboriginal people had lived in Australia for more than 40,000 years before Europeans came.",
+          "topics": ["peace"],
+          "source": "wcc-australia-country"
+        },
+        {
+          "text": "The Sisters of Saint Joseph, begun by Mary MacKillop, set up schools for poor children across the country.",
+          "topics": ["care"],
+          "source": "vatican-mackillop",
+          "moment": {
+            "prayer": 5,
+            "photo": "sydney-saint-marys"
+          }
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Those who have walked away",
+          "text": "Pray for the many Australians who grew up with faith and left it, that they may meet Christ again.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Aboriginal and Islander Christians",
+          "text": "Thank God for their faith and leadership. Pray for justice, healing and respect.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "People hurt by the church",
+          "text": "Pray for survivors of abuse, for truth and justice, and for churches where everyone is safe.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Newcomers",
+          "text": "Pray for churches of migrants from Asia, Africa and the Pacific, and for the life they bring.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "The outback",
+          "text": "Pray for ministers and nurses who travel long distances to lonely places.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Young Australians",
+          "text": "Pray that a generation with little knowledge of Jesus hears good news that makes sense to them.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "Fire, flood and drought",
+          "text": "Pray for farming communities in hard years, and for churches that stand by them.",
+          "topics": ["care"]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "iso2": "HT",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 10000000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 88.7,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 89.0,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 91.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 11906095,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 30.8,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 55.6,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 47.9,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2017,
+      "value": 68.0,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 65.1,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Haiti",
+      "other_names": ["Haitian", "Haitians"],
+      "headline": "Churches that stay when little else is left standing",
+      "summary": "Almost nine in ten Haitians are Christian. Haiti was the first nation to free itself from slavery. Today churches serve people caught between armed gangs, poverty and storms.",
+      "history": [
+        {
+          "label": "1492",
+          "text": "Columbus reaches the island. Spanish rule destroys its Indigenous people.",
+          "topics": ["peace"],
+          "source": "wcc-haiti"
+        },
+        {
+          "label": "1697",
+          "text": "Spain gives the western part of the island to France, which brings enslaved Africans to its plantations.",
+          "topics": ["peace"],
+          "source": "wcc-haiti"
+        },
+        {
+          "label": "1804",
+          "text": "After a long revolt, Haiti becomes the first nation to free itself from slavery and colonial rule.",
+          "source": "wcc-haiti"
+        },
+        {
+          "label": "1800s",
+          "text": "Protestant missions begin work in Haiti.",
+          "topics": ["mission"],
+          "source": "wcc-haiti"
+        },
+        {
+          "label": "1860",
+          "text": "Haiti signs an agreement with the Catholic Church that lets the president choose bishops.",
+          "source": "vatican-haiti-1983-arrival"
+        },
+        {
+          "label": "1964",
+          "text": "The Baptist Convention of Haiti becomes a church body of its own.",
+          "topics": ["growth"],
+          "source": "wcc-haiti-baptist"
+        },
+        {
+          "label": "1983",
+          "text": "John Paul II visits. The president says he will give up the right to choose bishops.",
+          "source": "vatican-haiti-1983-arrival"
+        },
+        {
+          "label": "1986",
+          "text": "The Protestant Federation of Haiti is founded.",
+          "topics": ["unity"],
+          "source": "wcc-haiti-federation"
+        },
+        {
+          "label": "1998",
+          "text": "The Baptist Convention ordains its first woman pastor.",
+          "source": "wcc-haiti-baptist"
+        },
+        {
+          "label": "2008",
+          "text": "A team from churches around the world comes to stand with Haiti’s Christians.",
+          "topics": ["unity"],
+          "source": "wcc-haiti"
+        },
+        {
+          "label": "2010",
+          "text": "A great earthquake strikes on 12 January. Churches around the world send help.",
+          "topics": ["care"],
+          "source": "wcc-haiti"
+        },
+        {
+          "label": "2025",
+          "text": "Hurricane Melissa takes more than 300 lives in Haiti.",
+          "topics": ["care"],
+          "source": "wcc-melissa"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Haiti had about 10 million Christians in 2020, up from about 8.9 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 88.7% of Haiti’s people in 2020, down from 91.1% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 89% of the population by 2070, almost the same share as in 2020.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Haiti has long been mostly Catholic. In the 20th century Pentecostal and charismatic churches grew very fast.",
+          "topics": ["growth"],
+          "source": "wcc-haiti"
+        },
+        {
+          "text": "The Baptist Convention of Haiti is strongest in the north. It runs a university, a hospital, an eye clinic and schools.",
+          "topics": ["care"],
+          "source": "wcc-haiti-baptist",
+          "moment": {
+            "prayer": 5,
+            "photo": "hinche-maranatha-baptist"
+          }
+        },
+        {
+          "text": "Haiti is one of eight districts of the Methodist Church in the Caribbean and the Americas.",
+          "topics": ["unity"],
+          "source": "wcc-caribbean-methodist"
+        },
+        {
+          "text": "The United Nations counted more than 1,400 people killed in violence in Haiti between April and June 2026.",
+          "topics": ["peace"],
+          "source": "vatican-news-haiti"
+        },
+        {
+          "text": "A missionary who has served since 2002 says people turn to the parish priest for help where the state cannot reach them.",
+          "topics": ["care"],
+          "source": "vatican-news-haiti",
+          "moment": {
+            "prayer": 1,
+            "photo": "la-vallee-saint-john"
+          }
+        },
+        {
+          "text": "Churches and their partners sent food, water, shelter and medicine after Hurricane Melissa in 2025.",
+          "topics": ["care"],
+          "source": "wcc-melissa",
+          "moment": {
+            "prayer": 6,
+            "photo": "delatte-catholic-church"
+          }
+        },
+        {
+          "text": "The Protestant Federation of Haiti works with other groups to renew the life of the nation.",
+          "topics": ["unity", "peace"],
+          "source": "wcc-haiti",
+          "moment": {
+            "prayer": 3,
+            "photo": "grande-riviere-first-baptist"
+          }
+        },
+        {
+          "text": "Haiti’s Anglicans belong to the Episcopal Church, which is based in the United States.",
+          "topics": ["unity"],
+          "source": "wcc-haiti"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Peace in the streets",
+          "text": "Pray for an end to the killing and kidnapping, and for safety for every child and family.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pastors and priests who stay",
+          "text": "Ask God to protect those who remain with their people in dangerous places, and to give them courage.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "People forced from home",
+          "text": "Pray for families who have fled, for shelter and food, and for churches that take them in.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Good government",
+          "text": "Pray for just leaders, honest elections and the return of courts, schools and hospitals.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Hope for the young",
+          "text": "Pray that young people find work, learning and hope, and are not drawn into armed groups.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Churches together",
+          "text": "Pray for Catholics, Baptists, Methodists, Pentecostals and others to serve and speak as one.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Rebuilding after storms",
+          "text": "Pray for homes, farms and churches to be rebuilt after hurricanes and earthquakes.",
+          "topics": ["care"]
+        }
+      ]
+    }
+  }
+}

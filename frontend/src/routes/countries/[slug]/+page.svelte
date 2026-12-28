@@ -7,24 +7,27 @@
 	import Linked from '#lib/Linked.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
+	import PictureCards from '#lib/PictureCards.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
-	import QuestionList from '#lib/QuestionList.svelte';
 	import StoryList from '#lib/StoryList.svelte';
 	import WhereNext from '#lib/WhereNext.svelte';
 	import { localDay } from '#lib/dates.svelte.ts';
+	import { hasSection } from '#lib/languages.ts';
+	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
-	import { figure, type Source } from '#lib/types.ts';
+	import { hundred } from '#lib/slides/pack.ts';
+	import type { Source } from '#lib/types.ts';
 
 	let { data } = $props();
 	const country = $derived(data.country);
 	const folder = $derived(`${PHOTOS}/${country.slug}`);
 	const lead = $derived(country.photos.at(0));
 	const gallery = $derived(country.photos.slice(1));
-	const share = $derived(figure(country.figures, 'christian_share', 2020));
-	const muslims = $derived(figure(country.figures, 'muslim_share', 2020));
+	const people = $derived(hundred(country));
 
+	const follow = $derived(data.follow && hasSection('/follow', getLocale()));
 	const number = $derived(new Intl.NumberFormat(getLocale(), { notation: 'compact' }));
 	/** Churchgoing among all Christians or, where no survey gives that, in one tradition. */
 	const weekly: Record<string, typeof m.weekly_churchgoers> = {
@@ -59,32 +62,36 @@
 						return {
 							f,
 							hue: 'oxblood',
-							value: `${f.value}%`,
+							value: percent(f.value),
 							label: weekly[f.measure]({ year })
 						};
 					case 'christian_share':
 						return {
 							f,
 							hue: 'slate',
-							value: `${f.value}%`,
+							value: percent(f.value),
 							label: f.projection ? m.projected_share({ year }) : m.christian_share({ year })
 						};
 					case 'christian_growth':
 						return {
 							f,
 							hue: 'cypress',
-							value: `+${f.value}%`,
+							value: `+${percent(f.value)}`,
 							label: m.christian_growth({ year })
 						};
 					case 'muslim_growth':
-						return { f, hue: 'ochre', value: `+${f.value}%`, label: m.muslim_growth({ year }) };
+						return {
+							f,
+							hue: 'ochre',
+							value: `+${percent(f.value)}`,
+							label: m.muslim_growth({ year })
+						};
 					default:
 						return [];
 				}
 			})
 	);
 
-	const percent = $derived(new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }));
 	const lifeOrder = [
 		'population',
 		'child_share',
@@ -98,7 +105,7 @@
 			.toSorted((a, b) => lifeOrder.indexOf(a.measure) - lifeOrder.indexOf(b.measure))
 			.flatMap((f) => {
 				const year = String(f.year);
-				const value = `${percent.format(f.value)}%`;
+				const value = percent(f.value);
 				switch (f.measure) {
 					case 'population':
 						return {
@@ -119,7 +126,9 @@
 						return {
 							f,
 							hue: 'oxblood',
-							value: percent.format(f.value),
+							value: new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }).format(
+								f.value
+							),
 							label: m.life_expectancy({ year })
 						};
 					default:
@@ -181,12 +190,17 @@
 
 <JumpNav items={jumps} />
 
-{#if country.summary || country.has_childrens_page}
+{#if country.summary || country.has_childrens_page || follow}
 	<section class="intro col">
 		{#if country.summary}<p>{country.summary}</p>{/if}
 		{#if country.has_childrens_page}
 			<a class="btn" href={localizeHref(`/countries/${country.slug}/children`)}>
 				{m.children_link({ name: country.name })}
+			</a>
+		{/if}
+		{#if follow}
+			<a class="btn" href={localizeHref(`/follow?c=${country.slug}`)}>
+				{m.follow_country({ name: country.name })}
 			</a>
 		{/if}
 	</section>
@@ -196,9 +210,9 @@
 	<div class="col">
 		<div class="section-head"><h2>{m.numbers()}</h2></div>
 		<div class="numbers">
-			{#if share && muslims}
+			{#if people}
 				<div class="card people">
-					<HundredPeople name={country.name} christian={share.value} muslim={muslims.value} />
+					<HundredPeople name={country.name} christian={people[0].value} muslim={people[1].value} />
 				</div>
 			{/if}
 			{@render tiles(numbers)}
@@ -211,6 +225,12 @@
 			<h3 class="life">{m.life_in({ name: country.name })}</h3>
 			{@render tiles(life)}
 		{/if}
+		{#if hasSection('/data', getLocale())}
+			<p class="more-numbers">
+				<a class="btn" href={localizeHref(`/then-and-now/${country.slug}`)}>{m.numbers_then()}</a>
+				<a class="btn" href={localizeHref(`/freedom/${country.slug}`)}>{m.numbers_freedom()}</a>
+			</p>
+		{/if}
 	</div>
 </section>
 
@@ -218,7 +238,7 @@
 	<section id="photos" class="section">
 		<div class="col">
 			<div class="section-head"><h2>{m.gallery()}</h2></div>
-			<Gallery photos={gallery} {folder} label={m.gallery()} />
+			<Gallery photos={gallery} label={m.gallery()} />
 		</div>
 	</section>
 {/if}
@@ -226,8 +246,13 @@
 {#if country.stories.length}
 	<section id="news" class="section band">
 		<div class="col">
-			<div class="section-head"><h2>{m.news()}</h2></div>
-			<StoryList stories={country.stories} />
+			<div class="section-head">
+				<h2>{m.news()}</h2>
+				<a href={localizeHref(`/news?country=${country.slug}`)}>
+					{m.news_country_link({ name: country.name })}
+				</a>
+			</div>
+			<StoryList stories={country.stories.slice(0, 3)} />
 		</div>
 	</section>
 {/if}
@@ -272,7 +297,26 @@
 				<h2>{m.articles_country({ name: country.name })}</h2>
 				<a href={localizeHref('/articles')}>{m.articles_all()}</a>
 			</div>
-			<QuestionList guides={country.articles} folder="articles" />
+			<PictureCards guides={country.articles} under="/articles" />
+		</div>
+	</section>
+{/if}
+
+{#if country.worship.length}
+	<section id="worship" class="section">
+		<div class="col">
+			<div class="section-head">
+				<h2>{m.worship_country({ name: country.name })}</h2>
+				<a href={localizeHref('/worship')}>{m.worship_title()}</a>
+			</div>
+			<ul class="worship">
+				{#each country.worship as { key, title, page_key, page_title } (page_key + key)}
+					<li>
+						<a href="{localizeHref(`/worship/${page_key}`)}#{key}">{title}</a>
+						<span class="small muted">{page_title}</span>
+					</li>
+				{/each}
+			</ul>
 		</div>
 	</section>
 {/if}
@@ -351,6 +395,12 @@
 		display: grid;
 		gap: 1.25rem;
 	}
+	.more-numbers {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+		margin-block-start: 2rem;
+	}
 	.people {
 		padding: 1.25rem;
 	}
@@ -421,5 +471,14 @@
 		outline: 2px solid var(--gold);
 		outline-offset: 4px;
 		border-radius: var(--radius-sm);
+	}
+	.worship {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
+		gap: 1rem 1.5rem;
+	}
+	.worship a {
+		display: block;
+		font-weight: 600;
 	}
 </style>

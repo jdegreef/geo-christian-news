@@ -1,5 +1,6 @@
 <script lang="ts">
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
+	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
@@ -31,7 +32,7 @@
 				{#if share}
 					<p class="share small">
 						<span class="track"><span data-chart style:width="{share.value}%"></span></span>
-						{m.christian_share_short({ n: share.value, year: String(share.year) })}
+						{m.christian_share_short({ share: percent(share.value), year: String(share.year) })}
 					</p>
 				{/if}
 				{#if country.photo}
@@ -45,7 +46,7 @@
 <style>
 	ul {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(min(13rem, 100%), 1fr));
+		grid-template-columns: repeat(auto-fill, minmax(min(var(--card-width, 13rem), 100%), 1fr));
 		gap: 1.25rem;
 	}
 	li {

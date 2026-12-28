@@ -1,0 +1,97 @@
+{
+  "kind": "sunday",
+  "year": 1824,
+  "countries": [
+    "australia"
+  ],
+  "tradition": "anglican",
+  "photo": "australia/sydney-saint-james-choir",
+  "languages": {
+    "en": {
+      "title": "A Sunday at St James’ King Street, Sydney",
+      "names": [
+        "St James’ King Street"
+      ],
+      "summary": "Two services, a dozen professional singers, and a church choir whose first members included convicts.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "How we know",
+          "text": "The church’s own service times and music pages, read in December 2026",
+          "sources": [
+            "sjks-services",
+            "sjks-music"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Anglican",
+          "sources": [
+            "sjks-services"
+          ]
+        },
+        {
+          "label": "Sunday services",
+          "text": "Eucharist at 8 am, sung Eucharist at 10 am",
+          "sources": [
+            "sjks-services"
+          ]
+        },
+        {
+          "label": "Baptisms, weddings and funerals",
+          "text": "Held here since 1824",
+          "sources": [
+            "sjks-services"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Sunday morning",
+          "passages": [
+            {
+              "text": "A communion service comes first, at eight. At ten the choir sings the Eucharist. The words come from the modern Australian prayer book, and other services keep the older Book of Common Prayer.",
+              "sources": [
+                "sjks-services"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The choir",
+          "passages": [
+            {
+              "text": "The choir is one of the oldest musical groups in Australia. It goes back to the first years of the colony, and some of its early members were convicts.",
+              "sources": [
+                "sjks-music"
+              ]
+            },
+            {
+              "text": "Today it has about a dozen professional singers. They include teachers, lawyers, composers and jazz musicians. A second choir, begun in 2010, is made up of volunteers.",
+              "sources": [
+                "sjks-music"
+              ]
+            },
+            {
+              "text": "Four times a year the choir sings one of Bach’s cantatas inside a service, as the composer meant them to be heard, on the pattern of Lutheran vespers.",
+              "sources": [
+                "sjks-music"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The church in the city",
+          "passages": [
+            {
+              "text": "St James’ stands in the centre of Sydney. It says that it welcomes everyone, and that it respects the traditional custodians of the land.",
+              "sources": [
+                "sjks-services"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

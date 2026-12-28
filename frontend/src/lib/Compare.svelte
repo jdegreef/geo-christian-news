@@ -1,19 +1,26 @@
 <script lang="ts">
 	import { m } from '#lib/paraglide/messages.js';
+	import { percent } from '#lib/numbers.ts';
 	import { figure, type CountryCard } from '#lib/types.ts';
 
 	let { countries, current }: { countries: CountryCard[]; current?: string } = $props();
 
 	const measures = [
-		{ key: 'christian_share', year: 2020, name: m.measure_share, note: m.note_share, unit: '%' },
+		{
+			key: 'christian_share',
+			year: 2020,
+			name: m.measure_share,
+			note: m.note_share,
+			show: percent
+		},
 		{
 			key: 'christian_share',
 			year: 2070,
 			name: m.measure_projection,
 			note: m.note_projection,
-			unit: '%'
+			show: percent
 		},
-		{ key: 'pressure', year: 2026, name: m.measure_pressure, note: m.note_pressure, unit: '' }
+		{ key: 'pressure', year: 2026, name: m.measure_pressure, note: m.note_pressure, show: String }
 	];
 	let chosen = $state(0);
 	const measure = $derived(measures[chosen]);
@@ -35,7 +42,7 @@
 		<li class={{ on: row.slug === current }}>
 			<span>{row.name}</span>
 			<span><i data-chart style:width="{row.figure?.value ?? 0}%"></i></span>
-			<span>{row.figure ? `${row.figure.value}${measure.unit}` : m.no_score()}</span>
+			<span>{row.figure ? measure.show(row.figure.value) : m.no_score()}</span>
 		</li>
 	{/each}
 </ul>

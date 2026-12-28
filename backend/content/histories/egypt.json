@@ -205,5 +205,419 @@
         "source": "dacb-habib"
       }
     ]
+  },
+  "fr": {
+    "summary": "L’Égypte a donné à l’Église universelle certains de ses plus grands maîtres et ses premiers moines. Ses chrétiens coptes ont gardé la foi pendant près de deux mille ans, souvent sous la pression.",
+    "chapters": [
+      {
+        "period": "Ier au IIIe siècle",
+        "title": "Marc, et une école à Alexandrie",
+        "photo": "cairo-hanging-church",
+        "passages": [
+          {
+            "text": "Selon la tradition, l’évangéliste Marc fonda l’Église en Égypte. L’historien Eusèbe mit cette tradition par écrit. Alexandrie comptait, avec Rome et Antioche, parmi les principales Églises des premiers siècles.",
+            "sources": [
+              "wcc-coptic"
+            ]
+          },
+          {
+            "text": "Pantène est le premier responsable connu de l’école chrétienne de la ville. Clément lui succéda comme maître, puis vint Origène. L’école lisait la Bible avec grand soin et cherchait des sens cachés sous la surface.",
+            "sources": [
+              "dacb-pantaenus"
+            ]
+          },
+          {
+            "text": "Les chrétiens écrivirent la langue égyptienne de leur temps avec des lettres grecques et sept signes de plus. C’est le copte. Il est la dernière forme de la langue des pharaons, et l’Église prie encore dans cette langue.",
+            "sources": [
+              "wcc-coptic"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 284 à 373",
+        "title": "Martyrs, moines et Athanase",
+        "photo": "wadi-natrun-st-bishoy",
+        "passages": [
+          {
+            "text": "Le calendrier copte compte ses années à partir de 284, en mémoire de ceux qui souffrirent sous l’empereur Dioclétien. Le pire de la persécution survint dans les années qui suivirent 303. L’Église l’appelle l’ère des Martyrs.",
+            "sources": [
+              "ct-egypt-forgive",
+              "dacb-piamoun"
+            ]
+          },
+          {
+            "text": "Antoine, fils d’une famille villageoise prospère, abandonna ce qu’il avait pour prier dans le désert. Pacôme, un ancien soldat, réunit des moines en communautés soumises à une règle commune. Plus de 5 000 y vivaient à sa mort, en 346.",
+            "sources": [
+              "dacb-anthony",
+              "dacb-pachomius"
+            ]
+          },
+          {
+            "text": "Des femmes y prirent part dès le début. Piamoun menait une vie de prière à la maison avec sa mère et travaillait de ses mains. Un auteur écrivant vers 420 raconta comment ses prières avaient sauvé son village d’une attaque.",
+            "sources": [
+              "dacb-piamoun"
+            ]
+          },
+          {
+            "text": "Athanase d’Alexandrie défendit la foi du concile de Nicée, selon laquelle Jésus est pleinement Dieu. Des empereurs l’envoyèrent cinq fois en exil.",
+            "sources": [
+              "dacb-athanasius",
+              "ct-nicaea"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 451 à 642",
+        "title": "Une Église séparée de l’empire",
+        "photo": "mount-sinai-view",
+        "passages": [
+          {
+            "text": "En 451, le concile de Chalcédoine décrivit le Christ comme une seule personne en deux natures. La plupart des chrétiens égyptiens n’acceptèrent pas cette formule. L’Église copte orthodoxe et ses Églises sœurs font remonter leur séparation à cette époque.",
+            "sources": [
+              "ct-chalcedon",
+              "wcc-oriental-history"
+            ]
+          },
+          {
+            "text": "Les Coptes souffrirent sous les souverains byzantins, qui comprenaient mal leur enseignement. Au mont Sinaï, l’empereur Justinien fonda en 527 un monastère grec orthodoxe, qui porte aujourd’hui le nom de sainte Catherine.",
+            "sources": [
+              "wcc-coptic",
+              "dacb-catherine"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 642 aux années 1800",
+        "title": "Sous la domination musulmane",
+        "photo": "cairo-st-simon-monastery",
+        "passages": [
+          {
+            "text": "Les armées arabes prirent l’Égypte en 642. De longues périodes de paix furent interrompues par des persécutions. Le calife al-Hakim, qui régna de 996 à 1021, aurait détruit 3 000 églises.",
+            "sources": [
+              "wcc-coptic"
+            ]
+          },
+          {
+            "text": "Selon la tradition, le prophète Mahomet accorda aux moines de Sainte-Catherine, en 628, une charte leur promettant protection et liberté de culte. Une petite mosquée se trouve dans l’enceinte du monastère, et les Bédouins de la région veillent depuis longtemps sur les moines.",
+            "sources": [
+              "dacb-catherine"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Des années 1850 aux années 1960",
+        "title": "Écoles, orphelins et nouvelles Églises",
+        "photo": "luxor-presbyterian-church",
+        "passages": [
+          {
+            "text": "À partir du milieu du XIXe siècle, l’Église copte orthodoxe ouvrit des écoles pour garçons et pour filles et entra dans une période de renouveau.",
+            "sources": [
+              "wcc-coptic"
+            ]
+          },
+          {
+            "text": "Des presbytériens américains se mirent à l’œuvre en 1854. Leur Église fonda quelques-unes des premières écoles primaires pour filles d’Égypte et devint indépendante en 1926.",
+            "sources": [
+              "wcc-epc-egypt"
+            ]
+          },
+          {
+            "text": "Lillian Trasher ouvrit un foyer pour enfants abandonnés à Assiout en 1911, et des milliers d’enfants y grandirent. En 1960, Samuel Habib fonda un service copte évangélique auprès des pauvres. Celui-ci devint l’une des principales organisations de développement du Moyen-Orient.",
+            "sources": [
+              "dacb-trasher",
+              "dacb-habib"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 2011 à aujourd’hui",
+        "title": "Souffrance et pardon",
+        "photo": "cairo-st-marks-cathedral",
+        "passages": [
+          {
+            "text": "Une bombe tua 23 fidèles à Alexandrie en janvier 2011. En octobre, des soldats tirèrent sur une foule de manifestants, en majorité coptes, au Caire, ou l’écrasèrent avec leurs véhicules : au moins deux douzaines de personnes moururent. Human Rights Watch réclama une enquête indépendante.",
+            "sources": [
+              "hrw-egypt-2016",
+              "hrw-egypt-2011"
+            ]
+          },
+          {
+            "text": "En août 2013, des foules attaquèrent au moins 42 églises en quelques jours. Selon Human Rights Watch, la police et l’armée étaient absentes presque à chaque fois. Un porte-parole du parti des Frères musulmans condamna les attaques, tandis que d’autres partisans accusèrent les chrétiens.",
+            "sources": [
+              "hrw-egypt-2013"
+            ]
+          },
+          {
+            "text": "En 2015, des combattants du groupe État islamique tuèrent 21 chrétiens en Libye, 20 Égyptiens et un Ghanéen. L’Église copte célèbre leur fête le 15 février. En 2023, le pape François les a aussi inscrits au martyrologe catholique.",
+            "sources": [
+              "vn-libya-martyrs"
+            ]
+          },
+          {
+            "text": "Après les attentats du dimanche des Rameaux de 2017, la veuve d’un gardien d’église pardonna à l’auteur de l’attentat à la télévision nationale. Des millions d’Égyptiens la virent.",
+            "sources": [
+              "ct-egypt-forgive"
+            ]
+          },
+          {
+            "text": "En 2016, l’Égypte adopta une loi longtemps attendue sur la construction d’églises. L’Église copte la soutint. Human Rights Watch et certains Coptes estimèrent qu’elle traitait encore les chrétiens de façon injuste.",
+            "sources": [
+              "hrw-egypt-church-law"
+            ]
+          },
+          {
+            "text": "Les décomptes des chrétiens diffèrent beaucoup. Le Conseil œcuménique des Églises indique 11 millions de membres coptes orthodoxes en Égypte. L’estimation de Pew pour l’ensemble des chrétiens est de 4,8 % de la population.",
+            "sources": [
+              "wcc-coptic",
+              "pew-composition"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Antoine d’Égypte",
+        "years": "Vers 251 – 356",
+        "text": "Souvent appelé le père des moines. Il donna ce qu’il possédait et pria dans le désert.",
+        "source": "dacb-piamoun"
+      },
+      {
+        "name": "Pacôme",
+        "years": "Mort en 346",
+        "text": "Il réunit des moines et des moniales en communautés de prière et de travail.",
+        "source": "dacb-pachomius"
+      },
+      {
+        "name": "Athanase d’Alexandrie",
+        "years": "Mort en 373",
+        "text": "L’évêque qui défendit la pleine divinité de Jésus à travers cinq exils.",
+        "source": "dacb-athanasius"
+      },
+      {
+        "name": "Lillian Trasher",
+        "years": "",
+        "text": "Une missionnaire américaine qui prit soin de milliers d’orphelins à Assiout à partir de 1911.",
+        "source": "dacb-trasher"
+      },
+      {
+        "name": "Samuel Habib",
+        "years": "",
+        "text": "Un pasteur presbytérien égyptien qui unit la foi à la lutte contre la pauvreté et l’analphabétisme.",
+        "source": "dacb-habib"
+      }
+    ]
+  },
+  "es": {
+    "summary": "Egipto dio a la Iglesia del mundo algunos de sus más grandes maestros y sus primeros monjes. Sus cristianos coptos han guardado la fe durante casi dos mil años, a menudo bajo presión.",
+    "chapters": [
+      {
+        "period": "Siglos I al III",
+        "title": "Marcos y una escuela en Alejandría",
+        "photo": "cairo-hanging-church",
+        "passages": [
+          {
+            "text": "Según la tradición, el evangelista Marcos fundó la Iglesia en Egipto. El historiador Eusebio puso por escrito esa tradición. Alejandría estaba, con Roma y Antioquía, entre las principales Iglesias de los primeros siglos.",
+            "sources": [
+              "wcc-coptic"
+            ]
+          },
+          {
+            "text": "Panteno es el primer director conocido de la escuela cristiana de allí. Clemente lo siguió como maestro, y después vino Orígenes. La escuela leía la Biblia con gran cuidado y buscaba significados bajo la superficie.",
+            "sources": [
+              "dacb-pantaenus"
+            ]
+          },
+          {
+            "text": "Los cristianos escribieron la lengua egipcia de su época con letras griegas y siete signos más. Eso es el copto. Es la última forma de la lengua de los faraones, y la Iglesia todavía ora en ella.",
+            "sources": [
+              "wcc-coptic"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 284 a 373",
+        "title": "Mártires, monjes y Atanasio",
+        "photo": "wadi-natrun-st-bishoy",
+        "passages": [
+          {
+            "text": "El calendario copto cuenta sus años desde 284, en memoria de quienes sufrieron bajo el emperador Diocleciano. Lo peor de la persecución llegó en los años posteriores a 303. La Iglesia la llama la Era de los Mártires.",
+            "sources": [
+              "ct-egypt-forgive",
+              "dacb-piamoun"
+            ]
+          },
+          {
+            "text": "Antonio, hijo de una familia próspera de aldea, dejó lo que tenía para orar en el desierto. Pacomio, que había sido soldado, reunió a los monjes en comunidades con una regla común. Más de 5000 vivían en ellas cuando murió en 346.",
+            "sources": [
+              "dacb-anthony",
+              "dacb-pachomius"
+            ]
+          },
+          {
+            "text": "Las mujeres formaron parte de esto desde el principio. Piamun llevó una vida de oración en casa con su madre y trabajaba con sus manos. Un escritor de hacia 420 contó cómo sus oraciones salvaron a su aldea de un ataque.",
+            "sources": [
+              "dacb-piamoun"
+            ]
+          },
+          {
+            "text": "Atanasio de Alejandría defendió la fe del Concilio de Nicea: que Jesús es plenamente Dios. Los emperadores lo enviaron al exilio cinco veces.",
+            "sources": [
+              "dacb-athanasius",
+              "ct-nicaea"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 451 a 642",
+        "title": "Una Iglesia separada del imperio",
+        "photo": "mount-sinai-view",
+        "passages": [
+          {
+            "text": "En 451 el Concilio de Calcedonia describió a Cristo como una persona en dos naturalezas. La mayoría de los cristianos egipcios no aceptó sus palabras. La Iglesia ortodoxa copta y sus Iglesias hermanas remontan su separación a esa época.",
+            "sources": [
+              "ct-chalcedon",
+              "wcc-oriental-history"
+            ]
+          },
+          {
+            "text": "Los coptos sufrieron bajo gobernantes bizantinos, que entendieron mal lo que enseñaban. En el monte Sinaí el emperador Justiniano fundó en 527 un monasterio ortodoxo griego, que hoy lleva el nombre de santa Catalina.",
+            "sources": [
+              "wcc-coptic",
+              "dacb-catherine"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 642 al siglo XIX",
+        "title": "Bajo el dominio musulmán",
+        "photo": "cairo-st-simon-monastery",
+        "passages": [
+          {
+            "text": "Ejércitos árabes tomaron Egipto en 642. Largos períodos de paz se vieron interrumpidos por la persecución. Se dice que el califa al-Hákim, que gobernó de 996 a 1021, destruyó 3000 iglesias.",
+            "sources": [
+              "wcc-coptic"
+            ]
+          },
+          {
+            "text": "Según la tradición, el profeta Mahoma dio a los monjes de Santa Catalina una carta en 628 que les prometía protección y libertad de culto. Hay una pequeña mezquita en el recinto del monasterio, y los beduinos de la zona han protegido a los monjes durante mucho tiempo.",
+            "sources": [
+              "dacb-catherine"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De la década de 1850 a la de 1960",
+        "title": "Escuelas, huérfanos y nuevas Iglesias",
+        "photo": "luxor-presbyterian-church",
+        "passages": [
+          {
+            "text": "Desde mediados del siglo XIX la Iglesia ortodoxa copta abrió escuelas para niños y niñas y empezó un tiempo de renovación.",
+            "sources": [
+              "wcc-coptic"
+            ]
+          },
+          {
+            "text": "Presbiterianos estadounidenses empezaron su trabajo en 1854. Su Iglesia fundó algunas de las primeras escuelas primarias para niñas de Egipto, y se hizo independiente en 1926.",
+            "sources": [
+              "wcc-epc-egypt"
+            ]
+          },
+          {
+            "text": "Lillian Trasher abrió un hogar para niños abandonados en Asiut en 1911, y miles crecieron allí. En 1960 Samuel Habib fundó un servicio evangélico copto para los pobres. Llegó a ser una de las principales agencias de desarrollo de Oriente Medio.",
+            "sources": [
+              "dacb-trasher",
+              "dacb-habib"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "De 2011 a hoy",
+        "title": "Sufrimiento y perdón",
+        "photo": "cairo-st-marks-cathedral",
+        "passages": [
+          {
+            "text": "Una bomba mató a 23 fieles en Alejandría en enero de 2011. En octubre de ese año, soldados dispararon o arrollaron a una multitud de manifestantes, en su mayoría coptos, en El Cairo, y murieron al menos dos docenas de personas. Human Rights Watch pidió una investigación independiente.",
+            "sources": [
+              "hrw-egypt-2016",
+              "hrw-egypt-2011"
+            ]
+          },
+          {
+            "text": "En agosto de 2013 turbas atacaron al menos 42 iglesias en pocos días. Human Rights Watch dijo que la policía y los soldados estuvieron ausentes casi siempre. Un portavoz del partido de los Hermanos Musulmanes condenó los ataques, mientras que otros simpatizantes culparon a los cristianos.",
+            "sources": [
+              "hrw-egypt-2013"
+            ]
+          },
+          {
+            "text": "En 2015 combatientes del grupo Estado Islámico mataron a 21 cristianos en Libia, 20 egipcios y un hombre de Ghana. La Iglesia copta celebra su fiesta el 15 de febrero. En 2023 el papa Francisco los añadió también a la lista católica de mártires.",
+            "sources": [
+              "vn-libya-martyrs"
+            ]
+          },
+          {
+            "text": "Después de los atentados del Domingo de Ramos de 2017, la viuda de un guardia de una iglesia perdonó al autor en la televisión nacional. Millones de egipcios lo vieron.",
+            "sources": [
+              "ct-egypt-forgive"
+            ]
+          },
+          {
+            "text": "En 2016 Egipto aprobó una ley muy esperada sobre la construcción de iglesias. La Iglesia copta la apoyó. Human Rights Watch y algunos coptos dijeron que seguía tratando a los cristianos de forma injusta.",
+            "sources": [
+              "hrw-egypt-church-law"
+            ]
+          },
+          {
+            "text": "Los recuentos de cristianos varían mucho. El Consejo Mundial de Iglesias indica 11 millones de miembros ortodoxos coptos en Egipto. La estimación de Pew para todos los cristianos es el 4,8 % de la población.",
+            "sources": [
+              "wcc-coptic",
+              "pew-composition"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Antonio de Egipto",
+        "years": "Hacia 251 a 356",
+        "text": "Llamado a menudo el padre de los monjes. Regaló lo que tenía y oró en el desierto.",
+        "source": "dacb-piamoun"
+      },
+      {
+        "name": "Pacomio",
+        "years": "Murió en 346",
+        "text": "Reunió a monjes y monjas en comunidades que oraban y trabajaban juntas.",
+        "source": "dacb-pachomius"
+      },
+      {
+        "name": "Atanasio de Alejandría",
+        "years": "Murió en 373",
+        "text": "Obispo que defendió la plena divinidad de Jesús a lo largo de cinco exilios.",
+        "source": "dacb-athanasius"
+      },
+      {
+        "name": "Lillian Trasher",
+        "years": "",
+        "text": "Una misionera estadounidense que cuidó de miles de huérfanos en Asiut desde 1911.",
+        "source": "dacb-trasher"
+      },
+      {
+        "name": "Samuel Habib",
+        "years": "",
+        "text": "Un ministro presbiteriano egipcio que unió la fe con el trabajo contra la pobreza y el analfabetismo.",
+        "source": "dacb-habib"
+      }
+    ]
   }
 }

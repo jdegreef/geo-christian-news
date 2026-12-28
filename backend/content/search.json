@@ -10,7 +10,9 @@
     "kinds": {
       "article": "article articles biography",
       "guide": "guide guides explained",
+      "lesson": "lesson course quiz activity learn",
       "topic": "region regions",
+      "worship": "worship custom tradition",
       "story": "news stories",
       "fact": "facts statistics sermon",
       "history": "history timeline",
@@ -24,6 +26,92 @@
       "muslim muslims islam islamic",
       "youth young children",
       "government leaders politics elections"
+    ],
+    "ask": {
+      "ignore": [
+        "country", "countries", "exist", "explain", "give", "got", "happen", "happened", "mean",
+        "means", "most", "my", "our", "people", "please", "should", "tell", "today", "us",
+        "would", "you", "your"
+      ],
+      "plain": ["church", "christian", "christianity", "people", "world", "mission", "society"],
+      "numbers": ["many", "much", "number", "when", "year"],
+      "synonyms": [
+        "reach reached arrive arrived arrival came come begin began start started first brought spread",
+        "found founded founder establish established started",
+        "biggest largest",
+        "difference different differ",
+        "died death killed martyred executed"
+      ],
+      "measures": {
+        "christians": ["how many christians", "number of christians", "how many believers", "how big church"],
+        "christian_share": [
+          "percentage christian", "percent christian", "proportion christian", "share christian",
+          "how many christians", "how big church"
+        ],
+        "population": ["population", "how many people live"],
+        "pressure": ["persecution", "persecuted", "pressure"],
+        "life_expectancy": ["life expectancy"],
+        "literacy": ["literacy", "can read"],
+        "internet_share": ["internet"]
+      }
+    }
+  },
+  "fr": {
+    "ignore": [
+      "a", "à", "au", "aux", "avec", "c", "ce", "ces", "cette", "combien", "comment", "comparer",
+      "d", "dans", "de", "des", "du", "elle", "en", "entre", "est", "et", "être", "il", "ils", "j",
+      "je", "l", "la", "le", "les", "leur", "leurs", "mais", "n", "ne", "nous", "on", "ou", "où",
+      "par", "pas", "plus", "pour", "pourquoi", "qu", "quand", "que", "quel", "quelle", "quels",
+      "qui", "quoi", "s", "sa", "se", "ses", "son", "sont", "sur", "tous", "tout", "un", "une",
+      "vs", "y"
+    ],
+    "kinds": {
+      "article": "article articles biographie",
+      "guide": "guide guides",
+      "lesson": "leçon parcours quiz activité apprendre",
+      "topic": "thème thèmes région régions",
+      "story": "actualité actualités nouvelles",
+      "fact": "fait faits chiffres statistiques prédication",
+      "history": "histoire chronologie",
+      "prayer": "prière prières prier intercession"
+    },
+    "synonyms": [
+      "persécution persécutions persécuté persécutés pression violence tué tués massacre attaque martyr martyrs",
+      "missionnaire missionnaires mission missions",
+      "bible écriture écritures traduction",
+      "église églises chrétien chrétiens chrétienne christianisme croyants",
+      "musulman musulmans musulmane islam islamique",
+      "jeunes jeunesse enfants",
+      "gouvernement dirigeants politique élections"
+    ]
+  },
+  "es": {
+    "ignore": [
+      "a", "al", "como", "cómo", "comparar", "con", "cual", "cuál", "cuando", "cuándo", "cuanto",
+      "cuánto", "cuantos", "cuántos", "cuantas", "cuántas", "de", "del", "donde", "dónde", "e",
+      "el", "ella", "ellos", "en", "entre", "es", "esta", "está", "están", "este", "esto", "fue",
+      "ha", "han", "hay", "la", "las", "lo", "los", "más", "me", "muchos", "o", "para", "pero",
+      "por", "porque", "qué", "que", "quien", "quién", "se", "ser", "si", "sin", "sobre", "son",
+      "su", "sus", "también", "todo", "todos", "tu", "un", "una", "vs", "y"
+    ],
+    "kinds": {
+      "article": "artículo artículos biografía",
+      "guide": "guía guías",
+      "lesson": "lección curso cuestionario actividad aprender",
+      "topic": "tema temas región regiones",
+      "story": "noticia noticias actualidad",
+      "fact": "dato datos cifras estadísticas sermón predicación",
+      "history": "historia cronología",
+      "prayer": "oración oraciones orar intercesión"
+    },
+    "synonyms": [
+      "persecución persecuciones perseguido perseguidos presión violencia asesinado asesinados masacre ataque mártir mártires",
+      "misionero misioneros misionera misiones misión",
+      "biblia escritura escrituras traducción",
+      "iglesia iglesias cristiano cristianos cristiana cristianismo creyentes",
+      "musulmán musulmanes musulmana islam islámico",
+      "jóvenes juventud niños",
+      "gobierno líderes política elecciones"
     ]
   }
 }

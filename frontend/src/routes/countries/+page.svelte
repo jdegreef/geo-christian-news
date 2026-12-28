@@ -50,11 +50,7 @@
 	]);
 </script>
 
-<PageHead
-	title={m.nav_countries()}
-	description={m.countries_intro()}
-	listed={data.countries.some((c) => c.finished)}
-/>
+<PageHead title={m.nav_countries()} description={m.countries_intro()} listed={false} />
 <section class="section">
 	<div class="col">
 		<h1>{m.nav_countries()}</h1>
@@ -95,7 +91,7 @@
 			</ul>
 			{#if data.sources.length}
 				<p class="small muted">
-					{m.source()}:
+					{m.source()}
 					{#each data.sources as source, i (source.key)}
 						{i ? '; ' : ''}<a class="source" href={source.url}>
 							{source.publisher}, {source.title}

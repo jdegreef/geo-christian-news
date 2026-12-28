@@ -1,0 +1,31 @@
+{
+  "order": 0,
+  "kind": "map",
+  "languages": {
+    "en": {
+      "title": "Colour the world",
+      "summary": "A big map of the world to colour, one region at a time.",
+      "ages": "4 and up",
+      "steps": [
+        "Print the map, and find some crayons or pencils.",
+        "Give each region in the key its own colour. Then colour the map to match.",
+        "Put a star on the place where you live. Put a heart on a place where you know somebody."
+      ],
+      "content": {
+        "facts": [
+          "More Christians live in sub-Saharan Africa than in any other region.",
+          "In Latin America and the Caribbean, more than eight people in ten are Christians.",
+          "Less than one in a hundred of the world’s Christians live in the Middle East and North Africa, where the church began."
+        ]
+      },
+      "talk": [
+        "Where in the world would you most like to go to church?",
+        "Let us pray for the people who live in the last place you coloured."
+      ],
+      "sources": [
+        "pew-christian-change",
+        "pew-future-christians"
+      ]
+    }
+  }
+}

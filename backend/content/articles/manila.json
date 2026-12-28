@@ -1,0 +1,107 @@
+{
+  "kind": "city",
+  "year": 1571,
+  "countries": [
+    "philippines"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/manila-san-agustin",
+  "gallery": [
+    "philippines/manila-quiapo-crowd",
+    "philippines/manila-cathedral-advent",
+    "philippines/pasig-christs-commission",
+    "archive/aglipayan-cathedral-manila"
+  ],
+  "languages": {
+    "en": {
+      "title": "Manila",
+      "names": [],
+      "summary": "An old walled city of churches, and streets that fill every January for one of Asia’s most popular Christian festivals.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "People",
+          "text": "About 24.7 million in 2025, by the United Nations’ count of the whole built-up area",
+          "sources": [
+            "un-cities-2025"
+          ]
+        },
+        {
+          "label": "Spanish capital from",
+          "text": "1571",
+          "sources": [
+            "wcc-ifi",
+            "ct-philippines"
+          ]
+        },
+        {
+          "label": "Great feast",
+          "text": "The Black Nazarene, each January",
+          "sources": [
+            "vn-nazarene-2026"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Inside the walls",
+          "passages": [
+            {
+              "text": "Spain made Manila its capital in 1571, and drove out the people who lived there.",
+              "sources": [
+                "wcc-ifi",
+                "ct-philippines"
+              ]
+            },
+            {
+              "text": "San Agustin, in the old walled city of Intramuros, is one of four Philippine churches on the World Heritage List. Its ceilings are painted to trick the eye, and like the others it was built low and heavy, with earthquakes and pirates in mind.",
+              "sources": [
+                "unesco-philippines-churches"
+              ]
+            },
+            {
+              "text": "Lorenzo Ruiz, a married layman from Binondo in Manila, was killed for his faith in Japan in 1637. He was the first Filipino martyr to be made a saint.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Black Nazarene",
+          "passages": [
+            {
+              "text": "Augustinian Recollects brought a wooden statue of Christ carrying the cross from Mexico in 1606. In 1787 it was moved to Quiapo Church. Each January a procession repeats that journey. Many people walk barefoot, and reach out to touch the ropes or the carriage.",
+              "sources": [
+                "vn-nazarene-2026"
+              ]
+            },
+            {
+              "text": "The government said that the procession of January 2026 was the longest ever, at almost 31 hours. The number of people reported at the Masses and procession over the whole feast was 9,640,290.",
+              "sources": [
+                "vn-nazarene-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "More than one church",
+          "passages": [
+            {
+              "text": "The Philippine Independent Church broke away from Rome in 1902 and has its cathedral in the city.",
+              "sources": [
+                "wcc-ifi"
+              ]
+            },
+            {
+              "text": "Crowds do not tell the whole story. Across the country, weekly Mass attendance among Catholic adults fell from 64% in 1991 to 41% in 2017.",
+              "sources": [
+                "ct-philippines"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

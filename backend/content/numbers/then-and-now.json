@@ -1,0 +1,88 @@
+{
+  "then": 1910,
+  "now": 2020,
+  "sources": [
+    "pew-1910",
+    "pew-global-change"
+  ],
+  "regions": {
+    "sub-saharan-africa": {
+      "then": [
+        8560000,
+        9.1
+      ],
+      "now": [
+        697420000,
+        62.0
+      ]
+    },
+    "americas": {
+      "then": [
+        165890000,
+        95.9
+      ],
+      "now": [
+        784550000,
+        76.6
+      ]
+    },
+    "europe": {
+      "then": [
+        405780000,
+        94.5
+      ],
+      "now": [
+        505140000,
+        67.1
+      ]
+    },
+    "asia-pacific": {
+      "then": [
+        27510000,
+        2.7
+      ],
+      "now": [
+        268840000,
+        5.9
+      ]
+    },
+    "middle-east-north-africa": {
+      "then": [
+        4070000,
+        9.5
+      ],
+      "now": [
+        12920000,
+        2.9
+      ]
+    },
+    "world": {
+      "then": [
+        611810000,
+        34.8
+      ],
+      "now": [
+        2268860000,
+        28.8
+      ]
+    }
+  },
+  "countries": {
+    "united-states": 85000000,
+    "united-kingdom": 39000000,
+    "russia": 66000000,
+    "brazil": 22000000,
+    "philippines": 8000000,
+    "china": 2000000
+  },
+  "languages": {
+    "en": {
+      "sub-saharan-africa": "Sub-Saharan Africa",
+      "americas": "The Americas",
+      "europe": "Europe",
+      "asia-pacific": "Asia and the Pacific",
+      "middle-east-north-africa": "Middle East and North Africa",
+      "world": "The whole world"
+    }
+  }
+}

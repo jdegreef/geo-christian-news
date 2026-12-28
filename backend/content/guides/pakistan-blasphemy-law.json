@@ -1,0 +1,84 @@
+{
+  "kind": "headline",
+  "photo": "pakistan/karachi-holy-trinity-window",
+  "stories": [
+    "pakistan-blasphemy-acquittal"
+  ],
+  "languages": {
+    "en": {
+      "title": "What is Pakistan’s blasphemy law?",
+      "summary": "It began under British rule and grew far harsher in the 1980s. No one has been executed under it, but accusations have led to mob attacks, and to years in prison for people later found innocent.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "Where the law came from",
+          "passages": [
+            {
+              "text": "The first laws against insulting religion were made when Britain ruled India. After Pakistan became a country in 1947 they were made harsher, above all under the military ruler Zia-ul-Haq in the 1980s.",
+              "sources": [
+                "hrw-pakistan-2025",
+                "hrw-pakistan-2010"
+              ]
+            },
+            {
+              "text": "Section 295-C of the penal code punishes insults to the Prophet Muhammad. The death sentence is mandatory.",
+              "sources": [
+                "hrw-pakistan-2010",
+                "hrw-pakistan-2025"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Who is accused",
+          "passages": [
+            {
+              "text": "Human Rights Watch says that at least 1,472 people were charged between 1987 and 2016. Members of small groups, among them Christians and Ahmadis, are especially at risk.",
+              "sources": [
+                "hrw-pakistan-2019",
+                "hrw-pakistan-2010"
+              ]
+            },
+            {
+              "text": "No one has been put to death by the state. The danger comes from others: at least 65 people had been killed over accusations between 1990 and 2019.",
+              "sources": [
+                "hrw-pakistan-2019"
+              ]
+            },
+            {
+              "text": "The best-known case is Asia Bibi, a Christian farm worker. She was accused in 2009 after an argument with other women, sentenced to death in 2010, and cleared by the Supreme Court in 2018.",
+              "sources": [
+                "hrw-pakistan-2010",
+                "hrw-pakistan-2019"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why it is so hard to change",
+          "passages": [
+            {
+              "text": "In 2011 two politicians who had called for change were murdered: Salmaan Taseer, the governor of Punjab, and Shahbaz Bhatti, the Christian minister for minorities. Few public figures have spoken against the law since.",
+              "sources": [
+                "hrw-pakistan-2025",
+                "vn-bhatti"
+              ]
+            },
+            {
+              "text": "Accusations can also pay. A Human Rights Watch report in 2025 describes people using them to drive families off land they want, or to blackmail them.",
+              "sources": [
+                "hrw-pakistan-2025"
+              ]
+            },
+            {
+              "text": "There are rules meant to stop this. Since 2005 a senior police officer has had to look into a case before anyone is charged, but the report says that this is often ignored.",
+              "sources": [
+                "hrw-pakistan-2025"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

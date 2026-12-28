@@ -6,7 +6,7 @@
     "sierra-leone"
   ],
   "tradition": "anglican",
-  "photo": "nigeria/abeokuta-st-peters",
+  "photo": "archive/samuel-ajayi-crowther",
   "languages": {
     "en": {
       "title": "Samuel Ajayi Crowther",
@@ -59,15 +59,28 @@
               ]
             },
             {
+              "text": "He later said that 102 of the 189 people on the slave ship died when it was wrecked in the fight.",
+              "sources": [
+                "dacb-crowther-e"
+              ]
+            },
+            {
               "text": "There he went to school, became a Christian, and took the name of an English clergyman, Samuel Crowther. He was one of the first students at Fourah Bay, and was ordained in 1843.",
               "sources": [
                 "bu-crowther"
+              ]
+            },
+            {
+              "text": "In 1841 he joined an expedition up the river Niger. Of its 45 Europeans, 40 died of malaria. A missionary on board urged the Church Missionary Society to send Africans to preach to their own people.",
+              "sources": [
+                "dacb-crowther-e"
               ]
             }
           ]
         },
         {
           "title": "Going home",
+          "photo": "archive/crowther-bible-and-glasses",
           "passages": [
             {
               "text": "He helped to begin a mission at Abeokuta, among his own people. He found relatives he had lost, and his mother and sister became Christians through him.",
@@ -80,11 +93,19 @@
               "sources": [
                 "bu-crowther"
               ]
+            },
+            {
+              "text": "On a visit to Britain in 1851 he met Queen Victoria at Windsor, showed her West Africa on a map, and said the Lord’s Prayer for her in Yoruba.",
+              "sources": [
+                "dacb-crowther-e",
+                "bu-crowther"
+              ]
             }
           ]
         },
         {
           "title": "Bishop on the Niger",
+          "photo": "archive/crowther-with-missionaries",
           "passages": [
             {
               "text": "From 1857 he led a mission along the river Niger in which every worker was African. In 1864 he was made a bishop. He looked for friendly ways to talk with Muslims about faith, at a time when few missionaries did.",

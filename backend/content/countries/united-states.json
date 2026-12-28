@@ -78,6 +78,7 @@
   "languages": {
     "en": {
       "name": "United States",
+      "finished": true,
       "other_names": ["USA", "America", "American", "Americans"],
       "headline": "217 million Christians, more than any other country",
       "summary": "The share is falling, from 78% of the population in 2010 to 64% in 2020. In a 2023-24 survey, 40% of adults were Protestant and 19% Catholic.",
@@ -222,6 +223,308 @@
         {
           "title": "For the world",
           "text": "Thank God for missionaries and gifts sent from the United States. Ask that they would serve humbly and learn from the churches they join.",
+          "topics": ["mission"]
+        }
+      ]
+    },
+    "fr": {
+      "name": "États-Unis",
+      "finished": false,
+      "other_names": ["Amérique", "Américain", "Américaine", "Américains", "USA", "États-Unis d’Amérique"],
+      "headline": "217 millions de chrétiens, plus que dans tout autre pays",
+      "summary": "Leur part diminue, de 78 % de la population en 2010 à 64 % en 2020. Dans une enquête de 2023-2024, 40 % des adultes étaient protestants et 19 % catholiques.",
+      "history": [
+        {
+          "label": "1709",
+          "text": "Le premier presbytère est organisé, à Philadelphie.",
+          "source": "wcc-pcusa"
+        },
+        {
+          "label": "1784",
+          "text": "L’Église épiscopale méthodiste est formée.",
+          "source": "wcc-umc"
+        },
+        {
+          "label": "1789",
+          "text": "Après l’indépendance, d’anciens anglicans forment l’Église épiscopale.",
+          "source": "wcc-episcopal"
+        },
+        {
+          "label": "1814",
+          "text": "Les baptistes forment leur première organisation nationale, pour soutenir des missionnaires en Birmanie.",
+          "topics": ["mission"],
+          "source": "wcc-abcusa"
+        },
+        {
+          "label": "1816",
+          "text": "L’Église épiscopale méthodiste africaine est formée. Richard Allen devient le premier évêque noir du pays.",
+          "topics": ["peace"],
+          "source": "wcc-ame"
+        },
+        {
+          "label": "1845",
+          "text": "Les baptistes se divisent sur l’esclavage. Ceux du Sud forment la Convention baptiste du Sud.",
+          "topics": ["peace"],
+          "source": "wcc-abcusa"
+        },
+        {
+          "label": "1886",
+          "text": "Fondation de la National Baptist Convention, aujourd’hui la plus grande convention religieuse afro-américaine.",
+          "source": "wcc-nbcusa"
+        },
+        {
+          "label": "Années 1950 et 1960",
+          "text": "Les Églises afro-américaines sont au cœur du mouvement des droits civiques.",
+          "topics": ["peace"],
+          "source": "wcc-us"
+        },
+        {
+          "label": "1968",
+          "text": "Deux Églises s’unissent pour former l’Église méthodiste unie.",
+          "topics": ["unity"],
+          "source": "wcc-umc"
+        },
+        {
+          "label": "1975",
+          "text": "Elizabeth Ann Seton devient la première sainte née aux États-Unis.",
+          "source": "vatican-seton"
+        },
+        {
+          "label": "2025",
+          "text": "Robert Prevost, né à Chicago, devient le pape Léon XIV, le premier pape originaire des États-Unis.",
+          "source": "vatican-leo-xiv"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Les États-Unis comptent plus de chrétiens que tout autre pays : environ 217 millions en 2020.",
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "Selon les projections, la RD Congo dépassera les États-Unis d’ici 2070 et deviendra le pays comptant le plus de chrétiens.",
+          "topics": ["growth"],
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "Dans une enquête de 2023-2024, 62 % des adultes des États-Unis se disaient chrétiens : 40 % protestants, 19 % catholiques et 3 % d’autres Églises chrétiennes.",
+          "topics": ["unity"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "La part des chrétiens parmi les adultes est passée de 78 % en 2007 à 62 % en 2023-2024, mais elle est restée assez stable ces dernières années.",
+          "topics": ["growth"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "29 % des adultes sont sans religion (2023-2024).",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "44 % des adultes prient au moins une fois par jour, et 33 % vont à un office au moins une fois par mois (2023-2024).",
+          "topics": ["worship"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "83 % des adultes croient en Dieu ou en un esprit universel (2023-2024).",
+          "topics": ["worship"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "35 % des adultes n’ont plus la religion dans laquelle ils ont été élevés (2023-2024).",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "La Convention baptiste du Sud est la plus grande dénomination évangélique. Environ 4 % des adultes en font partie, et 3 % de l’Église méthodiste unie (2023-2024).",
+          "source": "pew-us-identity"
+        },
+        {
+          "text": "Environ 101 millions d’habitants des États-Unis étaient sans religion en 2020 : ils sont passés de 16 % de la population en 2010 à 30 %.",
+          "topics": ["growth"],
+          "source": "pew-global-change"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour les millions de personnes qui se rassemblent chaque dimanche aux États-Unis. Demandez que leur foi se voie dans l’amour de Dieu et du prochain."
+        },
+        {
+          "title": "Pour ceux qui se sont éloignés",
+          "text": "Beaucoup de personnes élevées dans l’Église n’y vont plus. Priez pour des amitiés sincères, une écoute patiente et un chemin de retour.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Pour l’unité par-delà les races",
+          "text": "Souvenez-vous des Églises autrefois divisées par l’esclavage et la ségrégation. Priez pour la repentance, la justice et une amitié qui dure.",
+          "topics": ["unity", "peace"]
+        },
+        {
+          "title": "Pour les jeunes",
+          "text": "Priez pour que les enfants, les étudiants et les jeunes adultes rencontrent Jésus par eux-mêmes et trouvent des églises qui connaissent leur nom."
+        },
+        {
+          "title": "Pour les dirigeants",
+          "text": "Priez pour que ceux qui gouvernent aient sagesse, honnêteté et humilité, et pour que les chrétiens en désaccord sur la politique se traitent avec grâce."
+        },
+        {
+          "title": "Pour les nouveaux arrivants",
+          "text": "Priez pour les immigrés et les réfugiés, pour les églises qui les accueillent et pour les nombreuses communautés qu’ils ont fondées.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pour le monde",
+          "text": "Remerciez Dieu pour les missionnaires et les dons envoyés des États-Unis. Demandez qu’ils servent humblement et apprennent des Églises qu’ils rejoignent.",
+          "topics": ["mission"]
+        }
+      ]
+    },
+    "es": {
+      "name": "Estados Unidos",
+      "finished": false,
+      "other_names": ["United States", "USA", "EE. UU.", "EEUU", "América", "estadounidense", "estadounidenses", "norteamericano"],
+      "headline": "217 millones de cristianos, más que ningún otro país",
+      "summary": "La proporción baja: del 78 % de la población en 2010 al 64 % en 2020. En una encuesta de 2023-2024, el 40 % de los adultos eran protestantes y el 19 % católicos.",
+      "history": [
+        {
+          "label": "1709",
+          "text": "Se organiza el primer presbiterio, en Filadelfia.",
+          "source": "wcc-pcusa"
+        },
+        {
+          "label": "1784",
+          "text": "Se forma la Iglesia Metodista Episcopal.",
+          "source": "wcc-umc"
+        },
+        {
+          "label": "1789",
+          "text": "Después de la independencia, antiguos anglicanos forman la Iglesia episcopal.",
+          "source": "wcc-episcopal"
+        },
+        {
+          "label": "1814",
+          "text": "Los bautistas forman su primer organismo nacional, para apoyar a los misioneros en Birmania.",
+          "topics": ["mission"],
+          "source": "wcc-abcusa"
+        },
+        {
+          "label": "1816",
+          "text": "Se forma la Iglesia Metodista Episcopal Africana. Richard Allen es el primer obispo negro del país.",
+          "topics": ["peace"],
+          "source": "wcc-ame"
+        },
+        {
+          "label": "1845",
+          "text": "Los bautistas se dividen por la esclavitud. Los del sur forman la Convención Bautista del Sur.",
+          "topics": ["peace"],
+          "source": "wcc-abcusa"
+        },
+        {
+          "label": "1886",
+          "text": "Se funda la Convención Bautista Nacional, hoy la convención religiosa afroamericana más grande.",
+          "source": "wcc-nbcusa"
+        },
+        {
+          "label": "Décadas de 1950 y 1960",
+          "text": "Las iglesias afroamericanas están en el corazón del movimiento por los derechos civiles.",
+          "topics": ["peace"],
+          "source": "wcc-us"
+        },
+        {
+          "label": "1968",
+          "text": "Dos Iglesias se unen como la Iglesia Metodista Unida.",
+          "topics": ["unity"],
+          "source": "wcc-umc"
+        },
+        {
+          "label": "1975",
+          "text": "Isabel Ana Seton es la primera santa nacida en Estados Unidos.",
+          "source": "vatican-seton"
+        },
+        {
+          "label": "2025",
+          "text": "Robert Prevost, nacido en Chicago, se convierte en el papa León XIV, el primer papa de Estados Unidos.",
+          "source": "vatican-leo-xiv"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Estados Unidos tiene más cristianos que ningún otro país: unos 217 millones en 2020.",
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "Se prevé que en 2070 la RD del Congo haya superado a Estados Unidos como el país con más cristianos.",
+          "topics": ["growth"],
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "En una encuesta de 2023-2024, el 62 % de los adultos de Estados Unidos se declaró cristiano: el 40 % protestante, el 19 % católico y el 3 % de otros grupos cristianos.",
+          "topics": ["unity"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "La proporción de cristianos entre los adultos bajó del 78 % en 2007 al 62 % en 2023-2024, pero se ha mantenido bastante estable en los últimos años.",
+          "topics": ["growth"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "El 29 % de los adultos no tiene religión (2023-2024).",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "El 44 % de los adultos ora al menos una vez al día, y el 33 % va a cultos al menos una vez al mes (2023-2024).",
+          "topics": ["worship"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "El 83 % de los adultos cree en Dios o en un espíritu universal (2023-2024).",
+          "topics": ["worship"],
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "El 35 % de los adultos ya no tiene la religión en la que se crio (2023-2024).",
+          "source": "pew-us-landscape"
+        },
+        {
+          "text": "La Convención Bautista del Sur es la denominación evangélica más grande. Cerca del 4 % de los adultos pertenece a ella, y el 3 % a la Iglesia Metodista Unida (2023-2024).",
+          "source": "pew-us-identity"
+        },
+        {
+          "text": "Unos 101 millones de personas en Estados Unidos no tenían religión en 2020: del 16 % de la población en 2010 se pasó al 30 %.",
+          "topics": ["growth"],
+          "source": "pew-global-change"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Por la Iglesia",
+          "text": "Da gracias a Dios por los millones que se reúnen cada domingo en todo Estados Unidos. Pide que su fe se vea en el amor a Dios y al prójimo."
+        },
+        {
+          "title": "Por quienes se han alejado",
+          "text": "Muchos que se criaron en la iglesia ya no van. Ora por amistades sinceras, una escucha paciente y un camino de vuelta a casa.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Por la unidad entre razas",
+          "text": "Recuerda a las Iglesias que se dividieron por la esclavitud y la segregación. Ora por arrepentimiento, justicia y una amistad que dure.",
+          "topics": ["unity", "peace"]
+        },
+        {
+          "title": "Por los jóvenes",
+          "text": "Ora por los niños, los estudiantes y los adultos jóvenes, para que conozcan a Jesús por sí mismos y encuentren iglesias que sepan su nombre."
+        },
+        {
+          "title": "Por los líderes",
+          "text": "Ora por sabiduría, honestidad y humildad para quienes gobiernan, y para que los cristianos que no coinciden en política se traten con gracia."
+        },
+        {
+          "title": "Por los recién llegados",
+          "text": "Ora por los inmigrantes y los refugiados, por las iglesias que los reciben y por las muchas congregaciones que ellos han iniciado.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Por el mundo",
+          "text": "Da gracias a Dios por los misioneros y las ofrendas enviados desde Estados Unidos. Pide que sirvan con humildad y aprendan de las iglesias a las que se unen.",
           "topics": ["mission"]
         }
       ]

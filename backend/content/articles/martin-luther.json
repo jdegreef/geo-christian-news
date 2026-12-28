@@ -5,7 +5,7 @@
     "germany"
   ],
   "tradition": "lutheran",
-  "photo": "poland/chorzow-martin-luther-church",
+  "photo": "archive/martin-luther",
   "languages": {
     "en": {
       "title": "Martin Luther",
@@ -81,6 +81,7 @@
         },
         {
           "title": "Here I stand",
+          "photo": "archive/luther-at-worms",
           "passages": [
             {
               "text": "In 1521 he was called before the emperor at Worms and told to take back what he had written. He refused to go against his conscience and Scripture. Declared a heretic, he was hidden in the Wartburg castle.",

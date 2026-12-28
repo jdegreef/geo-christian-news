@@ -1,0 +1,114 @@
+{
+  "kind": "sunday",
+  "year": 1958,
+  "countries": [
+    "south-korea"
+  ],
+  "tradition": "pentecostal",
+  "photo": "south-korea/seoul-yoido-cross",
+  "languages": {
+    "en": {
+      "title": "A Sunday at Yoido Full Gospel Church, Seoul",
+      "names": [
+        "Yoido Full Gospel Church"
+      ],
+      "summary": "Services from seven in the morning until seven at night, a choir with an orchestra, and headphones for those who don’t speak Korean.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "How we know",
+          "text": "Reporter Matthew Bell visited in 2017 for GBH News and The World",
+          "sources": [
+            "gbh-yoido"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Pentecostal, Korean Assemblies of God",
+          "sources": [
+            "gbh-yoido"
+          ]
+        },
+        {
+          "label": "Seats",
+          "text": "About 15,000 in the main hall",
+          "sources": [
+            "gbh-yoido"
+          ]
+        },
+        {
+          "label": "Began",
+          "text": "In a tent, in 1958",
+          "sources": [
+            "gbh-yoido",
+            "pew-pentecostal-korea"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Arriving",
+          "passages": [
+            {
+              "text": "From outside it could be a sports arena, the reporter wrote, but for the giant cross. The church stands on Yeouido, an island in the Han River, not far from the National Assembly.",
+              "sources": [
+                "gbh-yoido"
+              ]
+            },
+            {
+              "text": "Services began at seven in the morning and went on until seven in the evening. Church officials said that nearly 200,000 people came to the main church each week.",
+              "sources": [
+                "gbh-yoido"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In the service",
+          "passages": [
+            {
+              "text": "About 120 singers in white robes sang with a full orchestra. Screens carried parts of the service in Chinese, Japanese and English, and headphones offered more languages.",
+              "sources": [
+                "gbh-yoido"
+              ]
+            },
+            {
+              "text": "At times people closed their eyes, raised their hands and spoke in tongues. In one sermon the pastor, Lee Young-hoon, prayed for North Korea.",
+              "sources": [
+                "gbh-yoido"
+              ]
+            },
+            {
+              "text": "A woman of 55, there with her family, said that she had first walked past the church, heard the preaching and started to cry.",
+              "sources": [
+                "gbh-yoido"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Small groups in a large church",
+          "passages": [
+            {
+              "text": "In 1982 the church already had 200,000 members. It cared for them through home groups of 10 to 15 people, led by 15,000 lay leaders.",
+              "sources": [
+                "ct-yoido-1982"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A hard chapter",
+          "passages": [
+            {
+              "text": "The founder, Cho Yonggi, was convicted in 2014 of embezzling 12 million dollars of church money, and given a suspended sentence. He also taught that a life of prayer brings rewards in health and wealth. The church said that it was still growing, though more slowly.",
+              "sources": [
+                "gbh-yoido"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

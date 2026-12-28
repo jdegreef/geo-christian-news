@@ -11,6 +11,14 @@
       "en": {
         "alt": "Large pale church with domes and arches",
         "caption": "The Monastery of Saint Pishoy at Wadi Natrun"
+      },
+      "fr": {
+        "alt": "Grande église claire avec des dômes et des arcs",
+        "caption": "Le monastère Saint-Bishoy à Wadi Natroun"
+      },
+      "es": {
+        "alt": "Gran iglesia de color claro con cúpulas y arcos",
+        "caption": "El monasterio de San Pishoy en Wadi Natrun"
       }
     },
     "focus": "50% 30%"
@@ -27,6 +35,14 @@
       "en": {
         "alt": "Rows of seats below a huge cave opening with blue sky and clouds",
         "caption": "The cave church of Saint Simon in the Mokattam hills of Cairo"
+      },
+      "fr": {
+        "alt": "Des rangées de sièges sous l’ouverture d’une immense grotte, avec un ciel bleu et des nuages",
+        "caption": "L’église rupestre Saint-Simon dans les collines du Mokattam, au Caire"
+      },
+      "es": {
+        "alt": "Filas de asientos bajo la enorme abertura de una cueva, con cielo azul y nubes",
+        "caption": "La iglesia rupestre de San Simón en las colinas de Mokattam, en El Cairo"
       }
     }
   },
@@ -42,6 +58,14 @@
       "en": {
         "alt": "Bright church interior with wooden pews and hanging iron lamps",
         "caption": "Inside the Kasr El Dobara Evangelical Church in Cairo"
+      },
+      "fr": {
+        "alt": "Intérieur d’église lumineux avec des bancs de bois et des lampes en fer suspendues",
+        "caption": "L’intérieur de l’église évangélique de Kasr El Dobara, au Caire"
+      },
+      "es": {
+        "alt": "Interior luminoso de una iglesia con bancos de madera y lámparas colgantes de hierro",
+        "caption": "Interior de la iglesia evangélica de Kasr El Dobara, en El Cairo"
       }
     }
   },
@@ -57,6 +81,14 @@
       "en": {
         "alt": "Modern cathedral with a tall pointed arch above wide steps",
         "caption": "The entrance of St. Mark’s Cathedral in Cairo"
+      },
+      "fr": {
+        "alt": "Cathédrale moderne avec un haut arc brisé au-dessus de larges marches",
+        "caption": "L’entrée de la cathédrale Saint-Marc au Caire"
+      },
+      "es": {
+        "alt": "Catedral moderna con un alto arco apuntado sobre una escalinata ancha",
+        "caption": "La entrada de la catedral de San Marcos, en El Cairo"
       }
     }
   },
@@ -72,6 +104,14 @@
       "en": {
         "alt": "Monastery towers beside palm trees and bright red flowers",
         "caption": "The Monastery of St. Bishoy in Wadi Natrun"
+      },
+      "fr": {
+        "alt": "Tours d’un monastère près de palmiers et de fleurs rouge vif",
+        "caption": "Le monastère Saint-Bishoy à Wadi Natroun"
+      },
+      "es": {
+        "alt": "Torres de un monasterio junto a palmeras y flores de un rojo vivo",
+        "caption": "El monasterio de San Bishoy en Wadi Natrun"
       }
     }
   },
@@ -87,6 +127,14 @@
       "en": {
         "alt": "Yellow church interior with sunlight through colored glass",
         "caption": "Inside the Catholic church in Aswan"
+      },
+      "fr": {
+        "alt": "Intérieur d’église jaune où le soleil passe à travers des vitraux colorés",
+        "caption": "L’intérieur de l’église catholique d’Assouan"
+      },
+      "es": {
+        "alt": "Interior amarillo de una iglesia con luz del sol a través de vidrios de colores",
+        "caption": "Interior de la iglesia católica de Asuán"
       }
     }
   },
@@ -102,6 +150,14 @@
       "en": {
         "alt": "Wide church with a wooden ceiling, pews and an icon screen",
         "caption": "Inside a church in Coptic Cairo"
+      },
+      "fr": {
+        "alt": "Large église avec un plafond de bois, des bancs et une iconostase",
+        "caption": "L’intérieur d’une église du Vieux-Caire copte"
+      },
+      "es": {
+        "alt": "Iglesia amplia con techo de madera, bancos y un iconostasio",
+        "caption": "Interior de una iglesia en el barrio copto de El Cairo"
       }
     }
   },
@@ -117,6 +173,14 @@
       "en": {
         "alt": "Pale church with two square towers and palm trees",
         "caption": "The Presbyterian church in Luxor"
+      },
+      "fr": {
+        "alt": "Église claire à deux tours carrées, avec des palmiers",
+        "caption": "L’église presbytérienne de Louxor"
+      },
+      "es": {
+        "alt": "Iglesia de color claro con dos torres cuadradas y palmeras",
+        "caption": "La iglesia presbiteriana de Lúxor"
       }
     }
   },
@@ -132,6 +196,14 @@
       "en": {
         "alt": "Chapel with chandeliers, wooden pews and a dark icon screen",
         "caption": "Inside a chapel at Saint Mark’s Coptic Orthodox Cathedral in Azbakeya, Cairo"
+      },
+      "fr": {
+        "alt": "Chapelle avec des lustres, des bancs de bois et une iconostase sombre",
+        "caption": "L’intérieur d’une chapelle de la cathédrale copte orthodoxe Saint-Marc à Azbakeya, au Caire"
+      },
+      "es": {
+        "alt": "Capilla con lámparas de araña, bancos de madera y un iconostasio oscuro",
+        "caption": "Interior de una capilla de la catedral ortodoxa copta de San Marcos en Azbakeya, El Cairo"
       }
     }
   },
@@ -147,6 +219,14 @@
       "en": {
         "alt": "Church front with two white bell towers seen from a courtyard",
         "caption": "The Hanging Church in Old Cairo"
+      },
+      "fr": {
+        "alt": "Façade d’église à deux clochers blancs, vue depuis une cour",
+        "caption": "L’église suspendue du Vieux-Caire"
+      },
+      "es": {
+        "alt": "Fachada de una iglesia con dos campanarios blancos vista desde un patio",
+        "caption": "La Iglesia Colgante, en el viejo Cairo"
       }
     }
   },
@@ -162,6 +242,14 @@
       "en": {
         "alt": "Church with two towers built below tall rock cliffs",
         "caption": "The Monastery of Saint Simon in Cairo"
+      },
+      "fr": {
+        "alt": "Église à deux tours bâtie au pied de hautes falaises",
+        "caption": "Le monastère Saint-Simon au Caire"
+      },
+      "es": {
+        "alt": "Iglesia con dos torres construida al pie de altos acantilados",
+        "caption": "El monasterio de San Simón en El Cairo"
       }
     }
   },
@@ -177,6 +265,14 @@
       "en": {
         "alt": "Two white sails on a calm river with palm trees and hills",
         "caption": "The Nile at Luxor"
+      },
+      "fr": {
+        "alt": "Deux voiles blanches sur un fleuve calme, avec des palmiers et des collines",
+        "caption": "Le Nil à Louxor"
+      },
+      "es": {
+        "alt": "Dos velas blancas en un río tranquilo con palmeras y colinas",
+        "caption": "El Nilo en Lúxor"
       }
     }
   },
@@ -192,6 +288,14 @@
       "en": {
         "alt": "Red rock mountains at sunrise under a pale blue sky",
         "caption": "The view from Mount Sinai"
+      },
+      "fr": {
+        "alt": "Montagnes de roche rouge au lever du soleil sous un ciel bleu pâle",
+        "caption": "La vue depuis le mont Sinaï"
+      },
+      "es": {
+        "alt": "Montañas de roca roja al amanecer bajo un cielo azul pálido",
+        "caption": "La vista desde el monte Sinaí"
       }
     }
   }

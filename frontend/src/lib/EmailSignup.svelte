@@ -101,14 +101,6 @@
 		color: var(--text);
 		font: inherit;
 	}
-	.trap {
-		position: absolute;
-		inset-inline-start: 0;
-		width: 1px;
-		height: 1px;
-		opacity: 0;
-		pointer-events: none;
-	}
 	.problem {
 		color: var(--danger);
 	}
