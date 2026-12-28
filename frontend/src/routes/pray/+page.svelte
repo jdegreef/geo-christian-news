@@ -79,6 +79,10 @@
 
 {#if turn}
 	<div class="more col">
+		<p>
+			<a href={localizeHref('/learn/thirty-days')}>{m.learn_journey_link()}</a>
+			{m.learn_journey_intro()}
+		</p>
 		<details class="fold">
 			<summary>{m.pray_more()}</summary>
 			<section>

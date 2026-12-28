@@ -355,8 +355,7 @@ export interface GuideCard {
 	/** For a question, the short answer. */
 	summary: string;
 	finished: boolean;
-	/** One of our photos. `folder` is where its files are, under /photos. */
-	photo: (Photo & { folder: string }) | null;
+	photo: PlacedPhoto | null;
 }
 
 export interface GuideChart {
@@ -430,6 +429,108 @@ export interface Needs {
 	regions: Record<string, YearValue>;
 	/** Where each measure comes from. */
 	sources: Record<string, Source>;
+}
+
+/** One of our photos, with the folder its files are in, under /photos. */
+export type PlacedPhoto = Photo & { folder: string };
+
+/** A question with a choice of answers. */
+export interface Question {
+	question: string;
+	answers: string[];
+	/** The right one, counted from 0. */
+	answer: number;
+	/** What the reader learns once they have answered. */
+	reply?: string;
+	photo?: PlacedPhoto | null;
+	source?: Source;
+}
+
+/** Steps to take in order: days of prayer, weeks for a group, or lessons. */
+export interface CourseCard extends Titled {
+	kind: 'journey' | 'group' | 'lessons';
+	summary: string;
+	photo: PlacedPhoto | null;
+	/** How many steps it has. */
+	count: number;
+}
+
+/** A free book on Ochorus. */
+export interface Book {
+	slug: string;
+	title: string;
+	author: string;
+	note?: string;
+}
+
+/** A day, a week or a lesson. What a kind of course has no use for is empty. */
+export interface Lesson {
+	number: number;
+	title: string;
+	summary: string;
+	photo: PlacedPhoto | null;
+	country: Named | null;
+	verse: string;
+	verse_ref: string;
+	/** A longer Bible reading to look up. */
+	read: string;
+	welcome: string;
+	passages: (Passage & { heading: string })[];
+	question: Question | null;
+	questions: string[];
+	prayers: string[];
+	action: string;
+	leader: string[];
+	books: Book[];
+}
+
+export interface Course extends CourseCard {
+	how: string[];
+	lessons: Lesson[];
+}
+
+export interface QuizCard extends Titled {
+	summary: string;
+	/** How many questions it has. */
+	count: number;
+}
+
+export interface ReadingList extends Titled {
+	summary: string;
+	books: Book[];
+}
+
+interface SheetContent {
+	cards: { cards: string[] };
+	draw: { prompts: string[]; ideas: string[] };
+	map: { facts: string[] };
+	/** `order` is how the answers are mixed up, as places in the list. */
+	match: { pairs: { clue: string; match: string }[]; order: number[] };
+	message: { message: string; ref: string };
+	passport: { countries: (Named & { prayer: string })[] };
+	timeline: { events: { when: string; text: string }[]; order: number[] };
+	words: { words: { word: string; clue: string }[] };
+}
+
+/** A page to print and do together, as a list shows it. */
+export interface SheetCard extends Titled {
+	kind: keyof SheetContent;
+	summary: string;
+	ages: string;
+}
+
+export type FamilySheet = SheetCard & {
+	steps: string[];
+	/** Questions to talk about together. */
+	talk: string[];
+	sources: Source[];
+} & { [K in keyof SheetContent]: { kind: K; content: SheetContent[K] } }[keyof SheetContent];
+
+export interface Learn {
+	courses: CourseCard[];
+	quizzes: QuizCard[];
+	sheets: SheetCard[];
+	reading: ReadingList[];
 }
 
 export const placeName = (place: Place, locale: string) =>

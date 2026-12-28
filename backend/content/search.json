@@ -10,6 +10,7 @@
     "kinds": {
       "article": "article articles biography",
       "guide": "guide guides explained",
+      "lesson": "lesson course quiz activity learn",
       "topic": "region regions",
       "story": "news stories",
       "fact": "facts statistics sermon",
@@ -66,6 +67,7 @@
     "kinds": {
       "article": "article articles biographie",
       "guide": "guide guides",
+      "lesson": "leçon parcours quiz activité apprendre",
       "topic": "thème thèmes région régions",
       "story": "actualité actualités nouvelles",
       "fact": "fait faits chiffres statistiques prédication",

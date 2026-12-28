@@ -1,0 +1,919 @@
+{
+  "kind": "journey",
+  "order": 0,
+  "photo": "home/uganda-church",
+  "languages": {
+    "en": {
+      "title": "Around the world in 30 days of prayer",
+      "summary": "One country a day, with a short reading, three things to pray and one small thing to do. Start any day you like.",
+      "how": [
+        "Give it about ten minutes a day. Read the verse and the story, then pray in your own words. The three prayers are there to start you off.",
+        "Do it alone, with your family, or with your whole church. A church can print all thirty days and begin together on a Sunday.",
+        "If you miss a day, just carry on. When you have finished, there is a prayer for every country in the world on our Pray page."
+      ],
+      "lessons": [
+        {
+          "title": "Egypt: prayer that began in the desert",
+          "summary": "Where the first monks went out to pray, and a very old church still does.",
+          "country": "egypt",
+          "photo": "egypt/wadi-natrun-st-bishoy",
+          "verse": "whom the LORD of Armies has blessed with these words: “May Egypt, my people, be blessed, and Assyria, which my hands have made, and Israel, my own inheritance.”",
+          "verse_ref": "Isaiah 19:25",
+          "passages": [
+            {
+              "text": "By tradition Mark brought the gospel to Egypt in the first century. Two hundred years later a young man named Antony gave away what he owned and went into the desert to be alone with God. Thousands followed.",
+              "sources": [
+                "wcc-coptic",
+                "ct-antony"
+              ]
+            },
+            {
+              "text": "Most Christians in Egypt today are Coptic Orthodox. They are descended from the ancient Egyptians, and their old language, Coptic, is still used in church. They are a minority, and building a new church is still restricted.",
+              "sources": [
+                "wcc-coptic",
+                "open-doors-egypt"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for a church that has prayed in Egypt for nineteen centuries.",
+            "Ask for courage and kindness for Christians in the villages of the south.",
+            "Pray for good friendship between Christian and Muslim neighbours."
+          ],
+          "action": "Sit in silence for five minutes before you pray today."
+        },
+        {
+          "title": "Ethiopia: churches cut from rock",
+          "summary": "A Christian kingdom in the highlands of Africa since the 300s.",
+          "country": "ethiopia",
+          "photo": "ethiopia/lalibela-sunset",
+          "verse": "High officials will come out of Egypt; Cush will quickly lift its hands in prayer to God.",
+          "verse_ref": "Psalm 68:31",
+          "passages": [
+            {
+              "text": "Frumentius, a young man from Tyre, came to the royal court of Aksum and became Ethiopia’s first bishop in the 300s. King Ezana put the cross on his coins.",
+              "sources": [
+                "dacb-frumentius",
+                "aethiopica-ezana"
+              ]
+            },
+            {
+              "text": "At Lalibela eleven churches were carved out of solid rock, as a new Jerusalem for pilgrims who could not reach the old one. People still worship in them. Fasting matters here: 87% of Orthodox Ethiopians say they fast in holy times such as Lent.",
+              "sources": [
+                "unesco-lalibela",
+                "pew-ethiopia-orthodox"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for the long faithfulness of Ethiopia’s Christians.",
+            "Pray for peace between the country’s peoples and regions.",
+            "Ask that Orthodox, Protestant and Catholic believers would honour one another."
+          ],
+          "action": "Go without one thing today, a meal, a snack or a screen, and use the time to pray."
+        },
+        {
+          "title": "Armenia: the first Christian nation",
+          "summary": "A prisoner, a king and a people who kept their faith.",
+          "country": "armenia",
+          "photo": "armenia/khor-virap-mount-ararat",
+          "verse": "See, I am about to do something new; even now it is sprouting. Do you not recognize it? I will cut a road through the wilderness and make rivers flow in the barren land.",
+          "verse_ref": "Isaiah 43:19",
+          "passages": [
+            {
+              "text": "Tradition says that Gregory the Illuminator spent thirteen years in a pit before the king who had put him there was converted. In 301, by the traditional date, Armenia became the first officially Christian nation.",
+              "sources": [
+                "vatican-armenia"
+              ]
+            },
+            {
+              "text": "In 1915 Armenians in the Ottoman Empire were killed or driven from their homes. The World Council of Churches puts the dead at one and a half million. Today more Armenians live abroad than in Armenia itself.",
+              "sources": [
+                "wcc-cilicia",
+                "wcc-etchmiadzin",
+                "pew-composition"
+              ]
+            }
+          ],
+          "prayers": [
+            "Praise God, who brings new life out of dark places.",
+            "Pray for Armenians scattered across the world, and for the churches that hold them together.",
+            "Ask for a just and lasting peace between Armenia and its neighbours."
+          ],
+          "action": "Think of someone who seems far from God. Pray for that person by name every day this week."
+        },
+        {
+          "title": "Georgia: a woman with a cross of vines",
+          "summary": "The church here remembers a woman as its apostle.",
+          "country": "georgia",
+          "photo": "georgia/jvari-monastery",
+          "verse": "Strength and splendor clothe her, and she laughs at the time to come. Her words are wise, and the teaching she gives is full of loyal love.",
+          "verse_ref": "Proverbs 31:25-26",
+          "passages": [
+            {
+              "text": "In the 300s a woman named Nino led King Mirian and his people to Christ. The Georgian church calls her equal to the apostles. Her cross was made of vine branches.",
+              "sources": [
+                "vatican-georgia-audience",
+                "vatican-tbilisi-2016"
+              ]
+            },
+            {
+              "text": "Under some seventy years of communist rule, Orthodox and Catholic Christians here died for their faith. When Pope Francis came in 2016 he praised the grandmothers and mothers who had kept passing the faith on.",
+              "sources": [
+                "vatican-georgia-audience",
+                "vatican-georgia-mass"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for the women who first told you about Jesus.",
+            "Pray for Georgia’s young people, that the faith would become their own.",
+            "Ask God to comfort those forced from their homes by past wars."
+          ],
+          "action": "Send a message of thanks to someone who passed the faith on to you."
+        },
+        {
+          "title": "Greece: a woman by the river",
+          "summary": "The first part of Europe to receive the gospel.",
+          "country": "greece",
+          "photo": "greece/easter-midnight-fireworks",
+          "verse": "A woman named Lydia was listening, a dealer in purple cloth from the city of Thyatira, who worshiped God. The Lord opened her heart to heed what Paul was saying.",
+          "verse_ref": "Acts 16:14",
+          "passages": [
+            {
+              "text": "When Paul crossed to Macedonia, the first person to believe at Philippi was Lydia, who sold purple cloth. She was baptised with her household, and opened her home to Paul and his friends.",
+              "sources": [
+                "acts-16"
+              ]
+            },
+            {
+              "text": "Nine in ten people in Greece were Christian in 2020, nearly all of them Orthodox. On the island of Lesvos in 2016, Orthodox leaders and Pope Francis visited refugees together and asked the world to help them.",
+              "sources": [
+                "pew-composition",
+                "wcc-greece",
+                "vatican-lesvos"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for homes that are open to strangers.",
+            "Pray for refugees who land on Greek shores, and for the churches that feed them.",
+            "Ask that old faith would be living faith."
+          ],
+          "action": "Invite someone to your table this week, as Lydia did."
+        },
+        {
+          "title": "Italy: rebuild my church",
+          "summary": "The rich man’s son who chose to be poor.",
+          "country": "italy",
+          "photo": "italy/assisi-san-francesco",
+          "verse": "Do not pile up treasures for yourselves on earth, where moths and rust ruin them and thieves dig through walls and steal them. Instead, pile up treasures for yourselves in heaven, where no moth or rust can ruin them and no thief can dig through and steal. Your heart will always be where your treasure is.",
+          "verse_ref": "Matthew 6:19-21",
+          "passages": [
+            {
+              "text": "In a small, broken church near Assisi, Francis heard Christ tell him to repair his ruined church. He gave up his inheritance, cared for people with leprosy, and went out to preach with nothing.",
+              "sources": [
+                "vatican-francis"
+              ]
+            },
+            {
+              "text": "The Waldensians, who also preached among the poor, were put out of the Catholic Church in 1184. In 2015 Pope Francis visited their church in Turin and asked their forgiveness.",
+              "sources": [
+                "wcc-waldensian",
+                "vatican-waldensians"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for those who have shown you a simple life.",
+            "Pray for the many Italians who were baptised but have drifted from the church.",
+            "Ask for more healing between churches that once hurt each other."
+          ],
+          "action": "Give away something you like, not just something you no longer need."
+        },
+        {
+          "title": "India: the church of Thomas",
+          "summary": "Christians here trace their story to one of the twelve.",
+          "country": "india",
+          "photo": "india/kerala-parumala-church",
+          "verse": "Thomas answered him, “My Lord and my God!” Jesus said to him, “Have you believed because you have seen me? Blessed are those who have believed without having seen.”",
+          "verse_ref": "John 20:28-29",
+          "passages": [
+            {
+              "text": "The old Christian families of Kerala, in the south-west, trace their church to the apostle Thomas, who by tradition came in the year 52. In the north-east, revival spread among the hill peoples in 1905.",
+              "sources": [
+                "wcc-mar-thoma",
+                "pew-pentecostal-india"
+              ]
+            },
+            {
+              "text": "Christians are a small share of India and still number in the tens of millions. In a national survey, 77% of Indian Christians said they pray every day. Twelve states have laws against conversion, and a false report can lead to arrest or a mob.",
+              "sources": [
+                "pew-india",
+                "open-doors-india"
+              ]
+            }
+          ],
+          "prayers": [
+            "Praise God for nearly two thousand years of worship in India.",
+            "Pray for Christians who are poor and pushed aside, that they would know their worth to God.",
+            "Ask for just judges, honest police and calm between neighbours."
+          ],
+          "action": "Pray today for someone of another faith whom you know by name."
+        },
+        {
+          "title": "Nigeria: a church that sends",
+          "summary": "Ninety-three million Christians, and thousands of missionaries.",
+          "country": "nigeria",
+          "photo": "nigeria/lagos-cathedral-choir",
+          "verse": "What a welcome sight on the mountains, the feet of one who brings good news! He calls out peace, he brings word of good things, he announces salvation, and he tells Zion, “Your God reigns!”",
+          "verse_ref": "Isaiah 52:7",
+          "passages": [
+            {
+              "text": "Samuel Ajayi Crowther was taken as a slave when he was a boy. Set free, he became a pastor, found his mother again, and helped to give his people the Bible in Yoruba. In 1864 he became a bishop.",
+              "sources": [
+                "bu-crowther",
+                "dacb-crowther-e"
+              ]
+            },
+            {
+              "text": "Nigeria had about 93 million Christians in 2020, and its mission agencies count about 15,600 missionaries. It is also where Open Doors records the most Christians killed for their faith. Muslims are killed in the violence there too.",
+              "sources": [
+                "pew-nigeria",
+                "missio-nexus",
+                "open-doors-2026",
+                "pew-harassment-2023"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for missionaries sent out from Nigeria.",
+            "Ask God to comfort families who mourn and to stop those who plan violence.",
+            "Pray for honest leaders, and for trust between Christians and Muslims."
+          ],
+          "action": "Find out where a missionary your church supports is living, and write to them."
+        },
+        {
+          "title": "Ghana: faith after loss",
+          "summary": "Most of the first missionaries died. Others kept coming.",
+          "country": "ghana",
+          "photo": "ghana/navrongo-interior",
+          "verse": "We must not tire of doing good. When the right time comes we will bring in the harvest, as long as we do not slacken.",
+          "verse_ref": "Galatians 6:9",
+          "passages": [
+            {
+              "text": "Missionaries of the Basel Mission first landed in 1828. By 1839 only Andreas Riis and his wife were left alive. Christians from the West Indies who had once been enslaved came to help, and the church took root.",
+              "sources": [
+                "dacb-riis",
+                "wcc-pcg"
+              ]
+            },
+            {
+              "text": "About seven in ten Ghanaians were Christian in the 2021 census. Christian hospitals and clinics serve people all over the country, and in 2025 the Dagaare people received their first whole Bible.",
+              "sources": [
+                "irf-ghana",
+                "ccih-assets",
+                "ubs-report-2025"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for people who served and never saw the result.",
+            "Pray for the nurses, doctors and teachers in Ghana’s Christian hospitals and schools.",
+            "Ask that those reading the Bible in Dagaare for the first time would meet God there."
+          ],
+          "action": "Go back to something good that you had given up on."
+        },
+        {
+          "title": "DR Congo: singing in the storm",
+          "summary": "More than nine in ten people are Christian, and millions have fled their homes.",
+          "country": "dr-congo",
+          "photo": "dr-congo/bukavu-sunrise",
+          "verse": "In every way we are under pressure, but not cornered; we are at a loss, but not utterly at a loss; we are hunted, but not deserted; we are thrown down, but not destroyed.",
+          "verse_ref": "2 Corinthians 4:8-9",
+          "passages": [
+            {
+              "text": "The king of Kongo and his son Afonso were baptised in 1491, and Afonso built a Christian kingdom that lasted for centuries. In 1921 a Congolese preacher, Simon Kimbangu, drew thousands. Within months the Belgian rulers arrested him, and he died in prison thirty years later.",
+              "sources": [
+                "dacb-afonso",
+                "vatican-luanda",
+                "dacb-kimbangu-f"
+              ]
+            },
+            {
+              "text": "Nearly half of the people are under 15. About 5.7 million were displaced inside the country in 2025, the third-highest total in the world.",
+              "sources": [
+                "wb-children",
+                "unhcr-global-2025"
+              ]
+            }
+          ],
+          "prayers": [
+            "Praise God for the joy of Congolese worship.",
+            "Pray for families in camps, and for children who have known only war.",
+            "Ask for peace in the east, and for leaders who put people before wealth."
+          ],
+          "action": "Listen to a hymn or worship song from Africa, and pray as you listen."
+        },
+        {
+          "title": "Kenya: a small beginning",
+          "summary": "Johann Krapf won few converts. Forty million came after him.",
+          "country": "kenya",
+          "photo": "kenya/kericho-sacred-heart",
+          "verse": "How, then, are they to call on him if they have not believed in him? And how are they to believe in him if they have never heard him? And how are they to hear without someone proclaiming?",
+          "verse_ref": "Romans 10:14",
+          "passages": [
+            {
+              "text": "Johann Ludwig Krapf reached Mombasa in 1844. He made very few converts, and is remembered as a founder. Obadiah Kariuki, once a herd boy, became one of Kenya’s first two African Anglican bishops in 1955.",
+              "sources": [
+                "dacb-krapf",
+                "dacb-kenya-survey",
+                "dacb-kariuki",
+                "dacb-olang"
+              ]
+            },
+            {
+              "text": "The 2019 census counted 40.4 million Christians, about 86% of the people. Kenyans trust religious leaders more than any other institution in one survey.",
+              "sources": [
+                "census-kenya-2019",
+                "afrobarometer-kenya"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for small beginnings.",
+            "Pray that pastors would be worthy of the trust people give them.",
+            "Ask for rain, good harvests and peace for farmers and herders."
+          ],
+          "action": "Do one small, hidden act of service today, and tell nobody."
+        },
+        {
+          "title": "Uganda: they sang on the way",
+          "summary": "Young believers at a royal court who would not let go.",
+          "country": "uganda",
+          "photo": "uganda/adungu-harp-choir",
+          "verse": "But in all of this we are winning, and winning by far, through the one who loved us.",
+          "verse_ref": "Romans 8:37",
+          "passages": [
+            {
+              "text": "In 1886 young Christians from the king’s court, Catholics and Anglicans together, were put to death at Namugongo. In the week before, they prayed and sang together.",
+              "sources": [
+                "dacb-lwanga"
+              ]
+            },
+            {
+              "text": "In the 1930s the East African Revival spread through Uganda. Its people met to confess their sins and forgive each other. Critics called them Balokole, “the saved people”, and the name stayed.",
+              "sources": [
+                "dacb-balokole",
+                "dacb-uganda"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for the courage of the young.",
+            "Pray for Uganda’s children and teenagers, a very large part of the country.",
+            "Ask God to show you anything you need to confess, and to whom."
+          ],
+          "action": "Put one thing right with somebody."
+        },
+        {
+          "title": "Madagascar: the church that grew in secret",
+          "summary": "A queen banned the faith. It spread.",
+          "country": "madagascar",
+          "photo": "madagascar/antsiranana-lutheran-service",
+          "verse": "I want you to understand, brothers and sisters, that what has happened to me has moved the gospel forward rather than holding it back.",
+          "verse_ref": "Philippians 1:12",
+          "passages": [
+            {
+              "text": "In 1835 the Bible was printed in Malagasy, and in the same year Queen Ranavalona I banned Christianity. Rasalama, a young woman, was killed for her faith two years later.",
+              "sources": [
+                "dacb-griffiths",
+                "dacb-rasalama"
+              ]
+            },
+            {
+              "text": "When missionaries came back in 1862 they found a very active church. A later queen was baptised by a pastor who had once been hunted. Three in four people on the island are now Christian.",
+              "sources": [
+                "wcc-madagascar",
+                "dacb-ranavalona",
+                "pew-composition"
+              ]
+            }
+          ],
+          "prayers": [
+            "Praise God that his word is not chained.",
+            "Pray for schools, hospitals and churches serving a poor country.",
+            "Ask for protection from storms and hunger."
+          ],
+          "action": "Learn one Bible verse by heart, as people did when Bibles were banned."
+        },
+        {
+          "title": "South Africa: learning to forgive",
+          "summary": "Churches that divided people by race, and Christians who said no.",
+          "country": "south-africa",
+          "photo": "south-africa/genadendal-church",
+          "verse": "For Christ himself is our peace. He has made the two groups into one, and has broken down the wall that divided them, the hostility between them. In his own body",
+          "verse_ref": "Ephesians 2:14",
+          "passages": [
+            {
+              "text": "When the colony sent the missionary Georg Schmidt away in 1744, a Khoi woman, Magdalena Tikhuie, went on gathering people to pray. Almost fifty years later the missionaries returned and found believers still there.",
+              "sources": [
+                "dacb-schmidt",
+                "dacb-tikhuie",
+                "wcc-moravian-africa"
+              ]
+            },
+            {
+              "text": "In 1857 one church allowed separate worship by race. Others fought apartheid, among them Beyers Naudé and Desmond Tutu, who won the Nobel Peace Prize in 1984. In 1986 the Dutch Reformed Church rejected racism and opened its doors to all.",
+              "sources": [
+                "wcc-urcsa",
+                "dacb-naude",
+                "wcc-tutu-tribute",
+                "wcc-drc-sa"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for people who keep a small flame alive.",
+            "Pray for healing where race still divides, in South Africa and where you live.",
+            "Ask for work and hope for the young."
+          ],
+          "action": "Ask someone whose background is different from yours to tell you about their church."
+        },
+        {
+          "title": "South Korea: all praying at once",
+          "summary": "A church begun by readers, and shaped by prayer.",
+          "country": "south-korea",
+          "photo": "south-korea/yeoju-prayer-cave",
+          "verse": "Keep on praying, and stay alert as you pray, giving thanks.",
+          "verse_ref": "Colossians 4:2",
+          "passages": [
+            {
+              "text": "Korea’s first Catholics were scholars who had read Christian books. In 1784 they sent one of their number to Beijing to be baptised, and founded a church with no missionary. About ten thousand Catholics died for the faith in the century that followed.",
+              "sources": [
+                "vatican-korea-1984"
+              ]
+            },
+            {
+              "text": "At Bible meetings in Pyongyang in 1907 everyone prayed aloud at the same time. A missionary said it sounded like the falling of many waters. From 1% in 1900, Christians have grown to about a third of South Koreans.",
+              "sources": [
+                "ct-pyongyang",
+                "pew-korea",
+                "pew-composition"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for Korea’s praying church.",
+            "Pray for young people worn down by study and work.",
+            "Ask that families kept apart from the North would meet again."
+          ],
+          "action": "Pray aloud today, on your own or with others."
+        },
+        {
+          "title": "Japan: 250 years in hiding",
+          "summary": "Families who handed on the faith with no priest and no church.",
+          "country": "japan",
+          "photo": "japan/hakodate-orthodox-church",
+          "verse": "If I tell myself that the darkness will surely overwhelm me and the light around me will turn to night, even the darkness hides nothing from you; night shines as bright as day, and dark and light are the same to you.",
+          "verse_ref": "Psalm 139:11-12",
+          "passages": [
+            {
+              "text": "Francis Xavier landed in 1549, and in time there were more than 300,000 Catholics. In 1614 the rulers of Japan banned the faith. Some families passed it on in secret for about 250 years, with no priest.",
+              "sources": [
+                "vatican-news-japan",
+                "vn-japan"
+              ]
+            },
+            {
+              "text": "About two in a hundred people in Japan are Christian today, and most people have no religion or are Buddhist. Protestant churches there have worked for peace with the countries Japan once occupied.",
+              "sources": [
+                "pew-composition",
+                "wcc-japan"
+              ]
+            }
+          ],
+          "prayers": [
+            "Praise God, who sees what is hidden.",
+            "Pray for small congregations and the few pastors who serve them.",
+            "Ask God to draw near to people who are lonely."
+          ],
+          "action": "Tell a child in your family or church why you believe."
+        },
+        {
+          "title": "The Philippines: light before dawn",
+          "summary": "The fourth-largest Christian population in the world.",
+          "country": "philippines",
+          "photo": "philippines/ibaan-simbang-gabi",
+          "verse": "You are the light of the world. A town built on a hilltop cannot be hidden.",
+          "verse_ref": "Matthew 5:14",
+          "passages": [
+            {
+              "text": "About 103 million Filipinos were Christian in 2020. Three in four adults are Catholic. In one survey 79% of adults said that they pray every day.",
+              "sources": [
+                "pew-global-change",
+                "pew-philippines"
+              ]
+            },
+            {
+              "text": "Lorenzo Ruiz, a husband and father from Manila, died for his faith in Japan in 1637, and is honoured as the first martyr of the Philippines. He was not a priest, but a layman.",
+              "sources": [
+                "vatican-ruiz"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for ordinary people with great faith.",
+            "Pray for Filipinos who work far from home, that they would find friends and be a light.",
+            "Ask for safety when typhoons come, and for the poor who lose most."
+          ],
+          "action": "Pray for a family that lives apart because of work."
+        },
+        {
+          "title": "Indonesia: neighbours",
+          "summary": "Twenty-eight million Christians in the country with the most Muslims.",
+          "country": "indonesia",
+          "photo": "indonesia/mandomai-immanuel-church",
+          "verse": "If you have love for one another, everyone will know by this that you are my disciples.",
+          "verse_ref": "John 13:35",
+          "passages": [
+            {
+              "text": "Ludwig Nommensen went to the Batak people of Sumatra in 1864 and stayed until he died in 1918. Theirs is now the largest Protestant church in the country.",
+              "sources": [
+                "wcc-batak"
+              ]
+            },
+            {
+              "text": "From 1999 Christians and Muslims fought in the Moluccas for almost four years, and both suffered great loss. In Jakarta a tunnel links the national mosque with the Catholic cathedral. Pope Francis and the Grand Imam met beside it in 2024.",
+              "sources": [
+                "wcc-moluccas",
+                "vatican-indonesia-2024"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for friendship between people of different faiths.",
+            "Pray for churches that struggle to get permission to build or to meet.",
+            "Ask that old wounds in the islands would go on healing."
+          ],
+          "action": "Do something kind for a neighbour."
+        },
+        {
+          "title": "Fiji: missionaries from the next island",
+          "summary": "The gospel came by sea, from other islanders.",
+          "country": "fiji",
+          "photo": "fiji/wainibuka-village-church",
+          "verse": "Above the roar of the great waters, above the crash of the ocean’s breakers, the LORD is majestic on high.",
+          "verse_ref": "Psalm 93:4",
+          "passages": [
+            {
+              "text": "Fiji’s first Christian missionaries, in 1830, were three teachers from Tahiti. Fijians later went out as missionaries themselves, to the Solomon Islands, Papua New Guinea and northern Australia.",
+              "sources": [
+                "wcc-fiji"
+              ]
+            },
+            {
+              "text": "Now the sea is rising. Some villages have already had to move, and many of their people are Methodists. Some do not want to leave the place where their ancestors are buried.",
+              "sources": [
+                "wcc-fiji-sea"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for islanders who carried the good news across the ocean.",
+            "Pray for villages that are losing their land to the sea.",
+            "Ask God to help us care for the earth he made."
+          ],
+          "action": "Change one habit today for the sake of the earth and the people who share it."
+        },
+        {
+          "title": "Papua New Guinea: 800 languages, one Lord",
+          "summary": "Almost everyone is Christian, and most languages are small.",
+          "country": "papua-new-guinea",
+          "photo": "papua-new-guinea/enga-thatched-church",
+          "verse": "Jews and converts to Judaism; we are Cretans and Arabs. Yet we hear them telling in our own languages the mighty deeds of God!",
+          "verse_ref": "Acts 2:11",
+          "passages": [
+            {
+              "text": "The people of Papua New Guinea speak more than 800 languages. The gospel came with missionaries from Europe and from other Pacific islands, and 99% of the people were Christian in 2020.",
+              "sources": [
+                "vatican-png-audience",
+                "wcc-papua",
+                "pew-composition"
+              ]
+            },
+            {
+              "text": "Peter To Rot was a husband and father who taught the faith in his village. In 1945, during the Japanese occupation, he was killed for teaching it and for defending marriage. In 2025 he was declared the country’s first saint.",
+              "sources": [
+                "vatican-news-to-rot",
+                "vatican-news-to-rot-october"
+              ]
+            }
+          ],
+          "prayers": [
+            "Praise God, who understands every language.",
+            "Pray for Bible translators and for those still waiting.",
+            "Ask for an end to fighting between tribes and for safety for women."
+          ],
+          "action": "Say the Lord’s Prayer slowly in the language you know best. Then find it in another."
+        },
+        {
+          "title": "Australia: a changing church",
+          "summary": "Fewer people call themselves Christian. Newcomers bring new life.",
+          "country": "australia",
+          "photo": "australia/darwin-christ-church",
+          "verse": "See, I am about to do something new; even now it is sprouting. Do you not recognize it? I will cut a road through the wilderness and make rivers flow in the barren land.",
+          "verse_ref": "Isaiah 43:19",
+          "passages": [
+            {
+              "text": "Christians fell from 67% of Australians in 2010 to 47% in 2020, and 42% had no religion. But the Uniting Church alone now worships in more than 35 languages.",
+              "sources": [
+                "pew-composition",
+                "wcc-australia-uniting"
+              ]
+            },
+            {
+              "text": "In 1986 Pope John Paul II told Aboriginal people in Alice Springs that their songs, stories and languages “must never be lost”. An Aboriginal and Islander Christian Congress, led by Indigenous Christians, was set up in the same decade.",
+              "sources": [
+                "vatican-alice-springs",
+                "wcc-australia-uniting"
+              ]
+            }
+          ],
+          "prayers": [
+            "Pray for people who have walked away from church, and for those who were hurt there.",
+            "Thank God for Christians from Asia and the Pacific who bring fresh faith.",
+            "Ask for justice and friendship with Aboriginal and Torres Strait Islander people."
+          ],
+          "action": "Welcome someone who is new to your church or your street."
+        },
+        {
+          "title": "Ukraine: prayer in wartime",
+          "summary": "Baptised in a river in 988, and at prayer in a time of war.",
+          "country": "ukraine",
+          "photo": "ukraine/kyiv-st-sophia-winter",
+          "verse": "God is a shelter and a strength for us, a help always close at hand in times of distress.",
+          "verse_ref": "Psalm 46:1",
+          "passages": [
+            {
+              "text": "In 988, by tradition, the people of Kyiv were baptised in the river Dnieper. In Soviet times the Greek Catholic Church was outlawed, and its people worshipped in secret.",
+              "sources": [
+                "ct-rus",
+                "vatican-ukraine-2000"
+              ]
+            },
+            {
+              "text": "Russia invaded on 24 February 2022, and within six months close to 14 million people had to leave their homes. Church leaders from abroad came in 2026 to pray with communities there for an end to the war.",
+              "sources": [
+                "wcc-war-2022",
+                "wcc-ukraine-2026"
+              ]
+            }
+          ],
+          "prayers": [
+            "Ask God to end the war with a just peace.",
+            "Pray for the bereaved, the wounded, the prisoners and those far from home.",
+            "Pray for the churches of Ukraine and of Russia, that they would speak truth and seek peace."
+          ],
+          "action": "Give to, or write to, a church or charity that helps people who have fled a war."
+        },
+        {
+          "title": "Germany: candles that opened a wall",
+          "summary": "The land of Luther, and of prayers for peace.",
+          "country": "germany",
+          "photo": "germany/dresden-brass-serenade",
+          "verse": "In it the righteousness of God is being revealed, from faith for faith. As it is written, “The one who is righteous will live by faith.”",
+          "verse_ref": "Romans 1:17",
+          "passages": [
+            {
+              "text": "Martin Luther asked for a debate in 1517, and the Reformation began. In 1934, when many Christians went along with the Nazis, others met at Barmen and said that the church answers to Jesus Christ alone.",
+              "sources": [
+                "ct-luther-people",
+                "wcc-barmen"
+              ]
+            },
+            {
+              "text": "In 1989 prayers for peace in a Leipzig church grew into great Monday marches, and on 9 November the Berlin Wall fell. Today more than a third of Germans have no religion.",
+              "sources": [
+                "wcc-berlin-wall",
+                "pew-composition"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for those who prayed and did not give up.",
+            "Pray for churches that are shrinking, that they would be brave and glad.",
+            "Ask for wisdom to know when to speak out."
+          ],
+          "action": "Light a candle, and pray for peace in one place by name."
+        },
+        {
+          "title": "United Kingdom: the world comes home",
+          "summary": "Once it sent missionaries everywhere. Now many people have no faith.",
+          "country": "united-kingdom",
+          "photo": "united-kingdom/brecon-cathedral-choir",
+          "verse": "Your people will build again the ruins left from long ago; you will raise up foundations laid generations back. You will be named the one who closes the gap in the wall, the one who makes the roads fit to live beside.",
+          "verse_ref": "Isaiah 58:12",
+          "passages": [
+            {
+              "text": "William Carey, a village shoemaker, helped to found a missionary society in 1792 and spent 41 years in India. John Wesley took the gospel out of doors to working people.",
+              "sources": [
+                "ct-carey",
+                "bu-carey",
+                "ct-wesley"
+              ]
+            },
+            {
+              "text": "In the 2021 census, for the first time, fewer than half the people of England and Wales said they were Christian, and 37% had no religion.",
+              "sources": [
+                "census-ew-2021"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for the good that came from these islands, and ask mercy for the harm.",
+            "Pray for people who have never heard the gospel explained.",
+            "Ask for new life in old buildings, and for churches begun by newcomers."
+          ],
+          "action": "Tell a friend one thing you love about Jesus."
+        },
+        {
+          "title": "United States: many churches, one Lord",
+          "summary": "More Christians than any other country, and deep divisions.",
+          "country": "united-states",
+          "photo": "united-states/galveston-baptist-volunteers",
+          "verse": "Father, I ask that all of them may be one. Just as you are in me and I am in you, so may they too be in us, so that the world may come to believe that you sent me.",
+          "verse_ref": "John 17:21",
+          "passages": [
+            {
+              "text": "In 1816 Black Methodists formed a church of their own, and Richard Allen became the country’s first Black bishop. In the 1950s and 1960s African American churches stood at the heart of the Civil Rights movement.",
+              "sources": [
+                "wcc-ame",
+                "wcc-us"
+              ]
+            },
+            {
+              "text": "In 1906 William Seymour, the son of parents who had been enslaved, led prayer meetings in a run-down building in Los Angeles. They helped to begin the worldwide Pentecostal movement.",
+              "sources": [
+                "ct-seymour",
+                "wcc-pentecostal"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for churches that feed, teach and heal.",
+            "Pray that Christians would not let politics or race tear them apart.",
+            "Ask for humility in a powerful country."
+          ],
+          "action": "Pray for a Christian you disagree with. Ask God to bless them."
+        },
+        {
+          "title": "Mexico: roses in winter",
+          "summary": "A nation of pilgrims, where some pay dearly for speaking of peace.",
+          "country": "mexico",
+          "photo": "mexico/tuxtepec-palm-sunday",
+          "verse": "He has pulled the mighty down from their thrones and raised up the lowly.",
+          "verse_ref": "Luke 1:52",
+          "passages": [
+            {
+              "text": "In Catholic tradition, Mary appeared in 1531 to Juan Diego, an Indigenous man, and he carried roses to the bishop in his cloak. The shrine at Guadalupe is one of the great pilgrim places of the world. Protestants do not share the devotion to Mary, but many know what the story means to their neighbours.",
+              "sources": [
+                "vatican-juan-diego",
+                "vatican-ecumenism"
+              ]
+            },
+            {
+              "text": "About 113 million Mexicans were Christian in 2020, the third-largest number of any country. Church leaders who work for peace can become targets of criminal groups.",
+              "sources": [
+                "pew-global-change",
+                "open-doors-mexico"
+              ]
+            }
+          ],
+          "prayers": [
+            "Praise God, who lifts up the lowly.",
+            "Pray for pastors and priests who stand up to violent gangs.",
+            "Ask for safety for people who travel in search of a better life."
+          ],
+          "action": "Notice someone today whom others overlook."
+        },
+        {
+          "title": "Haiti: the churches that stay",
+          "summary": "When the state cannot reach people, they turn to the church.",
+          "country": "haiti",
+          "photo": "haiti/grande-riviere-first-baptist",
+          "verse": "Share the joy of those who are glad, and the tears of those who weep.",
+          "verse_ref": "Romans 12:15",
+          "passages": [
+            {
+              "text": "Haiti was the first nation to free itself from slavery, in 1804. An earthquake struck in 2010, and Hurricane Melissa took more than 300 lives in 2025. Armed gangs have killed many people.",
+              "sources": [
+                "wcc-haiti",
+                "wcc-melissa",
+                "vatican-news-haiti"
+              ]
+            },
+            {
+              "text": "Almost nine in ten Haitians are Christian. A missionary who has served there since 2002 says that people turn to the parish priest where the state cannot reach them.",
+              "sources": [
+                "pew-composition",
+                "vatican-news-haiti"
+              ]
+            }
+          ],
+          "prayers": [
+            "Weep with those who weep. Tell God about it plainly.",
+            "Pray for pastors, priests, nurses and teachers who have stayed.",
+            "Ask God to break the power of the gangs and to bring good government."
+          ],
+          "action": "Skip one treat today, and give the money to people in need."
+        },
+        {
+          "title": "Brazil: the river has many streams",
+          "summary": "The second-largest Christian population in the world.",
+          "country": "brazil",
+          "photo": "brazil/rio-copacabana-mass",
+          "verse": "And afterward I will pour out my Spirit upon all people. Your sons and your daughters will prophesy; your old men will have dreams, and your young men will see visions.",
+          "verse_ref": "Joel 2:28",
+          "passages": [
+            {
+              "text": "The young Jesuit José de Anchieta learned Tupi, wrote its grammar, and helped to open the school from which São Paulo grew. In 1911 two Swedish missionaries began the church in Belém that became the Assemblies of God.",
+              "sources": [
+                "vn-anchieta",
+                "pew-pentecostal-brazil"
+              ]
+            },
+            {
+              "text": "About 168 million Brazilians were Christian in 2020. In 2024, 46% of adults were Catholic and 29% Protestant, and 76% prayed every day.",
+              "sources": [
+                "pew-global-change",
+                "pew-latin-america"
+              ]
+            }
+          ],
+          "prayers": [
+            "Thank God for Brazil’s joy in worship.",
+            "Pray for the poor in the great cities, and for Indigenous peoples and their land.",
+            "Ask that Catholics and evangelicals would respect each other."
+          ],
+          "action": "Ask someone, “How can I pray for you?”, and do it there and then."
+        },
+        {
+          "title": "Those who suffer for the name",
+          "summary": "Today we pray for Christians in places we will not name.",
+          "photo": "home/ethiopia-epiphany-choirs",
+          "verse": "Keep in mind those in prison, as if you were in chains alongside them, and those who are being ill-treated, since you also live in a body.",
+          "verse_ref": "Hebrews 13:3",
+          "passages": [
+            {
+              "text": "Open Doors, a charity that works with persecuted Christians, estimates that more than 388 million face high levels of persecution and discrimination. That is about one Christian in seven.",
+              "sources": [
+                "open-doors-list-2026"
+              ]
+            },
+            {
+              "text": "Pew Research Center measures it another way. It found that Christians were harassed by governments or by other people in 165 countries in 2023. Muslims were harassed in 143, and other groups suffer too.",
+              "sources": [
+                "pew-harassment-2023"
+              ]
+            }
+          ],
+          "prayers": [
+            "Pray for those who meet in secret, and for those in prison today.",
+            "Ask God to be close to families who have lost someone.",
+            "Pray for those who persecute, that they would be changed as Paul was."
+          ],
+          "action": "Read Hebrews 11:32–40 aloud, slowly."
+        },
+        {
+          "title": "Every nation, before the throne",
+          "summary": "Where the journey ends, and where you go from here.",
+          "photo": "home/uganda-church",
+          "verse": "After this I looked, and I saw a crowd so vast that no one could number it. They came from every nation and from all tribes and peoples and languages, and they stood before the throne and before the Lamb, dressed in white robes, with palm branches in their hands. With a loud voice they cry out: “To our God, seated on the throne, and to the Lamb, salvation belongs!”",
+          "verse_ref": "Revelation 7:9-10",
+          "passages": [
+            {
+              "text": "In 1910 about two thirds of all Christians lived in Europe. By 2020 the largest share, 31%, lived in sub-Saharan Africa. About 2.3 billion people, in almost every country, call themselves Christians.",
+              "sources": [
+                "pew-christianity-2011",
+                "pew-christian-change"
+              ]
+            },
+            {
+              "text": "There is more to do. In 2024, 544 languages, spoken by about 37 million people, still had no Bible translation begun.",
+              "sources": [
+                "cd-bible-access"
+              ]
+            }
+          ],
+          "prayers": [
+            "Praise God for every country you have prayed for.",
+            "Ask him which one he is putting on your heart.",
+            "Pray, with the whole church: “Come, Lord Jesus.”"
+          ],
+          "action": "Choose one country from the thirty, and go on praying for it every week this year."
+        }
+      ]
+    }
+  }
+}

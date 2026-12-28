@@ -53,6 +53,11 @@ Files in `backend/content/` load on every deploy.
   - **News:** a story lists the articles that explain it: those its text names, and any others in `"articles": ["desmond-tutu"]` in its news file. After it is loaded, choose them in the admin.
   - Each article has its own `"finished"` switch, which works like the country's.
 - `children/<slug>.json`: the country's page for children at `/countries/<slug>/children`, for each language: the capital, five or six short facts, a prayer and questions to talk about. Each fact has one source and one quiz question that the fact answers; `answer` counts from 0. Write for a child of about eight, keep violence out, and leave no wrong answer that could be right. These pages have their own `"finished"` switch, which works like the country's.
+- `learn/`: what people do together or day by day, at `/learn`. The code is its own Django app, `backend/learn`. All of it carries `noindex`.
+  - `courses/<name>.json`: a `journey` (days of prayer), a `group` course (weeks) or `lessons`. Each step has a photo we hold, a verse and passages with sources. Scripture is the Open Word Bible, word for word. A course with a `quiz` makes one from the `question` in each lesson.
+  - `quizzes/<name>.json`: every question has a source and a reply that teaches something; `answer` counts from 0. A photo's caption shows only after an answer, so its `alt` text must not name the place.
+  - `family/<name>.json`: a sheet to print. What `content` holds depends on its `kind`; `frontend/src/routes/learn/family/[key]` draws each kind. In `match` and `timeline`, `order` mixes up the answers.
+  - `reading-lists.json` and `books.json`: free books on Ochorus, by the slug in their address there. Add a book to `books.json` before you name it anywhere else.
 - `photos/<slug>.json`: a country's photos in order, each with its credit and licence. The first one leads the page. `photos/home.json` is the home page slideshow. A place with no page can have a list too, for news about it. The files are `frontend/static/photos/<slug>/<file>-800.webp` and `-1600.webp`. To make them from full-size photos and a `photos.json` list, run `uv run scripts/import_photos.py <folder> <slug>`.
 - `photo-albums.json`: the albums on the photos page at `/photos`, in order: each has a name for each language, a cover, and its photos as `kenya/file-name` or `home/file-name`. The page shows every photo we hold without being told, each once and mixed by country, so a new photo needs an album only to be found by subject. A home page photo's country comes from the start of its file name, so begin the name with the country's, as in `places.json`. The photo of the week is one of the home page's.
 - `spread.json`: the animated map at `/spread`, in the order it is told. Each moment has a year (for sorting and for the period buttons), the date as readers see it (`when`), where it happened (`at`: latitude, longitude, or `null` for the whole world), one or more sources, and its text in each language. `"faded": true` marks a church that was lost or driven underground; it must use the same `at` as the earlier moment it ends. The page carries a `noindex` tag until a person has reviewed it.
@@ -107,7 +112,7 @@ To add a language:
 
 A new language stays out of Google, and every page says that its translation has not been checked. To open it, a fluent reader who knows church vocabulary checks it, then the owner asks for two things: the language in `LISTED_LANGUAGES` in `frontend/src/lib/site.ts`, and `"finished": true` in that language's block of each country they checked.
 
-French has 15 countries with their histories, the regions, the topics, the photo albums, and the menus and buttons. No one has checked it yet. The guides, articles, children's pages, spread map, prayer calendar, news, questions and answers, and emails are only in English.
+French has 15 countries with their histories, the regions, the topics, the photo albums, and the menus and buttons. No one has checked it yet. The guides, courses, articles, children's pages, spread map, prayer calendar, news, questions and answers, and emails are only in English.
 
 ### Pray for the world
 

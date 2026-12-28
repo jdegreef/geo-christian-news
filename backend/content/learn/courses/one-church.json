@@ -1,0 +1,314 @@
+{
+  "kind": "group",
+  "order": 1,
+  "photo": "home/singapore-choir",
+  "languages": {
+    "en": {
+      "title": "One church, every nation",
+      "summary": "A four-week course for small groups. Meet the worldwide church, listen to it, and find your part in it.",
+      "how": [
+        "Each meeting takes about an hour: a question to begin, a Bible reading, something to learn, time to talk, and prayer.",
+        "You do not need an expert. One person leads, using the notes at the end of each week. Print the whole course, or share the link.",
+        "Ideas for an hour: ten minutes to welcome, ten to read, fifteen to learn, fifteen to talk and ten to pray. You will not need every question."
+      ],
+      "lessons": [
+        {
+          "title": "One family, many nations",
+          "summary": "Who are the world’s Christians, and where do they live?",
+          "photo": "home/ethiopia-epiphany-choirs",
+          "verse": "So you are no longer strangers and resident foreigners. You are citizens together with God’s holy people, and you belong to God’s household.",
+          "verse_ref": "Ephesians 2:19",
+          "read": "Acts 2:1–12 and Revelation 7:9–12",
+          "welcome": "Think of a Christian you have met from another country. What do you remember about them?",
+          "passages": [
+            {
+              "heading": "A very large family",
+              "text": "About 2.3 billion people were Christians in 2020. That is 29% of everyone alive.",
+              "sources": [
+                "pew-christian-change"
+              ]
+            },
+            {
+              "heading": "A hundred people in a room",
+              "text": "Imagine that all the world’s Christians were a hundred people in one room. Thirty-one would come from sub-Saharan Africa, twenty-four from Latin America and the Caribbean, and twenty-two from Europe. Ten would come from North America, and thirteen from everywhere else.",
+              "sources": [
+                "pew-christian-change"
+              ]
+            },
+            {
+              "heading": "The room has changed",
+              "text": "A little over a hundred years ago the room looked quite different. About sixty-six of the hundred would have been from Europe, and only about one from sub-Saharan Africa.",
+              "sources": [
+                "pew-landscape-2020",
+                "pew-christianity-2011"
+              ]
+            },
+            {
+              "heading": "It was never only Western",
+              "text": "The Christian faith was never only European. People were first called Christians at Antioch, now in Turkey. By tradition Armenia was the first nation to become Christian. Ethiopia had its own bishop in the 300s, and Christians from Persia had reached China by the 600s.",
+              "sources": [
+                "acts-11",
+                "vatican-armenia",
+                "dacb-frumentius",
+                "wcc-china"
+              ]
+            }
+          ],
+          "questions": [
+            "What surprised you in the story of the room? What did you expect?",
+            "In Acts 2 people hear God’s deeds in their own languages. Why did God not give everyone one language instead?",
+            "In Revelation 7 the crowd before the throne still has its nations and languages. What does that tell us about what God loves?",
+            "Who is missing when your own church gathers? Who lives near you and has never been invited?",
+            "If most Christians live in Africa, Asia and Latin America, whose teaching, songs and prayers should we be hearing?"
+          ],
+          "prayers": [
+            "Thank God for the Christian you remembered at the start.",
+            "Pray for the churches of one country that nobody in the group has visited.",
+            "Ask God to make your church a place where people from any nation feel at home."
+          ],
+          "action": "Read about one country on this site before you meet again, and come ready to tell the group one thing you learned.",
+          "leader": [
+            "Bring a world map, or open the map on our home page. Let people point to places they know.",
+            "For the room, you can use ten chairs. Three are for sub-Saharan Africa, two or three for Latin America and the Caribbean, two for Europe, one for North America, and one or two for everyone else.",
+            "If someone in the group comes from another country, ask them before the meeting if they would like to speak. Do not put them on the spot."
+          ],
+          "books": [
+            {
+              "slug": "acts-of-the-apostles"
+            },
+            {
+              "slug": "every-tribe-and-tongue"
+            }
+          ]
+        },
+        {
+          "title": "Many ways to worship",
+          "summary": "Why are there so many churches, and what do they share?",
+          "photo": "home/finland-blessing-water",
+          "verse": "If you have love for one another, everyone will know by this that you are my disciples.",
+          "verse_ref": "John 13:35",
+          "read": "John 17:20–26 and 1 Corinthians 12:12–27",
+          "welcome": "What is the most unfamiliar church service you have ever been to? How did you feel?",
+          "passages": [
+            {
+              "heading": "The great families",
+              "text": "The best worldwide count by family is from 2010. About half of all Christians were Catholic, 37% were Protestant in a broad sense, and 12% were Orthodox. Pentecostal and charismatic Christians, counted inside these families, were about 27%.",
+              "sources": [
+                "pew-traditions-2011",
+                "pew-movements-2011"
+              ]
+            },
+            {
+              "heading": "Three divisions",
+              "text": "Three divisions left the deepest marks. In the 400s churches in Egypt, Syria, Armenia and Persia parted from the rest. The Greek East and the Latin West drew apart, with 1054 as the usual date. In the 1500s the Reformation divided the West.",
+              "sources": [
+                "wcc-oriental-orthodox",
+                "wcc-assyrian",
+                "wcc-orthodoxy-dictionary",
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "heading": "Not always a quarrel",
+              "text": "Not every difference is a quarrel. Many churches are separate only because they are in different countries. The 153 churches of the Lutheran World Federation, for example, share one communion.",
+              "sources": [
+                "lwf-who",
+                "wcc-lwf"
+              ]
+            },
+            {
+              "heading": "Coming together",
+              "text": "Some wounds have begun to heal. In 1947 Anglicans, Methodists, Presbyterians and Congregationalists became the Church of South India, after thirty years of talks. Catholics, Lutherans, Methodists, Anglicans and Reformed churches have put their names to a common statement on how God accepts us.",
+              "sources": [
+                "wcc-csi",
+                "lwf-jddj-2019"
+              ]
+            },
+            {
+              "heading": "What we share",
+              "text": "The Nicene Creed is held in common by the Eastern churches, the Catholic Church and the churches of the Reformation. It begins with one God, and confesses Jesus as his Son.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            }
+          ],
+          "questions": [
+            "What do you love most about the way your own church worships? What might a visitor find strange?",
+            "Jesus prayed that his followers would be one. Do you think he meant one organisation, or something else?",
+            "Paul says that the eye cannot say to the hand, “I don’t need you.” Which part of the worldwide church do you find it hard to need?",
+            "When is it right for Christians to part? When is it only pride?",
+            "What could your church receive from a tradition very unlike your own?"
+          ],
+          "prayers": [
+            "Thank God for something good in a church that is not your own.",
+            "Pray by name for another church in your town, and for its leaders.",
+            "Ask forgiveness for unkind words that Christians say about one another."
+          ],
+          "action": "Visit a service in a church of another tradition this month. Go in twos, go to worship, and thank someone before you leave.",
+          "leader": [
+            "People may have been hurt by a church, or by a division in their own family. Give them room, and do not try to settle every argument.",
+            "Try to describe other churches in words that their own members would accept. Our guides to fourteen church families may help.",
+            "If your group comes from several churches, let each person explain one thing they love about theirs."
+          ],
+          "books": [
+            {
+              "slug": "school-of-prayer"
+            },
+            {
+              "slug": "sermons-on-several-occasions"
+            }
+          ]
+        },
+        {
+          "title": "Suffering and hope",
+          "summary": "What can we learn from Christians who pay a price for their faith?",
+          "photo": "home/canada-easter-candles",
+          "verse": "Keep in mind those in prison, as if you were in chains alongside them, and those who are being ill-treated, since you also live in a body.",
+          "verse_ref": "Hebrews 13:3",
+          "read": "1 Peter 4:12–19 and Acts 12:1–17",
+          "welcome": "When has someone’s courage helped you to be brave?",
+          "passages": [
+            {
+              "heading": "How many?",
+              "text": "Open Doors, a charity that works with persecuted Christians, estimates that more than 388 million face high levels of persecution and discrimination. That is one in seven. It counts pressure at home, at work and from the state as well as violence.",
+              "sources": [
+                "open-doors-list-2026"
+              ]
+            },
+            {
+              "heading": "Another way to count",
+              "text": "Pew Research Center measures something else: the number of countries where a group is harassed at all. In 2023 it was 165 for Christians and 143 for Muslims. Good figures differ because they ask different questions.",
+              "sources": [
+                "pew-harassment-2023"
+              ]
+            },
+            {
+              "heading": "Handle with care",
+              "text": "Causes are often mixed. In Nigeria, where Open Doors recorded the most killings, it points to weak government and organised crime as well as religious hostility. Muslims are killed there too.",
+              "sources": [
+                "vn-open-doors-2026",
+                "ru-open-doors-2026",
+                "pew-harassment-2023"
+              ]
+            },
+            {
+              "heading": "Two bishops",
+              "text": "In 1977 Janani Luwum, archbishop of Uganda, was killed after he spoke out against the dictator Idi Amin. Another bishop, Festo Kivengere, had to flee. He later wrote of forgiving Amin, because Jesus forgave from the cross.",
+              "sources": [
+                "dacb-luwum",
+                "dacb-kivengere"
+              ]
+            },
+            {
+              "heading": "Is it too much to ask?",
+              "text": "In South Africa Desmond Tutu preached against apartheid when many Black leaders were in prison or in hiding. Afterwards he led the commission that listened to those who had suffered. Not everyone agreed with him. Some said that forgiveness was too much to ask.",
+              "sources": [
+                "wcc-tutu-tribute"
+              ]
+            }
+          ],
+          "questions": [
+            "Peter tells suffering Christians not to be surprised. Are we surprised? Why?",
+            "In Acts 12 the church prays for Peter and then cannot believe that he is at the door. Have you prayed like that?",
+            "Can forgiveness ever be too much to ask? What is the difference between forgiving and saying that it did not matter?",
+            "How can we speak up for suffering Christians without making others into enemies?",
+            "What would you ask us to pray, if you were afraid to go to church?"
+          ],
+          "prayers": [
+            "Pray for Christians who will be afraid tonight, wherever they are. God knows their names.",
+            "Pray for those who hurt them, as Jesus told us to.",
+            "Pray for people of other faiths, and of none, who are also treated unjustly."
+          ],
+          "action": "Choose one country and pray for its Christians every day this week. Our prayer calendar gives you a place for each day.",
+          "leader": [
+            "Someone in your group may have lived through this. Speak to them beforehand, and let them decide whether to say anything.",
+            "Do not share names, photos or places of believers at risk, in the meeting or online. It can put them in danger.",
+            "Do not end on fear. Close by reading 1 Peter 5:10–11 aloud together."
+          ],
+          "books": [
+            {
+              "slug": "epistle-and-martyrdom-of-polycarp"
+            },
+            {
+              "slug": "faithful-unto-death"
+            },
+            {
+              "slug": "foxes-book-of-martyrs"
+            }
+          ]
+        },
+        {
+          "title": "Our part",
+          "summary": "Giving, receiving and going, in a church that is everywhere.",
+          "photo": "home/kenya-communion",
+          "verse": "Each of you has received a gift; use it to serve one another, as good managers of the richly varied grace of God.",
+          "verse_ref": "1 Peter 4:10",
+          "read": "Acts 13:1–12 and Romans 15:23–33",
+          "welcome": "What is the best gift anyone from another culture has given you?",
+          "passages": [
+            {
+              "heading": "“Give us friends”",
+              "text": "In 1910 mission leaders met in Edinburgh to plan how to reach the world. Of 1,215 delegates only 19 came from Asia and Africa. V. S. Azariah of India thanked the missionaries for all they had given. Then he said, “We also ask for love. Give us friends.”",
+              "sources": [
+                "wcc-1920",
+                "ct-missions-1972"
+              ]
+            },
+            {
+              "heading": "From everywhere, to everywhere",
+              "text": "The gospel has mostly been carried by people whose names we do not know. The first Christian missionaries in Fiji came from Tahiti. Korean lay people founded the church in Korea. Nigerian mission groups now count about 15,600 missionaries of their own.",
+              "sources": [
+                "wcc-fiji",
+                "vatican-korea-1984",
+                "missio-nexus"
+              ]
+            },
+            {
+              "heading": "Work still to do",
+              "text": "About 99% of the world’s people have at least some of the Bible in their language. Yet 544 languages, spoken by about 37 million people, still had no translation project in 2024.",
+              "sources": [
+                "cd-bible-access"
+              ]
+            },
+            {
+              "heading": "With our hands",
+              "text": "Faith and service go together. The Catholic Church alone counts more than 100,000 primary schools and about 5,400 hospitals across the world.",
+              "sources": [
+                "fides-2026"
+              ]
+            }
+          ],
+          "questions": [
+            "In Acts 13 the church in Antioch sends away two of its best leaders. What would it cost your church to do that?",
+            "Paul asks the Romans for help, and also hopes to be refreshed by them. When have you received from someone you meant to help?",
+            "What is the difference between giving money and giving friendship? How do you give both well?",
+            "What does your group have to offer the wider church? What does it need?",
+            "Look back over the four weeks. What has changed in the way you see the church?"
+          ],
+          "prayers": [
+            "Pray for anyone your church has sent out, by name, if it is safe to do so.",
+            "Pray for people who still have no part of the Bible in their own language.",
+            "Offer your own group to God. Sit quietly for a minute, and listen."
+          ],
+          "action": "As a group, choose one lasting link: a church to befriend, a country to pray for all year, or someone from another country to welcome to a meal.",
+          "leader": [
+            "Come with two or three real possibilities for a lasting link, so that the group can choose something before it goes home.",
+            "If you hope to befriend a church abroad, begin by listening. Ask what they would like from the friendship, before you offer anything.",
+            "Share a meal if you can. Ask everyone to bring a dish that means something to their family."
+          ],
+          "books": [
+            {
+              "slug": "evangelization-of-the-world"
+            },
+            {
+              "slug": "a-retrospect"
+            },
+            {
+              "slug": "things-as-they-are"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -9,6 +9,7 @@
 	const links = [
 		...[...SECTIONS, ...MORE].map(({ path, label }) => ({ path, label })),
 		{ path: '/guides', label: m.guides_title },
+		{ path: '/learn', label: m.learn_title },
 		{ path: '/articles', label: m.articles },
 		{ path: '/photos', label: m.nav_photos },
 		{ path: '/mission-moment', label: m.moment },
