@@ -288,6 +288,10 @@ test('the home page leads to a question, the week, the day and the 30 days of pr
 	await expect(page).toHaveURL('/learn/thirty-days');
 	await page.goto('/');
 	await expect(main.getByRole('heading', { name: 'On this day' })).toBeVisible();
+	const worship = main.locator('section').filter({ hasText: 'Worship around the world' });
+	await expect(worship.locator('li')).toHaveCount(4);
+	await worship.getByRole('link', { name: /Lord.s Prayer in 100 languages/ }).click();
+	await expect(page).toHaveURL('/worship/lords-prayer');
 });
 
 test('the home page photos move by themselves, and stop when the reader takes over', async ({
