@@ -11,10 +11,6 @@ from .models import Course, FamilySheet, Lesson, LessonPassage, Quiz, QuizQuesti
 
 
 class LearnTests(TestCase):
-    @classmethod
-    def setUpTestData(cls):
-        call_command("load_content", verbosity=0)
-
     def get(self, path="", **params):
         return self.client.get(f"/api/learn/{path}", params)
 
