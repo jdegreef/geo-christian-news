@@ -1,0 +1,135 @@
+{
+  "kind": "person",
+  "year": 673,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "",
+  "photo": "archive/bede",
+  "languages": {
+    "en": {
+      "title": "Bede",
+      "names": [
+        "Venerable Bede",
+        "the Venerable Bede"
+      ],
+      "summary": "The monk who hardly left his monastery, and wrote the story of how the English became Christian.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "672 or 673, in the north-east of England",
+          "sources": [
+            "vatican-bede"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Ecclesiastical History of the English People",
+          "sources": [
+            "vatican-bede"
+          ]
+        },
+        {
+          "label": "Title",
+          "text": "The Venerable",
+          "sources": [
+            "vatican-bede"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Seven years old",
+          "passages": [
+            {
+              "text": "When Bede was seven, his family gave him to the nearby monastery to be educated. He spent the rest of his life there. He studied the Scriptures, he wrote, and between the daily services and the rule of the house he always took delight in learning, or teaching, or writing.",
+              "sources": [
+                "vatican-bede"
+              ]
+            },
+            {
+              "text": "His abbots travelled to Rome and came home with books, and he made good use of them.",
+              "sources": [
+                "vatican-bede"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A history with its sources",
+          "photo": "archive/bede",
+          "passages": [
+            {
+              "text": "Most of his work was on the Bible. But he is best known for his history of the English church. He tells of the missionaries sent by Gregory the Great, of Aidan of Lindisfarne walking from village to village, and of Columba on Iona.",
+              "sources": [
+                "vatican-bede",
+                "bede-history",
+                "bede-book-3"
+              ]
+            },
+            {
+              "text": "He was careful. He says where he learned things, and he names the people who told him. He also believed in miracles and told many of them. He is called the father of English history.",
+              "sources": [
+                "bede-history",
+                "vatican-bede"
+              ]
+            },
+            {
+              "text": "He could be fair to people with whom he disagreed. He thought that Aidan kept Easter on the wrong date, and said so, and then praised his love, his prayer and his care for the poor.",
+              "sources": [
+                "bede-book-3"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Counting from Christ",
+          "passages": [
+            {
+              "text": "People then counted years from the founding of Rome or by the reigns of kings. Bede counted from the birth of Christ. Through his books the habit spread, and much of the world still does it.",
+              "sources": [
+                "vatican-bede"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Books for teaching",
+          "passages": [
+            {
+              "text": "His other books covered almost everything a monk might need to know: spelling, poetry, the reckoning of time, the natural world, and above all Scripture. His abbots brought books home from Rome and France, and he made them serve his pupils.",
+              "sources": [
+                "vatican-bede",
+                "bede-history"
+              ]
+            },
+            {
+              "text": "He wanted ordinary people to understand. He put the Creed and the Lord’s Prayer into the English of the north, for those who had no Latin.",
+              "sources": [
+                "vatican-bede"
+              ]
+            },
+            {
+              "text": "His fame travelled quickly. Boniface, far away in Germany, wrote home to ask for his books.",
+              "sources": [
+                "vatican-bede"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The last sentence",
+          "passages": [
+            {
+              "text": "He worked until the day he died, turning the Gospel of John into English. A letter by his pupil Cuthbert says that on the last evening the boy who was writing for him told him that one sentence was left. Write it, said Bede. Now it is written, said the boy. You have spoken the truth, Bede answered, it is finished. He died sitting on the floor of his cell, singing praise to God.",
+              "sources": [
+                "bede-history"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

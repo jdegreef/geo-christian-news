@@ -1,0 +1,150 @@
+{
+  "kind": "person",
+  "year": 107,
+  "countries": [
+    "turkey",
+    "syria"
+  ],
+  "tradition": "",
+  "photo": "archive/ignatius-of-antioch",
+  "languages": {
+    "en": {
+      "title": "Ignatius of Antioch",
+      "names": [
+        "Saint Ignatius of Antioch"
+      ],
+      "summary": "The bishop who was marched across an empire to die, and wrote letters to the churches along the way.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Role",
+          "text": "Bishop of Antioch, now Antakya in Turkey",
+          "sources": [
+            "vatican-ignatius"
+          ]
+        },
+        {
+          "label": "Bishop from",
+          "text": "About 70",
+          "sources": [
+            "vatican-ignatius"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "107, in Rome",
+          "sources": [
+            "vatican-ignatius"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Seven letters",
+          "sources": [
+            "vatican-ignatius"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A prisoner on the road",
+          "passages": [
+            {
+              "text": "Antioch was one of the great cities of the Roman Empire, and the Book of Acts says that it was there that the followers of Jesus were first called Christians. Ignatius became its bishop about the year 70, when people who had known the apostles were still alive.",
+              "sources": [
+                "vatican-ignatius"
+              ]
+            },
+            {
+              "text": "He was condemned for his faith and sent to Rome to be thrown to wild beasts. Soldiers guarded him all the way. He called them his ten leopards.",
+              "sources": [
+                "vatican-ignatius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Seven letters",
+          "passages": [
+            {
+              "text": "As he passed through what is now Turkey, churches sent people to greet him, and he wrote to them. From Smyrna, where he was welcomed by its bishop, Polycarp, he wrote to the Christians of Ephesus, Magnesia, Tralles and Rome. From Troas he wrote to Philadelphia, to Smyrna and to Polycarp himself.",
+              "sources": [
+                "vatican-ignatius"
+              ]
+            },
+            {
+              "text": "The letters survive. They are among the earliest Christian writings outside the New Testament, and they are the words of a man who knows he is about to die.",
+              "sources": [
+                "vatican-ignatius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he said",
+          "photo": "archive/ignatius-of-antioch",
+          "passages": [
+            {
+              "text": "To the Christians of Rome he made a strange request. He begged them not to rescue him. He wanted, he said, to be allowed to imitate the suffering of his God.",
+              "sources": [
+                "vatican-ignatius"
+              ]
+            },
+            {
+              "text": "To the others he wrote about staying together. A church in harmony with its bishop, he told the Ephesians, is like the strings of a harp, and its members are a choir singing with one voice.",
+              "sources": [
+                "vatican-ignatius"
+              ]
+            },
+            {
+              "text": "He also insisted that Jesus was a real human being, truly born and truly nailed to the cross. Some teachers were already saying that he had only seemed to be.",
+              "sources": [
+                "vatican-ignatius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A song in unison",
+          "passages": [
+            {
+              "text": "He never tired of the subject of unity. He told the Magnesians to have one prayer, one mind and one hope, and to run together as if to one temple of God. God himself is one, he said, and a divided church does not look like him.",
+              "sources": [
+                "vatican-ignatius"
+              ]
+            },
+            {
+              "text": "To Polycarp, a younger bishop, he sent advice for a whole congregation. Work together, strive together, suffer together, sleep and wake together as God’s servants. Let your baptism be your shield, your faith your helmet, your love your spear, and your patience a full suit of armour.",
+              "sources": [
+                "vatican-ignatius"
+              ]
+            },
+            {
+              "text": "At the close of one letter he asks his readers to love one another with an undivided heart.",
+              "sources": [
+                "vatican-ignatius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "Ignatius is the first writer known to have called the church “catholic”, a word that means universal. Where Jesus Christ is, he wrote, there is the catholic church.",
+              "sources": [
+                "vatican-ignatius"
+              ]
+            },
+            {
+              "text": "His letters also show churches led by one bishop, with priests and deacons beside him. Catholics and Orthodox see in this the shape of their own churches. How far that pattern had spread by his time, and whether it must be followed today, is a question on which Christians still differ.",
+              "sources": [
+                "vatican-ignatius"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "kind": "person",
+  "year": 1090,
+  "countries": [
+    "france"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/bernard-of-clairvaux",
+  "languages": {
+    "en": {
+      "title": "Bernard of Clairvaux",
+      "names": [
+        "Saint Bernard"
+      ],
+      "summary": "The monk who wrote about the love of God, advised popes, and preached a crusade that ended in disaster.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Near Dijon, France",
+          "sources": [
+            "ct-bernard"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1153",
+          "sources": [
+            "vatican-bernard"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Abbot of Clairvaux",
+          "sources": [
+            "ct-bernard"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The growth of the Cistercian monks",
+          "sources": [
+            "ct-bernard"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Thirty recruits",
+          "passages": [
+            {
+              "text": "In 1112 a young nobleman arrived at the poor, struggling monastery of Cîteaux and asked to join. He had brought his brothers and some 25 others with him. He was good at persuading people.",
+              "sources": [
+                "ct-bernard"
+              ]
+            },
+            {
+              "text": "The monks of Cîteaux, the Cistercians, wanted to live by the Rule of Benedict of Nursia in its first plain form. Within three years Bernard was sent to begin a new house at Clairvaux. He was so hard on himself that he was ill for the rest of his life.",
+              "sources": [
+                "ct-bernard"
+              ]
+            },
+            {
+              "text": "From Clairvaux he founded some 70 monasteries, and those founded another hundred.",
+              "sources": [
+                "ct-bernard"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How to love God",
+          "photo": "archive/bernard-of-clairvaux",
+          "passages": [
+            {
+              "text": "He wrote as well as he preached. You ask me why God should be loved, he said. The reason is God himself. His sermons on the Song of Songs are among the great books on prayer.",
+              "sources": [
+                "ct-bernard"
+              ]
+            },
+            {
+              "text": "Some want knowledge only to know, he wrote, and that is curiosity. Some want it to be known, and that is vanity. Some want it in order to serve, and that is love.",
+              "sources": [
+                "ct-bernard"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The crusade",
+          "passages": [
+            {
+              "text": "Bernard could not keep away from public affairs. One pope had been his own monk, and complained that people said that Bernard was the real pope.",
+              "sources": [
+                "ct-bernard"
+              ]
+            },
+            {
+              "text": "When that pope called for a second crusade, Bernard travelled through Europe urging men to join it. It was a disaster, and his good name suffered.",
+              "sources": [
+                "ct-bernard"
+              ]
+            },
+            {
+              "text": "When the crusading mood turned into attacks on Jewish communities, he condemned them, and a rabbi later wrote of him with gratitude.",
+              "sources": [
+                "vatican-bernard"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Furs and tunics",
+          "passages": [
+            {
+              "text": "He laughed at the food in richer monasteries, where the cooks were so clever that four or five courses did not stop anyone eating a sixth. But he also saw the danger on his own side. Better humility dressed in furs, he said, than pride dressed in a rough tunic.",
+              "sources": [
+                "ct-bernard"
+              ]
+            },
+            {
+              "text": "To the pope who had been his pupil he wrote that he had been given charge of the world, not ownership of it. No poison and no sword was more deadly to him than the love of ruling.",
+              "sources": [
+                "ct-bernard"
+              ]
+            },
+            {
+              "text": "He could be a hard opponent. When the brilliant teacher Peter Abelard taught that Christ’s death was above all a sign of love, Bernard attacked him by letter, and had his teaching condemned.",
+              "sources": [
+                "ct-bernard"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "He was honoured by people who agreed on little else. Catholics call him a doctor of the church. John Calvin quoted him as a witness to the truth.",
+              "sources": [
+                "ct-bernard"
+              ]
+            },
+            {
+              "text": "It is hard to put the whole man together: the tender writer on love, and the preacher who sent armies to war.",
+              "sources": [
+                "ct-bernard"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "kind": "person",
+  "year": 1542,
+  "countries": [
+    "spain"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/john-of-the-cross",
+  "languages": {
+    "en": {
+      "title": "John of the Cross",
+      "names": [
+        "Saint John of the Cross"
+      ],
+      "summary": "The small Spanish friar who was locked up by his own brothers, and wrote some of the finest poems in his language.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1542, in Fontiveros, Spain",
+          "sources": [
+            "vatican-john-cross"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "December 1591",
+          "sources": [
+            "vatican-john-cross"
+          ]
+        },
+        {
+          "label": "Order",
+          "text": "Carmelite",
+          "sources": [
+            "vatican-john-cross"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Dark Night and The Spiritual Canticle",
+          "sources": [
+            "vatican-john-cross"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The weaver’s son",
+          "passages": [
+            {
+              "text": "John’s father came from a rich family, who threw him out for marrying a poor silk weaver. He died young, and the family went hungry. As a boy John did odd jobs, and then nursed the sick in a hospital while he studied.",
+              "sources": [
+                "vatican-john-cross"
+              ]
+            },
+            {
+              "text": "He became a Carmelite friar and a priest. In 1567, when he was 25, he met a nun more than twice his age who was full of plans. It was Teresa of Ávila. She wanted to bring the Carmelites back to a simpler life, and she asked him to begin with the men. The next year he and a few others moved into a poor little house in the country.",
+              "sources": [
+                "vatican-john-cross"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The cell in Toledo",
+          "photo": "archive/john-of-the-cross",
+          "passages": [
+            {
+              "text": "Many Carmelites did not want to be reformed. In 1577 some of them seized John and locked him up in their house in Toledo. He was held for months and treated cruelly.",
+              "sources": [
+                "vatican-john-cross"
+              ]
+            },
+            {
+              "text": "There he made poems. They speak of a soul looking for God as a bride looks in the night for the man she loves. One night in August 1578 he escaped, and found shelter with Teresa’s nuns.",
+              "sources": [
+                "vatican-john-cross"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The dark night",
+          "passages": [
+            {
+              "text": "Later he wrote books to explain the poems. The way to God, he taught, passes through a night. God seems to be gone, prayer feels dry, and everything a person leaned on is taken away. But it is God who is at work, making room for himself.",
+              "sources": [
+                "vatican-john-cross"
+              ]
+            },
+            {
+              "text": "The phrase “dark night of the soul” comes from him. People use it now for any time of despair. He meant something more hopeful.",
+              "sources": [
+                "vatican-john-cross"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Light for a poor man",
+          "passages": [
+            {
+              "text": "He was no enemy of the world. He taught that everything God made is good, and that through creatures we can find a trace of the one who made them. But no created thing is God, and a heart that clings to things has no room for him.",
+              "sources": [
+                "vatican-john-cross"
+              ]
+            },
+            {
+              "text": "He did not think that people make themselves holy by effort. They do what they can, and God does what they cannot. It is like a log in a fire. At first it smokes and blackens. In the end it becomes flame.",
+              "sources": [
+                "vatican-john-cross"
+              ]
+            },
+            {
+              "text": "This was not written by a man in comfort, but by one whose life had been hard almost from the start.",
+              "sources": [
+                "vatican-john-cross"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The end",
+          "passages": [
+            {
+              "text": "In his last year he was pushed aside again, and was to be sent to Mexico. He fell ill before he could go. He died in the night, while the friars were at prayer, telling them that he was going to sing in heaven.",
+              "sources": [
+                "vatican-john-cross"
+              ]
+            },
+            {
+              "text": "He is counted among the great poets of Spain, and Catholics honour him as a doctor of the church. Three centuries later a young Carmelite in France, Thérèse of Lisieux, looked to him as one of the saints who had found their strength in prayer.",
+              "sources": [
+                "vatican-john-cross",
+                "vatican-therese"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

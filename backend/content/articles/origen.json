@@ -1,0 +1,154 @@
+{
+  "kind": "person",
+  "year": 185,
+  "countries": [
+    "egypt"
+  ],
+  "tradition": "",
+  "photo": "archive/origen",
+  "languages": {
+    "en": {
+      "title": "Origen",
+      "names": [
+        "Origen of Alexandria"
+      ],
+      "summary": "The greatest Bible scholar of the early church, tortured for his faith and later condemned for his ideas.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 185, near Alexandria in Egypt",
+          "sources": [
+            "ct-origen"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "A few years after 250",
+          "sources": [
+            "vatican-origen"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Comparing Bible texts in six columns",
+          "sources": [
+            "ct-origen",
+            "vatican-origen"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The boy whose clothes were hidden",
+          "passages": [
+            {
+              "text": "When Origen was 17, his father was arrested in Alexandria for being a Christian. The boy wanted to go and die with him. His mother stopped him by hiding his clothes. So he wrote to his father instead, and urged him not to give way for the sake of the family. His father was beheaded.",
+              "sources": [
+                "ct-origen",
+                "vatican-origen"
+              ]
+            },
+            {
+              "text": "Origen was the eldest of seven. He supported them by teaching, and he taught new Christians as well. He lived with almost nothing, slept on the floor and owned no shoes.",
+              "sources": [
+                "ct-origen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Six columns",
+          "photo": "archive/origen",
+          "passages": [
+            {
+              "text": "For some 20 years he worked on a single huge book. It set out the Old Testament in six columns side by side: the Hebrew, the Hebrew in Greek letters, and four Greek translations. It let a reader see where they differed. He asked rabbis for help with the Hebrew.",
+              "sources": [
+                "ct-origen",
+                "vatican-origen"
+              ]
+            },
+            {
+              "text": "It was probably too big for anyone to copy in full, and it is lost.",
+              "sources": [
+                "ct-origen"
+              ]
+            },
+            {
+              "text": "He wrote so much that Jerome, who listed hundreds of his works, asked whether anyone had ever read them all.",
+              "sources": [
+                "ct-origen",
+                "vatican-origen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Reading beneath the surface",
+          "passages": [
+            {
+              "text": "Origen taught that Scripture has a plain meaning, a moral meaning, and a spiritual meaning that speaks of Christ. He compared it to a walnut, with a bitter skin, a hard shell and food inside. Readers in the Middle Ages followed him. Many since have felt that he went too far in finding hidden meanings.",
+              "sources": [
+                "vatican-origen",
+                "ct-origen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tortured, and later condemned",
+          "passages": [
+            {
+              "text": "In 250 the emperor Decius ordered a persecution. Origen was imprisoned and tortured, but kept alive in the hope that he would give up his faith. He did not. He died within a few years, broken in health.",
+              "sources": [
+                "ct-origen",
+                "vatican-origen"
+              ]
+            },
+            {
+              "text": "His ideas outlived him and caused trouble. He had suggested that souls existed before birth, and that in the end all might be saved, even Satan. He had also spoken of the Son as below the Father. Three centuries after his death a council at Constantinople condemned him.",
+              "sources": [
+                "ct-origen"
+              ]
+            },
+            {
+              "text": "A widely repeated story says that as a young man he castrated himself, taking a saying of Jesus literally. It is reported by ancient writers, and we cannot be sure of it.",
+              "sources": [
+                "ct-origen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Prayer and the sword",
+          "passages": [
+            {
+              "text": "A pagan writer named Celsus had mocked the Christians and said that they were bad citizens, because they would not fight for the empire. Origen wrote a long reply. By our prayers, he said, we overcome the powers that stir up wars. In that way we do more for the emperor than his soldiers do.",
+              "sources": [
+                "ct-origen"
+              ]
+            },
+            {
+              "text": "It is one of the finest defences of the faith from the early church. It also shows how many Christians then felt about killing, even for their country.",
+              "sources": [
+                "ct-origen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "He had said that he wanted to be a man of the church. Christians have never quite settled whether to honour him or to warn against him. Pope Benedict XVI called him a true teacher, crucial to the whole growth of Christian thought.",
+              "sources": [
+                "ct-origen",
+                "vatican-origen"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

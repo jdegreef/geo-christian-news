@@ -1,0 +1,145 @@
+{
+  "kind": "person",
+  "year": 280,
+  "countries": [
+    "italy",
+    "turkey",
+    "serbia"
+  ],
+  "tradition": "",
+  "photo": "archive/constantine",
+  "languages": {
+    "en": {
+      "title": "Constantine the Great",
+      "names": [
+        "Constantine",
+        "Emperor Constantine"
+      ],
+      "summary": "The Roman emperor who ended the persecution of Christians and changed the church for good, and for ill.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 280, in what is now Serbia",
+          "sources": [
+            "ct-constantine"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Freedom for Christians, and the Council of Nicaea",
+          "sources": [
+            "ct-constantine"
+          ]
+        },
+        {
+          "label": "Baptised",
+          "text": "Shortly before he died",
+          "sources": [
+            "ct-constantine"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The bridge",
+          "passages": [
+            {
+              "text": "In the space of a few years, the Christians of the Roman Empire went from being hunted to being favoured. The man who did it was a general on his way to a battle.",
+              "sources": [
+                "ct-constantine"
+              ]
+            },
+            {
+              "text": "Constantine was marching on Rome against his rival Maxentius. As the story goes, he saw a cross of light in the sky, with words telling him to conquer by this sign, and Christ spoke to him in a dream. The accounts differ. He had his soldiers mark their shields with a sign of Christ, and he won the battle at the Milvian Bridge.",
+              "sources": [
+                "ct-constantine"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Freedom",
+          "passages": [
+            {
+              "text": "Soon afterwards he and Licinius, who ruled in the East, agreed to let Christians worship freely, and ordered that what had been taken from them be given back. The historian Eusebius, who had lived through the persecution, wrote of joy that could not be put into words.",
+              "sources": [
+                "ct-constantine"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The emperor in the council",
+          "photo": "archive/constantine",
+          "passages": [
+            {
+              "text": "In 325, when a dispute about whether Christ was fully God threatened to divide the church, Constantine called the bishops together at the Council of Nicaea and took part himself.",
+              "sources": [
+                "ct-constantine"
+              ]
+            },
+            {
+              "text": "He built great churches. He moved the capital to Byzantium, which became Constantinople and is now Istanbul. For more than a thousand years afterwards, in East and West, church and state were bound together.",
+              "sources": [
+                "ct-constantine"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What kind of Christian was he?",
+          "passages": [
+            {
+              "text": "Historians disagree. Some see a politician who used the church. Others see a real faith that grew slowly. His triumphal arch in Rome still honours the sun god. He told bishops that God had given him what he did not deserve.",
+              "sources": [
+                "ct-constantine"
+              ]
+            },
+            {
+              "text": "He also had his eldest son, his second wife and his brother-in-law put to death. He was baptised only when he was near the end. That was not unusual then, because many feared to sin after baptism.",
+              "sources": [
+                "ct-constantine"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Father, mother, city",
+          "passages": [
+            {
+              "text": "His mother, Helena, was an innkeeper’s daughter. His father was an officer who rose to rule part of the empire, and was already inclined to believe in one God. Constantine began where his father had left off.",
+              "sources": [
+                "ct-constantine"
+              ]
+            },
+            {
+              "text": "He did not force his new faith on everyone. The struggle for eternal life, he said, must be free. But he told the bishops that he was a kind of bishop himself, set by God over those outside the church. He loved ceremony, and could not always follow the arguments he was judging.",
+              "sources": [
+                "ct-constantine"
+              ]
+            },
+            {
+              "text": "The mix of freedom and control ran through his whole reign.",
+              "sources": [
+                "ct-constantine"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Good or bad for the church?",
+          "passages": [
+            {
+              "text": "Orthodox Christians honour him. Others, among them many Baptists and Mennonites, think that the church lost something when it gained power, and that faith cannot be protected by the sword. Both can agree that few people have changed Christian history more.",
+              "sources": [
+                "ct-constantine",
+                "ct-menno"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

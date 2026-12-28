@@ -1,0 +1,144 @@
+{
+  "kind": "person",
+  "year": 1873,
+  "countries": [
+    "france"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/therese-of-lisieux",
+  "languages": {
+    "en": {
+      "title": "Thérèse of Lisieux",
+      "names": [
+        "Saint Thérèse",
+        "Thérèse of the Child Jesus"
+      ],
+      "summary": "The young nun who never did anything famous, and taught millions a little way to God.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "2 January 1873, in Alençon, France",
+          "sources": [
+            "vatican-therese"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "30 September 1897, at 24",
+          "sources": [
+            "vatican-therese"
+          ]
+        },
+        {
+          "label": "Order",
+          "text": "Carmelite",
+          "sources": [
+            "vatican-therese"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Story of a Soul",
+          "sources": [
+            "vatican-therese"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The youngest",
+          "passages": [
+            {
+              "text": "Thérèse was the last of nine children, of whom five girls lived. Their mother died when she was four, and the family moved to Lisieux in Normandy. She was a sensitive child, easily hurt and often ill. All five sisters became nuns.",
+              "sources": [
+                "vatican-therese"
+              ]
+            },
+            {
+              "text": "At 14 she heard of a murderer who was to be executed and would not repent. She prayed for him as if he were her own child.",
+              "sources": [
+                "vatican-therese"
+              ]
+            },
+            {
+              "text": "She wanted to enter the convent at once. On a pilgrimage to Rome she broke the rules and asked Pope Leo XIII himself. A year later, at 15, she was let in.",
+              "sources": [
+                "vatican-therese"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The little way",
+          "photo": "archive/therese-of-lisieux",
+          "passages": [
+            {
+              "text": "She lived nine years behind the walls, in the order that Teresa of Ávila had reformed. Nothing much happened. That was her discovery. She could not do great deeds, so she would do small ones, and put all her love into them. She called it her little way of trust and love.",
+              "sources": [
+                "vatican-therese"
+              ]
+            },
+            {
+              "text": "Her vocation, she wrote, was love, at the heart of the church.",
+              "sources": [
+                "vatican-therese"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In the dark",
+          "passages": [
+            {
+              "text": "At Easter in 1896 she fell ill, and at the same time her sense of God went dark. She went on believing without feeling anything. She offered it for those who have no faith, and she called them her brothers.",
+              "sources": [
+                "vatican-therese"
+              ]
+            },
+            {
+              "text": "She died the next year. Her last words were “My God, I love you!”",
+              "sources": [
+                "vatican-therese"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Praying for others",
+          "passages": [
+            {
+              "text": "Pope Benedict XVI asked Christians who study the faith to learn from her, though she had no schooling in theology. She read the Gospels, and she found in them, he said, the science of love.",
+              "sources": [
+                "vatican-therese"
+              ]
+            },
+            {
+              "text": "She prayed for priests, and for two missionaries whom she thought of as her brothers. The worse her illness grew, the more she tried to love the sisters around her in small things, and they saw her smile.",
+              "sources": [
+                "vatican-therese"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "After her death",
+          "passages": [
+            {
+              "text": "She had written down the story of her life. It was published after she died as Story of a Soul, and made her one of the best-known saints in the world.",
+              "sources": [
+                "vatican-therese"
+              ]
+            },
+            {
+              "text": "She had never left her convent, yet the Catholic Church made her a patron saint of missions. In 1997 John Paul II named her a doctor of the church.",
+              "sources": [
+                "vatican-therese"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

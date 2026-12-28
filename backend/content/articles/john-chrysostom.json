@@ -1,0 +1,156 @@
+{
+  "kind": "person",
+  "year": 349,
+  "countries": [
+    "turkey"
+  ],
+  "tradition": "",
+  "photo": "archive/john-chrysostom",
+  "languages": {
+    "en": {
+      "title": "John Chrysostom",
+      "names": [
+        "Chrysostom",
+        "Saint John Chrysostom"
+      ],
+      "summary": "The preacher with the golden mouth, who spoke for the poor and paid for it with exile.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Home",
+          "text": "Antioch, now Antakya in Turkey",
+          "sources": [
+            "ct-chrysostom"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Archbishop of Constantinople from 398",
+          "sources": [
+            "ct-chrysostom"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "407, on the road into exile",
+          "sources": [
+            "vatican-chrysostom"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "His sermons",
+          "sources": [
+            "ct-chrysostom"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The golden mouth",
+          "passages": [
+            {
+              "text": "Chrysostom means golden mouth. It is a nickname, and it was given to a small, thin man with bad health. John was brought up in Antioch by his widowed mother and trained by the most famous speaker of the day. As a young man he lived so strictly as a monk that he ruined his health and had to come home.",
+              "sources": [
+                "ct-chrysostom"
+              ]
+            },
+            {
+              "text": "He became a priest in Antioch. One spring a riot over taxes ended with the emperor’s statues being smashed, and the city waited in terror to see how he would punish it. For weeks John preached to them. When a pardon came, his name was made.",
+              "sources": [
+                "ct-chrysostom"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he said",
+          "photo": "archive/john-chrysostom",
+          "passages": [
+            {
+              "text": "He preached through whole books of the Bible, and loved Paul best. And he spoke about money. It is madness, he said, to fill your cupboards with clothes and let people made in God’s image stand shivering with cold.",
+              "sources": [
+                "ct-chrysostom"
+              ]
+            },
+            {
+              "text": "Some of his words did harm. In Antioch he preached a series of sermons against Christians who joined in Jewish feasts, and he said terrible things about the Jews. A modern historian called them the most complete public expression of Christian hostility to the Jews in that century.",
+              "sources": [
+                "fordham-chrysostom-jews"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Kidnapped into office",
+          "passages": [
+            {
+              "text": "In 398 he was seized by soldiers and taken to Constantinople, because a powerful official wanted the best preacher for the capital. He was made archbishop. He lived simply, spent his large budget on the poor, built hospitals and went on speaking about greed, now in front of the court.",
+              "sources": [
+                "ct-chrysostom"
+              ]
+            },
+            {
+              "text": "He made enemies in the palace and among the bishops. They held a council, removed him and sent him away.",
+              "sources": [
+                "ct-chrysostom",
+                "vatican-chrysostom"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The last road",
+          "passages": [
+            {
+              "text": "From exile in Armenia he wrote letters to encourage his friends. Because people kept coming to visit him, he was ordered to a place still further off. The march killed him.",
+              "sources": [
+                "vatican-chrysostom"
+              ]
+            },
+            {
+              "text": "About 30 years later his body was brought back to the city, and the emperor asked forgiveness for what his parents had done.",
+              "sources": [
+                "ct-chrysostom"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The trouble with applause",
+          "passages": [
+            {
+              "text": "He was honest about a preacher’s temptations. I do not know, he wrote, if anyone has ever managed not to enjoy praise. And a man who enjoys it will be hurt when he loses it.",
+              "sources": [
+                "ct-chrysostom"
+              ]
+            },
+            {
+              "text": "He complained that people clapped for his sermons and then ran off to the horse races, where they clapped harder. It was like trying to clean a field, he said, while a muddy stream keeps running into it. Yet when he began to speak, his tiredness left him.",
+              "sources": [
+                "ct-chrysostom"
+              ]
+            },
+            {
+              "text": "He wanted more than gifts to the poor. He held up the first Christians in Jerusalem, who shared what they had, as a pattern for a whole city.",
+              "sources": [
+                "vatican-chrysostom"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "Some 600 of his sermons and 200 letters survive. The East counts him among its greatest teachers, with Basil the Great and Athanasius of Alexandria.",
+              "sources": [
+                "ct-chrysostom"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

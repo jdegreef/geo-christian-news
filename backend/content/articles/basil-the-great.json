@@ -1,0 +1,133 @@
+{
+  "kind": "person",
+  "year": 330,
+  "countries": [
+    "turkey"
+  ],
+  "tradition": "",
+  "photo": "archive/basil-the-great",
+  "languages": {
+    "en": {
+      "title": "Basil the Great",
+      "names": [
+        "Basil of Caesarea",
+        "Saint Basil"
+      ],
+      "summary": "The bishop who built a town for the sick and the poor, and helped the church to speak of the Holy Spirit as God.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 330",
+          "sources": [
+            "vatican-basil"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Bishop of Caesarea in Cappadocia, now in Turkey, from 370",
+          "sources": [
+            "vatican-basil"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Monks who served the poor, and teaching on the Trinity",
+          "sources": [
+            "vatican-basil"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Waking up",
+          "passages": [
+            {
+              "text": "Basil came from a family of saints. He had the best education money could buy, in Athens and Constantinople, and was set for success. Then, he wrote, he woke as if from a deep sleep, looked at the light of the gospel, and wept over the life he had wasted.",
+              "sources": [
+                "vatican-basil"
+              ]
+            },
+            {
+              "text": "His sister Macrina was ahead of him. She was already living a life of prayer, and he followed her example.",
+              "sources": [
+                "vatican-basil"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Monks among the people",
+          "passages": [
+            {
+              "text": "Antony of Egypt had gone out into the desert to be alone with God. Basil wanted something different. His communities lived close to ordinary churches, and ran schools and hospitals. Monks and nuns in the Orthodox Church still look to him as their guide.",
+              "sources": [
+                "vatican-basil",
+                "dacb-anthony"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A town of mercy",
+          "photo": "archive/basil-the-great",
+          "passages": [
+            {
+              "text": "As bishop he spoke plainly to the rich and stood up to rulers in times of disaster. Outside Caesarea he built houses for the needy and the sick, so many that people called the place a city. It was named after him, the Basiliad. It is often called the beginning of the modern hospital.",
+              "sources": [
+                "vatican-basil"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Holy Spirit is God",
+          "passages": [
+            {
+              "text": "The Council of Nicaea had said that the Son is truly God. In Basil’s time some still denied it, and others would not say it of the Holy Spirit. Basil answered that the Spirit is to be honoured together with the Father and the Son.",
+              "sources": [
+                "vatican-basil"
+              ]
+            },
+            {
+              "text": "He did not work alone. His brother Gregory of Nyssa and his friend Gregory of Nazianzus shared the work, and the three are known as the Cappadocians, after their home region.",
+              "sources": [
+                "vatican-nyssa",
+                "vatican-nazianzen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bread in another’s cupboard",
+          "passages": [
+            {
+              "text": "Basil did not spare those who had plenty. He taught that anyone who loves a neighbour as himself will not own more than the neighbour does. The poor look to our hands, he said, as we look to God’s when we are in need.",
+              "sources": [
+                "vatican-basil-2"
+              ]
+            },
+            {
+              "text": "To young people he gave different advice. Read the pagan classics, he said, but as bees visit flowers. They do not go to all of them, and they do not carry off everything. They take what is useful and leave the rest.",
+              "sources": [
+                "vatican-basil-2"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "A great prayer for Holy Communion bears his name. He taught people to love the Psalms, and they came to church at night to pray them. The East honours him among its greatest teachers, beside Athanasius of Alexandria and John Chrysostom.",
+              "sources": [
+                "vatican-basil",
+                "ct-chrysostom"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

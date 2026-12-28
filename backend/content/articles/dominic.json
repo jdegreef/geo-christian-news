@@ -1,0 +1,141 @@
+{
+  "kind": "person",
+  "year": 1170,
+  "countries": [
+    "spain",
+    "france",
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/dominic",
+  "languages": {
+    "en": {
+      "title": "Dominic",
+      "names": [
+        "Dominic de Guzmán",
+        "Saint Dominic"
+      ],
+      "summary": "The Spanish priest who walked barefoot to win people by argument, and founded the Order of Preachers.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "In Castile, Spain",
+          "sources": [
+            "ct-dominic"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1221, in Bologna",
+          "sources": [
+            "vatican-dominic"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Dominicans, or Order of Preachers",
+          "sources": [
+            "ct-dominic"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A night at an inn",
+          "passages": [
+            {
+              "text": "Dominic was a Spanish priest passing through the south of France when he fell into talk with the keeper of the inn. The man was a Cathar, also called an Albigensian. He believed that the body and all material things were evil. They talked all night. By morning the man had come back to the church, and Dominic had found his life’s work.",
+              "sources": [
+                "ct-dominic"
+              ]
+            },
+            {
+              "text": "As a student he had loved his books, and had sold them to help people in need.",
+              "sources": [
+                "ct-dominic"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Barefoot",
+          "passages": [
+            {
+              "text": "The church’s envoys had come to win back the Cathars with fine horses and fine clothes. The Cathars themselves lived very simply. Dominic saw the problem. He took off his shoes.",
+              "sources": [
+                "ct-dominic"
+              ]
+            },
+            {
+              "text": "He walked, preached, debated and begged for his food. In 1206 he opened a house for women who had left the Cathars.",
+              "sources": [
+                "ct-dominic"
+              ]
+            },
+            {
+              "text": "Then a papal envoy was murdered, and Pope Innocent III called a crusade against the region. It was brutal. Dominic did not oppose the church, but he kept saying that people should be won by reason and persuasion, not force.",
+              "sources": [
+                "ct-dominic"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Order of Preachers",
+          "photo": "archive/dominic",
+          "passages": [
+            {
+              "text": "In 1216 the pope approved his new order. Until then preaching had been chiefly the work of bishops. Dominic’s brothers were to preach everywhere, and to study so that they had something to say. He sent them to the universities of Paris and Bologna. Thomas Aquinas was one of those who followed.",
+              "sources": [
+                "ct-dominic"
+              ]
+            },
+            {
+              "text": "It was the same time in which Francis of Assisi was gathering his own poor brothers. The two orders changed the church.",
+              "sources": [
+                "vatican-dominic"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "No silver and no gold",
+          "passages": [
+            {
+              "text": "A story says that the pope showed Dominic the treasures of the Vatican and joked that Peter could no longer say, “Silver and gold have I none.” No, said Dominic. And neither can he say, “Rise and walk.”",
+              "sources": [
+                "ct-dominic"
+              ]
+            },
+            {
+              "text": "Three times he was offered a post as bishop, and three times he refused. He went on walking the roads of Europe, preaching as he went. Those who knew him said that he spoke either with God or about God.",
+              "sources": [
+                "ct-dominic",
+                "vatican-dominic"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Light and shadow",
+          "passages": [
+            {
+              "text": "When he died he told his brothers to have love, to keep humility and to be poor. Five years before he had had six followers. Now he had thousands.",
+              "sources": [
+                "ct-dominic"
+              ]
+            },
+            {
+              "text": "His order gave the church great teachers and also, not long after his death, many of the judges of the Inquisition, which used fear and force against people like those he had tried to persuade.",
+              "sources": [
+                "ct-dominic",
+                "fordham-inquisition"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

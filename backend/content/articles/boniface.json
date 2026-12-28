@@ -1,0 +1,145 @@
+{
+  "kind": "person",
+  "year": 675,
+  "countries": [
+    "germany",
+    "netherlands",
+    "united-kingdom"
+  ],
+  "tradition": "",
+  "photo": "archive/boniface",
+  "languages": {
+    "en": {
+      "title": "Boniface",
+      "names": [
+        "Saint Boniface"
+      ],
+      "summary": "The English monk who cut down a sacred oak, organised the church in Germany, and died with a book in his hands.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "In Wessex, England, and named Wynfrith",
+          "sources": [
+            "ct-boniface"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "754, in the north of the Netherlands",
+          "sources": [
+            "vatican-boniface",
+            "vatican-bede"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "The monastery of Fulda",
+          "sources": [
+            "vatican-boniface"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A second try",
+          "passages": [
+            {
+              "text": "Wynfrith was a respected English monk of about 40 when he left to be a missionary to the Frisians, on the coast of what is now the Netherlands. There was a war, and he came home without a single convert.",
+              "sources": [
+                "ct-boniface"
+              ]
+            },
+            {
+              "text": "He was offered a comfortable post as abbot. He turned it down, went to Rome, and asked the pope to send him. Gregory II gave him a new name, Boniface, and a new field, Germany.",
+              "sources": [
+                "ct-boniface"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The oak",
+          "photo": "archive/boniface",
+          "passages": [
+            {
+              "text": "At Geismar stood a huge oak that was sacred to the god Thor. Boniface took an axe to it in front of a crowd who cursed him. His biographer says that after a few blows it crashed down and broke into four, and that when nothing happened to him, the people believed. He used the wood to build a chapel.",
+              "sources": [
+                "ct-boniface"
+              ]
+            },
+            {
+              "text": "It is a famous story, and an uncomfortable one. Christians today would not set out to win people by destroying what they hold holy.",
+              "sources": [
+                "ct-boniface"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Putting things in order",
+          "passages": [
+            {
+              "text": "He spent more of his life as an organiser than as a preacher. He set up dioceses, held councils, and made the clergy keep to rules. He was often tactless, and hard on those he thought heretics.",
+              "sources": [
+                "ct-boniface"
+              ]
+            },
+            {
+              "text": "He also sent home for help, and English monks and nuns came to Germany to teach. At Fulda, founded about 743, they made a great centre of faith and learning.",
+              "sources": [
+                "vatican-boniface"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The last journey",
+          "passages": [
+            {
+              "text": "In his late seventies he gave it all up and went back to the Frisians, where he had begun. He was waiting for a group of new Christians when armed robbers fell on his camp. He had 52 companions, and none of them carried weapons. All were killed.",
+              "sources": [
+                "ct-boniface"
+              ]
+            },
+            {
+              "text": "A book with two deep cuts in it is kept at Fulda. He is said to have held it up as a shield.",
+              "sources": [
+                "ct-boniface"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Not dumb dogs",
+          "passages": [
+            {
+              "text": "His letters show a man often close to despair. The days are full of trouble, he wrote. But we must not be dogs that do not bark, or hired men who run from the wolf. We must speak to the great and the small, to the rich and the poor, whether they want to hear or not.",
+              "sources": [
+                "vatican-boniface"
+              ]
+            },
+            {
+              "text": "On the last morning, by one account, he told his companions not to fight. Scripture tells us, he said, not to return evil for evil.",
+              "sources": [
+                "vatican-boniface"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "He is known as the apostle of the Germans. He loved the books of Bede, and wrote home several times to ask for copies.",
+              "sources": [
+                "vatican-boniface",
+                "vatican-bede"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

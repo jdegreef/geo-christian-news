@@ -1,0 +1,127 @@
+{
+  "kind": "person",
+  "year": 1207,
+  "countries": [
+    "germany",
+    "hungary"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/elizabeth-of-hungary",
+  "languages": {
+    "en": {
+      "title": "Elizabeth of Hungary",
+      "names": [
+        "Elisabeth of Hungary",
+        "Saint Elizabeth of Hungary"
+      ],
+      "summary": "The princess who gave away the castle’s bread, lost her home, and died at 24 nursing the poor.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1207, a daughter of the king of Hungary",
+          "sources": [
+            "vatican-elizabeth-hungary"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "November 1231, in Marburg, Germany",
+          "sources": [
+            "vatican-elizabeth-hungary"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Her hospital for the poor",
+          "sources": [
+            "vatican-elizabeth-hungary"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A four-year-old bride-to-be",
+          "passages": [
+            {
+              "text": "When Elizabeth was four, knights came to her father’s court in Hungary and took her away to Germany. She was to marry the heir of Thuringia, for reasons of politics. She was brought up beside him in the castle of the Wartburg, above Eisenach.",
+              "sources": [
+                "vatican-elizabeth-hungary"
+              ]
+            },
+            {
+              "text": "The two of them, Elizabeth and Ludwig, fell in love. Their marriage was a happy one, and they had three children.",
+              "sources": [
+                "vatican-elizabeth-hungary"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The crown and the bread",
+          "photo": "archive/elizabeth-of-hungary",
+          "passages": [
+            {
+              "text": "At court they thought her odd. Once in church she took off her crown and lay on the floor before the cross. How could she wear a crown, she asked, when her king wore thorns?",
+              "sources": [
+                "vatican-elizabeth-hungary"
+              ]
+            },
+            {
+              "text": "She would not eat food if she thought it had been taken unjustly from the people. She carried bread down to the poor herself, and looked to see if their beds were fit to sleep in. When others complained to Ludwig, he said that he was content as long as she did not sell the castle.",
+              "sources": [
+                "vatican-elizabeth-hungary"
+              ]
+            },
+            {
+              "text": "A legend says that he once asked what she had hidden in her apron. She opened it, and the bread had turned to roses.",
+              "sources": [
+                "vatican-elizabeth-hungary"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Turned out",
+          "passages": [
+            {
+              "text": "In 1227 Ludwig left on a crusade and died of fever before his ship had sailed. She was 20. His brother took power and she was put out of the castle. She went from village to village, cooking, spinning and nursing the sick for her keep.",
+              "sources": [
+                "vatican-elizabeth-hungary"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The hospital",
+          "passages": [
+            {
+              "text": "Friends won back some of what was hers. With it she built a hospital in Marburg, and there, dressed in plain grey, she spent her last three years washing and feeding the sick. She did the worst jobs herself. She had learned about Francis of Assisi from his friars, and she wanted to live as he had.",
+              "sources": [
+                "vatican-elizabeth-hungary"
+              ]
+            },
+            {
+              "text": "Her spiritual guide, Conrad, was a severe man, and he tried to hold her back from giving everything away. The poor, she told him, gave her a special grace.",
+              "sources": [
+                "vatican-elizabeth-hungary"
+              ]
+            },
+            {
+              "text": "She died at 24. Only four years later she was declared a saint.",
+              "sources": [
+                "vatican-elizabeth-hungary"
+              ]
+            },
+            {
+              "text": "Three centuries later, in the same castle of the Wartburg, Martin Luther hid from his enemies and translated the New Testament.",
+              "sources": [
+                "ct-luther"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

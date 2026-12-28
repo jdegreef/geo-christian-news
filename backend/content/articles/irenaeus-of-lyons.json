@@ -1,0 +1,150 @@
+{
+  "kind": "person",
+  "year": 135,
+  "countries": [
+    "france"
+  ],
+  "tradition": "",
+  "photo": "archive/irenaeus-of-lyons",
+  "languages": {
+    "en": {
+      "title": "Irenaeus of Lyons",
+      "names": [
+        "Irenaeus",
+        "Saint Irenaeus"
+      ],
+      "summary": "The pastor in Gaul who answered those who claimed to have a secret Christianity for the clever.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 135 to 140, probably in Smyrna",
+          "sources": [
+            "vatican-irenaeus"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "About 202 or 203",
+          "sources": [
+            "vatican-irenaeus"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Bishop of Lyons",
+          "sources": [
+            "vatican-irenaeus"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "His five books against false teaching",
+          "sources": [
+            "vatican-irenaeus"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "From Smyrna to Gaul",
+          "passages": [
+            {
+              "text": "Irenaeus grew up in Smyrna, in what is now Turkey, where he heard the old bishop Polycarp, who was said to have known the apostle John. Later he moved west, to the young church at Lyons in Gaul.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            },
+            {
+              "text": "In 177 the church sent him to Rome with a letter for the pope. The journey saved his life. While he was gone, persecution broke out in Lyons and at least 48 Christians died, among them the bishop, who was 90. Irenaeus came back and was chosen to take his place.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The secret knowledge",
+          "passages": [
+            {
+              "text": "The danger he spent his life on came from within. Teachers known as Gnostics, from the Greek word for knowledge, said that the plain faith of the churches was for simple people. Those who really understood had a deeper, hidden teaching.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            },
+            {
+              "text": "Many of them also taught that the world of matter was bad, and was not made by the good God.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            },
+            {
+              "text": "Irenaeus wrote five books to describe their ideas and answer them.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "An open faith",
+          "photo": "archive/irenaeus-of-lyons",
+          "passages": [
+            {
+              "text": "His reply was that there is no secret. What the apostles taught, they taught in public, and it was handed on in public by the bishops who came after them. Anyone could check.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            },
+            {
+              "text": "It was also the same everywhere. Though the church is scattered through the whole world, he wrote, it keeps this faith as if it lived in one house. The churches in Germany do not believe anything different from those in Spain, in Gaul, in the East, in Egypt or in Libya.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            },
+            {
+              "text": "And because God made the world, matter is good. The body, he said, is holy no less than the spirit.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Three words for the faith",
+          "passages": [
+            {
+              "text": "Pope Benedict XVI summed up what Irenaeus says about the teaching handed down from the apostles in three words. It is public, so nobody holds a private key to it. It is one, whatever language it is spoken in. And it is spiritual, because the Holy Spirit keeps it alive.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            },
+            {
+              "text": "Irenaeus had a picture for the last of these. The faith is like something precious in a good jar. It keeps its own youth, and makes the jar young as well. Where the church is, he wrote, there is the Spirit of God.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "Irenaeus was the first to set out Christian belief as a whole that hangs together. He also gave special weight to the church of Rome, because of its age and its link with Peter and Paul. Catholics see this as early support for the place of the pope. Orthodox and Protestant Christians read the passage differently.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            },
+            {
+              "text": "Tradition says that he died as a martyr, but this is not certain.",
+              "sources": [
+                "vatican-irenaeus"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

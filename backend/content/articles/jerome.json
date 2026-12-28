@@ -1,0 +1,132 @@
+{
+  "kind": "person",
+  "year": 347,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "",
+  "photo": "archive/jerome",
+  "languages": {
+    "en": {
+      "title": "Jerome",
+      "names": [
+        "Saint Jerome"
+      ],
+      "summary": "The bad-tempered scholar who gave the Western church its Bible.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "In Stridon, in the Balkans",
+          "sources": [
+            "ct-jerome"
+          ]
+        },
+        {
+          "label": "Worked in",
+          "text": "Rome, then Bethlehem",
+          "sources": [
+            "ct-jerome"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Latin Bible called the Vulgate",
+          "sources": [
+            "ct-jerome"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A dream",
+          "passages": [
+            {
+              "text": "Jerome was one of the most learned men of his age, and one of the most difficult. He was born to well-off Christian parents, studied in Rome and was baptised there at 19.",
+              "sources": [
+                "ct-jerome"
+              ]
+            },
+            {
+              "text": "He loved the great Latin writers. One Lent, ill in Antioch, he dreamed that he stood before the judgement seat of God. You are a follower of Cicero, said the judge, and not of Christ.",
+              "sources": [
+                "ct-jerome"
+              ]
+            },
+            {
+              "text": "He went to live as a hermit in the Syrian desert. He hated the food, he was lonely, and his mind would not be still. But there a Jewish convert taught him Hebrew. Hardly any Christian scholar in the West knew it.",
+              "sources": [
+                "ct-jerome"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Rome",
+          "passages": [
+            {
+              "text": "In 382 he became secretary to Pope Damasus, who asked him to make sense of the Latin Bible. There were many versions, and they did not agree.",
+              "sources": [
+                "ct-jerome"
+              ]
+            },
+            {
+              "text": "Jerome also made enemies. He mocked the clergy for their perfume and their beards. If a beard makes a man holy, he said, nothing is holier than a goat. When Damasus died, he had to leave.",
+              "sources": [
+                "ct-jerome"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bethlehem",
+          "photo": "archive/jerome",
+          "passages": [
+            {
+              "text": "A wealthy friend and student went with him to Bethlehem. Her name was Paula, and she used her fortune to build a monastery for him, houses for women, and a guest house for pilgrims.",
+              "sources": [
+                "ct-jerome",
+                "vatican-jerome-1"
+              ]
+            },
+            {
+              "text": "There he did something bold. He translated the Old Testament from the Hebrew, and not from the Greek version that Christians were used to. He asked rabbis for help. The whole work took him 23 years.",
+              "sources": [
+                "ct-jerome"
+              ]
+            },
+            {
+              "text": "His Bible came to be known as the Vulgate, the common version. For a thousand years it was the Bible of Western Europe.",
+              "sources": [
+                "ct-jerome"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What followed",
+          "passages": [
+            {
+              "text": "Jerome had wanted people to have the Bible in the language they spoke. In time the people stopped speaking Latin, and his translation became a book that most could not read. Later translators such as William Tyndale and Martin Luther went back to the Hebrew and Greek, as he had done.",
+              "sources": [
+                "ct-jerome"
+              ]
+            },
+            {
+              "text": "He also marked some books of the Old Testament, those not found in the Hebrew Bible, as being of a lower rank. Protestants later left them out. Catholics and Orthodox keep them.",
+              "sources": [
+                "ct-jerome"
+              ]
+            },
+            {
+              "text": "He once wrote that not to know the Scriptures is not to know Christ.",
+              "sources": [
+                "vatican-jerome-1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "kind": "person",
+  "year": 675,
+  "countries": [
+    "syria"
+  ],
+  "tradition": "",
+  "photo": "archive/john-of-damascus",
+  "languages": {
+    "en": {
+      "title": "John of Damascus",
+      "names": [
+        "Saint John of Damascus",
+        "John Damascene"
+      ],
+      "summary": "The monk who defended the holy images while living under Muslim rule.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Home",
+          "text": "Damascus, then the monastery of Mar Saba near Jerusalem",
+          "sources": [
+            "ct-damascus"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Defending icons",
+          "sources": [
+            "ct-damascus",
+            "vatican-damascus"
+          ]
+        },
+        {
+          "label": "Also wrote",
+          "text": "Hymns, and a summary of the faith of the Eastern church",
+          "sources": [
+            "ct-damascus"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "At the caliph’s court",
+          "passages": [
+            {
+              "text": "John came from a wealthy Christian family in Damascus, which was then the capital of the Muslim empire. Like his father, he held a high post at the court of the caliph. Then he gave it up and became a monk at Mar Saba, a monastery in the desert near Jerusalem.",
+              "sources": [
+                "ct-damascus",
+                "vatican-damascus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The war on images",
+          "passages": [
+            {
+              "text": "In 726 the Christian emperor in Constantinople, Leo III, turned against icons, the holy pictures that Christians used in prayer. The Ten Commandments forbid idols, said those who agreed with him. A few years later he ordered the pictures destroyed.",
+              "sources": [
+                "ct-damascus"
+              ]
+            },
+            {
+              "text": "Far away, under Muslim rule, John wrote three works against the emperor’s policy.",
+              "sources": [
+                "ct-damascus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "His answer",
+          "photo": "archive/john-of-damascus",
+          "passages": [
+            {
+              "text": "No one may worship an image, he said. Worship belongs to God. But honour is something else, and honour shown to a picture passes to the person in it.",
+              "sources": [
+                "ct-damascus",
+                "vatican-damascus"
+              ]
+            },
+            {
+              "text": "His deepest argument was about Christ. The God who cannot be seen became a man who could be seen. So he can be painted. “I do not worship matter,” he wrote, “I worship the God of matter, who became matter for my sake.”",
+              "sources": [
+                "ct-damascus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What was decided",
+          "passages": [
+            {
+              "text": "John died before it was settled. Many pictures were lost. In 787 a council at Nicaea took his side. Orthodox churches are full of icons to this day, and Catholics too use images.",
+              "sources": [
+                "ct-damascus",
+                "vatican-damascus"
+              ]
+            },
+            {
+              "text": "Protestants have not all agreed. In the Reformation, Ulrich Zwingli and John Calvin had the pictures taken out of the churches, using some of the same arguments that Leo’s bishops had used.",
+              "sources": [
+                "ct-zwingli",
+                "ct-damascus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The goodness of things",
+          "passages": [
+            {
+              "text": "Behind the argument over pictures lay a bigger question. Can God use ordinary things? John pointed to the wood of the cross, the ink and pages of the Gospels, and the bread and wine. All of them are matter, and God has worked through all of them.",
+              "sources": [
+                "ct-damascus",
+                "vatican-damascus"
+              ]
+            },
+            {
+              "text": "He was also a gatherer. His Fount of Wisdom put together what the Greek teachers before him had said about God, the world and salvation. Thomas Aquinas and others in the West learned from him. He was also one of the great hymn writers of the Orthodox Church, as Ephrem the Syrian was for Christians who spoke Syriac.",
+              "sources": [
+                "ct-damascus",
+                "vatican-ephrem"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The basket seller",
+          "passages": [
+            {
+              "text": "Tradition says that his fellow monks thought his fine writing made him proud, and sent him to sell baskets in the streets of Damascus, where he had once been a great man. He went.",
+              "sources": [
+                "ct-damascus"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

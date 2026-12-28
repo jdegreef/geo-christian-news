@@ -1,0 +1,133 @@
+{
+  "kind": "person",
+  "year": 540,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "",
+  "photo": "archive/gregory-the-great",
+  "languages": {
+    "en": {
+      "title": "Gregory the Great",
+      "names": [
+        "Pope Gregory the Great",
+        "Gregory I"
+      ],
+      "summary": "The monk who did not want to be pope, fed a starving city, and sent missionaries to the English.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 540, in Rome",
+          "sources": [
+            "vatican-gregory"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Bishop of Rome, 590 to 604",
+          "sources": [
+            "vatican-gregory"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "His letters, care for the poor, and the mission to England",
+          "sources": [
+            "vatican-gregory",
+            "bede-history"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "From mayor to monk",
+          "passages": [
+            {
+              "text": "Gregory came from one of the great families of Rome, and at about 30 he was the chief official of the city. Then he gave it up, turned his family home into a monastery and went to live there as a monk. He looked back on it as a happy time for the rest of his life.",
+              "sources": [
+                "vatican-gregory"
+              ]
+            },
+            {
+              "text": "They did not last. The pope sent him as his ambassador to Constantinople. In 590, with plague in the city, the clergy, the people and the senate chose him as pope. He tried to escape it, and could not.",
+              "sources": [
+                "vatican-gregory"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A city in ruins",
+          "photo": "archive/gregory-the-great",
+          "passages": [
+            {
+              "text": "There had been floods, famine and plague, and the Lombards were pressing in on Rome. Gregory took on the work of a government. He bought grain and gave it out, paid ransoms for prisoners, and made peace with the Lombard king.",
+              "sources": [
+                "vatican-gregory"
+              ]
+            },
+            {
+              "text": "About 800 of his letters survive, and they deal with everything. All this he did in bad health, often from his bed. His voice was so weak that a deacon had to read his sermons for him.",
+              "sources": [
+                "vatican-gregory"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The English",
+          "passages": [
+            {
+              "text": "Bede tells the story that Gregory, before he was pope, saw some fair boys for sale in the market in Rome and asked where they were from. Angles, he was told. They have the faces of angels, he replied.",
+              "sources": [
+                "bede-history"
+              ]
+            },
+            {
+              "text": "Whether or not it happened, in 596 he sent a monk named Augustine with about 40 companions to preach to the English. The king of Kent was baptised, and Augustine became the first archbishop of Canterbury. He is not the same man as Augustine of Hippo.",
+              "sources": [
+                "bede-history"
+              ]
+            },
+            {
+              "text": "Gregory told the missionaries not to pull down the temples but to turn them into churches, and to let people keep their feasts in a new way. No one, he wrote, climbs a mountain by leaps, but step by step.",
+              "sources": [
+                "bede-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A book for pastors",
+          "passages": [
+            {
+              "text": "He wrote a handbook for pastors. A pastor must first live what he preaches. He must speak differently to different people. And he should be humble, because he too is weak.",
+              "sources": [
+                "vatican-gregory-2"
+              ]
+            },
+            {
+              "text": "Gregory loved the Bible, and thought that it should be read less to know more than to live better. When the bishop of Constantinople took the title of universal bishop, Gregory objected. He disliked grand titles, and thought that a bishop needed humility above all.",
+              "sources": [
+                "vatican-gregory-2"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Servant",
+          "passages": [
+            {
+              "text": "He called himself the servant of the servants of God, and tried to live by it. Catholics count him among the four great teachers of the Western church, with Ambrose, Jerome and Augustine.",
+              "sources": [
+                "vatican-gregory-2",
+                "vatican-gregory"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

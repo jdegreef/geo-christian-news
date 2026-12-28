@@ -1473,13 +1473,13 @@
     "title": "Saint Irenaeus of Lyons (Benedict XVI, 2007)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070328.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vatican-tertullian": {
     "title": "Tertullian (Benedict XVI, 2007)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070530.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vatican-armenia": {
     "title": "Letter for the 1,700th anniversary of the baptism of the Armenian people (John Paul II, 2001)",
@@ -1497,13 +1497,13 @@
     "title": "Saint Gregory the Great (Benedict XVI, 2008)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080528.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vatican-boniface": {
-    "title": "Saint Boniface (Benedict XVI, 2009)",
+    "title": "Saint Boniface, the Apostle of the Germans (Benedict XVI, 2009)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090311.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vatican-slavs": {
     "title": "Slavorum Apostoli, on Cyril and Methodius (John Paul II, 1985)",
@@ -2124,10 +2124,10 @@
     "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
   },
   "vatican-benedict": {
-    "title": "Audience on St Benedict of Norcia (9 April 2008)",
+    "title": "Saint Benedict of Norcia (Benedict XVI, 2008)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080409.html",
-    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vatican-francis": {
     "title": "Audience on St Francis of Assisi (27 January 2010)",
@@ -3723,7 +3723,7 @@
     "title": "Saint Ambrose of Milan (Benedict XVI, 2007)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20071024.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vatican-catherine": {
     "title": "Saint Catherine of Siena (Benedict XVI, 2010)",
@@ -4628,7 +4628,7 @@
   "ct-jerome": {
     "title": "Jerome",
     "publisher": "Christianity Today",
-    "url": "https://www.christianitytoday.com/history/people/scholarsandscientists/jerome.html",
+    "url": "https://www.christianitytoday.com/2008/08/jerome/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "ct-kjv": {
@@ -6840,10 +6840,10 @@
     "terms": "© Libreria Editrice Vaticana. We state facts in our own words with a link."
   },
   "vatican-ephrem": {
-    "title": "General audience on Saint Ephrem (28 November 2007)",
+    "title": "Saint Ephrem the Syrian (Benedict XVI, 2007)",
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20071128.html",
-    "terms": "© Libreria Editrice Vaticana. We state facts in our own words with a link."
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
   "vn-canticle": {
     "title": "St. Francis of Assisi’s ‘Canticle of the Creatures’ turns 800 (October 2024)",
@@ -7906,5 +7906,239 @@
     "publisher": "Fordham University Internet History Sourcebooks",
     "url": "https://sourcebooks.fordham.edu/basis/columba-e.asp",
     "terms": "Educational use. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-ignatius": {
+    "title": "Saint Ignatius of Antioch (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070314.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-justin": {
+    "title": "Saint Justin, Philosopher and Martyr (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070321.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-origen": {
+    "title": "Origen of Alexandria: life and work (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070425.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-cyprian": {
+    "title": "Saint Cyprian (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070606.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-basil": {
+    "title": "Saint Basil (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070704.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-nazianzen": {
+    "title": "Saint Gregory Nazianzus (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070808.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-nyssa": {
+    "title": "Saint Gregory of Nyssa (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070829.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-chrysostom-antioch": {
+    "title": "Saint John Chrysostom, the years in Antioch (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070919.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-chrysostom": {
+    "title": "Saint John Chrysostom, the years in Constantinople (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070926.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-jerome-2": {
+    "title": "Saint Jerome: teaching (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20071114.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-gregory-2": {
+    "title": "Saint Gregory the Great: teaching (Benedict XVI, 2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080604.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-bede": {
+    "title": "Saint Bede, the Venerable (Benedict XVI, 2009)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090218.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-damascus": {
+    "title": "John Damascene (Benedict XVI, 2009)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090506.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-anselm": {
+    "title": "Saint Anselm (Benedict XVI, 2009)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090923.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-bernard": {
+    "title": "Saint Bernard of Clairvaux (Benedict XVI, 2009)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20091021.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-dominic": {
+    "title": "Saint Dominic Guzmán (Benedict XVI, 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100203.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-aquinas": {
+    "title": "Saint Thomas Aquinas (Benedict XVI, 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100602.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-elizabeth-hungary": {
+    "title": "Saint Elizabeth of Hungary (Benedict XVI, 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101020.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-bridget": {
+    "title": "Saint Bridget of Sweden (Benedict XVI, 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101027.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-john-cross": {
+    "title": "Saint John of the Cross (Benedict XVI, 2011)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110216.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-therese": {
+    "title": "Saint Thérèse of Lisieux (Benedict XVI, 2011)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110406.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-justin": {
+    "title": "Justin Martyr",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/justin-martyr/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-origen": {
+    "title": "Origen",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/origen/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-constantine": {
+    "title": "Constantine",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/constantine/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-ambrose": {
+    "title": "Ambrose of Milan",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/ambrose-of-milan/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-chrysostom": {
+    "title": "John Chrysostom",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/john-chrysostom/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-benedict": {
+    "title": "Benedict of Nursia",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/benedict-of-nursia/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-boniface": {
+    "title": "Boniface",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/boniface/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-damascus": {
+    "title": "John of Damascus",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/john-of-damascus/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-anselm": {
+    "title": "Anselm",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/anselm/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-bernard": {
+    "title": "Bernard of Clairvaux",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/bernard-of-clairvaux/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-dominic": {
+    "title": "Dominic",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/dominic/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-aquinas": {
+    "title": "Thomas Aquinas",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2008/08/thomas-aquinas/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-nostra-aetate": {
+    "title": "Nostra Aetate, on the relation of the Church to non-Christian religions (1965)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "fordham-chrysostom-jews": {
+    "title": "John Chrysostom, Eight Homilies Against the Jews, with a discussion by James Parkes",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/source/chrysostom-jews6.asp",
+    "terms": "Educational use. We state facts in our own words with a link, and copy no text."
+  },
+  "fordham-inquisition": {
+    "title": "Bernard Gui: Inquisitorial Technique, with an introduction",
+    "publisher": "Fordham University Internet History Sourcebooks",
+    "url": "https://sourcebooks.fordham.edu/source/inquisition1.asp",
+    "terms": "Educational use. We state facts in our own words with a link, and copy no text."
+  },
+  "ccel-ambrose-synagogue": {
+    "title": "Ambrose, Letter 40 to the emperor Theodosius",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://www.ccel.org/ccel/schaff/npnf210.v.ix.html",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "bede-history": {
+    "title": "Bede, Ecclesiastical History of England, edited by A. M. Sellar (1907)",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/38326",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "vatican-basil-2": {
+    "title": "Saint Basil: teaching (Benedict XVI, 2007)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070801.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   }
 }
