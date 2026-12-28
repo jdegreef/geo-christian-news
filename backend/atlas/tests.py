@@ -53,7 +53,6 @@ from .timeline import years_of
 class ContentTests(TestCase):
     @classmethod
     def setUpTestData(cls):
-        call_command("load_content", verbosity=0)
         cls.editor = get_user_model().objects.create_superuser("editor", password="x")
 
     def nigeria(self, **params):
@@ -796,7 +795,6 @@ class ContentTests(TestCase):
 class SearchTests(TestCase):
     @classmethod
     def setUpTestData(cls):
-        call_command("load_content", verbosity=0)
         cls.editor = get_user_model().objects.create_superuser("editor", password="x")
 
     def search(self, q, **params):
@@ -909,7 +907,6 @@ class NewsFeatureTests(TestCase):
 
     @classmethod
     def setUpTestData(cls):
-        call_command("load_content", verbosity=0)
         cls.editor = get_user_model().objects.create_user("editor")
 
     def publish(self, *keys, **changes):
@@ -1013,10 +1010,6 @@ class NewsFeatureTests(TestCase):
 
 
 class PrayerYearTests(TestCase):
-    @classmethod
-    def setUpTestData(cls):
-        call_command("load_content", verbosity=0)
-
     def days(self, **params):
         return self.client.get("/api/prayers/days/", params).json()
 
@@ -1055,10 +1048,6 @@ class PrayerYearTests(TestCase):
 
 @override_settings(RESEND_API_KEY="key", RESEND_SEGMENT_ID="list")
 class EmailTests(TestCase):
-    @classmethod
-    def setUpTestData(cls):
-        call_command("load_content", verbosity=0)
-
     def setUp(self):
         cache.clear()
         patcher = patch("atlas.emails.call", return_value={"data": []})
@@ -1162,7 +1151,6 @@ class FollowTests(TestCase):
 
     @classmethod
     def setUpTestData(cls):
-        call_command("load_content", verbosity=0)
         cls.editor = get_user_model().objects.create_superuser("editor", password="x")
 
     def setUp(self):
@@ -1337,10 +1325,6 @@ class ReportTests(TestCase):
 
 
 class AskTests(TestCase):
-    @classmethod
-    def setUpTestData(cls):
-        call_command("load_content", verbosity=0)
-
     def ask(self, question, language="en"):
         response = self.client.get("/api/ask/", {"q": question, "language": language})
         self.assertEqual(response.status_code, 200)

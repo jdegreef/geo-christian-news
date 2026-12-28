@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { LANGUAGE_NAMES, languagesOfPage } from '#lib/languages.ts';
+	import { LANGUAGE_NAMES, SHOWN_LANGUAGES, languagesOfPage } from '#lib/languages.ts';
 	import { m } from '#lib/paraglide/messages.js';
-	import { getLocale, locales, localizeHref } from '#lib/paraglide/runtime.js';
+	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 
 	let menu: HTMLDetailsElement;
 	const here = $derived(languagesOfPage());
 	const choices = $derived(
-		locales.map((locale) => ({
+		SHOWN_LANGUAGES.map((locale) => ({
 			locale,
 			// A page that isn't in the other language yet leads to that language's home page.
 			href: localizeHref(here.includes(locale) ? page.url.pathname + page.url.search : '/', {

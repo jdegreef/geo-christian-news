@@ -1,5 +1,7 @@
+import { SHOW_UNCHECKED_LANGUAGES } from '$app/env/public';
 import { page } from '$app/state';
 import { locales, type Locale } from '#lib/paraglide/runtime.js';
+import { LISTED_LANGUAGES } from '#lib/site.ts';
 
 /** Each language by its own name, as the menu shows it. */
 export const LANGUAGE_NAMES: Record<Locale, string> = {
@@ -7,6 +9,11 @@ export const LANGUAGE_NAMES: Record<Locale, string> = {
 	fr: 'Français',
 	es: 'Español'
 };
+
+/** The languages readers can open. One nobody has checked waits until the owner shows it. */
+export const SHOWN_LANGUAGES: readonly Locale[] = SHOW_UNCHECKED_LANGUAGES
+	? locales
+	: LISTED_LANGUAGES;
 
 /** Sections written only in English so far. */
 const ONLY_ENGLISH = [
