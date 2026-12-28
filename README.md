@@ -2,7 +2,7 @@
 
 Christian news, data and history, country by country. English first, then many languages.
 
-- `backend/`: Django and Django REST Framework. The public API only reads, apart from the email sign-up; editing happens in the Django admin.
+- `backend/`: Django and Django REST Framework. The public API only reads, apart from the email sign-ups and reports of mistakes; editing happens in the Django admin.
 - `frontend/`: SvelteKit. Pages are rendered when asked for, so published news appears without a rebuild.
 - `render.yaml`: the API, the website and a Postgres database on Render.
 
@@ -76,6 +76,14 @@ Files in `backend/content/` load on every deploy.
 
 Every fact has a "Make a picture" button, which opens `/countries/<slug>/share`. The reader picks a shape and one of the country's photos, and the browser draws the picture, so new facts and photos need nothing extra. It starts with the photo matched to the fact as its mission moment, or else the country's lead photo. The source, our name and the photo's credit are part of every picture; keep them there. The shapes are in `frontend/src/lib/slides/card.ts`.
 
+### Tools for visitors
+
+- **Ask (`/ask`).** Answers are our own lines, word for word, each with its sources. `backend/atlas/ask.py` picks them by matching words; no AI writes anything, and it costs nothing. When nothing matches well it says so. The words it leaves out or treats as alike are under `ask` in `search.json`.
+- **Your church's world map (`/church-map`).** The church's name and countries live only in the page's address, so nothing is stored. The browser draws the picture.
+- **Listen.** The button in the header reads a page aloud with the browser's own voice, so it is free. Some browsers make that voice on their maker's servers. Where no voice starts, the reader is told so. `frontend/src/lib/speech.ts` decides what is read: headings and text, not menus, tables or references. Put `data-silent` on anything else it should skip.
+- **Report a mistake (`/report`).** Reports are kept in the admin, under Reports, with the page they are about and nothing about the reader. Set `REPORTS_TO` on the API service to have them emailed too, at most 10 a day. It needs `RESEND_API_KEY`. Never write the address in this repository.
+- **Follow a country (`/follow`).** By email (below), or with a news reader app from `/news/feed.xml?c=kenya&c=ghana`.
+
 ### The news desk
 
 1. **Find.** In the admin, open Leads and choose "Look for news now", or run `uv run python manage.py find_news`. It saves headlines and links from `feeds.json`, never article text. Mark each one "Chosen" or "Not for us"; the rest are deleted after 30 days.
@@ -130,3 +138,9 @@ Readers sign up on the Pray page and confirm from a link we email them. [Resend]
 `python manage.py send_prayer` sends today's prayer, by the UTC calendar, and only once however often it runs. Run it daily from a Render cron job. `--preview` prints the email and sends nothing; `--to you@example.org` sends it to one address as a test.
 
 Keep the API at one process: the limits on sign-up emails are counted in its memory. When Resend is on a paid plan, raise `CONFIRMATIONS_A_DAY` in `backend/atlas/emails.py`.
+
+## Country news by email
+
+Readers choose countries at `/follow` and confirm from a link. They get at most one email a week for each country, and none in a week with no news. It holds only the stories a person approved in the last week, Monday to Sunday. Email following stays hidden until `RESEND_API_KEY` and `RESEND_NEWS_SEGMENT_ID` are both on the API service. That is a second segment, apart from the daily prayer's. Each country becomes a topic at Resend when its first reader follows it, so readers can leave one country and keep the rest.
+
+`python manage.py send_country_news` sends last week's news. Run it every Monday from a Render cron job. Running it twice sends nothing twice. `--preview` prints the emails and sends nothing.

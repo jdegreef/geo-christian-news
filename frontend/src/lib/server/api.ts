@@ -33,7 +33,7 @@ export async function api<T>(
 export async function post(
 	fetch: typeof globalThis.fetch,
 	path: string,
-	body: Record<string, string>
+	body: Record<string, string | string[]>
 ): Promise<number> {
 	try {
 		const response = await fetch(`${BASE}/api/${path}`, {
