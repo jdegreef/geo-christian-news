@@ -1,0 +1,103 @@
+{
+  "kind": "society",
+  "year": 1845,
+  "countries": [
+    "united-states",
+    "china"
+  ],
+  "tradition": "baptist",
+  "photo": "archive/lottie-moon",
+  "languages": {
+    "en": {
+      "title": "The International Mission Board",
+      "names": [
+        "International Mission Board",
+        "Lottie Moon"
+      ],
+      "summary": "The mission agency of Southern Baptists in the United States, paid for in large part by a Christmas offering named after one missionary.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1845, as the Foreign Mission Board",
+          "sources": [
+            "imb-milestones"
+          ]
+        },
+        {
+          "label": "Sent by",
+          "text": "The Southern Baptist Convention",
+          "sources": [
+            "imb-milestones"
+          ]
+        },
+        {
+          "label": "Missionaries",
+          "text": "More than 3,500",
+          "sources": [
+            "alabamabaptist-imb"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "More than 110 countries",
+          "sources": [
+            "imb-facts"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A beginning tied to slavery",
+          "passages": [
+            {
+              "text": "Southern Baptists broke away from Baptists in the North in 1845. The quarrel was over whether a slave owner could be a missionary. The new convention set up its mission board in Richmond, Virginia.",
+              "sources": [
+                "npr-sbc-1995",
+                "furman-sbc",
+                "imb-milestones"
+              ]
+            },
+            {
+              "text": "In 1995 the convention passed a resolution that lamented slavery and admitted that many of its founders had defended it.",
+              "sources": [
+                "pilot-sbc-1995",
+                "furman-sbc"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Lottie Moon",
+          "passages": [
+            {
+              "text": "China was the board’s first field. Charlotte Moon, known as Lottie, was appointed in July 1873 and served there for 39 years.",
+              "sources": [
+                "imb-milestones",
+                "erlc-imb"
+              ]
+            },
+            {
+              "text": "She wrote home to ask for more workers and for a Christmas offering to pay for them. The first raised 3,315 dollars. The offering now bears her name, and provides more than half of the board’s income.",
+              "sources": [
+                "christianindex-moon",
+                "erlc-imb"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The board took its present name in 1997.",
+              "sources": [
+                "imb-milestones"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -99,6 +99,7 @@ const PAGES = [
 	'/then-and-now',
 	'/then-and-now/kenya',
 	'/sundays',
+	'/mission-organizations',
 	'/topics',
 	'/topics/persecution',
 	'/worship',

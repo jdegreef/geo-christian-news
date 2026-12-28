@@ -1,0 +1,94 @@
+{
+  "kind": "society",
+  "year": 1907,
+  "countries": [
+    "brazil",
+    "portugal",
+    "chile"
+  ],
+  "tradition": "baptist",
+  "languages": {
+    "en": {
+      "title": "Brazilian Baptist World Missions",
+      "names": [
+        "Junta de Missões Mundiais"
+      ],
+      "summary": "The mission board that Brazilian Baptists set up in 1907, when they were still a very small church themselves.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1907",
+          "sources": [
+            "jmm-historia"
+          ]
+        },
+        {
+          "label": "Name in Portuguese",
+          "text": "Junta de Missões Mundiais",
+          "sources": [
+            "jmm-about"
+          ]
+        },
+        {
+          "label": "Sent by",
+          "text": "The Brazilian Baptist Convention",
+          "sources": [
+            "jmm-about"
+          ]
+        },
+        {
+          "label": "Missionaries",
+          "text": "2,510 in 97 countries on its own page; its director gave 2,169 in 93 for 2024",
+          "sources": [
+            "jmm-about",
+            "jmm-2025"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Sending from the beginning",
+          "passages": [
+            {
+              "text": "Brazilian Baptists formed their national convention in 1907 and set up a board for foreign missions in the same year.",
+              "sources": [
+                "jmm-historia"
+              ]
+            },
+            {
+              "text": "Chile and Portugal were the first fields. In 1911 João Jorge de Oliveira went to Portugal, the first Brazilian whom the board sent overseas.",
+              "sources": [
+                "jmm-historia",
+                "jmm-chile"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Preschools",
+          "passages": [
+            {
+              "text": "One of its best-known programmes is PEPE, which helps churches to run preschools for children in poor neighbourhoods. It turned 25 with 866 centres and 2,255 teachers.",
+              "sources": [
+                "jmm-pepe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Counting missionaries",
+          "passages": [
+            {
+              "text": "The board’s own figures differ from page to page, partly because they come from different years. Both of the latest ones are in the box of facts.",
+              "sources": [
+                "jmm-about",
+                "jmm-2025"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

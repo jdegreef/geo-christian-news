@@ -2076,5 +2076,359 @@
         "caption": "The Virgin of Guadalupe, painted in Mexico by Nicolás Enríquez in 1773"
       }
     }
+  },
+  {
+    "file": "dominican-friars-fribourg",
+    "width": 1600,
+    "height": 1067,
+    "credit": "IoannesII",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dominican_Friars_at_St-Hyacinthe_Garden_in_Fribourg,_2019.jpg",
+    "languages": {
+      "en": {
+        "alt": "Seven friars in white habits and black cloaks stand in a row under bare trees",
+        "caption": "Dominican friars from five countries in Fribourg, Switzerland, in 2019"
+      }
+    }
+  },
+  {
+    "file": "salesian-crespi-canoe",
+    "width": 1280,
+    "height": 816,
+    "focus": "50% 85%",
+    "credit": "Unknown",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:P.-Crespi-in-piroga_0011.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a long canoe full of people, some in hats, on a forest river",
+        "caption": "Father Carlo Crespi, a Salesian, travels by canoe with settlers and Shuar people, in the 1920s or 1930s"
+      }
+    }
+  },
+  {
+    "file": "maria-mazzarello",
+    "width": 960,
+    "height": 1421,
+    "focus": "50% 20%",
+    "credit": "M. S. Pine",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Don-bosco-pine-p105.jpg",
+    "languages": {
+      "en": {
+        "alt": "Black and white picture of a nun with folded hands beside a statue of Mary",
+        "caption": "Maria Mazzarello, first superior of the Salesian Sisters, from a book of 1916"
+      }
+    }
+  },
+  {
+    "file": "arnold-janssen-tomb",
+    "width": 1600,
+    "height": 1267,
+    "credit": "Kleon3",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2017_Benedenkapel_Kloosterkerk_Missiehuis_St-Micha%C3%ABl,_Steyl_03.jpg",
+    "languages": {
+      "en": {
+        "alt": "Dark stone tomb with flowers in front of a tall window of coloured glass",
+        "caption": "The tomb of Arnold Janssen in the mission house at Steyl"
+      }
+    }
+  },
+  {
+    "file": "louise-de-marillac",
+    "width": 1188,
+    "height": 1600,
+    "focus": "50% 30%",
+    "credit": "anonymous",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Portrait_de_Louise_Legras,_n%C3%A9e_de_Marillac_(1591-1622)._-_P849_-_Mus%C3%A9e_Carnavalet.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old painting of a woman in a dark hood and white collar",
+        "caption": "Louise de Marillac, by an unknown painter"
+      }
+    }
+  },
+  {
+    "file": "franciscan-missionaries-of-mary-india",
+    "width": 1280,
+    "height": 840,
+    "credit": "Franciscan missionaries of Mary",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Franciscaines_missionnaires_de_Marie_Indes.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old postcard of sisters in white, one on horseback, below a thatched house on a hillside",
+        "caption": "Franciscan Missionaries of Mary on a journey in the hills of India, on an old French postcard"
+      }
+    }
+  },
+  {
+    "file": "eugene-de-mazenod",
+    "width": 1200,
+    "height": 1600,
+    "focus": "50% 25%",
+    "credit": "Véronique PAGNIER",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_de_Mazenod.JPG",
+    "languages": {
+      "en": {
+        "alt": "Painted portrait of a seated bishop in a gold frame",
+        "caption": "Eugene de Mazenod, who founded the Oblates of Mary Immaculate"
+      }
+    }
+  },
+  {
+    "file": "vincentian-chinese-priests",
+    "width": 1280,
+    "height": 803,
+    "credit": "Unknown",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pr%C3%AAtres_chinois_Ningbo.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of eleven Chinese men in long robes on the steps of a building",
+        "caption": "Young Chinese priests ordained by Bishop Paul-Marie Reynaud, a Vincentian, in Ningbo"
+      }
+    }
+  },
+  {
+    "file": "comboni-statue-limone",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Syrio",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Limone_sul_Garda_-_Gruppo_scultoreo_Comboni.jpg",
+    "languages": {
+      "en": {
+        "alt": "Three white statues on stone bases among trees",
+        "caption": "Daniel Comboni kneels before Saint Joseph, in a group of statues at Limone on Lake Garda, where he was born"
+      }
+    }
+  },
+  {
+    "file": "african-missions-dahomey",
+    "width": 960,
+    "height": 1428,
+    "focus": "50% 35%",
+    "credit": "Unknown",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Missionnaire_Dahomey.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old postcard of a bearded priest in white with a group of children under palm leaves",
+        "caption": "A priest of the Society of African Missions in Dahomey, now Benin, about 1930"
+      }
+    }
+  },
+  {
+    "file": "spiritan-seminary-sebire",
+    "width": 1280,
+    "height": 806,
+    "credit": "Holy Ghost Fathers",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:P%C3%A8re_S%C3%A9bire_s%C3%A9minaire.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old postcard of two rows of young African men with three priests",
+        "caption": "Father Sébire, a Spiritan, with students of the seminary in Senegal, on an old postcard"
+      }
+    }
+  },
+  {
+    "file": "paris-foreign-missions-candidates",
+    "width": 1600,
+    "height": 1014,
+    "credit": "Thomon",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Missions_%C3%A9trang%C3%A8res_de_Paris_-_candidats.JPG",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a crowd of young men in black cassocks around a bearded bishop",
+        "caption": "Bishop Jean de Guébriant, head of the Paris Foreign Missions Society, with men training for Asia"
+      }
+    }
+  },
+  {
+    "file": "maryknoll-boxing-lesson",
+    "width": 1600,
+    "height": 1181,
+    "credit": "Unknown",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brother_Barry_Martin,_MM,_teaching_Chinese_boys_to_box,_China,_ca._1918-1938_(MFB-LS0016).jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a man in black watching two boys box while others look on",
+        "caption": "A Maryknoll brother teaches boys to box in China, between 1918 and 1938"
+      }
+    }
+  },
+  {
+    "file": "lottie-moon",
+    "width": 960,
+    "height": 1444,
+    "focus": "50% 30%",
+    "credit": "Unknown",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lottie_Moon-1.jpg",
+    "languages": {
+      "en": {
+        "alt": "Oval black and white portrait of a young woman with ribbons in her hair",
+        "caption": "Lottie Moon, who served in China for 39 years"
+      }
+    }
+  },
+  {
+    "file": "john-nevins-andrews",
+    "width": 1067,
+    "height": 1600,
+    "focus": "50% 25%",
+    "credit": "Crispell Gallery",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Nevins_Andrews.jpg",
+    "languages": {
+      "en": {
+        "alt": "Black and white portrait of a bearded man in a dark coat",
+        "caption": "John Nevins Andrews, the first official Adventist missionary"
+      }
+    }
+  },
+  {
+    "file": "assemblies-of-god-centennial",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Assemblies of God",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centennial_worship.jpg",
+    "languages": {
+      "en": {
+        "alt": "A large crowd sings with raised hands in an arena",
+        "caption": "Worship at the centenary of the Assemblies of God in Springfield, Missouri, in 2014"
+      }
+    }
+  },
+  {
+    "file": "wyandot-mission-church",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Nyttend",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wyandot_Mission_Church.jpg",
+    "languages": {
+      "en": {
+        "alt": "Small stone church with a red chimney among trees",
+        "caption": "The Wyandot Mission Church in Upper Sandusky, Ohio, where Methodists worked among the Wyandotte people"
+      }
+    }
+  },
+  {
+    "file": "bill-and-vonette-bright",
+    "width": 1280,
+    "height": 1056,
+    "focus": "50% 25%",
+    "credit": "HandigeHarry",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bill_and_Vonette_Bright.jpg",
+    "languages": {
+      "en": {
+        "alt": "A smiling man in a dark suit beside a smiling woman in a pale dress",
+        "caption": "Bill and Vonette Bright, who founded Campus Crusade for Christ, in Finland about 1980"
+      }
+    }
+  },
+  {
+    "file": "navigators-glen-eyrie",
+    "width": 1600,
+    "height": 968,
+    "credit": "David Shankbone",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Navigators_International_Center.jpg",
+    "languages": {
+      "en": {
+        "alt": "Low building with a wooden porch below rocky hills",
+        "caption": "The international office of The Navigators at Glen Eyrie, Colorado Springs, in 2009"
+      }
+    }
+  },
+  {
+    "file": "university-of-the-nations-kona",
+    "width": 1280,
+    "height": 848,
+    "credit": "Ken Eckert",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:University_of_the_Nations,_Kona,_from_Roadside.jpg",
+    "languages": {
+      "en": {
+        "alt": "Wooden building on a bank with palms and pink flowers beside a road",
+        "caption": "The entrance to the University of the Nations, Youth With A Mission’s university, in Kona, Hawaii, in 1992"
+      }
+    }
+  },
+  {
+    "file": "logos-hope-dublin",
+    "width": 1600,
+    "height": 1067,
+    "credit": "William Murphy from Dublin, Ireland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Logos_Hope_IMO_7302914_-_16_May_2009_-_2.jpg",
+    "languages": {
+      "en": {
+        "alt": "White ship with several decks at a quay",
+        "caption": "The Logos Hope in Dublin, May 2009"
+      }
+    }
+  },
+  {
+    "file": "ship-duff-tahiti",
+    "width": 1600,
+    "height": 1148,
+    "credit": "Joseph Martin Kronheim and Company",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_missionary_ship_%22Duff%22_arriving_(ca._1797)_at_Otaheite,_lithograph_by_Kronheim_%26_Co.jpg",
+    "languages": {
+      "en": {
+        "alt": "Coloured print of a sailing ship with canoes around it and mountains behind",
+        "caption": "The mission ship Duff arrives at Tahiti in 1797, in a later print"
+      }
+    }
+  },
+  {
+    "file": "ct-studd",
+    "width": 500,
+    "height": 706,
+    "focus": "50% 30%",
+    "credit": "Unknown",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Thomas_Studd_circa_1880.jpg",
+    "languages": {
+      "en": {
+        "alt": "Oval black and white portrait of a young man with a moustache",
+        "caption": "C.T. Studd as a young cricketer, about 1880"
+      }
+    }
   }
 ]

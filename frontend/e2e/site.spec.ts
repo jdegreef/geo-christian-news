@@ -403,7 +403,13 @@ test('a reader finds a country in the prayer calendar and opens its day', async 
 });
 
 test('a reader goes from a list of great churches to one of them and back', async ({ page }) => {
-	for (const path of ['/cities', '/great-churches', '/sundays', '/guides/mission-trips']) {
+	for (const path of [
+		'/cities',
+		'/great-churches',
+		'/sundays',
+		'/mission-organizations',
+		'/guides/mission-trips'
+	]) {
 		await page.goto(path);
 		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
 	}

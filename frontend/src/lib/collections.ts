@@ -1,5 +1,5 @@
 import { m } from '#lib/paraglide/messages.js';
-import type { ArticleCard } from '#lib/types.ts';
+import type { ArticleCard, PlacedArticle } from '#lib/types.ts';
 
 /** Kinds of article that also have a page of their own, where each is shown with a photo. */
 export const COLLECTIONS: {
@@ -10,6 +10,8 @@ export const COLLECTIONS: {
 	/** The link back from one article to the whole collection. */
 	all: () => string;
 	note?: () => string;
+	/** Headings to sort a long list under. Each page goes under the first that fits. */
+	groups?: { id: string; title: () => string; fits: (article: PlacedArticle) => boolean }[];
 }[] = [
 	{
 		kind: 'city',
@@ -32,5 +34,26 @@ export const COLLECTIONS: {
 		intro: m.sundays_intro,
 		all: m.articles_all_sundays,
 		note: m.sundays_note
+	},
+	{
+		kind: 'society',
+		path: '/mission-organizations',
+		title: m.societies,
+		intro: m.societies_intro,
+		all: m.articles_all_societies,
+		note: m.societies_note,
+		groups: [
+			{
+				id: 'catholic',
+				title: m.societies_catholic,
+				fits: ({ tradition }) => tradition === 'catholic'
+			},
+			{
+				id: 'independent',
+				title: m.societies_independent,
+				fits: ({ tradition }) => tradition === 'evangelical'
+			},
+			{ id: 'churches', title: m.societies_churches, fits: () => true }
+		]
 	}
 ];

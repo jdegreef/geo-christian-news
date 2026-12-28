@@ -11,7 +11,8 @@
     "en": {
       "title": "The Basel Mission",
       "names": [
-        "Basel Mission"
+        "Basel Mission",
+        "Mission 21"
       ],
       "summary": "A mission school in a Swiss city that kept sending people to Ghana when most of those before them had died.",
       "finished": false,
@@ -43,6 +44,13 @@
           "text": "The Presbyterian Church of Ghana",
           "sources": [
             "wcc-pcg"
+          ]
+        },
+        {
+          "label": "Today",
+          "text": "Part of Mission 21 since 2001",
+          "sources": [
+            "kulturgut-basel"
           ]
         }
       ],
@@ -104,6 +112,24 @@
               "text": "The Basel missionaries had to leave in the First World War, and the Church of Scotland sent help. That is why the church took a Presbyterian form. It is now the Presbyterian Church of Ghana, which runs more than a thousand schools, and four hospitals.",
               "sources": [
                 "wcc-pcg"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mission 21",
+          "passages": [
+            {
+              "text": "Since 2001 the Basel Mission has been part of Mission 21, which works with churches on four continents.",
+              "sources": [
+                "kulturgut-basel",
+                "m21-about"
+              ]
+            },
+            {
+              "text": "Mission 21 now looks openly at the harder parts of this history. In the 1860s the leaders in Basel wanted slavery ended among its members in Ghana, while some missionaries there argued for slow change.",
+              "sources": [
+                "m21-slavery"
               ]
             }
           ]

@@ -1,0 +1,88 @@
+{
+  "kind": "society",
+  "year": 1856,
+  "countries": [
+    "france",
+    "sierra-leone"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/african-missions-dahomey",
+  "languages": {
+    "en": {
+      "title": "The Society of African Missions",
+      "names": [
+        "Society of African Missions"
+      ],
+      "summary": "A French society whose founder died six weeks after he landed in West Africa, and which carried on without him.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "8 December 1856, Lyon, France",
+          "sources": [
+            "sma-ie-foundation"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Bishop Melchior de Marion Brésillac",
+          "sources": [
+            "sma-ie-foundation"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "907, January 2026",
+          "sources": [
+            "sma-members-2026"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "30 countries",
+          "sources": [
+            "fides-sma"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Six weeks in Freetown",
+          "passages": [
+            {
+              "text": "Bishop Brésillac reached Freetown in Sierra Leone on 14 May 1859. He died there on 25 June.",
+              "sources": [
+                "sma-ie-foundation",
+                "sma-landmarks"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The man who stayed in Lyon",
+          "passages": [
+            {
+              "text": "Augustin Planque led the society from Lyon until 1907. By then it had 296 members, and 205 of them were at work in eight countries of Africa.",
+              "sources": [
+                "sma-ie-foundation",
+                "sma-landmarks"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The society still works mainly in Africa and among people of African descent. It counted 907 members at the start of 2026.",
+              "sources": [
+                "sma-members-2026",
+                "fides-sma"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
