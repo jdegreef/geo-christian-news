@@ -26,6 +26,7 @@
 					<li><a href={localizeHref(section.path)}>{section.label()}</a></li>
 				{/each}
 				<li><a href={localizeHref('/guides')}>{m.guides_title()}</a></li>
+				<li><a href={localizeHref('/learn')}>{m.learn_title()}</a></li>
 				<li><a href={localizeHref('/articles')}>{m.articles()}</a></li>
 				<li><a href={localizeHref('/photos')}>{m.nav_photos()}</a></li>
 				<li><a href={localizeHref('/mission-moment')}>{m.moment()}</a></li>

@@ -5890,5 +5890,11 @@
     "publisher": "The Holy See",
     "url": "https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20161031_omelia-svezia-lund.html",
     "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "owb": {
+    "title": "Open Word Bible, English (Balanced)",
+    "publisher": "Open Word Bible",
+    "url": "https://openwordbible.org/",
+    "terms": "CC0, public domain dedication. Quoted word for word."
   }
 }

@@ -1,0 +1,76 @@
+{
+  "order": 4,
+  "kind": "match",
+  "languages": {
+    "en": {
+      "title": "Match the church to the country",
+      "summary": "Eight churches with a story. Draw a line from each one to its country.",
+      "ages": "8 and up",
+      "steps": [
+        "Read each clue on the left. Which country on the right does it belong to?",
+        "Draw a line to join them.",
+        "Check your answers on the second page. Then find the countries on a map."
+      ],
+      "content": {
+        "pairs": [
+          {
+            "clue": "Eleven churches cut down into solid rock",
+            "match": "Ethiopia"
+          },
+          {
+            "clue": "Monasteries on tall towers of rock, where visitors were once pulled up in a net",
+            "match": "Greece"
+          },
+          {
+            "clue": "A cathedral built of mud bricks, as long as five buses in a row",
+            "match": "Ghana"
+          },
+          {
+            "clue": "More than 50,000 stone crosses, and no two the same",
+            "match": "Armenia"
+          },
+          {
+            "clue": "A church that began in a tent in 1958, and grew to more than 500,000 people",
+            "match": "South Korea"
+          },
+          {
+            "clue": "Christians who still pray in Coptic, which comes from the language of the pharaohs",
+            "match": "Egypt"
+          },
+          {
+            "clue": "The song “Tukutendereza Yesu”, in the Luganda language",
+            "match": "Uganda"
+          },
+          {
+            "clue": "The Toraja people of the hills, who have had the whole Bible in their language since 1960",
+            "match": "Indonesia"
+          }
+        ],
+        "order": [
+          3,
+          5,
+          0,
+          7,
+          2,
+          6,
+          1,
+          4
+        ]
+      },
+      "talk": [
+        "Which of these churches would you most like to visit?",
+        "What would you tell a visitor about your own church?"
+      ],
+      "sources": [
+        "unesco-lalibela",
+        "unesco-meteora",
+        "unesco-navrongo",
+        "unesco-khachkar",
+        "pew-pentecostal-korea",
+        "wcc-coptic",
+        "dacb-balokole",
+        "wcc-toraja"
+      ]
+    }
+  }
+}
