@@ -96,6 +96,38 @@
     }
   },
   {
+    "file": "akropong-school",
+    "width": 1280,
+    "height": 934,
+    "focus": "50% 40%",
+    "credit": "Friedrich Ramseyer (?), Basler Missionsgesellschaft",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Akropong_Mittelschule_B003a.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a long, low school building with a deep porch, behind a garden fence",
+        "caption": "The Basel Mission's middle school at Akropong in Ghana, in about the 1890s"
+      }
+    }
+  },
+  {
+    "file": "aburi-girls-school",
+    "width": 500,
+    "height": 393,
+    "focus": "50% 50%",
+    "credit": "Max Otto Schultze, 1876-1905",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Schulzimmer_in_der_Mädchenschule_Aburi._Afrikanische_und_europäische_Lehrerin.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a lesson on an open porch, with a teacher at an alphabet chart and pupils sitting around",
+        "caption": "A lesson at the Basel Mission's girls' school in Aburi, Ghana, about 1900"
+      }
+    }
+  },
+  {
     "file": "lammermuir-party",
     "width": 1600,
     "height": 979,
@@ -144,6 +176,22 @@
     }
   },
   {
+    "file": "hagia-sophia-christ-mosaic",
+    "width": 1280,
+    "height": 852,
+    "focus": "50% 30%",
+    "credit": "Dosseman",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Deesis_mosaic_full_scene_in_2017_2259.jpg",
+    "languages": {
+      "en": {
+        "alt": "A large, damaged gold mosaic of Christ between Mary and John the Baptist",
+        "caption": "A mosaic of Christ, with Mary and John the Baptist, on a wall of Hagia Sophia"
+      }
+    }
+  },
+  {
     "file": "rabai-first-church",
     "width": 960,
     "height": 1248,
@@ -156,6 +204,38 @@
       "en": {
         "alt": "A white church with a small bell tower and blue porch, behind a paved yard",
         "caption": "The church at Rabai, near Mombasa, where Krapf and Rebmann began their mission in 1846"
+      }
+    }
+  },
+  {
+    "file": "krapf-genesis-swahili",
+    "width": 500,
+    "height": 691,
+    "focus": "50% 10%",
+    "credit": "Johann Ludwig Krapf",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Krapf_Gen1_1844_a.jpg",
+    "languages": {
+      "en": {
+        "alt": "Printed page with Swahili verses and small English words above each line",
+        "caption": "The first chapter of Genesis in Krapf's Swahili, printed in 1849"
+      }
+    }
+  },
+  {
+    "file": "our-lady-of-guadalupe",
+    "width": 500,
+    "height": 778,
+    "focus": "50% 25%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Virgen_de_guadalupe1.jpg",
+    "languages": {
+      "en": {
+        "alt": "An image on cloth of Mary in a blue-green cloak, with rays of light around her",
+        "caption": "The image of Our Lady of Guadalupe in Mexico City"
       }
     }
   },
@@ -224,6 +304,22 @@
     }
   },
   {
+    "file": "jerico-cathedral",
+    "width": 1280,
+    "height": 960,
+    "focus": "50% 40%",
+    "credit": "Raomir Ramirez Morales",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catedral-Santuario_de_Jericó.jpg",
+    "languages": {
+      "en": {
+        "alt": "A red brick church with two towers and a large picture of a nun over the door",
+        "caption": "The cathedral at Jericó in Colombia, where Laura Montoya was born, with her picture over the door"
+      }
+    }
+  },
+  {
     "file": "st-peter-claver-church",
     "width": 960,
     "height": 1440,
@@ -236,6 +332,22 @@
       "en": {
         "alt": "The stone front of a church with two towers on a small square",
         "caption": "The church of St Peter Claver in Cartagena, Colombia"
+      }
+    }
+  },
+  {
+    "file": "gregorio-aglipay",
+    "width": 500,
+    "height": 705,
+    "focus": "50% 15%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gregorio_Aglipay.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a young priest in a black robe and short cape, standing beside a chair",
+        "caption": "Gregorio Aglipay, first head of the Philippine Independent Church, about 1905"
       }
     }
   },

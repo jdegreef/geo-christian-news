@@ -10,7 +10,7 @@ def shelve_home_photos(apps, schema_editor):
 class Migration(migrations.Migration):
 
     dependencies = [
-        ("atlas", "0024_albums"),
+        ("atlas", "0025_reports"),
     ]
 
     operations = [
