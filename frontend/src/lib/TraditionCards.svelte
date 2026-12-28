@@ -4,13 +4,22 @@
 	import { PHOTOS } from '#lib/site.ts';
 	import type { GuideCard } from '#lib/types.ts';
 
-	let { guides }: { guides: GuideCard[] } = $props();
+	/** `under`: the address the pages are at. */
+	let {
+		guides,
+		under = '/guides',
+		heading = 'h3'
+	}: {
+		guides: Pick<GuideCard, 'key' | 'title' | 'summary' | 'photo'>[];
+		under?: string;
+		heading?: 'h2' | 'h3';
+	} = $props();
 </script>
 
 <ul>
 	{#each guides as { key, title, summary, photo } (key)}
 		<li>
-			<a class="card" href={localizeHref(`/guides/${key}`)}>
+			<a class="card" href={localizeHref(`${under}/${key}`)}>
 				{#if photo}
 					<img
 						src="{PHOTOS}/{photo.folder}/{photo.file}-800.webp"
@@ -22,7 +31,7 @@
 					/>
 				{/if}
 				<div>
-					<h3>{title}</h3>
+					<svelte:element this={heading} class="title">{title}</svelte:element>
 					<p class="muted small">{summary}</p>
 				</div>
 			</a>
@@ -62,7 +71,11 @@
 	div {
 		padding: 1rem 1.15rem 1.2rem;
 	}
-	h3 + p {
+	.title {
+		font-size: var(--fs-h3);
+		line-height: 1.3;
+	}
+	.title + p {
 		margin-block-start: 0.4rem;
 	}
 	.credit {

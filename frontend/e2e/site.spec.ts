@@ -24,6 +24,34 @@ test('draft news stays off the page', async ({ page }) => {
 	expect((await page.goto('/news/plateau-arrests'))?.status()).toBe(404);
 });
 
+test('a reader finds what happened on a day, and what the church keeps next', async ({ page }) => {
+	await page.goto('/on-this-day?day=2026-02-18');
+	const days = page.getByRole('main');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('February 18');
+	await expect(days.getByText('dies in Eisleben')).toBeVisible();
+	await page.getByRole('link', { name: 'The day after' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('February 19');
+	await page.getByRole('link', { name: 'October', exact: true }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('October in church history');
+	expect((await page.goto('/on-this-day/13'))?.status()).toBe(404);
+
+	await page.goto('/church-calendar');
+	await expect(page.getByRole('heading', { name: 'Easter', exact: true })).toHaveCount(1);
+	await expect(page.getByRole('heading', { name: 'Orthodox Easter' })).toHaveCount(1);
+});
+
+test('the pages that grow out of the news stay out of search engines', async ({ page }) => {
+	const news = ['week', 'behind', 'good', 'timelines', 'timelines/ukraine-war'];
+	const paths = [...news.map((name) => `/news/${name}`), '/on-this-day', '/on-this-day/3'];
+	for (const path of [...paths, '/church-calendar', '/guides/why-plateau-is-attacked']) {
+		await page.goto(path);
+		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
+	}
+	// With every story still a draft, no page may show one.
+	await page.goto('/news/timelines/plateau-violence');
+	await expect(page.getByText('Our report')).toHaveCount(0);
+});
+
 test('a reader finds out how stories are chosen, checked and corrected', async ({ page }) => {
 	const name = 'How we choose, check and correct stories';
 	for (const from of ['/about', '/news']) {
