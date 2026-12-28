@@ -49,9 +49,10 @@
         },
         {
           "label": "Workers today",
-          "text": "1,400, from 40 countries",
+          "text": "1,400, says its British branch; it partners with more than 2,500, says its main site",
           "sources": [
-            "omf-uk-about"
+            "omf-uk-about",
+            "omf-about"
           ]
         }
       ],

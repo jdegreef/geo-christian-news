@@ -8558,7 +8558,7 @@
   "omf-za-story": {
     "title": "Our story",
     "publisher": "OMF International, Southern Africa",
-    "url": "https://omf.org/web/za/about-us/our-story",
+    "url": "https://omf.org/za/about-us/our-story/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "archiveshub-cim": {
@@ -8823,6 +8823,12 @@
     "title": "Working paper 9/2025 (Jan Hüsgen)",
     "publisher": "Deutsches Zentrum Kulturgutverluste",
     "url": "https://perspectivia.net/servlets/MCRFileNodeServlet/pnet_derivate_00007384/dzk_workingpaper_9_25_huesgen.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "omf-about": {
+    "title": "About OMF",
+    "publisher": "OMF International",
+    "url": "https://omf.org/about-us/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }
