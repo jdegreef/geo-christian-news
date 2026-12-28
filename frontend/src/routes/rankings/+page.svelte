@@ -86,7 +86,7 @@
 		{/each}
 	</ol>
 	<p class="small muted">
-		{m.source()}:
+		{m.source()}
 		<a class="source" href={ranking.source.url}>
 			{ranking.source.publisher}, {ranking.source.title}
 		</a>

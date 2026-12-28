@@ -12,6 +12,7 @@
 	import StoryList from '#lib/StoryList.svelte';
 	import WhereNext from '#lib/WhereNext.svelte';
 	import { localDay } from '#lib/dates.svelte.ts';
+	import { hasSection } from '#lib/languages.ts';
 	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
@@ -26,6 +27,7 @@
 	const gallery = $derived(country.photos.slice(1));
 	const people = $derived(hundred(country));
 
+	const follow = $derived(data.follow && hasSection('/follow', getLocale()));
 	const number = $derived(new Intl.NumberFormat(getLocale(), { notation: 'compact' }));
 	const order = ['christians', 'christian_share', 'christian_growth', 'muslim_growth'];
 	const numbers = $derived(
@@ -166,12 +168,17 @@
 
 <JumpNav items={jumps} />
 
-{#if country.summary || country.has_childrens_page}
+{#if country.summary || country.has_childrens_page || follow}
 	<section class="intro col">
 		{#if country.summary}<p>{country.summary}</p>{/if}
 		{#if country.has_childrens_page}
 			<a class="btn" href={localizeHref(`/countries/${country.slug}/children`)}>
 				{m.children_link({ name: country.name })}
+			</a>
+		{/if}
+		{#if follow}
+			<a class="btn" href={localizeHref(`/follow?c=${country.slug}`)}>
+				{m.follow_country({ name: country.name })}
 			</a>
 		{/if}
 	</section>
@@ -207,8 +214,13 @@
 {#if country.stories.length}
 	<section id="news" class="section band">
 		<div class="col">
-			<div class="section-head"><h2>{m.news()}</h2></div>
-			<StoryList stories={country.stories} />
+			<div class="section-head">
+				<h2>{m.news()}</h2>
+				<a href={localizeHref(`/news?country=${country.slug}`)}>
+					{m.news_country_link({ name: country.name })}
+				</a>
+			</div>
+			<StoryList stories={country.stories.slice(0, 3)} />
 		</div>
 	</section>
 {/if}

@@ -137,7 +137,7 @@
 		<li><i data-chart style:background="var(--border)"></i>{m.needs_unknown()}</li>
 	</ul>
 	<p class="small muted">
-		{m.source()}:
+		{m.source()}
 		{#each sources as source, i (source.key)}
 			{i ? '; ' : ''}<a class="source" href={source.url}>{source.publisher}, {source.title}</a>
 		{/each}.

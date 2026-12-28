@@ -171,6 +171,31 @@ export interface Photo {
 	source_url: string;
 }
 
+/** A photo on the photos page. */
+export interface WallPhoto extends Photo {
+	/** Where its files are, under /photos. */
+	folder: string;
+	/** Where it was taken, if we know. `has_page`: we have a page about the country. */
+	country: { slug: string; name: string; has_page: boolean } | null;
+}
+
+/** Part of the photos page, with the albums and places a reader can choose. */
+export interface PhotoPage {
+	total: number;
+	page: number;
+	pages: number;
+	/** The photo of the week, when no album or place is chosen. */
+	lead: WallPhoto | null;
+	photos: WallPhoto[];
+	albums: { slug: string; name: string; count: number; cover: WallPhoto | null }[];
+	regions: {
+		slug: string;
+		name: string;
+		count: number;
+		countries: { slug: string; name: string; count: number }[];
+	}[];
+}
+
 /** A fact, a prayer and a photo that go together, for one slide in a service. */
 export interface Moment {
 	fact: Line;
@@ -308,6 +333,9 @@ export interface Story {
 	/** What we got wrong and put right. Usually empty. */
 	correction: string;
 	countries: Place[];
+	topics: Named[];
+	/** From our library, never of the event itself. `folder` is where its files are, under /photos. */
+	photo: (Photo & { folder: string }) | null;
 	links: { publisher: string; url: string }[];
 	/** The articles that explain it. */
 	articles: Titled[];

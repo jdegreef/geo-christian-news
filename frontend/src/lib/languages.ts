@@ -6,10 +6,12 @@ export const LANGUAGE_NAMES: Record<Locale, string> = { en: 'English', fr: 'Fran
 
 /** Sections with nothing in them yet, by language. No menu or page there links to them. */
 const NOT_YET: Partial<Record<Locale, string[]>> = {
-	fr: ['/guides', '/articles', '/children', '/spread', '/pray/calendar']
+	fr: ['/guides', '/articles', '/children', '/spread', '/pray/calendar', '/news', '/follow', '/ask']
 };
 
+/** How we choose the news is about the whole site, so it is there even before the news is. */
 export const hasSection = (path: string, locale: Locale) =>
+	path === '/news/how-we-check' ||
 	!NOT_YET[locale]?.some((missing) => path === missing || path.startsWith(`${missing}/`));
 
 /** The languages the page being read exists in. A page about one thing says so itself. */

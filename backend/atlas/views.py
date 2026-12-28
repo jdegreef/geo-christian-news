@@ -1,6 +1,7 @@
 import logging
 from datetime import timedelta
 from itertools import groupby
+from math import ceil
 from urllib.parse import urljoin
 
 from django.core.exceptions import ValidationError
@@ -8,13 +9,16 @@ from django.core.validators import validate_email
 from django.db import connection
 from django.db.models import Exists, F, OuterRef
 from django.http import Http404
+from django.utils import timezone
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
 from . import emails
+from .ask import answer
 from .feeds import feeds
 from .links import Linker
 from .models import (
+    Album,
     Article,
     Chapter,
     ChildrensPage,
@@ -29,10 +33,12 @@ from .models import (
     PhotoText,
     Prayer,
     RegionText,
+    Report,
     Story,
     TopicText,
     WorldFigure,
 )
+from .photo_wall import Wall
 from .prayer_year import EPOCH, prayers_from
 from .search import KINDS, find, fold
 from .timeline import years_of
@@ -40,6 +46,8 @@ from .timeline import years_of
 logger = logging.getLogger(__name__)
 
 
+PHOTOS_PER_PAGE = 48
+MORE_PHOTOS = 12
 # How many places each ranking shows. Pew's terms allow excerpts, not whole tables.
 RANKINGS = {"christians": 20, "christian_growth": 20, "christian_share": 20, "pressure": 50}
 NEEDS = ("poverty", "literacy", "internet_share")
@@ -162,6 +170,19 @@ def _lead_photos(language) -> dict[int, dict]:
     return {country: _photo(text) for country, text in photos.items()}
 
 
+def _named_photos(names, language) -> dict[str, dict]:
+    """The photos with these names, such as "ghana/kumasi-wesley", by name."""
+    texts = PhotoText.objects.filter(
+        language=language, photo__file__in={name.split("/")[-1] for name in names}
+    ).select_related("photo__country")
+    found = {}
+    for text in texts:
+        folder = text.photo.country.slug if text.photo.country else "home"
+        if (name := f"{folder}/{text.photo.file}") in names:
+            found[name] = {**_photo(text), "folder": folder}
+    return found
+
+
 def _moments(country, language) -> list[dict]:
     """The country's mission moments: a fact, a prayer and a photo that go together."""
     prayers = {p["weekday"]: p for p in _prayers(country, language)}
@@ -182,7 +203,7 @@ def _moments(country, language) -> list[dict]:
 
 def _published(language, stories=Story.objects):
     return stories.filter(language=language, status=Story.Status.PUBLISHED).prefetch_related(
-        "links", "countries", "articles"
+        "links", "countries", "articles", "topics"
     )
 
 
@@ -195,6 +216,8 @@ def _stories(stories, language) -> list[dict]:
     stories = _published(language, stories)
     linker = Linker(language)
     names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
+    topics = dict(TopicText.objects.filter(language=language).values_list("topic_id", "name"))
+    photos = _named_photos({s.photo for s in stories if s.photo}, language)
     return [
         {
             "key": s.key,
@@ -207,6 +230,10 @@ def _stories(stories, language) -> list[dict]:
             "countries": [
                 {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)} for c in s.countries.all()
             ],
+            "topics": [
+                {"slug": t.slug, "name": topics[t.pk]} for t in s.topics.all() if t.pk in topics
+            ],
+            "photo": photos.get(s.photo),
             "articles": [{"key": a.key, "title": a.title} for a in linker.for_story(s)],
             "links": [{"publisher": x.publisher, "url": x.url} for x in s.links.all()],
         }
@@ -223,6 +250,103 @@ def health(request):
 @api_view(["GET"])
 def home_photos(request):
     return Response(_photos(None, _language(request)))
+
+
+def _wall_photo(text, place, names) -> dict:
+    """A photo with its folder and the country it was taken in, if we know it."""
+    return {
+        **_photo(text),
+        "folder": text.photo.folder,
+        "country": place and {"slug": place.slug, "iso2": place.iso2, "name": names.get(place.pk)},
+    }
+
+
+def _whole_wall(language) -> tuple[Wall, dict]:
+    """Every photo we hold with words in this language, and the names of countries with a page."""
+    texts = PhotoText.objects.filter(language=language).select_related("photo__country__region")
+    albums = [a for a in Album.objects.all() if language in a.names]
+    wall = Wall(texts, Country.objects.select_related("region"), albums)
+    names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
+    return wall, names
+
+
+@api_view(["GET"])
+def photos(request):
+    """The photos page: one page of photos, and the albums and places to choose from.
+
+    ``place`` is a region or a country. Each count is of what the reader would see on choosing it.
+    """
+    language = _language(request)
+    wall, names = _whole_wall(language)
+    album = request.query_params.get("album", "")
+    place = request.query_params.get("place", "")
+    chosen = wall.chosen(album, place)
+    if not chosen:
+        raise Http404
+    # The photo of the week opens the page, so the wall leaves it out.
+    lead = None if album or place else wall.of_the_week(timezone.localdate())
+    shown = [t for t in chosen if not lead or t.photo.source_url != lead.photo.source_url]
+    number = request.query_params.get("page", "1")
+    number = int(number) if number.isdecimal() else 1
+    here = shown[(number - 1) * PHOTOS_PER_PAGE :][:PHOTOS_PER_PAGE] if number else []
+    if not here:
+        raise Http404
+
+    def card(text):
+        return _wall_photo(text, wall.place(text), names)
+
+    regions = dict(RegionText.objects.filter(language=language).values_list("region__slug", "name"))
+    counts = wall.places(album)
+    return Response(
+        {
+            "total": len(chosen),
+            "pages": ceil(len(shown) / PHOTOS_PER_PAGE),
+            "page": number,
+            "lead": lead and card(lead),
+            "photos": [card(t) for t in here],
+            "albums": [
+                {
+                    "slug": a.slug,
+                    "name": a.names[language],
+                    "count": len(wall.chosen(a.slug, place)),
+                    "cover": card(wall.by_key[a.cover]) if a.cover in wall.by_key else None,
+                }
+                for a in wall.albums
+            ],
+            "regions": [
+                {
+                    "slug": region.slug,
+                    "name": regions[region.slug],
+                    "count": sum(n for _, n in places),
+                    "countries": [
+                        {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk), "count": n}
+                        for c, n in places
+                    ],
+                }
+                for region, places in counts
+                if region.slug in regions
+            ],
+        }
+    )
+
+
+@api_view(["GET"])
+def photo(request, folder, file):
+    """One photo, and more from the same country."""
+    wall, names = _whole_wall(_language(request))
+    text = wall.by_key.get(f"{folder}/{file}")
+    if text is None:
+        raise Http404
+    place = wall.place(text)
+    more = [t for t in wall.chosen("", place.slug) if t is not text] if place else []
+    # The home page may hold its own copy of a country's photo.
+    more = [t for t in more if t.photo.source_url != text.photo.source_url]
+    return Response(
+        {
+            "photo": _wall_photo(text, place, names),
+            "more": [_wall_photo(t, place, names) for t in more[:MORE_PHOTOS]],
+        }
+    )
 
 
 @api_view(["GET"])
@@ -1025,6 +1149,16 @@ def moments(request):
     )
 
 
+def _address(request) -> str | None:
+    """The email address in the request, if it is one."""
+    address = str(request.data.get("email", "")).strip()
+    try:
+        validate_email(address)
+    except ValidationError:
+        return None
+    return address if len(address) <= 254 else None
+
+
 @api_view(["GET", "POST"])
 def subscribe(request):
     """Whether readers can sign up for the daily prayer. A POST sends the link that confirms it."""
@@ -1032,12 +1166,8 @@ def subscribe(request):
         return Response({"open": emails.is_on()})
     if not emails.is_on():
         raise Http404
-    address = str(request.data.get("email", "")).strip()
-    try:
-        validate_email(address)
-    except ValidationError:
-        return Response(status=400)
-    if len(address) > 254:
+    address = _address(request)
+    if address is None:
         return Response(status=400)
     if not emails.may_send_confirmation(address.lower()):
         return Response(status=429)
@@ -1055,9 +1185,81 @@ def confirm(request):
     return _ask_resend(emails.add_reader, address)
 
 
-def _ask_resend(action, address) -> Response:
+@api_view(["GET", "POST"])
+def follow(request):
+    """Whether readers can follow countries by email. A POST sends the link that confirms it."""
+    if request.method == "GET":
+        return Response({"open": emails.news_is_on()})
+    if not emails.news_is_on():
+        raise Http404
+    address, asked = _address(request), request.data.get("countries")
+    if address is None or not isinstance(asked, list) or len(asked) > emails.MOST_FOLLOWED:
+        return Response(status=400)
+    slugs = emails.followable([str(slug) for slug in asked])
+    if not slugs:
+        return Response(status=400)
+    if not emails.may_send_confirmation(address.lower()):
+        return Response(status=429)
+    return _ask_resend(emails.send_news_confirmation, address, slugs)
+
+
+@api_view(["POST"])
+def confirm_follow(request):
+    """The reader pressed the button on the page our link opens."""
+    if not emails.news_is_on():
+        raise Http404
+    found = emails.read_news_token(str(request.data.get("token", "")))
+    if found is None:
+        return Response(status=400)
+    return _ask_resend(emails.follow, *found)
+
+
+# More than this in a day is somebody's program, not readers.
+REPORTS_A_DAY = 200
+
+
+@api_view(["POST"])
+def report(request):
+    """A reader tells us about a mistake. We keep their words and the page, nothing about them."""
+    text = str(request.data.get("text", "")).strip()
+    page = str(request.data.get("page", "")).strip()
+    if not 10 <= len(text) <= 3000:
+        return Response(status=400)
+    if not emails.under("reports", REPORTS_A_DAY):
+        return Response(status=429)
+    # Only an address on this site: "//" would lead to another one.
+    ours = page.startswith("/") and not page.startswith("//") and len(page) <= 300
+    saved = Report.objects.create(page=page if ours else "", text=text)
     try:
-        action(address)
+        emails.tell_owner(saved)
+    except emails.ResendError as error:
+        # The report is safe in the admin, so the reader has nothing to do again.
+        logger.error("tell_owner failed: %s", error)
+    return Response(status=204)
+
+
+@api_view(["GET"])
+def ask(request):
+    """Passages of ours that answer a question, word for word, with their sources."""
+    found = answer(request.query_params.get("q", ""), _language(request))
+    return Response(
+        found
+        | {
+            "figures": [
+                {"country": name, **_figure(figure)} for name, figure in found.pop("figures")
+            ],
+            "answers": [
+                item | {"sources": [_source(s) if hasattr(s, "key") else s for s in sources]}
+                for item in found.pop("answers")
+                for sources in [item["sources"]]
+            ],
+        }
+    )
+
+
+def _ask_resend(action, *details) -> Response:
+    try:
+        action(*details)
     except emails.ResendError as error:
         logger.error("%s failed: %s", action.__name__, error)
         return Response(status=503)

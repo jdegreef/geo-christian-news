@@ -2,7 +2,7 @@
 
 Christian news, data and history, country by country. English first, then many languages.
 
-- `backend/`: Django and Django REST Framework. The public API only reads, apart from the email sign-up; editing happens in the Django admin.
+- `backend/`: Django and Django REST Framework. The public API only reads, apart from the email sign-ups and reports of mistakes; editing happens in the Django admin.
 - `frontend/`: SvelteKit. Pages are rendered when asked for, so published news appears without a rebuild.
 - `render.yaml`: the API, the website and a Postgres database on Render.
 
@@ -53,9 +53,10 @@ Files in `backend/content/` load on every deploy.
   - **News:** a story lists the articles that explain it: those its text names, and any others in `"articles": ["desmond-tutu"]` in its news file. After it is loaded, choose them in the admin.
   - Each article has its own `"finished"` switch, which works like the country's.
 - `children/<slug>.json`: the country's page for children at `/countries/<slug>/children`, for each language: the capital, five or six short facts, a prayer and questions to talk about. Each fact has one source and one quiz question that the fact answers; `answer` counts from 0. Write for a child of about eight, keep violence out, and leave no wrong answer that could be right. These pages have their own `"finished"` switch, which works like the country's.
-- `photos/<slug>.json`: a country's photos in order, each with its credit and licence. The first one leads the page. `photos/home.json` is the home page slideshow. The files are `frontend/static/photos/<slug>/<file>-800.webp` and `-1600.webp`. To make them from full-size photos and a `photos.json` list, run `uv run scripts/import_photos.py <folder> <slug>`.
+- `photos/<slug>.json`: a country's photos in order, each with its credit and licence. The first one leads the page. `photos/home.json` is the home page slideshow. A place with no page can have a list too, for news about it. The files are `frontend/static/photos/<slug>/<file>-800.webp` and `-1600.webp`. To make them from full-size photos and a `photos.json` list, run `uv run scripts/import_photos.py <folder> <slug>`.
+- `photo-albums.json`: the albums on the photos page at `/photos`, in order: each has a name for each language, a cover, and its photos as `kenya/file-name` or `home/file-name`. The page shows every photo we hold without being told, each once and mixed by country, so a new photo needs an album only to be found by subject. A home page photo's country comes from the start of its file name, so begin the name with the country's, as in `places.json`. The photo of the week is one of the home page's.
 - `spread.json`: the animated map at `/spread`, in the order it is told. Each moment has a year (for sorting and for the period buttons), the date as readers see it (`when`), where it happened (`at`: latitude, longitude, or `null` for the whole world), one or more sources, and its text in each language. `"faded": true` marks a church that was lost or driven underground; it must use the same `at` as the earlier moment it ends. The page carries a `noindex` tag until a person has reviewed it.
-- `news/<key>.json`: draft stories. Each is loaded once and then belongs to the editors. To publish, select it in the admin and choose "I have reviewed these: publish them".
+- `news/<key>.json`: draft stories. Each is loaded once and then belongs to the editors. Its `photo` names one of our photos, as `"ghana/kumasi-wesley"`, and is the one thing a deploy still sets after publication. Every story needs one. Readers are told it is a library photo and not the event, so choose a place or a church, never people who could be taken for those in the story, and nobody recognisable where the story is about persecution. To publish, select it in the admin and choose "I have reviewed these: publish them".
 - `places.json`: every country in the world, so news can be about a place that has no page yet.
   The home page map is `frontend/src/lib/map.json`, drawn by `scripts/build_map.py`. It shades each country as soon as it has a page. After adding a place, draw the map again.
 - `regions.json`: the 19 parts of the world, in order, and the countries in each. They follow the United Nations' list (M49), except where most readers would look elsewhere: Egypt and Iran are in the Middle East, Cyprus in Southern Europe, the Caucasus with Central Asia, and Malawi, Mozambique, Zambia and Zimbabwe in Southern Africa. `view` is what the region's map shows: west, south, east and north. The page at `/regions/<slug>` makes itself from figures, the animated map, the prayer round and the country pages, so it needs no text.
@@ -74,11 +75,19 @@ Files in `backend/content/` load on every deploy.
 
 Every fact has a "Make a picture" button, which opens `/countries/<slug>/share`. The reader picks a shape and one of the country's photos, and the browser draws the picture, so new facts and photos need nothing extra. It starts with the photo matched to the fact as its mission moment, or else the country's lead photo. The source, our name and the photo's credit are part of every picture; keep them there. The shapes are in `frontend/src/lib/slides/card.ts`.
 
+### Tools for visitors
+
+- **Ask (`/ask`).** Answers are our own lines, word for word, each with its sources. `backend/atlas/ask.py` picks them by matching words; no AI writes anything, and it costs nothing. When nothing matches well it says so. The words it leaves out or treats as alike are under `ask` in `search.json`.
+- **Your church's world map (`/church-map`).** The church's name and countries live only in the page's address, so nothing is stored. The browser draws the picture.
+- **Listen.** The button in the header reads a page aloud with the browser's own voice, so it is free. Some browsers make that voice on their maker's servers. Where no voice starts, the reader is told so. `frontend/src/lib/speech.ts` decides what is read: headings and text, not menus, tables or references. Put `data-silent` on anything else it should skip.
+- **Report a mistake (`/report`).** Reports are kept in the admin, under Reports, with the page they are about and nothing about the reader. Set `REPORTS_TO` on the API service to have them emailed too, at most 10 a day. It needs `RESEND_API_KEY`. Never write the address in this repository.
+- **Follow a country (`/follow`).** By email (below), or with a news reader app from `/news/feed.xml?c=kenya&c=ghana`.
+
 ### The news desk
 
 1. **Find.** In the admin, open Leads and choose "Look for news now", or run `uv run python manage.py find_news`. It saves headlines and links from `feeds.json`, never article text. Mark each one "Chosen" or "Not for us"; the rest are deleted after 30 days.
 2. **Draft.** Open and read every report you use. Write what happened (`summary`), why it matters (`background`) and how to pray (`prayer`) in our own words, with a link for every fact. A serious claim needs two independent reports; if there is only one, the story says who claims it. Put anything the reviewer should check in `reviewer_note`: readers never see it, but this repository is public, so nothing sensitive belongs there.
-3. **Review.** A person publishes it in the admin. It then shows at `/news`, on the home page, in search, and on the page of each country it names. It also gets a page of its own to share, at `/news/<key>`.
+3. **Review.** A person publishes it in the admin. It then shows at `/news`, on the home page, in search, and on the page of each country it names. It also gets a page of its own to share, at `/news/<key>`. `/news?country=<slug>` and `/news?topic=<slug>` gather the stories about one country or subject.
 4. **Correct.** Change the story in the admin and say what was wrong in `correction`, which readers see. Any change to a published story takes it off the site, and its shared link stops working, until a person publishes it again.
 
 `/news/how-we-check` tells readers all this. Change it whenever the way we work changes, or when a new source fills a gap it names.
@@ -98,7 +107,7 @@ To add a language:
 
 A new language stays out of Google, and every page says that its translation has not been checked. To open it, a fluent reader who knows church vocabulary checks it, then the owner asks for two things: the language in `LISTED_LANGUAGES` in `frontend/src/lib/site.ts`, and `"finished": true` in that language's block of each country they checked.
 
-French has 15 countries with their histories, the regions, the topics, and the menus and buttons. No one has checked it yet. The guides, articles, children's pages, spread map, prayer calendar, news and daily email are only in English.
+French has 15 countries with their histories, the regions, the topics, the photo albums, and the menus and buttons. No one has checked it yet. The guides, articles, children's pages, spread map, prayer calendar, news, questions and answers, and emails are only in English.
 
 ### Pray for the world
 
@@ -137,3 +146,9 @@ Readers sign up on the Pray page and confirm from a link we email them. [Resend]
 `python manage.py send_prayer` sends today's prayer, by the UTC calendar, and only once however often it runs. Run it daily from a Render cron job. `--preview` prints the email and sends nothing; `--to you@example.org` sends it to one address as a test.
 
 Keep the API at one process: the limits on sign-up emails are counted in its memory. When Resend is on a paid plan, raise `CONFIRMATIONS_A_DAY` in `backend/atlas/emails.py`.
+
+## Country news by email
+
+Readers choose countries at `/follow` and confirm from a link. They get at most one email a week for each country, and none in a week with no news. It holds only the stories a person approved in the last week, Monday to Sunday. Email following stays hidden until `RESEND_API_KEY` and `RESEND_NEWS_SEGMENT_ID` are both on the API service. That is a second segment, apart from the daily prayer's. Each country becomes a topic at Resend when its first reader follows it, so readers can leave one country and keep the rest.
+
+`python manage.py send_country_news` sends last week's news. Run it every Monday from a Render cron job. Running it twice sends nothing twice. `--preview` prints the emails and sends nothing.

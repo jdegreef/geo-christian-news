@@ -54,11 +54,11 @@ export const creditRuns = (photo: Photo): Run[] => [
 ];
 
 const sourceRuns = ({ source }: { source: Figure['source'] }): Run[] => [
-	{ text: `${m.source()}: ` },
+	{ text: `${m.source()} ` },
 	{ text: source.publisher, link: source.url }
 ];
 const sourceNote = ({ source }: { source: Figure['source'] }) =>
-	`${m.source()}: ${source.publisher}, ${source.title}, ${source.url}`;
+	`${m.source()} ${source.publisher}, ${source.title}, ${source.url}`;
 
 export const runsText = (runs: Run[]) => runs.map((run) => run.text).join('');
 

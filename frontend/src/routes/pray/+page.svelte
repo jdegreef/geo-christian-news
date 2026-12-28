@@ -117,7 +117,7 @@
 	<!-- This language has no prayers for the world round yet, only each country's week. -->
 	<section class="section col">
 		<h1>{m.pray_weeks()}</h1>
-		<p class="intro muted">{m.pray_weeks_intro()}</p>
+		<p class="weeks-intro muted">{m.pray_weeks_intro()}</p>
 		<h2 class="unseen">{m.nav_countries()}</h2>
 		{@render weeks()}
 	</section>
@@ -166,6 +166,9 @@
 	}
 	.next h3 {
 		margin-block-start: 0.25rem;
+	}
+	.weeks-intro {
+		margin-block: 0.5rem 1.5rem;
 	}
 	.about {
 		margin-block-end: 0.4rem;

@@ -746,6 +746,14 @@ class Photo(models.Model):
     def __str__(self):
         return f"{self.country or 'home'} {self.file}"
 
+    @property
+    def folder(self):
+        return self.country.slug if self.country else "home"
+
+    @property
+    def key(self):
+        return f"{self.folder}/{self.file}"
+
 
 class PhotoText(models.Model):
     photo = models.ForeignKey(Photo, on_delete=models.CASCADE, related_name="texts")
@@ -764,6 +772,22 @@ class PhotoText(models.Model):
         return self.caption
 
 
+class Album(models.Model):
+    """A kind of photo to browse on the photos page, such as people at worship."""
+
+    slug = models.SlugField(unique=True)
+    order = models.PositiveSmallIntegerField()
+    names = models.JSONField(help_text="Its name in each language it is shown in.")
+    cover = models.CharField(max_length=200, help_text="One of its photos, as kenya/file-name.")
+    photos = models.JSONField(help_text="Its photos, each as kenya/file-name or home/file-name.")
+
+    class Meta:
+        ordering = ["order"]
+
+    def __str__(self):
+        return self.slug
+
+
 class Story(models.Model):
     class Status(models.TextChoices):
         DRAFT = "draft", "Draft"
@@ -778,6 +802,12 @@ class Story(models.Model):
         blank=True,
         related_name="stories",
         help_text="Articles that explain this story. Any it mentions by name are added for you.",
+    )
+    photo = models.CharField(
+        max_length=200,
+        blank=True,
+        help_text='A photo we hold, as "ghana/kumasi-wesley". Readers are told it is not from the '
+        "event. If the story's file names a photo, change it there.",
     )
     date = models.DateField()
     headline = models.CharField(max_length=200)
@@ -830,6 +860,26 @@ class StoryLink(models.Model):
 
     def __str__(self):
         return self.publisher
+
+
+class Report(models.Model):
+    """A mistake a reader told us about. Never public, and holds nothing about the reader."""
+
+    class Status(models.TextChoices):
+        NEW = "new", "New"
+        FIXED = "fixed", "Fixed"
+        DISMISSED = "dismissed", "Not a mistake"
+
+    page = models.CharField(max_length=300, blank=True, help_text="The page's address on our site.")
+    text = models.TextField()
+    sent_at = models.DateTimeField(auto_now_add=True)
+    status = models.CharField(max_length=10, choices=Status.choices, default=Status.NEW)
+
+    class Meta:
+        ordering = ["-sent_at"]
+
+    def __str__(self):
+        return self.text[:60]
 
 
 class Lead(models.Model):

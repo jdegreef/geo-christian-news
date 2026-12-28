@@ -1,6 +1,7 @@
 <script lang="ts">
 	import SiteLogo from '#lib/SiteLogo.svelte';
-	import { MORE, SECTIONS } from '#lib/nav.ts';
+	import { page } from '$app/state';
+	import { MORE, SECTIONS, TOOLS } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { hasSection } from '#lib/languages.ts';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
@@ -9,10 +10,18 @@
 		...[...SECTIONS, ...MORE].map(({ path, label }) => ({ path, label })),
 		{ path: '/guides', label: m.guides_title },
 		{ path: '/articles', label: m.articles },
+		{ path: '/photos', label: m.nav_photos },
 		{ path: '/mission-moment', label: m.moment },
 		{ path: '/children', label: m.children_title },
+		...TOOLS,
 		{ path: '/news/how-we-check', label: m.check_link }
 	].filter(({ path }) => hasSection(path, getLocale()));
+
+	// The form then knows which page the mistake is on.
+	const report = $derived(
+		localizeHref('/report') +
+			(page.route.id === '/report' ? '' : `?page=${encodeURIComponent(page.url.pathname)}`)
+	);
 </script>
 
 <footer>
@@ -28,6 +37,7 @@
 				{#each links as { path, label } (path)}
 					<li><a href={localizeHref(path)}>{label()}</a></li>
 				{/each}
+				<li><a href={report} rel="nofollow">{m.report_title()}</a></li>
 			</ul>
 		</nav>
 		<nav aria-labelledby="footer-family">
