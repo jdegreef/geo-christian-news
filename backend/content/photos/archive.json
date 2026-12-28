@@ -64,6 +64,22 @@
     }
   },
   {
+    "file": "pope-leo-xiv-inauguration",
+    "width": 960,
+    "height": 640,
+    "focus": "50% 30%",
+    "credit": "Fotografía oficial de la Presidencia de Colombia",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Homily_during_the_inauguration_of_Leo_XIV.jpg",
+    "languages": {
+      "en": {
+        "alt": "A pope in white and gold sits at a microphone, with priests on each side",
+        "caption": "Pope Leo XIV preaches at the Mass that began his ministry, 18 May 2025"
+      }
+    }
+  },
+  {
     "file": "desmond-tutu",
     "width": 960,
     "height": 1440,
@@ -256,6 +272,38 @@
     }
   },
   {
+    "file": "ezana-stone",
+    "width": 1057,
+    "height": 1600,
+    "focus": "50% 35%",
+    "credit": "A. Davey from Where I Live Now: Pacific Northwest",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Ezana_Stone_(2840202630).jpg",
+    "languages": {
+      "en": {
+        "alt": "The edge of a tall stone slab covered with rows of carved letters, inside a stone hut",
+        "caption": "King Ezana's stone at Aksum, carved with writing in the first half of the 300s"
+      }
+    }
+  },
+  {
+    "file": "black-madonna-czestochowa",
+    "width": 500,
+    "height": 710,
+    "focus": "50% 20%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Original_Black_Madonna_of_Częstochowa.jpg",
+    "languages": {
+      "en": {
+        "alt": "Icon of Mary with a dark face, holding the child Jesus, both with gold halos",
+        "caption": "The icon of Our Lady of Częstochowa, which draws pilgrims to Jasna Góra"
+      }
+    }
+  },
+  {
     "file": "rabai-first-church",
     "width": 960,
     "height": 1248,
@@ -284,6 +332,38 @@
       "en": {
         "alt": "Printed page with Swahili verses and small English words above each line",
         "caption": "The first chapter of Genesis in Krapf's Swahili, printed in 1849"
+      }
+    }
+  },
+  {
+    "file": "john-paul-ii",
+    "width": 500,
+    "height": 608,
+    "focus": "50% 15%",
+    "credit": "Gov.pl",
+    "license": "CC BY 3.0 pl",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/pl/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pope_John_Paul_II_smile.jpg",
+    "languages": {
+      "en": {
+        "alt": "A smiling pope in white",
+        "caption": "Pope John Paul II in October 1980, two years after he was chosen"
+      }
+    }
+  },
+  {
+    "file": "jose-de-anchieta",
+    "width": 1280,
+    "height": 1569,
+    "focus": "50% 20%",
+    "credit": "Oscar Pereira da Silva",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oscar_Pereira_da_Silva_-_Retrato_de_Anchieta,_Acervo_do_Museu_Paulista_da_USP.jpg",
+    "languages": {
+      "en": {
+        "alt": "Painting of a white-haired priest in a black robe, with one hand raised and a book in the other",
+        "caption": "José de Anchieta, painted by Oscar Pereira da Silva in 1920"
       }
     }
   },
@@ -368,6 +448,22 @@
     }
   },
   {
+    "file": "lalibela-bete-giyorgis",
+    "width": 960,
+    "height": 677,
+    "focus": "50% 55%",
+    "credit": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_01.jpg",
+    "languages": {
+      "en": {
+        "alt": "A church in the shape of a cross, cut down into red rock",
+        "caption": "Bete Giyorgis, the church of St George, at Lalibela"
+      }
+    }
+  },
+  {
     "file": "jerico-cathedral",
     "width": 1280,
     "height": 960,
@@ -380,6 +476,22 @@
       "en": {
         "alt": "A red brick church with two towers and a large picture of a nun over the door",
         "caption": "The cathedral at Jericó in Colombia, where Laura Montoya was born, with her picture over the door"
+      }
+    }
+  },
+  {
+    "file": "nommensen-statue-tarutung",
+    "width": 960,
+    "height": 540,
+    "focus": "50% 30%",
+    "credit": "Herryz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Salib_Kasih_(Nommensen_Statue).jpg",
+    "languages": {
+      "en": {
+        "alt": "A golden statue of a man on a red and white base, with tall pine trees behind",
+        "caption": "A statue of Nommensen at the entrance to Salib Kasih, a place of prayer in the hills above Tarutung"
       }
     }
   },
@@ -400,6 +512,38 @@
     }
   },
   {
+    "file": "maximilian-kolbe",
+    "width": 500,
+    "height": 676,
+    "focus": "50% 15%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fr.Maximilian_Kolbe_in_1936.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a friar with round glasses and a long beard, in a dark habit with a white cord",
+        "caption": "Maximilian Kolbe in 1936"
+      }
+    }
+  },
+  {
+    "file": "cardinal-lavigerie",
+    "width": 330,
+    "height": 469,
+    "focus": "50% 15%",
+    "credit": "Léon Bonnat",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bonnat_-_Portrait_de_l'abbé_Lavigerie.jpg",
+    "languages": {
+      "en": {
+        "alt": "Painted portrait of a bearded bishop in black and white robes with a gold cross",
+        "caption": "Charles Lavigerie, who founded the Missionaries of Africa"
+      }
+    }
+  },
+  {
     "file": "herrnhut-hall",
     "width": 960,
     "height": 640,
@@ -412,6 +556,22 @@
       "en": {
         "alt": "A bright, plain hall with rows of white benches and tall windows",
         "caption": "The Moravians' white meeting hall at Herrnhut in Germany"
+      }
+    }
+  },
+  {
+    "file": "moravians-painted-by-haidt",
+    "width": 960,
+    "height": 777,
+    "focus": "50% 40%",
+    "credit": "John Valentine Haidt",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Group_associated_with_the_Moravian_Church_by_Johann_Valentin_Haidt_(2).jpg",
+    "languages": {
+      "en": {
+        "alt": "Painting of nine men in rich 18th-century coats and robes, one of them an Orthodox churchman",
+        "caption": "A group linked with the early Moravians, with an Orthodox churchman among them, painted by the Moravian artist John Valentine Haidt"
       }
     }
   },
@@ -432,6 +592,22 @@
     }
   },
   {
+    "file": "aglipayan-cathedral-manila",
+    "width": 960,
+    "height": 696,
+    "focus": "50% 40%",
+    "credit": "Jackievon",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IFI_National_Cathedral.JPG",
+    "languages": {
+      "en": {
+        "alt": "A modern church with a tall white front and a cross, behind palm trees on a city street",
+        "caption": "The National Cathedral of the Philippine Independent Church in Manila"
+      }
+    }
+  },
+  {
     "file": "gregorio-aglipay",
     "width": 500,
     "height": 705,
@@ -448,6 +624,22 @@
     }
   },
   {
+    "file": "tondo-first-aglipayan-cathedral",
+    "width": 480,
+    "height": 305,
+    "focus": "50% 40%",
+    "credit": "Department of Tourism, Culture, and Arts of Manila (cropped)",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aglipayan_Old_Tondo_Cathedral.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a church with two bell towers behind trees",
+        "caption": "The church's first cathedral, at Tondo in Manila"
+      }
+    }
+  },
+  {
     "file": "jangdaehyun-church-pyongyang",
     "width": 500,
     "height": 320,
@@ -460,6 +652,22 @@
       "en": {
         "alt": "Old photograph of a large church with a tiled Korean roof on a hill",
         "caption": "Jangdaehyun Church in Pyongyang, where the revival of 1907 began"
+      }
+    }
+  },
+  {
+    "file": "munyonyo-martyrs-site",
+    "width": 960,
+    "height": 640,
+    "focus": "50% 40%",
+    "credit": "Wulman83",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Munyonyo_Shrine.jpg",
+    "languages": {
+      "en": {
+        "alt": "A round church with a wide orange roof and a tall cross",
+        "caption": "The shrine at Munyonyo, near Kampala, where the king condemned the young Christians in 1886"
       }
     }
   },
@@ -492,6 +700,22 @@
       "en": {
         "alt": "A large old Bible lying open on a stand, with two columns of black text on each page",
         "caption": "Gutenberg's Latin Bible of about 1455, in New York"
+      }
+    }
+  },
+  {
+    "file": "jerome-in-his-study",
+    "width": 500,
+    "height": 775,
+    "focus": "50% 25%",
+    "credit": "Domenico Ghirlandaio (–1494)",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Domenico_Ghirlandaio_-_St_Jerome_in_his_study.jpg",
+    "languages": {
+      "en": {
+        "alt": "Fresco of an old man in red at a desk covered with books, resting his head on his hand",
+        "caption": "Jerome in his study, painted by Domenico Ghirlandaio in Florence in 1480"
       }
     }
   },

@@ -4,6 +4,7 @@
   "countries": [
     "philippines"
   ],
+  "photo": "archive/aglipayan-cathedral-manila",
   "languages": {
     "en": {
       "title": "The Philippine Independent Church",
@@ -46,6 +47,7 @@
       "sections": [
         {
           "title": "Friars and Filipinos",
+          "photo": "archive/tondo-first-aglipayan-cathedral",
           "passages": [
             {
               "text": "Catholic missionaries came to the Philippines with the Spanish army in 1565, and the church became part of the colonial government. By the 1800s Filipinos in the church were organising to be heard.",

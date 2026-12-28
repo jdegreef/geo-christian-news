@@ -351,7 +351,8 @@ class Person(models.Model):
 
 
 class Guide(models.Model):
-    """A page that explains the world church: where to start, a tradition, or a big question.
+    """A page that explains the world church: where to start, a tradition, a big question, or
+    the stories of its people and movements.
 
     Its words are in sections of sourced passages, like a history page. Its own
     ``finished`` decides if search engines may list it.
@@ -361,6 +362,7 @@ class Guide(models.Model):
         START = "start", "Where to start"
         TRADITION = "tradition", "Tradition"
         QUESTION = "question", "Big question"
+        STORIES = "stories", "People and movements"
 
     key = models.SlugField()
     language = models.CharField(max_length=10)
@@ -423,10 +425,17 @@ class GuideSection(models.Model):
 
 
 class GuidePassage(models.Model):
-    """A paragraph of a guide. ``source`` is required; ``also`` holds any further ones."""
+    """A paragraph of a guide. ``source`` is required; ``also`` holds any further ones.
+
+    A guide to people or movements gives each its own passage, headed by ``name``.
+    """
 
     section = models.ForeignKey(GuideSection, on_delete=models.CASCADE, related_name="passages")
     order = models.PositiveSmallIntegerField()
+    name = models.CharField(max_length=120, blank=True, help_text="Who or what it is about.")
+    when = models.CharField(
+        max_length=120, blank=True, help_text='Under the name: when and where, as "203, Carthage".'
+    )
     text = models.TextField()
     source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="guide_passages")
     also = models.ManyToManyField(Source, blank=True, related_name="also_guide_passages")
@@ -439,6 +448,41 @@ class GuidePassage(models.Model):
 
     def __str__(self):
         return self.text[:60]
+
+
+class Branch(models.Model):
+    """A family of churches, for the family tree: when it became distinct, and from which.
+
+    The tree shows history, not rank: older families do not see themselves as branches.
+    """
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    parent = models.SlugField(blank=True, help_text="The key of the family it grew out of.")
+    joins = models.JSONField(
+        default=dict,
+        blank=True,
+        help_text='Other families that came together in it, and when: {"lutheran": 1817}.',
+    )
+    year = models.PositiveSmallIntegerField(help_text="Where it leaves its parent on the drawing.")
+    when = models.CharField(max_length=60, help_text="The date as readers see it.")
+    name = models.CharField(max_length=80)
+    text = models.TextField()
+    guide = models.SlugField(blank=True, help_text="The guide to this family, such as lutheran.")
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="branches")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_branches")
+
+    class Meta:
+        ordering = ["order"]
+        verbose_name_plural = "branches"
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_branch_per_language"),
+            models.UniqueConstraint(fields=["language", "order"], name="one_branch_per_place"),
+        ]
+
+    def __str__(self):
+        return self.name
 
 
 class Article(models.Model):

@@ -9,6 +9,7 @@
 	let { data } = $props();
 	const start = $derived(data.guides.find((g) => g.kind === 'start'));
 	const traditions = $derived(data.guides.filter((g) => g.kind === 'tradition'));
+	const stories = $derived(data.guides.filter((g) => g.kind === 'stories'));
 	const questions = $derived(data.guides.filter((g) => g.kind === 'question'));
 </script>
 
@@ -77,8 +78,23 @@
 					<h2>{m.guides_traditions()}</h2>
 					<p class="muted">{m.guides_traditions_intro()}</p>
 				</div>
+				<a href={localizeHref('/family-tree')}>{m.tree_link()}</a>
 			</div>
 			<PictureCards guides={traditions} />
+		</div>
+	</section>
+{/if}
+
+{#if stories.length}
+	<section class="section band" id="stories">
+		<div class="col">
+			<div class="section-head">
+				<div>
+					<h2>{m.guides_stories()}</h2>
+					<p class="muted">{m.guides_stories_intro()}</p>
+				</div>
+			</div>
+			<PictureCards guides={stories} />
 		</div>
 	</section>
 {/if}

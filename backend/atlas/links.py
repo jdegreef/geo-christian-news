@@ -72,9 +72,10 @@ class Linker:
             )
             - {key},
             "guides": places(
-                GuidePassage.objects.filter(section__guide__language=language).values_list(
-                    "section__guide__key", "text"
-                )
+                (key, f"{name}. {text}")
+                for key, name, text in GuidePassage.objects.filter(
+                    section__guide__language=language
+                ).values_list("section__guide__key", "name", "text")
             ),
             "countries": places(
                 Entry.objects.filter(kind=Entry.Kind.HISTORY, language=language).values_list(
