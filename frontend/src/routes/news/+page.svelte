@@ -1,4 +1,5 @@
 <script lang="ts">
+	import NewsMore from '#lib/NewsMore.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import Pills from '#lib/Pills.svelte';
 	import StoryCard from '#lib/StoryCard.svelte';
@@ -104,6 +105,7 @@
 			</div>
 		</section>
 	{/if}
+	<NewsMore />
 	{#if front.earlier.length}
 		<section class="section col">
 			<div class="section-head"><h2>{m.news_earlier()}</h2></div>

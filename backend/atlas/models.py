@@ -359,6 +359,7 @@ class Guide(models.Model):
         START = "start", "Where to start"
         TRADITION = "tradition", "Tradition"
         QUESTION = "question", "Big question"
+        HEADLINE = "headline", "Behind the headline"
         STORIES = "stories", "People and movements"
 
     key = models.SlugField()
@@ -373,6 +374,11 @@ class Guide(models.Model):
         max_length=100,
         blank=True,
         help_text='A photo we hold, as "ghana/kumasi-wesley", or "home/…" for the home page\'s.',
+    )
+    stories = models.JSONField(
+        default=list,
+        blank=True,
+        help_text="Behind the headline: the keys of the stories it explains.",
     )
     finished = models.BooleanField(
         default=False, help_text="Search engines may list this page. Set in its content file."
@@ -861,6 +867,10 @@ class Story(models.Model):
         help_text="Why it matters: the history and numbers behind it, all from the links.",
     )
     prayer = models.TextField(blank=True, help_text="One sentence on how to pray.")
+    good_news = models.BooleanField(
+        default=False,
+        help_text="Show it with the good news: answered prayer, growth, care, reconciliation.",
+    )
     correction = models.TextField(
         blank=True,
         help_text="For a mistake readers may have seen: the date, what was wrong, what is right. "
@@ -904,6 +914,106 @@ class StoryLink(models.Model):
 
     def __str__(self):
         return self.publisher
+
+
+class LongStory(models.Model):
+    """News that goes on for years, told as a timeline.
+
+    Its events come from its content file. The published stories it names join them by
+    their own dates, so a new story reaches the timeline when an editor publishes it.
+    """
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    title = models.CharField(max_length=120)
+    summary = models.TextField(help_text="Opens the page. Every event below it is sourced.")
+    countries = models.ManyToManyField(Country, related_name="long_stories")
+    photo = models.CharField(max_length=100, blank=True, help_text="Like a guide's photo.")
+    stories = models.JSONField(default=list, blank=True, help_text="The keys of its stories.")
+    finished = models.BooleanField(
+        default=False, help_text="Search engines may list this page. Set in its content file."
+    )
+
+    class Meta:
+        ordering = ["order"]
+        verbose_name_plural = "long stories"
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_long_story_per_language"),
+        ]
+
+    def __str__(self):
+        return f"{self.title} ({self.language})"
+
+
+class LongStoryEvent(models.Model):
+    """One event on a timeline. ``source`` is required; ``also`` holds any further ones."""
+
+    long_story = models.ForeignKey(LongStory, on_delete=models.CASCADE, related_name="events")
+    date = models.CharField(
+        max_length=10, help_text='As exact as we know it, to sort by: "2001", "2001-09".'
+    )
+    when = models.CharField(max_length=60, help_text='As readers see it: "September 2001".')
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="long_story_events")
+    also = models.ManyToManyField(Source, blank=True, related_name="+")
+
+    class Meta:
+        ordering = ["date", "pk"]
+
+    def __str__(self):
+        return f"{self.when}: {self.text}"
+
+
+class Anniversary(models.Model):
+    """Something that happened on this day in the history of the church."""
+
+    language = models.CharField(max_length=10)
+    month = models.PositiveSmallIntegerField()
+    day = models.PositiveSmallIntegerField()
+    year = models.PositiveSmallIntegerField()
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="anniversaries")
+    also = models.ManyToManyField(Source, blank=True, related_name="+")
+    page = models.URLField(
+        blank=True, max_length=500, help_text="The exact page, if the source has one for each day."
+    )
+
+    class Meta:
+        ordering = ["month", "day", "year"]
+        verbose_name_plural = "anniversaries"
+        constraints = [
+            models.CheckConstraint(
+                condition=Q(month__range=(1, 12), day__range=(1, 31)),
+                name="anniversary_is_a_day",
+            ),
+        ]
+
+    def __str__(self):
+        return f"{self.day}/{self.month} {self.year}: {self.text}"
+
+
+class Feast(models.Model):
+    """A feast, a fast or a gathering in the church's year. ``rule`` says when it falls."""
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    rule = models.CharField(max_length=40, help_text="See church_year.py for the ways to write it.")
+    name = models.CharField(max_length=120)
+    kept_by = models.CharField(max_length=120, help_text="Which churches keep it.")
+    text = models.TextField()
+    countries = models.ManyToManyField(Country, blank=True, related_name="feasts")
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="feasts")
+    also = models.ManyToManyField(Source, blank=True, related_name="+")
+
+    class Meta:
+        ordering = ["key"]
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_feast_per_language"),
+        ]
+
+    def __str__(self):
+        return self.name
 
 
 class Report(models.Model):

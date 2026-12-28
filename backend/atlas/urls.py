@@ -1,6 +1,6 @@
 from django.urls import path
 
-from . import views
+from . import news_views, views
 
 urlpatterns = [
     path("health/", views.health),
@@ -35,7 +35,13 @@ urlpatterns = [
     path("articles/<slug:key>/", views.article),
     path("news/", views.news),
     path("news/sources/", views.news_sources),
+    path("news/week/", news_views.week),
+    path("news/good/", news_views.good),
+    path("news/timelines/", news_views.timelines),
+    path("news/timelines/<slug:key>/", news_views.timeline),
     path("news/<slug:key>/", views.story),
+    path("on-this-day/", news_views.on_this_day),
+    path("church-calendar/", news_views.church_calendar),
     path("rankings/", views.rankings),
     path("needs/", views.needs),
     path("search/", views.search),

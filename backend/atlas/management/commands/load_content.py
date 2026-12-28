@@ -11,8 +11,10 @@ from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
+from atlas.church_year import falls_in
 from atlas.models import (
     Album,
+    Anniversary,
     Article,
     ArticleFact,
     ArticlePassage,
@@ -25,10 +27,13 @@ from atlas.models import (
     CountryText,
     DayPrayer,
     Entry,
+    Feast,
     Figure,
     Guide,
     GuidePassage,
     GuideSection,
+    LongStory,
+    LongStoryEvent,
     Milestone,
     Passage,
     Person,
@@ -95,7 +100,11 @@ class Command(BaseCommand):
             self.load_story(path.stem, read(path))
             for path in sorted((CONTENT / "news").glob("*.json"))
         )
+        self.load_long_stories()
+        self.load_anniversaries(read(CONTENT / "on-this-day.json"))
+        self.load_feasts(read(CONTENT / "church-calendar.json"))
         self.check_topics()
+        self.check_story_keys()
         self.stdout.write(f"{len(country_files)} countries, {created} new draft stories")
 
     def load_regions(self, regions):
@@ -311,6 +320,7 @@ class Command(BaseCommand):
                     kind=data["kind"],
                     order=order,
                     photo=data.get("photo", ""),
+                    stories=data.get("stories", []),
                     **fields,
                 )
                 for place, section in enumerate(sections):
@@ -423,13 +433,75 @@ class Command(BaseCommand):
                 for order, fact in enumerate(facts)
             )
 
+    def load_long_stories(self):
+        """The timelines of news that goes on for years, in the order their list gives."""
+        countries = {c.slug: c for c in Country.objects.all()}
+        LongStory.objects.all().delete()
+        for order, key in enumerate(read(CONTENT / "timelines.json")):
+            data = read(CONTENT / "timelines" / f"{key}.json")
+            for language, fields in data["languages"].items():
+                events = fields.pop("events")
+                long_story = LongStory.objects.create(
+                    key=key,
+                    language=language,
+                    order=order,
+                    photo=data.get("photo", ""),
+                    stories=data["stories"],
+                    **fields,
+                )
+                long_story.countries.set(countries[slug] for slug in data["countries"])
+                for event in events:
+                    first, *also = [self.sources[k] for k in event.pop("sources")]
+                    LongStoryEvent.objects.create(
+                        long_story=long_story, source=first, **event
+                    ).also.set(also)
+
+    def load_anniversaries(self, days):
+        """What happened on each day of the year."""
+        Anniversary.objects.all().delete()
+        for language, lines in days.items():
+            for line in lines:
+                month, day = map(int, line["day"].split("-"))
+                first, *also = [self.sources[k] for k in line["sources"]]
+                Anniversary.objects.create(
+                    language=language,
+                    month=month,
+                    day=day,
+                    year=line["year"],
+                    text=line["text"],
+                    page=line.get("page", ""),
+                    source=first,
+                ).also.set(also)
+
+    def load_feasts(self, feasts):
+        """The church's year: feasts, fasts and gatherings, and the rule for when each falls."""
+        countries = {c.slug: c for c in Country.objects.all()}
+        Feast.objects.all().delete()
+        for key, data in feasts.items():
+            falls_in(data["rule"], 2027)  # A rule we can't read stops the deploy here.
+            first, *also = [self.sources[k] for k in data["sources"]]
+            for language, text in data["languages"].items():
+                feast = Feast.objects.create(
+                    key=key, language=language, rule=data["rule"], source=first, **text
+                )
+                feast.also.set(also)
+                feast.countries.set(countries[slug] for slug in data.get("countries", []))
+
+    def check_story_keys(self):
+        """A misspelt key would quietly leave a story off its timeline or explainer."""
+        known = set(Story.objects.values_list("key", flat=True))
+        for page in [*LongStory.objects.all(), *Guide.objects.exclude(stories=[])]:
+            if unknown := set(page.stories) - known:
+                raise CommandError(f"No such story: {', '.join(unknown)}, in “{page}”")
+
     def load_story(self, key, data):
         extras = ("background", "prayer", "reviewer_note")
         story, created = Story.objects.get_or_create(
             key=key,
             language=data["language"],
             defaults={k: data[k] for k in ("date", "headline", "summary")}
-            | {k: data.get(k, "") for k in extras},
+            | {k: data.get(k, "") for k in extras}
+            | {"good_news": data.get("good_news", False)},
         )
         if created:
             story.countries.set(Country.objects.get(slug=slug) for slug in data["countries"])

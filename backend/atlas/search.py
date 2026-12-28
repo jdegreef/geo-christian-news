@@ -32,6 +32,7 @@ from .models import (
     DayPrayer,
     Entry,
     Guide,
+    LongStory,
     Passage,
     Person,
     Prayer,
@@ -183,6 +184,17 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
         searched.append((BODY, kinds.get("guide", "")))
         items.append(
             Item("guide", None, set(), "", g.title, g.summary, searched, page=f"guides/{g.key}")
+        )
+    timelines = LongStory.objects.filter(language=language).prefetch_related("events")
+    for t in timelines:
+        body = " ".join(event.text for event in t.events.all())
+        searched = [(TITLE, t.title), (COUNTRY, t.summary), (BODY, body)]
+        searched.append((BODY, kinds.get("guide", "")))
+        items.append(
+            Item(
+                *("guide", None, set(), "", t.title, t.summary, searched),
+                page=f"news/timelines/{t.key}",
+            )
         )
     articles = Article.objects.filter(language=language).prefetch_related(
         "facts", "sections__passages"

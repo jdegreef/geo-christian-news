@@ -14,6 +14,12 @@
 	let { data } = $props();
 	const story = $derived(data.story);
 	const photo = $derived(story.photo);
+	/** What explains the story, the closest first. */
+	const explained = $derived([
+		...story.behind.map(({ key, title }) => ({ path: `/guides/${key}`, title })),
+		...story.timelines.map(({ key, title }) => ({ path: `/news/timelines/${key}`, title })),
+		...story.articles.map(({ key, title }) => ({ path: `/articles/${key}`, title }))
+	]);
 	const address = $derived(`https://${SITE_HOST}${localizeHref(`/news/${story.key}`)}`);
 
 	// Phones can hand the link straight to WhatsApp and the rest. Many computers can't.
@@ -118,12 +124,12 @@
 					</ul>
 				</section>
 			{/if}
-			{#if story.articles.length || story.topics.length}
+			{#if explained.length || story.topics.length}
 				<section>
 					<h2 class="eyebrow">{m.news_explained()}</h2>
 					<ul class="links">
-						{#each story.articles as { key, title } (key)}
-							<li><a href={localizeHref(`/articles/${key}`)}>{title}</a></li>
+						{#each explained as { path, title } (path)}
+							<li><a href={localizeHref(path)}>{title}</a></li>
 						{/each}
 						{#each story.topics as { slug, name } (slug)}
 							<li><a href={localizeHref(`/topics/${slug}`)}>{name}</a></li>
