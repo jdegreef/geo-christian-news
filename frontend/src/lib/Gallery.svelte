@@ -3,19 +3,14 @@
 	import { PHOTOS } from '#lib/site.ts';
 	import type { Photo } from '#lib/types.ts';
 
-	/** `folder`: where the files are, unless each photo names its own folder under /photos. */
-	let {
-		photos,
-		folder,
-		label
-	}: { photos: (Photo & { folder?: string })[]; folder?: string; label: string } = $props();
+	let { photos, label }: { photos: Photo[]; label: string } = $props();
 </script>
 
 <!-- Rows of equal height on a computer. On a phone, one strip to swipe; focusable for keyboards. -->
 <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
 <div role="region" aria-label={label} tabindex="0">
 	{#each photos as photo (photo.file)}
-		{const path = $derived(`${folder ?? `${PHOTOS}/${photo.folder}`}/${photo.file}`)}
+		{const path = $derived(`${PHOTOS}/${photo.folder}/${photo.file}`)}
 		<figure style:--ratio={photo.width / photo.height}>
 			<img
 				src="{path}-800.webp"

@@ -1,8 +1,7 @@
 <script lang="ts">
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
-	import QuestionList from '#lib/QuestionList.svelte';
-	import TraditionCards from '#lib/TraditionCards.svelte';
+	import PictureCards from '#lib/PictureCards.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
@@ -11,6 +10,7 @@
 	const start = $derived(data.guides.find((g) => g.kind === 'start'));
 	const traditions = $derived(data.guides.filter((g) => g.kind === 'tradition'));
 	const practical = $derived(data.guides.filter((g) => g.kind === 'practical'));
+	const stories = $derived(data.guides.filter((g) => g.kind === 'stories'));
 	const questions = $derived(data.guides.filter((g) => g.kind === 'question'));
 </script>
 
@@ -66,7 +66,7 @@
 					<p class="muted">{m.guides_questions_intro()}</p>
 				</div>
 			</div>
-			<QuestionList guides={questions} />
+			<PictureCards guides={questions} />
 		</div>
 	</section>
 {/if}
@@ -80,7 +80,7 @@
 					<p class="muted">{m.guides_practical_intro()}</p>
 				</div>
 			</div>
-			<QuestionList guides={practical} />
+			<PictureCards guides={practical} />
 		</div>
 	</section>
 {/if}
@@ -93,8 +93,23 @@
 					<h2>{m.guides_traditions()}</h2>
 					<p class="muted">{m.guides_traditions_intro()}</p>
 				</div>
+				<a href={localizeHref('/family-tree')}>{m.tree_link()}</a>
 			</div>
-			<TraditionCards guides={traditions} />
+			<PictureCards guides={traditions} />
+		</div>
+	</section>
+{/if}
+
+{#if stories.length}
+	<section class="section band" id="stories">
+		<div class="col">
+			<div class="section-head">
+				<div>
+					<h2>{m.guides_stories()}</h2>
+					<p class="muted">{m.guides_stories_intro()}</p>
+				</div>
+			</div>
+			<PictureCards guides={stories} />
 		</div>
 	</section>
 {/if}

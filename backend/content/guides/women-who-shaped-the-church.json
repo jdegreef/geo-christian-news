@@ -1,0 +1,228 @@
+{
+  "kind": "stories",
+  "photo": "papua-new-guinea/lutheran-women-with-drums",
+  "languages": {
+    "en": {
+      "title": "Women who shaped the church",
+      "summary": "Teachers, founders, reformers and writers, from the first morning of Easter to our own time.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "The first century",
+          "passages": [
+            {
+              "name": "Mary Magdalene",
+              "when": "Jerusalem, the first Easter",
+              "text": "She stood by the cross, and was the first to meet the risen Jesus. He sent her to tell the others. For this Thomas Aquinas later called her the apostle of the apostles.",
+              "sources": [
+                "john-20",
+                "vatican-women-2007"
+              ]
+            },
+            {
+              "name": "Lydia",
+              "when": "Philippi, in Greece",
+              "text": "A trader in purple cloth, she listened to Paul by a river, was baptised with her household, and opened her home. The young church of Philippi met there.",
+              "sources": [
+                "acts-16"
+              ]
+            },
+            {
+              "name": "Priscilla and Phoebe",
+              "when": "Corinth and Rome",
+              "text": "Paul called Priscilla and her husband Aquila his fellow workers. Phoebe served the church at Cenchreae, the port of Corinth. Paul introduced her by name, and warmly, to the Christians of Rome.",
+              "sources": [
+                "vatican-women-2007"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Early and medieval times",
+          "passages": [
+            {
+              "name": "Perpetua and Felicity",
+              "when": "203, Carthage, now in Tunisia",
+              "text": "Perpetua was a noblewoman with a baby at the breast, and Felicity was enslaved in her household. Both were killed in the arena for refusing to sacrifice to the emperor. Perpetua kept a diary in prison, and it still survives.",
+              "sources": [
+                "ct-perpetua"
+              ]
+            },
+            {
+              "name": "Nino",
+              "when": "300s, Georgia",
+              "text": "Georgia looks back to her as the one who brought it to faith. Her witness won King Mirian, and the nation followed.",
+              "sources": [
+                "vatican-georgia-audience"
+              ]
+            },
+            {
+              "name": "Hildegard of Bingen",
+              "when": "1100s, Germany",
+              "text": "A nun who wrote theology drawn from her visions, composed hymns, and studied medicine and nature. Late in life she travelled to preach. She rebuked the emperor Frederick Barbarossa when he backed rival popes.",
+              "sources": [
+                "vatican-hildegard-2"
+              ]
+            },
+            {
+              "name": "Catherine of Siena",
+              "when": "1347 to 1380, Italy",
+              "text": "She learned to write only as an adult, yet nobles, politicians and artists came to her for guidance. She pressed Pope Gregory XI to leave Avignon and go home to Rome.",
+              "sources": [
+                "vatican-catherine"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "1500 to 1800",
+          "passages": [
+            {
+              "name": "Teresa of Avila",
+              "when": "1515 to 1582, Spain",
+              "text": "She reformed the Carmelite order, beginning with one small convent in Avila in 1562, and wrote about prayer with rare clearness. In 1970 she was declared a Doctor of the Church, one of its great teachers.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            },
+            {
+              "name": "Walatta Petros",
+              "when": "1594 to 1643, Ethiopia",
+              "text": "When the emperor Susenyos tried to make Ethiopia Catholic, she refused and was sent into exile. She founded seven religious communities. The Ethiopian Orthodox Church honours her as a saint.",
+              "sources": [
+                "dacb-walatta-petros"
+              ]
+            },
+            {
+              "name": "Kimpa Vita",
+              "when": "About 1684 to 1706, Kongo",
+              "text": "A young woman who led thousands back to a ruined capital, and taught that Jesus and Mary were Black and had lived in Kongo. She was burned to death at about 21.",
+              "sources": [
+                "dacb-kimpa-d",
+                "dacb-kimpa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The 1800s",
+          "photo": "united-kingdom/bedford-salvation-army-music",
+          "passages": [
+            {
+              "name": "Sojourner Truth",
+              "when": "1797 to 1883, United States",
+              "text": "Born into slavery in New York, she took her new name after a vision and went out to preach. She spoke against slavery and for the rights of women, and faced down hostile crowds.",
+              "sources": [
+                "ct-sojourner-truth"
+              ]
+            },
+            {
+              "name": "Catherine Booth",
+              "when": "1829 to 1890, England",
+              "text": "She founded the Salvation Army with her husband William. She became sure that women should be free to preach, and began to do so herself in 1860. She raised eight children.",
+              "sources": [
+                "ct-catherine-booth"
+              ]
+            },
+            {
+              "name": "Fanny Crosby",
+              "when": "1820 to 1915, United States",
+              "text": "Blind from her first weeks of life, she wrote more than 9,000 hymns. “Blessed Assurance” is one of them.",
+              "sources": [
+                "ct-fanny-crosby"
+              ]
+            },
+            {
+              "name": "Lottie Moon",
+              "when": "1840 to 1912, China",
+              "text": "A teacher from Virginia who spent forty years in China. Her letters home moved Baptist women in the United States to begin a yearly Christmas offering for missions, which now bears her name.",
+              "sources": [
+                "bu-moon"
+              ]
+            },
+            {
+              "name": "Mary Slessor",
+              "when": "1876 to 1915, Nigeria",
+              "text": "A Scottish missionary in Calabar who saved twins from being killed at birth, and raised several children as her own. The British made her a vice consul in 1892, because people already brought their disputes to her.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            },
+            {
+              "name": "Pandita Ramabai",
+              "when": "1858 to 1922, India",
+              "text": "A scholar of Sanskrit who became a Christian, sheltered thousands of widows and girls at Mukti, and put the Bible into Marathi.",
+              "sources": [
+                "bu-ramabai"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The 1900s",
+          "passages": [
+            {
+              "name": "Ida Scudder",
+              "when": "1870 to 1960, India",
+              "text": "In one night in 1894 three women died in childbirth near her, because there was no woman doctor for them to see. She trained as a doctor, came back to Vellore, and in 1918 opened a college to train women doctors.",
+              "sources": [
+                "bu-scudder"
+              ]
+            },
+            {
+              "name": "Amy Carmichael",
+              "when": "1867 to 1951, India",
+              "text": "She reached south India in 1895 and never left. She founded the Dohnavur Fellowship to care for children, and wrote nearly 40 books, many of them from her sickroom.",
+              "sources": [
+                "bu-carmichael"
+              ]
+            },
+            {
+              "name": "Lillian Trasher",
+              "when": "From 1910, Egypt",
+              "text": "She broke off an engagement to sail for Egypt. In 1911 she opened a home for children in Assiut, where she cared for thousands over the years.",
+              "sources": [
+                "dacb-trasher"
+              ]
+            },
+            {
+              "name": "Christina Nku",
+              "when": "From the 1930s, South Africa",
+              "text": "Known as Mother Nku, she had visions from her childhood. She founded St John’s Apostolic Faith Mission, which became one of the largest African churches in the country.",
+              "sources": [
+                "dacb-nku"
+              ]
+            },
+            {
+              "name": "Aimee Semple McPherson",
+              "when": "1890 to 1944, United States",
+              "text": "An evangelist whose temple in Los Angeles, opened in 1923, held more than 5,000 people. In the Depression it fed and clothed families in need. She founded the Foursquare Church. In 1926 she vanished for weeks. She said that she had been kidnapped, and many doubted it.",
+              "sources": [
+                "ct-mcpherson"
+              ]
+            },
+            {
+              "name": "Mother Teresa",
+              "when": "1910 to 1997, India",
+              "text": "Born in Skopje, she left her convent school in Calcutta to live among the poorest people of the city, and founded the Missionaries of Charity.",
+              "sources": [
+                "vatican-teresa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A note on this list",
+          "passages": [
+            {
+              "text": "It is a beginning, not a ranking. Benedict XVI said that without the generous help of many women, the history of Christianity would have gone very differently. Most of them left no book, and are not in any list.",
+              "sources": [
+                "vatican-women-2007"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

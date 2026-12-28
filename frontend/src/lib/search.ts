@@ -1,9 +1,10 @@
+import { percent } from '#lib/numbers.ts';
 import { m } from '#lib/paraglide/messages.js';
 import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 import type { CountryCard, Figure, Place } from '#lib/types.ts';
 
 export type Kind =
-	'country' | 'guide' | 'article' | 'topic' | 'story' | 'fact' | 'history' | 'prayer';
+	'country' | 'guide' | 'lesson' | 'article' | 'topic' | 'story' | 'fact' | 'history' | 'prayer';
 
 /** A piece of text; `mark` says it matched the search. */
 export interface Run {
@@ -13,7 +14,7 @@ export interface Run {
 
 export interface Hit {
 	type: Kind;
-	/** Null for a guide, an article, a region or a topic, which are about no single country. */
+	/** Null for a guide, an article, a lesson, a region or a topic, which are about no single country. */
 	country: Place | null;
 	/** A page under the country's own, or '' for its own. For a story, or with no country, the whole address. */
 	page: string;
@@ -39,6 +40,7 @@ export interface Found {
 export const kinds: { type: Kind; label: () => string }[] = [
 	{ type: 'country', label: m.search_country },
 	{ type: 'guide', label: m.search_guide },
+	{ type: 'lesson', label: m.search_lesson },
 	{ type: 'article', label: m.search_article },
 	{ type: 'topic', label: m.search_topic },
 	{ type: 'story', label: m.search_story },
@@ -76,8 +78,8 @@ export function keyFigures(figures: Figure[]) {
 				return { order: 0, value: compact.format(f.value), label: m.christians({ year }) };
 			case 'christian_share':
 				return f.projection
-					? { order: 2, value: `${f.value}%`, label: m.projected_share({ year }) }
-					: { order: 1, value: `${f.value}%`, label: m.christian_share({ year }) };
+					? { order: 2, value: percent(f.value), label: m.projected_share({ year }) }
+					: { order: 1, value: percent(f.value), label: m.christian_share({ year }) };
 			case 'pressure':
 				return { order: 3, value: String(f.value), label: m.pressure_score({ year }) };
 		}

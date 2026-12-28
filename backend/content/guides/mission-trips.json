@@ -1,0 +1,169 @@
+{
+  "kind": "practical",
+  "photo": "uganda/kajjansi-mission-aircraft",
+  "languages": {
+    "en": {
+      "title": "Planning a short mission trip that helps",
+      "summary": "Go at the invitation of a local church, follow its lead, stay away from orphanages, and plan to come back. Advice for churches that send teams, and questions to ask before you book.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "Start with an honest question",
+          "passages": [
+            {
+              "text": "Do we need to go? Estimates put the number of short-term mission travellers from the United States alone at around two million a year. Many of them come home changed. But mission researchers have raised real concerns.",
+              "sources": [
+                "ct-short-term-2019",
+                "mn-partnership",
+                "mn-do-no-harm"
+              ]
+            },
+            {
+              "text": "A review of studies in 2008 found that short trips often confirm stereotypes about people in poverty, that they do little to raise giving, and that they can be more of a burden than a help to the hosts. It still argued that trips can serve well, as part of a long partnership.",
+              "sources": [
+                "mn-partnership"
+              ]
+            },
+            {
+              "text": "One warning sign is a team that goes home and tells what it did to people or for people, but never with them.",
+              "sources": [
+                "mn-do-no-harm"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Let the host church lead",
+          "passages": [
+            {
+              "text": "Go because a church there has asked. The hosts should have at least as much say as the senders in who comes, and should set the plan, the tasks and the customs that the team follows.",
+              "sources": [
+                "mn-partnership"
+              ]
+            },
+            {
+              "text": "Make each visit part of several years of friendship. A visit that stands alone should only be a first one, to look and listen.",
+              "sources": [
+                "mn-partnership"
+              ]
+            },
+            {
+              "text": "Keep the team small. Five to seven people are easier to host, and more likely to make friends.",
+              "sources": [
+                "mn-partnership"
+              ]
+            },
+            {
+              "text": "Do not take paid work from local people. An American group in Haiti found that its visitors were digging ditches while Haitians stood outside the gate looking for jobs. It changed its trips: teams now spend more time learning, eat in local restaurants and hire local guides.",
+              "sources": [
+                "ct-short-term-2019",
+                "bcn-responsible"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Children come first",
+          "passages": [
+            {
+              "text": "Do not visit or volunteer in orphanages. About four in five of the children who live in them have at least one living parent. Visits and gifts can keep the homes open, and keep children from their families.",
+              "sources": [
+                "bcn-orphanages"
+              ]
+            },
+            {
+              "text": "Support work that keeps families together instead.",
+              "sources": [
+                "bcn-alternatives"
+              ]
+            },
+            {
+              "text": "The same group in Haiti moved its guest house away from its children’s homes, because a stream of visitors was unsettling the children. As many as a quarter of its regular visitors stopped coming.",
+              "sources": [
+                "ct-short-term-2019"
+              ]
+            },
+            {
+              "text": "Anyone who will work with children should fill in an application, be interviewed and pass a criminal record check. The host organisation should have a child protection policy that you can read. If it has none, do not go with it.",
+              "sources": [
+                "bcn-alternatives"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Do only what you are trained to do",
+          "passages": [
+            {
+              "text": "Ask whether you would be allowed to do the same work at home. If the answer is no, it is not a responsible thing to do abroad.",
+              "sources": [
+                "bcn-responsible"
+              ]
+            },
+            {
+              "text": "Someone who has not served in their own church and town is not ready to serve far away.",
+              "sources": [
+                "mn-partnership"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Health and safety",
+          "passages": [
+            {
+              "text": "See a doctor or travel clinic at least four to six weeks before you leave, for vaccines and medicines that fit the place. Take enough of your own medicine for the whole trip and for delays.",
+              "sources": [
+                "cdc-aid-workers"
+              ]
+            },
+            {
+              "text": "Buy travel insurance, and find out before you go where you could get medical care. Leave copies of your passport and other papers with someone at home.",
+              "sources": [
+                "cdc-aid-workers"
+              ]
+            },
+            {
+              "text": "Wear a seat belt. Road crashes are the leading cause of death among healthy travellers.",
+              "sources": [
+                "cdc-aid-workers"
+              ]
+            },
+            {
+              "text": "Check your own government’s travel advice, and see if it lets you register your trip. The United States does. After you return, tell your doctor if you feel unwell in body or mind.",
+              "sources": [
+                "cdc-aid-workers"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Before you book: ten questions",
+          "passages": [
+            {
+              "text": "Who asked for this trip, and what did they ask for? Who chose the tasks? Could someone there be paid to do them? What will still be there a year later?",
+              "sources": [
+                "mn-partnership",
+                "bcn-responsible"
+              ]
+            },
+            {
+              "text": "Will we be near children, and what are the rules? Who is responsible if something goes wrong? What do the host church’s own members say about earlier teams?",
+              "sources": [
+                "bcn-alternatives",
+                "bcn-responsible"
+              ]
+            },
+            {
+              "text": "What will we learn, and from whom? When will we see these friends again? What will we do differently at home?",
+              "sources": [
+                "mn-partnership",
+                "bcn-responsible"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "kind": "city",
+  "year": 1885,
+  "countries": [
+    "south-korea"
+  ],
+  "photo": "south-korea/seoul-chungdong-methodist",
+  "gallery": [
+    "south-korea/seoul-myungsung-church",
+    "archive/seoul-anglican-cathedral",
+    "south-korea/seoul-yoido-cross"
+  ],
+  "languages": {
+    "en": {
+      "title": "Seoul",
+      "names": [],
+      "summary": "A century after the first lasting Protestant missions came to Korea, this city had the largest congregation in the world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "People",
+          "text": "About 22.5 million in 2025, by the United Nations’ count of the whole built-up area",
+          "sources": [
+            "un-cities-2025"
+          ]
+        },
+        {
+          "label": "Largest congregation",
+          "text": "Yoido Full Gospel Church",
+          "sources": [
+            "pew-pentecostal-korea"
+          ]
+        },
+        {
+          "label": "Next great gathering",
+          "text": "World Youth Day, 2027",
+          "sources": [
+            "vn-seoul-2027"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Martyrs first",
+          "passages": [
+            {
+              "text": "Many of Korea’s first Catholics were killed for their faith. In Seoul in 1984 Pope John Paul II declared 103 of them saints, and in 2014 Pope Francis beatified Paul Yun Ji-chung and 123 others.",
+              "sources": [
+                "vatican-korea-1984",
+                "vatican-korea-2014"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The city of large churches",
+          "passages": [
+            {
+              "text": "American Presbyterians and Methodists set up the first lasting Protestant missions in the mid-1880s. After the Second World War many Christians fled from the communist north, and Seoul became the centre of Korean church life.",
+              "sources": [
+                "pew-pentecostal-korea",
+                "ct-pyongyang"
+              ]
+            },
+            {
+              "text": "In 1958 Cho Yonggi and Choi Jashil began a church in a tent. By 1988 it had more than 500,000 members. In 2017 the city had 17 Protestant megachurches. No other city in the world had more.",
+              "sources": [
+                "pew-pentecostal-korea",
+                "gbh-yoido"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Harder questions now",
+          "passages": [
+            {
+              "text": "Growth has slowed. Scandals involving money, among them the conviction of Cho Yonggi in 2014 for embezzling church funds, have cost the churches trust. A pastor of a small church in the city said that some people leave for smaller churches, and others leave church altogether.",
+              "sources": [
+                "gbh-yoido"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

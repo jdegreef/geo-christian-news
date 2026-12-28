@@ -6,6 +6,7 @@
     "peru"
   ],
   "tradition": "catholic",
+  "photo": "archive/pope-leo-xiv",
   "languages": {
     "en": {
       "title": "Leo XIV",
@@ -88,6 +89,7 @@
         },
         {
           "title": "Rome",
+          "photo": "archive/pope-leo-xiv-inauguration",
           "passages": [
             {
               "text": "In 2023 Pope Francis called him to Rome to lead the office that helps to choose bishops, and made him a cardinal. He was elected pope on 8 May 2025.",

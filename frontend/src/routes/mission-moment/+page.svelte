@@ -63,7 +63,8 @@
 					<p class="words">{words}</p>
 					<div class="actions"><CopyButton text={words} label={m.moment_copy()} /></div>
 					<a class="source" href={found.moment.fact.source.url}>
-						{m.source()}: {found.moment.fact.source.publisher}, {found.moment.fact.source.title}
+						{m.source()}
+						{found.moment.fact.source.publisher}, {found.moment.fact.source.title}
 					</a>
 					<p>
 						<a href={localizeHref(`/countries/${found.country.slug}/pack`)}>

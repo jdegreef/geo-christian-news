@@ -5,6 +5,7 @@
     "indonesia"
   ],
   "tradition": "lutheran",
+  "photo": "archive/ludwig-nommensen",
   "languages": {
     "en": {
       "title": "Ludwig Nommensen",
@@ -98,6 +99,7 @@
         },
         {
           "title": "North to Lake Toba",
+          "photo": "archive/lake-toba",
           "passages": [
             {
               "text": "In 1885 he moved north to begin again around Lake Toba, and some years later the work reached the Simelungun Batak. Schools, hospitals and a seminary followed.",
@@ -120,6 +122,7 @@
         },
         {
           "title": "What he left",
+          "photo": "archive/nommensen-statue-tarutung",
           "passages": [
             {
               "text": "When he died in 1918 the church had 180,000 members, 34 pastors and 788 teacher-preachers. It has governed itself fully since 1940.",

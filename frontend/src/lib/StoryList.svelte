@@ -1,5 +1,5 @@
 <script lang="ts">
-	import StoryText from '#lib/StoryText.svelte';
+	import StoryCard from '#lib/StoryCard.svelte';
 	import type { Story } from '#lib/types.ts';
 
 	/** `places`: name each story's countries. `heading`: the level that fits the page. */
@@ -12,16 +12,14 @@
 
 <ul>
 	{#each stories as story (story.key)}
-		<li class="card"><StoryText {story} {places} {heading} /></li>
+		<li><StoryCard {story} {places} {heading} /></li>
 	{/each}
 </ul>
 
 <style>
 	ul {
 		display: grid;
-		gap: 1rem;
-	}
-	li {
-		padding: 1.25rem;
+		grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr));
+		gap: 1.5rem;
 	}
 </style>

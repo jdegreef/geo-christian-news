@@ -1,6 +1,29 @@
 import { api } from '#lib/server/api.ts';
-import type { Story } from '#lib/types.ts';
+import type { CountryCard, Languages, Story } from '#lib/types.ts';
 
-export const load = async ({ fetch, params }) => ({
-	story: await api<Story>(fetch, `news/${encodeURIComponent(params.key)}/`)
-});
+export const load = async ({ fetch, params }) => {
+	const [story, all, countries] = await Promise.all([
+		api<Story & { languages: Languages }>(fetch, `news/${encodeURIComponent(params.key)}/`),
+		api<Story[]>(fetch, 'news/'),
+		api<CountryCard[]>(fetch, 'countries/')
+	]);
+	const slugs = story.countries.map((place) => place.slug);
+	const topics = story.topics.map((topic) => topic.slug);
+	/** Stories from the same country come first, then those on the same subject, then the newest. */
+	const nearness = (other: Story) =>
+		other.countries.some((place) => slugs.includes(place.slug))
+			? 2
+			: other.topics.some((topic) => topics.includes(topic.slug))
+				? 1
+				: 0;
+	return {
+		languages: story.languages,
+		story,
+		more: all
+			.filter((other) => other.key !== story.key)
+			.sort((a, b) => nearness(b) - nearness(a))
+			.slice(0, 3),
+		/** Those of the story's countries that have a page. */
+		countries: countries.filter((country) => slugs.includes(country.slug))
+	};
+};

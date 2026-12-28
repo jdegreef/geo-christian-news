@@ -1,0 +1,32 @@
+[
+  {
+    "file": "holy-trinity-cathedral-yangon",
+    "width": 1600,
+    "height": 1067,
+    "credit": "mydaydream",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cathedral_Church,_Yangon.JPG",
+    "languages": {
+      "en": {
+        "alt": "Red brick Anglican cathedral with a round window",
+        "caption": "Holy Trinity Cathedral in Yangon, Myanmar"
+      }
+    }
+  },
+  {
+    "file": "yangon-immanuel-baptist",
+    "width": 1600,
+    "height": 1121,
+    "credit": "Marcin Konsek / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2016_Rangun,_Ko%C5%9Bci%C3%B3%C5%82_baptyst%C3%B3w_Emmanuela_(05).jpg",
+    "languages": {
+      "en": {
+        "alt": "White Baptist church with two pointed towers",
+        "caption": "Immanuel Baptist Church in Yangon"
+      }
+    }
+  }
+]

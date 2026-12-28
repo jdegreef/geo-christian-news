@@ -1,16 +1,22 @@
 from django.urls import path
 
-from . import views
+from . import news_views, views
 
 urlpatterns = [
     path("health/", views.health),
     path("countries/", views.countries),
     path("home-photos/", views.home_photos),
+    path("photos/", views.photos),
+    path("photos/<slug:folder>/<slug:file>/", views.photo),
     path("prayers/", views.prayers),
     path("prayers/days/", views.prayer_days),
     path("moments/", views.moments),
     path("subscribe/", views.subscribe),
     path("subscribe/confirm/", views.confirm),
+    path("follow/", views.follow),
+    path("follow/confirm/", views.confirm_follow),
+    path("reports/", views.report),
+    path("ask/", views.ask),
     path("facts/", views.facts),
     path("countries/<slug:slug>/", views.country),
     path("countries/<slug:slug>/history/", views.history),
@@ -24,11 +30,18 @@ urlpatterns = [
     path("children/", views.childrens_pages),
     path("guides/", views.guides),
     path("guides/<slug:key>/", views.guide),
+    path("family-tree/", views.family_tree),
     path("articles/", views.articles),
     path("articles/<slug:key>/", views.article),
     path("news/", views.news),
     path("news/sources/", views.news_sources),
+    path("news/week/", news_views.week),
+    path("news/good/", news_views.good),
+    path("news/timelines/", news_views.timelines),
+    path("news/timelines/<slug:key>/", news_views.timeline),
     path("news/<slug:key>/", views.story),
+    path("on-this-day/", news_views.on_this_day),
+    path("church-calendar/", news_views.church_calendar),
     path("rankings/", views.rankings),
     path("needs/", views.needs),
     path("search/", views.search),

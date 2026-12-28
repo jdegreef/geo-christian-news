@@ -3,8 +3,8 @@
 	import Contents from '#lib/Contents.svelte';
 	import Linked from '#lib/Linked.svelte';
 	import PageHead from '#lib/PageHead.svelte';
-	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
+	import Picture from '#lib/Picture.svelte';
 	import References from '#lib/References.svelte';
 	import WhereNext from '#lib/WhereNext.svelte';
 	import { m } from '#lib/paraglide/messages.js';
@@ -53,25 +53,7 @@
 			<section id="chapter-{i}" class="chapter">
 				<p class="period">{chapter.period}</p>
 				<h2>{chapter.title}</h2>
-				{#if chapter.photo}
-					{const photo = $derived(chapter.photo)}
-					<figure>
-						<img
-							src="{PHOTOS}/{history.slug}/{photo.file}-800.webp"
-							srcset="{PHOTOS}/{history.slug}/{photo.file}-800.webp 800w, {PHOTOS}/{history.slug}/{photo.file}-1600.webp 1600w"
-							sizes="(min-width: 900px) 44rem, 90vw"
-							width={photo.width}
-							height={photo.height}
-							alt={photo.alt}
-							style:object-position={photo.focus}
-							loading="lazy"
-						/>
-						<figcaption>
-							{photo.caption}
-							<small class="muted"><PhotoCredit {photo} /></small>
-						</figcaption>
-					</figure>
-				{/if}
+				{#if chapter.photo}<Picture photo={chapter.photo} />{/if}
 				{#each chapter.passages as passage (passage)}
 					<p><Linked words={passage.text} /><Cite sources={passage.sources} {references} /></p>
 				{/each}
@@ -134,6 +116,7 @@
 	}
 	/* One line runs down the story, with a mark where each part of it begins. */
 	.chapter {
+		display: flow-root;
 		position: relative;
 		padding-inline-start: clamp(1.5rem, 4vw, 3rem);
 		padding-block-end: clamp(3.5rem, 7vw, 5.5rem);
@@ -152,27 +135,6 @@
 	}
 	.chapter + :not(.chapter) {
 		margin-block-start: 3.5rem;
-	}
-	figure {
-		margin-block: 1.5rem;
-	}
-	img {
-		display: block;
-		width: 100%;
-		height: auto;
-		aspect-ratio: 16 / 10;
-		object-fit: cover;
-		border-radius: var(--radius-card);
-		background: var(--surface-2);
-	}
-	figcaption {
-		padding-block-start: 0.6rem;
-		font-size: var(--fs-small);
-		line-height: 1.45;
-	}
-	figcaption small {
-		display: block;
-		font-size: var(--fs-eyebrow);
 	}
 	article section > p:not(.period, .small) {
 		margin-block-start: 1rem;

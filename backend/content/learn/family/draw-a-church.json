@@ -1,0 +1,38 @@
+{
+  "order": 6,
+  "kind": "draw",
+  "languages": {
+    "en": {
+      "title": "Build your own church",
+      "summary": "Churches can be stone, wood or mud, or cut out of a rock. Draw one for a place you choose.",
+      "ages": "4 and up",
+      "steps": [
+        "Choose a place: a snowy one, a hot one, an island, a mountain or a big city.",
+        "Think about what people there could build with.",
+        "Draw your church in the box. Do not forget the people!"
+      ],
+      "content": {
+        "prompts": [
+          "Where is your church?",
+          "What is it made of?",
+          "What can you hear inside?",
+          "Who is coming in at the door?"
+        ],
+        "ideas": [
+          "In Ethiopia, workers cut churches out of solid rock.",
+          "In northern Ghana, a cathedral is made of mud bricks.",
+          "In Greece, monasteries stand on the tops of tall rocks."
+        ]
+      },
+      "talk": [
+        "Does a church need a building? What does it need?",
+        "What do you like best about the place where we worship?"
+      ],
+      "sources": [
+        "unesco-lalibela",
+        "unesco-navrongo",
+        "unesco-meteora"
+      ]
+    }
+  }
+}

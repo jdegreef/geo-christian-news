@@ -218,6 +218,161 @@
           "topics": ["care"]
         }
       ]
+    },
+    "fr": {
+      "name": "Royaume-Uni",
+      "finished": false,
+      "other_names": ["Grande-Bretagne", "Britannique", "Britanniques", "Angleterre", "Écosse", "Pays de Galles", "Irlande du Nord", "UK"],
+      "headline": "Les chrétiens ne sont plus majoritaires au Royaume-Uni",
+      "summary": "Environ 49 % des habitants étaient chrétiens en 2020, contre 62 % en 2010, et 40 % étaient sans religion. L’Église y remonte à l’époque romaine.",
+      "history": [
+        {
+          "label": "IIe siècle",
+          "text": "Le christianisme atteint probablement le pays de Galles.",
+          "source": "wcc-wales"
+        },
+        {
+          "label": "597",
+          "text": "Augustin devient le premier archevêque de Canterbury.",
+          "topics": ["mission"],
+          "source": "wcc-england"
+        },
+        {
+          "label": "Années 1530",
+          "text": "L’Église d’Angleterre rompt avec Rome.",
+          "source": "wcc-england"
+        },
+        {
+          "label": "1611",
+          "text": "Un groupe d’exilés revient des Pays-Bas. Les baptistes généraux en sont issus.",
+          "source": "wcc-baptist-gb"
+        },
+        {
+          "label": "1690",
+          "text": "L’Église d’Écosse est établie comme Église presbytérienne.",
+          "source": "wcc-scotland"
+        },
+        {
+          "label": "Années 1700",
+          "text": "John Wesley voyage et prêche dans les îles Britanniques. L’Église méthodiste naît de son œuvre.",
+          "source": "wcc-methodist-gb"
+        },
+        {
+          "label": "1792",
+          "text": "La Baptist Missionary Society est fondée.",
+          "topics": ["mission"],
+          "source": "wcc-baptist-gb"
+        },
+        {
+          "label": "1910",
+          "text": "Une conférence missionnaire mondiale se réunit à Édimbourg. C’est l’une des racines du Conseil œcuménique des Églises.",
+          "topics": ["unity", "mission"],
+          "source": "wcc-history"
+        },
+        {
+          "label": "1920",
+          "text": "L’Église au pays de Galles devient une province à part entière.",
+          "source": "wcc-wales"
+        },
+        {
+          "label": "1932",
+          "text": "Les principales Églises méthodistes s’unissent.",
+          "topics": ["unity"],
+          "source": "wcc-methodist-gb"
+        },
+        {
+          "label": "2010",
+          "text": "Le pape Benoît XVI béatifie John Henry Newman à Birmingham.",
+          "source": "vatican-newman"
+        },
+        {
+          "label": "2021",
+          "text": "Pour la première fois lors d’un recensement de l’Angleterre et du pays de Galles, moins de la moitié des habitants se disent chrétiens.",
+          "topics": ["growth"],
+          "source": "census-ew-2021"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Au recensement de 2021, 46,2 % des habitants de l’Angleterre et du pays de Galles se disaient chrétiens, soit 27,5 millions de personnes.",
+          "source": "census-ew-2021"
+        },
+        {
+          "text": "La part des chrétiens au recensement de l’Angleterre et du pays de Galles est passée de 59,3 % en 2011 à 46,2 % en 2021. La question est facultative, et 94 % des personnes y ont répondu.",
+          "topics": ["growth"],
+          "source": "census-ew-2021"
+        },
+        {
+          "text": "37,2 % des habitants de l’Angleterre et du pays de Galles se disaient sans religion en 2021.",
+          "source": "census-ew-2021"
+        },
+        {
+          "text": "Au pays de Galles, plus de personnes se disaient sans religion (46,5 %) que chrétiennes (43,6 %) en 2021.",
+          "source": "census-ew-2021"
+        },
+        {
+          "text": "Le Royaume-Uni est l’un des pays qui ont perdu leur majorité chrétienne entre 2010 et 2020.",
+          "topics": ["growth"],
+          "source": "pew-global-change"
+        },
+        {
+          "text": "Environ 27 millions d’habitants du Royaume-Uni étaient sans religion en 2020.",
+          "source": "pew-global-change"
+        },
+        {
+          "text": "Selon les projections, les chrétiens seront 25 % de la population en 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Si personne ne changeait de religion, ce chiffre de 2070 serait de 40 % au lieu de 25 %.",
+          "topics": ["growth"],
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "Dans une enquête de 2017, les chrétiens qui vont rarement à l’église étaient plus nombreux au Royaume-Uni que ceux qui y vont au moins une fois par mois.",
+          "topics": ["worship"],
+          "source": "pew-western-europe"
+        },
+        {
+          "text": "Les méthodistes sont la quatrième Église de Grande-Bretagne, après les anglicans, les catholiques et l’Église d’Écosse.",
+          "source": "wcc-methodist-gb"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour la foi transmise dans ces îles depuis de nombreux siècles. Demandez-lui de renouveler les églises, grandes et petites."
+        },
+        {
+          "title": "Pour ceux qui sont sans religion",
+          "text": "Des millions de personnes se disent sans religion. Priez pour que les chrétiens soient de bons voisins, prêts à écouter et à parler de leur espérance.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Pour les pasteurs et les petites communautés",
+          "text": "Priez pour que ceux qui ont la charge de bâtiments anciens, de villages dispersés et de trop peu d’aides reçoivent de la force."
+        },
+        {
+          "title": "Pour les enfants et les jeunes",
+          "text": "Priez pour des familles, des écoles et des groupes où les jeunes puissent poser des questions difficiles et rencontrer Jésus."
+        },
+        {
+          "title": "Pour les Églises venues du monde entier",
+          "text": "Remerciez Dieu pour les chrétiens venus d’autres pays pour célébrer et servir ici. Priez pour une vraie amitié entre Églises anciennes et nouvelles.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Pour les quatre nations",
+          "text": "Priez pour l’Angleterre, l’Écosse, le pays de Galles et l’Irlande du Nord, pour un bon gouvernement et pour une paix durable.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pour ceux qui sont dans le besoin",
+          "text": "Priez pour les personnes seules, qui ont froid ou qui ont faim, et pour les églises qui leur ouvrent leurs portes.",
+          "topics": ["care"]
+        }
+      ]
     }
   }
 }

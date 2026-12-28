@@ -32,6 +32,7 @@
         },
         {
           "title": "How they worship",
+          "photo": "ukraine/perechyn-sunday-liturgy",
           "passages": [
             {
               "text": "The main service is the Divine Liturgy, in which the Eucharist is celebrated. The Orthodox believe that the bread and wine become the body and blood of Christ. People prepare to receive them by fasting and confession.",
@@ -63,6 +64,7 @@
         },
         {
           "title": "Where it came from",
+          "photo": "archive/hagia-sophia",
           "passages": [
             {
               "text": "Four of its churches are among the oldest anywhere: Constantinople, Alexandria, Antioch and Jerusalem. Others grew later, among them those of Russia, Serbia, Romania, Bulgaria, Georgia and Greece.",
@@ -81,6 +83,7 @@
         },
         {
           "title": "Where the Orthodox live today",
+          "photo": "greece/kallithea-easter-night",
           "passages": [
             {
               "text": "There is no single agreed count. The World Council of Churches gives 300 million for the Eastern Orthodox alone. Pew’s 2017 study gives about 260 million for Eastern and Oriental Orthodox together.",

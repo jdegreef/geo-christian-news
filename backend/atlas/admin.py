@@ -12,6 +12,7 @@ from .models import (
     ArticleFact,
     ArticlePassage,
     ArticleSection,
+    Branch,
     Chapter,
     ChildrensFact,
     ChildrensPage,
@@ -28,6 +29,7 @@ from .models import (
     Passage,
     Person,
     Prayer,
+    Report,
     Source,
     Story,
     StoryLink,
@@ -142,6 +144,11 @@ class GuidePassageInline(admin.StackedInline):
 class GuideSectionAdmin(admin.ModelAdmin):
     list_display = ["title", "guide"]
     inlines = [GuidePassageInline]
+
+
+@admin.register(Branch)
+class BranchAdmin(admin.ModelAdmin):
+    list_display = ["name", "when", "parent", "language"]
 
 
 class ArticleFactInline(admin.TabularInline):
@@ -270,6 +277,19 @@ class LeadAdmin(admin.ModelAdmin):
         for problem in problems:
             self.message_user(request, f"Could not read {problem}", "warning")
         return redirect(reverse("admin:atlas_lead_changelist"))
+
+
+@admin.register(Report)
+class ReportAdmin(admin.ModelAdmin):
+    """Mistakes readers told us about."""
+
+    list_display = ["text", "page", "sent_at", "status"]
+    list_filter = ["status"]
+    list_editable = ["status"]
+    readonly_fields = ["page", "text", "sent_at"]
+
+    def has_add_permission(self, request):
+        return False
 
 
 @admin.register(Milestone)

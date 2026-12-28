@@ -49,9 +49,9 @@
 
 		<p class="others">
 			{m.nav_see_also()}
-			{#each others as { path, title }, i (path)}{i ? ', ' : ''}<a href={localizeHref(path)}
-					>{title()}</a
-				>{/each}
+			{#each others as { path, title }, i (path)}{i ? ', ' : ''}<a href={localizeHref(path)}>
+					{title()}
+				</a>{/each}
 		</p>
 	</div>
 </section>

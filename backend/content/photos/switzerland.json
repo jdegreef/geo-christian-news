@@ -1,0 +1,32 @@
+[
+  {
+    "file": "church-s-charl-mountains-graubunden",
+    "width": 1600,
+    "height": 1118,
+    "credit": "Agnes Monkelbaan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bergtocht_van_S-charl_naar_Alp_Sesvenna._10-09-2019._(actm.)_23.jpg",
+    "languages": {
+      "en": {
+        "alt": "White mountain church with a wreath over the gate",
+        "caption": "The church of S-charl in the mountains of Graubünden, Switzerland"
+      }
+    }
+  },
+  {
+    "file": "zurich-grossmunster",
+    "width": 1600,
+    "height": 998,
+    "credit": "Jochen Teufel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blick_vom_Z%C3%BCrichsee_auf_Quaibr%C3%BCcke_und_Grossm%C3%BCnster_(2009).jpg",
+    "languages": {
+      "en": {
+        "alt": "Church with two towers above a city river",
+        "caption": "The Grossmünster in Zurich"
+      }
+    }
+  }
+]

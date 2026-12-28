@@ -4,6 +4,7 @@
   "countries": [
     "algeria"
   ],
+  "photo": "archive/augustine-botticelli",
   "languages": {
     "en": {
       "title": "Augustine of Hippo",
@@ -88,6 +89,7 @@
         },
         {
           "title": "Bishop of Hippo",
+          "photo": "archive/hippo-regius",
           "passages": [
             {
               "text": "Augustine meant to live quietly with friends, in prayer and study. In 391 the people of Hippo pressed him to become a priest, and by 395 he was a bishop. He preached several times a week, cared for the poor and orphans, and founded monasteries.",

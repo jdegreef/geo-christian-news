@@ -1,10 +1,11 @@
 {
-  "kind": "place",
+  "kind": "building",
   "year": 537,
   "countries": [
     "turkey"
   ],
   "tradition": "orthodox",
+  "photo": "archive/hagia-sophia",
   "languages": {
     "en": {
       "title": "Hagia Sophia",
@@ -44,6 +45,7 @@
       "sections": [
         {
           "title": "Heaven or earth",
+          "photo": "archive/hagia-sophia-christ-mosaic",
           "passages": [
             {
               "text": "The building that stands today dates from the 6th century, when the city was the capital of the eastern Roman Empire. It became the model for a whole family of churches, and later of mosques.",
@@ -78,6 +80,7 @@
         },
         {
           "title": "Mosque, museum, mosque",
+          "photo": "archive/hagia-sophia-inside",
           "passages": [
             {
               "text": "The Byzantine Empire fell to the Turks in 1453, and the church became a mosque. From 1934 it was a museum, open to people from every nation and religion.",

@@ -1,0 +1,116 @@
+{
+  "kind": "sunday",
+  "year": 1867,
+  "countries": [
+    "nigeria"
+  ],
+  "tradition": "anglican",
+  "photo": "nigeria/lagos-cathedral-choir",
+  "gallery": [
+    "nigeria/lagos-cathedral-marina"
+  ],
+  "languages": {
+    "en": {
+      "title": "A Sunday at the Cathedral Church of Christ, Lagos",
+      "names": [
+        "Cathedral Church of Christ"
+      ],
+      "summary": "Choral matins, a children’s church, and evensong with the oldest choir in Nigeria. A day in the life of a cathedral, by a man who sang there.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "How we know",
+          "text": "Godwin Sadoh, a chorister here from 1980 to 1994, wrote about it in 2008",
+          "sources": [
+            "diapason-lagos-choir"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Anglican",
+          "sources": [
+            "diapason-lagos-choir"
+          ]
+        },
+        {
+          "label": "Choir",
+          "text": "About 80 voices in 2008, nearly half of them boys",
+          "sources": [
+            "diapason-lagos-choir"
+          ]
+        },
+        {
+          "label": "Language",
+          "text": "English",
+          "sources": [
+            "diapason-lagos-choir"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Morning",
+          "passages": [
+            {
+              "text": "The day started at 7:15 with communion, without the choir. At 9:15 the choir sang matins, while the children had a church of their own and the students met for theirs. Communion followed again at 11:15.",
+              "sources": [
+                "diapason-lagos-choir"
+              ]
+            },
+            {
+              "text": "Once a month the 9:15 hour also had a service of modern praise songs.",
+              "sources": [
+                "diapason-lagos-choir"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Evening",
+          "passages": [
+            {
+              "text": "At five o’clock people came back. On the first two Sundays of the month it was for evensong with the choir, and on the third the whole church sang hymns together.",
+              "sources": [
+                "diapason-lagos-choir"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The people",
+          "passages": [
+            {
+              "text": "Yoruba, Igbo and Edo members sat beside families whose ancestors came from Sierra Leone, Ghana and Togo. Most other churches in the city served one people in its own language. This one chose English, and was criticised for it.",
+              "sources": [
+                "diapason-lagos-choir"
+              ]
+            },
+            {
+              "text": "Many members were well educated and well off, Sadoh writes. In rehearsal the singers might slip into Yoruba for a sentence or two, and then switch back.",
+              "sources": [
+                "diapason-lagos-choir"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The music",
+          "passages": [
+            {
+              "text": "Robert Coker, the first Nigerian organist and choirmaster, led a choir of young men and women in 1895. A later vicar replaced the women with boys, as in English cathedrals. Thomas Ekundayo Phillips then led the music for 48 years, until 1962.",
+              "sources": [
+                "diapason-lagos-choir"
+              ]
+            },
+            {
+              "text": "The organ has 3,700 pipes. It was built in Germany and put in from 2009.",
+              "sources": [
+                "diapason-lagos-organs"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

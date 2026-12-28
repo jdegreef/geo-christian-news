@@ -1,0 +1,90 @@
+{
+  "kind": "city",
+  "year": 1899,
+  "countries": [
+    "kenya"
+  ],
+  "photo": "kenya/nairobi-basilica-and-city",
+  "gallery": [
+    "kenya/nairobi-basilica-interior",
+    "kenya/nairobi-consolata"
+  ],
+  "languages": {
+    "en": {
+      "title": "Nairobi",
+      "names": [],
+      "summary": "A city that began with a railway, where the churches run parishes, schools and clinics and once hosted the world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Catholic mission",
+          "text": "Holy Ghost Fathers, from 1899",
+          "sources": [
+            "dacb-kenya-survey"
+          ]
+        },
+        {
+          "label": "World gathering",
+          "text": "Assembly of the World Council of Churches, 1975",
+          "sources": [
+            "wcc-assemblies"
+          ]
+        },
+        {
+          "label": "Catholic parishes",
+          "text": "From 80 to more than 100 in the ten years after 1997",
+          "sources": [
+            "dacb-ndingi"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Along the railway",
+          "passages": [
+            {
+              "text": "The Holy Ghost Fathers followed the new railway inland and reached Nairobi in 1899.",
+              "sources": [
+                "dacb-kenya-survey"
+              ]
+            },
+            {
+              "text": "In 1975 the World Council of Churches held its fifth assembly here, with the theme “Jesus Christ frees and unites”. It had 285 member churches at the time.",
+              "sources": [
+                "wcc-assemblies"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Speaking to power",
+          "passages": [
+            {
+              "text": "Raphael Ndingi Mwana a’Nzeki served as a priest in the city in the 1960s, and set up hostels for young people who had just come from the countryside. As a bishop during the clashes of 1991 and 1992 he led church leaders to State House to tell the president that people had lost confidence in him.",
+              "sources": [
+                "dacb-ndingi"
+              ]
+            },
+            {
+              "text": "He was archbishop of Nairobi from 1997. In ten years the number of parishes grew from 80 to more than 100.",
+              "sources": [
+                "dacb-ndingi"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In Mukuru",
+          "passages": [
+            {
+              "text": "Mary Killeen, an Irish Sister of Mercy, came to Nairobi in 1976 to stand in for a colleague who was ill. In 1985 she and a priest started a centre in Mukuru, one of the city’s poorest areas. It now runs schools, clinics and training, and takes people of every religion.",
+              "sources": [
+                "ru-mukuru"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

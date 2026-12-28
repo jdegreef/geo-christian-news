@@ -229,6 +229,172 @@
           "topics": ["mission"]
         }
       ]
+    },
+    "fr": {
+      "name": "Corée du Sud",
+      "finished": false,
+      "other_names": ["Corée", "République de Corée", "Coréen", "Coréenne", "Coréens"],
+      "headline": "De 1 % à près d’un tiers en un peu plus d’un siècle",
+      "summary": "Seulement 1 % des Coréens étaient chrétiens en 1900. En 2020, ils étaient 32 % en Corée du Sud, mais près de la moitié des habitants étaient sans religion.",
+      "history": [
+        {
+          "label": "1784",
+          "text": "Des lettrés coréens qui lisent des livres chrétiens envoient l’un d’eux à Pékin, où il est baptisé. Des laïcs fondent l’Église.",
+          "topics": ["growth"],
+          "source": "vatican-korea-1984"
+        },
+        {
+          "label": "1791 à 1866",
+          "text": "Vague après vague de persécution. Environ dix mille catholiques meurent en moins d’un siècle.",
+          "topics": ["persecution"],
+          "source": "vatican-korea-1984"
+        },
+        {
+          "label": "1836",
+          "text": "Arrivée des premiers missionnaires français.",
+          "source": "vatican-korea-1984"
+        },
+        {
+          "label": "1884",
+          "text": "Des missionnaires presbytériens arrivent. Les Coréens ont déjà le Nouveau Testament dans leur langue.",
+          "topics": ["bible", "mission"],
+          "source": "wcc-pck"
+        },
+        {
+          "label": "1907",
+          "text": "Le réveil de Pyongyang se répand dans tout le pays.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-korea"
+        },
+        {
+          "label": "1910 à 1945",
+          "text": "Sous la domination japonaise, des pressions s’exercent sur les chrétiens pour qu’ils rendent un culte dans les sanctuaires shinto.",
+          "topics": ["persecution"],
+          "source": "wcc-prok"
+        },
+        {
+          "label": "1919",
+          "text": "Les chrétiens sont environ 1 % des Coréens, et pourtant 16 des 33 signataires de la Déclaration d’indépendance.",
+          "topics": ["peace"],
+          "source": "pew-pentecostal-korea"
+        },
+        {
+          "label": "1930",
+          "text": "L’Église méthodiste coréenne devient indépendante.",
+          "source": "wcc-kmc"
+        },
+        {
+          "label": "1953",
+          "text": "Les presbytériens se divisent sur la manière d’étudier la Bible.",
+          "source": "wcc-prok"
+        },
+        {
+          "label": "1958",
+          "text": "Cho Yonggi et Choi Jashil fondent une église sous une tente. Elle devient l’église du Plein Évangile de Yoido.",
+          "source": "pew-pentecostal-korea"
+        },
+        {
+          "label": "Années 1960 et 1970",
+          "text": "Beaucoup de chrétiens sont en première ligne de la lutte pour la démocratie et les droits humains.",
+          "topics": ["peace"],
+          "source": "wcc-korea"
+        },
+        {
+          "label": "1984",
+          "text": "Le pape Jean-Paul II canonise 103 martyrs coréens à Séoul.",
+          "source": "vatican-korea-1984"
+        },
+        {
+          "label": "2014",
+          "text": "Le pape François béatifie Paul Yun Ji-chung et 123 autres martyrs à Séoul.",
+          "source": "vatican-korea-2014"
+        }
+      ],
+      "fact": [
+        {
+          "text": "En 1900, seulement 1 % des Coréens étaient chrétiens.",
+          "topics": ["growth"],
+          "source": "pew-korea"
+        },
+        {
+          "text": "La part des chrétiens en Corée du Sud est restée stable, à 32 %, de 2010 à 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "48 % des Sud-Coréens étaient sans religion en 2020, contre 41 % en 2010. Les bouddhistes sont passés de 26 % à 19 %.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Les catholiques sont passés de 5 % des Sud-Coréens en 1985 à 11 % en 2005.",
+          "topics": ["growth"],
+          "source": "pew-korea"
+        },
+        {
+          "text": "La moitié des adultes sud-coréens n’ont plus la religion dans laquelle ils ont été élevés (2024).",
+          "source": "pew-switching"
+        },
+        {
+          "text": "6 % des adultes sud-coréens ont été élevés sans religion et sont aujourd’hui chrétiens (2024).",
+          "source": "pew-switching"
+        },
+        {
+          "text": "En 1988, l’église du Plein Évangile de Yoido, à Séoul, était la plus grande assemblée du monde, avec plus de 500 000 membres.",
+          "topics": ["growth"],
+          "source": "pew-pentecostal-korea"
+        },
+        {
+          "text": "Les Églises coréennes ont envoyé des milliers de missionnaires dans toutes les parties du monde.",
+          "topics": ["mission"],
+          "source": "wcc-korea"
+        },
+        {
+          "text": "Les chrétiennes de Corée du Sud ont en moyenne moins d’un enfant chacune, l’un des taux les plus faibles du monde.",
+          "source": "pew-future-christians"
+        },
+        {
+          "text": "L’Église presbytérienne en République de Corée ordonne des femmes pasteurs depuis 1974.",
+          "source": "wcc-prok"
+        },
+        {
+          "text": "Selon les projections, les chrétiens seront 26 % de la population en 2070.",
+          "source": "pew-projections"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour la prière et le courage des premiers chrétiens de Corée. Demandez que les églises d’aujourd’hui partagent leur amour de l’Écriture.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "Pour les jeunes",
+          "text": "Beaucoup de jeunes ont quitté l’Église ou ne l’ont jamais connue. Priez pour eux, et pour qu’ils soient soulagés du poids des études et du travail."
+        },
+        {
+          "title": "Pour la Corée du Nord",
+          "text": "Priez pour les habitants du Nord, pour les croyants qui doivent rester cachés et pour que les familles séparées se retrouvent.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Pour la confiance",
+          "text": "Priez pour que les responsables d’Église soient honnêtes et humbles, et pour que la confiance renaisse là où elle a été perdue."
+        },
+        {
+          "title": "Pour les personnes âgées et seules",
+          "text": "La Corée du Sud vieillit rapidement. Priez pour ceux qui vivent seuls et pour les églises qui leur rendent visite."
+        },
+        {
+          "title": "Pour ceux qui désespèrent",
+          "text": "Priez pour que ceux qui trouvent la vie trop lourde trouvent de l’aide, de l’espérance et quelqu’un pour marcher avec eux."
+        },
+        {
+          "title": "Pour les missionnaires",
+          "text": "Remerciez Dieu pour les milliers de personnes envoyées de Corée. Priez pour leur santé, leurs enfants et ceux qu’elles servent.",
+          "topics": ["mission"]
+        }
+      ]
     }
   }
 }

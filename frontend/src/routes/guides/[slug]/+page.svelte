@@ -5,12 +5,15 @@
 	import Linked from '#lib/Linked.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
-	import QuestionList from '#lib/QuestionList.svelte';
+	import Picture from '#lib/Picture.svelte';
+	import PictureCards from '#lib/PictureCards.svelte';
 	import References from '#lib/References.svelte';
+	import StoryList from '#lib/StoryList.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { numbered } from '#lib/references.ts';
 	import { PHOTOS } from '#lib/site.ts';
+	import type { GuideCard } from '#lib/types.ts';
 
 	let { data } = $props();
 	const guide = $derived(data.guide);
@@ -19,7 +22,9 @@
 			start: m.guides_start,
 			tradition: m.guides_traditions,
 			question: m.guides_questions,
-			practical: m.guides_practical
+			practical: m.guides_practical,
+			stories: m.guides_stories,
+			headline: m.behind_title
 		}[guide.kind]()
 	);
 	const references = $derived(
@@ -35,15 +40,13 @@
 		{ id: 'references', title: m.history_references() }
 	]);
 
-	// The newcomer's guide leads on to both kinds, any other to more of its own.
-	const traditions = $derived(
-		guide.kind === 'question' || guide.kind === 'practical'
-			? []
-			: data.others.filter((g) => g.kind === 'tradition')
-	);
-	const questions = $derived(
-		guide.kind === 'tradition' ? [] : data.others.filter((g) => g.kind === 'question')
-	);
+	// The newcomer's guide leads on to every kind, any other to more of its own.
+	const more = (kind: GuideCard['kind']) =>
+		[kind, 'start'].includes(guide.kind) ? data.others.filter((g) => g.kind === kind) : [];
+	const traditions = $derived(more('tradition'));
+	const questions = $derived(more('question'));
+	const stories = $derived(more('stories'));
+	const news = $derived(guide.kind === 'headline');
 </script>
 
 {#snippet words()}
@@ -67,7 +70,12 @@
 		{#each guide.sections as section, i (i)}
 			<section id="part-{i}" class="words">
 				<h2>{section.title}</h2>
+				{#if section.photo}<Picture photo={section.photo} />{/if}
 				{#each section.passages as passage (passage)}
+					{#if passage.name.length}
+						<h3><Linked words={passage.name} /></h3>
+						{#if passage.when}<p class="when muted">{passage.when}</p>{/if}
+					{/if}
 					<p><Linked words={passage.text} /><Cite sources={passage.sources} {references} /></p>
 				{/each}
 				{#if section.chart}
@@ -87,6 +95,18 @@
 
 <section class="section band">
 	<div class="col more">
+		{#if data.stories.length}
+			<div>
+				<h2>{m.behind_stories()}</h2>
+				<StoryList stories={data.stories} places />
+			</div>
+		{/if}
+		{#if news}
+			<div>
+				<h2>{m.behind_more()}</h2>
+				<PictureCards guides={data.others.filter((g) => g.kind === 'headline')} />
+			</div>
+		{/if}
 		{#if traditions.length}
 			<div>
 				<h2>{guide.kind === 'start' ? m.guides_traditions() : m.guides_more_traditions()}</h2>
@@ -100,10 +120,26 @@
 		{#if questions.length}
 			<div>
 				<h2>{guide.kind === 'start' ? m.guides_questions() : m.guides_more_questions()}</h2>
-				<QuestionList guides={questions} />
+				<PictureCards guides={questions} />
 			</div>
 		{/if}
-		<p><a href={localizeHref('/guides')}>{m.guides_all()}</a></p>
+		{#if stories.length}
+			<div>
+				<h2>{guide.kind === 'start' ? m.guides_stories() : m.guides_more_stories()}</h2>
+				<ul>
+					{#each stories as { key, title } (key)}
+						<li><a class="btn" href={localizeHref(`/guides/${key}`)}>{title}</a></li>
+					{/each}
+				</ul>
+			</div>
+		{/if}
+		<p>
+			{#if news}
+				<a href={localizeHref('/news/behind')}>{m.behind_all()}</a>
+			{:else}
+				<a href={localizeHref('/guides')}>{m.guides_all()}</a>
+			{/if}
+		</p>
 	</div>
 </section>
 
@@ -125,10 +161,24 @@
 	article > :global(* + *) {
 		margin-block-start: 3.25rem;
 	}
+	/* Keeps a photo at the side inside its own part. */
+	.words {
+		display: flow-root;
+	}
 	.words p {
 		margin-block-start: 1rem;
 		font-size: 1.0625rem;
 		line-height: 1.75;
+	}
+	.words h3 {
+		margin-block-start: 2.25rem;
+	}
+	.words .when {
+		margin-block-start: 0.15rem;
+		font-size: var(--fs-small);
+	}
+	.words .when + p {
+		margin-block-start: 0.5rem;
 	}
 	figure {
 		margin-block-start: 1.75rem;

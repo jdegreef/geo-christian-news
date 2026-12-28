@@ -1,0 +1,302 @@
+[
+  {
+    "key": "early-church",
+    "year": 33,
+    "sources": [
+      "acts-2",
+      "acts-28"
+    ],
+    "languages": {
+      "en": {
+        "name": "The early church",
+        "when": "First century",
+        "text": "It began in Jerusalem and spread along the roads and sea lanes of the Roman empire, and beyond it."
+      }
+    }
+  },
+  {
+    "key": "church-of-the-east",
+    "parent": "early-church",
+    "year": 280,
+    "guide": "church-of-the-east",
+    "sources": [
+      "wcc-assyrian",
+      "wcc-china"
+    ],
+    "languages": {
+      "en": {
+        "name": "Church of the East",
+        "when": "Organised in 280",
+        "text": "The church of the Persian empire, outside the Roman world. It took the faith to Central Asia and China. In the 1500s part of it joined with Rome, as the Chaldean Catholic Church."
+      }
+    }
+  },
+  {
+    "key": "oriental-orthodox",
+    "parent": "early-church",
+    "year": 451,
+    "guide": "oriental-orthodox",
+    "sources": [
+      "wcc-oriental-orthodox",
+      "wcc-orthodoxy-dictionary"
+    ],
+    "languages": {
+      "en": {
+        "name": "Oriental Orthodox",
+        "when": "451",
+        "text": "The churches of Egypt, Ethiopia, Armenia, Syria and India could not accept how the Council of Chalcedon spoke of Christ. Many on both sides now see the quarrel as largely one of words."
+      }
+    }
+  },
+  {
+    "key": "orthodox",
+    "parent": "early-church",
+    "year": 1054,
+    "guide": "orthodox",
+    "sources": [
+      "wcc-eastern-orthodox",
+      "wcc-orthodoxy-dictionary"
+    ],
+    "languages": {
+      "en": {
+        "name": "Eastern Orthodox",
+        "when": "Usually dated 1054",
+        "text": "The Greek-speaking East and the Latin West drew apart over centuries. The Orthodox Church understands itself as the unbroken continuation of the church of the apostles."
+      }
+    }
+  },
+  {
+    "key": "catholic",
+    "parent": "early-church",
+    "year": 1054,
+    "guide": "catholic",
+    "sources": [
+      "wcc-catholic-family",
+      "wcc-orthodoxy-dictionary"
+    ],
+    "languages": {
+      "en": {
+        "name": "Catholic",
+        "when": "Usually dated 1054",
+        "text": "The church of the Latin West, with the Eastern churches in communion with the Pope. Catholics too trace their church without a break to the apostles."
+      }
+    }
+  },
+  {
+    "key": "moravian",
+    "parent": "catholic",
+    "year": 1457,
+    "guide": "smaller-families",
+    "sources": [
+      "wcc-moravian-family"
+    ],
+    "languages": {
+      "en": {
+        "name": "Moravian",
+        "when": "1457",
+        "text": "Followers of the Czech reformer Jan Hus, sixty years before Luther. Nearly crushed in the 1600s, they were renewed at Herrnhut in 1727."
+      }
+    }
+  },
+  {
+    "key": "lutheran",
+    "parent": "catholic",
+    "year": 1517,
+    "guide": "lutheran",
+    "sources": [
+      "wcc-lutheran-family",
+      "ct-luther-theses"
+    ],
+    "languages": {
+      "en": {
+        "name": "Lutheran",
+        "when": "1500s",
+        "text": "It began in debates that Martin Luther set in motion inside the Catholic Church in Germany."
+      }
+    }
+  },
+  {
+    "key": "reformed",
+    "parent": "catholic",
+    "year": 1525,
+    "guide": "reformed",
+    "sources": [
+      "wcc-reformed-family",
+      "wcc-wcrc"
+    ],
+    "languages": {
+      "en": {
+        "name": "Reformed and Presbyterian",
+        "when": "1500s",
+        "text": "The Reformation in Switzerland and France, led by Ulrich Zwingli, Heinrich Bullinger and John Calvin."
+      }
+    }
+  },
+  {
+    "key": "mennonite",
+    "parent": "catholic",
+    "year": 1530,
+    "guide": "smaller-families",
+    "sources": [
+      "wcc-moravian-family"
+    ],
+    "languages": {
+      "en": {
+        "name": "Mennonite",
+        "when": "1500s",
+        "text": "From the Anabaptists, who baptised believers rather than infants and kept the church free of the state. They are named after Menno Simons."
+      }
+    }
+  },
+  {
+    "key": "anglican",
+    "parent": "catholic",
+    "year": 1540,
+    "guide": "anglican",
+    "sources": [
+      "wcc-england",
+      "pew-traditions-2011",
+      "wcc-anglican-family"
+    ],
+    "languages": {
+      "en": {
+        "name": "Anglican",
+        "when": "1500s",
+        "text": "The Church of England became separate from Rome under King Henry VIII. Settlers and missionaries then carried it across the world."
+      }
+    }
+  },
+  {
+    "key": "baptist",
+    "parent": "anglican",
+    "year": 1609,
+    "guide": "baptist",
+    "sources": [
+      "wcc-baptist-family"
+    ],
+    "languages": {
+      "en": {
+        "name": "Baptist",
+        "when": "1609",
+        "text": "John Smyth, a former minister of the Church of England, founded the first modern Baptist church in the Netherlands."
+      }
+    }
+  },
+  {
+    "key": "quaker",
+    "parent": "anglican",
+    "year": 1652,
+    "guide": "smaller-families",
+    "sources": [
+      "wcc-moravian-family"
+    ],
+    "languages": {
+      "en": {
+        "name": "Quaker",
+        "when": "1652",
+        "text": "George Fox, preaching in the north-west of England, taught that every person can know God directly."
+      }
+    }
+  },
+  {
+    "key": "methodist",
+    "parent": "anglican",
+    "year": 1784,
+    "guide": "methodist",
+    "sources": [
+      "wcc-methodist-family"
+    ],
+    "languages": {
+      "en": {
+        "name": "Methodist",
+        "when": "1700s",
+        "text": "John and Charles Wesley set out to renew the Church of England. Their movement outgrew it. American Methodists formed their own church in 1784."
+      }
+    }
+  },
+  {
+    "key": "united",
+    "parent": "reformed",
+    "joins": {
+      "lutheran": 1817,
+      "methodist": 1925,
+      "anglican": 1947
+    },
+    "year": 1817,
+    "sources": [
+      "wcc-united-family",
+      "wcc-csi"
+    ],
+    "languages": {
+      "en": {
+        "name": "United churches",
+        "when": "From 1817",
+        "text": "Some branches have grown together again. Lutherans and Reformed united in Prussia in 1817. Methodists and others joined in Canada in 1925, and Anglicans in South India in 1947. There are now about 50 united churches."
+      }
+    }
+  },
+  {
+    "key": "holiness",
+    "parent": "methodist",
+    "year": 1843,
+    "guide": "methodist",
+    "sources": [
+      "wcc-holiness-family",
+      "wcc-salvation-army-family"
+    ],
+    "languages": {
+      "en": {
+        "name": "Holiness churches",
+        "when": "From 1843",
+        "text": "A renewal movement within American Methodism. Among its churches are the Salvation Army, named in 1878, and the Church of the Nazarene, founded in 1908."
+      }
+    }
+  },
+  {
+    "key": "adventist",
+    "year": 1863,
+    "guide": "smaller-families",
+    "sources": [
+      "wcc-adventist-family"
+    ],
+    "languages": {
+      "en": {
+        "name": "Seventh-day Adventist",
+        "when": "1863",
+        "text": "Out of a movement in the United States that had expected Christ to return in 1844. Our source names no one church that it grew from, so we draw no line to a parent."
+      }
+    }
+  },
+  {
+    "key": "african-instituted",
+    "year": 1890,
+    "guide": "african-instituted",
+    "sources": [
+      "wcc-aic-family",
+      "wcc-aic-dictionary"
+    ],
+    "languages": {
+      "en": {
+        "name": "African Instituted",
+        "when": "From the end of the 1800s",
+        "text": "African Christians formed churches of their own, some leaving mission churches of several kinds and some gathering around prophets. So they have no single parent."
+      }
+    }
+  },
+  {
+    "key": "pentecostal",
+    "parent": "holiness",
+    "year": 1906,
+    "guide": "pentecostal",
+    "sources": [
+      "wcc-pentecostal"
+    ],
+    "languages": {
+      "en": {
+        "name": "Pentecostal",
+        "when": "1906",
+        "text": "It grew out of Holiness churches in North America. The revival at Azusa Street in Los Angeles sent missionaries round the world within 18 months."
+      }
+    }
+  }
+]

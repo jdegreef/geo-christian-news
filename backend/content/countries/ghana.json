@@ -247,6 +247,184 @@
           "text": "Pray for students and young workers, that they would find good jobs and a faith of their own."
         }
       ]
+    },
+    "fr": {
+      "name": "Ghana",
+      "finished": false,
+      "other_names": ["Ghanéen", "Ghanéenne", "Ghanéens"],
+      "headline": "Sept habitants sur dix du Ghana sont chrétiens",
+      "summary": "Les pentecôtistes et les charismatiques forment le groupe le plus nombreux, avec 44 % des chrétiens du pays au recensement de 2021. Un habitant sur cinq est musulman.",
+      "history": [
+        {
+          "label": "1482",
+          "text": "Des prêtres portugais disent la messe sous un arbre à Elmina.",
+          "source": "kenny-tropical-africa"
+        },
+        {
+          "label": "1766",
+          "text": "Philip Quaque, premier Africain ordonné dans l’Église d’Angleterre, revient à Cape Coast.",
+          "source": "dacb-quaque"
+        },
+        {
+          "label": "1828",
+          "text": "Arrivée de la Mission de Bâle.",
+          "topics": ["mission"],
+          "source": "jacb-2021"
+        },
+        {
+          "label": "1831",
+          "text": "Un groupe d’étude biblique commence à Cape Coast.",
+          "topics": ["bible"],
+          "source": "methodist-timeline"
+        },
+        {
+          "label": "1839",
+          "text": "Thomas Birch Freeman atteint Kumasi, la capitale ashanti.",
+          "topics": ["mission"],
+          "source": "dacb-freeman"
+        },
+        {
+          "label": "1843",
+          "text": "Des chrétiens antillais s’installent à Akropong.",
+          "topics": ["mission"],
+          "source": "pcg-history"
+        },
+        {
+          "label": "1847",
+          "text": "La Mission de Brême commence son œuvre parmi les Éwés.",
+          "topics": ["mission"],
+          "source": "dacb-aku"
+        },
+        {
+          "label": "1871",
+          "text": "La Bible entière est imprimée en twi.",
+          "topics": ["bible"],
+          "source": "dacb-christaller"
+        },
+        {
+          "label": "1880",
+          "text": "Des prêtres catholiques de la Société des missions africaines débarquent à Elmina.",
+          "source": "ulzen-elmina"
+        },
+        {
+          "label": "1914",
+          "text": "Le prophète William Wadé Harris prêche dans le sud-ouest.",
+          "topics": ["growth"],
+          "source": "dacb-harris"
+        },
+        {
+          "label": "1937",
+          "text": "James McKeown arrive pour aider le mouvement pentecôtiste de Peter Anim.",
+          "source": "dacb-anim"
+        },
+        {
+          "label": "1962",
+          "text": "L’Église de Pentecôte prend son nom.",
+          "source": "cop-mckeown"
+        },
+        {
+          "label": "1992",
+          "text": "Une loi de 1989 qui obligeait les Églises à se faire enregistrer est abrogée.",
+          "source": "irf-ghana-2000"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Environ 71 % des habitants du Ghana étaient chrétiens et 20 % musulmans au recensement de 2021.",
+          "topics": ["neighbours"],
+          "source": "irf-ghana",
+          "moment": { "prayer": 2, "photo": "cape-coast-christ-church" }
+        },
+        {
+          "text": "Les pentecôtistes et les charismatiques représentent 44 % des chrétiens du Ghana. Les autres protestants sont 24 %, les catholiques 14 % et les autres chrétiens 18 % (recensement de 2021).",
+          "topics": ["unity"],
+          "source": "irf-ghana",
+          "moment": { "prayer": 1, "photo": "accra-wesley" }
+        },
+        {
+          "text": "Dans une enquête nationale de santé de 2022, 42 % des femmes de 15 à 49 ans étaient pentecôtistes ou charismatiques, 9 % catholiques, 6 % presbytériennes et 5 % méthodistes.",
+          "source": "dhs-ghana-2022"
+        },
+        {
+          "text": "Au Ghana, les femmes sont plus souvent pentecôtistes ou charismatiques que les hommes : 42 % contre 35 % (2022).",
+          "source": "dhs-ghana-2022"
+        },
+        {
+          "text": "La part des chrétiens dans la population du Ghana est restée stable, à environ 71 %, de 2010 à 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Plus de huit chrétiens sur dix au Ghana jeûnent pendant le carême, selon une enquête publiée en 2010.",
+          "topics": ["worship"],
+          "source": "pew-africa-commitment"
+        },
+        {
+          "text": "63 % des habitants du Ghana disaient faire assez ou très confiance aux chefs religieux, dans une enquête de 2019.",
+          "source": "afrobarometer-leaders"
+        },
+        {
+          "text": "Le réseau de la Christian Health Association of Ghana compte 374 établissements et institutions de santé, dont 107 hôpitaux.",
+          "topics": ["care"],
+          "source": "ccih-assets",
+          "moment": { "prayer": 3, "photo": "cape-coast-st-francis" }
+        },
+        {
+          "text": "Le dagaare, parlé par environ 924 000 personnes au Ghana, a reçu sa première Bible complète en 2025.",
+          "topics": ["bible"],
+          "source": "ubs-report-2025",
+          "moment": { "prayer": 4, "photo": "navrongo-interior" }
+        },
+        {
+          "text": "La Bible en twi ashanti est parue en braille pour la première fois en 2025.",
+          "topics": ["bible"],
+          "source": "ubs-report-2025"
+        },
+        {
+          "text": "Le Ghana comptait 30,8 millions d’habitants en 2021, cinq fois plus qu’en 1960.",
+          "source": "census-ghana-2021"
+        },
+        {
+          "text": "Au Ghana, trois personnes sur dix âgées de 6 ans et plus ne savent lire et écrire dans aucune langue (recensement de 2021).",
+          "topics": ["bible"],
+          "source": "census-ghana-2021"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Pour l’Église",
+          "text": "Remerciez Dieu pour les nombreuses Églises du Ghana. Demandez que le culte du dimanche façonne le travail, les affaires et la vie de famille toute la semaine."
+        },
+        {
+          "title": "Pour l’unité",
+          "text": "Priez pour que les Églises pentecôtistes, catholique, presbytériennes, méthodistes et autres s’honorent les unes les autres et servent ensemble leurs villes.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Pour les voisins musulmans et chrétiens",
+          "text": "Remerciez Dieu pour les familles et les rues où les uns et les autres vivent en paix. Demandez-lui de garder cette amitié.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Pour les hôpitaux et dispensaires chrétiens",
+          "text": "Priez pour les infirmiers, les médecins et les patients des hôpitaux et dispensaires des Églises, et pour des soins qui atteignent les pauvres.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Pour les lecteurs de la Bible",
+          "text": "On parle beaucoup de langues au Ghana. Priez pour les nouveaux lecteurs de l’Écriture dans leur propre langue, et pour les adultes qui apprennent à lire.",
+          "topics": ["bible"]
+        },
+        {
+          "title": "Pour les dirigeants",
+          "text": "Priez pour des dirigeants sages et honnêtes au gouvernement et dans l’Église, et pour des élections justes et paisibles.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Pour les jeunes",
+          "text": "Priez pour que les étudiants et les jeunes travailleurs trouvent de bons emplois et une foi qui soit la leur."
+        }
+      ]
     }
   }
 }

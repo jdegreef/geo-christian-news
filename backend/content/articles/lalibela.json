@@ -1,11 +1,11 @@
 {
-  "kind": "place",
+  "kind": "building",
   "year": 1200,
   "countries": [
     "ethiopia"
   ],
   "tradition": "oriental-orthodox",
-  "photo": "ethiopia/lalibela-cross-roof",
+  "photo": "archive/lalibela-bete-giyorgis",
   "languages": {
     "en": {
       "title": "Lalibela",

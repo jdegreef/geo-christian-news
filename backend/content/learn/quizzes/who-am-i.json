@@ -1,0 +1,155 @@
+{
+  "order": 4,
+  "languages": {
+    "en": {
+      "title": "Who am I?",
+      "summary": "Twelve Christians from twelve places. Read the clue and guess the name.",
+      "questions": [
+        {
+          "question": "I sold purple cloth. I heard Paul speak beside a river, and my whole household was baptised.",
+          "answers": [
+            "Lydia",
+            "Mary Magdalene",
+            "Monica",
+            "Nino"
+          ],
+          "answer": 0,
+          "reply": "Lydia lived at Philippi, in the north of Greece. She asked Paul and his friends to stay in her home.",
+          "source": "acts-16"
+        },
+        {
+          "question": "I gave away what I had and went to pray in the desert of Egypt. Thousands followed me.",
+          "answers": [
+            "Augustine",
+            "Antony",
+            "Boniface",
+            "Jerome"
+          ],
+          "answer": 1,
+          "reply": "Athanasius, the bishop of Alexandria, wrote his life, and the book travelled fast.",
+          "source": "ct-antony"
+        },
+        {
+          "question": "I was taken to the court of Aksum when I was a boy, and I became Ethiopia’s first bishop.",
+          "answers": [
+            "Frumentius",
+            "Tertullian",
+            "Patrick",
+            "Lalibela"
+          ],
+          "answer": 0,
+          "reply": "People in Ethiopia call him Abba Salama, the Revealer of the Light.",
+          "source": "dacb-frumentius"
+        },
+        {
+          "question": "My father was a rich cloth merchant. I chose to be poor, and in the middle of a war I went to talk with the sultan.",
+          "answers": [
+            "Benedict",
+            "Peter Claver",
+            "Francis",
+            "Luther"
+          ],
+          "answer": 2,
+          "reply": "Francis of Assisi heard Christ tell him to repair his church.",
+          "source": "vatican-francis"
+        },
+        {
+          "question": "I carried roses in my cloak to a bishop, in the middle of winter.",
+          "answers": [
+            "Lorenzo Ruiz",
+            "Juan Diego",
+            "José de Anchieta",
+            "Francis Xavier"
+          ],
+          "answer": 1,
+          "reply": "In Catholic tradition Mary sent him with the flowers. He is the first Indigenous saint of the American continent.",
+          "source": "vatican-juan-diego"
+        },
+        {
+          "question": "I lost my parents to smallpox when I was four. I was baptised at Easter, and died at 24 near Montreal.",
+          "answers": [
+            "Kateri Tekakwitha",
+            "Teresa of the Andes",
+            "Clare",
+            "Rasalama"
+          ],
+          "answer": 0,
+          "reply": "She was a Mohawk. In 2012 she was named a saint.",
+          "source": "vatican-kateri"
+        },
+        {
+          "question": "I met the slave ships at Cartagena with food, medicine and a cloak.",
+          "answers": [
+            "William Carey",
+            "Peter Claver",
+            "Desmond Tutu",
+            "John Wesley"
+          ],
+          "answer": 1,
+          "reply": "“We must speak with our hands,” he said, “before we speak to them with our lips.”",
+          "source": "vaticannews-claver"
+        },
+        {
+          "question": "I mended shoes in an English village. Then I spent 41 years in India.",
+          "answers": [
+            "Hudson Taylor",
+            "William Carey",
+            "William Tyndale",
+            "David Livingstone"
+          ],
+          "answer": 1,
+          "reply": "With Indian scholars he put the whole Bible into six languages, and parts of it into many more.",
+          "source": "ct-carey"
+        },
+        {
+          "question": "I was stolen as a boy and freed from a slave ship. I became the first African bishop of the Anglican church.",
+          "answers": [
+            "Simon Kimbangu",
+            "Janani Luwum",
+            "Samuel Ajayi Crowther",
+            "William Wadé Harris"
+          ],
+          "answer": 2,
+          "reply": "He also found his mother and sister again, and helped to give the Yoruba people their Bible.",
+          "source": "bu-crowther"
+        },
+        {
+          "question": "I preached in Congo for six months. Then I spent thirty years in prison.",
+          "answers": [
+            "Simon Kimbangu",
+            "Festo Kivengere",
+            "Onesimos Nesib",
+            "William Seymour"
+          ],
+          "answer": 0,
+          "reply": "He shared his small ration of food with other prisoners. He died in prison in 1951.",
+          "source": "dacb-kimbangu-b"
+        },
+        {
+          "question": "I left a convent school in Calcutta in a white sari with a blue border.",
+          "answers": [
+            "Pandita Ramabai",
+            "Mother Teresa",
+            "Susanna Wesley",
+            "Amy Carmichael"
+          ],
+          "answer": 1,
+          "reply": "She had asked permission to serve the poorest. When she died there were nearly 4,000 sisters in 123 countries.",
+          "source": "vatican-teresa"
+        },
+        {
+          "question": "I was safe in America in 1939, and went home to Germany because I would not leave my people to suffer alone.",
+          "answers": [
+            "Karl Barth",
+            "Dietrich Bonhoeffer",
+            "Maximilian Kolbe",
+            "Martin Luther"
+          ],
+          "answer": 1,
+          "reply": "He helped to build the Confessing Church, which would not bow to Hitler. He was put to death in April 1945.",
+          "source": "ct-bonhoeffer"
+        }
+      ]
+    }
+  }
+}
