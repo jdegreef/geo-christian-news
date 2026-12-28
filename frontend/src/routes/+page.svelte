@@ -119,6 +119,21 @@
 	</section>
 {/if}
 
+{#if data.worship.length}
+	<section class="section">
+		<div class="col">
+			<div class="section-head">
+				<div>
+					<h2>{m.worship_title()}</h2>
+					<p class="muted">{m.worship_intro()}</p>
+				</div>
+				<a href={localizeHref('/worship')}>{m.worship_all()}</a>
+			</div>
+			<PictureCards guides={data.worship} under="" />
+		</div>
+	</section>
+{/if}
+
 {#if data.stories.length}
 	<section class="section">
 		<div class="col">
