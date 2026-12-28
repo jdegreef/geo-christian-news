@@ -2,6 +2,7 @@
 	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import Icon from '#lib/Icon.svelte';
+	import Listen from '#lib/Listen.svelte';
 	import Search from '#lib/Search.svelte';
 	import SiteLogo from '#lib/SiteLogo.svelte';
 	import { SECTIONS } from '#lib/nav.ts';
@@ -52,6 +53,7 @@
 		</div>
 		<div class="navctl">
 			<Search />
+			<Listen />
 			<button
 				class="toggle"
 				aria-label={m.menu()}
