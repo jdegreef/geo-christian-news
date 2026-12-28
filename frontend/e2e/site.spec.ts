@@ -53,7 +53,10 @@ test('search engines may list the finished countries and nothing else', async ({
 	const hidden = ['uganda', 'uganda/history', 'kenya/children', 'kenya/pack', 'kenya/share'];
 	const lists = ['countries', 'compare', 'pray', 'facts', 'mission-moment', 'children', 'news'];
 	const read = ['guides', 'guides/orthodox', 'articles', 'articles/frumentius', 'topics'];
-	for (const path of [...hidden.map((name) => `countries/${name}`), ...lists, ...read]) {
+	const learn = ['learn', 'learn/thirty-days', 'learn/thirty-days/1', 'learn/one-church/print'];
+	const play = ['learn/reading', 'learn/quizzes/who-am-i', 'learn/family/word-search'];
+	const more = [...lists, ...read, ...learn, ...play];
+	for (const path of [...hidden.map((name) => `countries/${name}`), ...more]) {
 		await page.goto(`/${path}`);
 		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
 	}
@@ -104,6 +107,65 @@ test('a reader follows links from a history to an article, and on to others', as
 	await page.getByRole('link', { name: 'Mission societies' }).click();
 	await expect(page.getByRole('link', { name: 'The Basel Mission' })).toBeInViewport();
 	expect((await page.goto('/articles/atlantis'))?.status()).toBe(404);
+});
+
+test('a reader prays through a day of the journey, and the site remembers where they are', async ({
+	page
+}) => {
+	await page.goto('/pray');
+	await page.getByRole('link', { name: 'Pray for the world in 30 days' }).click();
+	await page.getByRole('link', { name: 'Begin', exact: true }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText(/^Egypt/);
+	await page.getByRole('button', { name: 'Mark as done' }).click();
+	await expect(page.getByRole('button', { name: 'Done' })).toBeVisible();
+	await page.getByRole('link', { name: /^Next: Ethiopia/ }).click();
+	await expect(page.getByRole('button', { name: 'Mark as done' })).toBeVisible();
+	await page.goto('/learn/thirty-days');
+	await expect(page.getByText('1 of 30 done.')).toBeVisible();
+	await page.getByRole('link', { name: /^Go on: Ethiopia/ }).click();
+	await expect(page).toHaveURL(/\/learn\/thirty-days\/2$/);
+	expect((await page.goto('/learn/thirty-days/31'))?.status()).toBe(404);
+	expect((await page.goto('/learn/atlantis'))?.status()).toBe(404);
+});
+
+test('a photo quiz names the place only after an answer, and gives its source', async ({
+	page
+}) => {
+	await page.goto('/learn/quizzes/which-country');
+	const first = page.getByRole('main').getByRole('listitem').first();
+	await expect(first.getByText('Lalibela')).toHaveCount(0);
+	await first.getByRole('button', { name: 'Peru' }).click();
+	await expect(first.getByText('The answer is: Ethiopia.')).toBeVisible();
+	await expect(first.getByRole('link', { name: /UNESCO/ })).toBeVisible();
+});
+
+test('every word on the word search can be found in its square', async ({ page }) => {
+	await page.goto('/learn/family/word-search');
+	const letters = await page
+		.getByRole('img', { name: /^A square/ })
+		.first()
+		.locator('span')
+		.allTextContents();
+	const size = Math.sqrt(letters.length);
+	const at = (x: number, y: number) => (x < size && y < size ? letters[y * size + x] : ' ');
+	const lines = letters.flatMap((_, i) =>
+		[
+			[1, 0],
+			[0, 1],
+			[1, 1]
+		].map(([dx, dy]) =>
+			Array.from({ length: size }, (_, n) =>
+				at((i % size) + n * dx, Math.floor(i / size) + n * dy)
+			).join('')
+		)
+	);
+	const words = await page.locator('ul.words b').allTextContents();
+	expect(words).toHaveLength(16);
+	for (const word of words)
+		expect(
+			lines.some((line) => line.startsWith(word)),
+			word
+		).toBe(true);
 });
 
 test('search answers a big question with its guide', async ({ page }) => {

@@ -42,6 +42,7 @@ from atlas.models import (
     TopicText,
     WorldFigure,
 )
+from learn import content as learn
 
 CONTENT = settings.BASE_DIR / "content"
 
@@ -79,6 +80,7 @@ class Command(BaseCommand):
         self.load_milestones(read(CONTENT / "spread.json"))
         self.load_guides()
         self.load_articles()
+        learn.load(self.sources)
 
         created = sum(
             self.load_story(path.stem, read(path))

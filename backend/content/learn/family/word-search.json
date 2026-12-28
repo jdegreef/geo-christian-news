@@ -1,0 +1,94 @@
+{
+  "order": 2,
+  "kind": "words",
+  "languages": {
+    "en": {
+      "title": "Church words word search",
+      "summary": "Find sixteen words from the worldwide church hidden in a square of letters.",
+      "ages": "7 and up",
+      "steps": [
+        "Words go across, down or slanting down. None of them run backwards.",
+        "Draw a ring round each word, and tick it off the list.",
+        "The answers are on the second page. No peeking!"
+      ],
+      "content": {
+        "words": [
+          {
+            "word": "BIBLE",
+            "clue": "The book that Christians everywhere share"
+          },
+          {
+            "word": "PSALM",
+            "clue": "A song in the Bible"
+          },
+          {
+            "word": "BAPTISM",
+            "clue": "It uses water, and marks the start of Christian life"
+          },
+          {
+            "word": "COMMUNION",
+            "clue": "The meal of bread and wine that Jesus gave his friends"
+          },
+          {
+            "word": "ICON",
+            "clue": "A holy picture in an Orthodox church"
+          },
+          {
+            "word": "CHOIR",
+            "clue": "People who sing together"
+          },
+          {
+            "word": "BELL",
+            "clue": "It calls people to church"
+          },
+          {
+            "word": "PILGRIM",
+            "clue": "Someone on a journey to a holy place"
+          },
+          {
+            "word": "MONASTERY",
+            "clue": "A home for monks"
+          },
+          {
+            "word": "BISHOP",
+            "clue": "A leader who cares for many churches"
+          },
+          {
+            "word": "MISSION",
+            "clue": "Going out to share the good news"
+          },
+          {
+            "word": "MARTYR",
+            "clue": "Someone who died for their faith"
+          },
+          {
+            "word": "PRAYER",
+            "clue": "Talking and listening to God"
+          },
+          {
+            "word": "ANTIOCH",
+            "clue": "The city where people were first called Christians"
+          },
+          {
+            "word": "LALIBELA",
+            "clue": "A town in Ethiopia with churches cut from rock"
+          },
+          {
+            "word": "GOSPEL",
+            "clue": "It means good news"
+          }
+        ]
+      },
+      "talk": [
+        "Which word was new to you?",
+        "Which of these things have you seen in your own church?"
+      ],
+      "sources": [
+        "acts-11",
+        "unesco-lalibela",
+        "wcc-anglican-family",
+        "orthodox-visit"
+      ]
+    }
+  }
+}
