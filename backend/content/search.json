@@ -25,6 +25,34 @@
       "muslim muslims islam islamic",
       "youth young children",
       "government leaders politics elections"
-    ]
+    ],
+    "ask": {
+      "ignore": [
+        "country", "countries", "exist", "explain", "give", "got", "happen", "happened", "mean",
+        "means", "most", "my", "our", "people", "please", "should", "tell", "today", "us",
+        "would", "you", "your"
+      ],
+      "plain": ["church", "christian", "christianity", "people", "world", "mission", "society"],
+      "numbers": ["many", "much", "number", "when", "year"],
+      "synonyms": [
+        "reach reached arrive arrived arrival came come begin began start started first brought spread",
+        "found founded founder establish established started",
+        "biggest largest",
+        "difference different differ",
+        "died death killed martyred executed"
+      ],
+      "measures": {
+        "christians": ["how many christians", "number of christians", "how many believers", "how big church"],
+        "christian_share": [
+          "percentage christian", "percent christian", "proportion christian", "share christian",
+          "how many christians", "how big church"
+        ],
+        "population": ["population", "how many people live"],
+        "pressure": ["persecution", "persecuted", "pressure"],
+        "life_expectancy": ["life expectancy"],
+        "literacy": ["literacy", "can read"],
+        "internet_share": ["internet"]
+      }
+    }
   }
 }

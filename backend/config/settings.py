@@ -84,7 +84,8 @@ USE_TZ = True
 STATIC_URL = "static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
 
-# The public API only reads, apart from the email sign-up. Editing happens in the Django admin.
+# The public API only reads, apart from the email sign-ups and reports of mistakes.
+# Editing happens in the Django admin.
 REST_FRAMEWORK = {
     "DEFAULT_AUTHENTICATION_CLASSES": [],
     "DEFAULT_PERMISSION_CLASSES": ["rest_framework.permissions.AllowAny"],
@@ -95,6 +96,10 @@ REST_FRAMEWORK = {
 # The daily prayer by email. Sign-up stays hidden until the key and the list are both set.
 RESEND_API_KEY = os.getenv("RESEND_API_KEY", "")
 RESEND_SEGMENT_ID = os.getenv("RESEND_SEGMENT_ID", "")
+# A second list, for readers who follow countries. Following by email is hidden until it is set.
+RESEND_NEWS_SEGMENT_ID = os.getenv("RESEND_NEWS_SEGMENT_ID", "")
+# Who hears of each mistake a reader reports. Private, so never write the address in this file.
+REPORTS_TO = os.getenv("REPORTS_TO", "")
 EMAIL_FROM = os.getenv("EMAIL_FROM", "Church Observer <prayer@church.observer>")
 # Many countries require a postal address in emails to a list.
 EMAIL_POSTAL_ADDRESS = os.getenv("EMAIL_POSTAL_ADDRESS", "")

@@ -52,10 +52,11 @@ test('search engines may list the finished countries and nothing else', async ({
 	}
 	const hidden = ['uganda', 'uganda/history', 'kenya/children', 'kenya/pack', 'kenya/share'];
 	const lists = ['countries', 'compare', 'pray', 'facts', 'mission-moment', 'children', 'news'];
+	const tools = ['ask', 'follow', 'church-map?c=kenya', 'report'];
 	const read = ['guides', 'guides/orthodox', 'articles', 'articles/frumentius', 'topics'];
 	const learn = ['learn', 'learn/thirty-days', 'learn/thirty-days/1', 'learn/one-church/print'];
 	const play = ['learn/reading', 'learn/quizzes/who-am-i', 'learn/family/word-search'];
-	const more = [...lists, ...read, ...learn, ...play];
+	const more = [...lists, ...tools, ...read, ...learn, ...play];
 	for (const path of [...hidden.map((name) => `countries/${name}`), ...more]) {
 		await page.goto(`/${path}`);
 		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');

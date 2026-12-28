@@ -41,7 +41,10 @@
 
 	<h2>{m.check_correct_h()}</h2>
 	<p>{m.check_correct_1()}</p>
-	<p>{m.check_correct_2()}</p>
+	<p>
+		{m.check_correct_2()}
+		<a href={localizeHref('/report?page=/news')}>{m.report_title()}</a>
+	</p>
 
 	<p class="back"><a href={localizeHref('/news')}>{m.news_all()}</a></p>
 </div>

@@ -1,8 +1,15 @@
 <script lang="ts">
 	import SiteLogo from '#lib/SiteLogo.svelte';
-	import { MORE, SECTIONS } from '#lib/nav.ts';
+	import { page } from '$app/state';
+	import { MORE, SECTIONS, TOOLS } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
+
+	// The form then knows which page the mistake is on.
+	const report = $derived(
+		localizeHref('/report') +
+			(page.route.id === '/report' ? '' : `?page=${encodeURIComponent(page.url.pathname)}`)
+	);
 </script>
 
 <footer>
@@ -24,7 +31,11 @@
 				<li><a href={localizeHref('/photos')}>{m.nav_photos()}</a></li>
 				<li><a href={localizeHref('/mission-moment')}>{m.moment()}</a></li>
 				<li><a href={localizeHref('/children')}>{m.children_title()}</a></li>
+				{#each TOOLS as tool (tool.path)}
+					<li><a href={localizeHref(tool.path)}>{tool.label()}</a></li>
+				{/each}
 				<li><a href={localizeHref('/news/how-we-check')}>{m.check_link()}</a></li>
+				<li><a href={report} rel="nofollow">{m.report_title()}</a></li>
 			</ul>
 		</nav>
 		<nav aria-labelledby="footer-family">
