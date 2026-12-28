@@ -7,7 +7,7 @@ test('the church in numbers leads to every page about it, none in search engines
 	await page.goto('/data');
 	const links = page.getByRole('main').getByRole('link');
 	const paths = await links.evaluateAll((all) => all.map((a) => a.getAttribute('href')!));
-	expect(paths).toHaveLength(10);
+	expect(paths).toHaveLength(11);
 	for (const path of [...paths, '/then-and-now/kenya', '/freedom/kenya', '/embed/regions']) {
 		expect((await page.goto(path))?.status(), path).toBe(200);
 		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
