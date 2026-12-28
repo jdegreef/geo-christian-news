@@ -444,6 +444,9 @@ class ContentTests(TestCase):
         with self.assertRaises(IntegrityError), transaction.atomic():
             found.facts.create(order=99, label="x", text="Unsourced")
 
+    # These have a page that lists them all, so readers find them without a mention elsewhere.
+    IN_COLLECTIONS = {Article.Kind.CITY, Article.Kind.BUILDING, Article.Kind.SUNDAY}
+
     def test_every_article_is_joined_to_the_rest_of_the_site(self):
         names = [n for a in Article.objects.all() for n in [a.title, *a.names]]
         self.assertEqual(len(names), len(set(names)), "One name can't mean two articles")
@@ -453,11 +456,33 @@ class ContentTests(TestCase):
                 self.assertIn(article.tradition, {"", *guides})
                 body = self.client.get(f"/api/articles/{article.key}/").json()
                 self.assertEqual(bool(body["photo"]), bool(article.photo))
-                self.assertTrue(any(body["linked_from"].values()), "Nothing mentions it")
+                if article.kind not in self.IN_COLLECTIONS:
+                    self.assertTrue(any(body["linked_from"].values()), "Nothing mentions it")
                 runs = [run for s in body["sections"] for p in s["passages"] for run in p["text"]]
                 links = [run["article"] for run in runs if run["article"]]
                 self.assertEqual(len(links), len(set(links)), "Only a first mention is a link")
                 self.assertNotIn(article.key, links)
+
+    def test_a_collection_shows_each_page_with_a_photo_and_its_countries(self):
+        everything = self.client.get("/api/articles/").json()
+        self.assertNotIn("countries", everything[0])
+        for kind in sorted(self.IN_COLLECTIONS):
+            cards = self.client.get("/api/articles/", {"kind": kind}).json()
+            self.assertGreaterEqual(len(cards), 5)
+            self.assertEqual(
+                [c["key"] for c in cards], [c["key"] for c in everything if c["kind"] == kind]
+            )
+            for card in cards:
+                with self.subTest(article=card["key"]):
+                    self.assertTrue(card["photo"] and card["countries"])
+
+    def test_every_photo_an_article_names_for_its_gallery_is_shown(self):
+        for article in Article.objects.exclude(gallery=[]):
+            with self.subTest(article=article.key):
+                body = self.client.get(f"/api/articles/{article.key}/").json()
+                shown = [f"{p['folder']}/{p['file']}" for p in body["gallery"]]
+                self.assertEqual(shown, article.gallery)
+                self.assertNotIn(article.photo, shown)
 
     def test_mentions_become_links_and_answer_what_links_here(self):
         body = self.client.get("/api/articles/john-wesley/").json()

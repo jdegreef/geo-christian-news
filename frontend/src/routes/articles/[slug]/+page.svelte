@@ -1,12 +1,14 @@
 <script lang="ts">
 	import Cite from '#lib/Cite.svelte';
 	import Contents from '#lib/Contents.svelte';
+	import Gallery from '#lib/Gallery.svelte';
 	import Linked from '#lib/Linked.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import Picture from '#lib/Picture.svelte';
 	import References from '#lib/References.svelte';
 	import StoryList from '#lib/StoryList.svelte';
+	import { COLLECTIONS } from '#lib/collections.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import { numbered } from '#lib/references.ts';
@@ -22,9 +24,13 @@
 			event: m.articles_events,
 			place: m.articles_places,
 			bible: m.articles_bibles,
-			society: m.articles_societies
+			society: m.articles_societies,
+			city: m.cities,
+			building: m.buildings,
+			sunday: m.sundays
 		}[article.kind]()
 	);
+	const collection = $derived(COLLECTIONS.find((c) => c.kind === article.kind));
 	/** A portrait, or a picture too small to fill the screen, goes beside the title, whole. */
 	const framed = $derived(
 		!!article.photo &&
@@ -59,6 +65,7 @@
 	const parts = $derived([
 		{ id: 'facts', title: m.articles_facts() },
 		...article.sections.map(({ title }, i) => ({ id: `part-${i}`, title })),
+		...(article.gallery.length ? [{ id: 'photos', title: m.articles_gallery() }] : []),
 		...(article.stories.length ? [{ id: 'news', title: m.articles_news() }] : []),
 		{ id: 'references', title: m.history_references() },
 		...(mentions.length ? [{ id: 'links', title: m.articles_links() }] : [])
@@ -144,6 +151,13 @@
 			</section>
 		{/each}
 
+		{#if article.gallery.length}
+			<section id="photos" class="spaced">
+				<h2>{m.articles_gallery()}</h2>
+				<Gallery photos={article.gallery} label={m.articles_gallery()} />
+			</section>
+		{/if}
+
 		{#if article.stories.length}
 			<section id="news" class="spaced">
 				<h2>{m.articles_news()}</h2>
@@ -171,7 +185,11 @@
 				</dl>
 			</section>
 		{/if}
-		<p><a href={localizeHref('/articles')}>{m.articles_all()}</a></p>
+		<p>
+			<a href={localizeHref(collection?.path ?? '/articles')}>
+				{collection?.all() ?? m.articles_all()}
+			</a>
+		</p>
 	</article>
 </div>
 

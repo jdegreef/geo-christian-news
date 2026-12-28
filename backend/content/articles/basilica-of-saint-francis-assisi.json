@@ -1,0 +1,65 @@
+{
+  "kind": "building",
+  "year": 1228,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "italy/assisi-san-francesco",
+  "languages": {
+    "en": {
+      "title": "The Basilica of Saint Francis, Assisi",
+      "names": [],
+      "summary": "The church in the hill town where Francis was born, painted by some of the greatest artists of the Middle Ages.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Assisi, in central Italy",
+          "sources": [
+            "unesco-assisi"
+          ]
+        },
+        {
+          "label": "Named after",
+          "text": "Francis of Assisi, who died in 1226",
+          "sources": [
+            "unesco-assisi"
+          ]
+        },
+        {
+          "label": "Painters",
+          "text": "Cimabue, Giotto, Simone Martini and Pietro Lorenzetti",
+          "sources": [
+            "unesco-assisi"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Art for everyone",
+          "passages": [
+            {
+              "text": "Francis gave away what he had. The church that carries his name became a treasure house of painting, and UNESCO calls it a starting point for the art of Italy and Europe.",
+              "sources": [
+                "vatican-francis",
+                "unesco-assisi"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A place to pray for peace",
+          "passages": [
+            {
+              "text": "In October 1986 Pope John Paul II invited leaders of the world’s churches and religions to Assisi for a day of prayer for peace.",
+              "sources": [
+                "vatican-assisi-1986"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

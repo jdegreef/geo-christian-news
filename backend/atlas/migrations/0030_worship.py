@@ -7,7 +7,7 @@ from django.db import migrations, models
 class Migration(migrations.Migration):
 
     dependencies = [
-        ("atlas", "0028_archive_photos"),
+        ("atlas", "0029_cities_buildings_sundays"),
     ]
 
     operations = [

@@ -1,0 +1,96 @@
+{
+  "kind": "building",
+  "year": 2013,
+  "countries": [
+    "new-zealand"
+  ],
+  "tradition": "anglican",
+  "photo": "new-zealand/christchurch-cardboard-cathedral",
+  "languages": {
+    "en": {
+      "title": "The Cardboard Cathedral, Christchurch",
+      "names": [],
+      "summary": "After an earthquake wrecked its cathedral, a New Zealand city built another with tubes of cardboard.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Christchurch, New Zealand",
+          "sources": [
+            "ens-cardboard-2012"
+          ]
+        },
+        {
+          "label": "Architect",
+          "text": "Shigeru Ban, of Japan",
+          "sources": [
+            "ens-cardboard-2012",
+            "ens-cardboard-2013"
+          ]
+        },
+        {
+          "label": "Made of",
+          "text": "Cardboard tubes, timber, steel and concrete",
+          "sources": [
+            "ens-cardboard-2013"
+          ]
+        },
+        {
+          "label": "Planned opening",
+          "text": "August 2013",
+          "sources": [
+            "ens-cardboard-2013"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "After the earthquake",
+          "passages": [
+            {
+              "text": "An earthquake in February 2011 killed 185 people and ruined the Anglican cathedral.",
+              "sources": [
+                "ens-cardboard-2013"
+              ]
+            },
+            {
+              "text": "Shigeru Ban, a Japanese architect known for buildings made in emergencies, designed a church in the shape of a letter A. The plan called for 320 tubes, each 6 metres long and weighing 120 kilograms.",
+              "sources": [
+                "ens-cardboard-2012",
+                "ens-cardboard-2013"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Built by a city",
+          "passages": [
+            {
+              "text": "More than 17 suppliers and contractors gave time, labour and materials. Volunteers were asked to help waterproof the tubes.",
+              "sources": [
+                "ens-cardboard-2012"
+              ]
+            },
+            {
+              "text": "Heavy rain soaked some of the cardboard before the roof was closed. The damage was only on the surface, the church said, and was repaired.",
+              "sources": [
+                "ens-cardboard-2013"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Still waiting",
+          "passages": [
+            {
+              "text": "It was meant to be temporary. In 2024 the government refused to pay for the rest of the work on the old stone cathedral, which was short of about 36 million US dollars.",
+              "sources": [
+                "ens-christchurch-2024"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

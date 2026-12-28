@@ -445,6 +445,7 @@ class Command(BaseCommand):
                         "year": data["year"],
                         "tradition": data.get("tradition", ""),
                         "photo": data.get("photo", ""),
+                        "gallery": data.get("gallery", []),
                         **fields,
                     },
                 )

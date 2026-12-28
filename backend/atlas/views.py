@@ -738,9 +738,28 @@ def _article_card(article, photos) -> dict:
 
 @api_view(["GET"])
 def articles(request):
-    """Every article in this language, the oldest subject first."""
-    found = Article.objects.filter(language=_language(request))
-    return Response(_article_cards(found, _language(request)))
+    """Every article in this language, the oldest subject first.
+
+    ``?kind=city`` gives one kind only, each with its countries.
+    """
+    language = _language(request)
+    found = Article.objects.filter(language=language)
+    if not (kind := request.query_params.get("kind")):
+        return Response(_article_cards(found, language))
+    found = found.filter(kind=kind).prefetch_related("countries")
+    names = _names(language)
+    return Response(
+        [
+            {**card, "countries": _article_countries(article, names)}
+            for article, card in zip(found, _article_cards(found, language), strict=True)
+        ]
+    )
+
+
+def _article_countries(article, names) -> list[dict]:
+    return [
+        {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)} for c in article.countries.all()
+    ]
 
 
 @api_view(["GET"])
@@ -758,11 +777,12 @@ def article(request, key):
     here = linker.to(key)
     stories = [s.pk for s in _published(language) if found in linker.for_story(s)]
     names = _names(language)
-    photos = _chosen_photos([found.photo, *[s.photo for s in sections]], language)
+    photos = _chosen_photos([found.photo, *found.gallery, *[s.photo for s in sections]], language)
     return Response(
         {
             **_article_card(found, photos),
             "languages": _languages(Article.objects.filter(key=key)),
+            "gallery": [photos[name] for name in found.gallery if name in photos],
             "facts": [
                 {
                     "label": f.label,
@@ -771,10 +791,7 @@ def article(request, key):
                 }
                 for f in facts
             ],
-            "countries": [
-                {"slug": c.slug, "iso2": c.iso2, "name": names.get(c.pk)}
-                for c in found.countries.all()
-            ],
+            "countries": _article_countries(found, names),
             "tradition": Guide.objects.filter(key=found.tradition, language=language)
             .values("key", "title")
             .first(),

@@ -1,4 +1,5 @@
 import { m } from '#lib/paraglide/messages.js';
+import { COLLECTIONS } from '#lib/collections.ts';
 import type { IconName } from '#lib/Icon.svelte';
 
 /** A page, by the name a link to it has. */
@@ -41,7 +42,14 @@ export const SECTIONS: (Link & { icon: IconName; hue: string; holds?: string[] }
 		label: m.nav_learn,
 		icon: 'book',
 		hue: 'indigo',
-		holds: ['/guides', '/articles', '/worship', '/family-tree', '/children']
+		holds: [
+			'/guides',
+			'/articles',
+			'/worship',
+			'/family-tree',
+			'/children',
+			...COLLECTIONS.map(({ path }) => path)
+		]
 	},
 	{ path: '/photos', label: m.nav_photos, icon: 'photo', hue: 'slate' }
 ];
@@ -58,7 +66,8 @@ export const READ: Card[] = [
 	{ path: '/guides', label: m.guides_title, intro: m.guides_intro },
 	{ path: '/articles', label: m.articles, intro: m.articles_intro },
 	{ path: '/worship', label: m.worship_title, intro: m.worship_intro },
-	{ path: '/family-tree', label: m.tree_title, intro: m.tree_intro }
+	{ path: '/family-tree', label: m.tree_title, intro: m.tree_intro },
+	...COLLECTIONS.map(({ path, title, intro }) => ({ path, label: title, intro }))
 ];
 
 /** The pages that grow out of the news. Each links to the others. */

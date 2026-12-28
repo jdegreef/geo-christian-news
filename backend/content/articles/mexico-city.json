@@ -1,0 +1,90 @@
+{
+  "kind": "city",
+  "year": 1531,
+  "countries": [
+    "mexico"
+  ],
+  "tradition": "catholic",
+  "photo": "mexico/mexico-city-santiago-tlatelolco",
+  "gallery": [
+    "archive/our-lady-of-guadalupe",
+    "mexico/mexico-city-guadalupe-church",
+    "mexico/mexico-city-methodist-church",
+    "mexico/mexico-city-lourdes-church"
+  ],
+  "languages": {
+    "en": {
+      "title": "Mexico City",
+      "names": [],
+      "summary": "Built on the ruins of the Aztec capital, and home to a shrine that more than twelve million people visit each year.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "People",
+          "text": "About 17.7 million in 2025, by the United Nations’ count of the whole built-up area",
+          "sources": [
+            "un-cities-2025"
+          ]
+        },
+        {
+          "label": "Built on",
+          "text": "The ruins of Tenochtitlan, the Aztec capital",
+          "sources": [
+            "unesco-mexico-city"
+          ]
+        },
+        {
+          "label": "Great shrine",
+          "text": "Our Lady of Guadalupe, more than 12 million visitors a year",
+          "sources": [
+            "vn-guadalupe-2024"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "On the ruins of a capital",
+          "passages": [
+            {
+              "text": "The Aztecs built Tenochtitlan on an island in a lake. The Spanish destroyed it, began to drain the lake, and built their own capital on top. Indigenous builders and artisans shaped the new city too.",
+              "sources": [
+                "unesco-mexico-city"
+              ]
+            },
+            {
+              "text": "Five Aztec temples have been found under the old centre. The cathedral there is the largest on the continent.",
+              "sources": [
+                "unesco-mexico-city"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The hill of Tepeyac",
+          "passages": [
+            {
+              "text": "By tradition, Mary appeared in December 1531 to Juan Diego, an Indigenous Christian, on a hill called Tepeyac near the city. She spoke to him in his own language.",
+              "sources": [
+                "vatican-juan-diego",
+                "vn-guadalupe-2024"
+              ]
+            },
+            {
+              "text": "The oldest Indigenous account, the Nican Mopohua, was written in Nahuatl in 1556. Juan Diego was declared a saint here in 2002.",
+              "sources": [
+                "vatican-juan-diego",
+                "vatican-juan-diego-2002"
+              ]
+            },
+            {
+              "text": "His cloak, which bears the image of Mary, is kept in the basilica.",
+              "sources": [
+                "vn-guadalupe-2024"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

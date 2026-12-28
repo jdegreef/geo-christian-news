@@ -1,0 +1,84 @@
+{
+  "kind": "building",
+  "year": 1873,
+  "countries": [
+    "tanzania"
+  ],
+  "tradition": "anglican",
+  "photo": "tanzania/zanzibar-cathedral-inside",
+  "languages": {
+    "en": {
+      "title": "Christ Church Cathedral, Zanzibar",
+      "names": [],
+      "summary": "An Anglican cathedral built on the site of the last slave market in Zanzibar.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Stone Town, Zanzibar",
+          "sources": [
+            "unesco-stone-town"
+          ]
+        },
+        {
+          "label": "Begun",
+          "text": "1873",
+          "sources": [
+            "unesco-stone-town-nomination"
+          ]
+        },
+        {
+          "label": "Consecrated",
+          "text": "1903",
+          "sources": [
+            "unesco-stone-town-nomination"
+          ]
+        },
+        {
+          "label": "Site",
+          "text": "The last slave market",
+          "sources": [
+            "unesco-stone-town"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Where people were sold",
+          "passages": [
+            {
+              "text": "Zanzibar was one of the main slave-trading ports of East Africa. The cathedral remembers the end of that trade, and stands where the last market was.",
+              "sources": [
+                "unesco-stone-town",
+                "unesco-stone-town-nomination"
+              ]
+            },
+            {
+              "text": "Edward Steere, a lawyer who became bishop of Central Africa in 1874, spoke and worked against the trade and helped to build the cathedral. He also translated most of the Bible into Swahili.",
+              "sources": [
+                "dacb-steere"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Two traditions in one building",
+          "passages": [
+            {
+              "text": "The plan is that of an ancient Roman basilica. The details mix English Gothic with Islamic patterns, an unusual pairing.",
+              "sources": [
+                "unesco-stone-town-nomination"
+              ]
+            },
+            {
+              "text": "It took its name from Canterbury Cathedral in England.",
+              "sources": [
+                "unesco-stone-town-nomination"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

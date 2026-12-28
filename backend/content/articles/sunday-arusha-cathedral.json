@@ -1,0 +1,102 @@
+{
+  "kind": "sunday",
+  "year": 2018,
+  "countries": [
+    "tanzania"
+  ],
+  "tradition": "anglican",
+  "photo": "tanzania/arusha-christ-church-cathedral",
+  "languages": {
+    "en": {
+      "title": "A Sunday at Christ Church Cathedral, Arusha",
+      "names": [
+        "Christ Church Cathedral in Arusha"
+      ],
+      "summary": "On 11 March 2018 Christians from around the world joined an Anglican congregation in Tanzania, for old liturgy and Tanzanian dance.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "How we know",
+          "text": "The World Council of Churches reported on the service",
+          "sources": [
+            "wcc-arusha-worship"
+          ]
+        },
+        {
+          "label": "When",
+          "text": "Sunday 11 March 2018",
+          "sources": [
+            "wcc-arusha-worship"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Anglican, Diocese of Mount Kilimanjaro",
+          "sources": [
+            "wcc-arusha-worship"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "The centre of Arusha, in northern Tanzania",
+          "sources": [
+            "wcc-arusha-worship"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The service",
+          "passages": [
+            {
+              "text": "The visitors were in the city for a world conference on mission. The cathedral invited them to its Sunday service, and they shared communion.",
+              "sources": [
+                "wcc-arusha-worship"
+              ]
+            },
+            {
+              "text": "The service kept the shape of the Anglican liturgy, and filled it with choirs and dancing. You can enjoy a Tanzanian dance, one of the choir leaders said, even if you do not understand Swahili.",
+              "sources": [
+                "wcc-arusha-worship"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The rest of the week",
+          "passages": [
+            {
+              "text": "The cathedral supports schools and hospitals. On Saturdays children come for Christian teaching and food.",
+              "sources": [
+                "wcc-arusha-worship"
+              ]
+            },
+            {
+              "text": "It has long drawn both local people and foreigners. The building is said to mark the halfway point between Cape Town and Cairo.",
+              "sources": [
+                "wcc-arusha-worship"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The same morning, across town",
+          "passages": [
+            {
+              "text": "More than 1,000 people were at the Lutheran church next door, where a visiting Methodist bishop preached on Jesus calming the storm. At an independent apostolic church there were two sermons, a choir and a band, and the guests planted trees afterwards.",
+              "sources": [
+                "wcc-arusha-worship"
+              ]
+            },
+            {
+              "text": "A Catholic parish of about 7,000 people serves an area where most families live in one room.",
+              "sources": [
+                "wcc-arusha-worship"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

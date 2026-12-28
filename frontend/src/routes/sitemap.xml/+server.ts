@@ -1,4 +1,5 @@
 import { api } from '#lib/server/api.ts';
+import { COLLECTIONS } from '#lib/collections.ts';
 import { localizeHref, type Locale } from '#lib/paraglide/runtime.js';
 import { LISTED_LANGUAGES, SITE_URL } from '#lib/site.ts';
 import type {
@@ -40,6 +41,7 @@ async function pathsIn(language: Locale, fetch: typeof globalThis.fetch): Promis
 		...(read.length ? ['/guides'] : []),
 		...read.map((g) => `/guides/${g.key}`),
 		...(checked.length ? ['/articles'] : []),
+		...COLLECTIONS.filter((c) => checked.some((a) => a.kind === c.kind)).map((c) => c.path),
 		...checked.map((a) => `/articles/${a.key}`),
 		...(worshipped.length ? ['/worship'] : []),
 		...worshipped.map((w) => `/worship/${w.key}`),
