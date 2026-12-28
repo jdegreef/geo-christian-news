@@ -413,6 +413,8 @@ class ContentTests(TestCase):
                 self.assertTrue(prayer["text"] and prayer["version"])
                 self.assertRegex(prayer["rights"], r"CC0|CC BY|[Pp]ublic domain")
                 self.assertNotIn("NC", prayer["rights"])
+                # Jesus's words are cut from a longer quotation, so its closing mark must go too.
+                self.assertNotRegex(prayer["text"], r"[.!?۔]['’‘](\s|$)|[\x7f-\x9f]")
                 self.assertTrue(prayer["source"]["url"].startswith("https://"))
 
     def test_worship_is_found_by_country_and_by_search_but_only_in_its_language(self):
