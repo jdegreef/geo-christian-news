@@ -7,6 +7,8 @@
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import QuestionList from '#lib/QuestionList.svelte';
 	import References from '#lib/References.svelte';
+	import StoryList from '#lib/StoryList.svelte';
+	import TraditionCards from '#lib/TraditionCards.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { numbered } from '#lib/references.ts';
@@ -18,7 +20,8 @@
 		{
 			start: m.guides_start,
 			tradition: m.guides_traditions,
-			question: m.guides_questions
+			question: m.guides_questions,
+			headline: m.behind_title
 		}[guide.kind]()
 	);
 	const references = $derived(
@@ -35,11 +38,12 @@
 	]);
 
 	// The newcomer's guide leads on to both kinds, any other to more of its own.
+	const news = $derived(guide.kind === 'headline');
 	const traditions = $derived(
-		guide.kind === 'question' ? [] : data.others.filter((g) => g.kind === 'tradition')
+		news || guide.kind === 'question' ? [] : data.others.filter((g) => g.kind === 'tradition')
 	);
 	const questions = $derived(
-		guide.kind === 'tradition' ? [] : data.others.filter((g) => g.kind === 'question')
+		news || guide.kind === 'tradition' ? [] : data.others.filter((g) => g.kind === 'question')
 	);
 </script>
 
@@ -84,6 +88,18 @@
 
 <section class="section band">
 	<div class="col more">
+		{#if data.stories.length}
+			<div>
+				<h2>{m.behind_stories()}</h2>
+				<StoryList stories={data.stories} places />
+			</div>
+		{/if}
+		{#if news}
+			<div>
+				<h2>{m.behind_more()}</h2>
+				<TraditionCards guides={data.others.filter((g) => g.kind === 'headline')} />
+			</div>
+		{/if}
 		{#if traditions.length}
 			<div>
 				<h2>{guide.kind === 'start' ? m.guides_traditions() : m.guides_more_traditions()}</h2>
@@ -100,7 +116,13 @@
 				<QuestionList guides={questions} />
 			</div>
 		{/if}
-		<p><a href={localizeHref('/guides')}>{m.guides_all()}</a></p>
+		<p>
+			{#if news}
+				<a href={localizeHref('/news/behind')}>{m.behind_all()}</a>
+			{:else}
+				<a href={localizeHref('/guides')}>{m.guides_all()}</a>
+			{/if}
+		</p>
 	</div>
 </section>
 

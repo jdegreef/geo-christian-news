@@ -304,8 +304,57 @@ export interface Story {
 	/** From our library, never of the event itself. `folder` is where its files are, under /photos. */
 	photo: (Photo & { folder: string }) | null;
 	links: { publisher: string; url: string }[];
-	/** The articles that explain it. */
+	good_news: boolean;
+	/** The articles that explain it, then the "Behind the headline" pages and the timelines. */
 	articles: Titled[];
+	behind: Titled[];
+	timelines: Titled[];
+}
+
+/** Our news of one week, from Monday, with the church's year around it. */
+export interface NewsWeek {
+	monday: string;
+	/** The Monday of every week that has news, newest first. */
+	weeks: string[];
+	stories: Story[];
+	also: Story[];
+	on_this_day: Anniversary[];
+	coming_up: Feast[];
+}
+
+/** Something that happened on a day like `date`, in `year`. */
+export interface Anniversary {
+	date: string;
+	year: number;
+	text: Words;
+	sources: Source[];
+}
+
+export interface Feast {
+	key: string;
+	name: string;
+	/** Which churches keep it. */
+	kept_by: string;
+	text: string;
+	start: string;
+	end: string;
+	countries: Place[];
+	sources: Source[];
+}
+
+/** News that goes on for years, as a list of timelines shows it. */
+export interface TimelineCard extends Titled {
+	summary: string;
+	finished: boolean;
+	photo: (Photo & { folder: string }) | null;
+	countries: Place[];
+	/** The day of its newest story, if we have published any. */
+	updated: string | null;
+}
+
+export interface LongStory extends Omit<TimelineCard, 'updated'> {
+	/** Oldest first. One of our own stories has no `when` or text of its own. */
+	events: { date: string; when: string; text: Words; sources: Source[]; story: Story | null }[];
 }
 
 /** A guide or an article, as a link to it. */
@@ -317,13 +366,15 @@ export interface Titled {
 /** A page that explains the world church, as a list of guides shows it. */
 export interface GuideCard {
 	key: string;
-	kind: 'start' | 'tradition' | 'question';
+	kind: 'start' | 'tradition' | 'question' | 'headline';
 	title: string;
 	/** For a question, the short answer. */
 	summary: string;
 	finished: boolean;
 	/** One of our photos. `folder` is where its files are, under /photos. */
 	photo: (Photo & { folder: string }) | null;
+	/** Behind the headline: the keys of the stories it explains. */
+	stories: string[];
 }
 
 export interface GuideChart {
