@@ -6124,5 +6124,11 @@
     "publisher": "Vatican News",
     "url": "https://www.vaticannews.va/en/liturgical-holidays/solemnity-of-the-nativity-of-our-lord-or-christmas.html",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "owb": {
+    "title": "Open Word Bible, English (Balanced)",
+    "publisher": "Open Word Bible",
+    "url": "https://openwordbible.org/",
+    "terms": "CC0, public domain dedication. Quoted word for word."
   }
 }

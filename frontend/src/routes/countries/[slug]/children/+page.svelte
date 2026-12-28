@@ -43,6 +43,11 @@
 		oceania: m.map_oceania
 	};
 
+	// Only the questions: the facts, with their photos and sources, are already on the page.
+	const questions = $derived(
+		country.facts.map(({ question, answers, answer }) => ({ question, answers, answer }))
+	);
+
 	const sources = $derived([
 		...new Map<string, Source>(
 			[
@@ -161,7 +166,7 @@
 					<p class="muted">{m.children_quiz_note()}</p>
 				</div>
 			</div>
-			{#key country.slug}<Quiz facts={country.facts} />{/key}
+			{#key country.slug}<Quiz {questions} />{/key}
 		</div>
 	</section>
 
@@ -190,7 +195,10 @@
 						<h2>{m.children_colour({ name: inSentence })}</h2>
 						<p class="muted note">{m.children_colour_note()}</p>
 					</div>
-					<button class="btn" onclick={() => print()}>{m.children_print()}</button>
+					<div class="links">
+						<a href={localizeHref('/learn#family')}>{m.learn_family_link()}</a>
+						<button class="btn" onclick={() => print()}>{m.children_print()}</button>
+					</div>
 				</div>
 				<svg
 					class="outline"
@@ -359,6 +367,12 @@
 		padding-inline-start: 1rem;
 		border-inline-start: 2px solid var(--gold);
 	}
+	.links {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.5rem 1.25rem;
+	}
 	.outline {
 		display: block;
 		width: 100%;
@@ -394,7 +408,7 @@
 		:global(body:has(.childrens-page)) > :global(div > :is(nav, footer)),
 		.others-list,
 		.note,
-		.btn {
+		.links {
 			display: none;
 		}
 		.section {

@@ -12,7 +12,11 @@
 </script>
 
 <PageHead {title} listed={false} />
-<Sheet slug={country.slug} name={country.name}>
+<Sheet
+	back="/countries/{country.slug}/pack"
+	label={m.pack_title({ name: country.name })}
+	more="/countries/{country.slug}"
+>
 	<header>
 		<h1>{title}</h1>
 		{#if photo}

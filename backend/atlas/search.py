@@ -23,6 +23,8 @@ from functools import lru_cache
 import snowballstemmer
 from django.conf import settings
 
+from learn.models import Course, FamilySheet, Quiz, ReadingList
+
 from .models import (
     Article,
     Country,
@@ -39,7 +41,7 @@ from .models import (
     TopicText,
 )
 
-KINDS = ("country", "article", "guide", "topic", "story", "fact", "history", "prayer")
+KINDS = ("country", "article", "guide", "lesson", "topic", "story", "fact", "history", "prayer")
 MAX_QUERY = 100
 MAX_LIMIT = 500
 MAX_NAMED = 3
@@ -210,6 +212,7 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
                 page=f"articles/{a.key}",
             )
         )
+    items += _lessons(language, kinds.get("lesson", ""))
     place, index = None, 0
     entries = Entry.objects.filter(language=language).select_related("source", "country")
     for e in entries.order_by("country__slug", "kind", "order"):
@@ -242,6 +245,29 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
     for p in prayers.order_by("country__slug", "weekday"):
         add("prayer", [p.country], f"prayer-{p.weekday}", p.title, p.text)
     return items
+
+
+def _lessons(language: str, extra: str) -> list[Item]:
+    """Courses, their lessons, quizzes, activity sheets and reading lists."""
+
+    def item(page, title, text, body=""):
+        searched = [(TITLE, title), (COUNTRY, text), (BODY, body), (BODY, extra)]
+        return Item("lesson", None, set(), "", title, text, searched, page=page)
+
+    found = []
+    for course in Course.objects.filter(language=language).prefetch_related("lessons__passages"):
+        found.append(item(f"learn/{course.key}", course.title, course.summary))
+        for lesson in course.lessons.all():
+            body = " ".join(p.text for p in lesson.passages.all())
+            page = f"learn/{course.key}/{lesson.number}"
+            found.append(item(page, lesson.title, lesson.summary, f"{course.title} {body}"))
+    for folder, model in (("quizzes", Quiz), ("family", FamilySheet)):
+        for page in model.objects.filter(language=language):
+            found.append(item(f"learn/{folder}/{page.key}", page.title, page.summary))
+    for books in ReadingList.objects.filter(language=language):
+        titles = " ".join(f"{b['title']} {b['author']}" for b in books.books)
+        found.append(item("learn/reading", books.title, books.summary, titles))
+    return found
 
 
 def _named(query: list[str], texts) -> tuple[list[CountryText], list[str]]:
