@@ -8518,5 +8518,89 @@
     "publisher": "Project Gutenberg",
     "url": "https://www.gutenberg.org/ebooks/35873",
     "terms": "Public domain in the United States. We link to it."
+  },
+  "unesco-assisi-evaluation": {
+    "title": "Assisi: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/990.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-chiloe-evaluation": {
+    "title": "Churches of Chiloé: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/971.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-philippines-evaluation": {
+    "title": "Baroque Churches of the Philippines: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/677.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-mtskheta-evaluation": {
+    "title": "Historical Monuments of Mtskheta: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/708.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-echmiatsin-evaluation": {
+    "title": "Cathedral and Churches of Echmiatsin: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/1011.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-kyiv-evaluation": {
+    "title": "Kyiv: Saint Sophia and the Monastery of the Caves: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/527.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-kyiv-danger": {
+    "title": "Sites of Kyiv and L’viv on the List of World Heritage in Danger (2023)",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/news/2608",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "vatican-notre-dame-2008": {
+    "title": "Homily at Vespers in Notre-Dame, Paris (Benedict XVI, 12 September 2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2008/documents/hf_ben-xvi_hom_20080912_parigi-vespri.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-myeongdong-2014": {
+    "title": "Homily at the Mass for peace and reconciliation, Seoul (Francis, 18 August 2014)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2014/documents/papa-francesco_20140818_corea-omelia-pace-riconciliazione.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-kangemi-2015": {
+    "title": "Visit to Kangemi, Nairobi (Francis, 27 November 2015)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2015/november/documents/papa-francesco_20151127_kenya-kangemi.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-namugongo-2015": {
+    "title": "Homily for the Martyrs of Uganda (Francis, 28 November 2015)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2015/documents/papa-francesco_20151128_uganda-omelia-martiri.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-guadalupe-2016": {
+    "title": "Homily at the Basilica of Guadalupe (Francis, 13 February 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20160213_omelia-messico-guadalupe.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-westminster-2010": {
+    "title": "Homily at Westminster Cathedral (Benedict XVI, 18 September 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2010/documents/hf_ben-xvi_hom_20100918_westminster.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-spurgeon-people": {
+    "title": "Charles Spurgeon",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/pastorsandpreachers/charles-spurgeon.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }
