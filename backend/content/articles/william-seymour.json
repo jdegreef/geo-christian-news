@@ -1,0 +1,113 @@
+{
+  "kind": "person",
+  "year": 1870,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "pentecostal",
+  "languages": {
+    "en": {
+      "title": "William Seymour",
+      "names": [
+        "William J. Seymour",
+        "William Joseph Seymour"
+      ],
+      "summary": "The son of freed slaves whose prayer meetings in a Los Angeles stable helped to set off the worldwide Pentecostal movement.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "2 May 1870, Centerville, Louisiana",
+          "sources": [
+            "ct-seymour"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "28 September 1922, Los Angeles",
+          "sources": [
+            "ct-seymour"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Leading the Azusa Street revival",
+          "sources": [
+            "ct-seymour"
+          ]
+        },
+        {
+          "label": "Wife",
+          "text": "Jennie Moore, who led the mission after him",
+          "sources": [
+            "ct-seymour"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Listening from the hallway",
+          "passages": [
+            {
+              "text": "Seymour’s parents had been slaves. He worked as a porter and a waiter, and lost the sight of one eye to smallpox.",
+              "sources": [
+                "ct-seymour"
+              ]
+            },
+            {
+              "text": "In Houston he wanted to study with Charles Parham, who taught that speaking in tongues was the sign of baptism in the Holy Spirit. Texas law kept Black and white students apart, so Seymour listened from the hallway, through an open door.",
+              "sources": [
+                "ct-seymour"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Locked out",
+          "passages": [
+            {
+              "text": "In 1906 a small church in Los Angeles invited him to help lead it. When its pastor heard him preach about tongues, she padlocked the door. He went on praying with a few people in a house on Bonnie Brae Street, and on 9 April several of them, Seymour included, spoke in tongues.",
+              "sources": [
+                "ct-seymour"
+              ]
+            },
+            {
+              "text": "The crowds grew until the front porch gave way. They moved to an old church that had been used as a stable, and the Azusa Street revival began.",
+              "sources": [
+                "ct-seymour"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A dream of one church",
+          "passages": [
+            {
+              "text": "Black and white people worshipped together under a Black pastor, which was almost unheard of in America at the time. “Don’t go out of here talking about tongues,” he told people. “Talk about Jesus.”",
+              "sources": [
+                "ct-seymour"
+              ]
+            },
+            {
+              "text": "It did not last. Parham came, was disgusted, and denounced the meetings in racist words. In 1909 two white co-workers moved away with the mailing list of the mission’s newspaper, and Seymour lost touch with most of his readers.",
+              "sources": [
+                "ct-seymour"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Recognised late",
+          "passages": [
+            {
+              "text": "He died in 1922 as the pastor of a small congregation. Only in recent decades have historians given him his place at the start of Pentecostalism.",
+              "sources": [
+                "ct-seymour"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

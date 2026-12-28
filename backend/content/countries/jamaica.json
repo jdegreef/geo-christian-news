@@ -1,0 +1,256 @@
+{
+  "iso2": "JM",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 1900000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 68.6,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 68.4,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 70.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 2837077,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 18.3,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 59.4,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 90.1,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 1999,
+      "value": 79.9,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 71.6,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Jamaica",
+      "other_names": ["Jamaican", "Jamaicans"],
+      "headline": "An island where freedom and faith grew side by side",
+      "summary": "About two in three Jamaicans are Christian. Baptists, whose first missionary here was a freed slave, helped bring slavery to an end, and the island still has many churches of many kinds.",
+      "history": [
+        {
+          "label": "1512",
+          "text": "Ten Franciscan friars arrive while Spain rules the island.",
+          "topics": ["mission"],
+          "source": "vatican-kingston-1993"
+        },
+        {
+          "label": "1655",
+          "text": "Britain takes Jamaica and makes it a colony built on slavery. The Catholic Church is later banned until 1837.",
+          "topics": ["peace"],
+          "source": "wcc-jamaica-country"
+        },
+        {
+          "label": "1754",
+          "text": "Moravian missionaries begin their work.",
+          "topics": ["mission"],
+          "source": "wcc-jamaica-moravian"
+        },
+        {
+          "label": "1783",
+          "text": "The first Baptist missionary arrives, a freed slave and ordained minister from the United States.",
+          "topics": ["mission"],
+          "source": "wcc-jamaica"
+        },
+        {
+          "label": "1800",
+          "text": "Scottish missionaries bring the Presbyterian Church.",
+          "topics": ["mission"],
+          "source": "wcc-jamaica-united"
+        },
+        {
+          "label": "1824",
+          "text": "The Anglican diocese of Jamaica is formed.",
+          "source": "wcc-west-indies"
+        },
+        {
+          "label": "1834",
+          "text": "Slavery is abolished. Baptists had played a leading part in the struggle.",
+          "topics": ["peace"],
+          "source": "wcc-jamaica"
+        },
+        {
+          "label": "1842",
+          "text": "Jamaican Baptists set up their own missionary society, to take the gospel to Africa.",
+          "topics": ["mission"],
+          "source": "wcc-jamaica"
+        },
+        {
+          "label": "1849",
+          "text": "The Jamaica Baptist Union is founded.",
+          "topics": ["unity"],
+          "source": "wcc-jamaica"
+        },
+        {
+          "label": "1962",
+          "text": "Jamaica becomes independent.",
+          "source": "wcc-jamaica-country"
+        },
+        {
+          "label": "1965",
+          "text": "Presbyterians and Congregationalists unite in one church. The Disciples of Christ join them in 1992.",
+          "topics": ["unity"],
+          "source": "wcc-jamaica-united"
+        },
+        {
+          "label": "2025",
+          "text": "Hurricane Melissa strikes on 28 October and kills at least 45 people in Jamaica. Churches lead relief work.",
+          "topics": ["care"],
+          "source": "wcc-melissa"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Jamaica had about 1.9 million Christians in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 68.6% of Jamaica’s people in 2020, down from 70.4% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 68.4% of the population by 2070, almost the same share as in 2020.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Three of Jamaica’s national heroes were Baptists.",
+          "topics": ["peace"],
+          "source": "wcc-jamaica",
+          "moment": {
+            "prayer": 2,
+            "photo": "montego-bay-baptist-church"
+          }
+        },
+        {
+          "text": "Pentecostals are about a quarter of Jamaica’s Christians. The New Testament Church of God is their largest church.",
+          "topics": ["growth"],
+          "source": "wcc-jamaica-country"
+        },
+        {
+          "text": "The Jamaica Council of Churches includes the Catholic Church.",
+          "topics": ["unity"],
+          "source": "wcc-jamaica-country"
+        },
+        {
+          "text": "Moravians set up some 40 schools, and settlements for people freed from slavery.",
+          "topics": ["care"],
+          "source": "wcc-jamaica-moravian",
+          "moment": {
+            "prayer": 6,
+            "photo": "carmel-moravian-church"
+          }
+        },
+        {
+          "text": "By 1842 Jamaican Baptists no longer took money from the missionary society in Britain.",
+          "topics": ["mission"],
+          "source": "wcc-jamaica",
+          "moment": {
+            "prayer": 4,
+            "photo": "falmouth-knibb-church"
+          }
+        },
+        {
+          "text": "In 1904 fewer than a quarter of Moravian ministers in Jamaica were Jamaican. Later all of them were.",
+          "topics": ["mission"],
+          "source": "wcc-jamaica-moravian"
+        },
+        {
+          "text": "In 1838, some 300,000 people in Jamaica were freed in full from slavery.",
+          "topics": ["peace"],
+          "source": "wcc-jamaica-united",
+          "moment": {
+            "prayer": 2,
+            "photo": "lucea-church-congregation"
+          }
+        },
+        {
+          "text": "In April 2026, church mission leaders from around the world met in Kingston.",
+          "topics": ["mission", "unity"],
+          "source": "wcc-jamaica-2026"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Rebuilding after the storm",
+          "text": "Pray for people who lost homes, farms and churches in Hurricane Melissa, and for strength to rebuild.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Peace in communities",
+          "text": "Pray for an end to gang violence and for churches that work for peace in hard places.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "A living faith",
+          "text": "Thank God for Jamaica’s many churches. Pray that faith shapes everyday life.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "Fathers, mothers and children",
+          "text": "Pray for strong families, and for children growing up without a parent at home.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Churches working as one",
+          "text": "Pray for unity between older churches and newer Pentecostal ones.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Work for the young",
+          "text": "Ask God to open doors to good work, so that young people can build a future at home.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Missionaries from Jamaica",
+          "text": "Pray that Jamaican Christians carry the gospel to other lands, as they did in 1842.",
+          "topics": ["mission"]
+        }
+      ]
+    }
+  }
+}

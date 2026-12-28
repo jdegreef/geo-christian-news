@@ -1,0 +1,256 @@
+{
+  "iso2": "PE",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 31000000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 94.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 87.0,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 93.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 34576665,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 23.6,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 85.6,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 82.0,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2024,
+      "value": 93.7,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 77.9,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Peru",
+      "other_names": ["Peruvian", "Peruvians"],
+      "headline": "A land of saints, from Lima to the Andes and the Amazon",
+      "summary": "More than nine in ten Peruvians are Christian. Two in three adults are Catholic, and evangelical churches have grown fast, above all among people of the Andes.",
+      "history": [
+        {
+          "label": "1532",
+          "text": "Spain conquers the Inca empire.",
+          "topics": ["peace"],
+          "source": "wcc-peru"
+        },
+        {
+          "label": "1546",
+          "text": "Lima becomes the seat of an archbishop.",
+          "topics": ["mission"],
+          "source": "wcc-peru"
+        },
+        {
+          "label": "1580s",
+          "text": "Archbishop Turibius of Mogrovejo has catechisms made in Quechua and Aymara. He walks his huge diocese three times.",
+          "topics": ["bible", "mission"],
+          "source": "vatican-lima-bishops"
+        },
+        {
+          "label": "1585",
+          "text": "Turibius excommunicates a royal official for abusing Indigenous people.",
+          "topics": ["peace"],
+          "source": "vatican-lima-bishops"
+        },
+        {
+          "label": "1821",
+          "text": "Peru declares its independence.",
+          "source": "wcc-peru"
+        },
+        {
+          "label": "1889",
+          "text": "The first Methodist church is founded in Callao, the port of Lima.",
+          "topics": ["mission"],
+          "source": "wcc-peru-methodist"
+        },
+        {
+          "label": "1940",
+          "text": "Protestant churches form the National Evangelical Council of Peru.",
+          "topics": ["unity"],
+          "source": "wcc-peru-evangelical"
+        },
+        {
+          "label": "1970",
+          "text": "The Methodist Church of Peru begins to govern itself.",
+          "source": "wcc-peru-methodist"
+        },
+        {
+          "label": "1991",
+          "text": "Three missionary priests are killed near Chimbote during years of violence.",
+          "topics": ["persecution"],
+          "source": "vatican-chimbote"
+        },
+        {
+          "label": "2018",
+          "text": "Pope Francis meets Indigenous peoples of the Amazon in Puerto Maldonado.",
+          "topics": ["peace"],
+          "source": "vatican-puerto-maldonado"
+        },
+        {
+          "label": "2025",
+          "text": "Leo XIV becomes pope. He was a missionary and a bishop in Peru.",
+          "topics": ["mission"],
+          "source": "vatican-news-leo-biography"
+        },
+        {
+          "label": "2026",
+          "text": "Leo XIV returns to Peru, 300 years after Turibius was named a saint.",
+          "topics": ["worship"],
+          "source": "vatican-lima-2026"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Peru had about 31 million Christians in 2020, up from about 27.3 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 94.5% of Peru’s people in 2020, about the same share as in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 87% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "In a 2024 survey, 67% of Peruvian adults called themselves Catholic. Protestants were the second largest group.",
+          "topics": ["growth"],
+          "source": "pew-latin-america-identity"
+        },
+        {
+          "text": "About 9% of Peruvian adults grew up Catholic and are now Protestant.",
+          "topics": ["growth"],
+          "source": "pew-latin-america-identity",
+          "moment": {
+            "prayer": 3,
+            "photo": "barranco-palm-sunday"
+          }
+        },
+        {
+          "text": "Evangelical and Pentecostal churches grew quickly in the 20th century, above all among Andean people.",
+          "topics": ["growth"],
+          "source": "wcc-peru",
+          "moment": {
+            "prayer": 0,
+            "photo": "cusco-good-friday"
+          }
+        },
+        {
+          "text": "Turibius of Mogrovejo spent 18 of his 22 years as archbishop travelling outside Lima.",
+          "topics": ["mission"],
+          "source": "vatican-lima-bishops",
+          "moment": {
+            "prayer": 6,
+            "photo": "lima-cathedral-front"
+          }
+        },
+        {
+          "text": "Turibius wanted Indigenous people to be ordained as priests, though many clergy looked down on them.",
+          "topics": ["peace", "mission"],
+          "source": "vatican-lima-2026",
+          "moment": {
+            "prayer": 1,
+            "photo": "lima-santo-domingo"
+          }
+        },
+        {
+          "text": "Turibius confirmed Martin de Porres, who also became a saint.",
+          "topics": ["worship"],
+          "source": "vatican-zana-2026"
+        },
+        {
+          "text": "On his visit in 2026, Leo XIV said that many Indigenous leaders had been murdered in recent years for defending their land.",
+          "topics": ["peace"],
+          "source": "vatican-peru-missionaries"
+        },
+        {
+          "text": "The Methodist Church of Peru has about 130 congregations and large schools in several cities.",
+          "topics": ["care"],
+          "source": "wcc-peru-methodist"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "The church in the Andes",
+          "text": "Thank God for churches in the high mountains. Pray for pastors who walk far to serve them.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "Peoples of the Amazon",
+          "text": "Pray for Indigenous communities, their safety and their land, and for the gospel in their own languages.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Honest government",
+          "text": "Pray for leaders who serve the poor and turn away from corruption.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Catholics and evangelicals",
+          "text": "Pray for friendship and shared service between Peru’s churches.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "Families in the cities",
+          "text": "Pray for people who came to the cities for work and live in poor neighbourhoods.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Healing after violence",
+          "text": "Pray for those who lost family in years of conflict, and for lasting peace.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "New missionaries",
+          "text": "Pray that Peruvian Christians share their faith at home and in other lands.",
+          "topics": ["mission"]
+        }
+      ]
+    }
+  }
+}

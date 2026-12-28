@@ -1,0 +1,263 @@
+{
+  "iso2": "ES",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 33100000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 69.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 41.2,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 78.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 2.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 3.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 49359198,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 12.6,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 80.5,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 96.3,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2021,
+      "value": 99.7,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 83.9,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Spain",
+      "other_names": ["Spanish", "Spaniard"],
+      "headline": "Pilgrim paths, great churches and a fast-changing people",
+      "summary": "About seven in ten people in Spain are Christian, down from almost eight in ten in 2010. Pew found more loss of faith here than in any other country it compared.",
+      "history": [
+        {
+          "label": "100s",
+          "text": "Christianity has taken root in Spain. Tradition says the apostle James was the first to preach here.",
+          "topics": ["mission"],
+          "source": "wcc-spain"
+        },
+        {
+          "label": "700s–1492",
+          "text": "Muslim rulers govern much of the land. Christians, Muslims and Jews live side by side, not always in peace.",
+          "topics": ["neighbours"],
+          "source": "vatican-spain-authorities"
+        },
+        {
+          "label": "Middle Ages",
+          "text": "Pilgrims from across Europe walk to Santiago de Compostela.",
+          "topics": ["worship"],
+          "source": "vatican-santiago-1989"
+        },
+        {
+          "label": "1500s",
+          "text": "The Inquisition persecutes and kills Protestants, Jews and Muslims.",
+          "topics": ["persecution"],
+          "source": "wcc-spain"
+        },
+        {
+          "label": "1578",
+          "text": "John of the Cross, held in a prison cell in Toledo, turns to God in prayer. His poems are still loved today.",
+          "topics": ["worship"],
+          "source": "vatican-madrid-2026"
+        },
+        {
+          "label": "1868",
+          "text": "Former Catholic priests found the church that becomes the Spanish Reformed Episcopal Church.",
+          "topics": ["mission"],
+          "source": "wcc-spain-episcopal"
+        },
+        {
+          "label": "1936–1939",
+          "text": "Civil war. Christians on different sides suffer, and Protestants are persecuted for many years after it.",
+          "topics": ["persecution", "peace"],
+          "source": "wcc-spain-episcopal"
+        },
+        {
+          "label": "1967",
+          "text": "A law on religious freedom allows Protestants to worship openly.",
+          "topics": ["persecution"],
+          "source": "wcc-spain-episcopal"
+        },
+        {
+          "label": "1975",
+          "text": "The dictator Francisco Franco dies. The Catholic Church had been the state church under his rule.",
+          "source": "wcc-spain"
+        },
+        {
+          "label": "2010",
+          "text": "Benedict XVI dedicates the Sagrada Família church in Barcelona.",
+          "topics": ["worship"],
+          "source": "vatican-barcelona-2010"
+        },
+        {
+          "label": "2026",
+          "text": "Leo XIV visits Madrid, Barcelona and the Canary Islands, and prays for migrants who have died at sea.",
+          "topics": ["care"],
+          "source": "vatican-gran-canaria"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Spain had about 33.1 million Christians in 2020, down from about 36.8 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians fell from 78.6% of Spain’s people in 2010 to 69.5% in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 41.2% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Of 27 countries Pew compared, Spain had the largest net loss of Christians through people leaving the faith.",
+          "topics": ["growth"],
+          "source": "pew-switching-christianity"
+        },
+        {
+          "text": "In a 2017 survey, 5% of adults in Spain said they were raised with no religion, but 30% had none now.",
+          "topics": ["growth"],
+          "source": "pew-western-europe",
+          "moment": {
+            "prayer": 0,
+            "photo": "girona-cathedral"
+          }
+        },
+        {
+          "text": "Spain was one of the more religious countries of western Europe in 2017, with 21% of adults highly observant.",
+          "topics": ["worship"],
+          "source": "pew-western-europe-practice"
+        },
+        {
+          "text": "The largest Protestant church in Spain is a Pentecostal church among Roma people, the Filadelfia Church.",
+          "topics": ["growth"],
+          "source": "wcc-spain"
+        },
+        {
+          "text": "The Sagrada Família in Barcelona is the tallest church in the world, and is still being built.",
+          "topics": ["worship"],
+          "source": "vatican-sagrada-familia",
+          "moment": {
+            "prayer": 0,
+            "photo": "montserrat-abbey"
+          }
+        },
+        {
+          "text": "Corpus Christi processions have shaped Spanish faith, art and music for centuries.",
+          "topics": ["worship"],
+          "source": "vatican-madrid-2026",
+          "moment": {
+            "prayer": 4,
+            "photo": "la-palma-palm-sunday"
+          }
+        },
+        {
+          "text": "The Spanish Reformed Episcopal Church helps more than 10,000 people a year with food and clothing.",
+          "topics": ["care"],
+          "source": "wcc-spain-episcopal",
+          "moment": {
+            "prayer": 6,
+            "photo": "villafranca-service"
+          }
+        },
+        {
+          "text": "That church worships with the old Mozarabic service of Spain, used before the Roman one.",
+          "topics": ["worship"],
+          "source": "wcc-spain-episcopal"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "A generation without faith",
+          "text": "Pray for young Spaniards who have not been taught about Jesus, that they may hear and believe.",
+          "topics": ["growth", "mission"]
+        },
+        {
+          "title": "Pilgrims",
+          "text": "Pray for all who walk to Santiago, many of them searching, that they meet God on the way.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Roma churches",
+          "text": "Thank God for the lively faith of Roma believers. Pray that they are treated with respect.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "People crossing the sea",
+          "text": "Pray for migrants who risk their lives to reach the Canary Islands, and for those who welcome them.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Traditions that live",
+          "text": "Pray that Holy Week and Corpus Christi lead people to Christ, not only to a festival.",
+          "topics": ["worship"]
+        },
+        {
+          "title": "Healing old divisions",
+          "text": "Pray for peace over the wounds of the civil war, and between Spain’s regions.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Small churches",
+          "text": "Pray for Protestant and evangelical congregations, and for good relations with Catholics.",
+          "topics": ["unity"]
+        }
+      ]
+    }
+  }
+}

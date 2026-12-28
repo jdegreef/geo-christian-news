@@ -1,0 +1,104 @@
+{
+  "kind": "bible",
+  "year": 1611,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "anglican",
+  "languages": {
+    "en": {
+      "title": "The King James Version",
+      "names": [
+        "King James Version",
+        "King James Bible",
+        "Authorised Version"
+      ],
+      "summary": "The English Bible of 1611, made to be read in churches, whose phrases English speakers still use every day.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Language",
+          "text": "English",
+          "sources": [
+            "ct-kjv"
+          ]
+        },
+        {
+          "label": "Published",
+          "text": "1611",
+          "sources": [
+            "ct-kjv"
+          ]
+        },
+        {
+          "label": "Made by",
+          "text": "Nearly fifty scholars in six groups",
+          "sources": [
+            "ct-kjv"
+          ]
+        },
+        {
+          "label": "Also called",
+          "text": "The Authorised Version",
+          "sources": [
+            "ct-kjv"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The one request he granted",
+          "passages": [
+            {
+              "text": "In January 1604 King James held a conference at Hampton Court with the Puritans, who wanted to rid the Church of England of anything that seemed Catholic. They got almost nothing. But the king did agree to a new translation of the Bible.",
+              "sources": [
+                "ct-kjv"
+              ]
+            },
+            {
+              "text": "James disliked the popular Geneva Bible, which seemed to him to lean towards Calvin’s teaching. The Puritans disliked the Bishops’ Bible that was read in churches. England needed one Bible that both sides could use.",
+              "sources": [
+                "ct-kjv"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Better, not new",
+          "passages": [
+            {
+              "text": "The scholars worked for nearly three years, alone and in groups, and a committee of twelve then went over the whole text. They used the Hebrew and Greek, but they also kept close to earlier English versions.",
+              "sources": [
+                "ct-kjv"
+              ]
+            },
+            {
+              "text": "The work of William Tyndale can be seen in many places. One account says that when the scholars debated a choice of words, they agreed with him eight times out of ten.",
+              "sources": [
+                "ct-tyndale",
+                "ct-kjv"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How it lasted",
+          "passages": [
+            {
+              "text": "It took a long time to replace the Geneva Bible in people’s homes. Although it is called the Authorised Version, no proof survives that the king ever formally approved it.",
+              "sources": [
+                "ct-kjv"
+              ]
+            },
+            {
+              "text": "“A drop in the bucket”, “the skin of my teeth” and “my brother’s keeper” are among the phrases that English speakers know from its pages.",
+              "sources": [
+                "ct-kjv"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

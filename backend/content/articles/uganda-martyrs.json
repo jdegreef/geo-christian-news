@@ -1,0 +1,126 @@
+{
+  "kind": "event",
+  "year": 1886,
+  "countries": [
+    "uganda"
+  ],
+  "photo": "uganda/kampala-namirembe-cathedral-hill",
+  "languages": {
+    "en": {
+      "title": "The Uganda Martyrs",
+      "names": [
+        "Uganda Martyrs",
+        "Charles Lwanga",
+        "Martyrs of Uganda"
+      ],
+      "summary": "The young Catholics and Anglicans at the court of Buganda who were killed in 1885 and 1886.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "When",
+          "text": "1885 and 1886, most of them in May and June 1886",
+          "sources": [
+            "dacb-uganda",
+            "dacb-lwanga"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "Buganda, above all at Namugongo",
+          "sources": [
+            "dacb-lwanga"
+          ]
+        },
+        {
+          "label": "Best known",
+          "text": "Charles Lwanga",
+          "sources": [
+            "dacb-lwanga"
+          ]
+        },
+        {
+          "label": "Named saints",
+          "text": "22 Catholics, in 1964",
+          "sources": [
+            "dacb-lwanga"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A frightened king",
+          "passages": [
+            {
+              "text": "Two rival missions were at work in Buganda: the Church Missionary Society, which was Anglican and had come in 1877, and the White Fathers, who were Catholic and came in 1879.",
+              "sources": [
+                "dacb-uganda"
+              ]
+            },
+            {
+              "text": "Mwanga became kabaka, or king, of Buganda in 1884, at 18. Germany was seizing land on the coast, and he feared that Christians at his court would be loyal to foreigners. The first three were killed in January 1885.",
+              "sources": [
+                "dacb-uganda",
+                "dacb-hannington"
+              ]
+            },
+            {
+              "text": "In October 1885 the Anglican bishop James Hannington was killed as he came towards Buganda by a route that alarmed its rulers. When Joseph Mukasa, a Catholic in the king’s service, protested, he was put to death too.",
+              "sources": [
+                "dacb-uganda",
+                "dacb-hannington"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The road to Namugongo",
+          "passages": [
+            {
+              "text": "Charles Lwanga was in charge of the young pages at the palace. He taught them the faith and protected them from the king’s sexual advances.",
+              "sources": [
+                "dacb-lwanga",
+                "dacb-uganda"
+              ]
+            },
+            {
+              "text": "On 26 May 1886 the pages were called before the king and asked whether they were Christians. They said that they were, and that they would rather die than deny it. He ordered sixteen Catholics and ten Anglicans to be burned.",
+              "sources": [
+                "dacb-lwanga"
+              ]
+            },
+            {
+              "text": "They were marched to Namugongo, where they waited for a week and prayed and sang together. Lwanga was burned first, on 3 June.",
+              "sources": [
+                "dacb-lwanga"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Two churches, one memory",
+          "passages": [
+            {
+              "text": "One estimate is that about a hundred Christians died in all, of both churches. The Catholic Church named twenty-two of its martyrs saints in 1964. A shrine at Namugongo was dedicated in 1975.",
+              "sources": [
+                "dacb-hannington",
+                "dacb-lwanga"
+              ]
+            },
+            {
+              "text": "In 1969 Paul VI came to Uganda to honour them. He said that he was the first pope to set foot in Africa. “You are Christians and Africans,” he told the bishops there.",
+              "sources": [
+                "vatican-uganda-1969"
+              ]
+            },
+            {
+              "text": "The killings did not stop the church. Within ten years, though, Buganda had lost its independence, as the king had feared.",
+              "sources": [
+                "dacb-hannington"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

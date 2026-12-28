@@ -1,0 +1,107 @@
+[
+  {
+    "file": "st-stepanos-monastery-valley",
+    "width": 1600,
+    "height": 1067,
+    "credit": "auoob farabi",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:(((%DA%A9%D9%84%DB%8C%D8%B3%D8%A7%DB%8C_%D8%A7%D8%B3%D8%AA%DB%8C%D8%A8%DB%8C%D8%A7%D9%86%D9%88%D8%B3_)))_-_panoramio_(1).jpg",
+    "languages": {
+      "en": {
+        "alt": "Stone monastery with walls and pointed domes in a green valley",
+        "caption": "The Armenian monastery of Saint Stepanos, near Jolfa"
+      }
+    }
+  },
+  {
+    "file": "st-thaddeus-monastery",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Andrehmarouti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Closer_view_of_the_church_before_sunrise.jpg",
+    "languages": {
+      "en": {
+        "alt": "Dark church with a cone-shaped dome before a bright sky",
+        "caption": "The Armenian monastery of Saint Thaddeus, before sunrise"
+      }
+    }
+  },
+  {
+    "file": "isfahan-vank-cathedral-dome",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Fatemeh Nazaralizadeh",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20231115073028_IMG_7693_(1).jpg",
+    "languages": {
+      "en": {
+        "alt": "Dome covered in blue and gold patterns, with Bible scenes below",
+        "caption": "The dome of the Armenian Vank Cathedral in Isfahan"
+      }
+    }
+  },
+  {
+    "file": "isfahan-st-george-nativity",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Bontenbal",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Armenian_church_of_Saint_George_in_Isfahan.JPG",
+    "languages": {
+      "en": {
+        "alt": "Tile picture of the wise men kneeling before Mary and Jesus",
+        "caption": "The wise men visit Jesus, above the door of Saint George’s Church in Isfahan"
+      }
+    }
+  },
+  {
+    "file": "isfahan-armenian-church-dome",
+    "width": 1600,
+    "height": 1071,
+    "credit": "Pawel Ryszawa",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dome_Armenian_Church_Isfahan.jpg",
+    "languages": {
+      "en": {
+        "alt": "Large round brick dome with a small cross on top",
+        "caption": "The dome of an Armenian church in Isfahan"
+      }
+    }
+  },
+  {
+    "file": "tabriz-st-mary-church",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Valen1988",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Mary_Church_of_Tabriz_01.jpg",
+    "languages": {
+      "en": {
+        "alt": "Two grey cone-shaped roofs with crosses",
+        "caption": "Saint Mary’s Church in Tabriz"
+      }
+    }
+  },
+  {
+    "file": "st-stepanos-church",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Shervin Afshar from San Francisco, CA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Stepanos_Monastery_(51952342978).jpg",
+    "languages": {
+      "en": {
+        "alt": "Pink stone church with scaffolding round its dome, below mountains",
+        "caption": "Repairs at the monastery of Saint Stepanos, in 2007"
+      }
+    }
+  }
+]

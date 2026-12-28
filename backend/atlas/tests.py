@@ -113,7 +113,9 @@ class ContentTests(TestCase):
         world = {row["slug"]: row["rank"] for row in ranks["pressure"]}
         self.assertEqual({p["slug"]: p["rank"] for p in africa["pressure"]}["nigeria"], 7)
         self.assertTrue(all(world[p["slug"]] == p["rank"] for p in africa["pressure"]))
-        self.assertEqual({f["country"]["slug"] for f in africa["facts"]}, {"nigeria", "ghana"})
+        self.assertEqual(
+            {f["country"]["slug"] for f in africa["facts"]}, {"nigeria", "ghana", "senegal"}
+        )
         self.assertEqual(self.client.get("/api/regions/atlantis/").status_code, 404)
         self.assertEqual(self.client.get("/api/regions/west-africa/?language=fr").status_code, 404)
 
@@ -173,7 +175,7 @@ class ContentTests(TestCase):
         self.assertEqual(places["ethiopia"]["tradition"], "orthodox")
         self.assertIsNone(places["somalia"]["tradition"])
         self.assertTrue(places["kenya"]["has_page"])
-        self.assertFalse(places["senegal"]["has_page"])
+        self.assertFalse(places["benin"]["has_page"])
         self.assertEqual(places["senegal"]["name"], "Senegal")
         self.assertTrue(all(p["day"] for p in places.values()))
         self.assertTrue(all(s["url"].startswith("https://") for s in body["sources"].values()))
@@ -582,7 +584,7 @@ class ContentTests(TestCase):
 
     def test_prayers_list_only_countries_that_have_them(self):
         body = self.client.get("/api/prayers/").json()
-        self.assertEqual(len(body), 25)
+        self.assertEqual(len(body), 65)
         for country in body:
             self.assertEqual([p["weekday"] for p in country["prayers"]], list(range(7)))
         self.assertEqual(self.client.get("/api/prayers/?language=fr").json(), [])
@@ -590,13 +592,13 @@ class ContentTests(TestCase):
     def test_world_news_holds_only_published_stories_even_from_places_with_no_page(self):
         self.assertEqual(self.client.get("/api/news/").json(), [])
         story = Story.objects.get(key="plateau-arrests")
-        story.countries.set(Country.objects.filter(slug__in=["nigeria", "syria"]))
+        story.countries.set(Country.objects.filter(slug__in=["nigeria", "iraq"]))
         self.publish(pk=story.pk)
         body = self.client.get("/api/news/").json()
         self.assertEqual([s["key"] for s in body], ["plateau-arrests"])
         self.assertEqual(
             {c["slug"]: c["name"] for c in body[0]["countries"]},
-            {"nigeria": "Nigeria", "syria": None},
+            {"nigeria": "Nigeria", "iraq": None},
         )
         self.assertNotIn("reviewer_note", body[0])
         self.assertEqual(self.client.get("/api/news/?language=fr").json(), [])
@@ -613,7 +615,7 @@ class ContentTests(TestCase):
 
     def test_facts_come_from_every_country_with_their_sources(self):
         body = self.client.get("/api/facts/").json()
-        self.assertEqual(len(body), 25)
+        self.assertEqual(len(body), 65)
         for country in body:
             page = self.client.get(f"/api/countries/{country['slug']}/").json()
             self.assertEqual(country["facts"], page["facts"])
@@ -621,7 +623,7 @@ class ContentTests(TestCase):
         self.assertEqual(self.client.get("/api/facts/?language=fr").json(), [])
 
     def test_countries_list_and_health(self):
-        self.assertEqual(len(self.client.get("/api/countries/").json()), 25)
+        self.assertEqual(len(self.client.get("/api/countries/").json()), 65)
         self.assertEqual(self.client.get("/api/health/").status_code, 200)
 
 
@@ -672,17 +674,19 @@ class SearchTests(TestCase):
 
     def test_drafts_are_found_only_while_published(self):
         story = Story.objects.get(key="plateau-arrests")
-        self.assertEqual(self.search("plateau")["hits"], [])
-        self.assertEqual(self.search("plateu")["corrected"], "")
+
+        def stories():  # "plateau" also finds the River Plate, on Argentina's page
+            hits = self.search("plateau")["hits"]
+            return [h["page"] for h in hits if h["type"] == "story"]
+
+        self.assertEqual(stories(), [])
+        self.assertNotIn("plateau", self.search("plateu")["corrected"])
         Story.objects.filter(pk=story.pk).update(
             status="published", reviewed_by=self.editor, reviewed_at=timezone.now()
         )
-        self.assertEqual(
-            [(h["type"], h["page"]) for h in self.search("plateau")["hits"]],
-            [("story", "news/plateau-arrests")],
-        )
+        self.assertEqual(stories(), ["news/plateau-arrests"])
         Story.objects.filter(pk=story.pk).update(status="draft")
-        self.assertEqual(self.search("plateau")["hits"], [])
+        self.assertEqual(stories(), [])
 
     def test_a_history_page_match_opens_its_chapter(self):
         hits = self.search("Lalibela pilgrims", type="history")["hits"]
@@ -690,12 +694,12 @@ class SearchTests(TestCase):
 
     def test_news_from_a_place_with_no_page_is_found(self):
         story = Story.objects.get(key="plateau-arrests")
-        story.countries.set(Country.objects.filter(slug="syria"))
+        story.countries.set(Country.objects.filter(slug="iraq"))
         Story.objects.filter(pk=story.pk).update(
             status="published", reviewed_by=self.editor, reviewed_at=timezone.now()
         )
         hit = self.search("plateau")["hits"][0]
-        self.assertEqual(hit["country"], {"slug": "syria", "iso2": "SY", "name": None})
+        self.assertEqual(hit["country"], {"slug": "iraq", "iso2": "IQ", "name": None})
 
     def test_a_guide_is_found_by_its_title_or_any_word_in_it_and_is_listed_once(self):
         found = self.search("is christianity growing", type="guide")

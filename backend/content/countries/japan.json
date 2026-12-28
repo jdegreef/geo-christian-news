@@ -1,0 +1,264 @@
+{
+  "iso2": "JP",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 2800000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 2.2,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 3.0,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 2.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 0.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 0.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 123366734,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 11.2,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 92.3,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 85.5,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 84.0,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Japan",
+      "other_names": ["Japanese"],
+      "headline": "A small church that once kept the faith in secret for 250 years",
+      "summary": "About two in every hundred people in Japan are Christian. The first believers faced terrible persecution, and some families handed down the faith in hiding, with no priest, for generations.",
+      "history": [
+        {
+          "label": "1549",
+          "text": "Francis Xavier arrives on 15 August with other Jesuits.",
+          "topics": ["mission"],
+          "source": "vatican-news-japan"
+        },
+        {
+          "label": "1588",
+          "text": "The church has grown so much that Japan gets its first diocese. In time there are more than 300,000 Catholics.",
+          "topics": ["growth"],
+          "source": "vatican-news-japan"
+        },
+        {
+          "label": "1597",
+          "text": "Twenty-six Christians are crucified.",
+          "topics": ["persecution"],
+          "source": "vatican-news-japan"
+        },
+        {
+          "label": "1614",
+          "text": "The rulers of Japan ban Christianity. Hidden Christians pass on their faith in secret.",
+          "topics": ["persecution"],
+          "source": "vn-japan"
+        },
+        {
+          "label": "1859",
+          "text": "The first Anglican missionary arrives, soon after the first Protestant ones.",
+          "topics": ["mission"],
+          "source": "wcc-japan-anglican"
+        },
+        {
+          "label": "1861",
+          "text": "Nicholas, a young Russian monk, brings the Orthodox Church to Hakodate.",
+          "topics": ["mission"],
+          "source": "wcc-japan-orthodox"
+        },
+        {
+          "label": "1871",
+          "text": "The long persecution comes to an end.",
+          "topics": ["persecution"],
+          "source": "vn-japan"
+        },
+        {
+          "label": "1872",
+          "text": "The first Protestant church is formed, in Yokohama.",
+          "topics": ["growth"],
+          "source": "wcc-japan-united"
+        },
+        {
+          "label": "1908",
+          "text": "Korean students in Tokyo begin to worship together, the start of the Korean Christian Church in Japan.",
+          "topics": ["worship"],
+          "source": "wcc-japan-korean"
+        },
+        {
+          "label": "1941",
+          "text": "The state makes Protestant churches join in a single body.",
+          "topics": ["persecution"],
+          "source": "wcc-japan-united"
+        },
+        {
+          "label": "1945",
+          "text": "An atomic bomb falls on Nagasaki. A damaged cross and statue from the cathedral are later found.",
+          "topics": ["peace"],
+          "source": "vatican-nagasaki-2019"
+        },
+        {
+          "label": "2019",
+          "text": "Pope Francis visits Nagasaki and calls for a world without nuclear weapons.",
+          "topics": ["peace"],
+          "source": "vatican-nagasaki-2019"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Japan had about 2.8 million Christians in 2020.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 2.2% of Japan’s people in 2020, the same share as in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 3% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "About 57% of people in Japan had no religion in 2020 and about 37% were Buddhist.",
+          "topics": ["neighbours"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Catholics number about 536,000, or 0.42% of the people, by a 2019 count.",
+          "topics": ["growth"],
+          "source": "vatican-news-japan",
+          "moment": {
+            "prayer": 1,
+            "photo": "takatsuki-catholic-church"
+          }
+        },
+        {
+          "text": "One family on the island of Kuroshima passed on the faith for about 250 years without a priest.",
+          "topics": ["persecution"],
+          "source": "vn-japan",
+          "moment": {
+            "prayer": 2,
+            "photo": "utsunomiya-matsugamine"
+          }
+        },
+        {
+          "text": "Saint Nicholas of Japan translated the main Orthodox prayer books into Japanese.",
+          "topics": ["bible", "worship"],
+          "source": "wcc-japan-orthodox",
+          "moment": {
+            "prayer": 1,
+            "photo": "hakodate-orthodox-church"
+          }
+        },
+        {
+          "text": "The United Church of Christ in Japan has made a confession of its responsibility in the Second World War.",
+          "topics": ["peace"],
+          "source": "wcc-japan-united"
+        },
+        {
+          "text": "The Korean Christian Church in Japan works for the rights of Koreans and other minorities.",
+          "topics": ["peace"],
+          "source": "wcc-japan-korean"
+        },
+        {
+          "text": "Protestant churches have worked for peace between Japan and the countries it once occupied.",
+          "topics": ["peace"],
+          "source": "wcc-japan",
+          "moment": {
+            "prayer": 4,
+            "photo": "tokyo-saint-andrews"
+          }
+        },
+        {
+          "text": "In a Pew study, 21% of Japanese adults were raised in a religion but now had none.",
+          "topics": ["growth"],
+          "source": "pew-east-asia"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "Those who have not heard",
+          "text": "Pray for the many people in Japan who have never known a Christian.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "Small congregations",
+          "text": "Pray for churches with few members and ageing pastors, that God gives them joy and new leaders.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "The faith of the hidden Christians",
+          "text": "Thank God for families who kept believing in secret. Pray for the same courage today.",
+          "topics": ["persecution"]
+        },
+        {
+          "title": "Lonely and tired people",
+          "text": "Pray for people worn out by work or living alone, and for Christians who listen to them.",
+          "topics": ["care"]
+        },
+        {
+          "title": "Peace",
+          "text": "Pray for peace in Asia and an end to nuclear weapons.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "Neighbours",
+          "text": "Pray for respectful friendship between Christians, Buddhists and followers of Shinto.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "Newcomers",
+          "text": "Thank God for believers from the Philippines, Vietnam, Brazil and Korea who bring life to Japanese churches.",
+          "topics": ["growth"]
+        }
+      ]
+    }
+  }
+}

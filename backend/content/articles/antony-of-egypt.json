@@ -1,0 +1,127 @@
+{
+  "kind": "person",
+  "year": 251,
+  "countries": [
+    "egypt"
+  ],
+  "tradition": "oriental-orthodox",
+  "photo": "egypt/wadi-natrun-st-bishoy",
+  "languages": {
+    "en": {
+      "title": "Antony of Egypt",
+      "names": [
+        "Anthony of Egypt",
+        "Antony the Great",
+        "Anthony the Great",
+        "Life of Anthony"
+      ],
+      "summary": "The rich young man who gave everything away, went into the desert to pray, and drew thousands after him.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Lived",
+          "text": "3rd and 4th centuries, Egypt",
+          "sources": [
+            "ct-antony"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "Aged 105, according to his biographer",
+          "sources": [
+            "ct-antony",
+            "dacb-anthony"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Leading the way for Christian monks",
+          "sources": [
+            "ct-antony"
+          ]
+        },
+        {
+          "label": "His story",
+          "text": "The Life of Anthony, by Athanasius",
+          "sources": [
+            "vatican-athanasius"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Go and sell everything",
+          "passages": [
+            {
+              "text": "Antony was about 20 when his well-off parents died. In church he heard Jesus’ words to a rich young man: sell what you have and give to the poor. He took them as meant for him, and did it.",
+              "sources": [
+                "ct-antony",
+                "dacb-anthony"
+              ]
+            },
+            {
+              "text": "He lived first among tombs near his village, fasting and praying. His biographer describes fierce fights with demons there. Then he shut himself up in an old fort in the desert for twenty years.",
+              "sources": [
+                "ct-antony"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The desert fills up",
+          "passages": [
+            {
+              "text": "When he came out, people saw him as a man of strength and wisdom, and many wanted to live as he did. One writer says that there may have been ten thousand monks in the desert in his time.",
+              "sources": [
+                "ct-antony",
+                "dacb-anthony"
+              ]
+            },
+            {
+              "text": "Later he moved to a remote place near a spring, towards the Red Sea. Even the emperor Constantine asked for his prayers.",
+              "sources": [
+                "dacb-anthony"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Twice to the city",
+          "passages": [
+            {
+              "text": "He rarely left the desert. During the great persecution that began in 303 he went to Alexandria to help Christians in prison. In old age he went again, when Athanasius of Alexandria asked him to speak against the teaching of Arius.",
+              "sources": [
+                "ct-antony"
+              ]
+            },
+            {
+              "text": "He told his companions to bury him in secret, so that nobody would honour his grave. He left one of his two sheepskins to Athanasius.",
+              "sources": [
+                "ct-antony",
+                "vatican-athanasius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A book that travelled",
+          "passages": [
+            {
+              "text": "Nearly everything we know of him comes from the Life that Athanasius wrote soon after his death. It is a book of praise more than a modern biography. It spread quickly, and led thousands to become monks.",
+              "sources": [
+                "ct-antony",
+                "vatican-athanasius"
+              ]
+            },
+            {
+              "text": "He was not the first monk, but he showed the way for a form of life that shaped churches in East and West.",
+              "sources": [
+                "ct-antony"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

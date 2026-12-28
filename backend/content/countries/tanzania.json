@@ -1,0 +1,263 @@
+{
+  "iso2": "TZ",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 39400000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 64.7,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 65.3,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 61.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 35.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 29.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 70545865,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 42.3,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 36.9,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 31.2,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2022,
+      "value": 83.0,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 67.2,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Tanzania",
+      "other_names": ["Tanzanian", "Tanzanians", "Zanzibar"],
+      "headline": "A growing church beside Muslim neighbours",
+      "summary": "About two in three Tanzanians are Christian and three in ten are Muslim. Catholics and Lutherans are the largest churches, and believers have long worked together across church lines.",
+      "history": [
+        {
+          "label": "1863",
+          "text": "Anglican missionaries make Zanzibar their base. They work largely with people freed from slavery.",
+          "topics": ["mission", "care"],
+          "source": "dacb-abdallah"
+        },
+        {
+          "label": "1888",
+          "text": "Adrian Atiman, a former slave from West Africa, comes to Lake Tanganyika as a medical catechist. He serves at Karema for 68 years.",
+          "topics": ["care", "mission"],
+          "source": "dacb-atiman"
+        },
+        {
+          "label": "About 1890",
+          "text": "Catholic missionaries begin their work at Kilema, near Mount Kilimanjaro.",
+          "topics": ["mission"],
+          "source": "vatican-moshi"
+        },
+        {
+          "label": "1891",
+          "text": "The first Moravian mission station opens at Rungwe, in the south.",
+          "topics": ["mission"],
+          "source": "wcc-tanzania-moravian"
+        },
+        {
+          "label": "1938",
+          "text": "Seven Lutheran churches form a federation.",
+          "topics": ["unity"],
+          "source": "wcc-tanzania-lutheran"
+        },
+        {
+          "label": "1961",
+          "text": "Tanganyika becomes independent. It joins with Zanzibar in 1964 to form Tanzania.",
+          "source": "wcc-tanzania"
+        },
+        {
+          "label": "1963",
+          "text": "The seven Lutheran churches become one, with about 500,000 members. Stefano Moshi is its first leader.",
+          "topics": ["unity"],
+          "source": "dacb-moshi"
+        },
+        {
+          "label": "1970",
+          "text": "The Anglican Church of Tanzania becomes a province of its own.",
+          "source": "wcc-tanzania-anglican"
+        },
+        {
+          "label": "1977",
+          "text": "In Dar es Salaam, Bishop Josiah Kibira becomes the first African president of the Lutheran World Federation.",
+          "topics": ["unity"],
+          "source": "dacb-kibira"
+        },
+        {
+          "label": "1986",
+          "text": "Moravians across the country unite in one national church.",
+          "topics": ["unity"],
+          "source": "wcc-tanzania-moravian"
+        },
+        {
+          "label": "1990",
+          "text": "Pope John Paul II visits Dar es Salaam, Mwanza, Tabora and Moshi, among other places.",
+          "source": "vatican-tanzania-1990"
+        },
+        {
+          "label": "2025",
+          "text": "After deadly violence following elections, the Lutheran church calls a week of national prayer.",
+          "topics": ["peace"],
+          "source": "wcc-tanzania-2025"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Tanzania had about 39 million Christians in 2020, up from about 28 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 64.7% of Tanzania’s people in 2020, and Muslims were 29.9%.",
+          "topics": ["neighbours"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 65.3% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "Catholics make up about half of all Christians in Tanzania.",
+          "source": "wcc-tanzania",
+          "moment": {
+            "prayer": 0,
+            "photo": "dar-es-salaam-segerea-lutheran"
+          }
+        },
+        {
+          "text": "The Lutheran church in Tanzania has shared the gospel in Kenya and DR Congo. The churches it helped to begin there now stand on their own.",
+          "topics": ["mission"],
+          "source": "wcc-tanzania-lutheran"
+        },
+        {
+          "text": "The Moravian Church has its own university in Tanzania. It reaches out into DR Congo, Malawi and Zambia.",
+          "topics": ["mission"],
+          "source": "wcc-tanzania-moravian",
+          "moment": {
+            "prayer": 3,
+            "photo": "nkoaranga-lutheran-church"
+          }
+        },
+        {
+          "text": "In the early 1900s an African woman named Mariamu taught the Bible and preached from village to village in Ukaguru.",
+          "topics": ["bible", "mission"],
+          "source": "dacb-mariamu",
+          "moment": {
+            "prayer": 3,
+            "photo": "nkoaranga-prayer-centre"
+          }
+        },
+        {
+          "text": "Adrian Atiman was sold as a slave when he was a child. As a doctor and catechist, he cared for the sick for almost seven decades.",
+          "topics": ["care"],
+          "source": "dacb-atiman",
+          "moment": {
+            "prayer": 5,
+            "photo": "dar-es-salaam-azania-front"
+          }
+        },
+        {
+          "text": "Laurean Rugambwa was the first bishop born in Tanzania. He later became a cardinal.",
+          "source": "vatican-tanzania-1990"
+        },
+        {
+          "text": "More than four in ten people in Tanzania are under 15.",
+          "source": "wb-children"
+        },
+        {
+          "text": "Tanzania cared for thousands of refugees during the freedom struggles of southern Africa.",
+          "topics": ["care"],
+          "source": "wcc-tanzania"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for a church that has grown for more than 150 years. Pray for deep roots in God’s word.",
+          "topics": ["growth"]
+        },
+        {
+          "title": "For Muslim neighbours",
+          "text": "Pray for friendship and honest talk between Christians and Muslims on the mainland and in Zanzibar.",
+          "topics": ["neighbours"]
+        },
+        {
+          "title": "For peace and justice",
+          "text": "Pray for families who lost loved ones after the 2025 elections. Ask God for truth, justice and calm.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For pastors and evangelists",
+          "text": "Pray for those who care for many scattered congregations, and for good training.",
+          "topics": ["mission"]
+        },
+        {
+          "title": "For children and young people",
+          "text": "Pray for schools and teachers, and for young people who are looking for work."
+        },
+        {
+          "title": "For the sick",
+          "text": "Pray for church hospitals and clinics, and for all who work in them.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For refugees",
+          "text": "Pray for people who have fled to Tanzania from nearby countries, and for those who welcome them.",
+          "topics": ["care", "peace"]
+        }
+      ]
+    }
+  }
+}

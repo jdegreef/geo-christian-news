@@ -1,0 +1,255 @@
+{
+  "iso2": "RW",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 12700000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 97.0,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 96.8,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 96.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 1.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 1.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 14569341,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 37.0,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 30.9,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 31.7,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2025,
+      "value": 82.5,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 68.0,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Rwanda",
+      "other_names": ["Rwandan", "Rwandans"],
+      "headline": "A church learning to grieve, confess and heal",
+      "summary": "Almost everyone in Rwanda is Christian. Revival began here in the 1930s, and in 1994 the country suffered a genocide in which churches, too, were found wanting. Many believers have worked for healing since.",
+      "history": [
+        {
+          "label": "1900",
+          "text": "Léon Classe is one of the first two Catholic missionaries sent to Rwanda.",
+          "topics": ["mission"],
+          "source": "dacb-classe"
+        },
+        {
+          "label": "1907",
+          "text": "German Protestants arrive with Christians from Tanzania. Their work becomes the Presbyterian church.",
+          "topics": ["mission"],
+          "source": "wcc-rwanda-presbyterian"
+        },
+        {
+          "label": "1925",
+          "text": "Anglicans open their first mission station.",
+          "topics": ["mission"],
+          "source": "wcc-rwanda-anglican"
+        },
+        {
+          "label": "1930s",
+          "text": "Revival comes to the Gahini mission. It is one of the first places touched by the East African Revival.",
+          "topics": ["worship", "growth"],
+          "source": "dacb-church"
+        },
+        {
+          "label": "1943",
+          "text": "King Mutara III is baptised in front of the chiefs of Rwanda.",
+          "source": "dacb-classe"
+        },
+        {
+          "label": "1959",
+          "text": "The Presbyterian church becomes self-governing.",
+          "source": "wcc-rwanda-presbyterian"
+        },
+        {
+          "label": "1962",
+          "text": "Rwanda becomes independent.",
+          "source": "wcc-rwanda"
+        },
+        {
+          "label": "1992",
+          "text": "The Anglican church becomes a province of its own.",
+          "source": "wcc-rwanda-anglican"
+        },
+        {
+          "label": "1994",
+          "text": "About a million people, Tutsis and moderate Hutus, are killed in the genocide. Some Christians stood against the killing. Others took part.",
+          "topics": ["peace"],
+          "source": "wcc-rwanda"
+        },
+        {
+          "label": "2004",
+          "text": "Ten years on, church leaders sign the Kigali Covenant. It admits guilt for the wider church’s failure to act.",
+          "topics": ["peace", "unity"],
+          "source": "wcc-kigali-covenant"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Rwanda had about 13 million Christians in 2020, up from about 10 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 97% of Rwanda’s people in 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 96.8% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "From the start, Rwandan believers did the work of sharing the gospel in the Presbyterian church.",
+          "topics": ["mission"],
+          "source": "wcc-rwanda-presbyterian",
+          "moment": {
+            "prayer": 4,
+            "photo": "huye-cathedral-inside"
+          }
+        },
+        {
+          "text": "The East African Revival first broke out at Gahini in Rwanda and across the border in Kigezi, Uganda.",
+          "topics": ["growth", "worship"],
+          "source": "dacb-church",
+          "moment": {
+            "prayer": 6,
+            "photo": "choir-in-red-and-white"
+          }
+        },
+        {
+          "text": "Blasio Kigozi, a Ugandan teacher, led the revival at Gahini. He died at 26 or 27, in 1936.",
+          "topics": ["worship", "mission"],
+          "source": "dacb-kigozi"
+        },
+        {
+          "text": "Because most Rwandans are Christian, most of the victims of the genocide were Christians. So were most of the killers.",
+          "topics": ["peace"],
+          "source": "wcc-rwanda-questions"
+        },
+        {
+          "text": "Some people gave their own lives in 1994 to shield members of the other group.",
+          "topics": ["peace", "care"],
+          "source": "wcc-rwanda-questions",
+          "moment": {
+            "prayer": 2,
+            "photo": "kabgayi-basilica-mosaic"
+          }
+        },
+        {
+          "text": "The Presbyterian church lost 16 of its pastors in the genocide.",
+          "topics": ["peace"],
+          "source": "wcc-rwanda-presbyterian"
+        },
+        {
+          "text": "Since 1994, the Presbyterian church has trained young people to build peace.",
+          "topics": ["peace"],
+          "source": "wcc-rwanda-presbyterian",
+          "moment": {
+            "prayer": 5,
+            "photo": "guitars-in-worship"
+          }
+        },
+        {
+          "text": "One group of Baptist churches runs 20 secondary schools and 42 primary schools.",
+          "topics": ["care"],
+          "source": "wcc-rwanda-baptist"
+        },
+        {
+          "text": "More than a third of Rwanda’s people are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Pray that Rwanda’s churches would be humble and honest, and places where all are welcome."
+        },
+        {
+          "title": "For healing",
+          "text": "Pray for survivors, widows and orphans, and for all who still carry the wounds of 1994.",
+          "topics": ["peace", "care"]
+        },
+        {
+          "title": "For reconciliation",
+          "text": "Thank God for those who have asked for forgiveness and those who have given it. Pray for lasting trust.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For peace in the region",
+          "text": "Pray for Rwanda, DR Congo and their neighbours, and for an end to war.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For pastors",
+          "text": "Pray for good training, wisdom and care for those who lead."
+        },
+        {
+          "title": "For young people",
+          "text": "Most Rwandans were born after the genocide. Pray that they would learn from it and build peace.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For renewal",
+          "text": "Ask God to send revival again, with changed hearts and love between neighbours.",
+          "topics": ["worship"]
+        }
+      ]
+    }
+  }
+}

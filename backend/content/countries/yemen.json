@@ -1,0 +1,277 @@
+{
+  "iso2": "YE",
+  "figures": [
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 93,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 99.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 99.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 41773878,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 41.0,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 37.0,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2019,
+      "value": 17.5,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 69.4,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Yemen",
+      "other_names": [
+        "Yemeni",
+        "Yemenis",
+        "Aden",
+        "Socotra",
+        "Sanaa"
+      ],
+      "headline": "An old Christian story, and a small church in a land at war",
+      "summary": "There were churches in Yemen before Islam. Today nearly all Christians here are Yemenis who have come to faith from Islam, and they meet in secret. War and hunger touch almost every home.",
+      "history": [
+        {
+          "label": "About 340",
+          "text": "The Roman emperor sends Theophilus, known as “the Indian”, to the king of Himyar in Yemen. He wins leave to build churches.",
+          "topics": [
+            "mission"
+          ],
+          "source": "nebes-najran"
+        },
+        {
+          "label": "523",
+          "text": "Christians are killed at Najran, then part of the kingdom of Himyar and now in Saudi Arabia.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "nebes-najran"
+        },
+        {
+          "label": "After 525",
+          "text": "Christian Ethiopia conquers Himyar, and new churches are built.",
+          "source": "nebes-najran"
+        },
+        {
+          "label": "6th century",
+          "text": "A traveller finds Christians on the island of Socotra.",
+          "source": "socotra-church"
+        },
+        {
+          "label": "1542",
+          "text": "Francis Xavier visits Socotra. The people say that the apostle Thomas first brought them the faith.",
+          "topics": [
+            "mission"
+          ],
+          "source": "socotra-church"
+        },
+        {
+          "label": "1886",
+          "text": "The Scottish scholar Ion Keith-Falconer returns to begin a mission at Aden. He dies of malaria five months later.",
+          "topics": [
+            "mission"
+          ],
+          "source": "keith-falconer"
+        },
+        {
+          "label": "1897",
+          "text": "A church is built in Aden in his memory. The mission goes on to care for the sick.",
+          "topics": [
+            "care"
+          ],
+          "source": "keith-falconer"
+        },
+        {
+          "label": "1973",
+          "text": "The Missionaries of Charity, Mother Teresa’s sisters, come to Yemen.",
+          "topics": [
+            "care"
+          ],
+          "source": "vn-aden"
+        },
+        {
+          "label": "2014",
+          "text": "Houthi forces take the capital, Sanaa, and years of war follow.",
+          "topics": [
+            "peace"
+          ],
+          "source": "od-yemen"
+        },
+        {
+          "label": "2016",
+          "text": "Gunmen kill four sisters and twelve of their staff at a home for old people in Aden.",
+          "topics": [
+            "persecution",
+            "care"
+          ],
+          "source": "vn-aden"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Open Doors places Yemen third on its 2026 list of countries where Christians face the most persecution.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "Christians are fewer than one in a thousand of Yemen’s people, Pew estimates.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "At least 95% of the Yemeni church are people who have come to faith from Islam, Open Doors says.",
+          "topics": [
+            "growth"
+          ],
+          "source": "od-yemen"
+        },
+        {
+          "text": "Yemen’s three official church buildings, all in Aden, are closed and damaged by war.",
+          "topics": [
+            "worship",
+            "persecution"
+          ],
+          "source": "od-yemen",
+          "moment": {
+            "prayer": 2,
+            "photo": "aden-christ-church"
+          }
+        },
+        {
+          "text": "Dozens of small Christian groups in Yemen could no longer meet, Open Doors reported in 2026.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-yemen",
+          "moment": {
+            "prayer": 2,
+            "photo": "socotra-sunset"
+          }
+        },
+        {
+          "text": "The Missionaries of Charity opened a home for old people in Yemen in 1992, at the government’s request.",
+          "topics": [
+            "care"
+          ],
+          "source": "vn-aden"
+        },
+        {
+          "text": "More than 18 million people in Yemen faced severe hunger in December 2026.",
+          "topics": [
+            "care"
+          ],
+          "source": "un-yemen-2026",
+          "moment": {
+            "prayer": 1,
+            "photo": "shibam-towers"
+          }
+        },
+        {
+          "text": "More than 380,000 people in Yemen left their homes between August and December 2026.",
+          "topics": [
+            "care",
+            "peace"
+          ],
+          "source": "un-yemen-2026",
+          "moment": {
+            "prayer": 5,
+            "photo": "aden-port"
+          }
+        },
+        {
+          "text": "Socotra had its own bishop when Marco Polo wrote about it.",
+          "source": "socotra-church"
+        },
+        {
+          "text": "About four in ten people in Yemen are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For peace",
+          "text": "Pray for an end to the war, and for leaders who will put the lives of the people first.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For the hungry",
+          "text": "Pray for parents who cannot feed their children, and for all who bring them food.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For believers alone",
+          "text": "Many Yemeni Christians cannot meet anyone who shares their faith. Pray that they would know God is near.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For those who heal",
+          "text": "Pray for doctors and nurses who work with almost nothing.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For those who serve",
+          "text": "Give thanks for sisters and staff who gave their lives caring for the old. Pray for all who follow their example.",
+          "topics": [
+            "care",
+            "persecution"
+          ]
+        },
+        {
+          "title": "For people who have fled",
+          "text": "Pray for families living in camps and with relatives. Ask God to bring them home.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For Yemenis abroad",
+          "text": "Pray for Yemenis scattered through the world, and for churches that could welcome them.",
+          "topics": [
+            "neighbours"
+          ]
+        }
+      ]
+    }
+  }
+}

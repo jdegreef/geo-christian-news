@@ -1,0 +1,122 @@
+{
+  "kind": "person",
+  "year": 1910,
+  "countries": [
+    "india",
+    "north-macedonia",
+    "albania"
+  ],
+  "tradition": "catholic",
+  "photo": "india/kolkata-st-pauls-tower",
+  "languages": {
+    "en": {
+      "title": "Mother Teresa",
+      "names": [
+        "Mother Teresa of Calcutta",
+        "Missionaries of Charity"
+      ],
+      "summary": "The Albanian nun who left a convent school for the streets of Calcutta, and kept going through years when God felt far away.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "26 August 1910, Skopje",
+          "sources": [
+            "vatican-teresa"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "5 September 1997, Calcutta",
+          "sources": [
+            "vatican-teresa"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "The Missionaries of Charity, 1950",
+          "sources": [
+            "vatican-teresa"
+          ]
+        },
+        {
+          "label": "Named a saint",
+          "text": "4 September 2016",
+          "sources": [
+            "vatican-teresa-2016"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Gonxha",
+          "passages": [
+            {
+              "text": "She was baptised Gonxha Agnes Bojaxhiu, the youngest child of an Albanian family in Skopje. Her father died when she was about eight. At 18 she joined the Loreto Sisters in Ireland, and in January 1929 she reached Calcutta.",
+              "sources": [
+                "vatican-teresa"
+              ]
+            },
+            {
+              "text": "For nearly twenty years she taught at a girls’ school there, and became its head.",
+              "sources": [
+                "vatican-teresa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A call within a call",
+          "passages": [
+            {
+              "text": "On 10 September 1946, on a train to Darjeeling, she became sure that Jesus was asking her to serve the poorest. It took almost two years to get permission. In August 1948 she put on a white sari with a blue border and walked out of the convent.",
+              "sources": [
+                "vatican-teresa"
+              ]
+            },
+            {
+              "text": "Her former students came to join her one by one. In 1950 the Missionaries of Charity were officially founded.",
+              "sources": [
+                "vatican-teresa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Around the world",
+          "passages": [
+            {
+              "text": "The sisters went to Venezuela in 1965, and in time to every continent. Mother Teresa received the Nobel Peace Prize in 1979. When she died there were nearly 4,000 sisters in 123 countries, and India gave her a state funeral.",
+              "sources": [
+                "vatican-teresa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The darkness",
+          "passages": [
+            {
+              "text": "Only after her death did people learn that for most of those years she had felt cut off from God, even rejected by him. She called it “the darkness”. It began at about the time she started her work, and lasted until the end of her life.",
+              "sources": [
+                "vatican-teresa"
+              ]
+            },
+            {
+              "text": "In 1997 she met Pope John Paul II for the last time, and then went home to Calcutta. Less than two years after her death he let the process of naming her a saint begin.",
+              "sources": [
+                "vatican-teresa"
+              ]
+            },
+            {
+              "text": "When Pope Francis named her a saint in 2016, he said that people would find it hard to call her Saint Teresa. They would go on saying Mother.",
+              "sources": [
+                "vatican-teresa-2016"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

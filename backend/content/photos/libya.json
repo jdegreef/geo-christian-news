@@ -1,0 +1,77 @@
+[
+  {
+    "file": "apollonia-east-basilica",
+    "width": 1600,
+    "height": 1198,
+    "credit": "Siculo73",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Apollonia_bysantinsk_basilika.jpg",
+    "languages": {
+      "en": {
+        "alt": "Rows of ancient columns on a hillside above the sea",
+        "caption": "The ruins of a church at Apollonia, the port of ancient Cyrene"
+      }
+    }
+  },
+  {
+    "file": "erythron-church",
+    "width": 1600,
+    "height": 902,
+    "credit": "Disdero",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Erythron_Church.jpg",
+    "languages": {
+      "en": {
+        "alt": "White columns and low stone walls beside the sea",
+        "caption": "The ruins of a church at Erythron, now Al Athrun"
+      }
+    }
+  },
+  {
+    "file": "benghazi-old-cathedral",
+    "width": 1600,
+    "height": 1200,
+    "credit": "AJ L",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Benghazi_Cathedral.JPG",
+    "languages": {
+      "en": {
+        "alt": "Large pale building with a dome between palm trees",
+        "caption": "The former Catholic cathedral in Benghazi, in 2009"
+      }
+    }
+  },
+  {
+    "file": "qasr-libya-bird-mosaic",
+    "width": 1599,
+    "height": 1600,
+    "credit": "Unknown photographer",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bird_on_a_crocodile,_mosaic_in_the_eastern_church,_Olbia_(Qasr_Libya),_Libya.jpg",
+    "languages": {
+      "en": {
+        "alt": "Mosaic of a bird standing on the back of a crocodile between flowers",
+        "caption": "A floor mosaic from the eastern church at Qasr Libya"
+      }
+    }
+  },
+  {
+    "file": "qasr-libya-city-mosaic",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Cosmas indicopleustes at English Wikipedia",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Theodorias(libya).jpg",
+    "languages": {
+      "en": {
+        "alt": "Mosaic of a city gate with towers, palms and Greek letters",
+        "caption": "A mosaic at Qasr Libya naming the city the “new Theodorias”"
+      }
+    }
+  }
+]

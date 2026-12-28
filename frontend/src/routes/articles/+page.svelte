@@ -1,4 +1,5 @@
 <script lang="ts">
+	import JumpNav from '#lib/JumpNav.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import QuestionList from '#lib/QuestionList.svelte';
 	import { m } from '#lib/paraglide/messages.js';
@@ -6,11 +7,14 @@
 	let { data } = $props();
 	const groups = $derived(
 		[
-			{ kind: 'person', title: m.articles_people() },
-			{ kind: 'church', title: m.articles_churches() },
-			{ kind: 'event', title: m.articles_events() }
+			{ id: 'person', text: m.articles_people() },
+			{ id: 'church', text: m.articles_churches() },
+			{ id: 'event', text: m.articles_events() },
+			{ id: 'place', text: m.articles_places() },
+			{ id: 'bible', text: m.articles_bibles() },
+			{ id: 'society', text: m.articles_societies() }
 		]
-			.map((group) => ({ ...group, found: data.articles.filter((a) => a.kind === group.kind) }))
+			.map((group) => ({ ...group, found: data.articles.filter((a) => a.kind === group.id) }))
 			.filter((group) => group.found.length)
 	);
 </script>
@@ -25,23 +29,33 @@
 	<div class="col">
 		<h1>{m.articles()}</h1>
 		<p class="lead">{m.articles_intro()}</p>
-		{#each groups as { kind, title, found } (kind)}
-			<section id={kind}>
-				<h2>{title}</h2>
-				<QuestionList guides={found} folder="articles" />
-			</section>
-		{/each}
 	</div>
 </section>
 
+<JumpNav items={groups} />
+
+<div class="col groups">
+	{#each groups as { id, text, found } (id)}
+		<section {id}>
+			<h2>{text}</h2>
+			<QuestionList guides={found} folder="articles" />
+		</section>
+	{/each}
+</div>
+
 <style>
+	.section {
+		padding-block-end: 2rem;
+	}
 	.lead {
 		max-width: 46rem;
 		margin-block-start: 0.75rem;
 		font-size: 1.125rem;
 	}
-	section section {
-		margin-block-start: 3.5rem;
+	.groups {
+		display: grid;
+		gap: 3.5rem;
+		padding-block: 3rem 5rem;
 	}
 	h2 {
 		margin-block-end: 1.25rem;

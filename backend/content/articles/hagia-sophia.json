@@ -1,0 +1,100 @@
+{
+  "kind": "place",
+  "year": 537,
+  "countries": [
+    "turkey"
+  ],
+  "tradition": "orthodox",
+  "languages": {
+    "en": {
+      "title": "Hagia Sophia",
+      "names": [],
+      "summary": "The great church of Constantinople, which has been a cathedral, a mosque, a museum and a mosque again.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Where",
+          "text": "Istanbul, Turkey, once Constantinople",
+          "sources": [
+            "unesco-istanbul"
+          ]
+        },
+        {
+          "label": "Built",
+          "text": "6th century",
+          "sources": [
+            "unesco-istanbul"
+          ]
+        },
+        {
+          "label": "Name means",
+          "text": "Holy Wisdom",
+          "sources": [
+            "vatican-slavs"
+          ]
+        },
+        {
+          "label": "Museum",
+          "text": "1934 to 2020",
+          "sources": [
+            "wcc-hagia"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Heaven or earth",
+          "passages": [
+            {
+              "text": "The building that stands today dates from the 6th century, when the city was the capital of the eastern Roman Empire. It became the model for a whole family of churches, and later of mosques.",
+              "sources": [
+                "unesco-istanbul"
+              ]
+            },
+            {
+              "text": "An old story says that envoys of Prince Vladimir of Kyiv came to worship here before the baptism of Rus. They reported that they had not known whether they were in heaven or on earth.",
+              "sources": [
+                "ct-rus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A parchment on the altar",
+          "passages": [
+            {
+              "text": "In July 1054 Cardinal Humbert, sent by the pope, walked in as prayers were about to begin. He laid on the altar a document cutting off the patriarch of Constantinople from the church. The act came to stand for the East-West Schism.",
+              "sources": [
+                "ct-schism"
+              ]
+            },
+            {
+              "text": "In 1204 western knights attacked and looted the city itself, and the anger went much deeper.",
+              "sources": [
+                "ct-schism"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mosque, museum, mosque",
+          "passages": [
+            {
+              "text": "The Byzantine Empire fell to the Turks in 1453, and the church became a mosque. From 1934 it was a museum, open to people from every nation and religion.",
+              "sources": [
+                "ct-schism",
+                "wcc-hagia"
+              ]
+            },
+            {
+              "text": "In July 2020 Turkey made it a mosque once more. The World Council of Churches wrote to the president of its “grief and dismay”, and said that the museum had been a place of openness and encounter.",
+              "sources": [
+                "wcc-hagia"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

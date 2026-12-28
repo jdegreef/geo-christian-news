@@ -1,0 +1,317 @@
+{
+  "iso2": "IR",
+  "figures": [
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 0.1,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 87,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 0.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 99.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 99.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 92417681,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 22.0,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 77.4,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 85.3,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2024,
+      "value": 89.2,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 77.9,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Iran",
+      "other_names": [
+        "Iranian",
+        "Iranians",
+        "Persia",
+        "Persian",
+        "Tehran"
+      ],
+      "headline": "One of the oldest churches, and one of the newest",
+      "summary": "Persians were in the crowd at Pentecost, and Persia’s church once reached as far as China. Armenian and Assyrian Christians still worship here. Many Iranians have come to faith from Islam, and for them meeting to pray can lead to prison.",
+      "history": [
+        {
+          "label": "1st century",
+          "text": "Parthians, Medes and Elamites, peoples of ancient Iran, are in Jerusalem at Pentecost.",
+          "topics": [
+            "mission"
+          ],
+          "source": "acts-2"
+        },
+        {
+          "label": "About 224",
+          "text": "There are already some twenty bishops in the Persian empire.",
+          "topics": [
+            "growth"
+          ],
+          "source": "iranica-christianity"
+        },
+        {
+          "label": "339–379",
+          "text": "King Shapur II persecutes Christians for forty years. Perhaps 35,000 die.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "iranica-christianity"
+        },
+        {
+          "label": "410",
+          "text": "A synod near the royal capital accepts the creed of Nicaea.",
+          "topics": [
+            "unity"
+          ],
+          "source": "iranica-christianity"
+        },
+        {
+          "label": "7th century",
+          "text": "Arab armies conquer Persia. The church grows for a time, then slowly shrinks.",
+          "topics": [
+            "neighbours"
+          ],
+          "source": "iranica-christianity"
+        },
+        {
+          "label": "1810–1812",
+          "text": "Henry Martyn travels through Iran, though he is dying, and revises his New Testament in Persian. A copy is given to the shah.",
+          "topics": [
+            "bible",
+            "mission"
+          ],
+          "source": "bu-martyn"
+        },
+        {
+          "label": "1834",
+          "text": "The first American missionaries arrive, and work among Assyrian Christians.",
+          "topics": [
+            "mission"
+          ],
+          "source": "wcc-iran-evangelical"
+        },
+        {
+          "label": "1934",
+          "text": "The Evangelical churches of Iran join in one synod.",
+          "topics": [
+            "unity"
+          ],
+          "source": "wcc-iran-evangelical"
+        },
+        {
+          "label": "1979",
+          "text": "Iran becomes an Islamic republic. In the years that follow the Bible society is banned and many churches are closed.",
+          "topics": [
+            "persecution",
+            "bible"
+          ],
+          "source": "wcc-iran"
+        },
+        {
+          "label": "1994",
+          "text": "Three church leaders are killed: Haik Hovsepian, Mehdi Dibaj and Tateos Michaelian.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "ct-iran-1994"
+        },
+        {
+          "label": "2025",
+          "text": "At least 254 Christians are arrested, nearly twice as many as the year before.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "article18-2026"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Counts of Christians in Iran are far apart. Open Doors estimates 800,000, about 0.9% of the people (2026).",
+          "topics": [
+            "growth"
+          ],
+          "source": "od-iran"
+        },
+        {
+          "text": "Pew puts Christians at 0.1% of Iran’s people in 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "People who have come to faith from Islam are now the largest group of Christians in Iran, Open Doors says.",
+          "topics": [
+            "growth"
+          ],
+          "source": "od-iran",
+          "moment": {
+            "prayer": 0,
+            "photo": "isfahan-vank-cathedral-dome"
+          }
+        },
+        {
+          "text": "Armenian and Assyrian Christians may worship in their own languages, but may not reach out to Muslims.",
+          "topics": [
+            "worship",
+            "persecution"
+          ],
+          "source": "od-iran",
+          "moment": {
+            "prayer": 2,
+            "photo": "isfahan-st-george-nativity"
+          }
+        },
+        {
+          "text": "Christians in Iran were sentenced to more than 280 years in prison, in total, during 2025.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "article18-2026"
+        },
+        {
+          "text": "At least 43 Christians in Iran were still serving sentences at the end of 2025.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "article18-2026",
+          "moment": {
+            "prayer": 1,
+            "photo": "st-stepanos-monastery-valley"
+          }
+        },
+        {
+          "text": "Each July, Armenian Christians make a three-day pilgrimage to the monastery of Saint Thaddeus in north-west Iran.",
+          "topics": [
+            "worship"
+          ],
+          "source": "unesco-thaddeus",
+          "moment": {
+            "prayer": 2,
+            "photo": "st-thaddeus-monastery"
+          }
+        },
+        {
+          "text": "More than sixty Christian tombs from about the year 250 are found on Iran’s Kharg island.",
+          "source": "iranica-christianity"
+        },
+        {
+          "text": "The Armenian Apostolic Church is the largest of Iran’s historic churches.",
+          "source": "wcc-iran"
+        },
+        {
+          "text": "Iran’s Evangelical Presbyterian church worships in three languages: Persian, Assyrian and Armenian.",
+          "topics": [
+            "unity",
+            "worship"
+          ],
+          "source": "wcc-iran-evangelical"
+        },
+        {
+          "text": "Open Doors places Iran tenth on its 2026 list of countries where Christians face the most persecution.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "open-doors-2026"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For new believers",
+          "text": "Thank God for Iranians who have found Jesus. Pray that they would grow strong in faith.",
+          "topics": [
+            "growth"
+          ]
+        },
+        {
+          "title": "For those in prison",
+          "text": "Pray for Christians jailed for meeting to pray, and for their husbands, wives and children.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For Armenians and Assyrians",
+          "text": "Thank God for churches that have kept the faith here for many centuries. Pray that they would not lose heart.",
+          "topics": [
+            "worship"
+          ]
+        },
+        {
+          "title": "For the Bible",
+          "text": "Pray for all who read the Bible in Persian, on paper or on a phone, and for those who share it.",
+          "topics": [
+            "bible"
+          ]
+        },
+        {
+          "title": "For peace",
+          "text": "Pray for peace between Iran and its neighbours, and for all who have lost homes or loved ones in war.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For those who have left",
+          "text": "Pray for Iranian Christians who have fled, and for churches that welcome them.",
+          "topics": [
+            "care",
+            "mission"
+          ]
+        },
+        {
+          "title": "For justice",
+          "text": "Pray for freedom and fair courts for every person in Iran, whatever they believe.",
+          "topics": [
+            "peace"
+          ]
+        }
+      ]
+    }
+  }
+}

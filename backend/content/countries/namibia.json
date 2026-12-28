@@ -1,0 +1,258 @@
+{
+  "iso2": "NA",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 2500000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 90.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 88.0,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 96.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 0.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 3092816,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 36.7,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 50.9,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 64.9,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2023,
+      "value": 87.6,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 67.5,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Namibia",
+      "other_names": ["Namibian", "Namibians"],
+      "headline": "A Lutheran nation that prayed its way to freedom",
+      "summary": "Nine in ten Namibians are Christian, and Lutherans are the largest group. Churches here lived through a colonial genocide and then stood against apartheid until freedom came in 1990.",
+      "history": [
+        {
+          "label": "1811",
+          "text": "The missionary Johann Schmelen is sent to southern Africa. He later founds Bethany, in the south.",
+          "topics": ["mission"],
+          "source": "dacb-schmelen"
+        },
+        {
+          "label": "1842",
+          "text": "The Rhenish Mission from Germany begins its work.",
+          "topics": ["mission"],
+          "source": "wcc-elcrn"
+        },
+        {
+          "label": "1870",
+          "text": "Finnish Lutherans begin work among the Ovambo people in the north.",
+          "topics": ["mission"],
+          "source": "wcc-elcin"
+        },
+        {
+          "label": "1904–1908",
+          "text": "German colonial forces kill tens of thousands of Herero and Nama people.",
+          "topics": ["peace"],
+          "source": "wcc-colonial-massacres"
+        },
+        {
+          "label": "1910",
+          "text": "Catholics open their first mission in the Kavango region, at Nyangana.",
+          "topics": ["mission"],
+          "source": "dacb-gotthardt"
+        },
+        {
+          "label": "1955",
+          "text": "A church led by Africans, the Oruuano or Protestant Unity Church, is formed.",
+          "source": "dacb-ruzo"
+        },
+        {
+          "label": "1963",
+          "text": "Leonard Auala becomes the first bishop of the Lutheran church in the north.",
+          "source": "dacb-auala"
+        },
+        {
+          "label": "1971",
+          "text": "Auala and a fellow Lutheran leader, Pastor Gowaseb, write an open letter to South Africa’s prime minister.",
+          "topics": ["peace", "unity"],
+          "source": "dacb-auala"
+        },
+        {
+          "label": "1978",
+          "text": "James Kauluma is consecrated as the first Namibian Anglican bishop.",
+          "source": "dacb-kauluma"
+        },
+        {
+          "label": "1990",
+          "text": "Namibia becomes independent. Lutheran and other churches had supported the struggle.",
+          "topics": ["peace"],
+          "source": "wcc-namibia"
+        },
+        {
+          "label": "2007",
+          "text": "Three Lutheran churches set up a joint council, with the aim of becoming one church.",
+          "topics": ["unity"],
+          "source": "wcc-elcin"
+        },
+        {
+          "label": "2017",
+          "text": "Lutherans from around the world meet in Windhoek.",
+          "topics": ["unity"],
+          "source": "wcc-namibia-2017"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Namibia had about 2.5 million Christians in 2020, up from about 2 million in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 90.5% of Namibia’s people in 2020, down from 96.1% in 2010.",
+          "topics": ["growth"],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians are projected to be 88% of the population by 2070.",
+          "topics": ["growth"],
+          "source": "pew-projections"
+        },
+        {
+          "text": "The two largest churches in Namibia are both Lutheran.",
+          "source": "wcc-namibia",
+          "moment": {
+            "prayer": 0,
+            "photo": "windhoek-lutheran-church"
+          }
+        },
+        {
+          "text": "During the war for freedom, the Lutheran church in the north lived for years in the middle of the war zone.",
+          "topics": ["peace"],
+          "source": "wcc-elcin"
+        },
+        {
+          "text": "The Protestant church in Germany has confessed the guilt of German colonial crimes in Namibia, and has asked for forgiveness.",
+          "topics": ["peace"],
+          "source": "wcc-namibia-2017",
+          "moment": {
+            "prayer": 1,
+            "photo": "maltahohe-lutheran-church"
+          }
+        },
+        {
+          "text": "Lutheran medical services in the north have more than 5,000 staff and volunteers.",
+          "topics": ["care"],
+          "source": "wcc-elcin"
+        },
+        {
+          "text": "A Nama woman helped her husband, Johann Schmelen, to translate the Gospels into her language.",
+          "topics": ["bible", "mission"],
+          "source": "dacb-schmelen",
+          "moment": {
+            "prayer": 2,
+            "photo": "okahandja-reformed-church"
+          }
+        },
+        {
+          "text": "Carl Hahn, a missionary, wrote the first grammar of the Herero language. He invited the Finnish mission to come.",
+          "topics": ["bible", "mission"],
+          "source": "dacb-hahn"
+        },
+        {
+          "text": "The Lutheran church in the centre and south has more than 30 groups that care for people with HIV at home.",
+          "topics": ["care"],
+          "source": "wcc-elcrn",
+          "moment": {
+            "prayer": 4,
+            "photo": "luderitz-catholic-church"
+          }
+        },
+        {
+          "text": "More than a third of Namibia’s people are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the church",
+          "text": "Thank God for believers who stood for freedom and justice. Pray that the church would keep its voice.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For healing",
+          "text": "Pray for the Herero and Nama peoples, and for truth and peace with Germany.",
+          "topics": ["peace"]
+        },
+        {
+          "title": "For unity",
+          "text": "Pray for the three Lutheran churches as they seek to become one.",
+          "topics": ["unity"]
+        },
+        {
+          "title": "For people in dry places",
+          "text": "Pray for farming families, and for rain in one of the driest lands in Africa.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For the sick",
+          "text": "Pray for church hospitals, and for those who care for people living with HIV.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For work",
+          "text": "Many young people cannot find work. Pray for open doors and for hope.",
+          "topics": ["care"]
+        },
+        {
+          "title": "For children and young people",
+          "text": "Pray that a new generation would find a living faith."
+        }
+      ]
+    }
+  }
+}

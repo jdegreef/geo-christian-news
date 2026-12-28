@@ -1,0 +1,122 @@
+{
+  "kind": "person",
+  "year": 1684,
+  "countries": [
+    "dr-congo",
+    "angola"
+  ],
+  "languages": {
+    "en": {
+      "title": "Kimpa Vita",
+      "names": [
+        "Dona Beatriz Kimpa Vita",
+        "Beatriz Kimpa Vita",
+        "Dona Beatriz",
+        "Antonians"
+      ],
+      "summary": "The young woman of the Kongo kingdom who said that Jesus was born among her people, and was burned to death at about 21.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1684 or 1685, Kingdom of Kongo",
+          "sources": [
+            "dacb-kimpa-d",
+            "dacb-kimpa"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "2 July 1706",
+          "sources": [
+            "dacb-kimpa-d",
+            "dacb-kimpa"
+          ]
+        },
+        {
+          "label": "Baptised as",
+          "text": "Beatriz",
+          "sources": [
+            "dacb-kimpa"
+          ]
+        },
+        {
+          "label": "Movement",
+          "text": "The Antonians",
+          "sources": [
+            "dacb-kimpa"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A kingdom at war with itself",
+          "passages": [
+            {
+              "text": "Kongo had been a Catholic kingdom since 1491, and most of the teaching was done by its own lay people. After a defeat in 1665 its royal families fought each other for decades, and the capital, São Salvador, lay empty.",
+              "sources": [
+                "dacb-kimpa-d",
+                "dacb-kimpa"
+              ]
+            },
+            {
+              "text": "Kimpa Vita was born into a noble but modest family. She had visions as a child.",
+              "sources": [
+                "dacb-kimpa-d"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Saint Anthony’s voice",
+          "passages": [
+            {
+              "text": "At about 20, after an illness that nearly killed her, she said that Saint Anthony of Padua had come to live in her and had sent her to reunite the kingdom. She walked to the ruined capital, and thousands of ordinary people followed her there.",
+              "sources": [
+                "dacb-kimpa-d",
+                "dacb-kimpa"
+              ]
+            },
+            {
+              "text": "She taught that Jesus, Mary and Francis had been Black, and had lived in Kongo. What God looks at, she said, is a person’s intention, more than the sacraments. She accused the Italian missionaries of denying Kongo its own Black saints.",
+              "sources": [
+                "dacb-kimpa-d",
+                "dacb-kimpa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Fire",
+          "passages": [
+            {
+              "text": "Rival families were drawn in on both sides. She was captured after giving birth in secret, and King Pedro IV had her tried and burned on 2 July 1706.",
+              "sources": [
+                "dacb-kimpa-d"
+              ]
+            },
+            {
+              "text": "The accounts differ on her child. An older one says that the baby died with her. A later one, by the historian John Thornton, says that the child was spared and baptised.",
+              "sources": [
+                "dacb-kimpa",
+                "dacb-kimpa-d"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A long echo",
+          "passages": [
+            {
+              "text": "Her followers held the city until the king’s army took it in 1709. Two centuries later, many saw Simon Kimbangu as her heir, and some independent churches in the region claim her as their founder.",
+              "sources": [
+                "dacb-kimpa-d",
+                "dacb-kimpa"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
