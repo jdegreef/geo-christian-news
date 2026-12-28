@@ -111,7 +111,9 @@ To add a language:
 3. Add its text to the files in `backend/content/`, line for line in the same order as the English, with the same sources. A test checks this for the countries and histories. A country with no text in a language does not appear in that language.
 4. List the sections it does not have yet under `NOT_YET` in `languages.ts`, so that no link leads to an empty page.
 
-A new language stays out of Google, and every page says that its translation has not been checked. To open it, a fluent reader who knows church vocabulary checks it, then the owner asks for two things: the language in `LISTED_LANGUAGES` in `frontend/src/lib/site.ts`, and `"finished": true` in that language's block of each country they checked.
+A new language is hidden from readers at first: the menu of languages leaves it out, and its addresses lead to the English pages. To show it, the owner sets `SHOW_UNCHECKED_LANGUAGES` to `true` on the website's service in Render. (Set it yourself to see French on your own machine.)
+
+Once shown, a new language stays out of Google, and every page says that its translation has not been checked. To open it, a fluent reader who knows church vocabulary checks it, then the owner asks for two things: the language in `LISTED_LANGUAGES` in `frontend/src/lib/site.ts`, and `"finished": true` in that language's block of each country they checked.
 
 French has 15 countries with their histories, the regions, the topics, the photo albums, and the menus and buttons. No one has checked it yet. The guides, courses, articles, children's pages, spread map, prayer calendar, news, questions and answers, and emails are only in English.
 
