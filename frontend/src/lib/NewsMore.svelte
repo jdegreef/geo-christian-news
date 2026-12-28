@@ -1,19 +1,12 @@
 <script lang="ts">
 	import { page } from '$app/state';
+	import { NEWS } from '#lib/nav.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { deLocalizeHref, localizeHref } from '#lib/paraglide/runtime.js';
 
-	/** The pages that grow out of the news. On one of them, the way to the others. */
-	const PAGES = [
-		{ path: '/news/week', title: m.week_title, intro: m.week_intro },
-		{ path: '/news/behind', title: m.behind_title, intro: m.behind_intro },
-		{ path: '/news/timelines', title: m.timelines_title, intro: m.timelines_intro },
-		{ path: '/news/good', title: m.good_title, intro: m.good_intro },
-		{ path: '/on-this-day', title: m.day_title, intro: m.day_intro },
-		{ path: '/church-calendar', title: m.year_title, intro: m.year_intro }
-	];
+	/** On one of the news pages, the way to the others. */
 	const others = $derived(
-		PAGES.filter(({ path }) => !deLocalizeHref(page.url.pathname).startsWith(path))
+		NEWS.filter(({ path }) => !deLocalizeHref(page.url.pathname).startsWith(path))
 	);
 </script>
 
@@ -25,10 +18,10 @@
 		</div>
 	</div>
 	<ul>
-		{#each others as { path, title, intro } (path)}
+		{#each others as { path, label, intro } (path)}
 			<li>
 				<a class="card" href={localizeHref(path)}>
-					<h3>{title()}</h3>
+					<h3>{label()}</h3>
 					<p class="small muted">{intro()}</p>
 				</a>
 			</li>

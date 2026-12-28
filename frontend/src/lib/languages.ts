@@ -19,6 +19,7 @@ const NOT_YET: Partial<Record<Locale, string[]>> = {
 		'/articles',
 		'/[collection=collection]',
 		...COLLECTIONS.map((c) => c.path),
+		'/family-tree',
 		'/children',
 		'/learn',
 		'/spread',
