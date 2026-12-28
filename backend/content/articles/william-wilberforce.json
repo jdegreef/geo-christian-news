@@ -1,0 +1,126 @@
+{
+  "kind": "person",
+  "year": 1759,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "anglican",
+  "photo": "archive/william-wilberforce",
+  "languages": {
+    "en": {
+      "title": "William Wilberforce",
+      "names": [
+        "Wilberforce"
+      ],
+      "summary": "The charming politician who found his faith, and spent 20 years trying to end the slave trade.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Role",
+          "text": "Member of Parliament from 1780",
+          "sources": [
+            "ct-wilberforce"
+          ]
+        },
+        {
+          "label": "Slave trade ended",
+          "text": "1807",
+          "sources": [
+            "ct-wilberforce"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Leading the fight against the slave trade in Parliament",
+          "sources": [
+            "ct-wilberforce"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A good time",
+          "passages": [
+            {
+              "text": "At Cambridge, William Wilberforce was rich, funny and idle. In 1780 he won a seat in Parliament, and became a close friend of William Pitt, a future prime minister. In his first years there, he said later, he did nothing to any purpose. His own fame was all he cared about.",
+              "sources": [
+                "ct-wilberforce"
+              ]
+            },
+            {
+              "text": "Then he began to think about his life, and could not bear what he saw. After months of misery he found peace at Easter 1786. He thought of leaving politics, but came to believe that God wanted him there.",
+              "sources": [
+                "ct-wilberforce"
+              ]
+            },
+            {
+              "text": "In 1797 he wrote a book for people like his old self. A man thinks that he is a Christian, he said, because he was born in a Christian country and his father went to church. When such a faith is handed down like a piece of property, no wonder that the young throw it away. It became a bestseller.",
+              "sources": [
+                "wilberforce-practical-view",
+                "ct-wilberforce"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The trade",
+          "passages": [
+            {
+              "text": "English ships were carrying tens of thousands of Africans across the Atlantic each year to be sold. Many powerful people lived on the profits. Most thought that nothing could be done.",
+              "sources": [
+                "ct-wilberforce"
+              ]
+            },
+            {
+              "text": "The campaigner Thomas Clarkson showed Wilberforce the facts. The wickedness of it was so great, he said, that he would never rest until it was ended.",
+              "sources": [
+                "ct-wilberforce"
+              ]
+            },
+            {
+              "text": "He expected to win quickly. His bills were defeated in 1791, 1792, 1793, 1797, 1798, 1799, 1804 and 1805. He was hated and threatened. In 1807 Parliament at last made the trade illegal.",
+              "sources": [
+                "ct-wilberforce"
+              ]
+            },
+            {
+              "text": "The people already enslaved were not free. That took another 26 years. Three days before he died in 1833, Wilberforce heard that the law to end slavery in the British Empire was certain to pass.",
+              "sources": [
+                "ct-wilberforce"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Not alone",
+          "passages": [
+            {
+              "text": "The victory did not belong to one man. Some historians say that Clarkson and others did just as much. John Newton, once a captain of slave ships, wrote against the trade to help the cause.",
+              "sources": [
+                "ct-wilberforce",
+                "ct-newton"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Everything else",
+          "passages": [
+            {
+              "text": "He gave away a quarter of his income, and was active in 69 different causes. He helped to found the Church Missionary Society and the Bible Society. His friends, who lived near each other at Clapham, did much of this work together.",
+              "sources": [
+                "ct-wilberforce"
+              ]
+            },
+            {
+              "text": "He also set out to reform the morals of the country. Through it all he was often ill, and the doctors gave him opium, on which he came to depend.",
+              "sources": [
+                "ct-wilberforce"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

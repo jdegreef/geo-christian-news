@@ -1,0 +1,118 @@
+{
+  "kind": "person",
+  "year": 1745,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "methodist",
+  "photo": "archive/francis-asbury",
+  "languages": {
+    "en": {
+      "title": "Francis Asbury",
+      "names": [
+        "Asbury"
+      ],
+      "summary": "The blacksmith’s apprentice who rode 300,000 miles, and made America Methodist.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "From",
+          "text": "England; in America from 1771",
+          "sources": [
+            "ct-francis-asbury"
+          ]
+        },
+        {
+          "label": "Travelled",
+          "text": "About 300,000 miles, or 480,000 kilometres",
+          "sources": [
+            "ct-francis-asbury"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Leading the Methodists in the United States",
+          "sources": [
+            "ct-francis-asbury"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Who will go?",
+          "passages": [
+            {
+              "text": "Francis Asbury came from an English working family and left school before he was 12. He was preaching at Methodist meetings while still in his teens. In 1771 John Wesley asked his preachers who would go and help in America. Asbury put up his hand.",
+              "sources": [
+                "ct-francis-asbury"
+              ]
+            },
+            {
+              "text": "When he landed in Philadelphia there were about 600 Methodists in America. When he died there were about 200,000.",
+              "sources": [
+                "ct-francis-asbury"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "On the road",
+          "passages": [
+            {
+              "text": "He started riding within days, and did not stop for 45 years. He preached about 16,500 sermons. He had fevers, headaches, ulcers and in the end such bad rheumatism that he could not sit on a horse, so he went in a carriage. A letter addressed to “Bishop Asbury, United States of America” would find him.",
+              "sources": [
+                "ct-francis-asbury"
+              ]
+            },
+            {
+              "text": "Most Americans lived in small places without a church. Asbury sent preachers out on horseback, each with a round of villages to visit. They went to Kentucky and Tennessee with the first settlers. The work was hard and dangerous.",
+              "sources": [
+                "ct-francis-asbury"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "War",
+          "passages": [
+            {
+              "text": "In the American Revolution he would not take sides, and had to hide for some months. But he stayed in America, and people trusted him for it.",
+              "sources": [
+                "ct-francis-asbury"
+              ]
+            },
+            {
+              "text": "At Christmas 1784 the Methodists in America became a church of their own. Asbury was ordained three times in three days. Wesley did not want him to be called a bishop. He used the title anyway.",
+              "sources": [
+                "ct-francis-asbury"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Slavery",
+          "passages": [
+            {
+              "text": "Asbury hated slavery and asked George Washington for a law against it. It grieved him that some Methodists hired enslaved people and treated them cruelly. He opened doors for the preacher Richard Allen, and he dedicated Allen’s church in Philadelphia. But white Methodists went on treating Black members as less than equal, and Allen’s people had to go to court to be free of them.",
+              "sources": [
+                "ct-francis-asbury",
+                "ct-allen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Last sermon",
+          "passages": [
+            {
+              "text": "When he had preached for the last time he was too weak to walk, and was carried to his carriage. He had ordained about 4,000 preachers.",
+              "sources": [
+                "ct-francis-asbury"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

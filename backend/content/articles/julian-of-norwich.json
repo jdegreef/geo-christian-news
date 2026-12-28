@@ -1,0 +1,150 @@
+{
+  "kind": "person",
+  "year": 1342,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "",
+  "photo": "archive/julian-of-norwich",
+  "languages": {
+    "en": {
+      "title": "Julian of Norwich",
+      "names": [
+        "Lady Julian"
+      ],
+      "summary": "The English woman who wrote, from a small room beside a church, that all shall be well.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Lived",
+          "text": "1342 to about 1430",
+          "sources": [
+            "vatican-julian"
+          ]
+        },
+        {
+          "label": "Home",
+          "text": "A room beside St Julian’s Church, Norwich",
+          "sources": [
+            "vatican-julian"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Revelations of Divine Love",
+          "sources": [
+            "vatican-julian"
+          ]
+        },
+        {
+          "label": "Honoured by",
+          "text": "Catholics and Anglicans",
+          "sources": [
+            "vatican-julian"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "We do not know her name",
+          "passages": [
+            {
+              "text": "Very little is known about her. Even “Julian” may not have been her name. It may come from the church beside which she lived. Nearly all that we have is her book.",
+              "sources": [
+                "vatican-julian"
+              ]
+            },
+            {
+              "text": "She lived through hard times. England was at war with France, and rival popes were dividing the church. In Italy, in the same years, Catherine of Siena was pleading with the pope to come home to Rome.",
+              "sources": [
+                "vatican-julian",
+                "vatican-catherine"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Three days in May",
+          "passages": [
+            {
+              "text": "In May 1373 she fell ill, and after three days seemed to be dying. A priest came and held a cross before her eyes. She recovered. In that time she also saw sixteen visions of Christ and his love, which she called showings.",
+              "sources": [
+                "vatican-julian"
+              ]
+            },
+            {
+              "text": "She wrote them down, and went on thinking about them. There are two versions of her book, a short one that is probably earlier, and a longer one.",
+              "sources": [
+                "vatican-julian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A room by the church",
+          "photo": "archive/st-julians-norwich",
+          "passages": [
+            {
+              "text": "Julian became an anchoress. That meant that she lived alone in a cell built near a church, giving her life to prayer. It sounds lonely, but people came to her all the time for advice. One was another remarkable woman, Margery Kempe, who visited in 1413.",
+              "sources": [
+                "vatican-julian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The hazelnut",
+          "passages": [
+            {
+              "text": "In one of the showings she held something small and round in her palm, no bigger than a hazelnut. She wondered what it was, and was told that it was everything that is made. It was so little that she was surprised it did not fall to nothing. It lasts, she was told, because God loves it.",
+              "sources": [
+                "julian-revelations"
+              ]
+            },
+            {
+              "text": "From this she took three things: God made it, God loves it, and God keeps it.",
+              "sources": [
+                "julian-revelations"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "God our mother",
+          "passages": [
+            {
+              "text": "Julian wrote that God is our mother as truly as he is our father. The Bible sometimes uses the same picture, as when Isaiah says that even if a mother could forget her child, God will not forget his people.",
+              "sources": [
+                "julian-revelations",
+                "vatican-julian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "All shall be well",
+          "passages": [
+            {
+              "text": "She did not find the world easy to understand. She asked why God had ever allowed sin and all the pain that it brings. The answer that she heard has become her most famous line: “all shall be well, and all shall be well, and all manner of thing shall be well”.",
+              "sources": [
+                "julian-revelations"
+              ]
+            },
+            {
+              "text": "She was not told how. She was asked to trust.",
+              "sources": [
+                "vatican-julian"
+              ]
+            },
+            {
+              "text": "At the end of the book she says what she thinks it all meant. She had wanted to know for many years, and the answer she was given was love.",
+              "sources": [
+                "vatican-julian"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

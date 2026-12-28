@@ -1,0 +1,176 @@
+{
+  "kind": "event",
+  "year": 1517,
+  "countries": [
+    "germany",
+    "switzerland",
+    "united-kingdom",
+    "netherlands"
+  ],
+  "tradition": "protestant",
+  "photo": "archive/reformation-wall-geneva",
+  "languages": {
+    "en": {
+      "title": "The Reformation",
+      "summary": "The great argument of the 1500s over grace, the Bible and the pope, which split the Western church and began the Protestant churches.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "When",
+          "text": "From 1517, though others had called for reform long before",
+          "sources": [
+            "ct-luther-people",
+            "ct-hus"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "Germany and Switzerland first, then much of northern Europe",
+          "sources": [
+            "ct-luther-people",
+            "ct-zwingli"
+          ]
+        },
+        {
+          "label": "At issue",
+          "text": "How people are saved, and who has the last word in the church",
+          "sources": [
+            "ct-luther-people"
+          ]
+        },
+        {
+          "label": "What came of it",
+          "text": "Lutheran, Reformed, Anglican and Mennonite churches, among others",
+          "sources": [
+            "wcc-reformed-family",
+            "ct-cranmer-life",
+            "ct-menno"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Voices before the storm",
+          "passages": [
+            {
+              "text": "Luther was not the first. In the 1300s an Oxford scholar, John Wycliffe, taught that the Bible stood above the pope, and wanted it in English. His writings reached Prague, where Jan Hus preached in Czech and attacked the sale of indulgences. A church council had Hus burned in 1415.",
+              "sources": [
+                "ct-wycliffe",
+                "ct-hus"
+              ]
+            },
+            {
+              "text": "A century later a young monk in Germany came across a book of sermons by Hus. He could not understand why so serious a teacher had been put to death. The monk was Martin Luther.",
+              "sources": [
+                "ct-hus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The spark",
+          "passages": [
+            {
+              "text": "In 1517 Luther challenged the sale of indulgences, papers that promised release from the punishment due to sins. He wanted a debate among scholars. What he got was a movement, for his 95 theses spread across Germany.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "Under the quarrel about money lay a deeper one. Luther had come to believe that God’s forgiveness is a gift, received by faith and never earned. And he held that Scripture has the last word, above popes and councils.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Many reformations",
+          "passages": [
+            {
+              "text": "Zurich went its own way. There Ulrich Zwingli persuaded the city council in 1523 to let him go on preaching from the Bible alone. Images were taken out of the churches, and in 1525 the Mass was abolished.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            },
+            {
+              "text": "In Geneva a French refugee, John Calvin, gave the movement its most orderly book of teaching and a pattern for running a church, with pastors, teachers, elders and deacons. John Knox saw it and took what he had learned home to Scotland.",
+              "sources": [
+                "ct-calvin",
+                "ct-knox"
+              ]
+            },
+            {
+              "text": "In England it began with a king who wanted a new wife. Behind Henry VIII stood an archbishop, Thomas Cranmer, who was quietly persuaded by the reformers. After the king died, he gave the Church of England its Book of Common Prayer.",
+              "sources": [
+                "ct-cranmer-life"
+              ]
+            },
+            {
+              "text": "Others wanted to go further. The Anabaptists baptised only those old enough to believe. Catholics and Protestants alike opposed them. One group seized the city of Münster by force. Menno Simons gathered those who refused to use the sword at all.",
+              "sources": [
+                "ct-menno"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Bible at home",
+          "photo": "archive/luther-bible-title-page",
+          "passages": [
+            {
+              "text": "Reformers wanted people to hear Scripture in their own language. Luther translated the New Testament into German in eleven weeks. William Tyndale put it into English, and was put to death.",
+              "sources": [
+                "ct-luther-people",
+                "ct-tyndale"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A family quarrel",
+          "photo": "archive/marburg-colloquy",
+          "passages": [
+            {
+              "text": "The reformers could not agree among themselves. In 1529 Luther and Zwingli met at Marburg to join forces. They agreed on fourteen points and parted over the fifteenth: whether Christ’s body is truly present in the bread and wine of the Lord’s Supper.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Catholic answer",
+          "passages": [
+            {
+              "text": "The Catholic Church was changing too. In Spain Teresa of Ávila called her order back to prayer and poverty. Ignatius of Loyola founded the Jesuits, who opened schools across Europe and carried the faith to Asia and the Americas.",
+              "sources": [
+                "vatican-teresa-avila",
+                "ct-loyola"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The cost, and the healing",
+          "passages": [
+            {
+              "text": "People of every side were killed for their faith. Cranmer was burned by a Catholic queen’s government. Michael Servetus, who denied the Trinity, was burned in Calvin’s Geneva. Zwingli died in battle against Catholic troops.",
+              "sources": [
+                "ct-cranmer-life",
+                "ct-calvin",
+                "ct-zwingli"
+              ]
+            },
+            {
+              "text": "In 1999 the Catholic Church and the Lutheran World Federation signed a joint statement on the question that had started it all. They said together that people are accepted by God through grace, by faith, and not because of anything they have done.",
+              "sources": [
+                "vatican-justification"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "kind": "person",
+  "year": 1829,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "",
+  "photo": "archive/william-booth",
+  "languages": {
+    "en": {
+      "title": "William Booth",
+      "names": [
+        "Salvation Army"
+      ],
+      "summary": "The pawnbroker’s boy who took the gospel to the worst streets of London, and built an army to do it.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Sneinton, Nottingham, England",
+          "sources": [
+            "ct-william-booth"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "20 August 1912",
+          "sources": [
+            "ct-william-booth"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Salvation Army",
+          "sources": [
+            "ct-william-booth"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poor himself",
+          "passages": [
+            {
+              "text": "William Booth’s father died when he was 14, and he worked for a pawnbroker to help feed the family. At about 15 he was converted in a Methodist chapel. “God shall have all there is of William Booth,” he wrote.",
+              "sources": [
+                "ct-william-booth"
+              ]
+            },
+            {
+              "text": "He and his friends preached in the open air to the poor. They sang to popular tunes. When people said that such music belonged to the devil, he answered that the devil had no right to a single note of it.",
+              "sources": [
+                "ct-william-booth"
+              ]
+            },
+            {
+              "text": "He became a minister, but he could not settle in one church. With his wife, Catherine Booth, he travelled and preached in tents, haylofts and even a room behind a pigeon shop. “Go for souls,” he said, “and go for the worst!”",
+              "sources": [
+                "ct-william-booth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "East London",
+          "photo": "archive/william-and-catherine-booth",
+          "passages": [
+            {
+              "text": "In 1865 they came to the East End of London. Half a million people were packed into it, and every fifth house sold gin. Some pubs had steps so that small children could reach the counter. Booth felt that nowhere on earth was there a greater need.",
+              "sources": [
+                "ct-william-booth"
+              ]
+            },
+            {
+              "text": "He started a mission, and for years it did not reach the people that he wanted. Then, in 1878, he gave it a new name, the Salvation Army. It was run like an army, and he was the General. It caught on. Within ten years it had spread to the rest of Europe, the United States and Canada.",
+              "sources": [
+                "ct-william-booth"
+              ]
+            },
+            {
+              "text": "Women preached as well as men, and he put it in the rules. That was his wife’s doing.",
+              "sources": [
+                "ct-william-booth",
+                "ct-catherine-booth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Soup and salvation",
+          "passages": [
+            {
+              "text": "Booth came to see that hungry people need more than a sermon. In 1890 he published a plan to help the very poor, In Darkest England and the Way Out. It sold in huge numbers.",
+              "sources": [
+                "ct-william-booth"
+              ]
+            },
+            {
+              "text": "When a cab horse falls down in a London street, he wrote, nobody argues about whose fault it was. People help it up. And every cab horse has shelter, food and work. He asked no more than that for human beings, and he reckoned that three million people in the country, one in ten, did not have it.",
+              "sources": [
+                "booth-darkest-england"
+              ]
+            },
+            {
+              "text": "What use is it, he asked, to preach saving to a man who had nothing to eat yesterday?",
+              "sources": [
+                "booth-darkest-england"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The cost",
+          "passages": [
+            {
+              "text": "He ran the Army as a general does, and as a family firm. Seven of his eight children became leaders in it. He was hard to work for, and there were painful splits.",
+              "sources": [
+                "ct-william-booth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The end",
+          "passages": [
+            {
+              "text": "Some 150,000 people came past his coffin. Queen Mary came to the funeral. The Salvation Army now works in more than 90 countries.",
+              "sources": [
+                "ct-william-booth"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

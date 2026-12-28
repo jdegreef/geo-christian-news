@@ -1,0 +1,131 @@
+{
+  "kind": "person",
+  "year": 1506,
+  "countries": [
+    "india",
+    "japan",
+    "spain"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/francis-xavier",
+  "languages": {
+    "en": {
+      "title": "Francis Xavier",
+      "names": [
+        "Xavier"
+      ],
+      "summary": "The Jesuit who was sent to Asia because another man fell ill, and reached India, Sri Lanka and Japan.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "From",
+          "text": "A noble Basque family in Spain",
+          "sources": [
+            "ct-xavier"
+          ]
+        },
+        {
+          "label": "Order",
+          "text": "Jesuit",
+          "sources": [
+            "ct-xavier"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "His missions in India and Japan",
+          "sources": [
+            "ct-xavier"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The room-mate",
+          "passages": [
+            {
+              "text": "Francis Xavier was a student in Paris, and shared a room with Ignatius of Loyola. The two became friends. With five others they promised to live in poverty, unmarried, as Christ had lived. This was the beginning of the Jesuits.",
+              "sources": [
+                "ct-xavier"
+              ]
+            },
+            {
+              "text": "The king of Portugal asked for six Jesuits for Asia. Ignatius could spare two, and at the last minute one of them fell ill. Xavier took his place. He had just time to mend his robe.",
+              "sources": [
+                "ct-xavier"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A bell in the street",
+          "passages": [
+            {
+              "text": "After a year at sea, sick most of the way, he reached Goa, the centre of Portuguese power in India. He walked through the streets ringing a bell to call the children. He taught them, they taught their parents, and in time the parents came too.",
+              "sources": [
+                "ct-xavier"
+              ]
+            },
+            {
+              "text": "Then he went south to the people who fished for pearls. Some 20,000 of them had been baptised a few years before, and hardly anyone had taught them what it meant. Many had been hoping for the protection of the Portuguese, whose soldiers set a very bad example.",
+              "sources": [
+                "ct-xavier"
+              ]
+            },
+            {
+              "text": "He learned the creed and the prayers by heart in their language and went from village to village with his bell. He wrote to his friends in Europe that he had sometimes baptised whole villages in a day, until he could hardly move his arms, and had repeated the creed until he lost his voice.",
+              "sources": [
+                "xavier-letter-1543"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Japan",
+          "passages": [
+            {
+              "text": "A Japanese man told him about his country, and Xavier longed to see it. The Japanese were the best people yet discovered, he wrote. He sailed there, and people believed. He then hoped to enter China, because the Japanese looked up to it. China was closed to foreigners. He died of a fever while he was still trying to get in.",
+              "sources": [
+                "ct-xavier"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How many?",
+          "passages": [
+            {
+              "text": "Some say that he converted a million people, and the Jesuits have said 700,000. Modern scholars think that about 30,000 is nearer the truth.",
+              "sources": [
+                "ct-xavier"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Light and shade",
+          "passages": [
+            {
+              "text": "He made converts take Portuguese names and wear Western clothes. He used the power of the Portuguese government, and approved when it persecuted Christians of the old Eastern churches.",
+              "sources": [
+                "ct-xavier"
+              ]
+            },
+            {
+              "text": "He also told missionaries to learn the language and to respect many of the customs of the people, and he wanted Asia to have priests of its own.",
+              "sources": [
+                "ct-xavier"
+              ]
+            },
+            {
+              "text": "The church in Japan was later almost destroyed by persecution. About 300 years after him, missionaries found 100,000 Christians near Nagasaki who had kept the faith.",
+              "sources": [
+                "ct-xavier"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

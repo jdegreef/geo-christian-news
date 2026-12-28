@@ -1,0 +1,133 @@
+{
+  "kind": "person",
+  "year": 1834,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "baptist",
+  "photo": "archive/charles-spurgeon",
+  "languages": {
+    "en": {
+      "title": "Charles Spurgeon",
+      "names": [
+        "C. H. Spurgeon",
+        "Spurgeon",
+        "Metropolitan Tabernacle"
+      ],
+      "summary": "The country boy who filled the largest halls in London, and was still in his teens when he began.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Kelvedon, Essex, England",
+          "sources": [
+            "ct-spurgeon"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "The Metropolitan Tabernacle, London",
+          "sources": [
+            "ct-spurgeon"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "January 1892",
+          "sources": [
+            "ct-spurgeon"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "His sermons",
+          "sources": [
+            "ct-spurgeon"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A snowstorm",
+          "passages": [
+            {
+              "text": "Charles Spurgeon’s father and grandfather were ministers. His earliest memories were of the pictures in The Pilgrim’s Progress and in a book about the martyrs.",
+              "sources": [
+                "ct-spurgeon"
+              ]
+            },
+            {
+              "text": "When he was 15, a snowstorm drove him off his path and into a small Methodist chapel. The sermon that he heard there by chance changed his life. Within four months he had been baptised and had become a Baptist, which nobody in his family was.",
+              "sources": [
+                "ct-spurgeon"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The boy preacher",
+          "passages": [
+            {
+              "text": "He began to preach in villages while still in his teens. He looked like a boy and sounded like an old hand. Soon a famous old chapel in London, with 232 people in it, asked him to come. He never left the city.",
+              "sources": [
+                "ct-spurgeon"
+              ]
+            },
+            {
+              "text": "No building was large enough. He preached to tens of thousands in the great halls. In 1861 his church moved into the new Metropolitan Tabernacle, with 5,600 seats. His sermons were printed in newspapers in London and New York.",
+              "sources": [
+                "ct-spurgeon"
+              ]
+            },
+            {
+              "text": "He had no university degree, but he owned more than 12,000 books. He spoke from a short outline, walked up and down and acted out the stories of the Bible. Some were offended, and one name for him was the pulpit buffoon. We have had enough polite preachers, he answered.",
+              "sources": [
+                "ct-spurgeon"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he believed",
+          "passages": [
+            {
+              "text": "He was not ashamed to be called a Calvinist, he said, nor a Baptist. But if anyone asked what his creed was, he would answer: “It is Jesus Christ.”",
+              "sources": [
+                "ct-spurgeon"
+              ]
+            },
+            {
+              "text": "In 1887 he said in public that some Baptist ministers were giving up the heart of the faith, such as Christ’s death for sin and the authority of the Bible. The quarrel was bitter. The Baptist Union censured him, and his health, already poor, grew worse.",
+              "sources": [
+                "ct-spurgeon"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dark days",
+          "passages": [
+            {
+              "text": "He suffered from gout, and again and again from depression.",
+              "sources": [
+                "ct-spurgeon"
+              ]
+            },
+            {
+              "text": "He did more than preach. He started an orphanage, homes for the poor and a college for pastors that is still open.",
+              "sources": [
+                "ct-spurgeon"
+              ]
+            },
+            {
+              "text": "When he died, nearly 60,000 people came to pay their respects. Shops and pubs closed, and about 100,000 lined the streets.",
+              "sources": [
+                "ct-spurgeon"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

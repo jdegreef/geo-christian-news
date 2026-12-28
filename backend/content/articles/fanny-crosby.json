@@ -1,0 +1,124 @@
+{
+  "kind": "person",
+  "year": 1820,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "methodist",
+  "photo": "archive/fanny-crosby",
+  "languages": {
+    "en": {
+      "title": "Fanny Crosby",
+      "names": [
+        "Blessed Assurance"
+      ],
+      "summary": "The blind woman who wrote so many hymns that she had to hide behind other names.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Putnam County, New York",
+          "sources": [
+            "ct-fanny-crosby"
+          ]
+        },
+        {
+          "label": "Hymns",
+          "text": "More than 9,000",
+          "sources": [
+            "ct-fanny-crosby"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Blessed Assurance, and To God Be the Glory",
+          "sources": [
+            "ct-fanny-crosby"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Blind from six weeks old",
+          "passages": [
+            {
+              "text": "When Fanny Crosby was a few weeks old, her eyes became ill. The family doctor was away. A man who only pretended to be one put hot mustard on them, and she lost her sight. Then he disappeared. Her father died a few months later, and her mother went out to work as a maid. Her grandmother brought her up.",
+              "sources": [
+                "ct-fanny-crosby"
+              ]
+            },
+            {
+              "text": "She refused to be pitied. At eight she wrote a poem about what a happy soul she was, although she could not see.",
+              "sources": [
+                "ct-fanny-crosby"
+              ]
+            },
+            {
+              "text": "She learned the Bible by heart, five chapters a week. As a child she could recite the first five books, the four Gospels, Proverbs and many psalms.",
+              "sources": [
+                "ct-fanny-crosby"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Student and teacher",
+          "passages": [
+            {
+              "text": "Just before she was 15 she was sent to a new school for the blind in New York. She stayed for 23 years, first as a student and then as a teacher. By 23 she had spoken to Congress. She came to know one president after another.",
+              "sources": [
+                "ct-fanny-crosby"
+              ]
+            },
+            {
+              "text": "In 1858 she married Alexander van Alstine, a former pupil and one of the best organists in the city. He wrote music for many of her hymns.",
+              "sources": [
+                "ct-fanny-crosby"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Thirty-five minutes",
+          "passages": [
+            {
+              "text": "One day a composer hurried in with a new tune. His train was leaving in 35 minutes, and he needed words. He played it on the piano. Your music says “Safe in the Arms of Jesus”, she told him, and wrote the hymn at once. It became one of her most famous.",
+              "sources": [
+                "ct-fanny-crosby"
+              ]
+            },
+            {
+              "text": "She often wrote six or seven in a day, for a dollar or two each. She used made-up names so that hers would not fill the hymn books. When Dwight L. Moody and Ira Sankey began to use her hymns in their missions, the world started to sing them.",
+              "sources": [
+                "ct-fanny-crosby"
+              ]
+            },
+            {
+              "text": "She could write in a grander style if she wished. She chose simple words, because she wanted people to come to faith.",
+              "sources": [
+                "ct-fanny-crosby"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The first face",
+          "passages": [
+            {
+              "text": "A preacher once told her that it was a pity God had not given her sight. She answered that if she could have asked for one thing at birth, it would have been to be born blind. “Because when I get to heaven, the first face that shall ever gladden my sight will be that of my Saviour.”",
+              "sources": [
+                "ct-fanny-crosby"
+              ]
+            },
+            {
+              "text": "She went on writing until she died, a month before she would have been 95.",
+              "sources": [
+                "ct-fanny-crosby"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

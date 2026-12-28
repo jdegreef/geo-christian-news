@@ -1,0 +1,150 @@
+{
+  "kind": "person",
+  "year": 1370,
+  "countries": [
+    "czechia"
+  ],
+  "tradition": "protestant",
+  "photo": "archive/jan-hus-burned",
+  "languages": {
+    "en": {
+      "title": "Jan Hus",
+      "names": [
+        "John Huss",
+        "John Hus"
+      ],
+      "summary": "The Prague preacher who was burned at the stake a hundred years before the Reformation, for putting Scripture above the pope.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Husinec, in the south of today’s Czech Republic",
+          "sources": [
+            "ct-hus"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "6 July 1415, Constance",
+          "sources": [
+            "ct-hus"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Preacher at the Bethlehem Chapel, Prague",
+          "sources": [
+            "ct-hus"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Calling for reform a century before Luther",
+          "sources": [
+            "ct-hus"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The goose",
+          "passages": [
+            {
+              "text": "Hus was the son of poor country people. He shortened his name from that of his village, Husinec. In Czech “hus” means goose, and he and his friends never tired of the joke.",
+              "sources": [
+                "ct-hus"
+              ]
+            },
+            {
+              "text": "He admitted that he had wanted to be a priest for the good living, the clothes and the respect. Then he discovered the Bible, and it changed him.",
+              "sources": [
+                "ct-hus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bethlehem Chapel",
+          "photo": "archive/bethlehem-chapel-prague",
+          "passages": [
+            {
+              "text": "He was ordained in 1401 and became preacher at the Bethlehem Chapel in Prague. It held 3,000 people, and the sermons were in Czech and not in Latin, so that everyone could follow.",
+              "sources": [
+                "ct-hus"
+              ]
+            },
+            {
+              "text": "There he read the books of an English scholar, John Wycliffe. From him Hus learned to trust Scripture above all, and to ask that the clergy live as they taught.",
+              "sources": [
+                "ct-hus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Two popes, then three",
+          "passages": [
+            {
+              "text": "It was a bad time for the church. Rival popes each claimed to rule it, and a council that tried to settle the matter in 1409 ended by adding another.",
+              "sources": [
+                "ct-hus"
+              ]
+            },
+            {
+              "text": "One of them sold indulgences to pay for a war against a rival. Hus was outraged and said so. That cost him the support of the king, who took a share of the money. Prague was put under a ban. As long as Hus preached there, no one could have Communion or a church burial. To spare the city he went away to the countryside, and spent two years writing.",
+              "sources": [
+                "ct-hus"
+              ]
+            },
+            {
+              "text": "In his book on the church he argued that Christ alone is its head, that popes can be wrong, and that to resist a pope who is wrong is to obey Christ.",
+              "sources": [
+                "ct-hus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Constance",
+          "passages": [
+            {
+              "text": "In 1414 a great council met at Constance. The emperor promised Hus that he could travel there and back in safety. Hus went, hoping to be heard. He was arrested soon after he arrived, and held for months in chains.",
+              "sources": [
+                "ct-hus"
+              ]
+            },
+            {
+              "text": "No one wanted a debate. They wanted him to take back his words. He refused, and appealed to Jesus Christ, the only judge who was wholly just.",
+              "sources": [
+                "ct-hus"
+              ]
+            },
+            {
+              "text": "On 6 July 1415 he was led to the cathedral, dressed as a priest, and stripped of the robes one at a time. At the stake he prayed for his enemies. People heard him reciting psalms in the fire. His ashes were thrown into the water, so that nothing would be left to honour.",
+              "sources": [
+                "ct-hus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "After the fire",
+          "passages": [
+            {
+              "text": "The Czechs were furious. For years his followers held off armies sent against them. In the end most made peace, and kept the right to receive both bread and wine at Communion. Others formed the Unity of the Brethren, from which The Moravian Church descends.",
+              "sources": [
+                "ct-hus"
+              ]
+            },
+            {
+              "text": "In 1999 Pope John Paul II said that he deeply regretted the cruel death of Hus, and spoke of his moral courage.",
+              "sources": [
+                "vatican-hus-1999"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

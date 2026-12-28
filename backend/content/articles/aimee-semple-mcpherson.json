@@ -1,0 +1,121 @@
+{
+  "kind": "person",
+  "year": 1890,
+  "countries": [
+    "united-states",
+    "canada"
+  ],
+  "tradition": "pentecostal",
+  "photo": "archive/aimee-semple-mcpherson",
+  "languages": {
+    "en": {
+      "title": "Aimee Semple McPherson",
+      "names": [
+        "Foursquare Church",
+        "Angelus Temple"
+      ],
+      "summary": "The young widow from Canada who became the most famous preacher in America, and vanished for a month.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "October 1890, Ontario, Canada",
+          "sources": [
+            "ct-mcpherson"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Angelus Temple, Los Angeles, from 1923",
+          "sources": [
+            "ct-mcpherson"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The International Church of the Foursquare Gospel",
+          "sources": [
+            "ct-mcpherson"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Now will you go?",
+          "passages": [
+            {
+              "text": "Aimee Kennedy’s mother belonged to the Salvation Army. As a teenager Aimee heard a Pentecostal preacher, Robert Semple, came to share his faith and married him. He died two years later. She married again, to Harold McPherson, but it did not last.",
+              "sources": [
+                "ct-mcpherson"
+              ]
+            },
+            {
+              "text": "In 1913 she lay in hospital, close to death. She heard a voice ask, “Now will you go?” She took it as a choice between dying and preaching. She said yes to preaching, and the pain left her.",
+              "sources": [
+                "ct-mcpherson"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sister",
+          "photo": "archive/angelus-temple-1942",
+          "passages": [
+            {
+              "text": "She drove about in a car painted with Bible verses, and crowds began to come. By 1920 the largest halls in America were too small. She prayed for the sick, who were brought in on stretchers.",
+              "sources": [
+                "ct-mcpherson"
+              ]
+            },
+            {
+              "text": "On the first day of 1923 she opened Angelus Temple in Los Angeles, with room for 5,300. A year later it had its own radio station. Her sermons were shows, with costumes and bands, not far from Hollywood. People called her Sister.",
+              "sources": [
+                "ct-mcpherson"
+              ]
+            },
+            {
+              "text": "She went into bars and red-light districts and told the women there that she loved them. She preached Jesus as Saviour, healer, baptiser with the Holy Spirit and coming king. These are the four sides of the “foursquare gospel”.",
+              "sources": [
+                "ct-mcpherson"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The missing month",
+          "passages": [
+            {
+              "text": "In May 1926 she went for a swim and did not come back. Thousands searched the beach, and a memorial service was held. Three days after it she turned up in Arizona. She said that she had been kidnapped and had got away.",
+              "sources": [
+                "ct-mcpherson"
+              ]
+            },
+            {
+              "text": "Some officials did not believe her. The case against her was dropped, and nobody has ever settled what happened. The press was never so kind to her again.",
+              "sources": [
+                "ct-mcpherson"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bread",
+          "passages": [
+            {
+              "text": "When hard times came in the 1930s, her church gave food and clothes to anyone who asked, with no questions.",
+              "sources": [
+                "ct-mcpherson"
+              ]
+            },
+            {
+              "text": "In 1944 she preached to 10,000 people, and died the next day of kidney failure and the medicines that she was taking. The church that she founded now has some two million members around the world.",
+              "sources": [
+                "ct-mcpherson"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

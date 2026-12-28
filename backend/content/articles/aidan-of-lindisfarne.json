@@ -1,0 +1,144 @@
+{
+  "kind": "person",
+  "year": 600,
+  "countries": [
+    "united-kingdom",
+    "ireland"
+  ],
+  "tradition": "",
+  "photo": "archive/lindisfarne-priory",
+  "languages": {
+    "en": {
+      "title": "Aidan of Lindisfarne",
+      "names": [
+        "Saint Aidan"
+      ],
+      "summary": "The gentle monk who walked through the north of England, gave away a king’s horse, and won a kingdom for Christ.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Came to Northumbria",
+          "text": "635",
+          "sources": [
+            "bede-book-3"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "31 August 651",
+          "sources": [
+            "bede-book-3"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "First bishop of Lindisfarne",
+          "sources": [
+            "bede-book-3"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Bringing the faith to the north of England",
+          "sources": [
+            "bede-book-3",
+            "ct-celtic"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Milk before meat",
+          "passages": [
+            {
+              "text": "Oswald, king of Northumbria, had become a Christian among the monks of Iona, the monastery that Columba founded. When he won his throne he asked them for a teacher.",
+              "sources": [
+                "bede-book-3"
+              ]
+            },
+            {
+              "text": "The first man they sent was stern, and he soon came home. The English were stubborn savages, he said, and no one could do anything with them.",
+              "sources": [
+                "bede-book-3"
+              ]
+            },
+            {
+              "text": "One of the monks spoke up. Perhaps, brother, he said, you were too hard on them. You might have begun with milk, and given them solid food later. Everyone turned to look at him. They saw that they had found the right man, and they sent him. His name was Aidan.",
+              "sources": [
+                "bede-book-3"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The island",
+          "passages": [
+            {
+              "text": "Oswald gave him Lindisfarne, off the coast of Northumberland. Twice a day the tide comes in and makes it an island. Twice a day it goes out, and people can walk across.",
+              "sources": [
+                "bede-book-3"
+              ]
+            },
+            {
+              "text": "Aidan did not speak English well. So the king, who had learned his language in exile, stood beside him and put his sermons into English for the nobles. Bede calls it a delightful sight.",
+              "sources": [
+                "bede-book-3"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "On foot",
+          "passages": [
+            {
+              "text": "Aidan walked everywhere. That way he could talk to anyone he met, rich or poor. If they did not believe, he invited them to. If they did, he encouraged them.",
+              "sources": [
+                "bede-book-3"
+              ]
+            },
+            {
+              "text": "His companions had to read the Scriptures or learn psalms on the road. When rich people gave him money he passed it to the poor, or used it to buy the freedom of people who had been sold as slaves. Some of them he taught, and later ordained as priests.",
+              "sources": [
+                "bede-book-3"
+              ]
+            },
+            {
+              "text": "Bede disagreed with him about the date of Easter, and said so more than once. But he wrote that the best thing about Aidan’s teaching was that he lived it.",
+              "sources": [
+                "bede-book-3"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The king’s horse",
+          "passages": [
+            {
+              "text": "A later king, Oswin, gave him a fine horse for the times when he had to ride. Soon afterwards Aidan met a beggar and gave him the horse, saddle and all. The king was hurt. Was there not some cheaper horse that would have done? Aidan asked whether the foal of a mare was dearer to him than a child of God.",
+              "sources": [
+                "bede-book-3"
+              ]
+            },
+            {
+              "text": "The king stood by the fire and thought about it. Then he took off his sword, knelt, and asked to be forgiven. Aidan wept. He had never seen so humble a king, he said, and such a man would not be left on earth for long. Oswin was soon killed, and Aidan died twelve days after him.",
+              "sources": [
+                "bede-book-3"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he left",
+          "passages": [
+            {
+              "text": "Aidan had started a school on Lindisfarne. Its pupils carried on his work through much of England.",
+              "sources": [
+                "ct-celtic"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

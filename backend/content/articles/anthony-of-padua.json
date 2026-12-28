@@ -1,0 +1,132 @@
+{
+  "kind": "person",
+  "year": 1195,
+  "countries": [
+    "portugal",
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/anthony-of-padua",
+  "languages": {
+    "en": {
+      "title": "Anthony of Padua",
+      "names": [
+        "Saint Anthony of Padua"
+      ],
+      "summary": "The Portuguese friar who hoped to die in Morocco, and became the best loved preacher in Italy.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1195, Lisbon",
+          "sources": [
+            "vatican-anthony-padua"
+          ]
+        },
+        {
+          "label": "Joined the Franciscans",
+          "text": "1220",
+          "sources": [
+            "vatican-anthony-padua"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "13 June 1231, Padua",
+          "sources": [
+            "vatican-anthony-padua"
+          ]
+        },
+        {
+          "label": "Made a saint",
+          "text": "1232",
+          "sources": [
+            "vatican-anthony-padua"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Fernando",
+          "passages": [
+            {
+              "text": "His name was Fernando, and he came from a noble family in Lisbon. He joined an old religious order and studied the Bible at Coimbra.",
+              "sources": [
+                "vatican-anthony-padua"
+              ]
+            },
+            {
+              "text": "In 1220 the bodies of five Franciscans were brought there. They had gone to Morocco to preach, and had been killed. Fernando wanted to be like them. He left his order, became a Franciscan and took the name Anthony.",
+              "sources": [
+                "vatican-anthony-padua"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A plan that failed",
+          "passages": [
+            {
+              "text": "He set out for Morocco to give his life. He fell ill there and had to leave, and he ended up in Italy. In 1221 he was at the great meeting of friars in Assisi, and met Francis himself. Then he went to live in a small house at Forlì, where nobody knew what he could do.",
+              "sources": [
+                "vatican-anthony-padua"
+              ]
+            },
+            {
+              "text": "One day some priests were to be ordained, and he was asked, almost by chance, to say a few words. Everyone was astonished. From that day on he was sent out to preach.",
+              "sources": [
+                "vatican-anthony-padua"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The teacher",
+          "passages": [
+            {
+              "text": "He preached all over northern Italy and in France, and many who had left the church came back. He was also perhaps the first to teach theology to the Franciscans. Francis gave him leave in a short letter. I would like you to teach the brothers, he wrote.",
+              "sources": [
+                "vatican-anthony-padua"
+              ]
+            },
+            {
+              "text": "In his sermons he spoke of prayer as talking gently with someone you love. Love is the soul of faith, he wrote. Without it, faith dies. He told the rich to think of the poor.",
+              "sources": [
+                "vatican-anthony-padua"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Padua",
+          "passages": [
+            {
+              "text": "He made his home at last near Padua, and died there when he was about 36. He was declared a saint within a year. Few have been so quick. In 1946 he was named a doctor of the church, one of its great teachers.",
+              "sources": [
+                "vatican-anthony-padua"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The saint of ordinary people",
+          "passages": [
+            {
+              "text": "Anthony became one of the best loved of all Catholic saints. Africans took him to their hearts as well. In Kongo, around 1700, Kimpa Vita said that his spirit had come to live in her, and called her people together in his name.",
+              "sources": [
+                "vatican-anthony-padua",
+                "dacb-kimpa"
+              ]
+            },
+            {
+              "text": "The Franciscan way of thinking that he began was carried on by Bonaventure.",
+              "sources": [
+                "vatican-anthony-padua"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

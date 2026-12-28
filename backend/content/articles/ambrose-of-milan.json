@@ -1,0 +1,143 @@
+{
+  "kind": "person",
+  "year": 339,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "",
+  "photo": "archive/ambrose-of-milan",
+  "languages": {
+    "en": {
+      "title": "Ambrose of Milan",
+      "names": [
+        "Ambrose",
+        "Saint Ambrose"
+      ],
+      "summary": "The governor who was made bishop against his will, and then told an emperor to repent.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Role",
+          "text": "Bishop of Milan for more than 23 years",
+          "sources": [
+            "ct-ambrose"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "April 397, in Milan",
+          "sources": [
+            "vatican-ambrose"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Hymns, and facing down emperors",
+          "sources": [
+            "ct-ambrose"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Bishop by surprise",
+          "passages": [
+            {
+              "text": "Ambrose was the Roman governor in northern Italy. When the bishop of Milan died, two parties in the church were ready to fight over who came next. Ambrose went to keep the peace. To his alarm, both sides began to shout for him.",
+              "sources": [
+                "ct-ambrose"
+              ]
+            },
+            {
+              "text": "He was not even baptised. He tried to refuse, and was held under arrest until he agreed.",
+              "sources": [
+                "ct-ambrose"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A bishop and an emperor",
+          "passages": [
+            {
+              "text": "In 390 a riot in Thessalonica killed the governor. In revenge the emperor Theodosius had the townspeople called to the races, locked the gates and sent in soldiers. Some 7,000 people died.",
+              "sources": [
+                "ct-ambrose"
+              ]
+            },
+            {
+              "text": "Ambrose wrote to him that he grieved to see that the death of so many innocent people was no grief to the emperor. He would not admit him to worship until he had repented in public. The emperor did so.",
+              "sources": [
+                "ct-ambrose"
+              ]
+            },
+            {
+              "text": "It was a turning point. The most powerful man in the world had been told that he was in the church and not above it.",
+              "sources": [
+                "ct-ambrose"
+              ]
+            },
+            {
+              "text": "Ambrose did not always use his influence well. When a synagogue was burned, and a bishop was said to be behind it, he pressed the same emperor not to make the bishop rebuild it.",
+              "sources": [
+                "ccel-ambrose-synagogue"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Songs for the people",
+          "passages": [
+            {
+              "text": "He brought to Milan the custom of the whole congregation singing hymns, and wrote some himself. His enemies said that he had bewitched the people with them. From Milan, hymn singing spread through the churches of the West.",
+              "sources": [
+                "ct-ambrose"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The preacher and his books",
+          "passages": [
+            {
+              "text": "He had been trained as a lawyer, and he came to the Bible late. He taught himself by reading, Greek writers above all, and passed on what he learned in his sermons. Origen of Alexandria taught him how to read the Old Testament, and he passed that on to the Latin West.",
+              "sources": [
+                "ct-ambrose",
+                "vatican-ambrose"
+              ]
+            },
+            {
+              "text": "He would not hand over a church in Milan to the Arians, who denied that Christ is fully God, though the court demanded it.",
+              "sources": [
+                "ct-ambrose"
+              ]
+            },
+            {
+              "text": "A saying about visitors is often traced to advice he gave: when you are in Rome, live as the Romans do.",
+              "sources": [
+                "ct-ambrose"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The professor in the crowd",
+          "passages": [
+            {
+              "text": "In 384 a brilliant and restless teacher from Africa came to Milan and went to hear the bishop preach, mostly for his style. Augustine of Hippo was moved by what he heard, and Ambrose baptised him.",
+              "sources": [
+                "ct-ambrose"
+              ]
+            },
+            {
+              "text": "On the evening before he died, Ambrose lay with his arms spread like a cross, moving his lips in prayer.",
+              "sources": [
+                "vatican-ambrose"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

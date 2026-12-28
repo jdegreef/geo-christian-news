@@ -1,0 +1,136 @@
+{
+  "kind": "person",
+  "year": 1782,
+  "countries": [
+    "china",
+    "united-kingdom"
+  ],
+  "tradition": "protestant",
+  "photo": "archive/robert-morrison",
+  "languages": {
+    "en": {
+      "title": "Robert Morrison",
+      "summary": "The bootmaker’s apprentice who was the first Protestant missionary in China, and gave it a Bible and a dictionary.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1782, Northumberland, England",
+          "sources": [
+            "bu-morrison"
+          ]
+        },
+        {
+          "label": "Reached China",
+          "text": "1807",
+          "sources": [
+            "bu-morrison"
+          ]
+        },
+        {
+          "label": "Bible finished",
+          "text": "1819, with William Milne",
+          "sources": [
+            "bu-morrison"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1834, Canton",
+          "sources": [
+            "bu-morrison"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Wood and books",
+          "passages": [
+            {
+              "text": "Robert Morrison had little schooling. His father made the wooden forms on which boots are shaped, and he learned the same trade. When his mother died he decided to prepare for mission work. The London Missionary Society chose him for China, and he studied medicine, astronomy and Chinese in London.",
+              "sources": [
+                "bu-morrison"
+              ]
+            },
+            {
+              "text": "He sailed in 1807, by way of America.",
+              "sources": [
+                "bu-morrison"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A country that did not want him",
+          "passages": [
+            {
+              "text": "The Chinese government did not want its people to mix with foreigners. Morrison found a way to stay. In 1809, on the same day that he married Mary Morton in Macao, he became a translator for the East India Company. The Company gave him a wage and a right to be there.",
+              "sources": [
+                "bu-morrison"
+              ]
+            },
+            {
+              "text": "It also tied his mission to a trading company that worked for its own profit. He did his translating for the Company by day, and his own when he could.",
+              "sources": [
+                "bu-morrison"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Words",
+          "passages": [
+            {
+              "text": "The New Testament in Chinese was published in 1814. The officials were hostile, and the Company grew nervous, but kept him. Then he and his friend William Milne went on to the Old Testament. The whole Bible was finished in 1819.",
+              "sources": [
+                "bu-morrison"
+              ]
+            },
+            {
+              "text": "He did not think that it was perfect. It was a first step, he said, and others would do better.",
+              "sources": [
+                "bu-morrison"
+              ]
+            },
+            {
+              "text": "His greatest work was a Chinese and English dictionary in three volumes, which came out between 1815 and 1823.",
+              "sources": [
+                "bu-morrison"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The books he brought home",
+          "passages": [
+            {
+              "text": "In 1818 he and Milne founded the Anglo-Chinese College at Malacca. When he went back to Britain in 1823 he took several thousand Chinese books with him. In the end they went to University College, London.",
+              "sources": [
+                "bu-morrison"
+              ]
+            },
+            {
+              "text": "He returned to Canton in 1826, and died there eight years later.",
+              "sources": [
+                "bu-morrison"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Who came before",
+          "passages": [
+            {
+              "text": "He was the first Protestant missionary to live in China, but there had been Christians there long before. Matteo Ricci had reached Beijing two centuries earlier. After Morrison came many more, among them Hudson Taylor and Lottie Moon.",
+              "sources": [
+                "bu-morrison",
+                "vatican-ricci",
+                "bu-moon"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

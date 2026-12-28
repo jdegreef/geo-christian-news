@@ -1,0 +1,111 @@
+{
+  "kind": "person",
+  "year": 1810,
+  "countries": [
+    "madagascar"
+  ],
+  "tradition": "protestant",
+  "photo": "archive/ambohipotsy-church",
+  "languages": {
+    "en": {
+      "title": "Rasalama",
+      "summary": "The first Christian martyr of Madagascar, who sang on the way to her death.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Baptised",
+          "text": "May 1831",
+          "sources": [
+            "dacb-rasalama"
+          ]
+        },
+        {
+          "label": "Killed",
+          "text": "14 August 1837, Antananarivo",
+          "sources": [
+            "dacb-rasalama"
+          ]
+        },
+        {
+          "label": "Remembered at",
+          "text": "The memorial church at Ambohipotsy",
+          "sources": [
+            "dacb-rasalama"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The first schools",
+          "passages": [
+            {
+              "text": "In the 1820s King Radama let missionaries from the London Missionary Society open schools in Madagascar. The first were two Welshmen, David Jones and David Griffiths. They began to translate the Bible as well. Rasalama was probably one of the first pupils in the village schools.",
+              "sources": [
+                "dacb-griffiths",
+                "dacb-rasalama"
+              ]
+            },
+            {
+              "text": "Her family moved to the edge of the capital, and she joined the Christians who met near the royal palace. In May 1831 she was baptised. On 5 June she shared in the Lord’s Supper at Ambatonakanga, the first church in the land.",
+              "sources": [
+                "dacb-rasalama"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The queen says no",
+          "passages": [
+            {
+              "text": "Radama had died, and Queen Ranavalona I had a different mind. In 1835 she declared Christianity against the law. The missionaries had to leave. That same year the Bible had come out in Malagasy, one of the first printed in any African language.",
+              "sources": [
+                "dacb-rasalama",
+                "dacb-griffiths"
+              ]
+            },
+            {
+              "text": "Rasalama hid too, in a cave near her house. It was found. In July 1837 she was arrested and given to a man of the court as a slave.",
+              "sources": [
+                "dacb-rasalama"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sunday",
+          "passages": [
+            {
+              "text": "She worked for him and bore his bad treatment patiently. But she would not work on a Sunday. When he was angry she told him what she believed. For that she was sentenced to death as a rebel against the queen.",
+              "sources": [
+                "dacb-rasalama"
+              ]
+            },
+            {
+              "text": "She spent her last night in irons. On 14 August she was led through the city to Ambohipotsy, and all the way she prayed and sang hymns. People in Madagascar still tell of that walk. There she was speared, and her body was left unburied.",
+              "sources": [
+                "dacb-rasalama"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Thirty years on",
+          "passages": [
+            {
+              "text": "In the years of persecution Christians met in secret. One who came to the secret meetings was a girl of the royal family. In 1868 she became Queen Ranavalona II, already a Christian, and prayed with pastors who had come through the persecution on the night before she was crowned.",
+              "sources": [
+                "dacb-ranavalona"
+              ]
+            },
+            {
+              "text": "A church now stands on the spot where Rasalama died.",
+              "sources": [
+                "dacb-rasalama"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

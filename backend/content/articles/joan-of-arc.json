@@ -1,0 +1,161 @@
+{
+  "kind": "person",
+  "year": 1412,
+  "countries": [
+    "france"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/joan-of-arc",
+  "languages": {
+    "en": {
+      "title": "Joan of Arc",
+      "summary": "The farmer’s daughter who led an army at 17, was burned by a church court at 19, and was later named a saint.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1412, Domrémy, France",
+          "sources": [
+            "vatican-joan"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "30 May 1431, Rouen",
+          "sources": [
+            "vatican-joan"
+          ]
+        },
+        {
+          "label": "Verdict overturned",
+          "text": "7 July 1456",
+          "sources": [
+            "vatican-joan"
+          ]
+        },
+        {
+          "label": "Named a saint",
+          "text": "1920",
+          "sources": [
+            "vatican-joan"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Lifting the siege of Orléans",
+          "sources": [
+            "vatican-joan"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A voice in the garden",
+          "passages": [
+            {
+              "text": "Joan’s parents were farmers in Domrémy, a village on the edge of France. She never learned to read or write. She could sew and spin, she told her judges, as well as any woman in Rouen.",
+              "sources": [
+                "vatican-joan",
+                "joan-trial"
+              ]
+            },
+            {
+              "text": "At 13 she began to hear a voice that she believed came from God. She said later that Saint Catherine and Saint Margaret also spoke to her. France and England had been at war for longer than anyone could remember, and the voices told her to go to the help of the king.",
+              "sources": [
+                "joan-trial",
+                "vatican-joan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A year of action",
+          "photo": "archive/joan-of-arc-in-battle",
+          "passages": [
+            {
+              "text": "Early in 1429, aged 17, she got through to the heir to the French throne. He had her questioned by scholars, who found nothing wrong in her.",
+              "sources": [
+                "vatican-joan"
+              ]
+            },
+            {
+              "text": "In March she sent the English a letter that offered peace if they would go home. They refused. She went with the army to Orléans, and on 8 May the siege was broken. In July she stood by as Charles VII was crowned at Reims.",
+              "sources": [
+                "vatican-joan"
+              ]
+            },
+            {
+              "text": "Soldiers who had lived alongside her spoke of her courage and goodness. She called herself simply the Maid.",
+              "sources": [
+                "vatican-joan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The trial",
+          "passages": [
+            {
+              "text": "In May 1430 she was captured, and in December was taken to Rouen, which the English held. A bishop, Pierre Cauchon, put her on trial for her faith. The questioning went on for months.",
+              "sources": [
+                "vatican-joan"
+              ]
+            },
+            {
+              "text": "We still have the record. The judges asked whether she was in God’s grace. It was hard to give a safe reply, for yes could sound proud, and no could sound guilty. She answered that if she was not, she hoped God would put her there, and if she was, she hoped he would keep her there.",
+              "sources": [
+                "vatican-joan",
+                "joan-trial"
+              ]
+            },
+            {
+              "text": "She asked for her case to go to the pope. The court refused.",
+              "sources": [
+                "vatican-joan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The market square",
+          "passages": [
+            {
+              "text": "On the morning of 30 May 1431 she was given Communion and led out to be burned. She asked a priest to hold up a cross where she could see it. She died looking at it, and calling out the name of Jesus. She was 19.",
+              "sources": [
+                "vatican-joan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The second trial",
+          "passages": [
+            {
+              "text": "About 25 years later a new court, opened under the pope’s authority, heard some 120 witnesses who had known her. In 1456 it declared that the first verdict was worthless.",
+              "sources": [
+                "vatican-joan"
+              ]
+            },
+            {
+              "text": "In 1920 the church named her a saint.",
+              "sources": [
+                "vatican-joan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How she is remembered",
+          "passages": [
+            {
+              "text": "She has been claimed by many causes. Pope Benedict XVI set her beside Catherine of Siena, as two lay women who lived out their faith in the middle of the troubles of their time. He also said plainly that her judges were men of the church who could not see what was in front of them.",
+              "sources": [
+                "vatican-joan"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "kind": "person",
+  "year": 1848,
+  "countries": [
+    "madagascar"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/antananarivo-cathedral",
+  "languages": {
+    "en": {
+      "title": "Victoire Rasoamanarivo",
+      "summary": "The great lady of Madagascar who kept the Catholic church alive when all its priests were gone.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Baptised",
+          "text": "1863",
+          "sources": [
+            "dacb-rasoamanarivo"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Protecting the church, 1883 to 1885",
+          "sources": [
+            "dacb-rasoamanarivo"
+          ]
+        },
+        {
+          "label": "Beatified",
+          "text": "30 April 1989",
+          "sources": [
+            "dacb-rasoamanarivo"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The girl who would not change schools",
+          "passages": [
+            {
+              "text": "Victoire Rasoamanarivo was born into the richest and most powerful family in Madagascar. In 1861 the first Catholic school for girls opened, and she was sent to it.",
+              "sources": [
+                "dacb-rasoamanarivo"
+              ]
+            },
+            {
+              "text": "Then her family tried to move her to a Protestant school. She had grown fond of the nuns and refused. In 1863 she was baptised and given the name Victoire.",
+              "sources": [
+                "dacb-rasoamanarivo"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "An unhappy marriage",
+          "passages": [
+            {
+              "text": "In 1864 she was married to a cousin, as her family wished. It was not a happy marriage. He liked the amusements of the court. She got up before dawn to go to Mass, led a society of Catholic women and gave to the poor. She stayed at court because it was her duty.",
+              "sources": [
+                "dacb-rasoamanarivo"
+              ]
+            },
+            {
+              "text": "The land around her was changing quickly. Queen Ranavalona II, who came to the throne in 1868, was a Protestant. So was the prime minister, who was Victoire’s uncle and the father of her husband.",
+              "sources": [
+                "dacb-rasoamanarivo",
+                "dacb-ranavalona"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Without priests",
+          "passages": [
+            {
+              "text": "In 1883 war broke out between France and Madagascar. The Catholic missionaries were French, and they had to go.",
+              "sources": [
+                "dacb-rasoamanarivo"
+              ]
+            },
+            {
+              "text": "The priests left the church in her care. She was devout, and she was close to the men in power. With her behind them, a union of Catholics led by Paul Rafiringa kept the church together for two years without a single priest from abroad.",
+              "sources": [
+                "dacb-rasoamanarivo"
+              ]
+            },
+            {
+              "text": "When the missionaries returned in 1885, they found a living church, and called her its guardian.",
+              "sources": [
+                "dacb-rasoamanarivo"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Her last years",
+          "passages": [
+            {
+              "text": "She was often ill, but she went on helping the poor until she died. She lies in a chapel in front of the Catholic cathedral in Antananarivo.",
+              "sources": [
+                "dacb-rasoamanarivo"
+              ]
+            },
+            {
+              "text": "On 30 April 1989 Pope John Paul II came to Madagascar and declared her blessed.",
+              "sources": [
+                "dacb-rasoamanarivo"
+              ]
+            },
+            {
+              "text": "The island also remembers Rasalama, a Protestant, who died for her faith half a century earlier. One gave her life, and the other gave her years.",
+              "sources": [
+                "dacb-rasoamanarivo",
+                "dacb-rasalama"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

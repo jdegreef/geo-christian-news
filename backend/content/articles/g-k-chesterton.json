@@ -1,0 +1,132 @@
+{
+  "kind": "person",
+  "year": 1874,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/g-k-chesterton",
+  "languages": {
+    "en": {
+      "title": "G. K. Chesterton",
+      "names": [
+        "Chesterton",
+        "Father Brown"
+      ],
+      "summary": "The large and cheerful journalist who made people laugh, and then made them think about God.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1874, London",
+          "sources": [
+            "ct-chesterton"
+          ]
+        },
+        {
+          "label": "Became a Catholic",
+          "text": "1922",
+          "sources": [
+            "ct-chesterton"
+          ]
+        },
+        {
+          "label": "Wrote",
+          "text": "70 books and hundreds of newspaper columns",
+          "sources": [
+            "ct-chesterton"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1936",
+          "sources": [
+            "ct-chesterton"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "No sideways",
+          "passages": [
+            {
+              "text": "G. K. Chesterton was a very big man, and he joked about it before anyone else could. Once he was stuck in the door of a car. He would have tried to get out sideways, he said, but “I have no sideways.”",
+              "sources": [
+                "ct-chesterton"
+              ]
+            },
+            {
+              "text": "He was also famous for losing his way. He once sent his wife a telegram. “Am at Market Harborough. Where ought I to be?” She answered: “Home.”",
+              "sources": [
+                "ct-chesterton"
+              ]
+            },
+            {
+              "text": "At school people had taken him for slow. He wanted to be an artist, and he drew all his life.",
+              "sources": [
+                "ct-chesterton"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Serious jokes",
+          "passages": [
+            {
+              "text": "He liked to turn a common saying on its head. “Anything worth doing is worth doing badly,” he wrote. Critics praised his clever paradoxes until they found out that he meant them. What can one joke about, he asked, if not serious things?",
+              "sources": [
+                "ct-chesterton"
+              ]
+            },
+            {
+              "text": "With books such as Orthodoxy in 1908 and The Everlasting Man in 1925 he defended the Christian faith, at a time when many clever people thought that it was finished. He argued with them in public for years, and stayed friends with them. H. G. Wells was one.",
+              "sources": [
+                "ct-chesterton"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Father Brown",
+          "passages": [
+            {
+              "text": "He once asked a priest in Yorkshire about some ugly questions of crime, and was surprised by how much the quiet man knew of evil. Out of that came Father Brown, the little priest who solves murders because he understands sinners. The stories are his best known work.",
+              "sources": [
+                "ct-chesterton"
+              ]
+            },
+            {
+              "text": "In 1922 he left the Church of England and became a Catholic. It was the only church, he said, that dared to go down with him into the depths of himself.",
+              "sources": [
+                "ct-chesterton"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Whom he moved",
+          "passages": [
+            {
+              "text": "His books did much to bring C. S. Lewis to faith, and Lewis learned from his playful style. Gandhi was stirred by one of his essays on India.",
+              "sources": [
+                "ct-chesterton"
+              ]
+            },
+            {
+              "text": "The poet T. S. Eliot said that he did more than any man of his time to keep the Christian minority alive in the modern world.",
+              "sources": [
+                "ct-chesterton"
+              ]
+            },
+            {
+              "text": "He has been called a master without a masterpiece, because no single book of his stands above the rest. He also took some jabs at Puritans and the Reformation. Protestants have gone on reading him all the same.",
+              "sources": [
+                "ct-chesterton"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

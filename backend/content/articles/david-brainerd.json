@@ -1,0 +1,118 @@
+{
+  "kind": "person",
+  "year": 1718,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/david-brainerd",
+  "languages": {
+    "en": {
+      "title": "David Brainerd",
+      "summary": "The student who was thrown out of Yale, and whose sad and honest diary sent others across the world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1718, Haddam, Connecticut",
+          "sources": [
+            "bu-brainerd"
+          ]
+        },
+        {
+          "label": "Worked among",
+          "text": "The Delaware and other native peoples, 1743 to 1747",
+          "sources": [
+            "bu-brainerd"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "October 1747, at the home of Jonathan Edwards",
+          "sources": [
+            "bu-brainerd"
+          ]
+        },
+        {
+          "label": "Remembered for",
+          "text": "His diary",
+          "sources": [
+            "bu-brainerd"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "No more grace than a chair",
+          "passages": [
+            {
+              "text": "David Brainerd lost his parents early, and thought much about how short life is. He was given to deep sadness, broken by moments of joy in God.",
+              "sources": [
+                "bu-brainerd"
+              ]
+            },
+            {
+              "text": "He went to Yale to become a minister. In his first year he began to show signs of tuberculosis. Then George Whitefield and others came preaching, and many students were set on fire. The college was not pleased. In 1741 Brainerd was heard to say that one of the tutors had no more grace than a chair. He would not confess his fault in public, and he was expelled.",
+              "sources": [
+                "bu-brainerd"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In the woods",
+          "passages": [
+            {
+              "text": "He was barred from the ministry, but he preached wherever he was asked. Then a Scottish society sent him to the native peoples. He learned from another missionary, was ordained in 1744, and worked in New York, Pennsylvania and New Jersey.",
+              "sources": [
+                "bu-brainerd"
+              ]
+            },
+            {
+              "text": "Life was hard, and he was ill and often in despair. Then, among the Delaware people in New Jersey, there was a revival. He printed his journal of it.",
+              "sources": [
+                "bu-brainerd"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The end, at twenty-nine",
+          "passages": [
+            {
+              "text": "In 1747 he was too weak to go on. He went to Northampton, to the house of his friend Jonathan Edwards, and died there that October.",
+              "sources": [
+                "bu-brainerd"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A book that travelled",
+          "passages": [
+            {
+              "text": "Two years later Edwards published his life, taken mostly from his diaries. He cut out many of the darkest pages, because he wanted to show a model of a holy life.",
+              "sources": [
+                "bu-brainerd"
+              ]
+            },
+            {
+              "text": "The book has been printed again and again. It moved Henry Martyn to give up the law and go to India. We now know more than Edwards let his readers see. The model missionary was also a man who suffered from deep sadness.",
+              "sources": [
+                "bu-brainerd",
+                "bu-martyn"
+              ]
+            },
+            {
+              "text": "He was not the first. John Eliot had worked among the native peoples of New England a hundred years before.",
+              "sources": [
+                "bu-brainerd",
+                "ct-eliot"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

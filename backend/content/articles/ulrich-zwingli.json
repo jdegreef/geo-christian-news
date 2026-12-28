@@ -1,0 +1,142 @@
+{
+  "kind": "person",
+  "year": 1484,
+  "countries": [
+    "switzerland"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/ulrich-zwingli",
+  "languages": {
+    "en": {
+      "title": "Ulrich Zwingli",
+      "names": [
+        "Huldrych Zwingli"
+      ],
+      "summary": "The Zurich preacher who began the Swiss Reformation, quarrelled with Luther over the Lord’s Supper, and died on a battlefield.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "In the Toggenburg valley in the Alps, to a farming family",
+          "sources": [
+            "ct-zwingli"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1531, in battle",
+          "sources": [
+            "ct-zwingli"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Chief preacher of Zurich",
+          "sources": [
+            "ct-zwingli"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Bringing the Reformation to Switzerland",
+          "sources": [
+            "ct-zwingli"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A priest who read",
+          "passages": [
+            {
+              "text": "Zwingli was a farmer’s son from the mountains, and never lost his love for them. He once put a line of Psalm 23 as resting in the beautiful Alps.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            },
+            {
+              "text": "He became parish priest of Glarus in 1506. Many priests of his day hardly knew the Bible. The thought of answering to God for his people weighed on him, and it drove him to read. When Erasmus published the New Testament in Greek, Zwingli bought it, taught himself the language and learned long passages by heart.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sausages in Lent",
+          "passages": [
+            {
+              "text": "In 1519 he began to preach regularly from the New Testament. In Lent 1522, when meat was forbidden, sausages were eaten openly, and Zwingli wrote against the rule of fasting.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            },
+            {
+              "text": "He had also struggled with the rule that priests must not marry, and admitted to an affair when he was young. In 1522 he married in secret. In 1524 he did so openly, and said that every pastor had the right.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The council decides",
+          "passages": [
+            {
+              "text": "In January 1523 he stood before the city council with 67 short statements. The first said that anyone who claims the gospel needs the church’s approval is in error. The council told him to go on preaching.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            },
+            {
+              "text": "Change came quickly. Images of Jesus, Mary and the saints were removed from the churches. In 1525 the Mass was replaced with a plain service, in which the bread and wine were taken as a memorial of Christ’s death.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            },
+            {
+              "text": "He compared the word of God to the Rhine. You can dam it for a while, he said, but you cannot stop it.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Face to face with Luther",
+          "photo": "archive/marburg-colloquy",
+          "passages": [
+            {
+              "text": "In 1529 the German and Swiss reformers met in the castle at Marburg, hoping to unite. They agreed on fourteen points out of fifteen. The last was the Lord’s Supper. Martin Luther insisted that Christ’s body is truly there. Zwingli could not accept it. They parted with hard words, and the two streams of the Reformation went their own ways.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The battlefield",
+          "passages": [
+            {
+              "text": "Switzerland was dividing into Protestant and Catholic lands. Two years after Marburg, Zwingli was killed while defending Zurich against Catholic forces. The Reformation spread no further in German-speaking Switzerland, but Zurich stayed Protestant under his successor, Heinrich Bullinger.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he left",
+          "passages": [
+            {
+              "text": "Reformed churches trace their beginnings to the French and Swiss reformers, above all to Zwingli, Bullinger and John Calvin. Their worship is usually plain and orderly, with weight on the sermon.",
+              "sources": [
+                "wcc-reformed-family"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "kind": "person",
+  "year": 1829,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "",
+  "photo": "archive/catherine-booth",
+  "languages": {
+    "en": {
+      "title": "Catherine Booth",
+      "summary": "The mother of the Salvation Army, who argued that women may preach, and then showed that they can.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Husband",
+          "text": "William Booth",
+          "sources": [
+            "ct-catherine-booth"
+          ]
+        },
+        {
+          "label": "Children",
+          "text": "Eight",
+          "sources": [
+            "ct-catherine-booth"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Helping to found the Salvation Army",
+          "sources": [
+            "ct-catherine-booth"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A girl in bed with books",
+          "passages": [
+            {
+              "text": "As a girl Catherine Mumford had a curved spine, and had to lie in bed for months. She read everything she could, John Wesley above all. She became sure of her faith, and began to wonder if God wanted her to speak.",
+              "sources": [
+                "ct-catherine-booth"
+              ]
+            },
+            {
+              "text": "She met William Booth, and they were married in 1855. She told him what she thought about women preaching. He would not stop a woman from doing it, he said, but he would not encourage one to begin.",
+              "sources": [
+                "ct-catherine-booth",
+                "ct-william-booth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The argument",
+          "passages": [
+            {
+              "text": "When the American Phoebe Palmer was attacked for preaching, Catherine wrote a small book to defend her. She did not argue from the ideas of the day. She argued from the Bible. Sin had put women under men. Christ had come to undo what sin had done. In him men and women are one.",
+              "sources": [
+                "ct-catherine-booth"
+              ]
+            },
+            {
+              "text": "The Word and the Spirit cannot contradict each other, she wrote. If God’s Spirit moves women to speak, then people must have misread the passage that seems to forbid it.",
+              "sources": [
+                "ct-catherine-booth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In the pulpit",
+          "passages": [
+            {
+              "text": "In 1860 she preached for the first time herself. She was shy, and had refused even to speak to a small meeting in a cottage. That Sunday she walked up to her husband at the front of the chapel and said, “I want to say a word!” He was so surprised that he could only tell the people so and sit down. She told them that she had been disobeying God, and would do it no longer.",
+              "sources": [
+                "duff-catherine-booth"
+              ]
+            },
+            {
+              "text": "She spoke gently, like a lawyer pleading for a prisoner’s life. If I am ever charged with a crime, one man said, get that woman to defend me.",
+              "sources": [
+                "ct-catherine-booth"
+              ]
+            },
+            {
+              "text": "She had a house full of children and sewed their clothes. Nobody seemed to notice, she wrote, that she could not do two things at once. When her husband was ill, she ran the work as well. It was an invitation to her to preach that brought the family to London in 1865. The mission that they began there became the Salvation Army.",
+              "sources": [
+                "ct-catherine-booth",
+                "ct-william-booth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Hallelujah lasses",
+          "passages": [
+            {
+              "text": "Hundreds of young working women followed her. They stood up in the roughest streets of England, and crowds came to hear them. In one mining town in 1878 a factory girl of 18 persuaded 700 men to turn to Christ.",
+              "sources": [
+                "ct-catherine-booth"
+              ]
+            },
+            {
+              "text": "In the end the Army’s own rules said that women should have an equal share with men in the work of preaching.",
+              "sources": [
+                "ct-catherine-booth"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

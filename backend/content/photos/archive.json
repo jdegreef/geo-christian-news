@@ -500,14 +500,14 @@
     "width": 1600,
     "height": 979,
     "focus": "50% 30%",
-    "credit": "Unknown author",
+    "credit": "Unknown photographer",
     "license": "Public domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Lammermuirparty.jpg",
     "languages": {
       "en": {
-        "alt": "Old photograph of about twenty men, women and children in Victorian clothes",
-        "caption": "The Lammermuir party, the first large group of the China Inland Mission, in 1866"
+        "alt": "An old photograph of a large group of men, women and children in front of a house",
+        "caption": "The first large group of the China Inland Mission in 1866, before they sailed on the ship Lammermuir"
       }
     }
   },
@@ -516,14 +516,14 @@
     "width": 1128,
     "height": 1600,
     "focus": "50% 15%",
-    "credit": "Morgan & Scott, London",
+    "credit": "Morgan & Scott",
     "license": "Public domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:HudsonTaylorin1893.jpg",
     "languages": {
       "en": {
-        "alt": "Portrait of a man with a white beard, with his signature below",
-        "caption": "Hudson Taylor, who founded the China Inland Mission, from a book of 1893"
+        "alt": "An engraving of a man with a long white beard, with his signature below",
+        "caption": "Hudson Taylor in 1893"
       }
     }
   },
@@ -1876,14 +1876,14 @@
     "width": 1280,
     "height": 1534,
     "focus": "50% 15%",
-    "credit": "Henry Augustus Loop after Joseph Badger",
+    "credit": "Henry Augustus Loop, after Joseph Badger",
     "license": "Public domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source_url": "https://commons.wikimedia.org/wiki/File:Jonathan_Edwards_(Princeton_Portrait).jpg",
     "languages": {
       "en": {
-        "alt": "Painted portrait of a man in a wig and white preaching bands",
-        "caption": "Jonathan Edwards, painted by Henry Augustus Loop after an older portrait"
+        "alt": "A painting of a clergyman in a pale wig and white bands",
+        "caption": "Jonathan Edwards, in a copy made in 1860 of a painting from his lifetime"
       }
     }
   },
@@ -2074,6 +2074,2316 @@
       "en": {
         "alt": "Painting of the Virgin of Guadalupe in a green cloak with stars, among golden rays, with four small scenes around her",
         "caption": "The Virgin of Guadalupe, painted in Mexico by Nicolás Enríquez in 1773"
+      }
+    }
+  },
+  {
+    "file": "augustine-take-up-and-read",
+    "width": 640,
+    "height": 1093,
+    "credit": "Benozzo Gozzoli",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:TolleLege.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painted scene of a young man in red reading under a tree while another man in blue and gold watches",
+        "caption": "Augustine reading Paul’s letter in the garden, painted by Benozzo Gozzoli in the 1460s"
+      }
+    }
+  },
+  {
+    "file": "athanasius-icon",
+    "width": 1149,
+    "height": 1600,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Athanasius-of-Alexandria-icon-Sozopol-Bulgaria-17century.jpg",
+    "languages": {
+      "en": {
+        "alt": "A worn painted icon of a bearded bishop holding a red book",
+        "caption": "Athanasius of Alexandria, on a Bulgarian icon from the late 1600s"
+      }
+    }
+  },
+  {
+    "file": "patriarch-athenagoras",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Pieter Jongerhuis for Anefo",
+    "license": "CC BY-SA 3.0 nl",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Patriarch_Athenagoras_(1967).jpg",
+    "languages": {
+      "en": {
+        "alt": "Black and white photograph of an old man with a long white beard, in a black hat and robe",
+        "caption": "Patriarch Athenagoras in 1967. Two years earlier he and Pope Paul VI had lifted the curses of 1054"
+      }
+    }
+  },
+  {
+    "file": "walls-of-constantinople",
+    "width": 960,
+    "height": 720,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Theodosian_Walls_in_Constantinople_3.jpg",
+    "languages": {
+      "en": {
+        "alt": "A long stone rampart with battlements under a clear sky",
+        "caption": "The land walls of Constantinople, now Istanbul"
+      }
+    }
+  },
+  {
+    "file": "san-damiano",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Laurajsi",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:San_Damiano_Church_in_Assisi,_Italy.jpg",
+    "languages": {
+      "en": {
+        "alt": "A plain stone church with an arched porch and a brick courtyard",
+        "caption": "San Damiano, near Assisi, which Francis repaired and where Clare lived"
+      }
+    }
+  },
+  {
+    "file": "clare-of-assisi",
+    "width": 1315,
+    "height": 1600,
+    "credit": "Simone Martini",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Simone_Martini_047.jpg",
+    "languages": {
+      "en": {
+        "alt": "A fresco of a woman in a pale veil with a patterned gold halo",
+        "caption": "Clare of Assisi, painted by Simone Martini in the 1320s"
+      }
+    }
+  },
+  {
+    "file": "tyndale-foxe-martyrs",
+    "width": 960,
+    "height": 810,
+    "credit": "Unknown author, in John Foxe’s Book of Martyrs",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Foxe's_Book_of_Martyrs_-_Tyndale.jpg",
+    "languages": {
+      "en": {
+        "alt": "A woodcut of a man tied to a stake in front of a crowd, with words coming from his mouth",
+        "caption": "The death of Tyndale, from John Foxe’s book of 1563. His words are a prayer for the king of England"
+      }
+    }
+  },
+  {
+    "file": "tyndale-monument",
+    "width": 1600,
+    "height": 945,
+    "credit": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tyndale_Monument_2013.jpg",
+    "languages": {
+      "en": {
+        "alt": "A tall stone tower on a hill at sunrise",
+        "caption": "The Tyndale Monument at North Nibley, in the English county of Gloucestershire"
+      }
+    }
+  },
+  {
+    "file": "new-room-bristol-inside",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Jongleur100",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:New_Room_interior.jpg",
+    "languages": {
+      "en": {
+        "alt": "The inside of a white chapel with wooden pews, a gallery and a high pulpit",
+        "caption": "The New Room in Bristol, the oldest Methodist chapel in the world"
+      }
+    }
+  },
+  {
+    "file": "aldersgate-flame",
+    "width": 1067,
+    "height": 1600,
+    "credit": "Mike Peel",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aldersgate_Flame.jpg",
+    "languages": {
+      "en": {
+        "alt": "A tall bronze sculpture shaped like a flame, covered in writing",
+        "caption": "The Aldersgate Flame in London marks the place where Wesley felt his heart “strangely warmed”"
+      }
+    }
+  },
+  {
+    "file": "wesleys-chapel",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Mike Peel",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wesley's_Chapel_1.jpg",
+    "languages": {
+      "en": {
+        "alt": "A brick chapel with tall arched windows and a columned porch",
+        "caption": "Wesley’s Chapel in London"
+      }
+    }
+  },
+  {
+    "file": "carey-with-pandit",
+    "width": 1236,
+    "height": 1600,
+    "credit": "Unknown author",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:William_Carey_With_Pandit_-_Carey_Museum_-_Serampore_College_-_Hooghly_2017-07-06_0818.JPG",
+    "languages": {
+      "en": {
+        "alt": "An old picture of two men at a table with papers, one in a dark coat and one in a white shawl",
+        "caption": "William Carey at work with an Indian scholar"
+      }
+    }
+  },
+  {
+    "file": "crowther-and-dandeson",
+    "width": 500,
+    "height": 668,
+    "credit": "Sydney Victor White",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bishop_Samuel_Ajayi_Crowther_and_son_Dandeson_1870.png",
+    "languages": {
+      "en": {
+        "alt": "An old photograph of an older man writing at a table and a younger man standing behind him",
+        "caption": "Samuel Ajayi Crowther and his son Dandeson, about 1870"
+      }
+    }
+  },
+  {
+    "file": "yoruba-bible-first",
+    "width": 1600,
+    "height": 1558,
+    "credit": "Ridzaina",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:First_Yoruba_Bible.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old open Bible in a glass case",
+        "caption": "An early Yoruba Bible, on display"
+      }
+    }
+  },
+  {
+    "file": "william-seymour",
+    "width": 865,
+    "height": 1600,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:William_Joseph_Seymour.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old photograph of a man in a suit standing with a Bible in his hand",
+        "caption": "William Seymour in the early 1910s"
+      }
+    }
+  },
+  {
+    "file": "katharina-von-bora",
+    "width": 500,
+    "height": 667,
+    "credit": "Lucas Cranach the Elder",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Katharina-von-Bora-07.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painted portrait of a woman in a white headdress and dark dress",
+        "caption": "Katharina von Bora, from the workshop of Lucas Cranach"
+      }
+    }
+  },
+  {
+    "file": "reformation-wall-geneva",
+    "width": 1600,
+    "height": 1071,
+    "credit": "Jacklee",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reformation_Wall,_Geneva,_Switzerland_-_20130715-01.JPG",
+    "languages": {
+      "en": {
+        "alt": "Four tall stone figures in robes carved on a long wall, with two people walking past",
+        "caption": "The Reformation Wall in Geneva. The large figures are William Farel, John Calvin, Theodore Beza and John Knox"
+      }
+    }
+  },
+  {
+    "file": "john-calvin",
+    "width": 1198,
+    "height": 1600,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:British_-_John_Calvin_-_Google_Art_Project.jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark painted portrait, in profile, of a bearded man in a black cap",
+        "caption": "John Calvin, by an unknown painter"
+      }
+    }
+  },
+  {
+    "file": "ulrich-zwingli",
+    "width": 500,
+    "height": 702,
+    "credit": "Hans Asper",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ulrich-Zwingli-1.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painted portrait, in profile, of a man in a black cap and gown",
+        "caption": "Ulrich Zwingli, painted by Hans Asper about the time of his death"
+      }
+    }
+  },
+  {
+    "file": "marburg-colloquy",
+    "width": 1600,
+    "height": 1194,
+    "credit": "Christian Karl August Noack",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Religionsgespr%C3%A4ch_zu_Marburg_1529_August_Noack.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of men in black gowns arguing around a table in a crowded hall",
+        "caption": "Luther and Zwingli at Marburg in 1529, as August Noack imagined it in 1867"
+      }
+    }
+  },
+  {
+    "file": "john-knox-haddington",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Kim Traynor",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Knox_statue,_Haddington.jpg",
+    "languages": {
+      "en": {
+        "alt": "A stone statue of a bearded man holding a book, set in a wall",
+        "caption": "John Knox, on a building in Haddington, where he is thought to have been born"
+      }
+    }
+  },
+  {
+    "file": "jan-hus-burned",
+    "width": 1067,
+    "height": 1600,
+    "credit": "Janíček Zmilelý z Písku",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Hus_at_the_Stake.jpg",
+    "languages": {
+      "en": {
+        "alt": "A page painting of a man in a tall paper hat standing in flames, with priests on one side and soldiers on the other",
+        "caption": "The death of Jan Hus, from a Czech manuscript made about 1500"
+      }
+    }
+  },
+  {
+    "file": "bethlehem-chapel-prague",
+    "width": 1600,
+    "height": 1479,
+    "credit": "Bkwillwm",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bethlehem_Chapel_front_adjusted.jpg",
+    "languages": {
+      "en": {
+        "alt": "A white building with two steep gables and tall pointed windows",
+        "caption": "The Bethlehem Chapel in Prague, where Hus preached"
+      }
+    }
+  },
+  {
+    "file": "wycliffe-bones-burned",
+    "width": 1600,
+    "height": 896,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Exhumation_of_John_Wycliffe.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old engraving of men in robes digging up a grave beside a fire and a stream",
+        "caption": "Wycliffe’s bones are burned and thrown in the river, from an 1837 edition of Foxe’s book"
+      }
+    }
+  },
+  {
+    "file": "cranmer-burned",
+    "width": 1280,
+    "height": 932,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cranmer_burning_foxe.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old woodcut of a man at a stake holding one hand in the flames",
+        "caption": "Cranmer holds his right hand in the fire, from Foxe’s book"
+      }
+    }
+  },
+  {
+    "file": "oxford-martyrs-memorial",
+    "width": 823,
+    "height": 1600,
+    "credit": "Nikos D. Karabelas",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Martyrs_Memorial_Oxford.jpg",
+    "languages": {
+      "en": {
+        "alt": "A tall stone spire with statues, among trees",
+        "caption": "The Martyrs’ Memorial in Oxford"
+      }
+    }
+  },
+  {
+    "file": "menno-simons",
+    "width": 1063,
+    "height": 1600,
+    "credit": "Jacob Burghart",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Menno_Simons_by_Jacob_Burghart.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a bearded man in a cap writing in a large book",
+        "caption": "Menno Simons, engraved in 1683"
+      }
+    }
+  },
+  {
+    "file": "ignatius-of-loyola",
+    "width": 960,
+    "height": 1062,
+    "credit": "Unknown author (published 1859)",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ignatius_Loyola_(La_Plata,_the_Argentine_Confederation,_and_Paraguay).jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a bearded man holding a book",
+        "caption": "Ignatius of Loyola, in an engraving of the 1850s"
+      }
+    }
+  },
+  {
+    "file": "patrick-preaching",
+    "width": 1600,
+    "height": 948,
+    "credit": "Jeanne de Montbaston",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jeanne_de_Montbaston,_Saint_Patrick_Preaching_(c._1325-1350).jpg",
+    "languages": {
+      "en": {
+        "alt": "A small medieval painting of a man with a halo speaking to a seated crowd",
+        "caption": "Patrick preaching, from a French manuscript of the 1300s"
+      }
+    }
+  },
+  {
+    "file": "croagh-patrick",
+    "width": 1600,
+    "height": 1068,
+    "credit": "Chris Chapman",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Croagh_Patrick_From_Murrisk_(122746007).jpeg",
+    "languages": {
+      "en": {
+        "alt": "A cone-shaped mountain seen across a stony shore",
+        "caption": "Croagh Patrick in County Mayo, where pilgrims climb in Patrick’s memory"
+      }
+    }
+  },
+  {
+    "file": "santa-chiara-assisi",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Fraefe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Assisi_-_basilica_di_Santa_Chiara_-_2026-09-27_23-51-04_001.jpeg",
+    "languages": {
+      "en": {
+        "alt": "A pale church with a bell tower among the roofs of a hill town, with a green plain beyond",
+        "caption": "The Basilica of Saint Clare in Assisi"
+      }
+    }
+  },
+  {
+    "file": "catherine-of-siena",
+    "width": 1337,
+    "height": 1600,
+    "credit": "Dguendel",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cristofano_Allori,_Saint_Catherine_of_Siena.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a nun in a white habit praying before an open book and a skull",
+        "caption": "Catherine of Siena, painted by Cristofano Allori about 1625"
+      }
+    }
+  },
+  {
+    "file": "teresa-of-avila",
+    "width": 960,
+    "height": 951,
+    "credit": "Peter Paul Rubens",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_138.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a nun in a dark veil and white cloak writing with a quill",
+        "caption": "Teresa of Ávila, painted by Peter Paul Rubens"
+      }
+    }
+  },
+  {
+    "file": "walls-of-avila",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Matthias Bethke",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2008-07-05_Muralla_de_%C3%81vila.jpg",
+    "languages": {
+      "en": {
+        "alt": "A round stone tower and a long town wall with red-roofed houses behind",
+        "caption": "The walls of Ávila, where Teresa grew up"
+      }
+    }
+  },
+  {
+    "file": "hildegard-of-bingen",
+    "width": 1094,
+    "height": 1600,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+    "languages": {
+      "en": {
+        "alt": "A medieval painting of a nun writing on a tablet with flames above her head while a monk looks in",
+        "caption": "Hildegard receives a vision and her secretary Volmar waits to write it down"
+      }
+    }
+  },
+  {
+    "file": "hildegard-scivias",
+    "width": 960,
+    "height": 1236,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Meister_des_Hildegardis-Codex_001.jpg",
+    "languages": {
+      "en": {
+        "alt": "A medieval painting of an egg-shaped universe with stars, ringed with flames",
+        "caption": "Hildegard’s vision of the universe, from a copy of Scivias made about 1165"
+      }
+    }
+  },
+  {
+    "file": "julian-of-norwich",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Poliphilo",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Dame_Julian.JPG",
+    "languages": {
+      "en": {
+        "alt": "A pale stone statue of a woman in a long robe holding a book",
+        "caption": "Julian of Norwich, on the front of Norwich Cathedral"
+      }
+    }
+  },
+  {
+    "file": "st-julians-norwich",
+    "width": 1600,
+    "height": 1105,
+    "credit": "Amitchell125",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Julian's_Church,_Norwich,_UK_1.jpg",
+    "languages": {
+      "en": {
+        "alt": "A small flint church with a round tower",
+        "caption": "St Julian’s Church in Norwich, rebuilt after the Second World War"
+      }
+    }
+  },
+  {
+    "file": "joan-of-arc",
+    "width": 500,
+    "height": 777,
+    "credit": "Albert Lynch",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Albert_Lynch_-_Jeanne_d'Arc.png",
+    "languages": {
+      "en": {
+        "alt": "A painting of a young woman in armour holding a white banner among lilies",
+        "caption": "Joan of Arc, as Albert Lynch imagined her in 1901"
+      }
+    }
+  },
+  {
+    "file": "joan-of-arc-in-battle",
+    "width": 1280,
+    "height": 1195,
+    "credit": "Hermann Stilke",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Joan-of-Arc-in-Battle.jpg",
+    "languages": {
+      "en": {
+        "alt": "A crowded painting of a figure in armour on a white horse carrying a banner through a battle",
+        "caption": "Joan of Arc in battle, painted by Hermann Stilke in 1843"
+      }
+    }
+  },
+  {
+    "file": "carthage-amphitheatre",
+    "width": 1600,
+    "height": 900,
+    "credit": "Afek91",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amphitheatre_of_Carthage_2.jpg",
+    "languages": {
+      "en": {
+        "alt": "The low ruins of a Roman arena among trees",
+        "caption": "The ruins of the Roman arena at Carthage, in Tunisia"
+      }
+    }
+  },
+  {
+    "file": "columba-preaching",
+    "width": 1600,
+    "height": 1208,
+    "credit": "Kim Traynor",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Columba_converting_the_Picts.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a monk in white and black raising a cross as he speaks to seated warriors by a loch",
+        "caption": "Columba preaching to the Picts, painted by William Hole about 1899"
+      }
+    }
+  },
+  {
+    "file": "iona-abbey",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Dbrooke1829",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Argyll_and_Bute_-_Iona_Abbey_-_20240725114504.jpg",
+    "languages": {
+      "en": {
+        "alt": "A stone abbey and a few houses on a low green island, seen from the deck of a boat",
+        "caption": "Iona Abbey from the ferry. The stone buildings are later than Columba’s monastery"
+      }
+    }
+  },
+  {
+    "file": "lindisfarne-priory",
+    "width": 1060,
+    "height": 1600,
+    "credit": "Urbral",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Holy_Island_-_Lindisfarne_Priory_-_20220807114220.jpg",
+    "languages": {
+      "en": {
+        "alt": "A tall broken arch of dark stone against a cloudy sky",
+        "caption": "The ruined priory on Lindisfarne, built centuries after Aidan"
+      }
+    }
+  },
+  {
+    "file": "ignatius-of-antioch",
+    "width": 1280,
+    "height": 854,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ignatius_of_Antioch_(Menologion_of_Basil_II).jpg",
+    "languages": {
+      "en": {
+        "alt": "A painted scene on gold of men carrying a long green coffin on their shoulders to a domed church",
+        "caption": "The body of Ignatius is brought to its resting place, in a Greek book of saints made about 985"
+      }
+    }
+  },
+  {
+    "file": "polycarp",
+    "width": 960,
+    "height": 655,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Polycarp_of_Smyrna,_Menologion_of_Basil_II.png",
+    "languages": {
+      "en": {
+        "alt": "A small painting on gold of an old man in blue being pushed towards a fire",
+        "caption": "The death of Polycarp, in a Greek book of saints made about 985"
+      }
+    }
+  },
+  {
+    "file": "justin-martyr",
+    "width": 500,
+    "height": 604,
+    "credit": "André Thévet",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Justin_Martyr.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a bearded man in a cloak, pointing upwards",
+        "caption": "Justin as an artist of the 1500s imagined him, from a book by André Thevet"
+      }
+    }
+  },
+  {
+    "file": "irenaeus-of-lyons",
+    "width": 678,
+    "height": 1600,
+    "credit": "Lucien Bégule",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_irenee_saint_irenee.jpg",
+    "languages": {
+      "en": {
+        "alt": "A stained glass window of a bearded bishop with a staff, in a red robe",
+        "caption": "Irenaeus in a window of 1901 by Lucien Bégule, in the church named after him in Lyons"
+      }
+    }
+  },
+  {
+    "file": "tertullian",
+    "width": 1600,
+    "height": 833,
+    "credit": "Aymen FANTAR",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Basilica_Damous_El_Karita_-_view_from_the_side_of_the_semi-_circular_atrium.jpg",
+    "languages": {
+      "en": {
+        "alt": "Low broken walls and rows of columns on dry ground, with a mosque behind",
+        "caption": "The ruins of a great early church, Damous El Karita, at Carthage in Tunisia. It was built after Tertullian’s time"
+      }
+    }
+  },
+  {
+    "file": "origen",
+    "width": 1600,
+    "height": 1355,
+    "credit": "Jan Luyken",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:OrigenStudentsLuyken.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a teacher with a book surrounded by listeners in a hall",
+        "caption": "Origen teaching, in a Dutch print of 1700 by Jan Luyken"
+      }
+    }
+  },
+  {
+    "file": "cyprian-of-carthage",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Rais67",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tunisie_Basilique_St_Cyprien_2.jpg",
+    "languages": {
+      "en": {
+        "alt": "A green field with low ruins and a bay of blue sea beyond",
+        "caption": "The remains of a church at Carthage known as the Basilica of Saint Cyprian"
+      }
+    }
+  },
+  {
+    "file": "constantine",
+    "width": 1067,
+    "height": 1600,
+    "credit": "José Luiz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Colossal_statue_of_Constantine_-_Palazzo_dei_Conservatori_-_Musei_Capitolini_-_Rome_2016.jpg",
+    "languages": {
+      "en": {
+        "alt": "A huge marble head of a man with large eyes and a square jaw",
+        "caption": "The head of a giant statue of Constantine, now in the Capitoline Museums in Rome"
+      }
+    }
+  },
+  {
+    "file": "basil-the-great",
+    "width": 1222,
+    "height": 1600,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:GIM,_Chud._10,_fol._1v._Miniature_%E2%80%93_St_Basil_the_Great.jpg",
+    "languages": {
+      "en": {
+        "alt": "A worn parchment page of old Slavonic writing with a small figure of a bishop at the top",
+        "caption": "Basil at the head of a page in a Russian book from the end of the 1300s"
+      }
+    }
+  },
+  {
+    "file": "ephrem-the-syrian",
+    "width": 960,
+    "height": 937,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ephrem_the_Syrian_(mosaic_in_Nea_Moni).jpg",
+    "languages": {
+      "en": {
+        "alt": "A mosaic of a bearded man in a dark hood holding a scroll with Greek writing",
+        "caption": "Ephrem in a mosaic of the 1000s at the monastery of Nea Moni in Greece"
+      }
+    }
+  },
+  {
+    "file": "ambrose-of-milan",
+    "width": 1208,
+    "height": 1600,
+    "credit": "Anthony van Dyck",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anthonis_van_Dyck_005.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a bishop in gold robes raising his hand to stop a man in a red cloak at a church door",
+        "caption": "Ambrose stops the emperor Theodosius at the church door, painted by Anthony van Dyck about 1620"
+      }
+    }
+  },
+  {
+    "file": "john-chrysostom",
+    "width": 960,
+    "height": 1140,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Johnchrysostom.jpg",
+    "languages": {
+      "en": {
+        "alt": "A gold mosaic of a thin, bearded bishop holding a jewelled book",
+        "caption": "John Chrysostom in a mosaic in Hagia Sophia, Istanbul"
+      }
+    }
+  },
+  {
+    "file": "jerome",
+    "width": 1262,
+    "height": 1600,
+    "credit": "Antonello da Messina",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Antonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London.jpg",
+    "languages": {
+      "en": {
+        "alt": "A small painted view into a great stone hall where a man in red sits reading at a desk",
+        "caption": "Jerome in his study, painted by Antonello da Messina about 1475"
+      }
+    }
+  },
+  {
+    "file": "benedict-of-nursia",
+    "width": 1280,
+    "height": 807,
+    "credit": "Radomił",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Monte_Cassino_Opactwo_1.JPG",
+    "languages": {
+      "en": {
+        "alt": "A long pale building with rows of windows on top of a wooded hill at sunset",
+        "caption": "The abbey of Monte Cassino, on the hill where Benedict wrote his Rule. It was rebuilt after being bombed in 1944"
+      }
+    }
+  },
+  {
+    "file": "gregory-the-great",
+    "width": 1282,
+    "height": 1600,
+    "credit": "Library of Congress",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:S_Gregorius_I_Magnus_Romanus_LCCN93500276.jpg",
+    "languages": {
+      "en": {
+        "alt": "A print of a clean-shaven man in a cape, seen from the side, with a halo",
+        "caption": "Gregory the Great in an old print kept in the Library of Congress"
+      }
+    }
+  },
+  {
+    "file": "bede",
+    "width": 1069,
+    "height": 1600,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BL_Yates_Thompson_MS_26_f.2r.png",
+    "languages": {
+      "en": {
+        "alt": "A page of an old book with a painting of a monk writing at a desk under arches",
+        "caption": "A monk writing, probably meant for Bede, in a copy of his Life of Cuthbert made in the late 1100s"
+      }
+    }
+  },
+  {
+    "file": "boniface",
+    "width": 500,
+    "height": 715,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Boniface_-_Baptising-Martyrdom_-_Sacramentary_of_Fulda_-_11Century.jpg",
+    "languages": {
+      "en": {
+        "alt": "Two painted scenes, one of a baptism and one of a man holding up a book against a sword",
+        "caption": "Boniface baptising, and his death, in a book made at Fulda in the 1000s"
+      }
+    }
+  },
+  {
+    "file": "john-of-damascus",
+    "width": 1600,
+    "height": 1063,
+    "credit": "Godot13",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Mar_Saba_01.jpg",
+    "languages": {
+      "en": {
+        "alt": "Stone buildings and towers climbing the side of a bare desert valley, seen from the air",
+        "caption": "The monastery of Mar Saba, east of Bethlehem, where John lived as a monk"
+      }
+    }
+  },
+  {
+    "file": "anselm-of-canterbury",
+    "width": 987,
+    "height": 1600,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anselm_%C3%BCbergibt_Mathilde_sein_Werk.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old painting of a bishop handing a book to a crowned woman",
+        "caption": "Anselm gives a copy of his prayers to Matilda of Tuscany, in a book of the 1100s"
+      }
+    }
+  },
+  {
+    "file": "bernard-of-clairvaux",
+    "width": 500,
+    "height": 621,
+    "credit": "Project Gutenberg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bernard_of_Clairvaux_-_Gutenburg_-_13206.jpg",
+    "languages": {
+      "en": {
+        "alt": "An oval engraving of a young monk in a dark hood looking down",
+        "caption": "Bernard of Clairvaux in an old engraving, made long after his death"
+      }
+    }
+  },
+  {
+    "file": "dominic",
+    "width": 1400,
+    "height": 1600,
+    "credit": "Fra Angelico",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_052.jpg",
+    "languages": {
+      "en": {
+        "alt": "A fresco of a young man with a halo and a shaved crown, his hand to his chin, looking down as he reads",
+        "caption": "Dominic reading, painted by Fra Angelico in the friary of San Marco, Florence, about 1440"
+      }
+    }
+  },
+  {
+    "file": "thomas-aquinas",
+    "width": 1068,
+    "height": 1600,
+    "credit": "Carlo Crivelli",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St-thomas-aquinas.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a heavy man in a black cloak holding a book and a model of a church",
+        "caption": "Thomas Aquinas painted by Carlo Crivelli in 1476"
+      }
+    }
+  },
+  {
+    "file": "elizabeth-of-hungary",
+    "width": 1600,
+    "height": 1322,
+    "credit": "Hydro",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Elisabethkirche_Marburg_von_SO.jpg",
+    "languages": {
+      "en": {
+        "alt": "A tall Gothic church with two spires and a small one, seen across a street",
+        "caption": "Elizabeth’s Church in Marburg, built in her honour in the years after her death"
+      }
+    }
+  },
+  {
+    "file": "bridget-of-sweden",
+    "width": 1600,
+    "height": 1065,
+    "credit": "L.G.foto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1998Vadstena_klosterkyrka.jpg",
+    "languages": {
+      "en": {
+        "alt": "A large old church with a steep roof and red-roofed buildings among trees, seen from above",
+        "caption": "The church and convent at Vadstena, the home of Bridget’s order"
+      }
+    }
+  },
+  {
+    "file": "john-of-the-cross",
+    "width": 500,
+    "height": 637,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Zurbar%C3%A1n_(atribuido)-John_of_the_Cross-1656.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a friar in a white cloak holding a cross",
+        "caption": "John of the Cross in a painting of 1656, thought to be by Zurbarán"
+      }
+    }
+  },
+  {
+    "file": "therese-of-lisieux",
+    "width": 500,
+    "height": 637,
+    "credit": "Céline Martin",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Teresa-de-Lisieux.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white photograph of a young nun looking straight at the camera",
+        "caption": "Thérèse in April 1895, photographed by her sister Céline"
+      }
+    }
+  },
+  {
+    "file": "john-bunyan",
+    "width": 500,
+    "height": 599,
+    "credit": "Thomas Sadler",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Bunyan_by_Thomas_Sadler_1684.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a man with a moustache in a dark red coat, holding a book",
+        "caption": "John Bunyan, painted by Thomas Sadler in 1684"
+      }
+    }
+  },
+  {
+    "file": "george-fox",
+    "width": 500,
+    "height": 656,
+    "credit": "Attributed to Peter Lely",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fox_by_Lely_2.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old portrait of a man with long hair and a plain coat",
+        "caption": "A portrait said to be of George Fox, once thought to be by Peter Lely"
+      }
+    }
+  },
+  {
+    "file": "blaise-pascal",
+    "width": 1360,
+    "height": 1600,
+    "credit": "Unknown artist, Musée Carnavalet",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Portrait_pr%C3%A9sum%C3%A9_de_Blaise_Pascal_(1623-1662),_savant_et_%C3%A9crivain._-_P1800_-_Mus%C3%A9e_Carnavalet.jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark painting of a young man with long hair and a white collar",
+        "caption": "A painting from about 1650, thought to show Blaise Pascal"
+      }
+    }
+  },
+  {
+    "file": "brother-lawrence",
+    "width": 330,
+    "height": 364,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brother_Lawrence_in_the_kitchen.jpg",
+    "languages": {
+      "en": {
+        "alt": "A drawing of a monk in an apron, standing at a stove",
+        "caption": "Brother Lawrence in the kitchen, in an old engraving"
+      }
+    }
+  },
+  {
+    "file": "isaac-watts",
+    "width": 1067,
+    "height": 1600,
+    "credit": "Ethan Doyle White",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frontal_View_of_the_Isaac_Watts_Statue_in_Southampton.jpg",
+    "languages": {
+      "en": {
+        "alt": "A white stone statue of a man in a gown, among green trees",
+        "caption": "The statue of Isaac Watts in Watts Park, Southampton"
+      }
+    }
+  },
+  {
+    "file": "johann-sebastian-bach",
+    "width": 1177,
+    "height": 1600,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bach_1740.jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark portrait of a man in a curled wig",
+        "caption": "Johann Sebastian Bach, in a painting from about 1740"
+      }
+    }
+  },
+  {
+    "file": "nikolaus-von-zinzendorf",
+    "width": 1177,
+    "height": 1600,
+    "credit": "Rijksmuseum",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Nikolaus_Ludwig,_graaf_von_Zinzendorff,_RP-P-1920-2174.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a seated man in a plain coat, in an ornamental frame",
+        "caption": "Count Zinzendorf, in a print from the 1700s"
+      }
+    }
+  },
+  {
+    "file": "charles-wesley",
+    "width": 500,
+    "height": 659,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Wesley.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a clergyman in a white wig, with his hand on a book",
+        "caption": "Charles Wesley"
+      }
+    }
+  },
+  {
+    "file": "george-whitefield",
+    "width": 1183,
+    "height": 1600,
+    "credit": "John Russell",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:George_Whitefield_by_John_Russell.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a clergyman in a white wig, looking down",
+        "caption": "George Whitefield, painted by John Russell in about 1770"
+      }
+    }
+  },
+  {
+    "file": "john-newton",
+    "width": 500,
+    "height": 579,
+    "credit": "William Ridley, National Library of Wales",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_John_Newton_(4672661).jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a clergyman in a wig",
+        "caption": "John Newton, in an engraving from about 1788"
+      }
+    }
+  },
+  {
+    "file": "william-wilberforce",
+    "width": 500,
+    "height": 439,
+    "credit": "Thomas Lawrence",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:William_Wilberforce_by_Thomas_Lawrence_1828.jpg",
+    "languages": {
+      "en": {
+        "alt": "An unfinished painting of an old man, with only the face and collar in colour",
+        "caption": "William Wilberforce in 1828. Thomas Lawrence never finished the painting"
+      }
+    }
+  },
+  {
+    "file": "elizabeth-fry",
+    "width": 500,
+    "height": 322,
+    "credit": "After Jerry Barrett",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mrs._Fry_reading_to_the_prisoners_in_Newgate_John_Johnson.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a woman in a white cap reading to a room full of women and children",
+        "caption": "Elizabeth Fry reading to the prisoners in Newgate, in an engraving from the 1860s"
+      }
+    }
+  },
+  {
+    "file": "john-eliot",
+    "width": 1213,
+    "height": 1600,
+    "credit": "Houghton Library",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Houghton_AC6_E%E2%84%93452_663m_-_John_Eliot,_1663,_title.jpg",
+    "languages": {
+      "en": {
+        "alt": "The title page of an old Bible, in a decorated border",
+        "caption": "The title page of John Eliot’s Bible, printed in 1663"
+      }
+    }
+  },
+  {
+    "file": "charles-spurgeon",
+    "width": 1296,
+    "height": 1600,
+    "credit": "Alexander Melville",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Haddon_Spurgeon_by_Alexander_Melville.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a bearded man in a dark suit, sitting in a red chair",
+        "caption": "Charles Spurgeon, painted by Alexander Melville in 1885"
+      }
+    }
+  },
+  {
+    "file": "dwight-l-moody",
+    "width": 960,
+    "height": 1155,
+    "credit": "Charles Stanley Reinhart",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Moody_preaching_at_the_Hippodrome_in_New_York_City,_1876_(Hold_the_Fort!,_Scheips).jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a bearded man preaching with one arm raised, with people behind him",
+        "caption": "Moody preaching in New York in 1876, with Ira Sankey behind the organ"
+      }
+    }
+  },
+  {
+    "file": "fanny-crosby",
+    "width": 1155,
+    "height": 1600,
+    "credit": "Bain News Service, Library of Congress",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fannie_Crosby_LCCN2014686806.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white photograph of an old woman with small dark glasses, holding a book",
+        "caption": "Fanny Crosby in her later years"
+      }
+    }
+  },
+  {
+    "file": "phoebe-palmer",
+    "width": 992,
+    "height": 1600,
+    "credit": "H. B. Hall & Sons",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mrs._Phoebe_Palmer.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a woman in a bonnet and shawl",
+        "caption": "Phoebe Palmer"
+      }
+    }
+  },
+  {
+    "file": "william-booth",
+    "width": 1157,
+    "height": 1600,
+    "credit": "Bain News Service, Library of Congress",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gen._Booth_LCCN2014685085.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white photograph of an old man with a long white beard, seen from the side",
+        "caption": "William Booth in Salvation Army uniform"
+      }
+    }
+  },
+  {
+    "file": "catherine-booth",
+    "width": 960,
+    "height": 1514,
+    "credit": "From Woman Triumphant, by Rudolf Cronau",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:185-catherine_booth_the_mother_of_the_salvation_army.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white picture of a woman in a dark bonnet",
+        "caption": "Catherine Booth"
+      }
+    }
+  },
+  {
+    "file": "richard-allen",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Nick-philly",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mother_Bethel_AME_Church_6th_and_Lombard_Sts_Philadelphia_PA_(DSC_3506).jpg",
+    "languages": {
+      "en": {
+        "alt": "A large red-brick church with a tower, under a blue sky",
+        "caption": "Mother Bethel Church in Philadelphia, the church that Richard Allen began"
+      }
+    }
+  },
+  {
+    "file": "francis-asbury",
+    "width": 500,
+    "height": 628,
+    "credit": "John Paradise",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Paradise_-_Francis_Asbury_-_NPG.90.82_-_National_Portrait_Gallery.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of an old man with white hair in a dark coat",
+        "caption": "Francis Asbury, painted by John Paradise in 1813"
+      }
+    }
+  },
+  {
+    "file": "sojourner-truth",
+    "width": 958,
+    "height": 1600,
+    "credit": "Unknown photographer, National Gallery of Art",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:American_19th_Century,_Sojourner_Truth,_1864,_NGA_164108.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old photograph of a woman in a white cap and shawl, sitting with her knitting",
+        "caption": "Sojourner Truth in 1864. She sold photographs like this one to support her work"
+      }
+    }
+  },
+  {
+    "file": "harriet-tubman",
+    "width": 992,
+    "height": 1600,
+    "credit": "Benjamin F. Powelson",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carte-de-visite_portrait_of_Harriet_Tubman.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old photograph of a woman in a checked skirt, seated with one arm on a chair",
+        "caption": "Harriet Tubman in about 1868"
+      }
+    }
+  },
+  {
+    "file": "soren-kierkegaard",
+    "width": 500,
+    "height": 686,
+    "credit": "Niels Christian Kierkegaard",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1838_drawing_of_Kierkegaard.jpg",
+    "languages": {
+      "en": {
+        "alt": "A line drawing of a young man with thick hair, seen from the side",
+        "caption": "Søren Kierkegaard at 24, in a drawing of 1838"
+      }
+    }
+  },
+  {
+    "file": "francis-xavier",
+    "width": 1180,
+    "height": 1600,
+    "credit": "Miguel Cabrera",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Miguel_Cabrera_-_Saint_Francis_Xavier_-_Google_Art_Project.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a man in a dark robe holding a staff, with people below him",
+        "caption": "Francis Xavier, painted in Mexico in the 1700s by Miguel Cabrera"
+      }
+    }
+  },
+  {
+    "file": "karl-barth",
+    "width": 500,
+    "height": 773,
+    "credit": "Lachmann, Hans",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_194-1283-23A,_Wuppertal,_Evangelische_Gesellschaft,_Jahrestagung.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white photograph of an old man with glasses, smiling at a lectern",
+        "caption": "Karl Barth speaking in Wuppertal, Germany, in 1956"
+      }
+    }
+  },
+  {
+    "file": "aimee-semple-mcpherson",
+    "width": 1162,
+    "height": 1600,
+    "credit": "Bain News Service, Library of Congress",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aimee_McPherson_LCCN2014711803.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white photograph of a woman in white with both arms raised, a Bible in one hand",
+        "caption": "Aimee Semple McPherson"
+      }
+    }
+  },
+  {
+    "file": "c-s-lewis",
+    "width": 500,
+    "height": 339,
+    "credit": "jschroe",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Kilns_1997.jpg",
+    "languages": {
+      "en": {
+        "alt": "A low red-brick house with tiled roofs behind a garden full of flowers",
+        "caption": "The Kilns, the house near Oxford where C. S. Lewis lived, in 1997"
+      }
+    }
+  },
+  {
+    "file": "dorothy-l-sayers",
+    "width": 500,
+    "height": 666,
+    "credit": "Boni and Liveright",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dorothy_L._Sayers.png",
+    "languages": {
+      "en": {
+        "alt": "A soft brown photograph of a young woman looking down",
+        "caption": "Dorothy L. Sayers in the 1920s"
+      }
+    }
+  },
+  {
+    "file": "richard-allen-portrait",
+    "width": 320,
+    "height": 443,
+    "credit": "From a book by Daniel Minort Baxter",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bishop_Richard_Allen_and_His_Spirit_-_Bishop_Richard_Allen.png",
+    "languages": {
+      "en": {
+        "alt": "An old engraving of a man in a dark coat and white neckcloth, in an oval",
+        "caption": "Richard Allen, in a picture from a book of 1923"
+      }
+    }
+  },
+  {
+    "file": "amazing-grace-1779",
+    "width": 330,
+    "height": 500,
+    "credit": "John Newton",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amazing_Grace-Olney_1779.jpg",
+    "languages": {
+      "en": {
+        "alt": "The words of a hymn in old print, beginning Amazing grace",
+        "caption": "Amazing Grace as it was first printed, in the Olney Hymns of 1779"
+      }
+    }
+  },
+  {
+    "file": "angelus-temple-1942",
+    "width": 1600,
+    "height": 1228,
+    "credit": "Los Angeles Times",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Angelus_Temple_worship_service_1942.jpg",
+    "languages": {
+      "en": {
+        "alt": "A black and white photograph of a packed hall, with people raising their hands",
+        "caption": "A service led by Aimee Semple McPherson at Angelus Temple in 1942"
+      }
+    }
+  },
+  {
+    "file": "bunyan-in-prison",
+    "width": 960,
+    "height": 714,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bunyan_in_prison.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of a man and a young girl in a prison cell, with a guard at the door",
+        "caption": "John Bunyan in jail with his blind daughter, as an artist imagined it later"
+      }
+    }
+  },
+  {
+    "file": "elizabeth-fry-portrait",
+    "width": 1205,
+    "height": 1600,
+    "credit": "After Charles Robert Leslie",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Fry_by_Charles_Robert_Leslie.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a woman with red hair in a thin white cap and shawl",
+        "caption": "Elizabeth Fry, after a painting by Charles Robert Leslie"
+      }
+    }
+  },
+  {
+    "file": "william-and-catherine-booth",
+    "width": 1600,
+    "height": 1159,
+    "credit": "After photographs by Elliott & Fry",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mme_Catherine_Booth,_M._William_Booth,_PA04138.jpg",
+    "languages": {
+      "en": {
+        "alt": "Two engravings side by side, of a woman in a bonnet and a man with a long dark beard",
+        "caption": "Catherine and William Booth"
+      }
+    }
+  },
+  {
+    "file": "herrnhut-first-stone",
+    "width": 960,
+    "height": 1393,
+    "credit": "Rijksmuseum",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Zinzendorf_legt_de_eerste_steen_voor_de_gemeenschap_Herrnhut,_RP-P-OB-115.695.jpg",
+    "languages": {
+      "en": {
+        "alt": "An engraving of people standing around a stone under tall trees",
+        "caption": "Laying the first stone at Herrnhut, in a print from about 1800"
+      }
+    }
+  },
+  {
+    "file": "mary-slessor",
+    "width": 1600,
+    "height": 1123,
+    "credit": "Centre for the Study of World Christianity, University of Edinburgh",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mary_Slessor_and_Four_Children,_Old_Calabar,_late_19th_century_(imp-cswc-GB-237-CSWC47-LS2-036).jpg",
+    "languages": {
+      "en": {
+        "alt": "A hand-coloured photograph of a woman with four young children",
+        "caption": "Mary Slessor with some of the children she brought up, in an old lantern slide"
+      }
+    }
+  },
+  {
+    "file": "slessor-court",
+    "width": 1478,
+    "height": 1062,
+    "credit": "Centre for the Study of World Christianity, University of Edinburgh",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%22Mary_Slessor_Presiding_at_Okoyong_Court,_Calabar%22,_late_19th_century_(imp-cswc-GB-237-CSWC47-LS2-032).jpg",
+    "languages": {
+      "en": {
+        "alt": "A hand-coloured photograph of a woman at a small table outdoors, with several men seated around her",
+        "caption": "Mary Slessor sitting as a judge at Okoyong, in an old lantern slide"
+      }
+    }
+  },
+  {
+    "file": "lake-tana-monastery",
+    "width": 1064,
+    "height": 1600,
+    "credit": "A. Davey",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Church_Entrance_(2261080249).jpg",
+    "languages": {
+      "en": {
+        "alt": "Tall wooden doors in a round church, with wall paintings behind",
+        "caption": "The doors of Ura Kidane Mehret, one of the old monastery churches of Lake Tana"
+      }
+    }
+  },
+  {
+    "file": "lake-hayq",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Radosław Botev",
+    "license": "CC BY 3.0 pl",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/pl/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hayq_Lake_Ethiopia_(3).jpg",
+    "languages": {
+      "en": {
+        "alt": "A blue lake with reeds in front, and a small boat far out",
+        "caption": "Lake Hayq in Ethiopia, where Tekle Haymanot studied under Iyasus Moa"
+      }
+    }
+  },
+  {
+    "file": "yared",
+    "width": 1067,
+    "height": 1600,
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Monastero_di_ura_kidanemihret,_interno,_affreschi_dal_xvi_al_xviii_secolo,_13_san_yared.jpg",
+    "languages": {
+      "en": {
+        "alt": "An Ethiopian wall painting of a man in white with a prayer staff, beside other singers",
+        "caption": "Yared, in a wall painting at the church of Ura Kidane Mehret, Lake Tana"
+      }
+    }
+  },
+  {
+    "file": "ethiopian-gospel-1450",
+    "width": 1600,
+    "height": 1115,
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Arte_copta_etiopica,_miniatura,_1450_ca..JPG",
+    "languages": {
+      "en": {
+        "alt": "An open handwritten book with a painted saint on one page and red patterned borders",
+        "caption": "An Ethiopian manuscript from about 1450, the time of Zara Yaqob, now in New York"
+      }
+    }
+  },
+  {
+    "file": "kongo-crucifix-b",
+    "width": 960,
+    "height": 1339,
+    "credit": "Brooklyn Museum",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_2011.74_Crucifix_Nkangi_Kiditu.jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark metal cross with the figure of Christ and smaller praying figures",
+        "caption": "A crucifix made by a Kongo artist"
+      }
+    }
+  },
+  {
+    "file": "pachomius",
+    "width": 330,
+    "height": 498,
+    "credit": "C messier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Agios_Pachomios_Hosios_Loukas.jpg",
+    "languages": {
+      "en": {
+        "alt": "A gold mosaic of a bearded monk in a brown hood",
+        "caption": "Pachomius, in a mosaic at the monastery of Hosios Loukas, Greece"
+      }
+    }
+  },
+  {
+    "file": "massawa-coast",
+    "width": 933,
+    "height": 584,
+    "credit": "S. H. Lockett, Bibliothèque nationale de France",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Panorama_de_la_C%C3%B4te_de_la_Mer_Rouge_aupr%C3%A8s_de_Massawah_-_sign%C3%A9_S._H._Lockett,_(%3F)_-_btv1b53121045b.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old drawing of a coastal town with mountains behind it",
+        "caption": "The coast at Massawa on the Red Sea in the 1870s. Onesimos was freed from slavery in this port"
+      }
+    }
+  },
+  {
+    "file": "gudina-tumsa-grave",
+    "width": 1129,
+    "height": 1600,
+    "credit": "David Castor",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gudina_Tumsas_grav.jpg",
+    "languages": {
+      "en": {
+        "alt": "A white marble grave with a cross, among trees",
+        "caption": "The grave of Gudina Tumsa in Addis Ababa"
+      }
+    }
+  },
+  {
+    "file": "lake-bunyonyi",
+    "width": 1600,
+    "height": 1200,
+    "credit": "PatriciaUganda",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_view_of_Lake_Bunyonyi.jpg",
+    "languages": {
+      "en": {
+        "alt": "A long lake with islands and green hills, seen from above",
+        "caption": "Lake Bunyonyi in Kigezi, the part of Uganda where Festo Kivengere was bishop"
+      }
+    }
+  },
+  {
+    "file": "john-chilembwe",
+    "width": 500,
+    "height": 656,
+    "credit": "National Archives of Malawi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chilembwe_and_family.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old photograph of a man in a suit with a woman and a small girl",
+        "caption": "John Chilembwe with his family"
+      }
+    }
+  },
+  {
+    "file": "providence-mission",
+    "width": 500,
+    "height": 343,
+    "credit": "National Archives of Malawi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Providence_Industrial_Mission_with_Rev_John_Chilembwe_sitting_on_the_far_left.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old photograph of a large group in front of a long brick church",
+        "caption": "The Providence Industrial Mission, with John Chilembwe on the far left"
+      }
+    }
+  },
+  {
+    "file": "harare-cathedral",
+    "width": 1600,
+    "height": 1416,
+    "credit": "Damien Farrell",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Harare_anglicanchurch.JPG",
+    "languages": {
+      "en": {
+        "alt": "A stone church with a tall square bell tower",
+        "caption": "The Anglican cathedral in Harare, the capital of the country where Bernard Mizeki worked"
+      }
+    }
+  },
+  {
+    "file": "ambohipotsy-church",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Alno",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:FJKM_Rasalama_Maritiora_Ambohipotsy_-_Fa%C3%A7ade_principale_-_Antananarivo_2017.jpg",
+    "languages": {
+      "en": {
+        "alt": "A stone church with a tall pointed spire",
+        "caption": "The church at Ambohipotsy in Antananarivo, which bears Rasalama’s name"
+      }
+    }
+  },
+  {
+    "file": "antananarivo-cathedral",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Alno",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Marie_Immacul%C3%A9e_Conception_Andohalo_-_Fa%C3%A7ade_-_Antananarivo_2017.jpg",
+    "languages": {
+      "en": {
+        "alt": "A pale stone cathedral with two towers and a round window",
+        "caption": "The Catholic cathedral at Andohalo in Antananarivo"
+      }
+    }
+  },
+  {
+    "file": "babalola-riran",
+    "width": 1600,
+    "height": 902,
+    "credit": "Odunayodeji",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_ayo_babalola_riran_river_-explorenigeria.jpg",
+    "languages": {
+      "en": {
+        "alt": "Water lilies on still water, with thick green trees around it",
+        "caption": "The Riran river in Nigeria, linked with the ministry of Joseph Ayo Babalola"
+      }
+    }
+  },
+  {
+    "file": "vaal-river",
+    "width": 807,
+    "height": 451,
+    "credit": "FaysaLBinDaruL",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_the_Vaal_River,_Parys.jpg",
+    "languages": {
+      "en": {
+        "alt": "A wide river with rocks and trees along the bank",
+        "caption": "The Vaal River at Parys, in the Free State, where Christina Nku was born"
+      }
+    }
+  },
+  {
+    "file": "albert-luthuli",
+    "width": 1124,
+    "height": 1600,
+    "credit": "Anefo, Dutch National Archives",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Albert_Lutuli_Anefo.jpg",
+    "languages": {
+      "en": {
+        "alt": "A smiling man in a coat, sitting in a car",
+        "caption": "Albert Luthuli"
+      }
+    }
+  },
+  {
+    "file": "beyers-naude",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Bert Verhoeff, Anefo",
+    "license": "CC BY-SA 3.0 nl",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christiaan_Frederik_Beyers_Naud%C3%A9_(1972).jpg",
+    "languages": {
+      "en": {
+        "alt": "A man in glasses and a dark suit",
+        "caption": "Beyers Naudé in 1972"
+      }
+    }
+  },
+  {
+    "file": "robert-moffat",
+    "width": 1323,
+    "height": 1600,
+    "credit": "William Scott",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Moffat_by_William_Scott.jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark portrait of a man with a black coat",
+        "caption": "Robert Moffat, painted by William Scott"
+      }
+    }
+  },
+  {
+    "file": "moffat-preaching",
+    "width": 500,
+    "height": 436,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Moffat_preaching_at_Mosheu's_village.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old engraving of a man preaching from an ox wagon to a crowd",
+        "caption": "Robert Moffat preaching from his wagon, in a print from 1846"
+      }
+    }
+  },
+  {
+    "file": "lottie-moon",
+    "width": 960,
+    "height": 1444,
+    "credit": "Unknown photographer",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lottie_Moon-1.jpg",
+    "languages": {
+      "en": {
+        "alt": "An oval photograph of a young woman with dark hair and a large bow",
+        "caption": "Lottie Moon as a young woman"
+      }
+    }
+  },
+  {
+    "file": "amy-carmichael",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Johannes Schade",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amy_Carmichael_statue_Bangor.jpg",
+    "languages": {
+      "en": {
+        "alt": "A bronze statue of a girl in a hat and coat, on a stone block",
+        "caption": "A statue of Amy Carmichael as a girl, in Bangor, Northern Ireland"
+      }
+    }
+  },
+  {
+    "file": "vellore-hospital",
+    "width": 1600,
+    "height": 900,
+    "credit": "Tachs",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CMC_Main_building.jpg",
+    "languages": {
+      "en": {
+        "alt": "A hospital building behind trees, with people crossing the road",
+        "caption": "The Christian Medical College in Vellore, which grew from Ida Scudder’s work"
+      }
+    }
+  },
+  {
+    "file": "dornakal-cathedral",
+    "width": 960,
+    "height": 718,
+    "credit": "Jacob Pabbathy",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ephiphany_Cathedral_Dornakal.jpg",
+    "languages": {
+      "en": {
+        "alt": "A pale cathedral with two domed towers at the end of a path lined with trees",
+        "caption": "Epiphany Cathedral in Dornakal, the town where V. S. Azariah was bishop"
+      }
+    }
+  },
+  {
+    "file": "ziegenbalg-print",
+    "width": 964,
+    "height": 1600,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PPN663949092_Bartholomaeus_Ziegenbalg,_Misnensis_Saxo._Ecclesis_ex_Indis_collectae_Prapositus.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old print of a man in a curled wig and a black gown",
+        "caption": "Bartholomäus Ziegenbalg, in an old print"
+      }
+    }
+  },
+  {
+    "file": "henry-martyn",
+    "width": 960,
+    "height": 1113,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Martyn_(missionary).jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a young man in a black coat, with palm trees behind",
+        "caption": "Henry Martyn"
+      }
+    }
+  },
+  {
+    "file": "robert-morrison",
+    "width": 1254,
+    "height": 1600,
+    "credit": "John Wildman",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Morrison_by_John_Richard_Wildman.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a man in black holding a rolled paper",
+        "caption": "Robert Morrison, painted by John Wildman"
+      }
+    }
+  },
+  {
+    "file": "matteo-ricci",
+    "width": 500,
+    "height": 658,
+    "credit": "Emmanuel Pereira",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ricciportrait.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a bearded man in a dark robe and a tall black hat",
+        "caption": "Matteo Ricci, painted in 1610 by the Chinese Jesuit brother Emmanuel Pereira"
+      }
+    }
+  },
+  {
+    "file": "ann-judson",
+    "width": 500,
+    "height": 539,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Ann_Hasseltine_Judson_(4673541).jpg",
+    "languages": {
+      "en": {
+        "alt": "A print of a young woman with curled hair and a lace collar",
+        "caption": "Ann Judson, in an old print"
+      }
+    }
+  },
+  {
+    "file": "adoniram-judson",
+    "width": 500,
+    "height": 594,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Adoniram_Judson_1846.jpg",
+    "languages": {
+      "en": {
+        "alt": "A portrait of a clean-shaven man in a black coat",
+        "caption": "Adoniram Judson in 1846"
+      }
+    }
+  },
+  {
+    "file": "david-brainerd",
+    "width": 500,
+    "height": 781,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:David_Brainerd_on_horseback.jpg",
+    "languages": {
+      "en": {
+        "alt": "A drawing of a man on horseback passing a camp in the woods",
+        "caption": "David Brainerd on his travels, in a drawing from 1891"
+      }
+    }
+  },
+  {
+    "file": "amanda-smith",
+    "width": 1013,
+    "height": 1600,
+    "credit": "T. B. Latchmore",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amanda_Berry_Smith_by_T._B._Latchmore.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old photograph of a seated woman in a shawl, with a book",
+        "caption": "Amanda Smith"
+      }
+    }
+  },
+  {
+    "file": "john-r-mott",
+    "width": 500,
+    "height": 614,
+    "credit": "Unknown photographer",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Raleigh_Mott,_1910.jpg",
+    "languages": {
+      "en": {
+        "alt": "A photograph of a man in a dark suit",
+        "caption": "John R. Mott in 1910"
+      }
+    }
+  },
+  {
+    "file": "kagawa-haru",
+    "width": 330,
+    "height": 414,
+    "credit": "Kagawa Archives, Tokyo",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:KAGAWA_Toyohiko_and_Haru.JPG",
+    "languages": {
+      "en": {
+        "alt": "An old photograph of a young Japanese man and woman",
+        "caption": "Toyohiko Kagawa with his wife Haru in 1913"
+      }
+    }
+  },
+  {
+    "file": "leo-attila",
+    "width": 960,
+    "height": 590,
+    "credit": "Raphael",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Leoattila-Raphael.jpg",
+    "languages": {
+      "en": {
+        "alt": "A crowded painting of a pope on a white horse facing an army, with two figures in the sky",
+        "caption": "The meeting of Leo and Attila, painted by Raphael in 1514"
+      }
+    }
+  },
+  {
+    "file": "anthony-of-padua",
+    "width": 330,
+    "height": 661,
+    "credit": "Antonio de Pereda",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Pereda_y_Salgado_-_Saint_Anthony_of_Padua_and_the_Christ_Child_-_A63_-_Hispanic_Society_of_America.jpg",
+    "languages": {
+      "en": {
+        "alt": "A painting of a friar in brown holding the child Jesus",
+        "caption": "Anthony of Padua with the child Jesus, painted by Antonio de Pereda in 1655"
+      }
+    }
+  },
+  {
+    "file": "bonaventure-c",
+    "width": 1213,
+    "height": 1600,
+    "credit": "José Luiz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vision_of_St._Bonaventura_-_Domenico_Vaccaro_-_San_Lorenzo_Maggiore_(museum)_-_Naples_-_Italy_2015.JPG",
+    "languages": {
+      "en": {
+        "alt": "A painting of a kneeling friar looking up at a vision of light",
+        "caption": "A vision of Bonaventure, painted by Domenico Vaccaro, in Naples"
+      }
+    }
+  },
+  {
+    "file": "handel",
+    "width": 1324,
+    "height": 1600,
+    "credit": "Attributed to Balthasar Denner",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:George_Frideric_Handel_by_Balthasar_Denner.jpg",
+    "languages": {
+      "en": {
+        "alt": "A portrait of a man in a long pale wig and a brown coat",
+        "caption": "George Frideric Handel in about 1727"
+      }
+    }
+  },
+  {
+    "file": "g-k-chesterton",
+    "width": 500,
+    "height": 513,
+    "credit": "Herbert Lambert",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chesterton_in_the_20s.jpg",
+    "languages": {
+      "en": {
+        "alt": "A photograph of a large man with a moustache, in a heavy coat",
+        "caption": "G. K. Chesterton in the 1920s"
+      }
+    }
+  },
+  {
+    "file": "harriet-beecher-stowe",
+    "width": 1273,
+    "height": 1600,
+    "credit": "Alanson Fisher",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Alanson_Fisher_-_Harriet_Beecher_Stowe_-_Google_Art_Project.jpg",
+    "languages": {
+      "en": {
+        "alt": "An oval portrait of a woman in a dark dress with lace cuffs",
+        "caption": "Harriet Beecher Stowe, painted by Alanson Fisher in 1853"
+      }
+    }
+  },
+  {
+    "file": "gregory-of-nazianzus",
+    "width": 500,
+    "height": 354,
+    "credit": "Menologion of Basil II, Vatican Library",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Menologion_of_Basil_II_-_Gregory_of_Nazianzus.jpg",
+    "languages": {
+      "en": {
+        "alt": "A gold painting of a bishop with a book, standing under an arch",
+        "caption": "Gregory of Nazianzus, in a book made in Constantinople in about 985"
+      }
+    }
+  },
+  {
+    "file": "gregory-of-nyssa",
+    "width": 1600,
+    "height": 1079,
+    "credit": "Menologion of Basil II, Vatican Library",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gregory_of_Nyssa_(Menologion_of_Basil_II).jpg",
+    "languages": {
+      "en": {
+        "alt": "A gold painting of a bishop with a book, in front of a long building",
+        "caption": "Gregory of Nyssa, in a book made in Constantinople in about 985"
+      }
+    }
+  },
+  {
+    "file": "francis-de-sales",
+    "width": 1274,
+    "height": 1600,
+    "credit": "Unknown artist",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Bussy-Rabutin_-_Saint_Fran%C3%A7ois_de_Sales,_%C3%A9v%C3%AAque_de_Gen%C3%A8ve_(bgw19_0375)_(cropped).jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark painting of a bearded bishop wearing a cross",
+        "caption": "Francis de Sales, in a painting from the 1600s"
+      }
+    }
+  },
+  {
+    "file": "bobbio-abbey",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Mongolo1984",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Abbazia_di_San_Colombano_(Bobbio),_esterno_01.jpg",
+    "languages": {
+      "en": {
+        "alt": "A stone church with a row of arches along the front",
+        "caption": "The abbey church of Saint Columbanus at Bobbio, Italy"
+      }
+    }
+  },
+  {
+    "file": "john-xxiii",
+    "width": 864,
+    "height": 1082,
+    "credit": "Anefo, Dutch National Archives",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kardinaal_Angelo_Giuseppe_Roncalli_nieuwe_Paus,_Johannes_XXIII,_Bestanddeelnr_909-9364.jpg",
+    "languages": {
+      "en": {
+        "alt": "A photograph of a smiling churchman holding his hat",
+        "caption": "Angelo Roncalli in 1958, at the time he became Pope John XXIII"
+      }
+    }
+  },
+  {
+    "file": "torre-pellice-church",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Flucco",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tempio_nuovo_Torre.jpg",
+    "languages": {
+      "en": {
+        "alt": "A yellow church with two towers and a round window",
+        "caption": "The Waldensian church in Torre Pellice, in the Alps of north-west Italy"
       }
     }
   },
@@ -2274,22 +4584,6 @@
       "en": {
         "alt": "Old photograph of a man in black watching two boys box while others look on",
         "caption": "A Maryknoll brother teaches boys to box in China, between 1918 and 1938"
-      }
-    }
-  },
-  {
-    "file": "lottie-moon",
-    "width": 960,
-    "height": 1444,
-    "focus": "50% 30%",
-    "credit": "Unknown",
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Lottie_Moon-1.jpg",
-    "languages": {
-      "en": {
-        "alt": "Oval black and white portrait of a young woman with ribbons in her hair",
-        "caption": "Lottie Moon, who served in China for 39 years"
       }
     }
   },

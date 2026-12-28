@@ -1,0 +1,137 @@
+{
+  "kind": "person",
+  "year": 480,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "",
+  "photo": "archive/benedict-of-nursia",
+  "languages": {
+    "en": {
+      "title": "Benedict of Nursia",
+      "names": [
+        "Saint Benedict"
+      ],
+      "summary": "The monk who wrote a small book of rules, and with it shaped a thousand years of Christian life.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 480, in Norcia, Italy",
+          "sources": [
+            "vatican-benedict"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "Monte Cassino, in 529",
+          "sources": [
+            "vatican-benedict"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Rule of Saint Benedict",
+          "sources": [
+            "ct-benedict",
+            "vatican-benedict"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The cave",
+          "passages": [
+            {
+              "text": "Benedict was born as the Roman world was falling apart. His parents sent him to study in Rome, but he disliked how people lived there, and he left. He went to live in a cave at Subiaco, in the hills east of the city. A monk let food down to him on a rope with a bell tied to it.",
+              "sources": [
+                "vatican-benedict",
+                "ct-benedict"
+              ]
+            },
+            {
+              "text": "Almost all we know of him comes from a book by Pope Gregory the Great, written some decades after his death and full of miracles.",
+              "sources": [
+                "ct-benedict"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The poisoned cup",
+          "passages": [
+            {
+              "text": "Some monks asked him to be their abbot. They soon regretted it, because he was strict, and they tried to poison his wine. In Gregory’s story, Benedict made the sign of the cross over the glass and it broke. He forgave them, told them to find another abbot, and went back to his cave.",
+              "sources": [
+                "ct-benedict"
+              ]
+            },
+            {
+              "text": "Others came. He set up 12 small monasteries, and then in 529 moved to the mountain of Monte Cassino, south of Rome.",
+              "sources": [
+                "ct-benedict",
+                "vatican-benedict"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A little rule for beginners",
+          "passages": [
+            {
+              "text": "There he wrote his Rule. It divides the day between prayer, work and reading. Monks eat together, own nothing of their own and obey their abbot. The abbot must be both a strict teacher and a tender father.",
+              "sources": [
+                "ct-benedict",
+                "vatican-benedict"
+              ]
+            },
+            {
+              "text": "What made it last was its good sense. Benedict allowed for age, for sickness and for weakness. He hoped to lay down nothing harsh and nothing heavy, he said, and he called it only a beginning.",
+              "sources": [
+                "ct-benedict",
+                "vatican-benedict"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Shining in the dark",
+          "passages": [
+            {
+              "text": "The times were terrible. Armies marched up and down Italy, and old Rome was dying. Gregory wrote about Benedict to show people that there was still light in the darkness.",
+              "sources": [
+                "vatican-benedict"
+              ]
+            },
+            {
+              "text": "Benedict called the monastery a school for the service of the Lord. Nothing was to come before the times of prayer. But prayer was to lead to work, and to people. The abbot should listen even to the youngest, because God often shows the youngest what is best.",
+              "sources": [
+                "vatican-benedict"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it grew into",
+          "passages": [
+            {
+              "text": "Over the following centuries most monasteries in Western Europe came to live by it. They prayed, farmed, copied books and took in strangers. Bernard of Clairvaux and Anselm of Canterbury were among those formed by it.",
+              "sources": [
+                "ct-benedict",
+                "ct-bernard",
+                "ct-anselm"
+              ]
+            },
+            {
+              "text": "Benedict was buried beside his sister Scholastica, who had followed the same life. In 1964 Pope Paul VI named him patron saint of Europe.",
+              "sources": [
+                "ct-benedict",
+                "vatican-benedict"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

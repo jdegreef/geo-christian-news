@@ -1,0 +1,120 @@
+{
+  "kind": "person",
+  "year": 1865,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "methodist",
+  "photo": "archive/john-r-mott",
+  "languages": {
+    "en": {
+      "title": "John R. Mott",
+      "names": [
+        "John Mott"
+      ],
+      "summary": "The student leader who travelled 1.7 million miles to bring Christians together, and won the Nobel Peace Prize.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1865, Livingston Manor, New York",
+          "sources": [
+            "bu-mott"
+          ]
+        },
+        {
+          "label": "Chaired",
+          "text": "The World Missionary Conference, Edinburgh 1910",
+          "sources": [
+            "bu-mott"
+          ]
+        },
+        {
+          "label": "Nobel Peace Prize",
+          "text": "1946",
+          "sources": [
+            "bu-mott"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1955",
+          "sources": [
+            "bu-mott"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A student among students",
+          "passages": [
+            {
+              "text": "John Mott grew up in a Methodist home in Iowa, and lost his faith for a time. At Cornell University he found it again. At a summer conference led by Dwight L. Moody he was among the first hundred students to sign a promise that they would become missionaries if God allowed.",
+              "sources": [
+                "bu-mott"
+              ]
+            },
+            {
+              "text": "He never became one in the usual sense. He took a job with the student YMCA for one year, and stayed for 44.",
+              "sources": [
+                "bu-mott"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "This generation",
+          "passages": [
+            {
+              "text": "His call was for “the evangelization of the world in this generation”. He believed that students could be the lever that moved the world. By 1951 more than 20,000 had offered to go as missionaries through the movement that he led.",
+              "sources": [
+                "bu-mott"
+              ]
+            },
+            {
+              "text": "In 1895 he helped to found a federation of Christian students from many countries.",
+              "sources": [
+                "bu-mott"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Edinburgh",
+          "passages": [
+            {
+              "text": "In 1910 he led the World Missionary Conference at Edinburgh. He had planned it, he was its chairman, and he led the group that carried on its work. In the next years he went round the world, helping the churches of Asia to form councils of their own.",
+              "sources": [
+                "bu-mott"
+              ]
+            },
+            {
+              "text": "He came to see that mission was not something that the West did for the rest. In the council that he led from the 1920s, leaders from East and West and from North and South sat together. V. S. Azariah was one of the Asian leaders with whom he made friends when both were young.",
+              "sources": [
+                "bu-mott",
+                "bu-azariah"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "War and peace",
+          "passages": [
+            {
+              "text": "In the First World War he led a large effort to help soldiers and prisoners. Between the wars and after them, he worked to bring Christians of enemy nations back together. In 1946 he was given the Nobel Peace Prize.",
+              "sources": [
+                "bu-mott"
+              ]
+            },
+            {
+              "text": "When the World Council of Churches was formed at Amsterdam in 1948, it made him its honorary president. He has been called its father. He was not a bishop or even a minister. All his life he was a layman.",
+              "sources": [
+                "bu-mott"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

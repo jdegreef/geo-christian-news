@@ -126,6 +126,13 @@
           "title": "The church today",
           "passages": [
             {
+              "text": "Its music goes back, by tradition, to Yared, a singer of the time of Emperor Gebre Meskel. Emperor Zara Yaqob, who ruled from 1434, reformed its calendar and wrote books of theology.",
+              "sources": [
+                "dacb-yared",
+                "dacb-zara"
+              ]
+            },
+            {
               "text": "For most of its history the church received its bishops from Alexandria. It has governed itself since 1950.",
               "sources": [
                 "dacb-frumentius",

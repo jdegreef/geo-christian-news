@@ -1,0 +1,122 @@
+{
+  "kind": "person",
+  "year": 1807,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "methodist",
+  "photo": "archive/phoebe-palmer",
+  "languages": {
+    "en": {
+      "title": "Phoebe Palmer",
+      "summary": "The doctor’s wife whose Tuesday prayer meeting changed the Methodists, and helped prepare the way for the Pentecostals.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "18 December 1807",
+          "sources": [
+            "ct-palmer"
+          ]
+        },
+        {
+          "label": "Home",
+          "text": "New York",
+          "sources": [
+            "ct-palmer"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Teaching about holiness",
+          "sources": [
+            "ct-palmer"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Waiting for a feeling",
+          "passages": [
+            {
+              "text": "Phoebe Worrall grew up in a home where the family worshipped together twice a day. Methodists expected that a person would be converted in one powerful moment. She never had such a moment. She could not remember a time when she had not been a Christian, and it worried her.",
+              "sources": [
+                "ct-palmer"
+              ]
+            },
+            {
+              "text": "She married a doctor, Walter Palmer. Their first two children died within months of being born. She thought that God was teaching her to give herself to him completely. Few people today would say it to a grieving mother in that way, but it was how she understood it.",
+              "sources": [
+                "ct-palmer"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Take God at his word",
+          "passages": [
+            {
+              "text": "Then she saw that she did not need a feeling. It was enough to believe. She had been like Naaman in the Bible, she wrote, who wanted some great thing to happen.",
+              "sources": [
+                "ct-palmer"
+              ]
+            },
+            {
+              "text": "She made of this a simple path to a holy life. Give yourself wholly to God. Believe that he accepts what is given to him. Tell others. John Wesley had taught that Christians could be made perfect in love, and she made it something that could happen today.",
+              "sources": [
+                "ct-palmer",
+                "ct-wesley"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tuesdays",
+          "passages": [
+            {
+              "text": "She and her sister began a prayer meeting for women on Tuesday afternoons. After six years men came too, a professor of philosophy among them. Groups like it sprang up all over the country, with people from many churches. About 25,000 Americans are thought to have been converted through her work.",
+              "sources": [
+                "ct-palmer"
+              ]
+            },
+            {
+              "text": "She also cared about the poor. She helped to start one of the first missions in an American inner city, in a rough part of New York.",
+              "sources": [
+                "ct-palmer"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A woman speaking",
+          "passages": [
+            {
+              "text": "Many did not like it. She did not claim that women should be preachers in the ordinary sense. But God sometimes calls women out of their usual place, she said, to positions of great responsibility.",
+              "sources": [
+                "ct-palmer"
+              ]
+            },
+            {
+              "text": "When she was attacked for it, a young Englishwoman named Catherine Booth wrote in her defence.",
+              "sources": [
+                "ct-palmer",
+                "ct-catherine-booth"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What came of it",
+          "passages": [
+            {
+              "text": "The Salvation Army and the Church of the Nazarene took up her teaching. So did the churches from which the Pentecostal movement came.",
+              "sources": [
+                "ct-palmer"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

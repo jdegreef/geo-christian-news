@@ -1,0 +1,137 @@
+{
+  "kind": "person",
+  "year": 1685,
+  "countries": [
+    "germany",
+    "united-kingdom"
+  ],
+  "tradition": "lutheran",
+  "photo": "archive/handel",
+  "languages": {
+    "en": {
+      "title": "George Frideric Handel",
+      "names": [
+        "Handel"
+      ],
+      "summary": "The bankrupt opera composer who wrote Messiah in 24 days.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1685, Germany",
+          "sources": [
+            "ct-handel"
+          ]
+        },
+        {
+          "label": "Messiah written",
+          "text": "August and September 1741",
+          "sources": [
+            "ct-handel"
+          ]
+        },
+        {
+          "label": "First heard",
+          "text": "13 April 1742, Dublin",
+          "sources": [
+            "ct-handel"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1759, the day before Easter",
+          "sources": [
+            "ct-handel"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The boy who was to be a lawyer",
+          "passages": [
+            {
+              "text": "George Frideric Handel’s father was a surgeon and barber, and wanted his son to be a lawyer. He let him have music lessons only when he was nine. By twelve the boy could stand in for his teacher at the organ.",
+              "sources": [
+                "ct-handel"
+              ]
+            },
+            {
+              "text": "He studied in Germany and Italy, and then settled in England for the rest of his life. Johann Sebastian Bach was born in the same year and the same country. They never met.",
+              "sources": [
+                "ct-handel"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Empty seats",
+          "passages": [
+            {
+              "text": "Handel loved opera, and London was growing tired of it. When friends worried about the empty hall, he joked that the music would sound all the better. In 1737 his company went bankrupt, and he seems to have had a stroke.",
+              "sources": [
+                "ct-handel"
+              ]
+            },
+            {
+              "text": "He turned to something new, Bible stories told in music without costumes or acting. Many church people were shocked. The words of God were being sung in a theatre, by theatre people. The bishop of London tried to stop it. Handel said that he had read his Bible very well, and would choose for himself.",
+              "sources": [
+                "ct-handel"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Twenty-four days",
+          "passages": [
+            {
+              "text": "In 1741 he was in debt and in despair. A friend, Charles Jennens, brought him a text about Christ made up wholly of words from the Bible. Then some charities in Dublin asked for a new work, to raise money for people in prison for debt.",
+              "sources": [
+                "ct-handel"
+              ]
+            },
+            {
+              "text": "He began on 22 August. He hardly ate or left his room. In 24 days he had filled 260 pages. When he had written the Hallelujah Chorus, he said that he had seemed to see all heaven before him, and the great God himself.",
+              "sources": [
+                "ct-handel"
+              ]
+            },
+            {
+              "text": "In Dublin 700 people squeezed in to hear it. Ladies were asked to leave the hoops out of their skirts, and men to leave their swords at home. The money set 142 prisoners free.",
+              "sources": [
+                "ct-handel"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Standing up",
+          "passages": [
+            {
+              "text": "London was slower to like it. The king is said to have stood up when the Hallelujah Chorus began, and audiences have stood ever since. Some think that he was hard of hearing and took it for the national anthem.",
+              "sources": [
+                "ct-handel"
+              ]
+            },
+            {
+              "text": "John Wesley heard Messiah in Bristol Cathedral. He doubted whether that congregation had ever been so serious at a sermon.",
+              "sources": [
+                "ct-handel"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Easter",
+          "passages": [
+            {
+              "text": "Handel thought of Messiah as music for the weeks before Easter. In his lifetime it was never given at Christmas. He hoped to die at Easter, and to meet his Lord on the day of his resurrection. He died the day before it, in 1759.",
+              "sources": [
+                "ct-handel"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

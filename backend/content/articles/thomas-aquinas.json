@@ -1,0 +1,155 @@
+{
+  "kind": "person",
+  "year": 1225,
+  "countries": [
+    "italy",
+    "france"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/thomas-aquinas",
+  "languages": {
+    "en": {
+      "title": "Thomas Aquinas",
+      "names": [
+        "Aquinas",
+        "Saint Thomas Aquinas"
+      ],
+      "summary": "The silent student they called the dumb ox, who became the greatest teacher of the medieval church.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1224 or 1225, near Aquino in Italy",
+          "sources": [
+            "vatican-aquinas"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1274",
+          "sources": [
+            "ct-dominic"
+          ]
+        },
+        {
+          "label": "Order",
+          "text": "Dominican",
+          "sources": [
+            "ct-aquinas"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Summa Theologiae",
+          "sources": [
+            "ct-aquinas"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Kidnapped",
+          "passages": [
+            {
+              "text": "Thomas came from a noble family who planned a great career in the church for him. At university in Naples he met the followers of Dominic, who begged for their bread, and he wanted to join them. His brothers kidnapped him and kept him locked up for more than a year. He did not change his mind.",
+              "sources": [
+                "ct-aquinas"
+              ]
+            },
+            {
+              "text": "He was big, slow of speech and lost in thought. His fellow students called him the dumb ox. His teacher, Albert the Great, thought otherwise, and the two became friends for life.",
+              "sources": [
+                "ct-aquinas",
+                "vatican-aquinas"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Faith and reason",
+          "passages": [
+            {
+              "text": "The books of the Greek philosopher Aristotle had just come back to Western Europe, along with the works of Muslim and Jewish thinkers who had studied him. Here was a whole account of the world worked out without the Bible. Some Christians were dazzled and others were alarmed.",
+              "sources": [
+                "ct-aquinas",
+                "vatican-aquinas"
+              ]
+            },
+            {
+              "text": "Thomas got better translations and read him closely. He kept what he thought true and answered what he thought false. He learned from Christian teachers too, among them John of Damascus. Reason and faith cannot really disagree, he taught, because both come from God. Reason can show that there is a God. Only God can tell us who he is.",
+              "sources": [
+                "vatican-aquinas",
+                "ct-aquinas",
+                "ct-damascus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The great book",
+          "passages": [
+            {
+              "text": "His Summa Theologiae is a huge account of the whole of Christian teaching, built from the starting point that everything is to be seen from the side of God. The hymns for Holy Communion that Catholics still sing are thought to be his as well.",
+              "sources": [
+                "ct-aquinas",
+                "vatican-aquinas"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Straw",
+          "passages": [
+            {
+              "text": "He never finished it. Near the end of his life something happened to him while he was praying, and he stopped writing. His secretary begged him to go on. I cannot, he said. What I have written seems like straw to me, compared with what has been shown to me. He died a few months later.",
+              "sources": [
+                "ct-aquinas"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The preacher",
+          "passages": [
+            {
+              "text": "He was not only a man of books. He preached to ordinary people too, and they came gladly. Students in Paris packed the halls to hear him.",
+              "sources": [
+                "vatican-aquinas"
+              ]
+            },
+            {
+              "text": "There is a story that he sat at dinner with the king of France, saying nothing, and suddenly brought his fist down on the table. He had thought of an answer to the Manichees, who said that the world was made by an evil power.",
+              "sources": [
+                "ct-aquinas"
+              ]
+            },
+            {
+              "text": "He died on a journey, on his way to a council at Lyons.",
+              "sources": [
+                "vatican-aquinas"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "The Franciscan Bonaventure taught in Paris in the same years.",
+              "sources": [
+                "vatican-bonaventure",
+                "ct-aquinas"
+              ]
+            },
+            {
+              "text": "Some of his ideas were attacked at first. Later the Catholic Church made him its model teacher, and in 1879 a pope asked all its students to learn from him. Catholic and Protestant scholars both draw on him today.",
+              "sources": [
+                "ct-aquinas"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

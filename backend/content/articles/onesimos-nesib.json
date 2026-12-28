@@ -1,0 +1,137 @@
+{
+  "kind": "person",
+  "year": 1856,
+  "countries": [
+    "ethiopia",
+    "eritrea"
+  ],
+  "tradition": "lutheran",
+  "photo": "archive/massawa-coast",
+  "languages": {
+    "en": {
+      "title": "Onesimos Nesib",
+      "names": [
+        "Onesimus Nesib"
+      ],
+      "summary": "The boy sold as a slave who gave the Oromo people the Bible in their own language.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1856, western Ethiopia",
+          "sources": [
+            "dacb-onesimos"
+          ]
+        },
+        {
+          "label": "Baptised",
+          "text": "Easter 1872",
+          "sources": [
+            "dacb-onesimos"
+          ]
+        },
+        {
+          "label": "Oromo Bible printed",
+          "text": "1899",
+          "sources": [
+            "dacb-onesimos"
+          ]
+        },
+        {
+          "label": "Worked with",
+          "text": "Aster Ganno",
+          "sources": [
+            "dacb-onesimos"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A name that came true",
+          "passages": [
+            {
+              "text": "His parents called him Hika, which means translator in Oromo. He was four when his father died. Raiders took him from his mother and sold him. He was stolen and sold again, four times in all, before a French official freed him at the port of Massawa on the Red Sea.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            },
+            {
+              "text": "Swedish missionaries had a school there. He became a Christian, and at his baptism in 1872 he took the name Onesimos, after the slave in the New Testament whom Paul calls a brother.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The road that was closed",
+          "passages": [
+            {
+              "text": "He prayed to go back to his own people with the gospel. After five years of study in Sweden he set out. The road was closed by war, so the party went round by Sudan. Fever struck them, and one of them died on the way. They turned back. They had been a few days’ walk from Oromo villages, and did not know it.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            },
+            {
+              "text": "A later attempt ended when they were told to join the Orthodox church or leave.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Two translators",
+          "passages": [
+            {
+              "text": "If he could not go, a book could. In 1886 he began to translate the Bible. He soon found that he did not know enough Oromo, because he had been taken away as a small child.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            },
+            {
+              "text": "The help came from a young woman. Aster Ganno had been freed from slavery herself, and was a pupil at the mission school. She had a gift for words. She made a list of pure Oromo words for him, and wrote down from memory 500 riddles, stories, proverbs and songs. The New Testament came out in 1893 without her name in it. She was not thanked in print.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            },
+            {
+              "text": "The Old Testament was finished in 1897. While he was in Switzerland seeing it through the press, he heard that his baby girl had died. His wife Lydia wrote that he should stay and finish the work. The Bible was printed in 1899.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Home at last",
+          "passages": [
+            {
+              "text": "In 1904 he reached Nekemte in western Ethiopia, about forty years after he had been taken from his mother. The governor gave him land and a house, and he opened a school.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            },
+            {
+              "text": "He preached in Oromo. The clergy accused him, and in 1906 the archbishop condemned him. He lost all he owned and was put in chains. The emperor’s judge found him guilty of no crime, but he was told to stop teaching. He went on reading the Bible to people in his own home.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he left",
+          "passages": [
+            {
+              "text": "His translation was in use for more than seventy-five years. You can read more about it under Oromo Bible.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

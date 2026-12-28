@@ -1,0 +1,148 @@
+{
+  "kind": "person",
+  "year": 1330,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "protestant",
+  "photo": "archive/wycliffe-reading-his-bible",
+  "languages": {
+    "en": {
+      "title": "John Wycliffe",
+      "summary": "The Oxford scholar who wanted the Bible in English, and whose bones were dug up and burned long after he died.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Lived",
+          "text": "In the 1300s, in England",
+          "sources": [
+            "ct-wycliffe"
+          ]
+        },
+        {
+          "label": "Role",
+          "text": "Philosopher at Oxford and parish priest at Lutterworth",
+          "sources": [
+            "ct-wycliffe"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Beginning the translation of the Bible into English",
+          "sources": [
+            "ct-wycliffe"
+          ]
+        },
+        {
+          "label": "Followers",
+          "text": "The Lollards",
+          "sources": [
+            "ct-wycliffe"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "From the sheep farm to Oxford",
+          "passages": [
+            {
+              "text": "Wycliffe came from a sheep farm some 200 miles from London. He went to Oxford in 1346, but the Black Death kept closing in, and he was not made a doctor until 1372. By then he was thought to be the university’s leading thinker.",
+              "sources": [
+                "ct-wycliffe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "An argument about money",
+          "passages": [
+            {
+              "text": "The pope asked England for money at a time when the country feared a French attack. Wycliffe advised that it should not be paid. The church was too rich already, he said, and Christ had called his disciples to be poor.",
+              "sources": [
+                "ct-wycliffe"
+              ]
+            },
+            {
+              "text": "He was called to London to answer for this, but the hearing ended in a brawl before it had really begun. Pope Gregory XI then condemned him on 18 counts and called him the master of errors. Wycliffe answered that he was ready to defend his beliefs to the death.",
+              "sources": [
+                "ct-wycliffe"
+              ]
+            },
+            {
+              "text": "He was too popular to be crushed, and from 1378 there were two rival popes to distract everyone. He was sent to live quietly in his parish at Lutterworth.",
+              "sources": [
+                "ct-wycliffe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he taught",
+          "passages": [
+            {
+              "text": "In Lutterworth he read and wrote. Scripture, he said, comes before the pope and the church. Christians should trust in Christ alone to put them right with God. He called indulgences an insult to God’s wisdom, and denied that the bread at Mass stops being bread.",
+              "sources": [
+                "ct-wycliffe"
+              ]
+            },
+            {
+              "text": "Martin Luther would say much the same about indulgences and Scripture, but not for well over a century.",
+              "sources": [
+                "ct-wycliffe",
+                "ct-luther-people"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A Bible in English",
+          "passages": [
+            {
+              "text": "The Bible was read in Latin, and few could follow it. Wycliffe wanted everyone to have it in English. Moses heard God in his own language, he said, and so did the apostles.",
+              "sources": [
+                "ct-wycliffe"
+              ]
+            },
+            {
+              "text": "Some churchmen were horrified that lay people, and even women, could now read what had belonged to scholars. One said that it was like throwing pearls to pigs.",
+              "sources": [
+                "ct-wycliffe"
+              ]
+            },
+            {
+              "text": "Wycliffe died before the work was done. His friend John Purvey is thought to have given it its final form. It was made from the Latin and copied by hand. William Tyndale would later go back to the Greek, and send his New Testament to a printer.",
+              "sources": [
+                "ct-wycliffe",
+                "ct-tyndale"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ashes in the river",
+          "photo": "archive/wycliffe-bones-burned",
+          "passages": [
+            {
+              "text": "Forty-three years after he died, church officials dug up his body, burned it, and threw the ashes into the little river Swift. A later writer pointed out that the Swift runs to the Avon, the Avon to the Severn, and the Severn to the sea, so that his ashes, like his teaching, had gone all over the world.",
+              "sources": [
+                "ct-wycliffe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he left",
+          "passages": [
+            {
+              "text": "His followers, the Lollards, were driven underground but never quite died out before the Reformation came to England. His books had travelled further still, to Prague, where they shaped the preaching of Jan Hus.",
+              "sources": [
+                "ct-wycliffe",
+                "ct-hus"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

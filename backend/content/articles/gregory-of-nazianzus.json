@@ -1,0 +1,122 @@
+{
+  "kind": "person",
+  "year": 330,
+  "countries": [
+    "turkey"
+  ],
+  "tradition": "orthodox",
+  "photo": "archive/gregory-of-nazianzus",
+  "languages": {
+    "en": {
+      "title": "Gregory of Nazianzus",
+      "names": [
+        "Gregory Nazianzus",
+        "Gregory Nazianzen",
+        "Gregory the Theologian"
+      ],
+      "summary": "The shy poet who defended the Trinity in the capital of the empire, and then walked away from power.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 330, Cappadocia, now in Turkey",
+          "sources": [
+            "vatican-nazianzen"
+          ]
+        },
+        {
+          "label": "Bishop of Constantinople",
+          "text": "381, briefly",
+          "sources": [
+            "vatican-nazianzen"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "390",
+          "sources": [
+            "vatican-nazianzen"
+          ]
+        },
+        {
+          "label": "Known to the Orthodox as",
+          "text": "The Theologian",
+          "sources": [
+            "vatican-nazianzen"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "One soul in two bodies",
+          "passages": [
+            {
+              "text": "Gregory was sent to the best schools of his day. In Athens he became close friends with Basil the Great. We did not compete to be first, he wrote, but to let the other be first. It was as if we had one soul in two bodies.",
+              "sources": [
+                "vatican-nazianzen"
+              ]
+            },
+            {
+              "text": "He would have liked to live quietly, praying and writing. Nothing seemed greater to him than to be silent and to speak with God. He became a priest with some reluctance. In 371 Basil, against his friend’s wishes, made him bishop of a place called Sasima. He never took up the post.",
+              "sources": [
+                "vatican-nazianzen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The little church in the capital",
+          "passages": [
+            {
+              "text": "In about 379 the Christians in Constantinople who held to the Council of Nicaea asked him to come. They were few. Most of the city, and the emperors before then, had followed Arius, who taught that the Son is less than the Father.",
+              "sources": [
+                "vatican-nazianzen"
+              ]
+            },
+            {
+              "text": "In a small church called the Anastasis, the Resurrection, he gave five sermons on the Trinity. They were so clear and so beautiful that they made his name. The Orthodox still call him simply the Theologian. For him, theology was not cleverness. It came out of prayer.",
+              "sources": [
+                "vatican-nazianzen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The bishop who resigned",
+          "passages": [
+            {
+              "text": "In 381 a great council met in the city. He was chosen as bishop of Constantinople and led the council. At once there was strong opposition to him.",
+              "sources": [
+                "vatican-nazianzen"
+              ]
+            },
+            {
+              "text": "He had written earlier of the shame of such things. We have divided Christ, we who loved Christ so much, he had said. We have hated one another for the sake of love. So he gave it up. He said goodbye in a packed cathedral, and asked the people to guard the faith and to remember what he had suffered.",
+              "sources": [
+                "vatican-nazianzen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Home",
+          "passages": [
+            {
+              "text": "He went back to Cappadocia. He cared for the church at Nazianzus for about two years, and then he had the quiet life that he had always wanted. He wrote poems, among them the story of his own life in verse. He died in 390.",
+              "sources": [
+                "vatican-nazianzen"
+              ]
+            },
+            {
+              "text": "With Basil and Basil’s brother, Gregory of Nyssa, he gave the church much of the language in which it still speaks of the Trinity.",
+              "sources": [
+                "vatican-nazianzen",
+                "vatican-basil"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

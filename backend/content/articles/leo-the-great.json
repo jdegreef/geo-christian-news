@@ -1,0 +1,148 @@
+{
+  "kind": "person",
+  "year": 400,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/leo-attila",
+  "languages": {
+    "en": {
+      "title": "Leo the Great",
+      "names": [
+        "Leo I",
+        "Pope Leo the Great",
+        "Saint Leo the Great"
+      ],
+      "summary": "The pope who went out to meet Attila the Hun, and whose letter settled how the church speaks of Christ.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Probably in Tuscany",
+          "sources": [
+            "vatican-leo-great"
+          ]
+        },
+        {
+          "label": "Pope",
+          "text": "440 to 461",
+          "sources": [
+            "vatican-leo-great"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "10 November 461",
+          "sources": [
+            "vatican-leo-great"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "His letter to the Council of Chalcedon",
+          "sources": [
+            "vatican-leo-great",
+            "ct-leo-great"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Elected while away",
+          "passages": [
+            {
+              "text": "Leo was a deacon in Rome, and so trusted that the ruler of the western empire sent him to Gaul to settle a dispute. While he was there, in 440, he heard that he had been elected pope.",
+              "sources": [
+                "vatican-leo-great"
+              ]
+            },
+            {
+              "text": "Rome was no longer the city it had been. The empire in the West was falling to pieces. There was hunger, and there were refugees in the streets. Leo preached simply and well, and pressed his people to care for the poor. Almost 100 of his sermons have come down to us.",
+              "sources": [
+                "vatican-leo-great"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Attila",
+          "passages": [
+            {
+              "text": "In 452 Attila and his Huns laid waste the north-east of Italy. Leo went out with a few others from Rome and met him near Mantua. Attila turned back.",
+              "sources": [
+                "vatican-leo-great",
+                "ct-leo-great"
+              ]
+            },
+            {
+              "text": "Three years later the Vandals came to the gates of Rome. Leo went out again, and this time he could not stop them. They plundered the city for two weeks. But they did not burn it, and they spared the great churches where people had taken shelter.",
+              "sources": [
+                "vatican-leo-great"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The letter",
+          "passages": [
+            {
+              "text": "A monk named Eutyches was teaching that Christ was not human in the way that we are. Leo wrote a long letter against it. Christ is one person, he said, truly God and truly human. Neither side swallows up the other.",
+              "sources": [
+                "vatican-leo-great"
+              ]
+            },
+            {
+              "text": "In 451 the letter was read to several hundred bishops at the Council of Chalcedon. Peter has spoken through Leo, they called out.",
+              "sources": [
+                "vatican-leo-great",
+                "ct-leo-great"
+              ]
+            },
+            {
+              "text": "Not everyone accepted what the council said. The churches of Egypt and Ethiopia did not, and that division has lasted.",
+              "sources": [
+                "wcc-oriental-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The chair of Peter",
+          "passages": [
+            {
+              "text": "Leo believed that the bishop of Rome speaks with the authority of Peter, over all other bishops. He said it more strongly than anyone before him, and got the emperor to back him. The council gave Constantinople a place second only to Rome. He would not accept that.",
+              "sources": [
+                "ct-leo-great"
+              ]
+            },
+            {
+              "text": "The place of the pope was one of the questions that later divided East and West.",
+              "sources": [
+                "ct-schism"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "He was a man of his age, with its faults. He did not want former slaves to become bishops. He was also the shepherd who stayed when the soldiers had gone. Only two other popes are commonly called great, and one is Gregory the Great, who lived 150 years later.",
+              "sources": [
+                "ct-leo-great",
+                "vatican-leo-great"
+              ]
+            },
+            {
+              "text": "Leo XIV is the fourteenth pope to bear his name.",
+              "sources": [
+                "vatican-leo-xiv"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

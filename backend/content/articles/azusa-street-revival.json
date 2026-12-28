@@ -43,20 +43,45 @@
           "sources": [
             "wcc-pentecostal"
           ]
+        },
+        {
+          "label": "Today",
+          "text": "The building is gone, and a Japanese cultural centre is there",
+          "sources": [
+            "ct-seymour"
+          ]
         }
       ],
       "sections": [
         {
-          "title": "The pastor at the door",
+          "title": "A lesson through a doorway",
+          "photo": "archive/william-seymour",
           "passages": [
             {
-              "text": "William Seymour was the son of parents who had been enslaved in Louisiana. In Houston he wanted to study with Charles Parham, who taught that speaking in tongues is the sign of baptism in the Holy Spirit. Texas law kept Black and white students apart, so Seymour listened from the hallway.",
+              "text": "William Seymour was the son of parents who had been enslaved in Louisiana. In Houston a Black pastor, Lucy Farrow, told him about Charles Parham, who taught that speaking in tongues is the sign of baptism in the Holy Spirit. Texas law kept Black and white students apart, so Seymour listened to Parham’s lessons from the hallway.",
               "sources": [
                 "ct-seymour"
               ]
             },
             {
-              "text": "In early 1906 he went to help a church in Los Angeles. Its leader disagreed with his teaching and locked him out. He held prayer meetings in a house instead, and on 9 April people there began to speak in tongues.",
+              "text": "Christians in several countries were already praying for something new. They wanted the power that the first believers were given at Pentecost, and they wanted it for the sake of mission.",
+              "sources": [
+                "ct-azusa-ends"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The house on Bonnie Brae Street",
+          "passages": [
+            {
+              "text": "In early 1906 Seymour went to help a church in Los Angeles. Its leader, Julia Hutchins, disagreed with his teaching and padlocked the door. He held prayer meetings in a house instead. On 9 April, after a month of prayer and fasting, he and several others spoke in tongues.",
+              "sources": [
+                "ct-seymour"
+              ]
+            },
+            {
+              "text": "Word spread, and Seymour preached from the porch to people in the street. At one point the crowd was so large that the porch floor gave way.",
               "sources": [
                 "ct-seymour"
               ]
@@ -67,22 +92,39 @@
           "title": "An old stable",
           "passages": [
             {
-              "text": "The crowds outgrew the house. Seymour’s friends cleaned out an old church that had been used as a stable. It was only 40 by 60 feet, but as many as 600 people pressed inside.",
+              "text": "Seymour’s friends, most of them cleaners and labourers, cleared out an old church that had been used as a stable. They laid planks for seats, and made a pulpit from shoe boxes. It was only 40 by 60 feet, but as many as 600 people pressed inside, and hundreds more looked in through the windows.",
               "sources": [
                 "ct-seymour"
               ]
             },
             {
-              "text": "There was no fixed order of service and no collection. Newspapers mocked the “weird babel of tongues”.",
+              "text": "There was no fixed order of service and no collection, only a box on the wall. People sang, shouted, danced and prayed late into the night. Newspapers mocked the “weird babel of tongues”, and some wrote about the Black worshippers with contempt. The reports only brought more people.",
               "sources": [
                 "ct-seymour",
-                "ct-american-pentecost"
+                "ct-azusa-ends"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "One church, for a while",
+          "passages": [
+            {
+              "text": "Black, white, Hispanic and Armenian Christians prayed side by side, under a Black pastor, in a divided country. One writer who was there said that the colour line had been washed away in the blood of Christ. The mission’s paper said that God would refuse no one for their colour, their clothes or their schooling.",
+              "sources": [
+                "ct-azusa-ends",
+                "ct-seymour"
               ]
             },
             {
-              "text": "Black, white, Hispanic and Armenian Christians prayed side by side, which was rare in a divided country. Seymour told people not to go out talking about tongues, but about Jesus.",
+              "text": "Seymour told people not to go out talking about tongues, but about Jesus.",
               "sources": [
-                "ct-azusa-ends",
+                "ct-seymour"
+              ]
+            },
+            {
+              "text": "It did not last. When Parham visited in October 1906 he was disgusted, and used racist words about what he saw. In 1909 two white colleagues moved to Oregon and took the paper’s mailing list with them. Seymour lost touch with most of his readers.",
+              "sources": [
                 "ct-seymour"
               ]
             }
@@ -92,9 +134,14 @@
           "title": "Out to the world",
           "passages": [
             {
-              "text": "The mission’s free newspaper reached about 50,000 subscribers. By 1910 more than 200 Pentecostal missionaries had gone abroad from Azusa and other centres, and most of them were women.",
+              "text": "The mission’s free newspaper, The Apostolic Faith, reached about 50,000 subscribers. Visitors carried the message home. Charles Mason took it to Memphis, where the Church of God in Christ grew into the largest Black Pentecostal church in America.",
               "sources": [
-                "ct-seymour",
+                "ct-seymour"
+              ]
+            },
+            {
+              "text": "Many believed at first that they had been given real foreign languages, so that they could preach anywhere without study. In time most Pentecostals came to see tongues as a way of praying. By 1910 more than 200 missionaries had gone abroad from Azusa and other centres, and most of them were women.",
+              "sources": [
                 "ct-azusa-ends"
               ]
             }
@@ -102,6 +149,7 @@
         },
         {
           "title": "One beginning among several",
+          "photo": "archive/pyongyang-1900",
           "passages": [
             {
               "text": "Azusa Street was not the only starting point. Similar revivals had begun in other places, among them Wales in 1904 and Pandita Ramabai’s mission in India in 1905. The Pyongyang revival followed in 1907.",
@@ -114,6 +162,17 @@
               "text": "Yet many Pentecostal churches trace their story back to this street, in Latin America, Africa and Asia as well as North America.",
               "sources": [
                 "ct-azusa-ends"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What became of it",
+          "passages": [
+            {
+              "text": "The mission shrank to a small Black congregation. Seymour was its pastor until he died in 1922, and then his wife, Jennie Moore, led it until 1936. The building was sold for unpaid taxes and pulled down.",
+              "sources": [
+                "ct-seymour"
               ]
             }
           ]

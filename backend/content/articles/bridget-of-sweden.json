@@ -1,0 +1,158 @@
+{
+  "kind": "person",
+  "year": 1303,
+  "countries": [
+    "sweden",
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/bridget-of-sweden",
+  "languages": {
+    "en": {
+      "title": "Bridget of Sweden",
+      "names": [
+        "Birgitta of Sweden",
+        "Saint Bridget of Sweden",
+        "Saint Birgitta"
+      ],
+      "summary": "The mother of eight who told kings and popes what God thought of them.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1303, in Finsta, Sweden",
+          "sources": [
+            "vatican-bridget"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1373, in Rome",
+          "sources": [
+            "vatican-bridget"
+          ]
+        },
+        {
+          "label": "Family",
+          "text": "Married for 28 years, with eight children",
+          "sources": [
+            "vatican-bridget"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Her Revelations",
+          "sources": [
+            "vatican-bridget"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Wife and mother",
+          "passages": [
+            {
+              "text": "Bridget belonged to one of the great families of Sweden. She was married to a governor named Ulf for 28 years, and they had eight children. The king thought so well of her that he asked her to court to help his young foreign queen.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            },
+            {
+              "text": "She and Ulf prayed together, studied the Bible and set up a small hospital. After a pilgrimage to Santiago de Compostela, they agreed to live as brother and sister. Then Ulf died.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The voice",
+          "passages": [
+            {
+              "text": "She gave her goods to the poor and went to live beside a monastery. There the visions began that lasted the rest of her life. She told them to her confessors, who wrote them down in Latin. They fill eight books.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            },
+            {
+              "text": "In them Christ, Mary and the saints speak, and often they are angry. The messages scold rulers, priests and monks for greed and for forgetting God.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            },
+            {
+              "text": "The Catholic Church has declared her a saint without giving a ruling on each of her visions.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Rome",
+          "passages": [
+            {
+              "text": "In 1349 she left Sweden for good and went to Rome. She wanted the pope to approve a new order of nuns and monks who would live side by side under an abbess.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            },
+            {
+              "text": "But there was no pope in Rome. The popes lived at Avignon in France. For more than 20 years Bridget pleaded with them to come home. She died before one did. After her, Catherine of Siena took up the same cause.",
+              "sources": [
+                "vatican-bridget",
+                "ct-catherine-siena"
+              ]
+            },
+            {
+              "text": "Near the end of her life she travelled to Jerusalem, as she had always longed to do.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A letter to the powerful",
+          "passages": [
+            {
+              "text": "Many of her messages were sent to people by name. They went to rulers and to leaders of the church, and told them to live as Christians. She did it with respect, but she did not soften what she had to say.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            },
+            {
+              "text": "She thought often about the suffering of Christ, and saw in it a love without limit. My daughter, she heard him say, I have chosen you for myself. Love me more than everything in the world.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            },
+            {
+              "text": "In Rome she lived with her daughter Karin in prayer and in work for others, and went as a pilgrim to the shrines of Italy, Assisi above all, for she loved Francis of Assisi.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why she matters",
+          "passages": [
+            {
+              "text": "Her children took her body home to Vadstena, where her order had its first house. It still exists. In 1999 Pope John Paul II named her one of the patron saints of Europe.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            },
+            {
+              "text": "Few women of the Middle Ages spoke to the powerful so plainly.",
+              "sources": [
+                "vatican-bridget"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

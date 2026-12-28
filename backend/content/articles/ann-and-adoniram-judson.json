@@ -1,0 +1,127 @@
+{
+  "kind": "person",
+  "year": 1788,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "baptist",
+  "photo": "archive/ann-judson",
+  "languages": {
+    "en": {
+      "title": "Ann and Adoniram Judson",
+      "names": [
+        "Ann Judson",
+        "Adoniram Judson",
+        "Ann Hasseltine Judson"
+      ],
+      "summary": "The American couple who went to Burma in 1813, and paid for the Burmese Bible with nearly all they had.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Sailed",
+          "text": "February 1812, from Massachusetts",
+          "sources": [
+            "bu-judson"
+          ]
+        },
+        {
+          "label": "Reached Burma",
+          "text": "1813",
+          "sources": [
+            "bu-judson"
+          ]
+        },
+        {
+          "label": "Burmese Bible",
+          "text": "Finished 1834",
+          "sources": [
+            "bu-judson"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "Ann in 1826, Adoniram in 1850",
+          "sources": [
+            "bu-judson",
+            "bu-ann-judson"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A voyage that changed their minds",
+          "passages": [
+            {
+              "text": "Ann Hasseltine was a teacher. She met Adoniram Judson at her father’s house, where church leaders had come together to plan the first American society for foreign missions. They married, and sailed in 1812.",
+              "sources": [
+                "bu-ann-judson",
+                "bu-judson"
+              ]
+            },
+            {
+              "text": "They were Congregationalists, on their way to meet Baptists in India. So they spent the voyage studying what the Bible says about baptism, in order to answer them. By the end they had come round to the Baptist view. William Carey’s church in Calcutta baptised them. They had to give up the society that paid them, and the Baptists of America formed a new one.",
+              "sources": [
+                "bu-judson",
+                "bu-ann-judson"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Burma",
+          "passages": [
+            {
+              "text": "The British would not let them stay in India. They slipped away to Rangoon in Burma, now Myanmar. There they learned the language and began to translate. Ann taught children, took in orphan girls and wrote a catechism. She also translated Matthew into Thai, the first part of the Bible in that language.",
+              "sources": [
+                "bu-judson",
+                "bu-ann-judson"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The prison",
+          "photo": "archive/adoniram-judson",
+          "passages": [
+            {
+              "text": "In 1824 Britain and Burma went to war. Adoniram was taken for a spy and locked up for 21 months. He was ill and hungry, and was made to march from one prison to another.",
+              "sources": [
+                "bu-judson"
+              ]
+            },
+            {
+              "text": "Ann kept him alive. She brought him food, went from one official to the next, and would not give up. When the war ended he was set free. A few months later she died, worn out. Their small daughter died soon after. Her last words were in Burmese.",
+              "sources": [
+                "bu-ann-judson",
+                "bu-judson"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Bible and the book of words",
+          "passages": [
+            {
+              "text": "He went on. In 1834 he finished the whole Bible in Burmese. He married Sarah Boardman, herself a gifted translator. She died in 1845, on the way to America. With his third wife, the writer Emily Chubbuck, he went back to work on his great dictionary. It was finished in 1849. The next year he died at sea.",
+              "sources": [
+                "bu-judson"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What they left",
+          "passages": [
+            {
+              "text": "Ann’s letters, and the many books about her, made her the best known missionary woman in America. Because of the two of them, a small and scattered Baptist people in America had become a church that sent.",
+              "sources": [
+                "bu-ann-judson",
+                "bu-judson"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

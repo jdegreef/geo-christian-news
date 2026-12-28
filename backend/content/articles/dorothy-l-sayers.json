@@ -1,0 +1,118 @@
+{
+  "kind": "person",
+  "year": 1893,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "anglican",
+  "photo": "archive/dorothy-l-sayers",
+  "languages": {
+    "en": {
+      "title": "Dorothy L. Sayers",
+      "names": [
+        "Dorothy Sayers"
+      ],
+      "summary": "The writer of detective stories who thought that the Christian story was the most exciting of them all.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Oxford, England",
+          "sources": [
+            "ct-sayers"
+          ]
+        },
+        {
+          "label": "Work",
+          "text": "Advertising, novels, plays and translation",
+          "sources": [
+            "ct-sayers"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Lord Peter Wimsey stories, and The Man Born to Be King",
+          "sources": [
+            "ct-sayers"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Mustard and murder",
+          "passages": [
+            {
+              "text": "Dorothy Sayers was a clergyman’s only child. In 1915 she finished at Oxford with the highest honours. University life bored her, so she went to work in advertising. Her campaign for a brand of mustard was the talk of the country.",
+              "sources": [
+                "ct-sayers"
+              ]
+            },
+            {
+              "text": "She also needed money, and wrote detective stories. The hero is Lord Peter Wimsey, who wears a monocle and seems sillier than he is. She wrote 12 novels between 1923 and 1937, and people still read them.",
+              "sources": [
+                "ct-sayers"
+              ]
+            },
+            {
+              "text": "Asked about women who do a man’s job, she said that the only good reason to do a job is that it is your job, and you want to do it.",
+              "sources": [
+                "ct-sayers"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A secret",
+          "passages": [
+            {
+              "text": "She had a son outside marriage. A relative brought him up at first, and Dorothy told almost nobody. It came out only in 1975.",
+              "sources": [
+                "ct-sayers"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The drama",
+          "passages": [
+            {
+              "text": "In 1937 she was asked to write a play for Canterbury. Then came a series of radio plays about the life of Jesus, The Man Born to Be King.",
+              "sources": [
+                "ct-sayers"
+              ]
+            },
+            {
+              "text": "People said that Christian teaching was dull. She could not understand it. God became a man like the men he had made, she wrote, and the men he had made broke him and killed him. If this is dull, what in Heaven’s name is exciting?",
+              "sources": [
+                "ct-sayers"
+              ]
+            },
+            {
+              "text": "Why does God not strike the dictator dead? someone asks in one of the plays. Why, comes the answer, did he not strike you dead before you told that unkind lie the day before yesterday?",
+              "sources": [
+                "ct-sayers"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Good tables",
+          "passages": [
+            {
+              "text": "The church tells a carpenter not to get drunk and to come on Sundays, she wrote. What it should tell him is that the first thing his faith asks of him is to make good tables. People are most themselves, she believed, when they are making something.",
+              "sources": [
+                "ct-sayers"
+              ]
+            },
+            {
+              "text": "At 51 she read Dante for the first time and could not stop. She spent much of the rest of her life putting him into English. C. S. Lewis was one of her friends.",
+              "sources": [
+                "ct-sayers"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

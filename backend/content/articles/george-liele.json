@@ -1,0 +1,134 @@
+{
+  "kind": "person",
+  "year": 1750,
+  "countries": [
+    "jamaica",
+    "united-states"
+  ],
+  "tradition": "baptist",
+  "photo": "archive/first-african-baptist-savannah",
+  "languages": {
+    "en": {
+      "title": "George Liele",
+      "summary": "The freed slave who was preaching to slaves in Jamaica ten years before William Carey sailed for India.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 1750, Virginia, as a slave",
+          "sources": [
+            "bu-liele"
+          ]
+        },
+        {
+          "label": "Freed",
+          "text": "1778",
+          "sources": [
+            "bu-liele"
+          ]
+        },
+        {
+          "label": "Reached Jamaica",
+          "text": "January 1783",
+          "sources": [
+            "bu-liele"
+          ]
+        },
+        {
+          "label": "Baptists there by 1814",
+          "text": "About 8,000",
+          "sources": [
+            "bu-liele"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The master’s church",
+          "passages": [
+            {
+              "text": "George Liele was born a slave in Virginia and taken to Georgia. In 1773 he came to faith in the church to which his master, Henry Sharp, belonged. He began at once to preach to other slaves. In 1775 he was ordained, to work among the Black people around Savannah.",
+              "sources": [
+                "bu-liele"
+              ]
+            },
+            {
+              "text": "Then came the American war of independence. Sharp took the side of the king, and so did Liele, as many slaves did. In 1778 Sharp set him free.",
+              "sources": [
+                "bu-liele"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "To Jamaica",
+          "passages": [
+            {
+              "text": "When the British lost, Liele had to get away. He borrowed the fare for himself, his wife and their four children, and promised to work until it was paid. They landed in Jamaica in January 1783.",
+              "sources": [
+                "bu-liele"
+              ]
+            },
+            {
+              "text": "He soon paid the debt, and was given leave to preach to the slaves on the island.",
+              "sources": [
+                "bu-liele"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "With a wagon and a team",
+          "passages": [
+            {
+              "text": "He took no money for preaching. He farmed, and carried goods with a wagon. He baptised hundreds of people and gathered them into churches. For them he wrote a covenant, a set of promises by which they would live together.",
+              "sources": [
+                "bu-liele"
+              ]
+            },
+            {
+              "text": "White settlers did not like it. They said that he was stirring up the slaves. He was sent to prison more than once, one time for over three years.",
+              "sources": [
+                "bu-liele"
+              ]
+            },
+            {
+              "text": "By 1814 there were some 8,000 Baptists in Jamaica, through his work or the work of people he had taught.",
+              "sources": [
+                "bu-liele"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he said about slavery",
+          "passages": [
+            {
+              "text": "He never challenged it openly, though he was watched and accused all the same. But he prepared the way for those who did. One writer has called him the prophet of their deliverance.",
+              "sources": [
+                "bu-liele"
+              ]
+            },
+            {
+              "text": "Slavery was ended in Jamaica in the 1830s. Within a few years Christians from the island were asking to take the gospel to Africa. The mission at Calabar, where Mary Slessor later worked, began in that way.",
+              "sources": [
+                "dacb-slessor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The first",
+          "passages": [
+            {
+              "text": "People often call William Carey the father of modern missions, and think of him as the first Baptist missionary. When Carey sailed in 1793, Liele had been at work for ten years.",
+              "sources": [
+                "bu-liele"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

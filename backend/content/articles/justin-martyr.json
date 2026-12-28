@@ -1,0 +1,127 @@
+{
+  "kind": "person",
+  "year": 100,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "",
+  "photo": "archive/justin-martyr",
+  "languages": {
+    "en": {
+      "title": "Justin Martyr",
+      "names": [
+        "Saint Justin"
+      ],
+      "summary": "The philosopher who went from teacher to teacher looking for the truth, and found it in Christ.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 100, near Shechem in the Holy Land",
+          "sources": [
+            "vatican-justin"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "About 165, beheaded in Rome",
+          "sources": [
+            "vatican-justin"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Defending the faith before emperors",
+          "sources": [
+            "ct-justin",
+            "vatican-justin"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The search",
+          "passages": [
+            {
+              "text": "Justin was born to pagan parents in the Holy Land, and he wanted to understand life. He tried one school of philosophy after another. The first teacher knew nothing of God and did not think it mattered. The second was mostly interested in his fee. The third wanted him to study music, astronomy and geometry first.",
+              "sources": [
+                "ct-justin"
+              ]
+            },
+            {
+              "text": "Then, walking by the sea, he met an old man who told him that human thought alone could not reach God, and pointed him to the Hebrew prophets. Justin said that a fire was kindled in his soul.",
+              "sources": [
+                "vatican-justin",
+                "ct-justin"
+              ]
+            },
+            {
+              "text": "He went on wearing his philosopher’s cloak. He had not given up philosophy, he said. He had found the true one.",
+              "sources": [
+                "ct-justin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A school in Rome",
+          "passages": [
+            {
+              "text": "In Rome he opened a school and taught anyone who came, without charge. He wrote two defences of the Christians. The first was addressed to the emperor Antoninus Pius in 155. Christians were hated without cause, he argued, and were in fact the emperor’s best helpers in keeping order.",
+              "sources": [
+                "vatican-justin",
+                "ct-justin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sunday in the second century",
+          "passages": [
+            {
+              "text": "Because people told ugly stories about what Christians did in private, Justin simply described it. On Sunday all who live in the city or the country meet in one place. Writings of the apostles or the prophets are read. The leader speaks. Everyone stands to pray. Bread is brought, and wine and water, and the people answer “Amen”.",
+              "sources": [
+                "ct-justin"
+              ]
+            },
+            {
+              "text": "Those who can afford it give, and the money goes to orphans, widows, the sick, prisoners and strangers. It is one of the oldest descriptions of Christian worship, and most churches today will recognise it.",
+              "sources": [
+                "ct-justin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Seeds of truth",
+          "passages": [
+            {
+              "text": "Justin taught that Christ is the Word, or Reason, of God, and that every human being has a seed of that reason. So whatever pagan thinkers had said truly belonged to Christians too.",
+              "sources": [
+                "vatican-justin"
+              ]
+            },
+            {
+              "text": "He also wrote an account of a long debate with a Jewish man named Trypho. In it he argued that the church had taken Israel’s place. That idea had a long and painful history afterwards, and many churches now reject it. The Second Vatican Council, for one, said that the Jews must not be presented as rejected by God.",
+              "sources": [
+                "ct-justin",
+                "vatican-nostra-aetate"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "His death",
+          "passages": [
+            {
+              "text": "He was arrested with some of his students and ordered to sacrifice to the gods. No one in his right mind, he answered, turns from true belief to false. They were beheaded.",
+              "sources": [
+                "ct-justin"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

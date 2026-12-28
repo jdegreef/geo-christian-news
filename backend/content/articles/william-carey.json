@@ -10,14 +10,14 @@
   "languages": {
     "en": {
       "title": "William Carey",
-      "names": [],
       "summary": "The village shoemaker who went to India, stayed for 41 years, and helped to put the Bible into dozens of its languages.",
       "finished": false,
       "facts": [
         {
           "label": "Born",
-          "text": "1761, Northamptonshire, England",
+          "text": "17 August 1761, Northamptonshire, England",
           "sources": [
+            "smith-carey",
             "bu-carey"
           ]
         },
@@ -42,6 +42,13 @@
           "sources": [
             "ct-carey"
           ]
+        },
+        {
+          "label": "Said",
+          "text": "“Expect great things; attempt great things”",
+          "sources": [
+            "ct-carey"
+          ]
         }
       ],
       "sections": [
@@ -49,20 +56,32 @@
           "title": "The shoemaker’s argument",
           "passages": [
             {
-              "text": "Carey mended shoes, taught himself Greek and Hebrew, and became a Baptist pastor. In 1792 he published a short book arguing that Jesus’ command to go to all nations was still in force. The Baptist Missionary Society was formed that year.",
-              "sources": [
-                "ct-carey",
-                "bu-carey"
-              ]
-            },
-            {
-              "text": "He had long been curious about other countries, and admired the first missionaries of the Moravian Church. It troubled him that other Protestants took so little interest.",
+              "text": "Carey mended shoes in a village, borrowed a Greek grammar, and taught himself Greek, Hebrew and Latin. “I can plod,” he said of himself. He became a Baptist pastor, and never stopped wondering about the rest of the world.",
               "sources": [
                 "ct-carey"
               ]
             },
             {
-              "text": "He reached Calcutta in November 1793 with his family and no permit.",
+              "text": "In 1792 he published a short book, usually called the Enquiry. Many Baptists thought that God would convert the nations without human help. Carey argued that Jesus’ command to go was still in force. He had worked out that 731 million people lived in the world, and that 420 million of them had no way to hear about Christ.",
+              "sources": [
+                "carey-enquiry",
+                "bu-carey"
+              ]
+            },
+            {
+              "text": "The first missionaries of the Moravian Church were his proof that it could be done. Merchants went everywhere for money, he wrote, even for “the accursed slave trade”. He suggested that every member of a church give a penny a week. He added that families who had given up West Indian sugar, because slaves produced it, could give what they saved.",
+              "sources": [
+                "carey-enquiry"
+              ]
+            },
+            {
+              "text": "There were others before him too. John Eliot had printed the whole Bible in the Algonquian language of New England in 1663.",
+              "sources": [
+                "ct-eliot"
+              ]
+            },
+            {
+              "text": "The Baptist Missionary Society was formed that year.",
               "sources": [
                 "bu-carey"
               ]
@@ -73,41 +92,78 @@
           "title": "Years of sorrow",
           "passages": [
             {
-              "text": "The first years were miserable. Money ran out, and Carey managed an indigo plantation to feed the family. His five-year-old son Peter died. His wife, Dorothy, became so mentally ill that she had to be confined.",
+              "text": "He reached Calcutta in November 1793 with his family and no permit. The East India Company, which ruled there, did not want missionaries.",
+              "sources": [
+                "bu-carey",
+                "ct-carey"
+              ]
+            },
+            {
+              "text": "The first years were miserable. Money ran out, and Carey managed an indigo plantation to feed the family. His five-year-old son Peter died. His wife, Dorothy, became so mentally ill that she had to be confined. “This is indeed the valley of the shadow of death to me,” he wrote.",
               "sources": [
                 "ct-carey",
                 "bu-carey"
               ]
             },
             {
-              "text": "“This is indeed the valley of the shadow of death to me,” he wrote.",
+              "text": "She had not chosen this life, and she paid dearly for it. On the day that he baptised his first convert, visitors could hear her cries from the house.",
               "sources": [
-                "ct-carey"
+                "smith-carey"
               ]
             }
           ]
         },
         {
-          "title": "Serampore",
-          "photo": "archive/serampore-college",
+          "title": "Krishna Pal",
           "passages": [
             {
-              "text": "In 1799 he moved to the Danish colony of Serampore, and worked there with Joshua and Hannah Marshman and William Ward. Krishna Pal was baptised in December 1800, and the Bengali New Testament followed within months.",
+              "text": "In 1799 he moved to the Danish colony of Serampore, where missionaries were allowed. He worked there with Joshua and Hannah Marshman and William Ward.",
               "sources": [
                 "ct-carey",
                 "bu-carey"
               ]
             },
             {
-              "text": "With Indian scholars he translated the whole Bible into six languages and parts of it into many more. He taught Bengali and Sanskrit at a college in Calcutta, and in 1818 the three men founded Serampore College.",
+              "text": "Krishna Pal was a carpenter who slipped on the steps of his bathing pond and put his arm out. Carey’s colleague John Thomas set the arm, and told him about Jesus. In December 1800 he and a friend sat down to eat with the missionaries. In doing so they gave up their caste in public. A few days later Carey baptised him in the river.",
+              "sources": [
+                "smith-carey"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Forty years of words",
+          "photo": "archive/carey-with-pandit",
+          "passages": [
+            {
+              "text": "The Bengali New Testament followed within months. With Indian scholars Carey translated the whole Bible into six languages, and parts of it into many more. For years he also taught Bengali and Sanskrit at a government college in Calcutta.",
               "sources": [
                 "ct-carey",
                 "bu-carey"
               ]
             },
             {
-              "text": "He also campaigned against the burning of widows and the killing of infants.",
+              "text": "In March 1812 the printing house burned down. Years of work were lost in an evening. A friend who walked through the ruins saw half-burned pages of Scripture on the ground, and type melted into lumps. The loss was heavy, Carey wrote, but he could think of a hundred ways it might have been worse. They began again.",
               "sources": [
+                "smith-carey"
+              ]
+            },
+            {
+              "text": "In 1818 the three men founded Serampore College, which still teaches theology and other subjects.",
+              "sources": [
+                "ct-carey",
+                "bu-carey"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Against the burning of widows",
+          "passages": [
+            {
+              "text": "In 1799 Carey watched a widow being burned to death on her husband’s funeral fire, and could not stop it. He campaigned against the custom for thirty years. The government banned it in December 1829. He also opposed the killing of infants.",
+              "sources": [
+                "smith-carey",
                 "ct-carey"
               ]
             }
@@ -115,18 +171,34 @@
         },
         {
           "title": "What he left",
+          "photo": "archive/serampore-college",
           "passages": [
             {
-              "text": "There were only about 700 converts when he died. His example sent thousands of others out, and many Bengalis honour him for what he did for their language.",
+              "text": "His last years were troubled by a quarrel between Serampore and the society in London, which split them in 1827. There were only about 700 converts when he died. He asked for a plain stone, with a line from a hymn that calls the singer a “wretched, poor, and helpless worm”.",
+              "sources": [
+                "bu-carey",
+                "ct-carey",
+                "smith-carey"
+              ]
+            },
+            {
+              "text": "His example sent thousands of others out, Hudson Taylor and David Livingstone among them. Many Bengalis honour him for what he did for their language.",
               "sources": [
                 "ct-carey",
                 "bu-carey"
               ]
             },
             {
-              "text": "Hudson Taylor and David Livingstone were among those his example inspired.",
+              "text": "Among those his church in Calcutta baptised were Ann and Adoniram Judson, two Americans who had come as Congregationalists and changed their minds about baptism on the voyage. They went on to Burma.",
               "sources": [
-                "ct-carey"
+                "bu-ann-judson",
+                "bu-judson"
+              ]
+            },
+            {
+              "text": "He was not the first Baptist to preach far from home. George Liele, a freed slave from Georgia, had begun to preach in Jamaica in 1783, ten years before Carey sailed.",
+              "sources": [
+                "bu-liele"
               ]
             }
           ]

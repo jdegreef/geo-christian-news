@@ -1,0 +1,130 @@
+{
+  "kind": "person",
+  "year": 292,
+  "countries": [
+    "egypt"
+  ],
+  "tradition": "oriental-orthodox",
+  "photo": "archive/pachomius",
+  "languages": {
+    "en": {
+      "title": "Pachomius",
+      "summary": "The Roman conscript who was fed by strangers, and later taught monks to live together.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "Upper Egypt",
+          "sources": [
+            "dacb-pachomius"
+          ]
+        },
+        {
+          "label": "Met Christians",
+          "text": "312, as a conscript in the army",
+          "sources": [
+            "dacb-pachomius"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "346",
+          "sources": [
+            "dacb-pachomius"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The first great communities of monks and nuns",
+          "sources": [
+            "dacb-pachomius"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Food from strangers",
+          "passages": [
+            {
+              "text": "Pachomius was not born a Christian. In 312 he was a conscript in the Roman army, and was taken prisoner. People he did not know came with food and spoke kindly to him. They were Christians. He decided to become one of them, and to give his life to helping others.",
+              "sources": [
+                "dacb-pachomius"
+              ]
+            },
+            {
+              "text": "When he was out of the army he settled in a village and was baptised. He prayed, fasted and gave to the poor.",
+              "sources": [
+                "dacb-pachomius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Not alone",
+          "passages": [
+            {
+              "text": "In those years men and women were going out into the Egyptian desert to be with God. Antony of Egypt was the best known of them. Most of them lived alone.",
+              "sources": [
+                "dacb-pachomius",
+                "ct-antony"
+              ]
+            },
+            {
+              "text": "Pachomius tried something else. He gathered people into one community, where they would serve each other and share what they had. They prayed together several times a day. In between, each had work to do.",
+              "sources": [
+                "dacb-pachomius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A rule to live by",
+          "passages": [
+            {
+              "text": "He gave them a rule and kept changing it as he learned. It was drawn from the teaching of Jesus in the New Testament. Everything was owned in common. Everyone obeyed the person in charge. Several times a week there was teaching from the Bible.",
+              "sources": [
+                "dacb-pachomius"
+              ]
+            },
+            {
+              "text": "He had been a soldier, and it showed. He used what he had seen in the army to turn a crowd of unruly people into communities that worked. They could feed themselves in a poor land where many of their neighbours were hostile.",
+              "sources": [
+                "dacb-pachomius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Thousands",
+          "passages": [
+            {
+              "text": "The idea spread quickly. By the time he died in 346 there were more than 5,000 monks in nine monasteries, and two convents of nuns. His own sister led the convents.",
+              "sources": [
+                "dacb-pachomius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he left",
+          "passages": [
+            {
+              "text": "There are still hermits. But a great many monks and nuns since then have lived in the way he chose, together and under a rule. Basil the Great wrote for communities of that kind in the East, and Benedict of Nursia in the West.",
+              "sources": [
+                "dacb-pachomius",
+                "vatican-basil",
+                "vatican-benedict"
+              ]
+            },
+            {
+              "text": "It began with a meal that somebody carried to a prisoner.",
+              "sources": [
+                "dacb-pachomius"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

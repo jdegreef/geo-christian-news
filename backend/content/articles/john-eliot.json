@@ -1,0 +1,138 @@
+{
+  "kind": "person",
+  "year": 1604,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/john-eliot",
+  "languages": {
+    "en": {
+      "title": "John Eliot",
+      "names": [],
+      "summary": "The Puritan who learned the language of his neighbours, and printed the first Bible in America.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "In Hertfordshire, England",
+          "sources": [
+            "ct-eliot"
+          ]
+        },
+        {
+          "label": "Home",
+          "text": "Roxbury, Massachusetts, from about 1631",
+          "sources": [
+            "ct-eliot"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The Bible in Algonquian, 1663",
+          "sources": [
+            "ct-eliot"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A preacher learns a language",
+          "passages": [
+            {
+              "text": "John Eliot came to Massachusetts with the Puritans and became the pastor at Roxbury. He lived simply and ate one plain dish for his dinner.",
+              "sources": [
+                "ct-eliot"
+              ]
+            },
+            {
+              "text": "Most of the settlers took little interest in the people whose land they lived on. Eliot began to learn their language, and by 1647 he was preaching in it.",
+              "sources": [
+                "ct-eliot"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The first Bible",
+          "passages": [
+            {
+              "text": "Then he translated the Bible, all of it. It was printed in 1663. The first Bible printed in America was not in English but in Algonquian.",
+              "sources": [
+                "ct-eliot"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Their questions",
+          "passages": [
+            {
+              "text": "After he preached, Eliot let people ask what they liked. Were the English ever as ignorant of God as we are? If a father is bad and his child is good, will God be angry with the child?",
+              "sources": [
+                "adams-eliot"
+              ]
+            },
+            {
+              "text": "One man had been told that he prayed in vain, because Jesus knew only English prayers. Does God understand us, he asked, when we pray in our own language? Eliot’s whole life was an answer.",
+              "sources": [
+                "adams-eliot"
+              ]
+            },
+            {
+              "text": "He was so free with money that the church treasurer once tied his pay into a handkerchief with many hard knots. Eliot met a poor family on the way home, could not undo them, and gave away the whole handkerchief.",
+              "sources": [
+                "adams-eliot"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Praying towns",
+          "passages": [
+            {
+              "text": "Eliot loved the people he served, but he could not tell the gospel apart from English ways. He wanted them to live like the English, with short hair, English clothes and settled villages. He asked for this before he would baptise them. By 1674 there were 14 of these towns, with about 1,100 people.",
+              "sources": [
+                "ct-eliot"
+              ]
+            },
+            {
+              "text": "The Christians there were cut off from their own people. And the English would not let them join their churches.",
+              "sources": [
+                "ct-eliot"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The war",
+          "passages": [
+            {
+              "text": "In 1675 war broke out between the settlers and the Wampanoag. The Christian villagers took the English side. The English did not trust them. They rounded them up and held them in camps. All but four of the towns were destroyed, and nearly all the copies of the Bible were lost.",
+              "sources": [
+                "ct-eliot"
+              ]
+            },
+            {
+              "text": "Eliot, now over 70, went on serving those who were left until he died.",
+              "sources": [
+                "ct-eliot"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Looking back",
+          "passages": [
+            {
+              "text": "He began his work about 150 years before William Carey went to India. He shows how much one person can do by listening to a language, and how much harm is done when faith and culture are confused.",
+              "sources": [
+                "ct-eliot"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

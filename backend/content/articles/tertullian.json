@@ -1,0 +1,150 @@
+{
+  "kind": "person",
+  "year": 160,
+  "countries": [
+    "tunisia"
+  ],
+  "tradition": "",
+  "photo": "archive/tertullian",
+  "languages": {
+    "en": {
+      "title": "Tertullian",
+      "names": [
+        "Tertullian of Carthage"
+      ],
+      "summary": "The fiery African writer who gave Latin Christianity its vocabulary, and then fell out with the church.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Lived",
+          "text": "Late second and early third century",
+          "sources": [
+            "vatican-tertullian"
+          ]
+        },
+        {
+          "label": "Home",
+          "text": "Carthage, now in Tunisia",
+          "sources": [
+            "vatican-tertullian"
+          ]
+        },
+        {
+          "label": "First famous writings",
+          "text": "197",
+          "sources": [
+            "vatican-tertullian"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "The first Christian writing in Latin to win fame",
+          "sources": [
+            "vatican-tertullian"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A lawyer’s tongue",
+          "passages": [
+            {
+              "text": "Christian writing in Latin began in Africa and not in Rome. Tertullian was raised in Carthage by pagan parents who gave him a fine education in public speaking, philosophy, history and law. He became a Christian, it seems, because he was struck by the courage of the martyrs.",
+              "sources": [
+                "vatican-tertullian"
+              ]
+            },
+            {
+              "text": "In the same years, in the same city, Perpetua and Felicity went to their deaths in the arena.",
+              "sources": [
+                "perpetua-passion"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In defence of the hated",
+          "passages": [
+            {
+              "text": "Justin Martyr and others had already defended the faith in Greek. Tertullian’s most famous book does it in Latin, and speaks to those who ruled. He exposed how unfairly they were treated, and answered the stories told about them. Your cruelty achieves nothing, he told the authorities. We grow each time you cut us down. The blood of Christians is seed.",
+              "sources": [
+                "vatican-tertullian",
+                "vatican-justin"
+              ]
+            },
+            {
+              "text": "He also wrote that a Christian cannot hate anyone, not even an enemy.",
+              "sources": [
+                "vatican-tertullian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Three persons, one substance",
+          "passages": [
+            {
+              "text": "When Christians in the West say that God is three persons and one substance, they are using Tertullian’s words. He found the Latin terms about a century before the Council of Nicaea argued over the Greek ones.",
+              "sources": [
+                "vatican-tertullian",
+                "ct-nicaea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Too strict for the church",
+          "passages": [
+            {
+              "text": "Tertullian expected heroism from everyone. As he grew older he found the church too soft, and he joined the Montanists, a strict movement that the church had rejected.",
+              "sources": [
+                "vatican-tertullian"
+              ]
+            },
+            {
+              "text": "Pope Benedict XVI, who admired his mind, saw a sadness in it. A great theologian also needs the humility to bear with the weakness of others, he said, and with his own.",
+              "sources": [
+                "vatican-tertullian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The soul and its maker",
+          "passages": [
+            {
+              "text": "Tertullian could be gentle too. He wrote that the human soul is by nature Christian. Left to itself, it already cries out to the one God.",
+              "sources": [
+                "vatican-tertullian"
+              ]
+            },
+            {
+              "text": "He loved a paradox. God is unseen, he said, though he is seen, and beyond our grasp, though he comes to us by grace. And he held firmly to the hope of resurrection. This same body will rise, whole, because wherever it lies it is safe in the keeping of God.",
+              "sources": [
+                "vatican-tertullian"
+              ]
+            },
+            {
+              "text": "Even after he had left for the stricter party, he went on calling the church a mother.",
+              "sources": [
+                "vatican-tertullian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why he matters",
+          "passages": [
+            {
+              "text": "He is not called a saint. But Latin theology begins with him, and the African writers who followed, Cyprian of Carthage and Augustine of Hippo, worked in the language he had shaped.",
+              "sources": [
+                "vatican-tertullian",
+                "vatican-cyprian"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

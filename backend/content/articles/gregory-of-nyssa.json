@@ -1,0 +1,134 @@
+{
+  "kind": "person",
+  "year": 335,
+  "countries": [
+    "turkey"
+  ],
+  "tradition": "orthodox",
+  "photo": "archive/gregory-of-nyssa",
+  "languages": {
+    "en": {
+      "title": "Gregory of Nyssa",
+      "summary": "The brother of Basil the Great, who wrote that each human being is an image of the beauty of God.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "About 335, in what is now Turkey",
+          "sources": [
+            "vatican-nyssa"
+          ]
+        },
+        {
+          "label": "Bishop of",
+          "text": "Nyssa",
+          "sources": [
+            "vatican-nyssa"
+          ]
+        },
+        {
+          "label": "Took part in",
+          "text": "The Council of Constantinople, 381",
+          "sources": [
+            "vatican-nyssa"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "After 394",
+          "sources": [
+            "vatican-nyssa"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Taught at home",
+          "passages": [
+            {
+              "text": "Gregory grew up in a remarkable family. Basil the Great was his brother, and he called him his father and teacher. His sister Macrina taught him too. He admired her so much that he later wrote her life.",
+              "sources": [
+                "vatican-nyssa"
+              ]
+            },
+            {
+              "text": "He liked philosophy and public speaking, became a teacher and got married. Later he turned to the religious life, as his brother and sister had.",
+              "sources": [
+                "vatican-nyssa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A bishop in trouble",
+          "passages": [
+            {
+              "text": "He was made bishop of Nyssa, a small town. His opponents accused him of taking church money, and for a time he had to leave. When he came back the people received him in triumph.",
+              "sources": [
+                "vatican-nyssa"
+              ]
+            },
+            {
+              "text": "After Basil died, Gregory took up his work. At the council in Constantinople in 381 he was one of the leading voices. It confirmed that the Holy Spirit is God. The emperor gave him difficult tasks, and asked him to speak on great occasions.",
+              "sources": [
+                "vatican-nyssa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The mirror",
+          "passages": [
+            {
+              "text": "He wrote about what a human being is. The sky was not made in the image of God, he said, and neither were the moon, the sun or the stars. Only you were. Nothing in the world can measure up to your greatness.",
+              "sources": [
+                "vatican-nyssa"
+              ]
+            },
+            {
+              "text": "We have spoiled that image, and it can be made clean. Wash away what has settled on your heart, he wrote, and the beauty of God will shine in you again.",
+              "sources": [
+                "vatican-nyssa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The mountain",
+          "passages": [
+            {
+              "text": "In a book on the life of Moses he pictured faith as a climb. Moses goes up Sinai towards God, and so does the Christian.",
+              "sources": [
+                "vatican-nyssa"
+              ]
+            },
+            {
+              "text": "Because of books like this he is called a father of Christian mysticism, the prayer that seeks to meet God himself. He also wrote a guide for people who teach the faith to newcomers.",
+              "sources": [
+                "vatican-nyssa"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "After 394",
+          "passages": [
+            {
+              "text": "He was at another council in 394. After that we lose sight of him, and nobody knows when he died.",
+              "sources": [
+                "vatican-nyssa"
+              ]
+            },
+            {
+              "text": "With Basil and Gregory of Nazianzus he is one of the three Cappadocians, who taught the church to speak of one God in three persons.",
+              "sources": [
+                "vatican-nyssa",
+                "vatican-basil"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

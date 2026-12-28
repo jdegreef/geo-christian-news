@@ -31,6 +31,13 @@
           ]
         },
         {
+          "label": "Studied at",
+          "text": "Oxford and Cambridge",
+          "sources": [
+            "ct-tyndale"
+          ]
+        },
+        {
           "label": "Known for",
           "text": "The first English New Testament made from the Greek",
           "sources": [
@@ -56,13 +63,13 @@
               ]
             },
             {
-              "text": "Tyndale was a priest who knew seven languages. Reading the New Testament in Greek had convinced him that people are made right with God by faith, and he wanted everyone in England to be able to read it.",
+              "text": "Tyndale was a priest who knew seven languages. He could have gone far in the church. But the scholar Erasmus had printed the New Testament in Greek, and reading it convinced Tyndale that people are made right with God by faith. He wanted everyone in England to be able to read it for themselves.",
               "sources": [
                 "ct-tyndale"
               ]
             },
             {
-              "text": "In 1523 he asked the bishop of London for help with a translation. The bishop refused. Tyndale came to see that he could not do the work anywhere in England, and left for the continent.",
+              "text": "Erasmus had written that he would like the Gospels and the letters of Paul to be put into every language. In 1523 Tyndale asked the bishop of London for permission and money to do it in English. The bishop refused. Tyndale came to see that he could not do the work anywhere in England, and left for the continent.",
               "sources": [
                 "ct-tyndale"
               ]
@@ -74,7 +81,14 @@
           "photo": "archive/tyndale-new-testament",
           "passages": [
             {
-              "text": "He finished the New Testament at Worms in 1525, and copies were smuggled into England. King Henry VIII and Thomas More were furious. The authorities bought up copies to get rid of them, and the money paid for more of Tyndale’s work.",
+              "text": "He moved between Hamburg, Wittenberg and Cologne, and finished the New Testament at Worms in 1525. Four years earlier Martin Luther had stood before the emperor in the same city.",
+              "sources": [
+                "ct-tyndale",
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "Copies were smuggled into England. King Henry VIII and Cardinal Wolsey were furious. Thomas More said that it was not Christ’s testament at all, but Tyndale’s own. The authorities bought up copies to get rid of them, and the money paid for more of Tyndale’s work.",
               "sources": [
                 "ct-tyndale"
               ]
@@ -84,20 +98,50 @@
               "sources": [
                 "ct-luther-bible"
               ]
+            },
+            {
+              "text": "Reading it was dangerous. John Foxe, who collected the stories of English martyrs, tells of a former monk and of a plain working man who were burned after Tyndale’s translation had changed their minds.",
+              "sources": [
+                "foxe-martyrs"
+              ]
             }
           ]
         },
         {
-          "title": "Betrayed",
+          "title": "A week in Antwerp",
           "passages": [
             {
-              "text": "For nine years he lived in Antwerp, translating the Old Testament, visiting refugees and helping the poor. In 1535 a man who had made friends with him, Henry Phillips, led him into the hands of soldiers.",
+              "text": "For nine years he lived in Antwerp, out of reach of English agents. He corrected his New Testament and began on the Old.",
               "sources": [
                 "ct-tyndale"
               ]
             },
             {
-              "text": "He was held in the castle of Vilvoorde for more than a year, condemned as a heretic, strangled and burned. His last words are reported as “Lord, open the King of England’s eyes!”",
+              "text": "His weeks had a pattern. On Mondays he visited other refugees from England. On Saturdays he walked the streets looking for poor people to help. On Sundays he read Scripture aloud in merchants’ houses, before and after dinner. The rest of the time he wrote.",
+              "sources": [
+                "ct-tyndale"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Betrayed",
+          "photo": "archive/tyndale-foxe-martyrs",
+          "passages": [
+            {
+              "text": "In 1535 a man called Henry Phillips made friends with him. Phillips had lost his money by gambling, and was accused of robbing his own father. He ate with Tyndale and was shown his books. Then, in May, he led him out of the house and into the hands of soldiers. We still do not know who paid him.",
+              "sources": [
+                "ct-tyndale"
+              ]
+            },
+            {
+              "text": "Tyndale was held in the castle of Vilvoorde for more than a year. He was condemned as a heretic and stripped of his priesthood. On 6 October 1536 he was tied to a post in the town square, strangled and burned.",
+              "sources": [
+                "ct-tyndale"
+              ]
+            },
+            {
+              "text": "Foxe reports his last words as “Lord, open the King of England’s eyes!” An English agent wrote home that people there spoke much of how patiently he had died.",
               "sources": [
                 "ct-tyndale"
               ]
@@ -106,9 +150,10 @@
         },
         {
           "title": "In every English Bible",
+          "photo": "archive/tyndale-monument",
           "passages": [
             {
-              "text": "Much of his wording lived on. When the makers of the King James Version debated how to translate, one account says that they agreed with him eight times out of ten.",
+              "text": "Much of his wording lived on. When the makers of the King James Version debated how to translate, nearly a century later, one account says that they agreed with him eight times out of ten.",
               "sources": [
                 "ct-tyndale"
               ]
