@@ -48,6 +48,22 @@
     }
   },
   {
+    "file": "pope-leo-xiv",
+    "width": 960,
+    "height": 640,
+    "focus": "50% 20%",
+    "credit": "Unknown author",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Inauguration_mass_of_Pope_Leo_XIV.jpg",
+    "languages": {
+      "en": {
+        "alt": "A pope in a red cape shakes hands with a man in a dark suit inside a great church",
+        "caption": "Pope Leo XIV greets an official of the Italian Senate in St Peter's, on the day his ministry began in May 2025"
+      }
+    }
+  },
+  {
     "file": "desmond-tutu",
     "width": 960,
     "height": 1440,
@@ -60,6 +76,38 @@
       "en": {
         "alt": "A smiling man with glasses and a clerical collar",
         "caption": "Archbishop Desmond Tutu, about 2004"
+      }
+    }
+  },
+  {
+    "file": "yoruba-bible",
+    "width": 960,
+    "height": 935,
+    "focus": "50% 50%",
+    "credit": "Ridzaina",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:First_Yoruba_Bible.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old printed Bible open in a glass case",
+        "caption": "An early Yoruba Bible, translated by Samuel Ajayi Crowther"
+      }
+    }
+  },
+  {
+    "file": "mother-teresa",
+    "width": 500,
+    "height": 667,
+    "focus": "50% 15%",
+    "credit": "Túrelio",
+    "license": "CC BY-SA 2.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:MotherTeresa_090.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old woman in a white head covering with blue stripes, smiling",
+        "caption": "Mother Teresa in Bonn, Germany, in July 1986"
       }
     }
   },
@@ -172,6 +220,22 @@
       "en": {
         "alt": "Painting of bishops arguing before an emperor and empress in a church",
         "caption": "The Council of Chalcedon, painted by Vasily Surikov in 1876"
+      }
+    }
+  },
+  {
+    "file": "hagia-sophia",
+    "width": 960,
+    "height": 641,
+    "focus": "50% 45%",
+    "credit": "Arild Vågen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+    "languages": {
+      "en": {
+        "alt": "A huge domed building with four minarets, among trees",
+        "caption": "Hagia Sophia in Istanbul, for more than nine hundred years the great church of Constantinople"
       }
     }
   },
@@ -320,6 +384,38 @@
     }
   },
   {
+    "file": "luther-bible",
+    "width": 960,
+    "height": 729,
+    "focus": "50% 40%",
+    "credit": "Torsten Schleese",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lutherbibel.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old open Bible with a decorated title page and handwriting inside the cover",
+        "caption": "Luther's Bible of 1534, the first with the whole Bible in his German"
+      }
+    }
+  },
+  {
+    "file": "herrnhut-hall",
+    "width": 960,
+    "height": 640,
+    "focus": "50% 50%",
+    "credit": "Gliwi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gemeinsaal_in_Herrnhut_innen.jpg",
+    "languages": {
+      "en": {
+        "alt": "A bright, plain hall with rows of white benches and tall windows",
+        "caption": "The Moravians' white meeting hall at Herrnhut in Germany"
+      }
+    }
+  },
+  {
     "file": "st-peter-claver-church",
     "width": 960,
     "height": 1440,
@@ -384,6 +480,150 @@
     }
   },
   {
+    "file": "gutenberg-bible",
+    "width": 1280,
+    "height": 800,
+    "focus": "50% 50%",
+    "credit": "NYC Wanderer (Kevin Eng)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg",
+    "languages": {
+      "en": {
+        "alt": "A large old Bible lying open on a stand, with two columns of black text on each page",
+        "caption": "Gutenberg's Latin Bible of about 1455, in New York"
+      }
+    }
+  },
+  {
+    "file": "tyndale-new-testament",
+    "width": 960,
+    "height": 691,
+    "focus": "50% 40%",
+    "credit": "Coldupnorth (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tyndale_New_Testament.jpg",
+    "languages": {
+      "en": {
+        "alt": "A small, thick old printed book, open in a display case",
+        "caption": "Queen Anne Boleyn's copy of Tyndale's New Testament, printed in Antwerp in 1534"
+      }
+    }
+  },
+  {
+    "file": "cardinal-arns",
+    "width": 960,
+    "height": 1280,
+    "focus": "50% 15%",
+    "credit": "Marcel Antonisse / Anefo",
+    "license": "CC BY-SA 3.0 nl",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paulo_Evaristo_Arns_(1982).jpg",
+    "languages": {
+      "en": {
+        "alt": "Black and white photograph of an older man with short grey hair and large glasses, close up",
+        "caption": "Cardinal Paulo Evaristo Arns of São Paulo at a press conference in the Netherlands, 1982"
+      }
+    }
+  },
+  {
+    "file": "leipzig-nikolaikirche",
+    "width": 960,
+    "height": 1201,
+    "focus": "50% 30%",
+    "credit": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Leipzig_Nikolaikirche_BW_2012-09-10_18-11-46.jpg",
+    "languages": {
+      "en": {
+        "alt": "A tall stone church with a high tower in a city square",
+        "caption": "St Nicholas Church in Leipzig, where people met to pray for peace before the marches of 1989"
+      }
+    }
+  },
+  {
+    "file": "edsa-shrine",
+    "width": 640,
+    "height": 511,
+    "focus": "50% 40%",
+    "credit": "Ralff Nestor Nacor (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:EDSA_Shrine_from_Ortigas_Flyover,_Nov_2026.jpg",
+    "languages": {
+      "en": {
+        "alt": "A large bronze statue of Mary on a chapel roof among city roads",
+        "caption": "The EDSA Shrine in Manila, which remembers the peaceful crowds of February 1986"
+      }
+    }
+  },
+  {
+    "file": "jerzy-popieluszko",
+    "width": 960,
+    "height": 1124,
+    "focus": "50% 15%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jerzy_Popieluszko.jpg",
+    "languages": {
+      "en": {
+        "alt": "Black and white photograph of a young priest in vestments, sitting with his hands together and looking up",
+        "caption": "Father Jerzy Popiełuszko, the Warsaw priest whom the secret police killed in 1984"
+      }
+    }
+  },
+  {
+    "file": "patriarch-tikhon",
+    "width": 960,
+    "height": 1287,
+    "focus": "50% 15%",
+    "credit": "Michael Goltz",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tikhon_of_Moscow.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a bearded patriarch sitting in a dark robe and white head-dress, holding a staff",
+        "caption": "Patriarch Tikhon of Moscow, photographed in 1918"
+      }
+    }
+  },
+  {
+    "file": "metropolitan-epiphanius",
+    "width": 500,
+    "height": 666,
+    "focus": "50% 15%",
+    "credit": "Дніпропетровська обласна державна адміністрація",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Epiphanius_portrait_2023.jpg",
+    "languages": {
+      "en": {
+        "alt": "A bearded church leader in a white head-dress and black robe, with a gold and jewelled icon on a chain",
+        "caption": "Metropolitan Epiphanius, head of the Orthodox Church of Ukraine, in Dnipro in 2023"
+      }
+    }
+  },
+  {
+    "file": "wycliffe-reading-his-bible",
+    "width": 1280,
+    "height": 984,
+    "focus": "50% 50%",
+    "credit": "Ford Madox Brown",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Madox_Brown_-_John_Wycliffe_reading_his_translation_of_the_bible_to_John_of_Gaunt.jpeg",
+    "languages": {
+      "en": {
+        "alt": "Painting of an old scholar with a white beard reading aloud from a book to a prince, a lady and two poets",
+        "caption": "John Wycliffe reads his English Bible aloud, as Ford Madox Brown imagined it in the 1840s"
+      }
+    }
+  },
+  {
     "file": "thomas-cranmer",
     "width": 960,
     "height": 1252,
@@ -396,6 +636,22 @@
       "en": {
         "alt": "Painted portrait of an archbishop in a black cap and white sleeves, reading a book",
         "caption": "Thomas Cranmer, painted by Gerlach Flicke in 1545"
+      }
+    }
+  },
+  {
+    "file": "first-african-baptist-savannah",
+    "width": 1280,
+    "height": 960,
+    "focus": "50% 40%",
+    "credit": "Farragutful",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:First_African_Baptist_Church_-_Savannah,_Georgia.JPG",
+    "languages": {
+      "en": {
+        "alt": "A grey church with red doors and a square bell tower",
+        "caption": "First African Baptist Church in Savannah, Georgia, one of the oldest Black churches in the country"
       }
     }
   }

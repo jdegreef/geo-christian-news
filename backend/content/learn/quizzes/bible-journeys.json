@@ -1,0 +1,131 @@
+{
+  "order": 3,
+  "languages": {
+    "en": {
+      "title": "How the Bible travelled",
+      "summary": "Ten questions about the people who put the Bible into new languages, and what it cost them.",
+      "questions": [
+        {
+          "question": "Which language was the New Testament first written in?",
+          "answers": [
+            "Latin",
+            "Greek",
+            "English",
+            "Coptic"
+          ],
+          "answer": 1,
+          "reply": "It was the common language of the eastern Roman empire. Greek Christians still hear those words in church.",
+          "source": "ernie-greek-bible"
+        },
+        {
+          "question": "What was the Vulgate?",
+          "answers": [
+            "A Bible in Latin",
+            "A kind of church bell",
+            "A book of hymns",
+            "A map of the Holy Land"
+          ],
+          "answer": 0,
+          "reply": "Jerome made much of it in Bethlehem, working from the Hebrew. The West read it for a thousand years.",
+          "source": "ct-vulgate"
+        },
+        {
+          "question": "Mesrop Mashtots wanted his people to read the Bible. What did he make first?",
+          "answers": [
+            "A printing press",
+            "A school bus",
+            "An alphabet for Armenian",
+            "A paper mill"
+          ],
+          "answer": 2,
+          "reply": "Armenian had no letters of its own. The Bible was translated soon afterwards.",
+          "source": "vatican-armenia"
+        },
+        {
+          "question": "How did Abu Rumi, an Ethiopian in Cairo, translate the whole Bible into Amharic?",
+          "answers": [
+            "In one night",
+            "On Tuesdays and Saturdays",
+            "On board a ship",
+            "By telephone"
+          ],
+          "answer": 1,
+          "reply": "He filled 9,539 pages by hand. Very little else is known about him.",
+          "source": "dacb-abu-rumi"
+        },
+        {
+          "question": "How long did Martin Luther take to put the New Testament into German?",
+          "answers": [
+            "Eleven weeks",
+            "Eleven years",
+            "One afternoon",
+            "Forty years"
+          ],
+          "answer": 0,
+          "reply": "He was in hiding at the Wartburg castle. The Old Testament took a team.",
+          "source": "ct-luther-bible"
+        },
+        {
+          "question": "What did William Tyndale’s last words ask God to do?",
+          "answers": [
+            "Send rain",
+            "Open the King of England’s eyes",
+            "Bless his printer",
+            "Give him a ship"
+          ],
+          "answer": 1,
+          "reply": "He was put to death for his English Bible. In 1611 the King James Version kept much of his wording.",
+          "source": "ct-tyndale"
+        },
+        {
+          "question": "Aster Ganno helped to make the Oromo Bible. What did she write down from memory?",
+          "answers": [
+            "The names of 500 kings",
+            "500 riddles, proverbs, stories and songs",
+            "500 recipes",
+            "The names of 500 stars"
+          ],
+          "answer": 1,
+          "reply": "She had been rescued from slavery, and gave Onesimos Nesib the words that he lacked. Her part was not acknowledged at the time.",
+          "source": "dacb-onesimos"
+        },
+        {
+          "question": "Who had the crucial part in the Yoruba Bible?",
+          "answers": [
+            "Samuel Ajayi Crowther",
+            "David Livingstone",
+            "Queen Victoria",
+            "John Wesley"
+          ],
+          "answer": 0,
+          "reply": "He had spoken Yoruba from birth. As a boy he had been stolen by slave raiders and set free.",
+          "source": "bu-crowther"
+        },
+        {
+          "question": "Pandita Ramabai spent twelve years on a Bible in which language?",
+          "answers": [
+            "Hindi",
+            "Marathi",
+            "Sanskrit",
+            "Tamil"
+          ],
+          "answer": 1,
+          "reply": "She used everyday words, so that women could carry it from village to village. She finished checking it only hours before she died.",
+          "source": "ct-ramabai-guru"
+        },
+        {
+          "question": "What was new about the Bible books that came out in Nigeria in 2025?",
+          "answers": [
+            "They were on stone",
+            "They were in sign language",
+            "They were in Latin",
+            "They were ten metres tall"
+          ],
+          "answer": 1,
+          "reply": "Matthew and 1 Peter came out in Nigerian Sign Language.",
+          "source": "ubs-listing-2025"
+        }
+      ]
+    }
+  }
+}
