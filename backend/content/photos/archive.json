@@ -224,6 +224,54 @@
     }
   },
   {
+    "file": "st-peter-claver-church",
+    "width": 960,
+    "height": 1440,
+    "focus": "50% 35%",
+    "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Main_facade_Iglesia_San_Pedro_Claver_CTG_11_2019_2719.jpg",
+    "languages": {
+      "en": {
+        "alt": "The stone front of a church with two towers on a small square",
+        "caption": "The church of St Peter Claver in Cartagena, Colombia"
+      }
+    }
+  },
+  {
+    "file": "jangdaehyun-church-pyongyang",
+    "width": 500,
+    "height": 320,
+    "focus": "50% 50%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jangdaehyun_Church.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old photograph of a large church with a tiled Korean roof on a hill",
+        "caption": "Jangdaehyun Church in Pyongyang, where the revival of 1907 began"
+      }
+    }
+  },
+  {
+    "file": "codex-amiatinus",
+    "width": 960,
+    "height": 1336,
+    "focus": "50% 25%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CodxAmiatinusFolio5rEzra.jpg",
+    "languages": {
+      "en": {
+        "alt": "Painted page of a man writing in front of a cupboard of books",
+        "caption": "Ezra the scribe in the Codex Amiatinus, a Latin Bible made in northern England about 700"
+      }
+    }
+  },
+  {
     "file": "thomas-cranmer",
     "width": 960,
     "height": 1252,
