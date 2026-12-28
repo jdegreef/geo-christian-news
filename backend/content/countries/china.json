@@ -1,0 +1,345 @@
+{
+  "iso2": "CN",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 25700000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 1.8,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 1.1,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 79,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 2.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 1.5,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 1.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 1406585000,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 15.4,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 66.3,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 91.8,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2020,
+      "value": 96.7,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 78.0,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "China",
+      "other_names": [
+        "Chinese",
+        "Beijing",
+        "Shanghai",
+        "Hong Kong"
+      ],
+      "headline": "Millions of believers, in registered churches and in homes",
+      "summary": "The gospel has come to China many times, first along the Silk Road in 635. After the churches were closed in the 1960s they opened again and grew fast. Millions worship in registered churches. Others meet in homes, and some of their pastors are in prison.",
+      "history": [
+        {
+          "label": "635",
+          "text": "Alopen, a missionary of the Church of the East, arrives in China and is received at the emperor’s court.",
+          "topics": [
+            "mission"
+          ],
+          "source": "ct-xian-stele"
+        },
+        {
+          "label": "781",
+          "text": "A stone tablet is put up in Xi’an to tell the story of the church in China.",
+          "source": "ct-xian-stele"
+        },
+        {
+          "label": "1294",
+          "text": "John of Montecorvino, a Franciscan, reaches Beijing.",
+          "topics": [
+            "mission"
+          ],
+          "source": "encyclopedia-china"
+        },
+        {
+          "label": "1601",
+          "text": "The Jesuit Matteo Ricci comes to Beijing. He writes about the faith in Chinese.",
+          "topics": [
+            "mission",
+            "neighbours"
+          ],
+          "source": "bdcc-ricci"
+        },
+        {
+          "label": "1724",
+          "text": "The emperor condemns the Catholic faith as false teaching.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "pew-china-christianity"
+        },
+        {
+          "label": "1807",
+          "text": "Robert Morrison, the first Protestant missionary in China, lands at Guangzhou.",
+          "topics": [
+            "mission"
+          ],
+          "source": "encyclopedia-china"
+        },
+        {
+          "label": "1819",
+          "text": "Morrison and William Milne finish translating the whole Bible into Chinese.",
+          "topics": [
+            "bible"
+          ],
+          "source": "bu-morrison"
+        },
+        {
+          "label": "1900",
+          "text": "Some 30,000 Catholics are killed in the Boxer Uprising.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "encyclopedia-china"
+        },
+        {
+          "label": "1950",
+          "text": "Protestants start the Three-Self Movement, for churches that govern, support and spread themselves without foreign control.",
+          "source": "wcc-china"
+        },
+        {
+          "label": "1966–1976",
+          "text": "Churches are closed during the Cultural Revolution.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "wcc-china"
+        },
+        {
+          "label": "1979",
+          "text": "Churches begin to open again, and a time of fast growth follows.",
+          "topics": [
+            "growth"
+          ],
+          "source": "wcc-china"
+        },
+        {
+          "label": "2018",
+          "text": "China and the Vatican agree on a way to choose Catholic bishops.",
+          "topics": [
+            "unity"
+          ],
+          "source": "pew-china-christianity"
+        },
+        {
+          "label": "2025",
+          "text": "Nearly 30 pastors and members of Zion Church, a large house church, are arrested in seven cities.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "hrw-zion"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Counts of China’s Christians are far apart. Pew puts them at 25.7 million in 2020, 1.8% of the people.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition",
+          "moment": {
+            "prayer": 0,
+            "photo": "beijing-church-of-the-saviour"
+          }
+        },
+        {
+          "text": "Open Doors estimates about 96.7 million Christians in China, 6.8% of the people (2026).",
+          "topics": [
+            "growth"
+          ],
+          "source": "od-china"
+        },
+        {
+          "text": "The China Christian Council, which speaks for registered Protestant churches, reports 26 million members.",
+          "topics": [
+            "growth"
+          ],
+          "source": "wcc-china"
+        },
+        {
+          "text": "In 1949 China had about 700,000 Protestants.",
+          "topics": [
+            "growth"
+          ],
+          "source": "wcc-china"
+        },
+        {
+          "text": "China’s official Catholic church has about 6 million members. Other estimates, which add Catholics outside it, are higher.",
+          "source": "pew-china-christianity"
+        },
+        {
+          "text": "A printing works in Nanjing had printed more than 280 million Bibles by June 2025, 95.9 million of them for China.",
+          "topics": [
+            "bible"
+          ],
+          "source": "ubs-amity",
+          "moment": {
+            "prayer": 5,
+            "photo": "hangzhou-cathedral-inside"
+          }
+        },
+        {
+          "text": "Seven in ten Protestants in China’s registered churches live in the countryside.",
+          "source": "wcc-china",
+          "moment": {
+            "prayer": 3,
+            "photo": "yunnan-village-church"
+          }
+        },
+        {
+          "text": "House churches are not legal in China, though some have hundreds of members. Many have split into groups of 10 to 20.",
+          "topics": [
+            "persecution",
+            "worship"
+          ],
+          "source": "od-china"
+        },
+        {
+          "text": "Bible apps are banned from app stores in China.",
+          "topics": [
+            "bible",
+            "persecution"
+          ],
+          "source": "od-china"
+        },
+        {
+          "text": "New rules in 2025 stopped clergy from sharing religious teaching on their own social media.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "od-china"
+        },
+        {
+          "text": "The stone tablet that tells of China’s first Christians was dug up by workmen in 1623.",
+          "source": "ct-xian-stele",
+          "moment": {
+            "prayer": 0,
+            "photo": "xian-church-stone"
+          }
+        },
+        {
+          "text": "Open Doors places China 17th on its 2026 list of countries where Christians face the most persecution.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "open-doors-2026"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For a great church",
+          "text": "Thank God for the millions in China who trust in Jesus.",
+          "topics": [
+            "growth"
+          ]
+        },
+        {
+          "title": "For pastors in prison",
+          "text": "Pray for pastors and church members who are held, and for their families.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For unity",
+          "text": "Pray for love between Christians in registered churches and those who meet in homes.",
+          "topics": [
+            "unity"
+          ]
+        },
+        {
+          "title": "For the countryside",
+          "text": "Pray for village churches, where many members are old and pastors are few.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For the young",
+          "text": "Pray for children and students who have little chance to hear about Jesus.",
+          "topics": [
+            "mission"
+          ]
+        },
+        {
+          "title": "For the Bible",
+          "text": "Thank God for the many Bibles printed in China. Pray that all who want one would be able to read it.",
+          "topics": [
+            "bible"
+          ]
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for China’s leaders. Ask for wisdom, justice and freedom of belief for people of every faith.",
+          "topics": [
+            "peace",
+            "neighbours"
+          ]
+        }
+      ]
+    }
+  }
+}

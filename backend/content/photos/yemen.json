@@ -1,0 +1,92 @@
+[
+  {
+    "file": "shibam-towers",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Dan from Brussels, Europe",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Shibam_(2286362253).jpg",
+    "languages": {
+      "en": {
+        "alt": "Tall mud-brick tower houses above a dry river bed",
+        "caption": "The mud-brick towers of the old city of Shibam"
+      }
+    }
+  },
+  {
+    "file": "aden-christ-church",
+    "width": 1280,
+    "height": 756,
+    "credit": "Yamani history",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Church_in_Aden_(2).jpg",
+    "languages": {
+      "en": {
+        "alt": "Dark stone church with a steep roof behind a wall and green gate",
+        "caption": "Christ Church, the Anglican church in Aden"
+      }
+    }
+  },
+  {
+    "file": "aden-port",
+    "width": 1280,
+    "height": 853,
+    "credit": "T3n60",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aden,_Yemen_Port.jpg",
+    "languages": {
+      "en": {
+        "alt": "City below rocky mountains beside a calm blue harbour",
+        "caption": "The port of Aden"
+      }
+    }
+  },
+  {
+    "file": "socotra-trees-mountain",
+    "width": 1600,
+    "height": 815,
+    "credit": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dragon%27s_Blood_Trees,_Socotra_Island_(12455632274)_(cropped).jpg",
+    "languages": {
+      "en": {
+        "alt": "Umbrella-shaped trees on a rocky slope below a cliff",
+        "caption": "Dragon’s blood trees on the island of Socotra, which once had its own bishop"
+      }
+    }
+  },
+  {
+    "file": "socotra-dragons-blood-trees",
+    "width": 1600,
+    "height": 1068,
+    "credit": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dragon%27s_Blood_Tree,_Socotra_Island_(13510116894).jpg",
+    "languages": {
+      "en": {
+        "alt": "Grove of trees with thick trunks and wide flat crowns",
+        "caption": "Dragon’s blood trees grow only on Socotra"
+      }
+    }
+  },
+  {
+    "file": "socotra-sunset",
+    "width": 1600,
+    "height": 926,
+    "credit": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sunset,_Socotra_Island_(11079442883).jpg",
+    "languages": {
+      "en": {
+        "alt": "Stony plain at sunset with jagged mountains far away",
+        "caption": "Sunset on the island of Socotra"
+      }
+    }
+  }
+]
