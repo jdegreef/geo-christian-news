@@ -680,9 +680,7 @@ class WorshipPassage(models.Model):
     class Meta:
         ordering = ["order"]
         constraints = [
-            models.UniqueConstraint(
-                fields=["entry", "order"], name="one_worship_passage_per_place"
-            )
+            models.UniqueConstraint(fields=["entry", "order"], name="one_worship_passage_per_place")
         ]
 
     def __str__(self):

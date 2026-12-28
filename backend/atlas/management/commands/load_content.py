@@ -405,6 +405,7 @@ class Command(BaseCommand):
             },
             **row["languages"][page.language],
         )
+
     def load_family_tree(self, branches):
         """The family tree of the churches, in the order it is drawn, each after its parent."""
         Branch.objects.all().delete()

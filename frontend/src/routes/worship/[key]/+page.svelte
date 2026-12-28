@@ -63,12 +63,10 @@
 			{#each page.entries.filter((e) => e.group === group) as entry (entry.key)}
 				<article id={entry.key} class={{ pictured: entry.photo }}>
 					<div class="text">
-						<h3>{entry.title}</h3>
-						<p class="small muted">
-							{entry.place}{#if entry.when}<span aria-hidden="true"> · </span><span class="unseen">
-									,
-								</span>{entry.when}{/if}
-						</p>
+						<header>
+							<h3>{entry.title}</h3>
+							<p class="small muted">{[entry.place, entry.when].filter(Boolean).join(' · ')}</p>
+						</header>
 						{#each entry.passages as passage (passage)}
 							<p><Linked words={passage.text} /><Cite sources={passage.sources} {references} /></p>
 						{/each}
@@ -178,6 +176,21 @@
 	@media (min-width: 900px) {
 		.pictured {
 			grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+		}
+		/* With no photo beside it, the title takes the start of the row. */
+		article:not(.pictured) .text {
+			display: grid;
+			grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
+			column-gap: 3rem;
+			& > * {
+				grid-column: 2;
+			}
+			& > header {
+				grid-area: 1 / 1 / span 12;
+			}
+			& > header + p {
+				margin-block-start: 0;
+			}
 		}
 	}
 </style>

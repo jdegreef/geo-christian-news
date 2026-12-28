@@ -20,6 +20,6 @@
 				<p class="muted">{m.worship_intro()}</p>
 			</div>
 		</div>
-		<PictureCards guides={data.pages} under="/worship" />
+		<PictureCards guides={data.pages} under="/worship" heading="h2" />
 	</div>
 </section>

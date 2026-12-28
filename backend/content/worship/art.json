@@ -4,7 +4,6 @@
     "countries": [
       "ethiopia"
     ],
-    "photo": "archive/ethiopian-apostles-diptych",
     "languages": {
       "en": {
         "group": "Africa",
@@ -261,7 +260,6 @@
     "countries": [
       "india"
     ],
-    "photo": "archive/mughal-wise-men",
     "languages": {
       "en": {
         "group": "Asia and the Pacific",
@@ -434,7 +432,6 @@
     "countries": [
       "russia"
     ],
-    "photo": "archive/russian-folding-icon",
     "languages": {
       "en": {
         "group": "Europe",
@@ -446,30 +443,6 @@
             "text": "This small icon folds shut. It was probably made for someone to pray with at home or on the road. Its three panels show the crucifixion, the resurrection, and people honouring the icon of Our Lady of Vladimir.",
             "sources": [
               "cma-russian-triptych"
-            ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "key": "cuzco-virgin",
-    "countries": [
-      "peru",
-      "ecuador"
-    ],
-    "photo": "archive/cuzco-pilgrim-of-quito",
-    "languages": {
-      "en": {
-        "group": "The Americas",
-        "title": "The Pilgrim of Quito",
-        "place": "Cuzco, Peru",
-        "when": "About 1730 to 1740",
-        "passages": [
-          {
-            "text": "A painter in Cuzco, whose name is lost, made this picture of Our Lady of Mercy in oil and gold. It is called “The Pilgrim of Quito”, after the city that is now the capital of Ecuador.",
-            "sources": [
-              "met-cuzco-mercy"
             ]
           }
         ]
