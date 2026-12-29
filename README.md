@@ -113,6 +113,7 @@ Every fact has a "Make a picture" button, which opens `/countries/<slug>/share`.
 1. **Find.** In the admin, open Leads and choose "Look for news now", or run `uv run python manage.py find_news`. It saves headlines and links from `feeds.json`, never article text. Mark each one "Chosen" or "Not for us"; the rest are deleted after 30 days.
 2. **Draft.** Open and read every report you use. Write what happened (`summary`), why it matters (`background`) and how to pray (`prayer`) in our own words, with a link for every fact. A serious claim needs two independent reports; if there is only one, the story says who claims it. Put anything the reviewer should check in `reviewer_note`: readers never see it, but this repository is public, so nothing sensitive belongs there.
 3. **Review.** A person publishes it in the admin. It then shows at `/news`, on the home page, in search, and on the page of each country it names. It also gets a page of its own to share, at `/news/<key>`. `/news?country=<slug>` and `/news?topic=<slug>` gather the stories about one country or subject.
+   **The weekly round.** Aim for five to seven new drafts a week, each resting on two independent reports, with at least one in three good news. Not two copies of the same agency's report: those are one source. A person's own memory or a church's own event may rest on one. A second report whose headline or address names someone we protect is not linked. Then a person reviews them in one sitting, by Sunday if they are to be in Monday's email.
 4. **Correct.** Change the story in the admin and say what was wrong in `correction`, which readers see. Any change to a published story takes it off the site, and its shared link stops working, until a person publishes it again.
 
 These pages make themselves from published stories: `/news/week` (the newest week with at least four stories, up to eight of them in full, no more than two from one region), `/news/good` (stories with "Good news" ticked in the admin, or `"good_news": true` in a new file) and the timelines. All of them, `/on-this-day` and `/church-calendar` carry `noindex` until the owner opens them.
@@ -176,8 +177,10 @@ Readers sign up on the Pray page and confirm from a link we email them. [Resend]
 
 Keep the API at one process: the limits on sign-up emails are counted in its memory. When Resend is on a paid plan, raise `CONFIRMATIONS_A_DAY` in `backend/atlas/emails.py`.
 
-## Country news by email
+## News by email
 
 Readers choose countries at `/follow` and confirm from a link. They get at most one email a week for each country, and none in a week with no news. It holds only the stories a person approved in the last week, Monday to Sunday. Email following stays hidden until `RESEND_API_KEY` and `RESEND_NEWS_SEGMENT_ID` are both on the API service. That is a second segment, apart from the daily prayer's. Each country becomes a topic at Resend when its first reader follows it, so readers can leave one country and keep the rest.
 
-`python manage.py send_country_news` sends last week's news. Run it every Monday from a Render cron job. Running it twice sends nothing twice. `--preview` prints the emails and sends nothing.
+Readers can also ask for "The church this week" on the news pages. It is one email about the whole world: up to eight of the stories approved in the last week, chosen as `/news/week` chooses them, ending with the good news and three prayers. It uses the same segment and is one more topic there, so it needs no setting of its own.
+
+`python manage.py send_country_news` sends last week's news, both kinds. Run it every Monday from a Render cron job. Running it twice sends nothing twice. `--preview` prints the emails and sends nothing.

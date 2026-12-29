@@ -1364,10 +1364,38 @@ class FollowTests(TestCase):
         self.assertEqual(emails.send_country_news(monday + timedelta(7)), (["News from Kenya"], []))
         self.assertIn(other.headline, self.broadcasts[-1]["subject"])
 
+    def test_the_weekly_briefing_goes_to_those_who_ask_for_it(self):
+        email = self.follow("week")
+        self.assertIn("/news/week/confirm?token=", email["text"])
+        self.assertEqual([t["name"] for t in self.topics], [emails.WEEK_TOPIC])
+        # It is asked for by itself: beside a country, it is only a name we don't know.
+        self.follow("kenya", "week")
+        self.assertEqual(self.calls[-1][2], [{"id": "t1", "subscription": "opt_in"}])
+
+        monday = date(2027, 1, 11)
+        reviewed = datetime(2027, 1, 8, tzinfo=UTC)
+        news, good = Story.objects.exclude(countries=None).order_by("key")[:2]
+        for story in (news, good):
+            self.publish(story.key, reviewed)
+        Story.objects.filter(pk=news.pk).update(good_news=False, prayer="Pray for them.")
+        Story.objects.filter(pk=good.pk).update(good_news=True)
+        self.assertIn(emails.WEEK_TOPIC, emails.send_country_news(monday)[0])
+        sent = self.broadcasts[0]
+        self.assertEqual((sent["segment_id"], sent["topic_id"]), ("news", "t0"))
+        self.assertIn(news.headline, sent["subject"])
+        text = sent["text"]
+        self.assertLess(text.index(news.headline), text.index("Good news"))
+        self.assertLess(text.index("Good news"), text.index(good.headline))
+        self.assertIn("Pray for them.", text)
+        self.assertIn("{{{RESEND_UNSUBSCRIBE_URL}}}", sent["html"])
+        self.assertNotIn(emails.WEEK_TOPIC, emails.send_country_news(monday)[0])
+        # A week in which nothing was approved has no briefing.
+        self.assertEqual(emails.weekly_briefing(monday + timedelta(7), ""), [])
+
     def test_drafts_are_never_sent(self):
         self.follow("kenya")
         Story.objects.update(reviewed_at=datetime(2027, 1, 10, tzinfo=UTC))
-        self.assertEqual(emails.country_news(date(2027, 1, 11), ""), [])
+        self.assertEqual(emails.weekly_emails(date(2027, 1, 11), ""), [])
 
 
 class ReportTests(TestCase):

@@ -47,6 +47,7 @@ const PAGES = [
 	'/freedom/north-korea',
 	'/follow?c=kenya',
 	'/follow/confirm?token=nonsense',
+	'/news/week/confirm?token=nonsense',
 	'/great-churches',
 	'/guides',
 	'/guides/church-of-the-east',
