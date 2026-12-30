@@ -462,6 +462,17 @@ export interface WorshipPage extends PageCard {
 	prayers: LordsPrayer[];
 }
 
+/** One picture of a photo essay, with what it adds to the story. */
+export interface EssayPicture extends Passage {
+	title: string;
+	photo: WallPhoto;
+}
+
+/** One story told in pictures, read from top to bottom. */
+export interface PhotoEssay extends PageCard {
+	pictures: EssayPicture[];
+}
+
 export interface GuideChart {
 	title: string;
 	/** '%', or a word such as "million". */

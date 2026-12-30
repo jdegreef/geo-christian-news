@@ -107,6 +107,8 @@ const PAGES = [
 	'/worship',
 	'/worship/songs',
 	'/worship/lords-prayer',
+	'/photo-essays',
+	'/photo-essays/holy-week',
 	'/fr',
 	'/fr/countries',
 	'/fr/countries/kenya',
