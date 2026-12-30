@@ -2,7 +2,15 @@ import { percent } from '#lib/numbers.ts';
 import { m } from '#lib/paraglide/messages.js';
 import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 import { SITE_HOST } from '#lib/site.ts';
-import { figure, type Country, type Figure, type Moment, type Photo } from '#lib/types.ts';
+import {
+	figure,
+	type Country,
+	type Figure,
+	type Line,
+	type Moment,
+	type Photo,
+	type Source
+} from '#lib/types.ts';
 import { sourcesOf } from '#lib/types.ts';
 import {
 	HEIGHT,
@@ -16,16 +24,22 @@ import {
 	type TextPart
 } from './slide.ts';
 
-const MARGIN = 0.75;
-const INNER = WIDTH - 2 * MARGIN;
+export const MARGIN = 0.75;
+export const INNER = WIDTH - 2 * MARGIN;
 /** Where the words start on a slide with a photo down its side, and how wide they run. */
-const SIDE = 5.4;
-const WORDS = { x: SIDE + 0.7, w: WIDTH - SIDE - 1.4 };
+export const SIDE = 5.4;
+export const WORDS = { x: SIDE + 0.7, w: WIDTH - SIDE - 1.4 };
 
 type Style = Omit<TextPart, 'kind' | 'runs' | keyof Box>;
-const HEADING: Style = { size: 34, font: 'display', bold: true, color: INK.text, valign: 'middle' };
-const EYEBROW: Style = { size: 16, font: 'sans', bold: true, color: INK.accent };
-const SMALL: Style = { size: 11, font: 'sans', color: INK.muted };
+export const HEADING: Style = {
+	size: 34,
+	font: 'display',
+	bold: true,
+	color: INK.text,
+	valign: 'middle'
+};
+export const EYEBROW: Style = { size: 16, font: 'sans', bold: true, color: INK.accent };
+export const SMALL: Style = { size: 11, font: 'sans', color: INK.muted };
 
 export const text = (box: Box, words: string | Run[], style: Style): TextPart => ({
 	kind: 'text',
@@ -33,7 +47,7 @@ export const text = (box: Box, words: string | Run[], style: Style): TextPart =>
 	...style,
 	runs: typeof words === 'string' ? [{ text: words }] : words
 });
-const rect = (box: Box, fill: string): Part => ({ kind: 'rect', ...box, fill });
+export const rect = (box: Box, fill: string): Part => ({ kind: 'rect', ...box, fill });
 
 export const photoPart = (slug: string, photo: Photo, box: Box, shade = false): PhotoPart => ({
 	kind: 'photo',
@@ -53,16 +67,16 @@ export const creditRuns = (photo: Photo): Run[] => [
 	{ text: ` ${m.pack_cropped()}` }
 ];
 
-const sourceRuns = ({ source }: { source: Figure['source'] }): Run[] => [
+export const sourceRuns = ({ source }: { source: Source }): Run[] => [
 	{ text: `${m.source()} ` },
 	{ text: source.publisher, link: source.url }
 ];
-const sourceNote = ({ source }: { source: Figure['source'] }) =>
+export const sourceNote = ({ source }: { source: Source }) =>
 	`${m.source()} ${source.publisher}, ${source.title}, ${source.url}`;
 
 export const runsText = (runs: Run[]) => runs.map((run) => run.text).join('');
 
-const inGroups = <T>(items: T[], most: number): T[][] => {
+export const inGroups = <T>(items: T[], most: number): T[][] => {
 	const groups = Math.ceil(items.length / most);
 	const size = Math.ceil(items.length / groups);
 	return Array.from({ length: groups }, (_, i) => items.slice(i * size, (i + 1) * size));
@@ -237,12 +251,16 @@ function hundredSlide(country: Country): Slide[] {
 	];
 }
 
-const historySlides = ({ history }: Country): Slide[] =>
-	history.length
-		? inGroups(history, 5).map((lines) => ({
-				title: m.history(),
+/** Dates down the side, each with what happened and its source. */
+export const dateSlides = (
+	heading: string,
+	dates: Pick<Line, 'label' | 'text' | 'source'>[]
+): Slide[] =>
+	dates.length
+		? inGroups(dates, 5).map((lines) => ({
+				title: heading,
 				parts: [
-					text({ x: MARGIN, y: 0.6, w: INNER, h: 0.9 }, m.history(), HEADING),
+					text({ x: MARGIN, y: 0.6, w: INNER, h: 0.9 }, heading, HEADING),
 					...lines.flatMap((line, i) => {
 						const y = 1.75 + i * 1.05;
 						return [
@@ -320,16 +338,8 @@ function praySlides(country: Country): Slide[] {
 	];
 }
 
-const sourceSlides = (country: Country): Slide[] =>
-	inGroups(
-		sourcesOf(
-			keyNumbers(country.figures),
-			hundred(country) ?? [],
-			country.history,
-			country.moments.map((moment) => moment.fact)
-		),
-		16
-	).map((sources) => {
+export const sourceSlides = (all: Source[]): Slide[] =>
+	inGroups(all, 16).map((sources) => {
 		const rows = Math.ceil(sources.length / 2);
 		const w = (INNER - 0.5) / 2;
 		return {
@@ -359,10 +369,17 @@ export const packSlides = (country: Country): Slide[] => [
 	titleSlide(country),
 	numbersSlide(country),
 	...hundredSlide(country),
-	...historySlides(country),
+	...dateSlides(m.history(), country.history),
 	...country.moments.map((moment) => factSlide(country, moment)),
 	...praySlides(country),
-	...sourceSlides(country)
+	...sourceSlides(
+		sourcesOf(
+			keyNumbers(country.figures),
+			hundred(country) ?? [],
+			country.history,
+			country.moments.map((moment) => moment.fact)
+		)
+	)
 ];
 
 /** What to say while the mission moment is on the screen: about half a minute. */

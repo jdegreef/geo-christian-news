@@ -1678,3 +1678,100 @@ class NumbersTests(TestCase):
         timelines = self.get("downloads/country-timelines")[1:]
         self.assertEqual({row[0] for row in timelines}, set(finished))
         self.assertEqual(self.client.get("/api/downloads/pew/").status_code, 404)
+
+
+class ChartTests(TestCase):
+    """The charts on country pages and in the chart builder: content/charts."""
+
+    def read(self, name):
+        return load_content.read(settings.BASE_DIR / f"content/charts/{name}.json")
+
+    def test_every_country_page_has_its_charts(self):
+        for slug in CountryText.objects.filter(language="en").values_list(
+            "country__slug", flat=True
+        ):
+            with self.subTest(slug):
+                data = self.client.get(f"/api/countries/{slug}/charts/").json()
+                for year in data["religions"]["years"]:
+                    total = sum(value or 0 for value in year["values"])
+                    # Pew rounds, and gives no figure under 0.1%.
+                    self.assertAlmostEqual(total, 100, delta=0.6)
+                self.assertEqual(
+                    [y["year"] for y in data["religions"]["years"]], [2010, 2020, 2070]
+                )
+                ages = data["ages"]
+                self.assertAlmostEqual(sum(ages["men"] + ages["women"]), 100, delta=0.6)
+                self.assertTrue(data["since"]["life_expectancy"]["country"])
+                for chart in data["neighbours"].values():
+                    self.assertIn(slug, [row["slug"] for row in chart["rows"]])
+                    self.assertTrue(all(row["year"] < 2030 for row in chart["rows"]))
+                    self.assertTrue(chart["sources"])
+
+    def test_religions_agree_with_the_figures_on_the_page(self):
+        figures = Figure.objects.filter(measure="christian_share", year__in=[2010, 2020])
+        shares = self.read("religions")["values"]
+        for figure in figures.select_related("country", "source"):
+            if figure.source.key.startswith("pew-") and figure.country.slug in shares:
+                share = shares[figure.country.slug][str(figure.year)][0]
+                self.assertAlmostEqual(float(figure.value), share, places=1, msg=figure)
+
+    def test_neighbours_are_real_places_and_never_the_country_itself(self):
+        places = set(Country.objects.values_list("slug", flat=True)) | {
+            p["slug"] for p in self.client.get("/api/places/").json()["places"]
+        }
+        for slug, beside in self.read("neighbours")["values"].items():
+            self.assertNotIn(slug, beside)
+            self.assertLessEqual({slug, *beside}, places)
+
+    def chart(self, **params):
+        return self.client.get("/api/chart/", params)
+
+    def test_a_chart_has_five_countries_at_most_and_the_world_last(self):
+        places = "world,kenya,ghana,italy,japan,peru,brazil,kenya,atlantis"
+        data = self.chart(measure="births", places=places).json()
+        found = [place["slug"] for place in data["series"]]
+        self.assertEqual(found, ["kenya", "ghana", "italy", "japan", "peru", "world"])
+        years = [point["year"] for point in data["series"][0]["points"]]
+        self.assertEqual(years, sorted(years))
+        self.assertEqual(data["sources"][0]["publisher"], "World Bank")
+
+    def test_a_chart_says_what_its_source_leaves_out(self):
+        data = self.chart(measure="pressure", places="nigeria,brazil").json()
+        self.assertEqual([place["slug"] for place in data["series"]], ["nigeria"])
+        self.assertEqual(data["missing"], ["Brazil"])
+        self.assertEqual(self.chart(measure="nonsense", places="kenya").status_code, 404)
+
+
+class LibraryTests(TestCase):
+    """The fact library: every sourced line on the site in one list."""
+
+    def library(self, **params):
+        return self.client.get("/api/library/", params).json()
+
+    def test_every_fact_has_a_source_and_a_place(self):
+        page, seen = 1, 0
+        while True:
+            data = self.library(page=page)
+            for fact in data["facts"]:
+                self.assertTrue(fact["sources"], fact)
+                self.assertTrue(fact["path"].startswith("/"), fact)
+                self.assertNotIn("{", "".join(run["text"] for run in fact["text"]))
+            seen += len(data["facts"])
+            if page == data["pages"] or page == 20:
+                break
+            page += 1
+        self.assertEqual(seen, min(data["everything"], 20 * 24))
+        self.assertEqual(sum(data["counts"].values()), data["everything"])
+
+    def test_words_and_choices_narrow_it(self):
+        data = self.library(q="kenya christians")
+        self.assertIn("Kenya", data["facts"][0]["title"][0]["text"])
+        self.assertTrue(any(run["mark"] for run in data["facts"][0]["text"]))
+        numbers = self.library(country="kenya", kind="number")
+        self.assertEqual({f["kind"] for f in numbers["facts"]}, {"number"})
+        self.assertEqual({f["path"] for f in numbers["facts"]}, {"/countries/kenya#numbers"})
+        self.assertEqual(self.library(q="zzzzqqq")["found"], 0)
+        self.assertEqual(self.library(page="nonsense")["page"], 1)
+
+    def test_only_in_the_languages_it_is_written_in(self):
+        self.assertEqual(self.client.get("/api/library/", {"language": "fr"}).status_code, 404)

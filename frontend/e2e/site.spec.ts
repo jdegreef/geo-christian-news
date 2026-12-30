@@ -129,9 +129,10 @@ test('search engines may list the finished countries and nothing else', async ({
 	const tools = ['ask', 'follow', 'church-map?c=kenya', 'report'];
 	const read = ['guides', 'guides/orthodox', 'articles', 'articles/frumentius', 'topics'];
 	const learn = ['learn', 'learn/thirty-days', 'learn/thirty-days/1', 'learn/one-church/print'];
+	const kit = ['glossary', 'learn/paths/families', 'learn/one-church/kit'];
 	const play = ['learn/reading', 'learn/quizzes/who-am-i', 'learn/family/word-search'];
 	const stories = ['family-tree', 'guides/great-revivals'];
-	const more = [...lists, ...tools, ...read, ...learn, ...play, ...stories];
+	const more = [...lists, ...tools, ...read, ...learn, ...kit, ...play, ...stories];
 	for (const path of [...hidden.map((name) => `countries/${name}`), ...more]) {
 		await page.goto(`/${path}`);
 		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
@@ -202,6 +203,54 @@ test('a reader prays through a day of the journey, and the site remembers where 
 	await expect(page).toHaveURL(/\/learn\/thirty-days\/2$/);
 	expect((await page.goto('/learn/thirty-days/31'))?.status()).toBe(404);
 	expect((await page.goto('/learn/atlantis'))?.status()).toBe(404);
+});
+
+test('every step of every path leads to a page', async ({ page, request }) => {
+	await page.goto('/learn');
+	const paths = page.locator('#paths a.card');
+	await expect(paths).toHaveCount(5);
+	const addresses = await paths.evaluateAll((links) =>
+		links.map((link) => (link as HTMLAnchorElement).pathname)
+	);
+	const steps = new Set<string>();
+	for (const address of addresses) {
+		await page.goto(address);
+		const cards = page.locator('.stages a.card');
+		for (const card of await cards.all()) steps.add((await card.getAttribute('href'))!);
+	}
+	expect(steps.size).toBeGreaterThan(25);
+	for (const step of steps) expect((await request.get(step)).status(), step).toBe(200);
+	expect((await page.goto('/learn/paths/atlantis'))?.status()).toBe(404);
+});
+
+test('a reader meets a church word in a course and looks it up', async ({ page }) => {
+	await page.goto('/learn/story-of-the-church/2');
+	await expect(page.getByRole('img', { name: /^A map of the places/ })).toBeVisible();
+	await page
+		.getByRole('article')
+		.getByRole('link', { name: 'bishop', exact: true })
+		.first()
+		.click();
+	await expect(page).toHaveURL(/\/glossary#bishop$/);
+	await expect(page.locator('#bishop')).toBeInViewport();
+	await page.getByLabel('Find a word').fill('icon');
+	await expect(page.locator('dt').first()).toHaveText('icon');
+	await page.getByRole('button', { name: 'The Bible' }).click();
+	await expect(page.getByText('No word here matches that.')).toBeVisible();
+});
+
+test('a leader looks at the slides, downloads them and opens the handout', async ({ page }) => {
+	await page.goto('/learn/story-of-the-church');
+	await page.getByRole('link', { name: 'Leader’s kit' }).click();
+	const part = page.locator('#part-3');
+	await part.getByText('Look at the slides').click();
+	await expect(part.getByRole('img').first()).toBeVisible();
+	const download = page.waitForEvent('download');
+	await part.getByRole('button', { name: 'Download the slides' }).click();
+	expect((await download).suggestedFilename()).toBe('story-of-the-church-3.pptx');
+	await part.getByRole('link', { name: 'Open the handout' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Who is Jesus?');
+	await expect(page.getByRole('heading', { name: 'Talk about it' })).toBeVisible();
 });
 
 test('a photo quiz names the place only after an answer, and gives its source', async ({
@@ -906,7 +955,7 @@ for (const { code, name, unchecked } of [
 			expect(link).toMatch(new RegExp(`^/${code}(/|\\?|$)`));
 			expect((await request.get(link)).status(), link).toBe(200);
 			expect(link).not.toMatch(
-				/^\/[a-z]{2}\/(guides|articles|children|learn|family-tree|spread|on-this-day|church-calendar|follow|ask|news(?!\/how-we-check))/
+				/^\/[a-z]{2}\/(guides|articles|children|learn|glossary|family-tree|spread|on-this-day|church-calendar|follow|ask|news(?!\/how-we-check))/
 			);
 		}
 	});

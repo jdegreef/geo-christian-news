@@ -24,6 +24,7 @@ const ONLY_ENGLISH = [
 	'/[collection=collection]',
 	...COLLECTIONS.map((c) => c.path),
 	'/family-tree',
+	'/glossary',
 	'/children',
 	'/learn',
 	'/worship',
@@ -43,6 +44,8 @@ const ONLY_ENGLISH = [
 	'/missionaries',
 	'/charts',
 	'/downloads',
+	'/chart-builder',
+	'/facts/library',
 	'/infographics'
 ];
 /** Sections with nothing in them yet, by language. No menu or page there links to them. */
