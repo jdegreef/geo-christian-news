@@ -37,6 +37,7 @@
 			<a class="btn btn-primary" href={href(next?.number ?? 1)}>
 				{next ? m.learn_continue({ title: next.title }) : m.learn_begin()}
 			</a>
+			<a class="btn" href={href('kit')}>{m.learn_kit()}</a>
 			<a class="btn" href={href('print')}>{m.learn_print_course()}</a>
 		</p>
 	</section>
