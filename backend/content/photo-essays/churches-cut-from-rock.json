@@ -1,0 +1,170 @@
+[
+  {
+    "photo": "ethiopia/lalibela-sunset",
+    "sources": [
+      "unesco-lalibela"
+    ],
+    "languages": {
+      "en": {
+        "title": "Carved from the top down",
+        "text": "Most churches are built up from the ground. At Lalibela, in the mountains of Ethiopia, eleven were cut out of solid rock. This one is dedicated to Saint George."
+      }
+    }
+  },
+  {
+    "photo": "ethiopia/lalibela-cross-roof",
+    "sources": [
+      "unesco-lalibela"
+    ],
+    "languages": {
+      "en": {
+        "title": "A cross, seen from above",
+        "text": "The church of Saint George was cut in the shape of a cross. Its roof is level with the ground around it. It stands apart from the other ten, and trenches in the rock join it to them."
+      }
+    }
+  },
+  {
+    "photo": "ethiopia/lalibela-courtyard",
+    "sources": [
+      "unesco-lalibela"
+    ],
+    "languages": {
+      "en": {
+        "title": "A new Jerusalem",
+        "text": "Tradition gives the work to King Lalibela. Pilgrims could no longer reach the Holy Land, it is said, so he set out to make a new Jerusalem at home. UNESCO’s own page dates this to the 12th century in one place and the 13th in another."
+      }
+    }
+  },
+  {
+    "photo": "ethiopia/lalibela-bete-meskel",
+    "sources": [
+      "unesco-lalibela"
+    ],
+    "languages": {
+      "en": {
+        "title": "The House of the Cross",
+        "text": "Each church is called a house: of Mary, of the Cross, of Emmanuel. This is Bete Meskel, the House of the Cross. Even the arches on its wall are part of the hill."
+      }
+    }
+  },
+  {
+    "photo": "ethiopia/lalibela-medhane-alem",
+    "sources": [
+      "unesco-lalibela"
+    ],
+    "languages": {
+      "en": {
+        "title": "Room for five aisles",
+        "text": "Bete Medhane Alem, the House of the Saviour of the World, has five aisles. It is thought to be the largest church anywhere that was cut from a single rock."
+      }
+    }
+  },
+  {
+    "photo": "ethiopia/lalibela-priest",
+    "sources": [
+      "unesco-lalibela"
+    ],
+    "languages": {
+      "en": {
+        "title": "Still a place of prayer",
+        "text": "Lalibela is not a museum. A large community of priests and monks lives there, and pilgrims come in great numbers for the feasts of the Ethiopian Church."
+      }
+    }
+  },
+  {
+    "photo": "ethiopia/wukro-chirkos",
+    "sources": [
+      "antiquity-lalibela"
+    ],
+    "languages": {
+      "en": {
+        "title": "Older than Lalibela",
+        "text": "Archaeologists have found that people in the Ethiopian highlands were cutting into rock before Lalibela was made. Its builders took up an old skill. Wukro Chirkos, in Tigray, is another of the country’s rock churches."
+      }
+    }
+  },
+  {
+    "photo": "armenia/geghard-monastery-candles",
+    "sources": [
+      "unesco-geghard"
+    ],
+    "languages": {
+      "en": {
+        "title": "The monastery in the cave",
+        "text": "Geghard in Armenia was first called Ayrivank, the Monastery in the Cave. One of its churches was dug entirely into the rock before 1250, and a second was finished in 1283. People still come to light candles."
+      }
+    }
+  },
+  {
+    "photo": "turkey/goreme-dark-church",
+    "sources": [
+      "unesco-goreme"
+    ],
+    "languages": {
+      "en": {
+        "title": "Monks in the valley",
+        "text": "Christians lived in cells cut from the rock of Cappadocia, now in Turkey, from the fourth century. After 842 they filled many churches with bright paintings. This is the Dark Church at Göreme, from about 1200."
+      }
+    }
+  },
+  {
+    "photo": "georgia/vardzia-dormition-church",
+    "sources": [
+      "unesco-vardzia"
+    ],
+    "languages": {
+      "en": {
+        "title": "A cliff full of rooms",
+        "text": "Vardzia, in the south of Georgia, is a monastery cut into a cliff in the 12th and 13th centuries. The paintings in its main church include portraits of the royal family."
+      }
+    }
+  },
+  {
+    "photo": "moldova/cave-monastery-orheiul-vechi",
+    "sources": [
+      "unesco-orheiul-vechi"
+    ],
+    "languages": {
+      "en": {
+        "title": "Two hundred caves",
+        "text": "About 200 caves are cut into the limestone at Orheiul Vechi in Moldova, the first of them in the 15th century. Most sheltered monks, and some were churches. Icons and candles stand in this one today."
+      }
+    }
+  },
+  {
+    "photo": "archive/francis-oldest-portrait",
+    "sources": [
+      "vatican-benedict"
+    ],
+    "languages": {
+      "en": {
+        "title": "Alone for three years",
+        "text": "As a young man Benedict left Rome and lived by himself in a cave at Subiaco, in the hills to the east. He stayed three years. A monastery grew up around the cave. On its walls is this early picture of another saint, Francis of Assisi."
+      }
+    }
+  },
+  {
+    "photo": "egypt/cairo-cave-church",
+    "sources": [
+      "ct-samaan"
+    ],
+    "languages": {
+      "en": {
+        "title": "A church above the rubbish",
+        "text": "In the 1970s very poor Christians were collecting Cairo’s rubbish and living beside it, under the Mokattam cliffs. A layman who shared the gospel with them became their priest, Father Samaan. In 1990 the first cave was made into a hall for 3,000 people."
+      }
+    }
+  },
+  {
+    "photo": "egypt/cairo-st-simon-monastery",
+    "sources": [
+      "ct-samaan"
+    ],
+    "languages": {
+      "en": {
+        "title": "Named after a tanner",
+        "text": "The place is named after Simon, a tanner whose faith is said to have worked a miracle in these same hills. More than 40,000 people came here in October 2023 for Father Samaan’s funeral."
+      }
+    }
+  }
+]

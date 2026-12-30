@@ -83,6 +83,25 @@ test('a reader goes from the worship pages to a prayer and a country', async ({ 
 	expect((await page.goto('/worship/atlantis'))?.status()).toBe(404);
 });
 
+test('a photo essay tells its story in order and opens a picture on the whole screen', async ({
+	page
+}) => {
+	await page.goto('/photos');
+	await page.getByRole('link', { name: 'Churches cut from the rock' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Churches cut from the rock');
+	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await expect(page.locator('ol > li h2')).toHaveCount(14);
+	await page.waitForLoadState('networkidle');
+	await page.locator('#picture-14 a.photo').click();
+	const viewer = page.getByRole('dialog', { name: 'Photo viewer' });
+	await expect(viewer).toContainText('14 of 14');
+	await page.keyboard.press('ArrowRight');
+	await expect(viewer).toContainText('1 of 14');
+	await page.keyboard.press('Escape');
+	await expect(viewer).toBeHidden();
+	expect((await page.goto('/photo-essays/atlantis'))?.status()).toBe(404);
+});
+
 test('search engines may list the finished countries and nothing else', async ({
 	page,
 	request
