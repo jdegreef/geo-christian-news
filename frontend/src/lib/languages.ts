@@ -27,6 +27,7 @@ const ONLY_ENGLISH = [
 	'/children',
 	'/learn',
 	'/worship',
+	'/photo-essays',
 	'/spread',
 	'/pray/calendar',
 	'/news',

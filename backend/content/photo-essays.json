@@ -1,0 +1,72 @@
+{
+  "holy-week": {
+    "photo": "canada/toronto-orthodox-easter-candles",
+    "languages": {
+      "en": {
+        "title": "Holy Week, from palms to Easter morning",
+        "summary": "One week, told in fifteen pictures from twelve countries: the branches, the long processions, the wait in the dark, and the shout that Christ is risen.",
+        "finished": false
+      }
+    }
+  },
+  "churches-cut-from-rock": {
+    "photo": "ethiopia/lalibela-sunset",
+    "languages": {
+      "en": {
+        "title": "Churches cut from the rock",
+        "summary": "Some churches were never built. They were carved, hollowed or found inside the rock, from the hills of Ethiopia to the edge of Cairo.",
+        "finished": false
+      }
+    }
+  },
+  "churches-built-of-wood": {
+    "photo": "finland/petajavesi-old-church-winter",
+    "languages": {
+      "en": {
+        "title": "Churches built of wood",
+        "summary": "Where there was forest, Christians built with it. Thirteen pictures of wooden churches, from the fjords of Norway to the highlands of Papua New Guinea.",
+        "finished": false
+      }
+    }
+  },
+  "into-the-water": {
+    "photo": "ethiopia/fasilides-bath-timkat-blessing-gondar",
+    "languages": {
+      "en": {
+        "title": "Into the water",
+        "summary": "Baptism, in rivers, lakes, pools and bowls, from a stream near Philippi to a cathedral in Helsinki.",
+        "finished": false
+      }
+    }
+  },
+  "how-the-church-sings": {
+    "photo": "rwanda/guitars-in-worship",
+    "languages": {
+      "en": {
+        "title": "What the church sounds like",
+        "summary": "Harps, drums, brass, guitars and plain voices. Thirteen pictures of Christians making music, and how each sound came to be there.",
+        "finished": false
+      }
+    }
+  },
+  "on-the-road": {
+    "photo": "israel/pilgrims-outside-church-dormition-jerusalem",
+    "languages": {
+      "en": {
+        "title": "On the road: pilgrims",
+        "summary": "On foot, in dance, up a mountain or in a long queue. Fourteen pictures of Christians on their way to somewhere holy.",
+        "finished": false
+      }
+    }
+  },
+  "broken-and-built-again": {
+    "photo": "united-kingdom/coventry-cathedral-ruins",
+    "languages": {
+      "en": {
+        "title": "Broken and built again",
+        "summary": "Bombs, fire, earthquakes and governments have all brought churches down. Thirteen pictures of what people did next.",
+        "finished": false
+      }
+    }
+  }
+}

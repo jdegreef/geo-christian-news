@@ -61,6 +61,7 @@ Files in `backend/content/` load on every deploy.
   - **News:** a story lists the articles that explain it: those its text names, and any others in `"articles": ["desmond-tutu"]` in its news file. After it is loaded, choose them in the admin.
   - Each article has its own `"finished"` switch, which works like the country's.
 - `children/<slug>.json`: the country's page for children at `/countries/<slug>/children`, for each language: the capital, five or six short facts, a prayer and questions to talk about. Each fact has one source and one quiz question that the fact answers; `answer` counts from 0. Write for a child of about eight, keep violence out, and leave no wrong answer that could be right. These pages have their own `"finished"` switch, which works like the country's.
+- `photo-essays.json` and `photo-essays/<name>.json`: stories told in 10 to 15 pictures, at `/photo-essays/<name>`. The first gives the essays in order, each with a title, a summary, the photo it opens on and its own `"finished"` switch. Each file lists the pictures in order. A picture names a photo we hold, such as `ghana/kumasi-wesley`, and has a title and one short, sourced text. A deploy stops if we do not hold the photo.
 - `worship.json` and `worship/<name>.json`: how Christians sing, feast and paint, at `/worship/<name>`. The first gives the pages in order, each with a title, a summary, a photo and its own `"finished"` switch, which works like the country's. Each file holds entries under a `group` heading, with a place, a time, the `countries` whose pages link to it, and short passages with one or more sources.
   - **Words of a song:** quote them only where they are out of copyright, or their licence allows it, and name the source. Otherwise tell the story and leave the words out.
   - **The Lord's Prayer:** `lords-prayer.json` has it in 100 languages, copied word for word from a Bible we may quote. `rights` gives the licence, and each was read on that Bible's own page. A Bible whose licence bars commercial use does not belong here.
@@ -137,7 +138,7 @@ A new language is hidden from readers at first: the menu of languages leaves it 
 
 Once shown, a new language stays out of Google, and every page says that its translation has not been checked. To open it, a fluent reader who knows church vocabulary checks it, then the owner asks for two things: the language in `LISTED_LANGUAGES` in `frontend/src/lib/site.ts`, and `"finished": true` in that language's block of each country they checked.
 
-French, Spanish and Portuguese each have 15 countries with their histories, the regions, the topics, the photo albums, and the menus and buttons. No one has checked them yet. The guides, courses, articles, children's pages, family tree, worship pages, church in numbers, spread map, prayer calendar, news, On this day, the church’s year, questions and answers, and emails are only in English.
+French, Spanish and Portuguese each have 15 countries with their histories, the regions, the topics, the photo albums, and the menus and buttons. No one has checked them yet. The guides, courses, articles, children's pages, family tree, worship pages, photo essays, church in numbers, spread map, prayer calendar, news, On this day, the church’s year, questions and answers, and emails are only in English.
 
 ### Pray for the world
 

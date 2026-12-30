@@ -148,5 +148,35 @@
         "caption": "The Orthodox Cathedral of the Resurrection in Tokyo"
       }
     }
+  },
+  {
+    "file": "urakami-cathedral-nagasaki",
+    "width": 1280,
+    "height": 853,
+    "credit": "663highland",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:200321_Urakami_Cathedral_Nagasaki_Japan01bs.jpg",
+    "languages": {
+      "en": {
+        "alt": "A red brick church with two towers under a blue sky",
+        "caption": "Urakami Cathedral in Nagasaki"
+      }
+    }
+  },
+  {
+    "file": "kateri-bell-of-hope-nagasaki",
+    "width": 1280,
+    "height": 852,
+    "credit": "Marine-Blue",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kateri_Bell_of_Hope.jpg",
+    "languages": {
+      "en": {
+        "alt": "A new bronze bell in a wooden crate, with a sign that says Kateri Bell of Hope",
+        "caption": "The new bell at Urakami Cathedral, in May 2025"
+      }
+    }
   }
 ]

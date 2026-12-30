@@ -726,6 +726,53 @@ class WorshipPassage(models.Model):
         return self.text[:60]
 
 
+class PhotoEssay(models.Model):
+    """One story told in 10 to 15 pictures, read from top to bottom."""
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    title = models.CharField(max_length=120)
+    summary = models.TextField()
+    photo = models.CharField(
+        max_length=100, help_text='The photo it opens on, one we hold, as "ghana/kumasi-wesley".'
+    )
+    finished = models.BooleanField(
+        default=False, help_text="Search engines may list this page. Set in its content file."
+    )
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_essay_a_language"),
+        ]
+
+    def __str__(self):
+        return f"{self.title} ({self.language})"
+
+
+class EssayPicture(models.Model):
+    """A picture and what it adds to the story. ``source`` is required; ``also`` holds more."""
+
+    essay = models.ForeignKey(PhotoEssay, on_delete=models.CASCADE, related_name="pictures")
+    order = models.PositiveSmallIntegerField()
+    photo = models.CharField(max_length=100, help_text="A photo we hold.")
+    title = models.CharField(max_length=120)
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="essay_pictures")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_essay_pictures")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["essay", "order"], name="one_essay_picture_per_place"),
+            models.UniqueConstraint(fields=["essay", "photo"], name="one_essay_picture_per_photo"),
+        ]
+
+    def __str__(self):
+        return self.title
+
+
 class LordsPrayer(models.Model):
     """The Lord's Prayer in one language, word for word from a Bible we may quote.
 

@@ -164,5 +164,20 @@
         "caption": "The doors of Samtavro Monastery in Mtskheta"
       }
     }
+  },
+  {
+    "file": "vardzia-dormition-church",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Bernard Gagnon",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vardzia_Cave_Monastery_07.jpg",
+    "languages": {
+      "en": {
+        "alt": "Two stone arches with hanging bells, set into a cliff beside the mouths of caves",
+        "caption": "The Church of the Dormition in the Vardzia cave monastery"
+      }
+    }
   }
 ]

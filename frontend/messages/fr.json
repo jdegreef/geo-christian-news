@@ -879,5 +879,9 @@
 	"worship_found": "Langues : {n}",
 	"worship_none": "Aucune langue ici ne correspond.",
 	"worship_rights": "{version}. {rights}.",
-	"search_worship": "Culte"
+	"search_worship": "Culte",
+	"essays_title": "Histoires en images",
+	"essays_intro": "Des reportages photo. Chacun raconte une histoire en 10 à 15 images du monde entier.",
+	"essays_all": "D’autres histoires en images",
+	"search_essay": "Histoires en images"
 }

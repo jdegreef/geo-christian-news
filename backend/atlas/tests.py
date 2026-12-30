@@ -38,6 +38,7 @@ from .models import (
     Milestone,
     Passage,
     Photo,
+    PhotoEssay,
     Prayer,
     Region,
     Report,
@@ -422,6 +423,30 @@ class ContentTests(TestCase):
             entry.passages.create(order=99, text="Unsourced")
         with self.assertRaises(IntegrityError), transaction.atomic():
             WorshipEntry.objects.filter(pk=entry.pk).update(words="Unsourced", words_source=None)
+
+    def test_every_photo_essay_is_sourced_and_credited(self):
+        folder = settings.BASE_DIR / "content" / "photo-essays"
+        listed = load_content.read(folder.with_suffix(".json"))
+        self.assertEqual(sorted(listed), sorted(path.stem for path in folder.glob("*.json")))
+        cards = self.client.get("/api/photo-essays/").json()
+        self.assertEqual([card["key"] for card in cards], list(listed))
+        for card in cards:
+            with self.subTest(essay=card["key"]):
+                self.assertIs(card["finished"], False)
+                pictures = self.client.get(f"/api/photo-essays/{card['key']}/").json()["pictures"]
+                self.assertTrue(10 <= len(pictures) <= 15)
+                for picture in pictures:
+                    self.assertTrue(picture["title"] and picture["text"] and picture["sources"])
+                    photo = picture["photo"]
+                    self.assertTrue(photo["alt"] and photo["credit"] and photo["license"])
+        essay = PhotoEssay.objects.first()
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            essay.pictures.create(order=99, photo="x", title="x", text="Unsourced")
+        self.assertEqual(self.client.get("/api/photo-essays/?language=fr").json(), [])
+        self.assertEqual(self.client.get("/api/photo-essays/atlantis/").status_code, 404)
+        found = self.client.get("/api/search/?q=lalibela&type=essay").json()["hits"]
+        self.assertEqual(found[0]["page"], "photo-essays/churches-cut-from-rock")
+        self.assertRegex(found[0]["anchor"], r"^picture-\d+$")
 
     def test_the_lords_prayer_is_in_a_hundred_languages_we_may_quote(self):
         prayers = self.client.get("/api/worship/lords-prayer/").json()["prayers"]
