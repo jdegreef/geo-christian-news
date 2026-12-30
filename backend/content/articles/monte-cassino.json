@@ -1,0 +1,121 @@
+{
+  "kind": "place",
+  "year": 529,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/benedict-of-nursia",
+  "languages": {
+    "en": {
+      "title": "Monte Cassino",
+      "names": [
+        "Montecassino"
+      ],
+      "summary": "The hilltop abbey south of Rome where Benedict wrote his Rule. It has been destroyed and rebuilt three times.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "529, by Benedict of Nursia",
+          "sources": [
+            "vn-montecassino",
+            "vatican-montecassino-1979"
+          ]
+        },
+        {
+          "label": "Order",
+          "text": "Benedictine. It was the first of their monasteries",
+          "sources": [
+            "vn-montecassino"
+          ]
+        },
+        {
+          "label": "Last destroyed",
+          "text": "15 February 1944",
+          "sources": [
+            "vn-montecassino",
+            "vatican-montecassino-1979"
+          ]
+        },
+        {
+          "label": "Dedicated again",
+          "text": "1964, by Pope Paul VI",
+          "sources": [
+            "vn-montecassino"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Benedict’s hill",
+          "passages": [
+            {
+              "text": "Benedict came here in 529 from Subiaco, which he had been forced to leave. People in the area still worshipped the old gods, and he preached to them. His sister Scholastica led a community of women.",
+              "sources": [
+                "vatican-montecassino-1979"
+              ]
+            },
+            {
+              "text": "The Rule of Saint Benedict, which he wrote here, went out to monasteries all over Europe. He is buried in the abbey.",
+              "sources": [
+                "ct-benedict",
+                "vn-montecassino"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Three times destroyed",
+          "passages": [
+            {
+              "text": "War has come up the hill again and again. Three times the abbey was ruined and three times it was built up again.",
+              "sources": [
+                "vatican-montecassino-1979"
+              ]
+            },
+            {
+              "text": "In 1944 the front line ran past it. On 15 February Allied aircraft dropped hundreds of tons of explosives. They believed that German troops were inside. They were mistaken.",
+              "sources": [
+                "vatican-montecassino-1979",
+                "vn-montecassino"
+              ]
+            },
+            {
+              "text": "The fighting lasted until 18 May, when Polish soldiers raised their flag over the ruins. More than a thousand of them are buried nearby, some under crosses and some under Stars of David.",
+              "sources": [
+                "vatican-montecassino-1979",
+                "vn-montecassino"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Built again",
+          "passages": [
+            {
+              "text": "The Italian government paid for the rebuilding. When Pope Paul VI came to dedicate it in 1964, he named Benedict a patron saint of Europe.",
+              "sources": [
+                "vn-montecassino",
+                "vatican-montecassino-2004"
+              ]
+            },
+            {
+              "text": "Three times it was destroyed and three times it rose again from its ruins",
+              "quoted": "Pope John Paul II, at Monte Cassino in 1979",
+              "sources": [
+                "vatican-montecassino-1979"
+              ]
+            },
+            {
+              "text": "A small community of monks still lives there and welcomes visitors. Pope Leo XIV went in July 2026 to pray for peace at Benedict’s tomb.",
+              "sources": [
+                "vn-montecassino"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

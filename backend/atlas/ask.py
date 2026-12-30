@@ -103,7 +103,8 @@ def _items(language: str, texts: dict[int, CountryText]) -> list[dict]:
         about = " ".join([p.section.title, *article.names])
         path = f"/articles/{article.key}#part-{p.section.order}"
         countries = [c.pk for c in article.countries.all()]
-        add(p.text, article.title, path, sources(p), countries, about)
+        text = f"“{p.text}” ({p.quoted})" if p.quoted else p.text
+        add(text, article.title, path, sources(p), countries, about)
     facts = ArticleFact.objects.filter(article__language=language)
     for f in facts.select_related("article", "source").prefetch_related(
         "also", "article__countries"

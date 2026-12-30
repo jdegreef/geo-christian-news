@@ -122,7 +122,14 @@
           "title": "Prayer and the sword",
           "passages": [
             {
-              "text": "A pagan writer named Celsus had mocked the Christians and said that they were bad citizens, because they would not fight for the empire. Origen wrote a long reply. By our prayers, he said, we overcome the powers that stir up wars. In that way we do more for the emperor than his soldiers do.",
+              "text": "A pagan writer named Celsus had mocked the Christians and said that they were bad citizens, because they would not fight for the empire. Origen wrote a long reply. Christians do serve the empire, he said, but by praying for it.",
+              "sources": [
+                "ct-origen"
+              ]
+            },
+            {
+              "text": "We who by our prayers destroy all demons which stir up wars, violate oaths, and disturb the peace are of more help to the emperors than those who seem to be doing the fighting.",
+              "quoted": "Origen, answering Celsus",
               "sources": [
                 "ct-origen"
               ]

@@ -90,10 +90,17 @@
           "photo": "archive/aldersgate-flame",
           "passages": [
             {
-              "text": "Back in London another Moravian, Peter Boehler, helped him to see what he lacked. On 24 May 1738 he went, unwillingly, to a meeting in Aldersgate Street. Someone was reading Martin Luther’s preface to Romans. At about a quarter to nine, he wrote, he felt his heart “strangely warmed”, and knew that Christ had taken away his sins.",
+              "text": "Back in London another Moravian, Peter Boehler, helped him to see what he lacked. On 24 May 1738 he went, unwillingly, to a meeting in Aldersgate Street. Someone was reading Martin Luther’s preface to Romans. What he heard changed him, and he knew that Christ had taken away his sins.",
               "sources": [
                 "ct-wesley",
                 "wesley-aldersgate"
+              ]
+            },
+            {
+              "text": "About a quarter before nine, while he was describing the change which God works in the heart through faith in Christ, I felt my heart strangely warmed.",
+              "quoted": "John Wesley",
+              "sources": [
+                "ct-wesley"
               ]
             }
           ]

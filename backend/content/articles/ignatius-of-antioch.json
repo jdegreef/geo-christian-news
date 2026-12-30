@@ -140,6 +140,13 @@
               "sources": [
                 "vatican-ignatius"
               ]
+            },
+            {
+              "text": "Two other early texts can be read beside his letters. The Didache is a handbook for churches, and Pliny’s letter shows what a Roman governor made of Christians.",
+              "sources": [
+                "chi-didache",
+                "chi-pliny"
+              ]
             }
           ]
         }

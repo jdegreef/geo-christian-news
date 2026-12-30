@@ -22,6 +22,7 @@ from .management.commands import load_content
 from .models import (
     Anniversary,
     Article,
+    ArticlePassage,
     ArticleSection,
     Branch,
     Chapter,
@@ -442,7 +443,10 @@ class ContentTests(TestCase):
                 self.assertIs(card["finished"], False)
                 body = self.client.get(f"/api/articles/{card['key']}/").json()
                 self.assertGreaterEqual(len(body["facts"]), 3)
-                self.assertTrue(body["sections"] and body["countries"])
+                self.assertTrue(body["sections"])
+                # Nobody knows where some of the oldest documents were written.
+                if card["kind"] != Article.Kind.DOCUMENT:
+                    self.assertTrue(body["countries"])
                 lines = [p for section in body["sections"] for p in section["passages"]]
                 self.assertTrue(all(line["sources"] for line in [*body["facts"], *lines]))
         found = Article.objects.first()
@@ -490,6 +494,15 @@ class ContentTests(TestCase):
                 shown = [f"{p['folder']}/{p['file']}" for p in body["gallery"]]
                 self.assertEqual(shown, article.gallery)
                 self.assertNotIn(article.photo, shown)
+
+    def test_quotations_say_whose_words_they_are(self):
+        self.assertEqual(Article.objects.get(key="didache").kind, Article.Kind.DOCUMENT)
+        quoted = ArticlePassage.objects.exclude(quoted="")
+        for article in Article.objects.filter(kind=Article.Kind.DOCUMENT):
+            self.assertTrue(quoted.filter(section__article=article).exists(), article.key)
+        for passage in quoted:
+            wrapped = passage.text.startswith("“") and passage.text.endswith("”")
+            self.assertFalse(wrapped, passage.text)
 
     def test_mentions_become_links_and_answer_what_links_here(self):
         body = self.client.get("/api/articles/john-wesley/").json()
@@ -890,7 +903,8 @@ class SearchTests(TestCase):
     def test_half_typed_words_other_forms_and_synonyms(self):
         self.assertEqual(self.search("ethi")["hits"][0]["country"]["slug"], "ethiopia")
         self.assertTrue(any("missionaries" in t for t in self.texts("missionary", limit="99")))
-        self.assertFalse(any("evangelical" in t for t in self.texts("missionaries", limit="99")))
+        for text in self.texts("missionaries", limit="99"):
+            self.assertTrue("evangelical" not in text or "mission" in text, text)
         self.assertTrue(any("killed" in t for t in self.texts("persecution", limit="99")))
         self.assertTrue(self.texts("4849"))
 

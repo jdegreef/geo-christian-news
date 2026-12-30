@@ -1,0 +1,95 @@
+{
+  "kind": "person",
+  "year": 1928,
+  "countries": [
+    "egypt"
+  ],
+  "tradition": "reformed",
+  "languages": {
+    "en": {
+      "title": "Samuel Habib",
+      "names": [
+        "CEOSS"
+      ],
+      "summary": "The Egyptian pastor who began by teaching villagers to read, and built one of the leading development agencies in the Middle East.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "From",
+          "text": "Tahta, in southern Egypt",
+          "sources": [
+            "dacb-habib"
+          ]
+        },
+        {
+          "label": "Ordained",
+          "text": "1952",
+          "sources": [
+            "dacb-habib"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "The Coptic Evangelical Organization for Social Services (CEOSS)",
+          "sources": [
+            "dacb-habib"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Coptic Evangelical, which is Presbyterian",
+          "sources": [
+            "dacb-habib"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Reading first",
+          "passages": [
+            {
+              "text": "Habib trained as a pastor in Cairo, and studied social science and journalism there and at Syracuse in the United States. In 1952 his church ordained him for an unusual task: not to lead a congregation, but to work with books and with people who could not read them.",
+              "sources": [
+                "dacb-habib"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What the villages taught him",
+          "passages": [
+            {
+              "text": "In the villages he saw that poverty had many causes, and that reading was only one part of the answer. He came to believe that serving people in Christ’s name meant caring for the whole of their lives.",
+              "sources": [
+                "dacb-habib"
+              ]
+            },
+            {
+              "text": "CEOSS took shape in 1960, with Habib as its director. It taught reading, health, nutrition and farming, helped people to start small businesses, and trained leaders all over Egypt.",
+              "sources": [
+                "dacb-habib"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Speaking for a small community",
+          "passages": [
+            {
+              "text": "Protestants are few in Egypt. From 1980 Habib led the council that speaks for them to the government. He also held nearly every high office in his own church.",
+              "sources": [
+                "dacb-habib"
+              ]
+            },
+            {
+              "text": "In 1995 an American college gave him an honorary doctorate in peacemaking. It gave one to Egypt’s Grand Mufti at the same time.",
+              "sources": [
+                "dacb-habib"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

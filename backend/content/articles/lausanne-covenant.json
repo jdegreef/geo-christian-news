@@ -1,0 +1,141 @@
+{
+  "kind": "document",
+  "year": 1974,
+  "countries": [
+    "switzerland"
+  ],
+  "tradition": "evangelical",
+  "photo": "archive/beaulieu-lausanne",
+  "languages": {
+    "en": {
+      "title": "The Lausanne Covenant",
+      "names": [
+        "Lausanne Covenant"
+      ],
+      "summary": "A statement signed by evangelical leaders from around the world in 1974. It says what they believe about mission, and says sorry for what they had left out.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Date",
+          "text": "July 1974",
+          "sources": [
+            "ct-lausanne-50"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "Lausanne, Switzerland",
+          "sources": [
+            "ct-lausanne-50"
+          ]
+        },
+        {
+          "label": "Drafting led by",
+          "text": "John Stott",
+          "sources": [
+            "ct-lausanne-50"
+          ]
+        },
+        {
+          "label": "Signed by",
+          "text": "About 2,300 people",
+          "sources": [
+            "ct-lausanne-50"
+          ]
+        },
+        {
+          "label": "Length",
+          "text": "15 articles, about 3,100 words",
+          "sources": [
+            "ct-lausanne-50"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Ten days in July",
+          "passages": [
+            {
+              "text": "Billy Graham and John Stott called some 2,700 Christian leaders from 150 countries to Lausanne. The question was how much they had to agree on before they could work together. After ten days of debate, most of them signed the answer.",
+              "sources": [
+                "ct-lausanne-50"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The whole gospel",
+          "passages": [
+            {
+              "text": "World evangelization requires the whole church to take the whole gospel to the whole world.",
+              "quoted": "Article 6",
+              "sources": [
+                "ct-lausanne-text"
+              ]
+            },
+            {
+              "text": "Evangelism, the covenant says, is spreading the good news that Jesus died for our sins and rose again. It comes first in the church’s service to the world.",
+              "sources": [
+                "ct-lausanne-text"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Justice as well",
+          "passages": [
+            {
+              "text": "we affirm that evangelism and socio-political involvement are both part of our Christian duty",
+              "quoted": "Article 5",
+              "sources": [
+                "ct-lausanne-text"
+              ]
+            },
+            {
+              "text": "Many evangelicals had treated these two as rivals. The covenant says that they were wrong to, and that every person, whatever their race, religion or class, is made in the image of God and is to be served, not exploited.",
+              "sources": [
+                "ct-lausanne-text"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Culture",
+          "passages": [
+            {
+              "text": "Missions have all too frequently exported with the gospel an alien culture",
+              "quoted": "Article 10",
+              "sources": [
+                "ct-lausanne-text"
+              ]
+            },
+            {
+              "text": "No culture is better than the rest, the covenant says, and each has things that are beautiful and things that are broken. Missionaries should go to and from all six continents. Foreign money and workers may sometimes need to be cut back, so that a local church can stand on its own feet.",
+              "sources": [
+                "ct-lausanne-text"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Something to sign",
+          "passages": [
+            {
+              "text": "It was called a covenant because it was a promise and not only a statement. Those who signed it bound themselves to pray, plan and work together.",
+              "sources": [
+                "ct-lausanne-50",
+                "ct-lausanne-text"
+              ]
+            },
+            {
+              "text": "It also shows what they chose to leave open. It takes no side on infant baptism, on women in ministry or on evolution. People can still sign it today.",
+              "sources": [
+                "ct-lausanne-50"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

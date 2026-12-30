@@ -472,7 +472,11 @@ class Command(BaseCommand):
                     for place, passage in enumerate(section["passages"]):
                         first, *also = [self.sources[key] for key in passage["sources"]]
                         ArticlePassage.objects.create(
-                            section=part, order=place, text=passage["text"], source=first
+                            section=part,
+                            order=place,
+                            text=passage["text"],
+                            quoted=passage.get("quoted", ""),
+                            source=first,
                         ).also.set(also)
         Article.objects.exclude(pk__in=kept).delete()
 

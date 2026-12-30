@@ -72,7 +72,14 @@
           "title": "How to love God",
           "passages": [
             {
-              "text": "He wrote as well as he preached. You ask me why God should be loved, he said. The reason is God himself. His sermons on the Song of Songs are among the great books on prayer.",
+              "text": "He wrote as well as he preached. His sermons on the Song of Songs are among the great books on prayer.",
+              "sources": [
+                "ct-bernard"
+              ]
+            },
+            {
+              "text": "You wish me to tell you why and how God should be loved. My answer is that God himself is the reason he is to be loved.",
+              "quoted": "Bernard of Clairvaux",
               "sources": [
                 "ct-bernard"
               ]

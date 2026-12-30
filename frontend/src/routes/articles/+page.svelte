@@ -10,6 +10,7 @@
 			{ id: 'person', text: m.articles_people() },
 			{ id: 'church', text: m.articles_churches() },
 			{ id: 'event', text: m.articles_events() },
+			{ id: 'document', text: m.articles_documents() },
 			{ id: 'place', text: m.articles_places() },
 			{ id: 'city', text: m.cities() },
 			{ id: 'building', text: m.buildings() },

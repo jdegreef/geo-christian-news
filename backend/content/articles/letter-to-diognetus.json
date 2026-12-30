@@ -1,0 +1,125 @@
+{
+  "kind": "document",
+  "year": 150,
+  "countries": [],
+  "languages": {
+    "en": {
+      "title": "The Letter to Diognetus",
+      "names": [
+        "Letter to Diognetus"
+      ],
+      "summary": "An unknown Christian explains the faith to a curious outsider, in one of the best loved descriptions of how Christians live in the world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Written",
+          "text": "In the second century",
+          "sources": [
+            "chi-diognetus"
+          ]
+        },
+        {
+          "label": "Author",
+          "text": "Unknown. Tradition calls him Mathetes, “disciple”",
+          "sources": [
+            "chi-diognetus"
+          ]
+        },
+        {
+          "label": "Language",
+          "text": "Greek",
+          "sources": [
+            "chi-diognetus"
+          ]
+        },
+        {
+          "label": "Written for",
+          "text": "Diognetus, who was not a Christian",
+          "sources": [
+            "chi-diognetus"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A curious man",
+          "passages": [
+            {
+              "text": "Diognetus had noticed the Christians. They were kind, they put up with suffering, and they seemed to have joy in it. He wanted to know why. A Christian thinker wrote back to him in ten short chapters. Someone else added two more later.",
+              "sources": [
+                "chi-diognetus"
+              ]
+            },
+            {
+              "text": "People accused Christians of being atheists, because they had no images of gods. The writer answers that they worship a living God who cannot be seen, and not things made of wood and stone. He is sharp, and unfair, about Jewish worship as well.",
+              "sources": [
+                "chi-diognetus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "At home everywhere and nowhere",
+          "passages": [
+            {
+              "text": "They live in their own countries as though they were only passing through. They play their full role as citizens, but labor under all the disabilities of aliens. Any country can be their homeland, but for them their homeland, wherever it may be, is a foreign country.",
+              "quoted": "Letter to Diognetus, chapter 5",
+              "sources": [
+                "vatican-diognetus"
+              ]
+            },
+            {
+              "text": "You could not pick Christians out by their language, food or clothes, the letter says. They had no cities of their own. The difference was in how they lived.",
+              "sources": [
+                "vatican-diognetus"
+              ]
+            },
+            {
+              "text": "Like others, they marry and have children, but they do not expose them. They share their meals, but not their wives.",
+              "quoted": "Letter to Diognetus, chapter 5",
+              "sources": [
+                "vatican-diognetus"
+              ]
+            },
+            {
+              "text": "To expose a baby was to leave it outside to die. Christians, the writer says, did not do it.",
+              "sources": [
+                "vatican-diognetus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The soul of the world",
+          "passages": [
+            {
+              "text": "To speak in general terms, we may say that the Christian is to the world what the soul is to the body.",
+              "quoted": "Letter to Diognetus, chapter 6",
+              "sources": [
+                "vatican-diognetus"
+              ]
+            },
+            {
+              "text": "The soul lives in every part of the body, and yet is not the same thing as the body. In the same way, says the writer, Christians are found in every city, and quietly help to hold the world together. It was a bold claim for a small group that was being hunted.",
+              "sources": [
+                "vatican-diognetus",
+                "chi-diognetus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why it is still read",
+          "passages": [
+            {
+              "text": "Christians who are few in number often return to this letter. It does not ask them to run away from their neighbours, or to become just like them. They are to love those who hate them, obey the law, and do better than the law asks.",
+              "sources": [
+                "vatican-diognetus"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

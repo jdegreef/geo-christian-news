@@ -1,0 +1,140 @@
+{
+  "kind": "document",
+  "year": 530,
+  "countries": [
+    "italy"
+  ],
+  "photo": "archive/rule-of-benedict-oxford",
+  "languages": {
+    "en": {
+      "title": "The Rule of Saint Benedict",
+      "names": [
+        "Rule of Saint Benedict",
+        "Benedict’s Rule"
+      ],
+      "summary": "A small book of instructions for running a monastery. Monks and nuns have lived by it for almost 1,500 years.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Written",
+          "text": "About 530",
+          "sources": [
+            "chi-benedict"
+          ]
+        },
+        {
+          "label": "Author",
+          "text": "Benedict of Nursia",
+          "sources": [
+            "chi-benedict"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "Monte Cassino, Italy",
+          "sources": [
+            "vatican-montecassino-1979",
+            "ct-benedict"
+          ]
+        },
+        {
+          "label": "Used by",
+          "text": "Monks and nuns across Europe, and far beyond",
+          "sources": [
+            "chi-benedict"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A house in a collapsing world",
+          "passages": [
+            {
+              "text": "When Benedict wrote, the Roman Empire had fallen apart in the West. Some monks of the time tried to outdo one another in hardship. Benedict wanted something steadier: a community where people help each other to follow God, under the care of an abbot.",
+              "sources": [
+                "chi-benedict"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Work and reading",
+          "passages": [
+            {
+              "text": "Idleness is the enemy of the soul, and therefore the brethren ought to divide their time between manual labor and devout reading.",
+              "quoted": "The Rule, on daily work",
+              "sources": [
+                "chi-benedict"
+              ]
+            },
+            {
+              "text": "The day was built around seven times of prayer, and one more in the night. Between them came hours in the fields and hours with books. Because monks had to read, monasteries kept learning alive when few people in Europe could read at all.",
+              "sources": [
+                "chi-benedict"
+              ]
+            },
+            {
+              "text": "Prayer itself should be short, Benedict says. We are heard for a pure heart, and not for many words.",
+              "sources": [
+                "chi-benedict"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Guests",
+          "passages": [
+            {
+              "text": "All guests who arrive should be received as Christ",
+              "quoted": "The Rule, on receiving guests",
+              "sources": [
+                "chi-benedict"
+              ]
+            },
+            {
+              "text": "The abbot pours water over the guests’ hands, and the whole community washes their feet. The greatest care goes to the poor and to travellers.",
+              "sources": [
+                "chi-benedict"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Nothing of your own",
+          "passages": [
+            {
+              "text": "No monk could own anything, not even a pen. The abbot gave out what each one needed: clothes to suit the weather, a mattress, a blanket, a knife and something to write with. He even had to see that the clothes fitted.",
+              "sources": [
+                "chi-benedict"
+              ]
+            },
+            {
+              "text": "Obedience was strict. An order from the abbot was to be obeyed as if God had given it, and without grumbling. Many readers today find this the hardest part. The abbot, for his part, was to allow for the weak and remember that God would judge his decisions.",
+              "sources": [
+                "chi-benedict"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Twelve steps down",
+          "passages": [
+            {
+              "text": "The best known chapter is a ladder of humility with twelve steps. It begins with remembering God, and it ends in love.",
+              "sources": [
+                "chi-benedict"
+              ]
+            },
+            {
+              "text": "Thanks to this love, every rule that he previously kept out of fear, he will now begin to keep without any effort",
+              "quoted": "The Rule, at the top of the ladder of humility",
+              "sources": [
+                "chi-benedict"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

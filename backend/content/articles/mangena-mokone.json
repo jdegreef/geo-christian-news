@@ -1,0 +1,126 @@
+{
+  "kind": "person",
+  "year": 1851,
+  "countries": [
+    "south-africa"
+  ],
+  "tradition": "african-instituted",
+  "languages": {
+    "en": {
+      "title": "Mangena Mokone",
+      "names": [
+        "Mokone"
+      ],
+      "summary": "The Methodist minister who walked out over racial separation in 1892 and founded the Ethiopian Church, an early African-led church in South Africa.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1851, in the Transvaal",
+          "sources": [
+            "dacb-mokone",
+            "dacb-mokone-b"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "1931 or 1936. Accounts differ",
+          "sources": [
+            "dacb-mokone",
+            "dacb-mokone-b"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "The Ethiopian Church, November 1892",
+          "sources": [
+            "dacb-mokone",
+            "dacb-mokone-b"
+          ]
+        },
+        {
+          "label": "Later joined",
+          "text": "The African Methodist Episcopal Church",
+          "sources": [
+            "dacb-mokone"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The book by the bed",
+          "passages": [
+            {
+              "text": "Mokone’s father, a chief, was killed in war when he was about 12. He fled to Durban and found work in the house of a Methodist, Mrs Steele. He saw the Bible beside her bed and longed to read it. She sent him to night school.",
+              "sources": [
+                "dacb-mokone"
+              ]
+            },
+            {
+              "text": "He was baptised in 1874. He worked as a carpenter by day and preached at night. Once his hearers wept so loudly that a white neighbour asked for a quieter preacher. He was ordained in 1887.",
+              "sources": [
+                "dacb-mokone"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Separate meetings",
+          "passages": [
+            {
+              "text": "In 1886 the Methodists of the Transvaal began to hold separate meetings for white and Black ministers. The Black ministers still had to have a white chairman and secretary. Mokone also objected to low pay, and to getting no allowance for his family.",
+              "sources": [
+                "dacb-mokone-b",
+                "dacb-mokone"
+              ]
+            },
+            {
+              "text": "I hereby give you notice that at the end of the month I will leave the Wesleyan Church and serve God in my own way.",
+              "quoted": "Mangena Mokone, letter of resignation, 1892",
+              "sources": [
+                "dacb-mokone"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethiopia stretches out her hands",
+          "passages": [
+            {
+              "text": "In November 1892 he and a small group held the first service of their own church, in Pretoria. The name came from Psalm 68, which says that Ethiopia will stretch out her hands to God. It was meant for Africans of every people.",
+              "sources": [
+                "dacb-mokone",
+                "dacb-mokone-b"
+              ]
+            },
+            {
+              "text": "He then read about the African Methodist Episcopal Church, which Richard Allen had founded in America. It had Black leaders, and it paid for its members to study. In 1896 the Ethiopian Church voted to join it.",
+              "sources": [
+                "dacb-mokone",
+                "dacb-mokone-b"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "He stayed",
+          "passages": [
+            {
+              "text": "Some of his friends soon left again. Mokone did not. The highest office was kept for Americans, and he was never a bishop, but people looked on him as a father. When they wanted to hold a Mokone Day in 1903, he asked them not to while he was alive.",
+              "sources": [
+                "dacb-mokone"
+              ]
+            },
+            {
+              "text": "Many other African-led churches followed from what he had begun.",
+              "sources": [
+                "dacb-mokone",
+                "dacb-mokone-b"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

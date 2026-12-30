@@ -1,0 +1,148 @@
+{
+  "kind": "document",
+  "year": 112,
+  "countries": [
+    "turkey"
+  ],
+  "languages": {
+    "en": {
+      "title": "Pliny’s letter to Trajan",
+      "names": [
+        "Pliny’s letter",
+        "Pliny"
+      ],
+      "summary": "A Roman governor asks his emperor what to do about Christians. It is the oldest Roman document that shows how the empire dealt with them, and what they did when they met.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Written",
+          "text": "About 111 to 113",
+          "sources": [
+            "chi-pliny",
+            "ct-pliny"
+          ]
+        },
+        {
+          "label": "From",
+          "text": "Pliny the Younger, governor of Bithynia",
+          "sources": [
+            "chi-pliny"
+          ]
+        },
+        {
+          "label": "To",
+          "text": "The emperor Trajan",
+          "sources": [
+            "chi-pliny"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "The north of what is now Turkey",
+          "sources": [
+            "chi-pliny"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A governor with a problem",
+          "passages": [
+            {
+              "text": "Pliny was sent to put the affairs of a troubled province in order. In one city by the Black Sea, people complained to him about the Christians. He had never been at such a trial, and did not know what the crime was supposed to be.",
+              "sources": [
+                "ct-pliny",
+                "chi-pliny"
+              ]
+            },
+            {
+              "text": "Is the name itself to be punished, even without offenses, or only the offenses perpetrated in connection with the name?",
+              "quoted": "Pliny to Trajan",
+              "sources": [
+                "chi-pliny"
+              ]
+            },
+            {
+              "text": "He did not wait for the answer. He asked people three times whether they were Christians, and warned them of the punishment. Those who would not give way he had put to death, for being stubborn if for nothing else. Roman citizens were sent to Rome.",
+              "sources": [
+                "chi-pliny"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What the Christians did",
+          "passages": [
+            {
+              "text": "Some who had left the faith told Pliny what used to happen at the meetings. His report is one of the earliest descriptions of Christian worship by anyone.",
+              "sources": [
+                "chi-pliny"
+              ]
+            },
+            {
+              "text": "they were accustomed to meet on a fixed day before dawn and sing responsively a hymn to Christ as to a god, and to bind themselves by oath, not to do some crime, but not to commit fraud, theft, or adultery",
+              "quoted": "Pliny to Trajan",
+              "sources": [
+                "chi-pliny"
+              ]
+            },
+            {
+              "text": "Later in the day they met again to eat. The food, Pliny notes, was ordinary and innocent. He seems to have been checking a rumour.",
+              "sources": [
+                "chi-pliny"
+              ]
+            },
+            {
+              "text": "To be sure of it, he tortured two enslaved women whom the church called deaconesses. All he found, he says, was superstition. We do not know their names. The line is a glimpse of women who served a church, and of what it cost them.",
+              "sources": [
+                "chi-pliny"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Every age and every rank",
+          "passages": [
+            {
+              "text": "For the contagion of this superstition has spread not only to the cities but also to the villages and farms.",
+              "quoted": "Pliny to Trajan",
+              "sources": [
+                "chi-pliny"
+              ]
+            },
+            {
+              "text": "The temples had been almost empty, he adds, and hardly anyone was buying animals for sacrifice. This was only about 80 years after Jesus. Pliny thought that it could still be cured.",
+              "sources": [
+                "chi-pliny"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The emperor’s answer",
+          "passages": [
+            {
+              "text": "They are not to be sought out; if they are denounced and proved guilty, they are to be punished",
+              "quoted": "Trajan to Pliny",
+              "sources": [
+                "chi-pliny"
+              ]
+            },
+            {
+              "text": "Anyone who worshipped the gods was to be pardoned, and accusations with no name on them were to be ignored. They were out of keeping, Trajan said, with the spirit of the age. So being a Christian was a crime, but one that the state would not go looking for.",
+              "sources": [
+                "chi-pliny"
+              ]
+            },
+            {
+              "text": "Pliny was not a monster. He was careful and fair by the standards of his time. Romans believed that honouring the gods held a city together, so people who refused looked disloyal. That is what makes his letter such uncomfortable reading.",
+              "sources": [
+                "ct-pliny"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

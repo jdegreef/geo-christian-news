@@ -1,0 +1,121 @@
+{
+  "kind": "document",
+  "year": 313,
+  "countries": [
+    "italy",
+    "turkey"
+  ],
+  "photo": "archive/edict-of-milan-plaque",
+  "languages": {
+    "en": {
+      "title": "The Edict of Milan",
+      "names": [
+        "Edict of Milan"
+      ],
+      "summary": "The agreement of 313 that let everyone in the Roman Empire worship as they chose, and gave Christians back what had been taken from them.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Date",
+          "text": "313",
+          "sources": [
+            "ct-milan"
+          ]
+        },
+        {
+          "label": "Agreed by",
+          "text": "Constantine and Licinius",
+          "sources": [
+            "ct-milan"
+          ]
+        },
+        {
+          "label": "Agreed at",
+          "text": "Milan, in northern Italy",
+          "sources": [
+            "ct-milan"
+          ]
+        },
+        {
+          "label": "Preserved by",
+          "text": "Lactantius, in Latin, and Eusebius, in Greek",
+          "sources": [
+            "ct-milan"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Two emperors meet",
+          "passages": [
+            {
+              "text": "In January 313 the rulers of the two halves of the empire met in Milan. The persecution begun by Diocletian ten years earlier had failed. Constantine and Licinius now wanted peace.",
+              "sources": [
+                "ct-milan"
+              ]
+            },
+            {
+              "text": "Our purpose is to grant both to the Christians and to all others full authority to follow whatever worship each person has desired",
+              "quoted": "Licinius, writing to a governor in 313",
+              "sources": [
+                "ct-milan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it said",
+          "passages": [
+            {
+              "text": "Freedom was not for Christians alone. No one was to be refused it, and the honour of no religion was to be made less.",
+              "sources": [
+                "ct-milan"
+              ]
+            },
+            {
+              "text": "Meeting places that had been taken from the churches were to be given back at once, without payment. People who had bought them could ask the state to make up their loss.",
+              "sources": [
+                "ct-milan",
+                "ct-milan-text"
+              ]
+            },
+            {
+              "text": "The emperors gave their reason openly. They hoped that whatever God there is in heaven would be good to them, and to everyone they ruled.",
+              "sources": [
+                "ct-milan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Not quite an edict",
+          "passages": [
+            {
+              "text": "Strictly speaking, the name is wrong. What the two men agreed in Milan has not survived. We know of it from a letter that Licinius sent to a governor from Nicomedia, now İzmit in Turkey, about six months later. In the West, Constantine’s subjects already had these freedoms.",
+              "sources": [
+                "ct-milan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What came after",
+          "passages": [
+            {
+              "text": "The freedom for all did not last. Before the end of the same century, Christianity had become the only official religion of the empire.",
+              "sources": [
+                "ct-milan"
+              ]
+            },
+            {
+              "text": "Christians still argue about whether that was a victory or a fall. But the words themselves have worn well. A ruler who could have favoured only his own side chose to say that worship cannot be forced.",
+              "sources": [
+                "ct-milan"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

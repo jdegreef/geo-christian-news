@@ -1,0 +1,141 @@
+{
+  "kind": "document",
+  "year": 381,
+  "countries": [
+    "turkey"
+  ],
+  "photo": "archive/council-of-nicaea-icon",
+  "languages": {
+    "en": {
+      "title": "The Nicene Creed",
+      "names": [
+        "Nicene Creed"
+      ],
+      "summary": "The statement of faith that Catholics, Orthodox and Protestants share. Bishops wrote it at Nicaea in 325, and it was filled out at Constantinople in 381.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "First written",
+          "text": "325, at Nicaea",
+          "sources": [
+            "vatican-nicaea",
+            "chi-nicaea"
+          ]
+        },
+        {
+          "label": "Completed",
+          "text": "381, at Constantinople",
+          "sources": [
+            "vatican-nicaea"
+          ]
+        },
+        {
+          "label": "Declared binding on all",
+          "text": "451, at the Council of Chalcedon",
+          "sources": [
+            "vatican-nicaea"
+          ]
+        },
+        {
+          "label": "Used by",
+          "text": "Christians of every main tradition",
+          "sources": [
+            "vatican-nicaea"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The words of 325",
+          "passages": [
+            {
+              "text": "We believe in one God, the Father Almighty, Maker of all things visible and invisible;\nAnd in one Lord Jesus Christ, the Son of God, the only-begotten of the Father, of the substance of the Father; God of God and Light of Light; true God of true God; begotten, not made, of the same substance as the Father, by whom all things were made",
+              "quoted": "The creed of Nicaea, in the history written by Socrates Scholasticus",
+              "sources": [
+                "chi-nicaea"
+              ]
+            },
+            {
+              "text": "Line after line says the same thing in a new way: Jesus is not a very great creature, but God. Arius, a priest in Alexandria, had taught that there was a time when the Son did not exist. The Council of Nicaea wrote these words so that no one could read them his way.",
+              "sources": [
+                "vatican-nicaea",
+                "chi-nicaea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "For us",
+          "passages": [
+            {
+              "text": "For us men and for our salvation, he came down from heaven",
+              "quoted": "The Nicene Creed, as Catholics say it in English",
+              "sources": [
+                "vatican-credo"
+              ]
+            },
+            {
+              "text": "The middle of the creed is a story, not an argument. God comes down, becomes human, suffers under a Roman governor who has a name, dies and rises. The first words, for us, say why.",
+              "sources": [
+                "vatican-credo"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Spirit",
+          "passages": [
+            {
+              "text": "In 325 the bishops had said almost nothing about the Holy Spirit. In 381 a second council added more.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            },
+            {
+              "text": "We believe in the Holy Spirit, the Lord, the giver of life",
+              "quoted": "The Nicene Creed, as Catholics say it in English",
+              "sources": [
+                "vatican-credo"
+              ]
+            },
+            {
+              "text": "Behind the new lines was the work of three friends from Cappadocia: Basil the Great, Gregory of Nazianzus and Gregory of Nyssa.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "One phrase in dispute",
+          "passages": [
+            {
+              "text": "Churches in the West came to say that the Spirit comes from the Father “and the Son”. Those words were not in the creed of 381. Pope Benedict VIII put them into the Latin text in 1014. Orthodox churches do not say them, and the two sides are still talking about it.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Still in use",
+          "passages": [
+            {
+              "text": "The churches of the Reformation kept the creed in the 1500s. Many Christians say it every Sunday. In 2025, 1,700 years after Nicaea, Pope Leo XIV called it the profession of faith that unites all Christians.",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            },
+            {
+              "text": "Truly, what unites us is much greater than what divides us!",
+              "quoted": "Pope Leo XIV, writing about the creed in 2025",
+              "sources": [
+                "vatican-nicaea"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

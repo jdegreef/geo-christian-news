@@ -804,7 +804,9 @@ def article(request, key):
                 {
                     "title": s.title,
                     "photo": photos.get(s.photo),
-                    "passages": [_passage(p, linker, seen) for p in s.passages.all()],
+                    "passages": [
+                        {**_passage(p, linker, seen), "quoted": p.quoted} for p in s.passages.all()
+                    ],
                 }
                 for s in sections
             ],

@@ -4386,5 +4386,165 @@
         "caption": "The Waldensian church in Torre Pellice, in the Alps of north-west Italy"
       }
     }
+  },
+  {
+    "file": "tiyo-soga",
+    "width": 500,
+    "height": 864,
+    "focus": "50% 25%",
+    "credit": "Cameron & Spies",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rev_Tiyo_Soga.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old portrait of a young man with a short beard and a white collar",
+        "caption": "Tiyo Soga, the first Xhosa minister"
+      }
+    }
+  },
+  {
+    "file": "oscar-romero-tomb",
+    "width": 960,
+    "height": 640,
+    "focus": "50% 60%",
+    "credit": "Arne Müseler / www.arne-mueseler.com",
+    "license": "CC BY-SA 3.0 DE",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:El-salvador_san-salvador_Óscar_Romero_Catedral_metropolitana_4.JPG",
+    "languages": {
+      "en": {
+        "alt": "A bronze tomb with flowers beside it, and someone kneeling to pray",
+        "caption": "The tomb of Oscar Romero, below San Salvador’s cathedral"
+      }
+    }
+  },
+  {
+    "file": "didache-first-lines",
+    "width": 500,
+    "height": 204,
+    "focus": "50% 50%",
+    "credit": "Philip Schaff",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Didache_Titulos.jpg",
+    "languages": {
+      "en": {
+        "alt": "Lines of old Greek handwriting above the same words in print",
+        "caption": "The first lines of the Didache in Greek, copied from the manuscript for a book of 1885"
+      }
+    }
+  },
+  {
+    "file": "rule-of-benedict-oxford",
+    "width": 1280,
+    "height": 930,
+    "focus": "50% 50%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:MS._Hatton_48_fol._6v-7r.jpg",
+    "languages": {
+      "en": {
+        "alt": "An open book of worn parchment, with two columns of capital letters on each page",
+        "caption": "A copy of Benedict’s Rule made in the 700s, now in the Bodleian Library in Oxford"
+      }
+    }
+  },
+  {
+    "file": "ninety-five-theses-1517",
+    "width": 960,
+    "height": 1371,
+    "focus": "50% 20%",
+    "credit": "Martin Luther",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ninety-Five_Theses_WDL7497.png",
+    "languages": {
+      "en": {
+        "alt": "A large printed sheet with two long columns of numbered lines",
+        "caption": "The Ninety-five Theses, printed on one sheet in 1517"
+      }
+    }
+  },
+  {
+    "file": "schleitheim-title-page",
+    "width": 500,
+    "height": 441,
+    "focus": "50% 30%",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Titelseite_Schleitheimer_Artikel.jpg",
+    "languages": {
+      "en": {
+        "alt": "An old title page in heavy German letters, dated 1527",
+        "caption": "The title page of the Schleitheim articles, printed in 1527. It also names Michael Sattler"
+      }
+    }
+  },
+  {
+    "file": "beaulieu-lausanne",
+    "width": 1280,
+    "height": 960,
+    "focus": "50% 40%",
+    "credit": "Gzzz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Palais_de_Beaulieu_Lausanne_(1).jpg",
+    "languages": {
+      "en": {
+        "alt": "A wide stone hall with tall columns across an open square",
+        "caption": "The Palais de Beaulieu in Lausanne, where the congress met in 1974"
+      }
+    }
+  },
+  {
+    "file": "edict-of-milan-plaque",
+    "width": 1280,
+    "height": 853,
+    "focus": "50% 50%",
+    "credit": "Paolobon140",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lapide_Editto_di_Milano_(anno_313_d.C)_affissa_in_San_Giorgio_al_Palazzo,_Milano.jpg",
+    "languages": {
+      "en": {
+        "alt": "A marble plaque with a cross and words in Italian about the Edict of Milan",
+        "caption": "A plaque in the church of San Giorgio al Palazzo in Milan, where the emperors’ palace stood"
+      }
+    }
+  },
+  {
+    "file": "moriah-chapel-loughor",
+    "width": 500,
+    "height": 311,
+    "focus": "50% 50%",
+    "credit": "Moriah Chapel, Loughor by Jaggery",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Moriah_Chapel,_Loughor_-_geograph.org.uk_-_4878943.jpg",
+    "languages": {
+      "en": {
+        "alt": "A stone chapel with red doors beside a smaller hall",
+        "caption": "Moriah Chapel in Loughor, where Evan Roberts spoke"
+      }
+    }
+  },
+  {
+    "file": "whitefield-preaching-bolton",
+    "width": 960,
+    "height": 690,
+    "focus": "35% 40%",
+    "credit": "Thomas Walley",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Walley_(1817-1878)_-_George_Whitefield_Preaching_in_Bolton,_June_1750_-_BOLMG-1917.3.HITW_-_Bolton_Museum.jpg",
+    "languages": {
+      "en": {
+        "alt": "A preacher with raised arms speaks to a crowd under the trees",
+        "caption": "George Whitefield preaching in the open air, in England, painted by Thomas Walley in 1863"
+      }
+    }
   }
 ]

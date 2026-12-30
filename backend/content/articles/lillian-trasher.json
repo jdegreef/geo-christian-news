@@ -1,0 +1,101 @@
+{
+  "kind": "person",
+  "year": 1887,
+  "countries": [
+    "egypt",
+    "united-states"
+  ],
+  "tradition": "pentecostal",
+  "languages": {
+    "en": {
+      "title": "Lillian Trasher",
+      "names": [],
+      "summary": "An American Pentecostal who took in children nobody wanted and gave them a home in the Egyptian city of Assiut.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "From",
+          "text": "Jacksonville, Florida",
+          "sources": [
+            "dacb-trasher"
+          ]
+        },
+        {
+          "label": "Went to Egypt",
+          "text": "1910",
+          "sources": [
+            "dacb-trasher"
+          ]
+        },
+        {
+          "label": "Opened her home for children",
+          "text": "1911, in Assiut",
+          "sources": [
+            "dacb-trasher"
+          ]
+        },
+        {
+          "label": "Church",
+          "text": "Assemblies of God, after 1919",
+          "sources": [
+            "dacb-trasher"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Against everyone’s advice",
+          "passages": [
+            {
+              "text": "Trasher grew up a Catholic in Florida, came to an evangelical faith, and later joined a Pentecostal church. She was engaged to an evangelist. He did not share her call to be a missionary, so she broke it off. In 1910 she left for Egypt with no society behind her and without her parents’ approval.",
+              "sources": [
+                "dacb-trasher"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A house full of children",
+          "passages": [
+            {
+              "text": "She and her sister Jennie began to look after babies and children who had been abandoned. In 1911 she opened a home for them in Assiut, on the Nile. She had worked in an orphanage in North Carolina before.",
+              "sources": [
+                "dacb-trasher"
+              ]
+            },
+            {
+              "text": "Thousands of children passed through it. Many of them went to school there, and some helped the Pentecostal churches of Egypt to grow.",
+              "sources": [
+                "dacb-trasher"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Honoured by her neighbours",
+          "passages": [
+            {
+              "text": "The Egyptian government came to respect her, and an American magazine called her the Nile Mother.",
+              "sources": [
+                "dacb-trasher"
+              ]
+            },
+            {
+              "text": "I believe that when she dies, in spite of the fact that she is a woman and a Christian, God will take her directly to paradise.",
+              "quoted": "A Muslim village official",
+              "sources": [
+                "dacb-trasher"
+              ]
+            },
+            {
+              "text": "She is buried at the orphanage. It now carries her name.",
+              "sources": [
+                "dacb-trasher"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

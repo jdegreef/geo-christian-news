@@ -111,7 +111,14 @@
           "title": "Average people",
           "passages": [
             {
-              "text": "The world will have to be reached, he said, by men and women of average talent, since there are so few of the other kind. So he opened schools for girls and boys, and a Bible institute in Chicago that now has his name.",
+              "text": "If this world is going to be reached, I am convinced that it must be done by men and women of average talent.",
+              "quoted": "Dwight L. Moody",
+              "sources": [
+                "ct-moody"
+              ]
+            },
+            {
+              "text": "After all, he said, there are few of the other kind. So he opened schools for girls and boys, and a Bible institute in Chicago that now has his name.",
               "sources": [
                 "ct-moody"
               ]

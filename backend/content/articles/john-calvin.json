@@ -92,7 +92,14 @@
           "photo": "archive/reformation-wall-geneva",
           "passages": [
             {
-              "text": "In Basel he wrote the first edition of the book that made his name. It was meant as a simple handbook for French people who were hungry for Christ and knew little about him. He went on adding to it for more than twenty years, until it had 80 chapters.",
+              "text": "In Basel he wrote the first edition of the book that made his name. It was meant as a simple handbook of the faith. He went on adding to it for more than twenty years, until it had 80 chapters.",
+              "sources": [
+                "ct-calvin"
+              ]
+            },
+            {
+              "text": "I labored at the task [writing The Institutes] especially for our Frenchmen, for I saw that many were hungering and thirsting after Christ and yet that only a few had any real knowledge of him.",
+              "quoted": "John Calvin, on why he wrote the Institutes",
               "sources": [
                 "ct-calvin"
               ]

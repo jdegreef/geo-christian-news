@@ -27,7 +27,8 @@
 			society: m.articles_societies,
 			city: m.cities,
 			building: m.buildings,
-			sunday: m.sundays
+			sunday: m.sundays,
+			document: m.articles_documents
 		}[article.kind]()
 	);
 	const collection = $derived(COLLECTIONS.find((c) => c.kind === article.kind));
@@ -146,7 +147,16 @@
 				<h2>{section.title}</h2>
 				{#if section.photo}<Picture photo={section.photo} />{/if}
 				{#each section.passages as passage (passage)}
-					<p><Linked words={passage.text} /><Cite sources={passage.sources} {references} /></p>
+					{#if passage.quoted}
+						<figure class="quote">
+							<blockquote><Linked words={passage.text} /></blockquote>
+							<figcaption>
+								{passage.quoted}<Cite sources={passage.sources} {references} />
+							</figcaption>
+						</figure>
+					{:else}
+						<p><Linked words={passage.text} /><Cite sources={passage.sources} {references} /></p>
+					{/if}
 				{/each}
 			</section>
 		{/each}
@@ -239,6 +249,23 @@
 		margin-block-start: 1rem;
 		font-size: 1.0625rem;
 		line-height: 1.75;
+	}
+	.quote {
+		margin-block: 1.5rem;
+		margin-inline: 0;
+		padding-inline-start: 1.25rem;
+		border-inline-start: 2px solid var(--border);
+	}
+	blockquote {
+		margin: 0;
+		font-size: 1.125rem;
+		line-height: 1.7;
+		white-space: pre-line;
+	}
+	figcaption {
+		margin-block-start: 0.5rem;
+		color: var(--muted);
+		font-size: var(--fs-small);
 	}
 	.spaced h2 {
 		margin-block-end: 1.25rem;
