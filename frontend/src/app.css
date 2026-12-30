@@ -27,6 +27,21 @@
 	--step-2: light-dark(#aeabd7, #5a5785);
 	--step-3: light-dark(#8b89c0, #7a78b8);
 	--step-4: light-dark(#6462a2, #a3a1e2);
+	/* Lines on one chart, in this order: apart for readers who don't see every colour. The first
+	   is the whole world. */
+	--line-0: light-dark(#8f8474, #a39784);
+	--line-1: light-dark(#4f4bb0, #8f8cf0);
+	--line-2: light-dark(#c07a12, #bd8020);
+	--line-3: light-dark(#1f9a8a, #2fb3a0);
+	--line-4: light-dark(#9c3060, #b84672);
+	--line-5: light-dark(#6a9a1f, #74a028);
+	/* The religions on a chart. */
+	--faith-christian: light-dark(#8280c4, #7f7cdc);
+	--faith-muslim: #3c9a72;
+	--faith-none: #bd8526;
+	--faith-hindu: #c8587f;
+	--faith-buddhist: #3a8dc0;
+	--faith-other: light-dark(#b9ae9c, #6b6252);
 	--gold: light-dark(#b07d22, #e0b45c);
 	--border: light-dark(#e8dfcf, #2d261d);
 	--border-strong: light-dark(#968462, #7c7060);

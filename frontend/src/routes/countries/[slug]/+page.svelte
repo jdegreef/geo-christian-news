@@ -2,6 +2,7 @@
 	import Compare from '#lib/Compare.svelte';
 	import FactList from '#lib/FactList.svelte';
 	import Gallery from '#lib/Gallery.svelte';
+	import CountryCharts from '#lib/CountryCharts.svelte';
 	import HundredPeople from '#lib/HundredPeople.svelte';
 	import JumpNav from '#lib/JumpNav.svelte';
 	import Linked from '#lib/Linked.svelte';
@@ -245,10 +246,14 @@
 			<h3 class="life">{m.life_in({ name: country.name })}</h3>
 			{@render tiles(life)}
 		{/if}
+		<CountryCharts charts={data.charts} />
 		{#if hasSection('/data', getLocale())}
 			<p class="more-numbers">
 				<a class="btn" href={localizeHref(`/then-and-now/${country.slug}`)}>{m.numbers_then()}</a>
 				<a class="btn" href={localizeHref(`/freedom/${country.slug}`)}>{m.numbers_freedom()}</a>
+				<a class="btn" href={localizeHref(`/facts/library?country=${country.slug}`)}>
+					{m.library_title()}
+				</a>
 			</p>
 		{/if}
 	</div>
