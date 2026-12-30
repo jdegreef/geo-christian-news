@@ -11,7 +11,9 @@ test('a country page draws its religions, ages, neighbours and past', async ({ p
 		'2020',
 		'2070'
 	]);
-	await expect(card('United States: people by age')).toContainText('in every 100 people are under 15');
+	await expect(card('United States: people by age')).toContainText(
+		'in every 100 people are under 15'
+	);
 	const beside = card('United States and countries nearby');
 	await expect(beside.getByRole('listitem')).toHaveCount(6);
 	const since = card('United States since 1960');
