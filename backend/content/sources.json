@@ -8518,5 +8518,23 @@
     "publisher": "Project Gutenberg",
     "url": "https://www.gutenberg.org/ebooks/35873",
     "terms": "Public domain in the United States. We link to it."
+  },
+  "wb-older": {
+    "title": "Population ages 65 and above, % of total",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-births": {
+    "title": "Fertility rate, births per woman",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-ages": {
+    "title": "Population by five-year age group and sex, % of males and of females",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.POP.0004.MA.5Y",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
   }
 }
