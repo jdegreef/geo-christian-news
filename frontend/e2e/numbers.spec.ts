@@ -7,8 +7,14 @@ test('the church in numbers leads to every page about it, none in search engines
 	await page.goto('/data');
 	const links = page.getByRole('main').getByRole('link');
 	const paths = await links.evaluateAll((all) => all.map((a) => a.getAttribute('href')!));
-	expect(paths).toHaveLength(11);
-	for (const path of [...paths, '/then-and-now/kenya', '/freedom/kenya', '/embed/regions']) {
+	expect(paths).toHaveLength(13);
+	for (const path of [
+		...paths,
+		'/then-and-now/kenya',
+		'/freedom/kenya',
+		'/embed/regions',
+		'/embed/chart'
+	]) {
 		expect((await page.goto(path))?.status(), path).toBe(200);
 		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
 	}
@@ -27,6 +33,7 @@ test('only the charts may be shown inside another site', async ({ request, page 
 		(await request.get(path)).headers()['content-security-policy'];
 	expect(await policy('/embed/people/home')).toContain('frame-ancestors *');
 	expect(await policy('/embed/regions')).toContain('frame-ancestors *');
+	expect(await policy('/embed/chart')).toContain('frame-ancestors *');
 	expect(await policy('/charts')).toContain("frame-ancestors 'none'");
 	await page.goto('/embed/people/home');
 	await expect(page.getByRole('navigation')).toHaveCount(0);

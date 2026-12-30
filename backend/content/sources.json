@@ -9772,5 +9772,23 @@
     "publisher": "Evangelical Focus",
     "url": "https://evangelicalfocus.com/europe/35963/in-ireland-catholic-baptisms-have-fallen-by-30-per-cent-in-a-decade",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wb-older": {
+    "title": "Population ages 65 and above, % of total",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-births": {
+    "title": "Fertility rate, births per woman",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-ages": {
+    "title": "Population by five-year age group and sex, % of males and of females",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.POP.0004.MA.5Y",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
   }
 }
