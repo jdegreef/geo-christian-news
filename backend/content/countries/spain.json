@@ -81,6 +81,52 @@
       "other_names": ["Spanish", "Spaniard"],
       "headline": "Pilgrim paths, great churches and a fast-changing people",
       "summary": "About seven in ten people in Spain are Christian, down from almost eight in ten in 2010. Pew found more loss of faith here than in any other country it compared.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is by far the largest. Protestants are just under 2% of the people. Their largest church is the Pentecostal Filadelfia Church among the Roma.",
+          "sources": [
+            "ct-spain-clie",
+            "wcc-spain"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 78.6% of the people in 2010 to 69.5% in 2020, and are projected to be 41.2% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of evangelicals has risen slowly, helped by people moving from Latin America.",
+          "sources": [
+            "ct-spain-clie"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Of 27 countries that Pew compared, Spain had lost the most Christians through people leaving the faith.",
+          "sources": [
+            "pew-switching-christianity"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Churches care for newcomers. The small Spanish Reformed Episcopal Church alone helps more than 10,000 people a year with food and clothes.",
+          "sources": [
+            "wcc-spain-episcopal"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Public processions such as Corpus Christi still bring faith into the streets.",
+          "sources": [
+            "vatican-madrid-2026"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "100s",

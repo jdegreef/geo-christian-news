@@ -1,0 +1,162 @@
+{
+  "en": {
+    "summary": "France was once called to faith by martyrs and by a king’s baptism. It later drove out its Protestants, then pushed the church out of public life. Now, in one of Europe’s most secular countries, thousands of adults are asking to be baptised.",
+    "chapters": [
+      {
+        "period": "100s to 1500",
+        "title": "Martyrs, a king and great churches",
+        "photo": "paris-notre-dame-seine",
+        "passages": [
+          {
+            "text": "Blandina and Pothinus were among the first martyrs. Irenaeus was one of the first great bishops. The land became largely Christian in the 5th century, the age of King Clovis, whose baptism is still remembered.",
+            "sources": [
+              "vatican-paris-2026",
+              "vatican-france-authorities",
+              "wcc-france"
+            ]
+          },
+          {
+            "text": "For centuries France was one of the main centres of western Christianity.",
+            "sources": [
+              "wcc-france"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1520 to 1598",
+        "title": "The Reformation",
+        "photo": "archive/john-calvin",
+        "passages": [
+          {
+            "text": "Protestant churches began to form around 1520. In 1559 they agreed a statement of faith, with the model of John Calvin’s Geneva before them. He was himself a Frenchman.",
+            "sources": [
+              "wcc-france-protestant",
+              "ct-calvin"
+            ]
+          },
+          {
+            "text": "Kings opposed them, and there were bitter wars. In 1598 King Henry IV’s Edict of Nantes gave them rights, but no freedom to grow.",
+            "sources": [
+              "ci-marie-durand",
+              "wcc-france-protestant"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1600s",
+        "title": "Mercy for the poor",
+        "photo": "chambery-palm-sunday",
+        "passages": [
+          {
+            "text": "In the 17th century Vincent de Paul led a new wave of care for the poor in the Catholic Church. In the same age Brother Lawrence, a Carmelite in Paris, taught others to live in the presence of God.",
+            "sources": [
+              "vatican-france-authorities",
+              "vatican-news-france-baptisms"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1685 to 1787",
+        "title": "Worship in secret",
+        "passages": [
+          {
+            "text": "In 1685 Louis XIV cancelled the edict. The United Protestant Church says that almost a quarter of 900,000 Protestants left the country. A recent study puts the number at about 200,000.",
+            "sources": [
+              "wcc-france-protestant",
+              "itinerario-huguenots"
+            ]
+          },
+          {
+            "text": "Those who stayed met in secret, in caves and lonely places they called “the desert”.",
+            "sources": [
+              "itinerario-huguenots",
+              "ci-marie-durand"
+            ]
+          },
+          {
+            "text": "Marie Durand was fifteen when she was shut in a tower at Aigues-Mortes, because her brother was a pastor. She would not give up her faith, and was there for thirty-eight years. She read the Psalms aloud to the other women, and nursed the sick.",
+            "sources": [
+              "ci-marie-durand"
+            ]
+          },
+          {
+            "text": "Freedom came at last in 1787.",
+            "sources": [
+              "wcc-france-protestant"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1789 to 1905",
+        "title": "Church and state part ways",
+        "photo": "pont-de-salars-church",
+        "passages": [
+          {
+            "text": "The Revolution and new ways of thinking led to a French idea called “laïcité”, which keeps faith and the state apart. The law that separated them dates from 1905.",
+            "sources": [
+              "wcc-france",
+              "wcc-france-protestant"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1945 to today",
+        "title": "Fewer by birth, more by choice",
+        "photo": "paris-notre-dame-christmas",
+        "passages": [
+          {
+            "text": "After the Second World War, religion counted for less and less. Migrants from Africa brought new life to many churches.",
+            "sources": [
+              "vatican-news-france-newly-baptised",
+              "wcc-france"
+            ]
+          },
+          {
+            "text": "Reformed and Lutheran churches became one in 2013.",
+            "sources": [
+              "wcc-france-protestant"
+            ]
+          },
+          {
+            "text": "Then came a surprise. The Catholic Church expected to baptise 13,234 adults in 2026, up from 4,278 four years before. “It is transitioning from a Christianity that was once inherited to a Christianity that is chosen,” said one young convert.",
+            "sources": [
+              "vatican-news-france-baptisms",
+              "vatican-news-france-newly-baptised"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Irenaeus",
+        "years": "2nd century",
+        "text": "Counted among the first martyrs of France, and one of its first great teachers.",
+        "source": "vatican-paris-2026"
+      },
+      {
+        "name": "John Calvin",
+        "years": "1509–1564",
+        "text": "The French reformer whose teaching shaped Reformed churches across the world.",
+        "source": "ct-calvin"
+      },
+      {
+        "name": "Vincent de Paul",
+        "years": "17th century",
+        "text": "A priest whose work for the poor is still carried on.",
+        "source": "vatican-france-authorities"
+      },
+      {
+        "name": "Marie Durand",
+        "years": "Freed in December 1767",
+        "text": "A prisoner for her faith from the age of fifteen, and a comfort to the women held with her.",
+        "source": "ci-marie-durand"
+      }
+    ]
+  }
+}

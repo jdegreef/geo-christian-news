@@ -1,0 +1,133 @@
+{
+  "en": {
+    "summary": "Portuguese ships carried Christianity to Africa, Asia and Brazil, along with empire. At home Portugal stayed firmly Catholic. It is still one of the most religious countries in western Europe.",
+    "chapters": [
+      {
+        "period": "1100s to 1600s",
+        "title": "A small land and a wide sea",
+        "photo": "lisbon-jeronimos-church",
+        "passages": [
+          {
+            "text": "Portugal became one kingdom in the 12th century. Saint Anthony, the preacher so often linked with Padua in Italy, came from Lisbon.",
+            "sources": [
+              "wcc-portugal",
+              "vatican-lisbon-2023"
+            ]
+          },
+          {
+            "text": "From the 15th century its ships opened new routes to the east and west, and missionaries sailed with them. John de Brito went to India and took on the dress and speech of the people there.",
+            "sources": [
+              "wcc-portugal",
+              "vatican-lisbon-2023"
+            ]
+          },
+          {
+            "text": "“To be born, a small land; to die, the whole world,” said António Vieira, one of its great missionaries.",
+            "sources": [
+              "vatican-lisbon-2023"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1688",
+        "title": "A Bible from Java",
+        "passages": [
+          {
+            "text": "The Reformation hardly touched Portugal. The first Bible in Portuguese, dated to 1688, was the work of a Portuguese pastor on the far island of Java.",
+            "sources": [
+              "wcc-portugal-presbyterian"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1838 to 1880",
+        "title": "The first Protestants",
+        "photo": "funchal-cathedral",
+        "passages": [
+          {
+            "text": "In 1838 a Scottish doctor opened a small hospital and school on Madeira, and began to preach. A church was formed in 1845. Persecution soon drove most of its people to Brazil, Trinidad and the United States.",
+            "sources": [
+              "wcc-portugal-presbyterian"
+            ]
+          },
+          {
+            "text": "Some came back. The first Presbyterian church in Lisbon opened in 1871, and Anglican-style congregations formed the Lusitanian Church in 1880.",
+            "sources": [
+              "wcc-portugal-presbyterian",
+              "wcc-portugal-lusitanian"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1910 to 1974",
+        "title": "Fátima and the dictatorship",
+        "photo": "lisbon-fatima-mass",
+        "passages": [
+          {
+            "text": "A revolution ended the monarchy in 1910. In 1917 three children looking after sheep at Fátima said that they had seen Mary. Two of them died soon after, in the flu epidemic. Fátima became one of the great places of Catholic pilgrimage.",
+            "sources": [
+              "wcc-portugal",
+              "vatican-news-lucia"
+            ]
+          },
+          {
+            "text": "Under the long dictatorship that followed, the Catholic Church had special privileges. In 1963 evangelicals reported that Bibles were turned back at the border, and that police had stopped a preaching campaign in Lisbon.",
+            "sources": [
+              "wcc-portugal",
+              "ct-portugal-1963"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1974 to today",
+        "title": "Freedom and new arrivals",
+        "photo": "world-youth-day-carmelites",
+        "passages": [
+          {
+            "text": "The dictatorship fell in 1974. People came home from the former colonies, and others came from Brazil and Africa. Many brought their churches with them.",
+            "sources": [
+              "wcc-portugal",
+              "ef-portugal-2016"
+            ]
+          },
+          {
+            "text": "Evangelical churches grew, then shrank again as migrants went home: from 1,630 in 2000 to 964 in 2016.",
+            "sources": [
+              "ef-portugal-2016"
+            ]
+          },
+          {
+            "text": "In 2023 more than a million young people gathered in Lisbon for the last Mass of World Youth Day.",
+            "sources": [
+              "vatican-news-lisbon"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "John de Brito",
+        "years": "17th century",
+        "text": "A Jesuit from Lisbon who lived among the people of India as one of them.",
+        "source": "vatican-lisbon-2023"
+      },
+      {
+        "name": "Francisco and Jacinta Marto",
+        "years": "Children of Fátima",
+        "text": "Brother and sister, who died young and were declared saints in 2017.",
+        "source": "vatican-fatima-2017"
+      },
+      {
+        "name": "Lúcia dos Santos",
+        "years": "Child of Fátima, later a nun",
+        "text": "Their cousin, who lived on to tell the story of what they saw.",
+        "source": "vatican-news-lucia"
+      }
+    ]
+  }
+}

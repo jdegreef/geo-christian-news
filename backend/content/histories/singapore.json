@@ -1,0 +1,114 @@
+{
+  "en": {
+    "summary": "Singapore is a small island at a crossing of the seas. Its churches began with traders and teachers. In two centuries it has gone from receiving missionaries to sending them.",
+    "chapters": [
+      {
+        "period": "1552 to 1880s",
+        "title": "Ships and schools",
+        "photo": "armenian-church",
+        "passages": [
+          {
+            "text": "Francis Xavier stopped at Singapore on his last journey, in 1552.",
+            "sources": [
+              "vatican-singapore-2024"
+            ]
+          },
+          {
+            "text": "The British set up a trading post in 1819. A Catholic priest came two years later, and Anglicans soon after.",
+            "sources": [
+              "vatican-singapore-1986",
+              "wcc-singapore"
+            ]
+          },
+          {
+            "text": "Methodists arrived in 1885 and opened an English school the next year. Church and school often grew side by side.",
+            "sources": [
+              "wcc-singapore-methodist"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1935 to 1940",
+        "title": "John Sung",
+        "photo": "tamil-methodist-church",
+        "passages": [
+          {
+            "text": "John Sung, a Chinese preacher with a doctorate in chemistry, travelled across Southeast Asia from 1935 to 1940, and Singapore was one of his stops. Huge crowds came to hear him. Forty years later, many of Singapore’s pastors were people who had been converted in that revival.",
+            "sources": [
+              "bu-john-sung",
+              "ct-singapore-1978"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1942 to 1965",
+        "title": "War and a new nation",
+        "photo": "saint-andrews-cathedral",
+        "passages": [
+          {
+            "text": "Japan occupied the island from 1942 to 1945. Singapore became independent in 1965, and the Methodists there and in Malaysia became a self-governing church three years later.",
+            "sources": [
+              "wcc-singapore",
+              "wcc-singapore-methodist"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1970s",
+        "title": "The young wake up",
+        "photo": "new-creation-service",
+        "passages": [
+          {
+            "text": "In the 1970s faith spread quickly among students and office workers, who met to pray in their lunch hours. In December 1978 Billy Graham preached there.",
+            "sources": [
+              "ct-singapore-1978",
+              "ct-singapore-antioch"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1980s to today",
+        "title": "Living side by side",
+        "photo": "saint-andrews-cathedral-night",
+        "passages": [
+          {
+            "text": "Religion is watched carefully here. In 1987 the government expelled the Christian Conference of Asia. A law to keep harmony between religions followed in 1991.",
+            "sources": [
+              "wcc-singapore"
+            ]
+          },
+          {
+            "text": "Some call Singapore the “Antioch of Asia”, after the city that sent out Paul. Its churches have sent many missionaries, though the number stopped growing after about 2010.",
+            "sources": [
+              "ct-singapore-antioch"
+            ]
+          },
+          {
+            "text": "In 2024 Pope Francis praised the peace between its religions, and asked for fair pay for migrant workers.",
+            "sources": [
+              "vatican-singapore-authorities"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Francis Xavier",
+        "years": "Here in 1552",
+        "text": "The Jesuit missionary, who died later that year while trying to enter China.",
+        "source": "ct-xavier"
+      },
+      {
+        "name": "John Sung",
+        "years": "1901–1944",
+        "text": "The evangelist whose meetings shaped a generation of church leaders.",
+        "source": "bu-john-sung"
+      }
+    ]
+  }
+}

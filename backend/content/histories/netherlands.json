@@ -1,0 +1,139 @@
+{
+  "en": {
+    "summary": "The Netherlands was shaped by monks from the British Isles, by hunted Anabaptists and by Calvin’s followers. Few countries argued so much about faith, and few have left it so quickly.",
+    "chapters": [
+      {
+        "period": "690 to 1500s",
+        "title": "Monks from across the sea",
+        "photo": "maastricht-clergy",
+        "passages": [
+          {
+            "text": "Willibrord, a monk from the north of England, came to preach to the Frisians in 690. The pope made him archbishop five years later. The country was largely Christian by the end of the 8th century.",
+            "sources": [
+              "vatican-willibrord",
+              "wcc-netherlands"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1500s",
+        "title": "The hunted and the reformed",
+        "photo": "archive/menno-simons",
+        "passages": [
+          {
+            "text": "Anabaptists would not baptise babies, and most refused to fight. They were cruelly persecuted. Menno Simons, a priest from Friesland, left his church to become their pastor, with a price on his head. The Mennonites carry his name.",
+            "sources": [
+              "wcc-netherlands-mennonite",
+              "ct-menno"
+            ]
+          },
+          {
+            "text": "The new Dutch republic took up the faith of John Calvin. Catholics lived under harsh limits from 1583 to 1795.",
+            "sources": [
+              "wcc-netherlands",
+              "wcc-netherlands-old-catholic"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1702 to 1892",
+        "title": "One faith, many churches",
+        "photo": "dordrecht-organ",
+        "passages": [
+          {
+            "text": "In 1702 some Dutch Catholics broke with Rome. Their church, now called Old Catholic, still exists.",
+            "sources": [
+              "wcc-netherlands-old-catholic"
+            ]
+          },
+          {
+            "text": "Protestants divided too. Many left the main Reformed church in 1834, and more in 1886, partly because of the state’s hand in it.",
+            "sources": [
+              "wcc-netherlands-protestant"
+            ]
+          },
+          {
+            "text": "Abraham Kuyper, a theologian who became prime minister, led a party, edited a daily newspaper and founded a university. “There is not one square inch” of life, he said, over which Christ does not say “Mine!”",
+            "sources": [
+              "ef-kuyper"
+            ]
+          },
+          {
+            "text": "From his time until the 1960s, Protestants, Catholics and others lived side by side in separate worlds, each with their own schools, newspapers and clubs.",
+            "sources": [
+              "ef-kuyper",
+              "ef-netherlands"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1940 to 1948",
+        "title": "War and a new start",
+        "passages": [
+          {
+            "text": "Nazi Germany occupied the country in the Second World War. More than 4,500 Dutch people have been honoured for hiding and saving Jews, though others helped the Nazis.",
+            "sources": [
+              "wcc-netherlands",
+              "ef-netherlands"
+            ]
+          },
+          {
+            "text": "In 1948 churches from around the world met in Amsterdam for the first assembly of the World Council of Churches.",
+            "sources": [
+              "wcc-netherlands"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1960s to today",
+        "title": "Emptying and filling",
+        "photo": "maastricht-armenian-choir",
+        "passages": [
+          {
+            "text": "From the 1960s churchgoing fell sharply.",
+            "sources": [
+              "wcc-netherlands"
+            ]
+          },
+          {
+            "text": "The two big Reformed churches had begun to talk in 1961. In 2004 they joined with the Lutherans in one Protestant Church.",
+            "sources": [
+              "wcc-netherlands-protestant"
+            ]
+          },
+          {
+            "text": "Meanwhile Christians from the Moluccas, Africa, Asia and Latin America filled new churches. They formed their own network, SKIN, in 1997.",
+            "sources": [
+              "wcc-netherlands",
+              "wcc-skin"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Willibrord",
+        "years": "Came in 690",
+        "text": "The missionary monk who became the first archbishop of the Frisians.",
+        "source": "vatican-willibrord"
+      },
+      {
+        "name": "Menno Simons",
+        "years": "1496–1561",
+        "text": "The former priest whose peaceful Anabaptists became the Mennonites.",
+        "source": "ct-menno"
+      },
+      {
+        "name": "Abraham Kuyper",
+        "years": "1837–1920",
+        "text": "Theologian, editor, founder of the Free University in Amsterdam, and prime minister.",
+        "source": "ef-kuyper"
+      }
+    ]
+  }
+}

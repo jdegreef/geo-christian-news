@@ -1,0 +1,121 @@
+{
+  "en": {
+    "summary": "Georgia honours a woman as the one who brought it the gospel. Her cross, made of vine branches, is still its sign. The faith has lasted through long centuries under stronger neighbours, and through seventy years of communism.",
+    "chapters": [
+      {
+        "period": "300s",
+        "title": "Nino and the king",
+        "photo": "jvari-monastery",
+        "passages": [
+          {
+            "text": "Nino came as a stranger, with a cross of vine branches. King Mirian believed, and Georgia became one of the first Christian nations.",
+            "sources": [
+              "vatican-tbilisi-2016",
+              "vatican-tbilisi-1999",
+              "ot-georgia"
+            ]
+          },
+          {
+            "text": "The church celebrated 1,700 years of that faith in 2026.",
+            "sources": [
+              "ot-georgia"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "400s to 1600s",
+        "title": "Faith under other rulers",
+        "photo": "gelati-monastery",
+        "passages": [
+          {
+            "text": "There were times when to be a Christian could mean death. The church honours martyrs such as Shushanik, Abo and Queen Ketevan.",
+            "sources": [
+              "vatican-tbilisi-1999"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1921 to 1991",
+        "title": "The Soviet years",
+        "photo": "tbilisi-sioni-ceiling",
+        "passages": [
+          {
+            "text": "Through seventy years of communist rule, many Orthodox and Catholic Christians died for their faith.",
+            "sources": [
+              "vatican-georgia-audience"
+            ]
+          },
+          {
+            "text": "Ilia II became patriarch in 1977. In 1980 he was the first Georgian patriarch to visit a pope in the Vatican. From 1983 to 1991 he was one of the presidents of the World Council of Churches.",
+            "sources": [
+              "vatican-news-ilia",
+              "wcc-georgia-2004"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1991 to 2003",
+        "title": "Freedom and strain",
+        "photo": "tbilisi-kashveti-candles",
+        "passages": [
+          {
+            "text": "Independence came in 1991, and conflict and hardship followed. The church’s charity, Lazarus, worked with churches abroad to bring help.",
+            "sources": [
+              "wcc-georgia-profile"
+            ]
+          },
+          {
+            "text": "In 1997 it left the World Council of Churches, after some abbots said they would break away. In 2003 extremists attacked the Baptist church in Tbilisi during a service for Christian unity. The president condemned it, and went to pray at the Baptist cathedral.",
+            "sources": [
+              "wcc-georgia-profile"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1999 to today",
+        "title": "Guests and a farewell",
+        "photo": "tbilisi-trinity-prayer",
+        "passages": [
+          {
+            "text": "Two popes came: John Paul II in 1999, and Francis in 2016.",
+            "sources": [
+              "vatican-tbilisi-1999",
+              "vatican-tbilisi-2016"
+            ]
+          },
+          {
+            "text": "Ilia II died in March 2026, aged 93, after almost half a century as patriarch. In May the church chose Shio III to follow him.",
+            "sources": [
+              "vatican-news-ilia",
+              "vatican-news-shio"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Nino",
+        "years": "4th century",
+        "text": "The woman honoured as the one who brought the gospel to Georgia.",
+        "source": "vatican-tbilisi-2016"
+      },
+      {
+        "name": "Ilia II",
+        "years": "Patriarch 1977–2026",
+        "text": "He led the church from Soviet times into freedom.",
+        "source": "vatican-news-ilia"
+      },
+      {
+        "name": "Shio III",
+        "years": "Patriarch since 2026",
+        "text": "Born in Tbilisi. He was a cellist before he became a monk.",
+        "source": "vatican-news-shio"
+      }
+    ]
+  }
+}

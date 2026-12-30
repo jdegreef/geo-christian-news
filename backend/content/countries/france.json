@@ -75,6 +75,53 @@
       "other_names": ["French"],
       "headline": "An ancient church where thousands of adults ask to be baptised",
       "summary": "A little under half of French people are Christian, down from 57% in 2010. Yet the number of adults baptised as Catholics each year has more than tripled since 2022.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is by far the largest. The Protestant Federation brings together many kinds of churches. There are Orthodox churches too, and the largest Pentecostal church is the Assemblies of God.",
+          "sources": [
+            "wcc-france"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 57.1% of the people in 2010 to 46.5% in 2020, and are projected to be 24.7% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "There are fewer priests, and parishes are being joined together. Some old monasteries are closing.",
+          "sources": [
+            "vatican-news-france-baptisms",
+            "vatican-france-bishops"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The Catholic Church has had to face the abuse of children by clergy.",
+          "sources": [
+            "vatican-france-bishops"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The number of adults baptised as Catholics has more than tripled in ten years. Most are young.",
+          "sources": [
+            "vatican-news-france-newly-baptised",
+            "vatican-france-bishops"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Evangelical churches have grown, especially those begun by African Christians.",
+          "sources": [
+            "wcc-france"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "100s",
