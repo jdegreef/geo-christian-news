@@ -24,6 +24,7 @@ const ONLY_ENGLISH = [
 	'/[collection=collection]',
 	...COLLECTIONS.map((c) => c.path),
 	'/family-tree',
+	'/glossary',
 	'/children',
 	'/learn',
 	'/worship',

@@ -16,6 +16,7 @@ class Course(models.Model):
         JOURNEY = "journey", "Prayer journey, day by day"
         GROUP = "group", "Small group course, week by week"
         LESSONS = "lessons", "Lessons"
+        COURSE = "course", "Full course, part by part"
 
     key = models.SlugField()
     language = models.CharField(max_length=10)
@@ -45,6 +46,18 @@ class Lesson(models.Model):
     number = models.PositiveSmallIntegerField(help_text="Counted from 1.")
     title = models.CharField(max_length=120)
     summary = models.TextField()
+    aim = models.TextField(blank=True, help_text="What a group should take away. For the leader.")
+    points = models.JSONField(
+        default=list,
+        blank=True,
+        help_text="The part in a few short lines, for slides and the handout.",
+    )
+    words = models.JSONField(
+        default=list, blank=True, help_text="Words from the glossary, by their keys."
+    )
+    places = models.JSONField(
+        default=list, blank=True, help_text='For the map: {"name": "Lyon", "at": [45.76, 4.84]}.'
+    )
     photo = models.CharField(max_length=100, blank=True)
     country = models.ForeignKey(Country, null=True, blank=True, on_delete=models.SET_NULL)
     verse = models.TextField(blank=True, help_text="From the Open Word Bible, word for word.")
@@ -75,6 +88,7 @@ class LessonPassage(models.Model):
     heading = models.CharField(
         max_length=120, blank=True, help_text="Only on the first passage of each part."
     )
+    photo = models.CharField(max_length=100, blank=True, help_text="Shown beside the passage.")
     text = models.TextField()
     source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="+")
     also = models.ManyToManyField(Source, blank=True, related_name="+")
@@ -84,6 +98,20 @@ class LessonPassage(models.Model):
 
     def __str__(self):
         return self.text[:60]
+
+
+class LessonDate(models.Model):
+    lesson = models.ForeignKey(Lesson, on_delete=models.CASCADE, related_name="dates")
+    order = models.PositiveSmallIntegerField()
+    when = models.CharField(max_length=40)
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="+")
+
+    class Meta:
+        ordering = ["order"]
+
+    def __str__(self):
+        return f"{self.when}: {self.text[:60]}"
 
 
 class Quiz(models.Model):
@@ -113,8 +141,8 @@ class QuizQuestion(models.Model):
     reply = models.TextField(help_text="What the reader learns once they have answered.")
     photo = models.CharField(max_length=100, blank=True)
     source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="+")
-    lesson = models.OneToOneField(
-        Lesson, null=True, blank=True, on_delete=models.CASCADE, related_name="quiz_question"
+    lesson = models.ForeignKey(
+        Lesson, null=True, blank=True, on_delete=models.CASCADE, related_name="quiz_questions"
     )
 
     class Meta:
@@ -173,6 +201,71 @@ class ReadingList(models.Model):
         ordering = ["order"]
         constraints = [
             models.UniqueConstraint(fields=["key", "language"], name="one_list_per_language")
+        ]
+
+    def __str__(self):
+        return f"{self.title} ({self.language})"
+
+
+class Word(models.Model):
+    """A church word in the glossary. The site's text links to it where it is first used."""
+
+    class Group(models.TextChoices):
+        BELIEF = "belief", "What Christians believe"
+        WORSHIP = "worship", "Worship and prayer"
+        PEOPLE = "people", "People and roles"
+        CHURCHES = "churches", "Churches and movements"
+        HISTORY = "history", "History"
+        BIBLE = "bible", "The Bible"
+        MISSION = "mission", "Mission and freedom"
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    word = models.CharField(max_length=60)
+    forms = models.JSONField(
+        default=list, blank=True, help_text='Other forms to look for, such as "bishops".'
+    )
+    group = models.CharField(max_length=10, choices=Group.choices)
+    meaning = models.TextField(help_text="One sentence that stands alone.")
+    more = models.TextField(blank=True)
+    linked = models.BooleanField(
+        default=True,
+        help_text='Off for a word with an everyday meaning too, such as "mass" or "order".',
+    )
+    page = models.CharField(
+        max_length=100, blank=True, help_text='Where to read more, as "guides/orthodox".'
+    )
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="+")
+    also = models.ManyToManyField(Source, blank=True, related_name="+")
+
+    class Meta:
+        ordering = ["word"]
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_word_per_language")
+        ]
+
+    def __str__(self):
+        return f"{self.word} ({self.language})"
+
+
+class Path(models.Model):
+    """A way through the learning centre for one kind of reader: pages to take in order."""
+
+    key = models.SlugField()
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    title = models.CharField(max_length=60, help_text='Who it is for, such as "New Christians".')
+    summary = models.TextField()
+    photo = models.CharField(max_length=100)
+    intro = models.JSONField(default=list)
+    stages = models.JSONField(
+        help_text='Each with a title and its steps: {"path": "/learn/x", "title": …, "why": …}.'
+    )
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(fields=["key", "language"], name="one_path_per_language")
         ]
 
     def __str__(self):

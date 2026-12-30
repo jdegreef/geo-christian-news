@@ -1,0 +1,81 @@
+{
+  "order": 3,
+  "photo": "united-states/signal-mountain-methodist-preacher",
+  "languages": {
+    "en": {
+      "title": "Pastors and leaders",
+      "summary": "Facts you can quote, slides you can show and courses you can teach.",
+      "intro": [
+        "Every number on this site has a source beside it, so you can use it in a sermon and say where it came from.",
+        "Much of this can be printed, or put on a screen on Sunday."
+      ],
+      "stages": [
+        {
+          "title": "This Sunday",
+          "steps": [
+            {
+              "path": "/mission-moment",
+              "title": "The mission moment",
+              "why": "Two minutes about one country, ready to show, new each week."
+            },
+            {
+              "path": "/facts",
+              "title": "Facts for sermons",
+              "why": "Sourced facts that you can copy."
+            },
+            {
+              "path": "/countries",
+              "title": "Country pages",
+              "why": "Choose a country. Many have a pack to print and show."
+            }
+          ]
+        },
+        {
+          "title": "A season of teaching",
+          "steps": [
+            {
+              "path": "/learn/story-of-the-church/kit",
+              "title": "The story of the church: leader’s kit",
+              "why": "Twelve weeks of slides, handouts and questions."
+            },
+            {
+              "path": "/learn/one-church/kit",
+              "title": "One church, every nation: leader’s kit",
+              "why": "Four weeks on the world church."
+            },
+            {
+              "path": "/learn/church-history",
+              "title": "Church history in 20 short lessons",
+              "why": "Short enough for a notice sheet or a staff meeting."
+            }
+          ]
+        },
+        {
+          "title": "Lead with the whole church in mind",
+          "steps": [
+            {
+              "path": "/guides/is-christianity-western",
+              "title": "Is Christianity a western religion?",
+              "why": "A question your people are asked."
+            },
+            {
+              "path": "/guides/how-many-persecuted",
+              "title": "How many Christians face persecution?",
+              "why": "Read this before you quote a number."
+            },
+            {
+              "path": "/guides/mission-trips",
+              "title": "Planning a short mission trip that helps",
+              "why": "What to ask before you book."
+            },
+            {
+              "path": "/needs",
+              "title": "Where the needs are",
+              "why": "A map to pray over with your mission team."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

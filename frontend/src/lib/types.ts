@@ -27,7 +27,12 @@ export interface CountryCard {
 }
 
 /** A text in runs, each with the article its words lead to, if any. */
-export type Words = { text: string; article: string | null }[];
+export type Words = {
+	text: string;
+	article: string | null;
+	/** A word in the glossary, where no article is linked. */
+	word?: { key: string; meaning: string };
+}[];
 
 /** Words and what they rest on. */
 export interface Passage {
@@ -578,7 +583,7 @@ export interface Question {
 
 /** Steps to take in order: days of prayer, weeks for a group, or lessons. */
 export interface CourseCard extends Titled {
-	kind: 'journey' | 'group' | 'lessons';
+	kind: 'journey' | 'group' | 'lessons' | 'course';
 	summary: string;
 	photo: Photo | null;
 	/** How many steps it has. */
@@ -605,8 +610,15 @@ export interface Lesson {
 	/** A longer Bible reading to look up. */
 	read: string;
 	welcome: string;
-	passages: (Passage & { heading: string })[];
-	question: Question | null;
+	/** For a leader: what people should take away. */
+	aim: string;
+	passages: (Passage & { heading: string; photo: Photo | null })[];
+	dates: { when: string; text: string; source: Source }[];
+	/** `at`: latitude and longitude. */
+	places: { name: string; at: [number, number] }[];
+	words: { key: string; word: string; meaning: string }[];
+	points: string[];
+	quiz: Question[];
 	questions: string[];
 	prayers: string[];
 	action: string;
@@ -656,7 +668,38 @@ export type FamilySheet = SheetCard & {
 	sources: Source[];
 } & { [K in keyof SheetContent]: { kind: K; content: SheetContent[K] } }[keyof SheetContent];
 
+/** A way through the site for one kind of reader. */
+export type PathCard = Titled & { summary: string; photo: Photo | null };
+export interface Path extends PathCard {
+	intro: string[];
+	stages: { title: string; steps: { path: string; title: string; why: string }[] }[];
+}
+
+export const WORD_GROUPS = [
+	'belief',
+	'worship',
+	'people',
+	'churches',
+	'history',
+	'bible',
+	'mission'
+] as const;
+export interface GlossaryWord {
+	key: string;
+	word: string;
+	group: (typeof WORD_GROUPS)[number];
+	meaning: string;
+	more: string;
+	/** Where to read more, as "guides/orthodox". */
+	page: string;
+	sources: Source[];
+}
+
 export interface Learn {
+	photo: Photo | null;
+	paths: PathCard[];
+	/** How many words the glossary has. */
+	words: number;
 	courses: CourseCard[];
 	quizzes: QuizCard[];
 	sheets: SheetCard[];
