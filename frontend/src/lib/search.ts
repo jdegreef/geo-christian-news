@@ -7,6 +7,7 @@ export type Kind =
 	| 'country'
 	| 'guide'
 	| 'worship'
+	| 'essay'
 	| 'lesson'
 	| 'article'
 	| 'topic'
@@ -52,6 +53,7 @@ export const kinds: { type: Kind; label: () => string }[] = [
 	{ type: 'lesson', label: m.search_lesson },
 	{ type: 'article', label: m.search_article },
 	{ type: 'worship', label: m.search_worship },
+	{ type: 'essay', label: m.search_essay },
 	{ type: 'topic', label: m.search_topic },
 	{ type: 'story', label: m.search_story },
 	{ type: 'fact', label: m.search_fact },

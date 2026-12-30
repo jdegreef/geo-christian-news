@@ -33,6 +33,8 @@ urlpatterns = [
     path("family-tree/", views.family_tree),
     path("worship/", views.worship),
     path("worship/<slug:key>/", views.worship_page),
+    path("photo-essays/", views.photo_essays),
+    path("photo-essays/<slug:key>/", views.photo_essay),
     path("articles/", views.articles),
     path("articles/<slug:key>/", views.article),
     path("news/", views.news),
