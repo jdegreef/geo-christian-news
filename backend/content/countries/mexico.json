@@ -82,6 +82,46 @@
       "other_names": ["México", "Mexican", "Mexicans"],
       "headline": "Mexico has 113 million Christians, the third most in the world",
       "summary": "In the 2020 census, 78% of Mexicans were Catholic and 11% Protestant or evangelical. The share with no religion is growing.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "In the 2020 census 77.7% of the people were Catholic and 11.2% Protestant or evangelical. The Presbyterian Church is the largest Protestant one.",
+          "sources": [
+            "census-mexico-2020",
+            "wcc-mexico"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 95% of the people in 2010 to 89.2% in 2020, and are projected to be 76.7% in 2070. Only two countries had more Christians in 2020.",
+          "sources": [
+            "pew-composition",
+            "pew-projections",
+            "pew-global-change"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Church leaders who work for peace can become targets of criminal groups. In some Indigenous communities, Christians who leave the local rituals risk fines, prison or losing their homes.",
+          "sources": [
+            "open-doors-mexico"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In 2024, 59% of adults went to services at least once a month.",
+          "sources": [
+            "pew-latin-america"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Indigenous Christians have a voice of their own, with a union of Indigenous evangelical churches.",
+          "sources": [
+            "wcc-mexico"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1500s",

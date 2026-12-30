@@ -94,6 +94,46 @@
       "other_names": ["Filipino", "Filipinos", "Pilipinas"],
       "headline": "Nine in ten Filipinos are Christian",
       "summary": "The Philippines has the fourth-largest Christian population in the world, about 103 million in 2020. Three in four adults are Catholic.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "In a 2026 survey 76% of adults were Catholic and 12% Protestant. Several large independent churches have grown out of the Catholic Church.",
+          "sources": [
+            "pew-philippines",
+            "wcc-philippines"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians were 91.5% of the people in 2020, almost the same as in 2010, and are projected to be 87.2% in 2070. There were about 103 million of them in 2020.",
+          "sources": [
+            "pew-composition",
+            "pew-projections",
+            "pew-global-change"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Fewer Catholics go to Mass. Among adults, weekly attendance fell from 64% in 1991 to 41% in 2017.",
+          "sources": [
+            "ct-philippines"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Prayer is part of the day for 79% of adults.",
+          "sources": [
+            "pew-philippines"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Women lead almost half the local churches of the Convention of Philippine Baptist Churches.",
+          "sources": [
+            "wcc-cpbc"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1565",

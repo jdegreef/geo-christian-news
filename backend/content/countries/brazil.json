@@ -76,6 +76,45 @@
       "other_names": ["Brasil", "Brazilian", "Brazilians"],
       "headline": "Brazil has the world’s second-largest Christian population",
       "summary": "About 168 million Brazilians were Christian in 2020, four in five of the population. In a 2024 survey, 46% of adults were Catholic and 29% Protestant.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is the largest. In a 2024 survey 46% of adults were Catholic and 29% Protestant.",
+          "sources": [
+            "pew-latin-america"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 89.2% of the people in 2010 to 80.7% in 2020, and are projected to be 74% in 2070. There were still about 168 million of them in 2020, more than anywhere but the United States.",
+          "sources": [
+            "pew-composition",
+            "pew-projections",
+            "pew-global-change"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Evangelicals are still growing, but not as fast as before. They were 26.9% of people aged ten and over in the 2022 census.",
+          "sources": [
+            "ct-brazil-census"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Many people have moved from one church to another, and others have left. In 2024, 21% of adults no longer had the religion they were raised in.",
+          "sources": [
+            "pew-switching"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Faith runs deep: 76% of adults pray every day, and 98% believe in God. So do 92% of those with no religion.",
+          "sources": [
+            "pew-latin-america"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1500s",

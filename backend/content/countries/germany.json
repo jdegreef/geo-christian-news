@@ -81,6 +81,46 @@
       "other_names": ["German", "Germans", "Deutschland"],
       "headline": "The home of the Reformation, where many are leaving the church",
       "summary": "Just over half of people in Germany were Christian in 2020. Catholics and Protestants are present in similar numbers, and more than a third of people have no religion.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Christians are about equally divided between Catholics and Protestants. Twenty regional churches form the Evangelical Church in Germany. There are Orthodox and free churches too.",
+          "sources": [
+            "wcc-germany",
+            "wcc-ekd"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 62.2% of the people in 2010 to 56.2% in 2020, and are projected to be 41.9% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "For every German who becomes a Christian after growing up outside the faith, almost 20 who grew up Christian have left it.",
+          "sources": [
+            "pew-switching"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Newcomers have brought life to many churches. About 40,000 Mennonites have come from Russia since the 1970s, and immigrants have made the Orthodox churches much larger.",
+          "sources": [
+            "wcc-mennonites-germany",
+            "wcc-germany"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Protestant and Catholic churches sit together in one national council.",
+          "sources": [
+            "wcc-germany"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "3rd–12th centuries",

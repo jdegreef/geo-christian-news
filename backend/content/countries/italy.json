@@ -88,6 +88,52 @@
       "other_names": ["Italia", "Italian", "Italians"],
       "headline": "Four in five Italians are Christian, and the share is falling",
       "summary": "About 48 million people in Italy were Christian in 2020, most of them Catholic. By ancient tradition, Peter and Paul died in Rome.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The vast majority of Christians are Catholic. Waldensians, Methodists, Baptists and others are small churches. Several large Pentecostal churches began in the 20th century.",
+          "sources": [
+            "wcc-italy"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 88.5% of the people in 2010 to 80.5% in 2020, and are projected to be 58% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The share of people with no religion almost doubled in ten years, from 7% to 13%.",
+          "sources": [
+            "pew-composition"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Minority churches still ask for a general law on religious freedom.",
+          "sources": [
+            "ef-italy-freedom"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In a survey in 2017, 43% of adults went to services at least once a month, the highest share in western Europe.",
+          "sources": [
+            "pew-western-europe-practice"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Immigrants from Africa, Asia and Latin America are bringing new life to the churches.",
+          "sources": [
+            "wcc-waldensian",
+            "wcc-italy"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1st century",

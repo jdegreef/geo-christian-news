@@ -81,6 +81,39 @@
       "other_names": ["Greek", "Greeks", "Hellas"],
       "headline": "Where Paul first preached the gospel in Europe",
       "summary": "Nine in ten people in Greece were Christian in 2020, nearly all of them Orthodox. The Greek church traces its beginnings to the apostle Paul.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Nearly everyone who is Christian belongs to the Orthodox Church. Catholics, Protestants and Pentecostals together are about 1.5% of the people.",
+          "sources": [
+            "wcc-greece"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians were 89.5% of the people in 2020, a little less than in 2010, and are projected to be 74.9% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Church and nation are closely tied. Three-quarters of adults, 76%, say that being Orthodox is important to being truly Greek, while Greek society is becoming more mixed.",
+          "sources": [
+            "pew-eastern-europe",
+            "wcc-greece"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Churches have cared for refugees and other newcomers. The small Evangelical Church runs a place that feeds immigrants, and a centre for people addicted to drugs.",
+          "sources": [
+            "wcc-greece-evangelical",
+            "vatican-lesvos"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1st century",

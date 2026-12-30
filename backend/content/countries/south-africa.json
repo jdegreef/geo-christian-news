@@ -88,6 +88,47 @@
       "other_names": ["South African", "South Africans"],
       "headline": "More than eight in ten South Africans are Christian",
       "summary": "The Christian share held steady from 2010 to 2020, at about 85%. Churches here both defended apartheid and helped to end it.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "There are many kinds of churches. The Zion Christian Church, with about eight million members, is the largest that began here. By the late 1990s about 30% of the people were in Zionist and Apostolic churches.",
+          "sources": [
+            "wcc-south-africa",
+            "pew-pentecostal-south-africa"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians were 85.3% of the people in 2020, slightly more than in 2010, and are projected to be 85.9% in 2070. The 2022 census also found 85.3%.",
+          "sources": [
+            "pew-composition",
+            "pew-projections",
+            "census-south-africa-2022"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The wounds of apartheid are still healing. White Reformed churches once defended it, and the call to forgive after it asked a great deal of those who had suffered.",
+          "sources": [
+            "wcc-south-africa",
+            "wcc-tutu-tribute"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Christians of every people are in the church, and a third of Indian and Asian South Africans are Christian.",
+          "sources": [
+            "census-south-africa-2022"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Church leaders such as Desmond Tutu helped the country to face the truth about its past.",
+          "sources": [
+            "wcc-tutu-tribute"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1652",
