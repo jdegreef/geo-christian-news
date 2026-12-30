@@ -873,5 +873,22 @@
 	"worship_found": "Línguas: {n}",
 	"worship_none": "Nenhuma língua daqui corresponde.",
 	"worship_rights": "{version}. {rights}.",
-	"search_worship": "Culto"
+	"search_worship": "Culto",
+	"info_title": "Infográficos e desenhos",
+	"info_intro": "A Igreja de um país em uma página, e desenhos que mostram como as coisas funcionam. Para imprimir e compartilhar de graça.",
+	"info_explainers": "Veja como funciona",
+	"info_countries": "Uma página por país",
+	"info_country_title": "{name} em uma página",
+	"info_country_intro": "Imprima para um mural ou uma reunião de oração, ou envie a um amigo.",
+	"info_get": "Tudo em uma página",
+	"info_where": "Onde fica",
+	"info_change": "Os cristãos no tempo",
+	"info_projected": "projeção",
+	"info_story": "Momentos da história",
+	"info_facts": "Bom saber",
+	"info_more": "Todas as fontes, com links: {address}",
+	"info_words": "O mesmo em palavras",
+	"info_alt": "{title}, em imagem. Todo o conteúdo está escrito abaixo.",
+	"info_send": "A Igreja em uma página ({name}): {address}",
+	"info_guide": "Ler o guia"
 }

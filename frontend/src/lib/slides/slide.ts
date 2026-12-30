@@ -54,8 +54,21 @@ export interface PhotoPart extends Box {
 export interface RectPart extends Box {
 	kind: 'rect';
 	fill: string;
+	/** Rounded corners, in inches. Only pictures have them. */
+	radius?: number;
 }
-export type Part = TextPart | PhotoPart | RectPart;
+/** Drawn shapes, such as a map. Only pictures have them: PowerPoint leaves them out. */
+export interface DrawingPart extends Box {
+	kind: 'drawing';
+	/** What part of the drawing the box shows, in the drawing's own units, as an SVG viewBox. */
+	view: Box;
+	paths: { d: string; fill: string }[];
+	/** The colour of the thin line between shapes. */
+	line: string;
+	/** A ring around a place too small to find, in the drawing's units. */
+	ring?: { x: number; y: number; color: string };
+}
+export type Part = TextPart | PhotoPart | RectPart | DrawingPart;
 
 export interface Slide {
 	/** Inches, for a picture of another shape. A slide in a deck leaves this out. */

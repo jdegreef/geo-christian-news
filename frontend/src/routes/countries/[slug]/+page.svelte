@@ -329,6 +329,9 @@
 					<h2>{m.facts()}</h2>
 					<p class="muted">{m.facts_intro()}</p>
 				</div>
+				{#if country.has_infographic}
+					<a href={localizeHref(`/countries/${country.slug}/infographic`)}>{m.info_get()}</a>
+				{/if}
 				<a href={localizeHref(`/countries/${country.slug}/pack`)}>{m.pack_get()}</a>
 				<a href={localizeHref('/facts')}>{m.facts_more()}</a>
 			</div>

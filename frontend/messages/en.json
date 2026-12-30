@@ -873,5 +873,22 @@
 	"worship_found": "Languages: {n}",
 	"worship_none": "No language here matches that.",
 	"worship_rights": "{version}. {rights}.",
-	"search_worship": "Worship"
+	"search_worship": "Worship",
+	"info_title": "Infographics and drawings",
+	"info_intro": "The church in one country on one page, and drawings that show how things work. Free to print and share.",
+	"info_explainers": "See how it works",
+	"info_countries": "One page for each country",
+	"info_country_title": "{name} on one page",
+	"info_country_intro": "Print it for a notice board or a prayer meeting, or send it to a friend.",
+	"info_get": "Get it on one page",
+	"info_where": "Where it is",
+	"info_change": "Christian share over time",
+	"info_projected": "projected",
+	"info_story": "Moments in the story",
+	"info_facts": "Good to know",
+	"info_more": "Every source, with links: {address}",
+	"info_words": "The same in words",
+	"info_alt": "{title}, as a picture. Everything on it is written below.",
+	"info_send": "The church in {name} on one page: {address}",
+	"info_guide": "Read the guide"
 }

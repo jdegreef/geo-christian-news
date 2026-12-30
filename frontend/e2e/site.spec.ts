@@ -98,7 +98,14 @@ test('search engines may list the finished countries and nothing else', async ({
 		expect(html, address).not.toContain('name="robots"');
 		expect(html, address).toContain(`rel="canonical" href="${address}"`);
 	}
-	const hidden = ['uganda', 'uganda/history', 'kenya/children', 'kenya/pack', 'kenya/share'];
+	const hidden = [
+		'uganda',
+		'uganda/history',
+		'kenya/children',
+		'kenya/pack',
+		'kenya/share',
+		'kenya/infographic'
+	];
 	const lists = ['countries', 'compare', 'pray', 'facts', 'mission-moment', 'children', 'news'];
 	const tools = ['ask', 'follow', 'church-map?c=kenya', 'report'];
 	const read = ['guides', 'guides/orthodox', 'articles', 'articles/frumentius', 'topics'];
@@ -925,4 +932,31 @@ test('every language has every word of the menus and buttons', () => {
 	for (const file of readdirSync('messages')) {
 		expect(keys(file.replace('.json', '')), file).toEqual(keys('en'));
 	}
+});
+
+test('a country fits on one page to download, with every word written beside it', async ({
+	page
+}) => {
+	await page.goto('/countries/united-states');
+	await page.getByRole('link', { name: 'Get it on one page' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('United States on one page');
+	const picture = page.getByRole('img', { name: /^The church in the United States, as a picture/ });
+	await expect(picture).toBeVisible();
+	const [width, height] = await picture.evaluate((img: HTMLImageElement) => [
+		img.naturalWidth,
+		img.naturalHeight
+	]);
+	expect(height / width).toBeCloseTo(297 / 210, 2);
+	await expect(page.getByText('The Methodist Episcopal Church is formed.')).toBeVisible();
+	const saved = page.waitForEvent('download');
+	await page.getByRole('button', { name: 'Download the picture' }).click();
+	expect((await saved).suggestedFilename()).toBe('united-states-infographic.jpg');
+});
+
+test('a number on a drawing leads to what it means', async ({ page }) => {
+	await page.goto('/infographics');
+	await page.getByRole('link', { name: /Inside an Orthodox church/ }).click();
+	await page.getByRole('link', { name: '3. The dome' }).click();
+	await expect(page).toHaveURL(/#step-3$/);
+	await expect(page.getByRole('heading', { name: 'The dome' })).toBeInViewport();
 });

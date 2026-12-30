@@ -873,5 +873,22 @@
 	"worship_found": "Langues : {n}",
 	"worship_none": "Aucune langue ici ne correspond.",
 	"worship_rights": "{version}. {rights}.",
-	"search_worship": "Culte"
+	"search_worship": "Culte",
+	"info_title": "Infographies et dessins",
+	"info_intro": "L’Église d’un pays sur une page, et des dessins qui montrent comment les choses fonctionnent. À imprimer et partager librement.",
+	"info_explainers": "Voir comment ça marche",
+	"info_countries": "Une page par pays",
+	"info_country_title": "{name} en une page",
+	"info_country_intro": "Imprimez-la pour un tableau d’affichage ou une réunion de prière, ou envoyez-la à un ami.",
+	"info_get": "Tout sur une page",
+	"info_where": "Où il se trouve",
+	"info_change": "La part des chrétiens",
+	"info_projected": "projection",
+	"info_story": "Moments de l’histoire",
+	"info_facts": "Bon à savoir",
+	"info_more": "Toutes les sources, avec les liens : {address}",
+	"info_words": "La même chose en mots",
+	"info_alt": "{title}, en image. Tout son contenu est écrit ci-dessous.",
+	"info_send": "L’Église en une page ({name}) : {address}",
+	"info_guide": "Lire le guide"
 }
