@@ -178,5 +178,20 @@
         "caption": "A priest celebrates Mass at a chapel wagon in Bad Harzburg"
       }
     }
+  },
+  {
+    "file": "dresden-frauenkirche-dome",
+    "width": 1280,
+    "height": 960,
+    "credit": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dresden%2C_Frauenkirche_--_2023_--_9387.jpg",
+    "languages": {
+      "en": {
+        "alt": "The great sandstone dome of a church, with four small towers around it",
+        "caption": "The dome of the Frauenkirche in Dresden"
+      }
+    }
   }
 ]

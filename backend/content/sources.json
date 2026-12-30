@@ -8519,6 +8519,258 @@
     "url": "https://www.gutenberg.org/ebooks/35873",
     "terms": "Public domain in the United States. We link to it."
   },
+  "matthew-3": {
+    "title": "Gospel of Matthew, chapter 3",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__PVC.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "matthew-21": {
+    "title": "Gospel of Matthew, chapter 21",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__PVU.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "romans-6": {
+    "title": "Letter to the Romans, chapter 6",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__PYU.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-popular-piety": {
+    "title": "Directory on Popular Piety and the Liturgy (2002)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "unesco-goreme": {
+    "title": "Göreme National Park and the Rock Sites of Cappadocia",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/357/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-vardzia": {
+    "title": "Vardzia-Khertvisi, on Georgia’s tentative list",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/5236/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-orheiul-vechi": {
+    "title": "Orheiul Vechi Archaeological Landscape, on Moldova’s tentative list (2017)",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/6220/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-urnes": {
+    "title": "Urnes Stave Church",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/58/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-petajavesi": {
+    "title": "Petäjävesi Old Church",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/584/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-maramures": {
+    "title": "Wooden Churches of Maramureş",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/904/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-kizhi": {
+    "title": "Kizhi Pogost",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/544/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-paramaribo": {
+    "title": "Historic Inner City of Paramaribo",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/940/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-georgetown": {
+    "title": "St. George’s Anglican Cathedral, on Guyana’s tentative list",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/272/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-iran-armenian": {
+    "title": "Armenian Monastic Ensembles of Iran",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1262/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "ens-korea-125": {
+    "title": "Korean Anglicans celebrate 125 years of mission, ministry (2015)",
+    "publisher": "Episcopal News Service",
+    "url": "https://episcopalnewsservice.org/2015/10/03/korean-anglicans-celebrate-125-years-of-mission-ministry/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ens-ganghwa": {
+    "title": "Inter-Anglican Standing Commission on Unity, Faith and Order, meeting in Korea (2011)",
+    "publisher": "Episcopal News Service",
+    "url": "https://episcopalnewsservice.org/2011/12/12/inter-anglican-standing-commission-on-unity-faith-and-order/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-blessing-waters": {
+    "title": "Great Blessing of the Waters carries message that “God has acted decisively in the world”",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/great-blessing-of-the-waters-carries-message-that-god-has-acted-decisively-in-the-world",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-dronyi": {
+    "title": "Sosthenes Yangu Ayume Dronyi",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/uganda/dronyi-sosthenes/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-olowo": {
+    "title": "Yesero Tebba Olowo",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/uganda/olowo-yesero",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-matsikenyiri": {
+    "title": "Patrick Matsikenyiri",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/memories/matsikenyiri-patrick/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "calvin-genevan-psalter": {
+    "title": "A Reformed Approach to Psalmody: The Legacy of the Genevan Psalter",
+    "publisher": "Calvin Institute of Christian Worship",
+    "url": "https://worship.calvin.edu/resources/articles/reformed-approach-psalmody-legacy-genevan-psalter",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "lwf-hymnal-500": {
+    "title": "Germany: “Spreading faith through song”",
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/news/germany-spreading-faith-through-song",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-lourdes-2008": {
+    "title": "Homily at Lourdes for the 150th anniversary of the apparitions (14 September 2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2008/documents/hf_ben-xvi_hom_20080914_lourdes-apparizioni.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-lourdes-2026": {
+    "title": "Pope Leo a “pilgrim among pilgrims” in Lourdes (September 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2026-09/pope-leo-xiv-candlelit-procession-lourdes-prayer.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "ct-patrick-1998": {
+    "title": "Patrick the Saint (1998)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1998/10/patrick-saint/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-dublin-congress": {
+    "title": "Diarmuid Martin on the Dublin Eucharistic Congress (2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/roman_curia/pont_committees/eucharist-congr/documents/rc_committ_euchar_doc_20101109_base-martin_en.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "ot-paraskeva-2026": {
+    "title": "Over 30,000 faithful join procession honoring St. Paraskeva and St. Paisius in Iași (2026)",
+    "publisher": "Orthodox Times",
+    "url": "https://orthodoxtimes.com/over-30000-faithful-join-procession-honoring-st-paraskeva-and-st-paisius-in-iasi/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ot-paraskeva-pilgrims": {
+    "title": "Over 300,000 pilgrims expected at Iasi for Saint Parascheva’s feast",
+    "publisher": "Orthodox Times",
+    "url": "https://orthodoxtimes.com/over-300000-pilgrims-expected-at-iasi-for-saint-paraschevas-feast/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-divina-pastora-2020": {
+    "title": "Venezuela awaits the Divina Pastora, in Spanish (January 2020)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/iglesia/news/2020-01/venezuela-mensaje-por-la-divina-pastora-monsenor-basabe.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-kibeho-2021": {
+    "title": "Rwanda: 40 years since the apparitions of Kibeho, in French (November 2021)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/fr/afrique/news/2021-11/rwanda-40-ans-des-apparitions-a-kibeho.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-kibeho-2024": {
+    "title": "Poland’s President Duda visits Rwanda’s Kibeho Marian Shrine (February 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2024-02/poland-s-president-duda-visits-rwanda-s-kibeho-marian-shrine.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-youth-vigil-2016": {
+    "title": "Prayer vigil with young people, Kraków (30 July 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2016/july/documents/papa-francesco_20160730_polonia-veglia-giovani.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-youth-mass-2016": {
+    "title": "Mass for World Youth Day, Kraków (31 July 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20160731_omelia-polonia-gmg.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "ens-coventry-2013": {
+    "title": "Day two of the Archbishop of Canterbury’s prayer pilgrimage: Coventry (2013)",
+    "publisher": "Episcopal News Service",
+    "url": "https://episcopalnewsservice.org/pressreleases/day-two-of-the-archbishop-of-canterburys-prayer-pilgrimage-coventry/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "lwf-coventry": {
+    "title": "German Lutheran installed as Honorary Canon Theologian in Coventry",
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/news/german-lutheran-installed-honorary-canon-theologian-coventry",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ru-nagasaki-2025": {
+    "title": "80 Years Later: Remembering Nagasaki As Holy Ground (2025)",
+    "publisher": "Religion Unplugged",
+    "url": "https://religionunplugged.com/news/80-years-later-remembering-nagasaki-as-holy-ground",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-nagasaki-bell": {
+    "title": "80 years on, the bell of Nagasaki cathedral will ring again, in French (August 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/fr/eglise/news/2025-08/cloche-cathedrale-nagasaki.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-montecassino-2026": {
+    "title": "Pope Leo prays for peace at Montecassino Abbey (July 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2026-07/pope-leo-montecassino-abbey-st-benedict-pray-peace.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "lwf-dresden": {
+    "title": "Germany: Daring to trust, 30 years after the Peaceful Revolution in 1989",
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/news/daring-trust-30-years-after-peaceful-revolution-1989",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ot-st-michael-2025": {
+    "title": "Metropolitan of Kyiv: St. Michael’s Cathedral is a visible symbol of renewal (2025)",
+    "publisher": "Orthodox Times",
+    "url": "https://orthodoxtimes.com/metropolitan-of-kyiv-st-michaels-cathedral-is-a-visible-symbol-of-renewal-new-life-continuity-and-spirituality/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-st-michael": {
+    "title": "Why Ukraine Calls Upon Michael the Archangel (2022)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2022/04/michael-archangel-ukraine-kyiv-patron-saint/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ens-haiti-2015": {
+    "title": "Site cleaning begins at Haiti’s Holy Trinity Cathedral (2015)",
+    "publisher": "Episcopal News Service",
+    "url": "https://episcopalnewsservice.org/2015/07/29/site-cleaning-begins-at-haitis-holy-trinity-cathedral/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
   "wb-older": {
     "title": "Population ages 65 and above, % of total",
     "publisher": "World Bank",

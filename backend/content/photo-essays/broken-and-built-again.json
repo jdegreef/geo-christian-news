@@ -1,0 +1,164 @@
+[
+  {
+    "photo": "united-kingdom/coventry-cathedral-ruins",
+    "sources": [
+      "ens-coventry-2013"
+    ],
+    "languages": {
+      "en": {
+        "title": "The ruins of Coventry",
+        "text": "German bombs destroyed Coventry’s cathedral in the Second World War. The ruins were left standing. People still come here to pray for enemies to be reconciled."
+      }
+    }
+  },
+  {
+    "photo": "united-kingdom/coventry-father-forgive",
+    "sources": [
+      "ens-coventry-2013"
+    ],
+    "languages": {
+      "en": {
+        "title": "Father, forgive",
+        "text": "The head of the cathedral, Richard Howard, made a cross from three medieval nails that he found in the wreckage. A wooden cross was made from the ruins too. The words “Father forgive” were cut into the wall."
+      }
+    }
+  },
+  {
+    "photo": "united-kingdom/coventry-cathedral-inside",
+    "sources": [
+      "lwf-coventry",
+      "ens-coventry-2013"
+    ],
+    "languages": {
+      "en": {
+        "title": "A new house beside the old",
+        "text": "A new cathedral stands next to the ruins. From here the Community of the Cross of Nails has spread to some 250 places in 45 countries, with early friendships in the German cities of Kiel, Dresden and Berlin."
+      }
+    }
+  },
+  {
+    "photo": "germany/dresden-frauenkirche-dome",
+    "sources": [
+      "lwf-dresden"
+    ],
+    "languages": {
+      "en": {
+        "title": "A heap of stones in Dresden",
+        "text": "After the bombing of 1945 nothing was left of the Frauenkirche in Dresden but rubble. People brought candles to the ruins every year to pray for peace. After 1989 the church was built again. One church leader remembers fearing that it would lose its meaning as a memorial."
+      }
+    }
+  },
+  {
+    "photo": "japan/urakami-cathedral-nagasaki",
+    "sources": [
+      "ru-nagasaki-2025"
+    ],
+    "languages": {
+      "en": {
+        "title": "Nagasaki",
+        "text": "The atomic bomb of 9 August 1945 fell close to Urakami Cathedral, while people were there for confession and Mass. About 8,500 of the 12,000 Catholics in the district died. The survivors built again on the same ground, and finished in 1959."
+      }
+    }
+  },
+  {
+    "photo": "japan/kateri-bell-of-hope-nagasaki",
+    "sources": [
+      "ru-nagasaki-2025",
+      "vn-nagasaki-bell"
+    ],
+    "languages": {
+      "en": {
+        "title": "The second bell",
+        "text": "One of the cathedral’s two bells came through the bomb. The other tower stayed silent for 80 years. Then Catholics in the United States gave this new bell, named after Kateri, a Native American saint. It was hung to ring on 9 August 2025."
+      }
+    }
+  },
+  {
+    "photo": "archive/benedict-of-nursia",
+    "sources": [
+      "vn-montecassino-2026"
+    ],
+    "languages": {
+      "en": {
+        "title": "Monte Cassino",
+        "text": "Benedict founded this abbey in 529. In February 1944 Allied bombers almost destroyed it, in the mistaken belief that German troops were inside. It was rebuilt after the war, and Pope Paul VI dedicated it again in 1964."
+      }
+    }
+  },
+  {
+    "photo": "ukraine/kyiv-st-michaels-monastery",
+    "sources": [
+      "ct-st-michael",
+      "ot-st-michael-2025"
+    ],
+    "languages": {
+      "en": {
+        "title": "Put back from nothing",
+        "text": "The Soviet authorities destroyed many of the buildings of St Michael’s in Kyiv in 1935. For more than half a century the place of its cathedral was empty. It rose again after Ukraine became independent, and in 2025 the church kept the 25th anniversary of its restoration."
+      }
+    }
+  },
+  {
+    "photo": "iran/st-stepanos-church",
+    "sources": [
+      "unesco-iran-armenian"
+    ],
+    "languages": {
+      "en": {
+        "title": "Rebuilt more than once",
+        "text": "The Armenian monasteries in the north-west of Iran have been ruined by wars and by nature, and rebuilt several times. They are still places of pilgrimage. This is Saint Stepanos, with builders at work in 2007."
+      }
+    }
+  },
+  {
+    "photo": "new-zealand/christchurch-cardboard-cathedral",
+    "sources": [
+      "ens-cardboard-2013",
+      "ens-christchurch-2024"
+    ],
+    "languages": {
+      "en": {
+        "title": "A cathedral of cardboard",
+        "text": "An earthquake in February 2011 killed 185 people in Christchurch, New Zealand, and wrecked its Anglican cathedral. The architect Shigeru Ban designed one to use in the meantime, with great tubes of cardboard. The old cathedral was still waiting for money in 2024."
+      }
+    }
+  },
+  {
+    "photo": "haiti/port-au-prince-saint-anne",
+    "sources": [
+      "ens-haiti-2015"
+    ],
+    "languages": {
+      "en": {
+        "title": "What was left in Haiti",
+        "text": "The earthquake of 2010 destroyed the Episcopal cathedral in Port-au-Prince. More than five years passed before workers could begin to clear the site. At Saint Anne’s, another church in the city, this window stayed in its wall."
+      }
+    }
+  },
+  {
+    "photo": "somalia/mogadishu-cathedral-inside",
+    "sources": [
+      "encyclopedia-somalia",
+      "somali-bible-history"
+    ],
+    "languages": {
+      "en": {
+        "title": "Not rebuilt",
+        "text": "Some have not come back. The Catholic cathedral in Mogadishu, Somalia, was built in the 1920s and burned as the country fell into civil war. The figure of Christ on the cross can still be seen on the wall."
+      }
+    }
+  },
+  {
+    "photo": "france/paris-notre-dame-seine",
+    "sources": [
+      "vn-notre-dame-2026",
+      "vatican-notre-dame-2024"
+    ],
+    "languages": {
+      "en": {
+        "title": "Five years in Paris",
+        "text": "Fire tore through Notre-Dame in Paris on 15 April 2019, while people prayed in the streets. Firefighters saved what they could, and craftspeople worked on it for years. It opened again for worship in December 2024."
+      }
+    }
+  }
+]
