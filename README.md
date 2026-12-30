@@ -85,6 +85,8 @@ Files in `backend/content/` load on every deploy.
   - **Each month:** `bible.json` holds Wycliffe UK's counts, which change monthly. Change the numbers, `date` and the source's title together, and the two counts in the message `data_bible_line`.
   - **Freedom:** answers are Pew's for one year, as places in the list of `answers` for each question. Pew's terms allow excerpts, so keep to a few questions and to countries with a page.
   - **1900 by country:** `then-and-now.json` has a 1910 count for the six countries Pew names. We have found no other figures we may use.
+- `charts/`: yearly World Bank figures since 1960, ages, religions and each country's neighbours, for the charts on country pages and for `/chart-builder`. The API reads them as they are (`atlas/charts.py`). `scripts/update_charts.py` fetches the World Bank ones again. Pew's religions are typed in from its reports.
+- `library.json`: the sentences that turn figures into facts for the fact library, `/facts/library`. Everything else in the library comes from the countries, articles and spread map (`atlas/library.py`), so a new fact there is in the library by itself.
 - `feeds.json`: the news feeds we look through, each with its publisher and what its `terms` allow. Set `"page": true` for a news page with no RSS whose links carry their date. Leave out `publisher` for a feed that gathers from many sites.
   - Asked for and not used, because their terms or their sites do not allow it without permission: Vatican News, Orthodox Times, UCA News, ACI Africa, Anglican Communion News Service, UM News, Adventist News Network, Sight Magazine.
 - `search.json`: for each language, the words search ignores and the words it treats as alike.
@@ -95,7 +97,7 @@ Files in `backend/content/` load on every deploy.
 
 ### Charts and downloads for others
 
-`/charts` gives churches the code to put a chart on their own site. The charts are the pages under `/embed`, the only ones another site may show in a frame. Each carries its source and a link back; keep them there. Offer only figures whose terms allow it: Wycliffe's do not say, so there is no chart of them.
+`/charts` gives churches the code to put a chart on their own site. The charts are the pages under `/embed`, the only ones another site may show in a frame. Each carries its source and a link back; keep them there. `/embed/chart` shows a chart a reader made in `/chart-builder`. The numbers behind one can be downloaded only when they are the World Bank's. Offer only figures whose terms allow it: Wycliffe's do not say, so there is no chart of them.
 
 `/downloads` holds CSV files, made when asked for. They contain only World Bank and Agenzia Fides figures, which are CC BY 4.0, and our own timelines. Pew and Open Doors figures must never go in one. Country timelines come only from finished pages, because a file someone has saved can't be corrected.
 
