@@ -36,6 +36,26 @@
           ]
         },
         {
+          "title": "Choose a continent",
+          "steps": [
+            {
+              "path": "/learn/church-in-africa",
+              "title": "The church in Africa",
+              "why": "Kingdoms, martyrs and movements that began there."
+            },
+            {
+              "path": "/learn/church-in-asia",
+              "title": "The church in Asia",
+              "why": "From the Silk Road to Seoul."
+            },
+            {
+              "path": "/learn/church-in-latin-america",
+              "title": "The church in Latin America",
+              "why": "Conquest, conscience and Pentecost."
+            }
+          ]
+        },
+        {
           "title": "Go to the evidence",
           "steps": [
             {
