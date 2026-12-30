@@ -23,7 +23,7 @@ from functools import lru_cache
 import snowballstemmer
 from django.conf import settings
 
-from learn.models import Course, FamilySheet, Quiz, ReadingList
+from learn.models import Course, FamilySheet, Path, Quiz, ReadingList, Word
 
 from .models import (
     Article,
@@ -271,11 +271,11 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
 
 
 def _lessons(language: str, extra: str) -> list[Item]:
-    """Courses, their lessons, quizzes, activity sheets and reading lists."""
+    """Everything in the learning centre: courses, quizzes, sheets, paths, words and books."""
 
-    def item(page, title, text, body=""):
+    def item(page, title, text, body="", anchor=""):
         searched = [(TITLE, title), (COUNTRY, text), (BODY, body), (BODY, extra)]
-        return Item("lesson", None, set(), "", title, text, searched, page=page)
+        return Item("lesson", None, set(), anchor, title, text, searched, page=page)
 
     found = []
     for course in Course.objects.filter(language=language).prefetch_related("lessons__passages"):
@@ -287,6 +287,10 @@ def _lessons(language: str, extra: str) -> list[Item]:
     for folder, model in (("quizzes", Quiz), ("family", FamilySheet)):
         for page in model.objects.filter(language=language):
             found.append(item(f"learn/{folder}/{page.key}", page.title, page.summary))
+    for path in Path.objects.filter(language=language):
+        found.append(item(f"learn/paths/{path.key}", path.title, path.summary))
+    for w in Word.objects.filter(language=language):
+        found.append(item("glossary", w.word, w.meaning, f"{w.more} {' '.join(w.forms)}", w.key))
     for books in ReadingList.objects.filter(language=language):
         titles = " ".join(f"{b['title']} {b['author']}" for b in books.books)
         found.append(item("learn/reading", books.title, books.summary, titles))

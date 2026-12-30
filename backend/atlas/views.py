@@ -469,7 +469,7 @@ def history(request, slug):
             "timeline": _lines(place, language, Entry.Kind.HISTORY),
             "people": [
                 {
-                    "name": linker.runs(p.name, set()),
+                    "name": linker.runs(p.name, set(), words=False),
                     "years": p.years,
                     "text": linker.runs(p.text, seen),
                     "source": _source(p.source),
@@ -679,7 +679,7 @@ def guide(request, key):
                     "passages": [
                         # The name comes first on the page, so it takes the link.
                         {
-                            "name": linker.runs(p.name, seen),
+                            "name": linker.runs(p.name, seen, words=False),
                             "when": p.when,
                             **_passage(p, linker, seen),
                         }
