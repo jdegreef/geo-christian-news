@@ -72,6 +72,12 @@
               "vatican-news-lucia",
               "wcc-spain-episcopal"
             ]
+          },
+          {
+            "text": "During the war two nuns ran from men who had threatened them. A Protestant pastor, Samuel Vila, hid them in his home.",
+            "sources": [
+              "ct-spain-clie"
+            ]
           }
         ]
       },
@@ -88,7 +94,7 @@
             ]
           },
           {
-            "text": "Samuel Vila went on printing Christian books in friends’ workshops. He marked them as printed in the United States to get past the censor.",
+            "text": "Samuel Vila went on publishing Christian books, printed in friends’ workshops. He marked them as printed in the United States to get past the censor.",
             "sources": [
               "ct-spain-clie"
             ]
@@ -144,7 +150,7 @@
       {
         "name": "Samuel Vila",
         "years": "Born in 1902",
-        "text": "A pastor and publisher. He began a Protestant publishing house in 1924, and kept it going under Franco.",
+        "text": "He began a Protestant publishing house in 1924, and kept it going under Franco.",
         "source": "ct-spain-clie"
       }
     ]

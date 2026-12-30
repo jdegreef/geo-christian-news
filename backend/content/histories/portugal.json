@@ -26,6 +26,12 @@
             "sources": [
               "vatican-lisbon-2023"
             ]
+          },
+          {
+            "text": "The wealth of the empire did not last. In 1755 an earthquake and a great wave destroyed Lisbon.",
+            "sources": [
+              "wcc-portugal"
+            ]
           }
         ]
       },
@@ -56,6 +62,12 @@
             "text": "Some came back. The first Presbyterian church in Lisbon opened in 1871, and Anglican-style congregations formed the Lusitanian Church in 1880.",
             "sources": [
               "wcc-portugal-presbyterian",
+              "wcc-portugal-lusitanian"
+            ]
+          },
+          {
+            "text": "A former Spanish priest had held Anglican services in Portuguese from 1839, before there was any such church to belong to.",
+            "sources": [
               "wcc-portugal-lusitanian"
             ]
           }
