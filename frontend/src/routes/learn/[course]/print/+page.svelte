@@ -3,15 +3,13 @@
 	import PageHead from '#lib/PageHead.svelte';
 	import References from '#lib/References.svelte';
 	import Sheet from '#lib/Sheet.svelte';
-	import { STEP } from '#lib/learn.ts';
+	import { STEP, sourcesIn } from '#lib/learn.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { numbered } from '#lib/references.ts';
 
 	let { data } = $props();
 	const course = $derived(data.course);
-	const references = $derived(
-		numbered(course.lessons.flatMap((l) => l.passages.flatMap((p) => p.sources)))
-	);
+	const references = $derived(numbered(sourcesIn(course.lessons)));
 </script>
 
 <PageHead title={course.title} description={course.summary} listed={false} />
@@ -82,8 +80,9 @@
 		list-style: disc;
 	}
 	@media print {
-		/* A week to a page, so that a leader can hand them out one at a time. */
-		.group {
+		/* A week or a part to a page, so that a leader can hand them out one at a time. */
+		.group,
+		.course {
 			break-before: page;
 			padding-block-start: 0;
 			border: 0;
