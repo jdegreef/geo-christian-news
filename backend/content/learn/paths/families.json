@@ -1,0 +1,76 @@
+{
+  "order": 4,
+  "photo": "home/uganda-watoto-choir",
+  "languages": {
+    "en": {
+      "title": "Families",
+      "summary": "Things to make, stories to tell and prayers to say together, for a rainy day or a Sunday afternoon.",
+      "intro": [
+        "These pages are written to be read aloud. Most need only paper, pencils and ten minutes.",
+        "Children do not have an account here, and nothing they do is sent to us."
+      ],
+      "stages": [
+        {
+          "title": "Start with a story",
+          "steps": [
+            {
+              "path": "/children",
+              "title": "Countries for children",
+              "why": "Short pages about real places, with a question at the end."
+            },
+            {
+              "path": "/learn/quizzes/which-country",
+              "title": "Which country is this?",
+              "why": "A quiz to play together."
+            }
+          ]
+        },
+        {
+          "title": "Make something",
+          "steps": [
+            {
+              "path": "/learn/family/draw-a-church",
+              "title": "Build your own church",
+              "why": "Look at churches around the world, then draw your own."
+            },
+            {
+              "path": "/learn/family/colour-the-world",
+              "title": "Colour the world",
+              "why": "A map to print and colour."
+            },
+            {
+              "path": "/learn/family/prayer-passport",
+              "title": "My prayer passport",
+              "why": "Fold it, and fill it country by country."
+            },
+            {
+              "path": "/learn/family/word-search",
+              "title": "Church words word search",
+              "why": "For children who like letters."
+            }
+          ]
+        },
+        {
+          "title": "Around the table",
+          "steps": [
+            {
+              "path": "/learn/family/table-talk",
+              "title": "Table talk cards",
+              "why": "A question for each meal."
+            },
+            {
+              "path": "/worship/christmas-and-easter",
+              "title": "Christmas and Easter around the world",
+              "why": "See how other families keep the great feasts."
+            },
+            {
+              "path": "/pray",
+              "title": "Pray for one country",
+              "why": "One country and one short prayer, every day."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
