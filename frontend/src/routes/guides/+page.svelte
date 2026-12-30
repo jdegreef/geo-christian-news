@@ -8,6 +8,8 @@
 
 	let { data } = $props();
 	const start = $derived(data.guides.find((g) => g.kind === 'start'));
+	const flagships = $derived(data.guides.filter((g) => g.kind === 'flagship'));
+	const comparisons = $derived(data.guides.filter((g) => g.kind === 'compare'));
 	const traditions = $derived(data.guides.filter((g) => g.kind === 'tradition'));
 	const practical = $derived(data.guides.filter((g) => g.kind === 'practical'));
 	const stories = $derived(data.guides.filter((g) => g.kind === 'stories'));
@@ -57,8 +59,22 @@
 	</div>
 </section>
 
+{#if flagships.length}
+	<section class="section band" id="in-depth">
+		<div class="col">
+			<div class="section-head">
+				<div>
+					<h2>{m.guides_flagship()}</h2>
+					<p class="muted">{m.guides_flagship_intro()}</p>
+				</div>
+			</div>
+			<PictureCards guides={flagships} />
+		</div>
+	</section>
+{/if}
+
 {#if questions.length}
-	<section class="section band" id="questions">
+	<section class="section" id="questions">
 		<div class="col">
 			<div class="section-head">
 				<div>
@@ -72,7 +88,7 @@
 {/if}
 
 {#if practical.length}
-	<section class="section" id="practical">
+	<section class="section band" id="practical">
 		<div class="col">
 			<div class="section-head">
 				<div>
@@ -100,8 +116,22 @@
 	</section>
 {/if}
 
+{#if comparisons.length}
+	<section class="section band" id="side-by-side">
+		<div class="col">
+			<div class="section-head">
+				<div>
+					<h2>{m.guides_compare()}</h2>
+					<p class="muted">{m.guides_compare_intro()}</p>
+				</div>
+			</div>
+			<PictureCards guides={comparisons} />
+		</div>
+	</section>
+{/if}
+
 {#if stories.length}
-	<section class="section band" id="stories">
+	<section class="section" id="stories">
 		<div class="col">
 			<div class="section-head">
 				<div>

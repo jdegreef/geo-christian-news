@@ -1,0 +1,297 @@
+{
+  "kind": "practical",
+  "photo": "uganda/kajjansi-mission-aircraft",
+  "languages": {
+    "en": {
+      "title": "How to choose a mission partner",
+      "summary": "Questions to ask before you begin, warning signs, and how to end well. For churches, and for anyone who gives.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "Start with a different question",
+          "photo": "home/uganda-church",
+          "passages": [
+            {
+              "text": "Most churches begin by asking what they can do for people somewhere else. Those who have done it for years say: listen before you enter. Ask what the church there is already doing, and whether it wants you.",
+              "sources": [
+                "mn-lessons"
+              ]
+            },
+            {
+              "text": "One mission writer tells of a man with a new car, which his brother had given him. A boy stood looking at it. “I wish,” the boy began, and the man thought that he would wish for such a brother. “I wish,” said the boy, “that I could be a brother like that.”",
+              "sources": [
+                "mn-dependency"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ten questions to ask",
+          "table": {
+            "columns": [
+              "Ask",
+              "Listen for"
+            ],
+            "rows": [
+              {
+                "name": "Who is asking for this?",
+                "cells": [
+                  {
+                    "text": "Did the idea come from the people there, or from us?",
+                    "sources": [
+                      "mn-lessons"
+                    ]
+                  },
+                  {
+                    "text": "The names of local leaders, and what they have asked for",
+                    "sources": [
+                      "own-advice"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who makes the decisions?",
+                "cells": [
+                  {
+                    "text": "Is the partner free to say no to us?",
+                    "sources": [
+                      "mn-dependency"
+                    ]
+                  },
+                  {
+                    "text": "Two groups that each govern themselves",
+                    "sources": [
+                      "mn-dependency"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "What do local people say?",
+                "cells": [
+                  {
+                    "text": "Whom could we ask who does not work for them?",
+                    "sources": [
+                      "mn-lessons"
+                    ]
+                  },
+                  {
+                    "text": "Respected Christians in that country who know them, and speak well of them",
+                    "sources": [
+                      "mn-lessons"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "What does each side bring?",
+                "cells": [
+                  {
+                    "text": "What will we receive, and not only give?",
+                    "sources": [
+                      "mn-dependency"
+                    ]
+                  },
+                  {
+                    "text": "Gifts on both sides that fit together",
+                    "sources": [
+                      "mn-dependency"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "What do we each expect?",
+                "cells": [
+                  {
+                    "text": "Have we said it aloud, and written it down?",
+                    "sources": [
+                      "mn-seven-mistakes"
+                    ]
+                  },
+                  {
+                    "text": "Clear roles, and regular times to talk about them",
+                    "sources": [
+                      "mn-seven-mistakes"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How does the money work?",
+                "cells": [
+                  {
+                    "text": "Who sees the accounts? How much of the work would stop without us?",
+                    "sources": [
+                      "mn-seven-mistakes",
+                      "mn-lessons"
+                    ]
+                  },
+                  {
+                    "text": "Open accounts. One experienced writer suggests giving no more than about 30% of a partner’s income",
+                    "sources": [
+                      "mn-seven-mistakes"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Will people be able to do more?",
+                "cells": [
+                  {
+                    "text": "Will they be stronger for this in five years, or will they need us more?",
+                    "sources": [
+                      "mn-dependency"
+                    ]
+                  },
+                  {
+                    "text": "Training, and local people in charge",
+                    "sources": [
+                      "mn-dependency"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Could it do harm?",
+                "cells": [
+                  {
+                    "text": "Could it leave people worse off than before?",
+                    "sources": [
+                      "mn-do-no-harm"
+                    ]
+                  },
+                  {
+                    "text": "Someone who has thought about it already, and can give an example",
+                    "sources": [
+                      "own-advice"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How long?",
+                "cells": [
+                  {
+                    "text": "Are we ready to stay for years?",
+                    "sources": [
+                      "ct-mcmissions"
+                    ]
+                  },
+                  {
+                    "text": "A plan that is longer than one trip. It takes time to learn a language, and to become a friend",
+                    "sources": [
+                      "ct-mcmissions"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How will it end?",
+                "cells": [
+                  {
+                    "text": "What would a good ending look like?",
+                    "sources": [
+                      "mn-seven-mistakes"
+                    ]
+                  },
+                  {
+                    "text": "A plan for ending, agreed at the start",
+                    "sources": [
+                      "mn-seven-mistakes"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Warning signs",
+          "photo": "home/rwanda-choir",
+          "passages": [
+            {
+              "name": "Everything hangs on one person",
+              "text": "There is no board, and nobody else can answer your questions.",
+              "sources": [
+                "mn-seven-mistakes",
+                "own-advice"
+              ]
+            },
+            {
+              "name": "The stories are all about the visitors",
+              "text": "In much short-term service, one writer says, those who go are the ones who gain most. If local people have no names and no words of their own in the newsletter, ask why.",
+              "sources": [
+                "ct-mcmissions",
+                "own-advice"
+              ]
+            },
+            {
+              "name": "Hurry",
+              "text": "You are told that there is no time to check. One mission leader says that his worst mistakes came from running ahead of his partners.",
+              "sources": [
+                "mn-lessons"
+              ]
+            },
+            {
+              "name": "Promises",
+              "text": "The figures are very large and very round, and nobody can say how they were counted.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What partners have asked for",
+          "passages": [
+            {
+              "text": "House church leaders in Central Asia sat down with an organisation that wanted to help them, and each side said what it hoped for. Some of it fits on a card.",
+              "sources": [
+                "mn-principles"
+              ]
+            },
+            {
+              "text": "We want to be coached, not controlled. We want to be guided, not driven. We want to serve God’s kingdom with you, not through you.",
+              "sources": [
+                "mn-principles"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Learn to receive",
+          "photo": "south-korea/seoul-myungsung-church",
+          "passages": [
+            {
+              "text": "Mission now goes in every direction. Brazil sent about 40,000 missionaries abroad in 2020, South Korea 35,000 and the Philippines 25,000. The country that received the most was the United States.",
+              "sources": [
+                "ct-senders-2020"
+              ]
+            },
+            {
+              "text": "At a prayer meeting in the Pacific in 1995, Christians from Papua New Guinea and the Solomon Islands asked Australians and New Zealanders to kneel, and prayed for them. They thanked them for bringing the gospel. Now, they said, take the baton with us. Let us run together.",
+              "sources": [
+                "mn-lessons"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Before you sign",
+          "photo": "ghana/kumasi-wesley",
+          "passages": [
+            {
+              "text": "Pray about it. Talk to one person who thinks it is a bad idea. Then begin with something small, and finish it, before you promise something large. One experienced writer puts it like this: promise less than you can do, and then do more.",
+              "sources": [
+                "mn-seven-mistakes",
+                "own-advice"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

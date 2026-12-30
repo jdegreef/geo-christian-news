@@ -1,0 +1,280 @@
+{
+  "kind": "compare",
+  "photo": "archive/council-of-chalcedon",
+  "languages": {
+    "en": {
+      "title": "The three ancient families of the East, side by side",
+      "summary": "Eastern Orthodox, Oriental Orthodox and the Church of the East are often confused. Here is how to tell them apart, and how close they now are.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "Three families, two old quarrels",
+          "passages": [
+            {
+              "text": "The churches of the East did not divide over money or power alone. They divided over how to put into words what every one of them believed: that Jesus is God, and that he is human.",
+              "sources": [
+                "ct-chalcedon",
+                "wcc-orthodoxy-dictionary"
+              ]
+            },
+            {
+              "text": "The Church of the East took shape outside the Roman empire, in what is now Iraq and western Iran. Its bishops were at Nicaea in 325. In the 400s it parted from the others, over how to speak of Christ.",
+              "sources": [
+                "wcc-assyrian",
+                "vatican-assyrian-1994"
+              ]
+            },
+            {
+              "text": "In 451 the Council of Chalcedon spoke of one person in two natures. Christians in Egypt, Syria, Armenia and Ethiopia held to an older phrase, “one nature of the Word incarnate”. Their churches are now called Oriental Orthodox.",
+              "sources": [
+                "ct-chalcedon",
+                "wcc-oriental-orthodox"
+              ]
+            },
+            {
+              "text": "Those who accepted Chalcedon in the East are the Eastern Orthodox.",
+              "sources": [
+                "wcc-eastern-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "Eastern Orthodox",
+              "Oriental Orthodox",
+              "Church of the East"
+            ],
+            "rows": [
+              {
+                "name": "Councils they hold to",
+                "cells": [
+                  {
+                    "text": "Seven, from Nicaea in 325 to the last in 787",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "The first three: Nicaea, Constantinople and Ephesus",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "The creed of Nicaea is its faith",
+                    "sources": [
+                      "wcc-assyrian"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How they speak of Christ",
+                "cells": [
+                  {
+                    "text": "One person in two natures",
+                    "sources": [
+                      "ct-chalcedon"
+                    ]
+                  },
+                  {
+                    "text": "One nature of the Word of God made flesh, divine and human",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "Truly Son of God and Son of Man, united in one Sonship",
+                    "sources": [
+                      "wcc-assyrian"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Churches",
+                "cells": [
+                  {
+                    "text": "Among others Constantinople, Antioch, Russia, Romania, Serbia, Bulgaria, Georgia and Greece",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "Six, among them the Coptic, Ethiopian, Eritrean, Armenian and Syriac churches",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "The Assyrian Church of the East, and a smaller Ancient Church of the East",
+                    "sources": [
+                      "wcc-assyrian"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Where most of them live",
+                "cells": [
+                  {
+                    "text": "Russia, Ukraine and south-eastern Europe",
+                    "sources": [
+                      "pew-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "Ethiopia, Egypt, Eritrea, Armenia, India, Syria and Lebanon",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "Iraq, Iran, Syria, Lebanon and India, and communities abroad",
+                    "sources": [
+                      "wcc-assyrian"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Members, by their own count or the World Council of Churches’",
+                "cells": [
+                  {
+                    "text": "About 300 million",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "About 60 million",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "About 323,000",
+                    "sources": [
+                      "wcc-assyrian"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Languages of worship",
+                "cells": [
+                  {
+                    "text": "Many. In Syria the liturgy is in Arabic",
+                    "sources": [
+                      "wcc-syria"
+                    ]
+                  },
+                  {
+                    "text": "Coptic, Ge’ez and Syriac, among others",
+                    "sources": [
+                      "wcc-coptic",
+                      "wcc-ethiopian",
+                      "wcc-syriac"
+                    ]
+                  },
+                  {
+                    "text": "Aramaic",
+                    "sources": [
+                      "wcc-assyrian"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Two names to leave behind",
+          "passages": [
+            {
+              "text": "People long called the Oriental Orthodox Monophysites, and the Church of the East Nestorian. Others gave them these names in the heat of an argument. The World Council of Churches now says that the first was a mistake, and in 1994 the Pope and the Assyrian patriarch agreed that they confess the same faith in Christ.",
+              "sources": [
+                "wcc-oriental-orthodox",
+                "vatican-assyrian-1994"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Three places to picture",
+          "passages": [
+            {
+              "name": "Kyiv and Constantinople",
+              "when": "Eastern Orthodox",
+              "photo": "archive/hagia-sophia-inside",
+              "text": "Hagia Sophia, in what is now Istanbul, was the great church of the Eastern Orthodox for nine centuries. Envoys from Kyiv, the old chronicle says, no longer knew there whether they were in heaven or on earth.",
+              "sources": [
+                "unesco-istanbul",
+                "ct-rus-chronicle"
+              ]
+            },
+            {
+              "name": "Lalibela",
+              "when": "Oriental Orthodox",
+              "photo": "archive/lalibela-bete-giyorgis",
+              "text": "In the hills of Ethiopia eleven churches were cut down into solid rock. Pilgrims still fill them.",
+              "sources": [
+                "unesco-lalibela"
+              ]
+            },
+            {
+              "name": "Xi’an",
+              "when": "Church of the East",
+              "photo": "china/xian-church-stone",
+              "text": "A carved stone tells how a missionary of this church came to the emperor of China in 635.",
+              "sources": [
+                "ct-xian-stele"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Near to one another again",
+          "passages": [
+            {
+              "text": "Since 1985 Eastern and Oriental Orthodox have held official talks, and have reached agreements about Christ. Many on both sides now see the old quarrel as largely one of words.",
+              "sources": [
+                "wcc-oriental-orthodox",
+                "wcc-orthodoxy-dictionary"
+              ]
+            },
+            {
+              "text": "Rome has come to the same view. The heads of the Coptic Church in 1973, the Assyrian Church of the East in 1994 and the Armenian Church in 1996 each signed a statement of shared faith in Christ with the Pope.",
+              "sources": [
+                "vatican-coptic-1973",
+                "vatican-assyrian-1994",
+                "vatican-armenian-1996"
+              ]
+            },
+            {
+              "text": "Fifteen centuries are not undone by a signature. The three families still do not share communion with one another.",
+              "sources": [
+                "wcc-oriental-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Eastern Catholics",
+          "passages": [
+            {
+              "text": "There is one more thing to know. In 2011 there were 22 Eastern Catholic churches. They pray in the same ancient ways as one of these three families, but they are in communion with the Pope. The Chaldean Catholic Church, for one, came out of the Church of the East in the 1500s.",
+              "sources": [
+                "pew-traditions-2011",
+                "wcc-assyrian"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

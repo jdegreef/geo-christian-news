@@ -32,6 +32,7 @@ from .models import (
     Entry,
     Figure,
     Guide,
+    GuidePassage,
     GuideSection,
     Lead,
     LongStory,
@@ -265,7 +266,7 @@ class ContentTests(TestCase):
             c.photo if "/" in c.photo else f"{c.country.slug}/{c.photo}"
             for c in Chapter.objects.exclude(photo="").select_related("country")
         }
-        for model in (Guide, GuideSection, Article, ArticleSection):
+        for model in (Guide, GuideSection, GuidePassage, Article, ArticleSection):
             chosen |= set(model.objects.exclude(photo="").values_list("photo", flat=True))
         self.assertTrue(any(name.startswith("archive/") for name in chosen))
         self.assertLessEqual(chosen, held)
@@ -330,15 +331,32 @@ class ContentTests(TestCase):
                 body = self.client.get(f"/api/guides/{card['key']}/").json()
                 self.assertTrue(body["title"] and body["summary"] and body["sections"])
                 for section in body["sections"]:
-                    self.assertTrue(section["passages"])
-                    self.assertTrue(all(p["sources"] for p in section["passages"]))
-                    if section["chart"]:
-                        self.assertTrue(section["chart"]["source"]["url"].startswith("https://"))
+                    rows = section["table"]["rows"] if section["table"] else []
+                    lines = [*section["passages"], *(cell for r in rows for cell in r["cells"])]
+                    self.assertTrue(lines and all(line["sources"] for line in lines))
+                    for figure in filter(None, (section["chart"], section["map"])):
+                        self.assertTrue(figure["source"]["url"].startswith("https://"))
+                    for row in section["chart"]["rows"] if section["chart"] else []:
+                        self.assertIsInstance(row["value"], int | float)
         section = Guide.objects.first().sections.first()
         with self.assertRaises(IntegrityError), transaction.atomic():
             section.passages.create(order=99, text="Unsourced")
         with self.assertRaises(IntegrityError), transaction.atomic():
             section.guide.sections.create(order=99, title="x", chart_rows=[["Unsourced", 1]])
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            section.guide.sections.create(order=99, title="x", map_countries=["kenya"])
+
+    def test_a_guides_table_gives_every_row_a_cell_for_each_column(self):
+        for card in self.client.get("/api/guides/").json():
+            if card["kind"] != Guide.Kind.COMPARE:
+                continue
+            with self.subTest(guide=card["key"]):
+                sections = self.client.get(f"/api/guides/{card['key']}/").json()["sections"]
+                tables = [section["table"] for section in sections if section["table"]]
+                self.assertTrue(tables)
+                for table in tables:
+                    sizes = {len(row["cells"]) for row in table["rows"]}
+                    self.assertEqual(sizes, {len(table["columns"])})
 
     def test_every_guide_file_is_listed_and_finds_its_photo(self):
         folder = settings.BASE_DIR / "content" / "guides"
@@ -957,7 +975,8 @@ class SearchTests(TestCase):
         self.assertEqual(found["hits"][0]["page"], "guides/is-christianity-growing")
         self.assertIsNone(found["hits"][0]["country"])
         pages = [hit["page"] for hit in self.search("Azusa", type="guide")["hits"]]
-        self.assertEqual(pages, ["guides/pentecostal", "guides/great-revivals"])
+        six = "guides/six-protestant-families"
+        self.assertEqual(pages, ["guides/pentecostal", six, "guides/great-revivals"])
         self.assertEqual(self.search("nigeria pentecostal", type="guide")["hits"], [])
 
     def test_a_timeline_is_found_with_the_guides(self):

@@ -1,0 +1,392 @@
+{
+  "kind": "flagship",
+  "photo": "archive/luther-at-worms",
+  "languages": {
+    "en": {
+      "title": "The Reformation, from every side",
+      "summary": "How an argument about forgiveness split the church in the West, what each side was afraid of, and how far the two sides have come since.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "The question",
+          "photo": "archive/martin-luther",
+          "passages": [
+            {
+              "text": "In 1505 a law student in Germany was caught in a storm. Lightning struck close by. He cried out that he would become a monk, and he kept his word.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "Martin Luther prayed, fasted and went without sleep, and found no peace. How could anyone be good enough for God? Almost everything that follows came out of that question.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "In Paul’s letters he found an answer that changed him. Righteousness is not something that we bring to God. It is a gift that God gives, and we receive it by trusting him. Luther said that it was as if he had walked through open gates into paradise.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Voices before the storm",
+          "passages": [
+            {
+              "name": "John Wycliffe",
+              "when": "Oxford, 1300s",
+              "photo": "archive/wycliffe-reading-his-bible",
+              "text": "He taught that the Bible stands above the pope, and wanted it in English.",
+              "sources": [
+                "ct-wycliffe"
+              ]
+            },
+            {
+              "name": "Jan Hus",
+              "when": "Prague, died 1415",
+              "photo": "archive/jan-hus-burned",
+              "text": "He preached in Czech in a chapel that held 3,000 people, and attacked the sale of indulgences. A church council had him burned, though he had been promised a safe journey. In 1999 Pope John Paul II said that he deeply regretted it.",
+              "sources": [
+                "ct-hus",
+                "vatican-hus-1999"
+              ]
+            },
+            {
+              "name": "The Waldensians",
+              "when": "From the 1100s",
+              "photo": "archive/waldensian-valley",
+              "text": "A rich merchant of Lyons gave up his wealth and preached to ordinary people. When the pope would not let his followers preach, they went on without leave. They survived in the valleys of the Alps, and later joined the Reformation.",
+              "sources": [
+                "wcc-waldensian"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "1517",
+          "photo": "archive/luther-bible-title-page",
+          "passages": [
+            {
+              "text": "Indulgences were papers that promised release from the punishment due to sins, for the living or the dead. A preacher named Johann Tetzel was selling them. On 31 October 1517 Luther wrote 95 short statements against the trade, and asked for a debate.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "The first of them says that when Jesus told people to repent, he meant their whole lives. The 43rd says that it is better to give to the poor than to buy a pardon.",
+              "sources": [
+                "luther-95-theses"
+              ]
+            },
+            {
+              "text": "Did he nail them to the church door? He never mentioned it himself, and some historians think that he only sent them by letter. What is certain is that they spread across Germany.",
+              "sources": [
+                "ct-luther-legends",
+                "ct-luther-theses",
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "In 1521 he was told before the emperor to take back what he had written. He would not go against his conscience and Scripture.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Not one Reformation but several",
+          "passages": [
+            {
+              "name": "Wittenberg",
+              "when": "Martin Luther",
+              "photo": "archive/luther-bible",
+              "text": "Hidden in a castle, he put the New Testament into German in eleven weeks. He kept close to the worship of the ancient church, and gave the people hymns.",
+              "sources": [
+                "ct-luther-people",
+                "wcc-lutheran-family"
+              ]
+            },
+            {
+              "name": "Zurich",
+              "when": "Ulrich Zwingli",
+              "photo": "archive/ulrich-zwingli",
+              "text": "A farmer’s son who taught himself Greek. The city council told him to go on preaching from the Bible. Images were taken out of the churches, and in 1525 a plain service took the place of the Mass.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            },
+            {
+              "name": "Geneva",
+              "when": "John Calvin",
+              "photo": "archive/john-calvin",
+              "text": "A French refugee who meant to stay for one night. He wrote the movement’s most orderly book of teaching, and set out a church led by pastors, teachers, elders and deacons.",
+              "sources": [
+                "ct-calvin"
+              ]
+            },
+            {
+              "name": "Canterbury",
+              "when": "Thomas Cranmer",
+              "photo": "archive/thomas-cranmer",
+              "text": "In England it began with a king who wanted to end his marriage. Cranmer gave the Church of England its Book of Common Prayer, whose words Anglicans still use.",
+              "sources": [
+                "ct-cranmer-life"
+              ]
+            },
+            {
+              "name": "Edinburgh",
+              "when": "John Knox",
+              "photo": "archive/john-knox-haddington",
+              "text": "He saw Calvin’s Geneva and took what he had learned home to Scotland.",
+              "sources": [
+                "ct-knox",
+                "ct-calvin"
+              ]
+            },
+            {
+              "name": "On the run",
+              "when": "Menno Simons",
+              "photo": "archive/menno-simons",
+              "text": "The Anabaptists baptised only those old enough to believe. Catholics and Protestants both hunted them. One group took a city by force. Menno gathered those who would not touch the sword at all.",
+              "sources": [
+                "ct-menno"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where they disagreed",
+          "photo": "archive/marburg-colloquy",
+          "table": {
+            "columns": [
+              "Luther",
+              "Zwingli and Calvin",
+              "The Anabaptists",
+              "The Catholic Church"
+            ],
+            "rows": [
+              {
+                "name": "The last word",
+                "cells": [
+                  {
+                    "text": "Scripture, above popes and councils",
+                    "sources": [
+                      "ct-luther-people"
+                    ]
+                  },
+                  {
+                    "text": "Scripture. Zwingli said that the gospel does not need the church’s approval",
+                    "sources": [
+                      "ct-zwingli"
+                    ]
+                  },
+                  {
+                    "text": "Scripture. Menno searched it for the baptism of babies, and did not find it",
+                    "sources": [
+                      "ct-menno"
+                    ]
+                  },
+                  {
+                    "text": "Scripture and Tradition together, taught by the bishops with the Pope",
+                    "sources": [
+                      "wcc-catholic-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "The bread and wine",
+                "cells": [
+                  {
+                    "text": "Christ’s body is truly there",
+                    "sources": [
+                      "ct-zwingli"
+                    ]
+                  },
+                  {
+                    "text": "For Zwingli, a memorial of his death",
+                    "sources": [
+                      "ct-zwingli"
+                    ]
+                  },
+                  {
+                    "text": "Not changed, Menno came to believe",
+                    "sources": [
+                      "ct-menno"
+                    ]
+                  },
+                  {
+                    "text": "They become the body and blood of Christ",
+                    "sources": [
+                      "catechism-eucharist"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "The church and the ruler",
+                "cells": [
+                  {
+                    "text": "He looked to the princes to reform the church",
+                    "sources": [
+                      "ct-luther-people"
+                    ]
+                  },
+                  {
+                    "text": "They worked with the city councils, and Calvin was employed by his",
+                    "sources": [
+                      "ct-zwingli",
+                      "ct-calvin"
+                    ]
+                  },
+                  {
+                    "text": "A church free of the state",
+                    "sources": [
+                      "wcc-moravian-family"
+                    ]
+                  },
+                  {
+                    "text": "Bishops, with the Pope, lead the church",
+                    "sources": [
+                      "catechism-bishops"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "passages": [
+            {
+              "text": "In 1529 Luther and Zwingli met in the castle at Marburg to join forces. They agreed on fourteen points out of fifteen. On the last, the Lord’s Supper, they parted with hard words.",
+              "sources": [
+                "ct-zwingli"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The women",
+          "photo": "archive/katharina-von-bora",
+          "passages": [
+            {
+              "text": "Katharina von Bora ran away from her convent and married Luther. It was a scandal. The strange thing about marriage, he joked, was to wake up and find pigtails on the pillow beside him.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "On the Catholic side Teresa of Ávila was a reformer in her own right. She called her order back to prayer and poverty.",
+              "sources": [
+                "vatican-teresa-avila"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Catholic answer",
+          "photo": "archive/ignatius-of-loyola",
+          "passages": [
+            {
+              "text": "Catholics had wanted reform too, and now it came. Ignatius of Loyola, a soldier whose leg had been broken by a cannon ball, founded the Jesuits. The pope approved them in 1540. They opened schools across Europe and carried the faith to Asia and the Americas.",
+              "sources": [
+                "ct-loyola"
+              ]
+            },
+            {
+              "text": "Bishops met at the Council of Trent to give the church’s answer. It was a small gathering, almost all of it from Europe.",
+              "sources": [
+                "ct-vatican-ii"
+              ]
+            },
+            {
+              "text": "The Catholic bishop of Geneva, Francis de Sales, could not live in his own city. From the mountains nearby he found that friendship did more than argument.",
+              "sources": [
+                "vatican-francis-sales"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The price",
+          "photo": "archive/cranmer-burned",
+          "passages": [
+            {
+              "text": "Each side killed for its faith, and each side died for it.",
+              "sources": [
+                "ct-cranmer-life",
+                "ct-calvin",
+                "ct-menno"
+              ]
+            },
+            {
+              "text": "William Tyndale, who put the Bible into English, was put to death. Cranmer was burned under a Catholic queen, and held in the flames first the hand with which he had signed away his beliefs. In Geneva Michael Servetus was burned for denying the Trinity, and Calvin approved. A man was put to death for giving Menno Simons a bed.",
+              "sources": [
+                "ct-tyndale",
+                "ct-cranmer-life",
+                "ct-calvin",
+                "ct-menno"
+              ]
+            },
+            {
+              "text": "Luther’s own hands were not clean. When peasants rose against their lords, he urged the princes to crush them. Later he wrote viciously about the Jews.",
+              "sources": [
+                "ct-luther-people",
+                "ct-luther-jews"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What came of it",
+          "photo": "archive/reformation-wall-geneva",
+          "passages": [
+            {
+              "text": "Lutheran, Reformed, Anglican and Mennonite churches all began here. Baptists, Methodists and Pentecostals came later, from the same tree. In 2010 about 37% of all Christians were Protestants in the broad sense, and only 13% of those Protestants lived in Europe.",
+              "sources": [
+                "wcc-lutheran-family",
+                "wcc-reformed-family",
+                "ct-menno",
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "text": "The Bible came into the languages of the people. That did not begin with the Reformation, but Luther’s Bible set many others to work.",
+              "sources": [
+                "ct-luther-bible",
+                "ct-wycliffe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Five centuries later",
+          "photo": "archive/paul-vi-at-the-council",
+          "passages": [
+            {
+              "text": "The Second Vatican Council, from 1962 to 1965, called other Christians separated brethren, and said that people on both sides had been to blame.",
+              "sources": [
+                "vatican-ecumenism"
+              ]
+            },
+            {
+              "text": "On 31 October 1999 in Augsburg, Catholics and Lutherans signed a statement on the question that had begun it all. We are accepted by God by grace alone, in faith, they said together, and not because of any merit on our part. Methodists, Anglicans and Reformed churches have since joined them.",
+              "sources": [
+                "lwf-jddj",
+                "lwf-jddj-2019"
+              ]
+            },
+            {
+              "text": "In 2016, as the five hundredth anniversary drew near, a pope went to Lund in Sweden to pray with Lutherans. What unites us, they said, is greater than what divides us. They also spoke of the pain of families who share everything but the Lord’s table.",
+              "sources": [
+                "vatican-lund"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

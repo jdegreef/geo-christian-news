@@ -1,0 +1,396 @@
+{
+  "kind": "flagship",
+  "photo": "syria/maaloula-valley",
+  "languages": {
+    "en": {
+      "title": "Christians of the Middle East",
+      "summary": "The first Christians lived here, and their descendants still do. Who they are, what they have come through, and what the numbers do and do not tell us.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "The oldest neighbours",
+          "photo": "syria/damascus-house-of-ananias",
+          "passages": [
+            {
+              "text": "Christianity did not arrive in the Middle East. It began there. The Copts of Egypt and the Syriac Christians trace their churches to the first century.",
+              "sources": [
+                "wcc-coptic",
+                "wcc-syriac"
+              ]
+            },
+            {
+              "text": "The first church gathered in Jerusalem. The followers of Jesus were first called Christians at Antioch, now in Turkey. Paul was on his way to Damascus when he met Christ, and it was a believer in that city, Ananias, who laid hands on him and called him brother.",
+              "sources": [
+                "acts-2",
+                "acts-11",
+                "acts-9"
+              ]
+            },
+            {
+              "text": "So the churches of the Middle East did not come from Europe. It was the other way round.",
+              "sources": [
+                "acts-16"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where the great churches stand",
+          "map": {
+            "title": "Where the old churches of the Middle East live",
+            "source": "pew-mena-2014",
+            "countries": [
+              "egypt",
+              "iraq",
+              "israel",
+              "jordan",
+              "lebanon",
+              "syria",
+              "palestine"
+            ]
+          },
+          "passages": [
+            {
+              "text": "Most of the Christians of the region live in Egypt. Others live in Lebanon, Syria, Iraq, Jordan, Israel and the Palestinian territories, and there are small old communities in Iran.",
+              "sources": [
+                "pew-mena-2020",
+                "pew-mena-2014",
+                "wcc-iran-evangelical"
+              ]
+            },
+            {
+              "text": "In 2010 about 65% of them were Orthodox, 27% Catholic and 7% Protestant.",
+              "sources": [
+                "pew-mena-2014"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Christians as a share of the people, 2020",
+            "unit": "%",
+            "rows": [
+              [
+                "Lebanon",
+                28
+              ],
+              [
+                "Egypt",
+                5
+              ],
+              [
+                "Israel",
+                2
+              ],
+              [
+                "The whole region",
+                2.9
+              ]
+            ],
+            "source": "pew-mena-2026"
+          }
+        },
+        {
+          "title": "Meet the families",
+          "passages": [
+            {
+              "name": "The Copts",
+              "when": "Egypt",
+              "photo": "egypt/coptic-cairo-church-interior",
+              "text": "The Copts are descended from the ancient Egyptians. By tradition Mark the evangelist founded their church. It is the largest Christian community in the Middle East, and still prays partly in Coptic, the last form of the language of the pharaohs.",
+              "sources": [
+                "wcc-coptic"
+              ]
+            },
+            {
+              "name": "The Maronites",
+              "when": "Lebanon",
+              "photo": "lebanon/bsharri-cathedral",
+              "text": "Lebanon’s largest church traces its beginnings to the 300s. It has a patriarch of its own, and is part of the Catholic Church. During a great famine in 1916 its patriarch, Elias Hoayek, worked to feed the hungry.",
+              "sources": [
+                "wcc-lebanon",
+                "vatican-news-hoayek"
+              ]
+            },
+            {
+              "name": "The Greek Orthodox of Antioch",
+              "when": "Syria and Lebanon",
+              "photo": "syria/damascus-mariamite-cathedral",
+              "text": "Do not be misled by the name. This church is Arab, and it prays in Arabic. It has 4.3 million members around the world.",
+              "sources": [
+                "wcc-syria",
+                "wcc-antioch"
+              ]
+            },
+            {
+              "name": "The Syriac Orthodox",
+              "when": "Syria, Iraq, Turkey and abroad",
+              "text": "Their church language is Syriac, the language, they say, that Jesus himself spoke. Their patriarch has lived in Damascus since 1957. They trace their line of bishops to Peter at Antioch.",
+              "sources": [
+                "wcc-syriac"
+              ]
+            },
+            {
+              "name": "The Assyrians and Chaldeans",
+              "when": "Iraq, Iran, Syria and abroad",
+              "photo": "china/xian-church-stone",
+              "text": "The Church of the East once reached as far as China. Part of it joined with Rome in the 1500s and became the Chaldean Catholic Church, the largest in Iraq.",
+              "sources": [
+                "wcc-assyrian",
+                "pew-iraq-2008"
+              ]
+            },
+            {
+              "name": "The Armenians",
+              "when": "Lebanon, Syria, Jerusalem and Iran",
+              "photo": "lebanon/beirut-armenian-catholic",
+              "text": "Many are the children and grandchildren of those who survived the killings that began in 1915. One of the two great centres of their church is at Antelias in Lebanon.",
+              "sources": [
+                "wcc-cilicia",
+                "wcc-etchmiadzin",
+                "od-iran"
+              ]
+            },
+            {
+              "name": "The Melkites",
+              "when": "Syria, Lebanon and the Holy Land",
+              "photo": "lebanon/harissa-saint-paul",
+              "text": "They are Greek Catholics: a church of the East that is in communion with the Pope. In Syria alone there are six Catholic traditions.",
+              "sources": [
+                "wcc-syria",
+                "wcc-lebanon"
+              ]
+            },
+            {
+              "name": "Protestants",
+              "when": "Across the region",
+              "photo": "egypt/cairo-kasr-el-dobara-church",
+              "text": "Small churches grew out of mission work in the 1800s and 1900s. One group of churches in Lebanon and Syria teaches about 12,500 pupils of every religion.",
+              "sources": [
+                "wcc-lebanon",
+                "wcc-syria-synod"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Fourteen centuries beside Islam",
+          "photo": "archive/john-of-damascus",
+          "passages": [
+            {
+              "text": "Muslim armies took Jerusalem in 638 and Egypt a few years later. In Jerusalem the patriarch Sophronius and the caliph Omar came to an agreement that gave the church certain rights.",
+              "sources": [
+                "wcc-jerusalem-patriarchate",
+                "wcc-coptic"
+              ]
+            },
+            {
+              "text": "What followed was neither endless war nor perfect peace. Christians served at the courts of caliphs. John of Damascus, one of the great teachers of the church, held a high post under the caliph, as his father had, before he became a monk near Jerusalem.",
+              "sources": [
+                "ct-damascus",
+                "vatican-damascus"
+              ]
+            },
+            {
+              "text": "There were long years of peace, and there were persecutions. In Egypt the one was broken again and again by the other.",
+              "sources": [
+                "wcc-coptic"
+              ]
+            },
+            {
+              "text": "Not all the harm came from Muslims. When crusaders from the West took Jerusalem in 1099, it was a blow for the Greek Orthodox church there. It was the Muslim ruler Saladin who later gave that church its rights back.",
+              "sources": [
+                "wcc-jerusalem-patriarchate"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "1915",
+          "photo": "lebanon/beirut-greek-orthodox",
+          "passages": [
+            {
+              "text": "In 1915 the killing and driving out of the Armenians began in the Ottoman empire. Survivors fled across the Middle East, and to Europe and America. In 1930 the head of one of their two great centres settled at Antelias in Lebanon.",
+              "sources": [
+                "wcc-cilicia",
+                "wcc-etchmiadzin"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Iraq and Syria: the great leaving",
+          "photo": "syria/st-simeon-church-arches",
+          "passages": [
+            {
+              "text": "In 2008 a Chaldean bishop in Baghdad said that the number of Christians in Iraq might have been cut in half in five years of war, to about 600,000. Some had been told to convert, to leave or to die. Most went to Syria and Jordan.",
+              "sources": [
+                "pew-iraq-2008"
+              ]
+            },
+            {
+              "text": "Then war came to Syria too. Pew estimates that Christians were 8.6% of its people in 2010 and 3.8% in 2020.",
+              "sources": [
+                "pew-composition"
+              ]
+            },
+            {
+              "text": "How many are left there now? Open Doors thinks about 300,000. A British government report in 2026 gave a range of 300,000 to 579,000. Nobody has been able to count.",
+              "sources": [
+                "od-syria",
+                "syriacpress-numbers"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Egypt: grief, and something else",
+          "photo": "egypt/cairo-cave-church",
+          "passages": [
+            {
+              "text": "In January 2011 a bomb killed 23 worshippers in Alexandria. In 2015 fighters of the group called Islamic State killed 21 Christians on a beach in Libya, 20 of them Egyptian and one from Ghana. The Coptic Church keeps their feast on 15 February, and the Catholic Church has added them to its list of martyrs.",
+              "sources": [
+                "hrw-egypt-2016",
+                "vn-libya-martyrs"
+              ]
+            },
+            {
+              "text": "On a hill in Cairo, among families who live by sorting the city’s rubbish, there are six churches in caves. The first, from 1990, has seats for 3,000.",
+              "sources": [
+                "ct-samaan"
+              ]
+            },
+            {
+              "text": "And in the desert there are monks again. The World Council of Churches’ page counts more than 1,000 of them, in twenty monasteries.",
+              "sources": [
+                "wcc-coptic"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Lebanon: living next door",
+          "photo": "lebanon/beirut-cathedral-and-mosque",
+          "passages": [
+            {
+              "text": "In no other country of the region do Christians make up so large a share. In Beirut a cathedral and a great mosque stand side by side.",
+              "sources": [
+                "wcc-lebanon",
+                "pew-mena-2020",
+                "vatican-beirut-2025"
+              ]
+            },
+            {
+              "text": "When Pope Leo XIV came there in December 2025, he said that the people of Lebanon are a reminder that fear and prejudice do not have the last word, and that Christians, Muslims, Druze and others can build a country together.",
+              "sources": [
+                "vatican-beirut-2025"
+              ]
+            },
+            {
+              "text": "It is not simple. A civil war lasted from 1975 to 1990, and in December 2026 some 400,000 people in the south were still away from their homes.",
+              "sources": [
+                "wcc-lebanon",
+                "vatican-news-lebanon-christmas"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Holy Land",
+          "photo": "israel/palm-sunday-church-holy-sepulchre-jerusalem",
+          "passages": [
+            {
+              "text": "Christians in Jerusalem trace their church to the first believers, and to James, their first bishop. In 1997 there were about 175,000 Christians in the Holy Land, fewer than two in every hundred people.",
+              "sources": [
+                "wcc-jerusalem-patriarchate",
+                "vatican-jerusalem-1997"
+              ]
+            },
+            {
+              "text": "For two years, during the war in Gaza, Bethlehem put up no Christmas tree and held no festivities. In December 2025 they came back.",
+              "sources": [
+                "vn-bethlehem-2025"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Fewer, or more?",
+          "passages": [
+            {
+              "text": "Both. Between 1900 and 2010 the number of Christians in the region grew from 1.6 million to 7.5 million. But everyone else grew faster, and so their share fell from 10% to 5%.",
+              "sources": [
+                "pew-mena-2014"
+              ]
+            },
+            {
+              "text": "Pew’s newer figures cover a wider region, with North Africa and the Gulf. In 2020 there were 13 million Christians in it, about 3% of the people. By 2070 there could be 18 million, and yet their share would fall to 2.3%.",
+              "sources": [
+                "pew-mena-2020",
+                "pew-mena-2026"
+              ]
+            },
+            {
+              "text": "Why? Christian families here have fewer children than Muslim ones, and have been more likely to move away.",
+              "sources": [
+                "pew-mena-2014",
+                "pew-mena-2026"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Christians in the wider region, in millions",
+            "unit": "million",
+            "rows": [
+              [
+                "2020",
+                13
+              ],
+              [
+                "2070, if present trends go on",
+                18
+              ]
+            ],
+            "source": "pew-mena-2026"
+          }
+        },
+        {
+          "title": "The newest Christians",
+          "passages": [
+            {
+              "text": "One change surprises people. Many Christians are now moving into the region, not out of it. They come to work in the Gulf from countries such as India. In Qatar about 13% of the people are Christians.",
+              "sources": [
+                "pew-mena-2026",
+                "pew-mena-2020"
+              ]
+            },
+            {
+              "text": "Pew expects that by 2070 more Christians will have moved into the region than out of it.",
+              "sources": [
+                "pew-mena-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How to think about them",
+          "photo": "lebanon/worshippers-in-the-north",
+          "passages": [
+            {
+              "text": "Do not speak of them as a museum. They teach children, take part in politics, and have helped to make the countries they live in.",
+              "sources": [
+                "wcc-lebanon",
+                "wcc-syria-synod"
+              ]
+            },
+            {
+              "text": "And listen to how they speak of themselves. Christians in the Middle East, Patriarch John X of Antioch has said, must move from survivors to peacemakers.",
+              "sources": [
+                "wcc-syria"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

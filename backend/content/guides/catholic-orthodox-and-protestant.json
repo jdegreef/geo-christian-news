@@ -1,0 +1,362 @@
+{
+  "kind": "compare",
+  "photo": "home/north-macedonia-kaneo",
+  "languages": {
+    "en": {
+      "title": "Catholic, Orthodox and Protestant, side by side",
+      "summary": "The three largest families of Christians, compared fairly: who leads, what they teach, and what you would see on a Sunday.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "What they hold together",
+          "passages": [
+            {
+              "text": "All three believe in one God, Father, Son and Holy Spirit. All three keep the creed that began at Nicaea in 325, and believe that Jesus is truly God and truly human.",
+              "sources": [
+                "vatican-nicaea",
+                "ct-chalcedon"
+              ]
+            },
+            {
+              "text": "All three baptise with water, read the same four gospels, and share a meal of bread and wine because Jesus told his followers to. What follows is about differences, and the differences rest on a great deal that is shared.",
+              "sources": [
+                "wcc-catholic-family",
+                "wcc-eastern-orthodox",
+                "wcc-lutheran-family",
+                "wcc-anglican-family"
+              ]
+            },
+            {
+              "text": "The word Orthodox here means the Eastern Orthodox. There is a second Orthodox family, with its own history. Protestant is not one church but many, so where Protestants differ among themselves we say so.",
+              "sources": [
+                "wcc-oriental-orthodox",
+                "pew-traditions-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "Catholic",
+              "Orthodox",
+              "Protestant"
+            ],
+            "rows": [
+              {
+                "name": "How it is held together",
+                "cells": [
+                  {
+                    "text": "One worldwide church, in communion with the Pope",
+                    "sources": [
+                      "wcc-catholic-family"
+                    ]
+                  },
+                  {
+                    "text": "Churches that govern themselves and share one faith and worship",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "Many separate churches and families of churches",
+                    "sources": [
+                      "pew-traditions-2011"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "Bishops, with the Pope as successor of the apostle Peter",
+                    "sources": [
+                      "catechism-bishops"
+                    ]
+                  },
+                  {
+                    "text": "Bishops. The Patriarch of Constantinople is first among equals",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "It varies: bishops, elected elders, or the local congregation",
+                    "sources": [
+                      "wcc-anglican-family",
+                      "wcc-reformed-family",
+                      "wcc-baptist-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "What has the last word",
+                "cells": [
+                  {
+                    "text": "Scripture and Tradition together, taught by the bishops with the Pope",
+                    "sources": [
+                      "wcc-catholic-family"
+                    ]
+                  },
+                  {
+                    "text": "The faith of the seven early councils, handed on in the church’s life and worship",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "The Bible",
+                    "sources": [
+                      "pew-traditions-2011"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Sacraments",
+                "cells": [
+                  {
+                    "text": "Seven",
+                    "sources": [
+                      "catechism-sacraments"
+                    ]
+                  },
+                  {
+                    "text": "Seven, though other actions are seen as sacramental too",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "Usually two: baptism and communion",
+                    "sources": [
+                      "wcc-lutheran-family",
+                      "wcc-anglican-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "The bread and wine",
+                "cells": [
+                  {
+                    "text": "They become the body and blood of Christ",
+                    "sources": [
+                      "catechism-eucharist"
+                    ]
+                  },
+                  {
+                    "text": "They become the body and blood of Christ",
+                    "sources": [
+                      "orthodox-visit"
+                    ]
+                  },
+                  {
+                    "text": "It varies. Lutherans say that Christ is truly there. Zwingli saw a memorial of his death",
+                    "sources": [
+                      "ct-zwingli"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who is baptised",
+                "cells": [
+                  {
+                    "text": "Usually babies. Adults are prepared over time",
+                    "sources": [
+                      "catechism-baptism"
+                    ]
+                  },
+                  {
+                    "text": "Babies too, by full immersion. They are given communion straight away",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "It varies. Baptists and Mennonites baptise only those old enough to believe",
+                    "sources": [
+                      "wcc-baptist-family",
+                      "wcc-moravian-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Mary and the saints",
+                "cells": [
+                  {
+                    "text": "Honoured, and asked for their prayers",
+                    "sources": [
+                      "catechism-mary",
+                      "catechism-saints"
+                    ]
+                  },
+                  {
+                    "text": "Mary is honoured as Mother of God, and the saints are asked for their prayers",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "The Reformation in Zurich took their images out of the churches",
+                    "sources": [
+                      "ct-zwingli"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Can priests or ministers marry?",
+                "cells": [
+                  {
+                    "text": "Not as a rule in the Latin church",
+                    "sources": [
+                      "wcc-catholic-family"
+                    ]
+                  },
+                  {
+                    "text": "Many parish priests are married. Bishops come from among the monks",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "Yes. Luther and Zwingli both did",
+                    "sources": [
+                      "ct-luther-people",
+                      "ct-zwingli"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "What you will notice first",
+                "cells": [
+                  {
+                    "text": "The altar, where Mass is celebrated",
+                    "sources": [
+                      "catechism-eucharist"
+                    ]
+                  },
+                  {
+                    "text": "Icons on every side, and a screen of them before the altar",
+                    "sources": [
+                      "orthodox-visit"
+                    ]
+                  },
+                  {
+                    "text": "In many churches, the pulpit and the open Bible",
+                    "sources": [
+                      "wcc-reformed-family"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Where the differences came from",
+          "photo": "archive/martin-luther",
+          "passages": [
+            {
+              "text": "East and West grew apart slowly. Two questions did the most harm: how much authority the Pope has, and whether the West was right to add words to the creed. The usual date for the break is 1054, though people at the time hardly noticed it.",
+              "sources": [
+                "ct-schism",
+                "wcc-orthodoxy-dictionary"
+              ]
+            },
+            {
+              "text": "In the 1500s the West itself divided. Martin Luther taught that God’s forgiveness is a gift, received by faith, and that Scripture stands above popes and councils.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Is that still what divides them?",
+          "photo": "archive/patriarch-athenagoras",
+          "passages": [
+            {
+              "text": "Less than it was. In 1965 the Pope and the Patriarch of Constantinople took the condemnations of 1054 out of the memory of their churches.",
+              "sources": [
+                "vatican-1054"
+              ]
+            },
+            {
+              "text": "In 1999 Catholics and Lutherans said together that people are accepted by God through grace, in faith, and not because of anything they have done. Methodists, Anglicans and Reformed churches have since put their names to it.",
+              "sources": [
+                "lwf-jddj-2019"
+              ]
+            },
+            {
+              "text": "Even so, the three families do not share one communion table. That is the plainest sign of what is still broken.",
+              "sources": [
+                "vatican-lund",
+                "orthodox-visit"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How many there are",
+          "passages": [
+            {
+              "text": "The best count that covers the whole world is from 2010. Pew Research Center put about half of all Christians in the Catholic Church, 37% in Protestant churches in a broad sense, and 12% in Orthodox churches of both families.",
+              "sources": [
+                "pew-traditions-2011"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Share of all Christians, 2010",
+            "unit": "%",
+            "rows": [
+              [
+                "Catholic",
+                50
+              ],
+              [
+                "Protestant, in a broad sense",
+                37
+              ],
+              [
+                "Orthodox, both families",
+                12
+              ],
+              [
+                "Others",
+                1
+              ]
+            ],
+            "source": "pew-traditions-2011"
+          }
+        },
+        {
+          "title": "If you go to visit",
+          "photo": "home/canada-easter-candles",
+          "passages": [
+            {
+              "text": "Visitors are welcome to watch and pray in all three. The question that causes embarrassment is communion. In an Orthodox church only Orthodox Christians receive it, but at the end everyone is offered blessed bread.",
+              "sources": [
+                "orthodox-visit"
+              ]
+            },
+            {
+              "text": "Catholics and Lutherans do not yet share communion either. Elsewhere it varies from church to church. If you do not know, ask someone before the service begins. People are usually glad to be asked.",
+              "sources": [
+                "vatican-lund"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

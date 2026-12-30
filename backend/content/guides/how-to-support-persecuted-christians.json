@@ -1,0 +1,232 @@
+{
+  "kind": "practical",
+  "photo": "archive/leipzig-nikolaikirche",
+  "languages": {
+    "en": {
+      "title": "How to support persecuted Christians",
+      "summary": "What helps, what does harm, and how to tell a good report from a bad one.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "Remember them",
+          "photo": "archive/carthage-amphitheatre",
+          "passages": [
+            {
+              "text": "“Remember those in prison, as if you were in prison with them,” says the letter to the Hebrews. It is where this guide begins.",
+              "sources": [
+                "owb"
+              ]
+            },
+            {
+              "text": "Open Doors, a charity that works with persecuted Christians, says that more than 388 million face high levels of persecution and discrimination. That is one in seven.",
+              "sources": [
+                "open-doors-list-2026"
+              ]
+            },
+            {
+              "text": "It does not always mean violence. It can be a job lost, a place at university refused, property taken away, or a church that is told to register and then refused when it tries.",
+              "sources": [
+                "open-doors-list-2026",
+                "chi-persecution-seeing"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Five things that help",
+          "passages": [
+            {
+              "name": "Pray, and do it regularly",
+              "text": "Churches in many countries keep an International Day of Prayer for the Persecuted Church on the first two Sundays of November. Use prayers that the churches themselves have asked for.",
+              "sources": [
+                "ct-pray-persecuted"
+              ]
+            },
+            {
+              "name": "Tell them they are not alone",
+              "text": "A man in East Africa came to faith through a Bible study group. Other Christians in the area turned on the group. Families cut them off, and some were beaten and killed. Then visitors came from Open Doors, of whom he had never heard, with a simple message: you are not alone. He now works for them himself.",
+              "sources": [
+                "ct-open-doors-facts"
+              ]
+            },
+            {
+              "name": "Give, through people who are already there",
+              "text": "Give through a group that works with local churches, and ask respected Christians in that country about it. Our guide to choosing a mission partner has the questions to put.",
+              "sources": [
+                "mn-lessons",
+                "own-advice"
+              ]
+            },
+            {
+              "name": "Speak up",
+              "text": "Write to your member of parliament about a law or a named prisoner whose case is already public. Speak for people of other faiths too. In 2023 Muslims were harassed in 143 countries, and Christians in 165.",
+              "sources": [
+                "pew-harassment-2023",
+                "own-advice"
+              ]
+            },
+            {
+              "name": "Welcome the ones who have had to leave",
+              "text": "Some of them live in your town. For them, a church that knows their name may be the best help of all.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How to judge a report",
+          "photo": "home/vietnam-mass",
+          "passages": [
+            {
+              "text": "Stories of persecution travel fast, and some are wrong. False ones do harm, because people then stop believing the true ones. Ask these questions before you pass one on.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ],
+          "table": {
+            "columns": [
+              "Ask",
+              "A good sign"
+            ],
+            "rows": [
+              {
+                "name": "Who says so?",
+                "cells": [
+                  {
+                    "text": "Who saw it, and who checked it?",
+                    "sources": [
+                      "own-advice"
+                    ]
+                  },
+                  {
+                    "text": "Someone has compared several accounts. Open Doors says that it asks many people in each country, church leaders among them, and does not rely on one or two.",
+                    "sources": [
+                      "ct-open-doors-facts"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Was it about faith?",
+                "cells": [
+                  {
+                    "text": "Were these people attacked because they are Christians, or was it about land, money or politics?",
+                    "sources": [
+                      "own-advice"
+                    ]
+                  },
+                  {
+                    "text": "The report says when the reasons were mixed. They often are.",
+                    "sources": [
+                      "vn-open-doors-2026",
+                      "chi-persecution-seeing"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Are others suffering too?",
+                "cells": [
+                  {
+                    "text": "Were people of other faiths hurt in the same attacks?",
+                    "sources": [
+                      "own-advice"
+                    ]
+                  },
+                  {
+                    "text": "The report mentions them. In Nigeria Muslims are killed as well as Christians.",
+                    "sources": [
+                      "ru-open-doors-2026"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "When?",
+                "cells": [
+                  {
+                    "text": "Is there a date? Could the photo be an old one?",
+                    "sources": [
+                      "own-advice"
+                    ]
+                  },
+                  {
+                    "text": "There is a date, but no name of anyone still in danger.",
+                    "sources": [
+                      "own-advice"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How do they count?",
+                "cells": [
+                  {
+                    "text": "What does a large number include?",
+                    "sources": [
+                      "own-advice"
+                    ]
+                  },
+                  {
+                    "text": "The source explains its method. Pew counts countries where there is harassment, and Open Doors scores pressure and violence. They are different questions, with different answers.",
+                    "sources": [
+                      "pew-harassment-2023",
+                      "open-doors-list-2026"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "What can do harm",
+          "passages": [
+            {
+              "name": "Naming people",
+              "text": "Never publish the name, the face or the village of someone at risk, even to ask for prayer. Careful writers change the names, or leave them out.",
+              "sources": [
+                "ct-pray-persecuted",
+                "ct-open-doors-facts"
+              ]
+            },
+            {
+              "name": "Hating their neighbours",
+              "text": "Do not blame a whole nation or a whole faith. In northern Mozambique, thousands of Christians fled from Islamic State fighters, and moderate Muslims fled with them.",
+              "sources": [
+                "ct-open-doors-facts"
+              ]
+            },
+            {
+              "name": "Making heroes of them",
+              "text": "They are ordinary people, and some of them are worn out. They need company and care as well as praise.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What they give us",
+          "photo": "archive/janani-luwum-westminster",
+          "passages": [
+            {
+              "text": "It does not go only one way. The man in East Africa says that hearing so much suffering can leave him bruised. He also says that people’s courage keeps him going.",
+              "sources": [
+                "ct-open-doors-facts"
+              ]
+            },
+            {
+              "text": "Ask what the church there would like to teach yours.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

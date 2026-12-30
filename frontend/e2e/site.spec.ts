@@ -101,7 +101,14 @@ test('search engines may list the finished countries and nothing else', async ({
 	const hidden = ['uganda', 'uganda/history', 'kenya/children', 'kenya/pack', 'kenya/share'];
 	const lists = ['countries', 'compare', 'pray', 'facts', 'mission-moment', 'children', 'news'];
 	const tools = ['ask', 'follow', 'church-map?c=kenya', 'report'];
-	const read = ['guides', 'guides/orthodox', 'articles', 'articles/frumentius', 'topics'];
+	const read = [
+		'guides',
+		'guides/orthodox',
+		'guides/the-church-in-china',
+		'articles',
+		'articles/frumentius',
+		'topics'
+	];
 	const learn = ['learn', 'learn/thirty-days', 'learn/thirty-days/1', 'learn/one-church/print'];
 	const play = ['learn/reading', 'learn/quizzes/who-am-i', 'learn/family/word-search'];
 	const stories = ['family-tree', 'guides/great-revivals'];
