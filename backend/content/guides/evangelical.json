@@ -8,6 +8,71 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "Evangelical Christians"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "In the Reformation, as a word. As a movement, in the revivals of the 1700s",
+                    "sources": [
+                      "wcc-evangelical-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "More than 285 million in 2010, as an estimate",
+                    "sources": [
+                      "pew-movements-2011"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "No one. National alliances link many of them",
+                    "sources": [
+                      "wcc-wea"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "At its heart",
+                "cells": [
+                  {
+                    "text": "A personal turning to Christ, the Bible, and telling others",
+                    "sources": [
+                      "pew-movements-2011"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Where you find them",
+                "cells": [
+                  {
+                    "text": "In many Protestant churches, and in churches of their own",
+                    "sources": [
+                      "pew-movements-2011"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What evangelicals believe",
           "passages": [
             {
@@ -20,6 +85,52 @@
               "text": "Evangelical is not the name of one church. Evangelicals may be Anglican, Baptist, Methodist, Presbyterian or Pentecostal, or belong to churches of their own.",
               "sources": [
                 "pew-movements-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "One evangelical church, through the week",
+          "passages": [
+            {
+              "name": "Nine services",
+              "when": "Cairo, Egypt",
+              "photo": "egypt/cairo-kasr-el-dobara-church",
+              "text": "A visitor wrote about Kasr El Dobara in 2026. About 12,000 people come to its services in a week, and more follow them on screens in places where churches are tightly restricted.",
+              "sources": [
+                "biola-kasr-el-dobara"
+              ]
+            },
+            {
+              "name": "Small groups",
+              "when": "In people’s homes",
+              "text": "Its pastor puts these first. Without them, he says, a church will not grow or have true disciples.",
+              "sources": [
+                "biola-kasr-el-dobara"
+              ]
+            },
+            {
+              "name": "Prayer",
+              "when": "For days on end",
+              "text": "The church had just spent 21 days praying together.",
+              "sources": [
+                "biola-kasr-el-dobara"
+              ]
+            },
+            {
+              "name": "Giving and going",
+              "when": "Mission",
+              "text": "It gives 30% of its income to mission.",
+              "sources": [
+                "biola-kasr-el-dobara"
+              ]
+            },
+            {
+              "name": "An open door",
+              "when": "The revolution of 2011",
+              "text": "The church took in injured protesters and people who needed shelter.",
+              "sources": [
+                "ct-kasr-el-dobara"
               ]
             }
           ]
@@ -43,7 +154,7 @@
         },
         {
           "title": "Where they live today",
-          "photo": "egypt/cairo-kasr-el-dobara-church",
+          "photo": "united-kingdom/bristol-first-born-church",
           "passages": [
             {
               "text": "One estimate for 2010 counted more than 285 million evangelicals. About 38% lived in sub-Saharan Africa, 33% in the Americas and 21% in Asia and the Pacific. Many are also Pentecostal, so the two totals should not be added together.",
@@ -57,7 +168,26 @@
                 "wcc-evangelical-family"
               ]
             }
-          ]
+          ],
+          "chart": {
+            "title": "Where evangelicals live, 2010",
+            "unit": "%",
+            "source": "pew-movements-2011",
+            "rows": [
+              [
+                "Sub-Saharan Africa",
+                38
+              ],
+              [
+                "Americas",
+                33
+              ],
+              [
+                "Asia and the Pacific",
+                21
+              ]
+            ]
+          }
         },
         {
           "title": "With other Christians",

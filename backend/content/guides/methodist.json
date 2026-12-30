@@ -8,6 +8,73 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "Methodist churches"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "In England in the 1700s, with John and Charles Wesley",
+                    "sources": [
+                      "wcc-methodist-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "40 million, says the World Methodist Council",
+                    "sources": [
+                      "wcc-wmc"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "A central organisation, on a pattern set by John Wesley",
+                    "sources": [
+                      "wcc-methodist-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Known for",
+                "cells": [
+                  {
+                    "text": "Hymns, small groups and practical help",
+                    "sources": [
+                      "ct-charles-wesley",
+                      "ct-wesley"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Sets it apart",
+                "cells": [
+                  {
+                    "text": "Grace is open to everyone, and love can fill a whole life",
+                    "sources": [
+                      "wcc-methodist-family",
+                      "ct-wesley"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What Methodists believe",
           "passages": [
             {
@@ -32,6 +99,55 @@
               "text": "From the beginning Methodists met in small weekly classes to share their experience and to encourage one another.",
               "sources": [
                 "wcc-methodist-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Four things to look for",
+          "passages": [
+            {
+              "name": "Singing",
+              "when": "Every service",
+              "photo": "gambia/trinity-methodist-church-serrekunda",
+              "text": "Charles Wesley wrote about ten lines of verse a day for 50 years, most of it for Methodist meetings. One person who heard the early Methodists sing called it the most beautiful sound he knew.",
+              "sources": [
+                "ct-charles-wesley"
+              ]
+            },
+            {
+              "name": "A small group",
+              "when": "In the week",
+              "photo": "archive/new-room-bristol-inside",
+              "text": "Wesley put his followers in classes of about a dozen. They met each week to pray, to ask how each of them was, and to collect money for the poor. A woman or a man could lead.",
+              "sources": [
+                "ct-wesley"
+              ]
+            },
+            {
+              "name": "A sermon for everyone",
+              "when": "Indoors or out",
+              "photo": "united-states/signal-mountain-methodist-preacher",
+              "text": "In 1739 John Wesley stood on a small rise near Bristol and preached to about 3,000 people. He had once thought it nearly a sin to save souls outside a church.",
+              "sources": [
+                "ct-wesley",
+                "wesley-fields"
+              ]
+            },
+            {
+              "name": "Something to do",
+              "when": "On Monday",
+              "photo": "fiji/lautoka-methodist-church",
+              "text": "Methodists speak of holiness that is personal and social. What you believe should change how you live, and how your neighbour lives too.",
+              "sources": [
+                "wcc-methodist-family"
+              ]
+            },
+            {
+              "name": "If you visit",
+              "text": "Sing, even if you cannot. In most Methodist churches you will be welcome at communion as well.",
+              "sources": [
+                "own-advice"
               ]
             }
           ]
@@ -66,7 +182,37 @@
                 "wcc-wmc"
               ]
             }
-          ]
+          ],
+          "map": {
+            "title": "Some countries with a Methodist church in the World Council of Churches",
+            "source": "wcc-methodist-family",
+            "countries": [
+              "united-states",
+              "united-kingdom",
+              "ireland",
+              "ghana",
+              "nigeria",
+              "sierra-leone",
+              "togo",
+              "benin",
+              "ivory-coast",
+              "kenya",
+              "zimbabwe",
+              "south-africa",
+              "india",
+              "sri-lanka",
+              "malaysia",
+              "singapore",
+              "south-korea",
+              "philippines",
+              "fiji",
+              "tonga",
+              "samoa",
+              "brazil",
+              "chile",
+              "mexico"
+            ]
+          }
         },
         {
           "title": "With other Christians",

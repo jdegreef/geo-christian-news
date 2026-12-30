@@ -8,6 +8,71 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "Reformed and Presbyterian churches"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "In Switzerland and France in the 1500s",
+                    "sources": [
+                      "wcc-reformed-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "80 million, in the World Communion of Reformed Churches",
+                    "sources": [
+                      "wcc-wcrc"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "Ministers and elected elders, in councils",
+                    "sources": [
+                      "wcc-reformed-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Main service",
+                "cells": [
+                  {
+                    "text": "Bible reading and a sermon, simple and orderly",
+                    "sources": [
+                      "wcc-reformed-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Communion",
+                "cells": [
+                  {
+                    "text": "More often monthly than weekly",
+                    "sources": [
+                      "wcc-reformed-family"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What Reformed Christians believe",
           "passages": [
             {
@@ -43,6 +108,55 @@
           ]
         },
         {
+          "title": "Inside one Presbyterian church",
+          "passages": [
+            {
+              "name": "Sorry, and forgiven",
+              "when": "Near the start",
+              "photo": "new-zealand/kaikoura-presbyterian",
+              "text": "Saint John’s in the City is in Wellington, New Zealand. When its people have confessed their sins, nobody pleads for pardon. The minister tells them that they have it already. The picture is of a sister church in Kaikōura.",
+              "sources": [
+                "cal-redding"
+              ]
+            },
+            {
+              "name": "The sermon",
+              "when": "The centre",
+              "photo": "malawi/thondwe-church-inside",
+              "text": "Reformed churches put the word of God in the middle. You can see it in the building, where the pulpit is often easier to find than the table.",
+              "sources": [
+                "wcc-reformed-family",
+                "own-advice"
+              ]
+            },
+            {
+              "name": "Prayers for others",
+              "when": "Not a performance",
+              "photo": "taiwan/gathering-dounan-presbyterian-church",
+              "text": "Those who lead the prayers at Saint John’s need not think of everything. Christ is already praying, their minister says, and the church joins in.",
+              "sources": [
+                "cal-redding"
+              ]
+            },
+            {
+              "name": "Communion in the pews",
+              "when": "Once a month",
+              "photo": "zimbabwe/bulawayo-communion-table",
+              "text": "Elders spend hours filling tiny cups, which are passed along the rows on trays. The church used to do this four times a year, and moved to once a month. Sometimes people come forward instead, and dip the bread in a cup. The picture is from a church in Bulawayo.",
+              "sources": [
+                "cal-redding"
+              ]
+            },
+            {
+              "name": "If you visit",
+              "text": "Most Reformed churches are glad to share communion with any Christian. The sermon may be the longest part, so bring a Bible and follow along.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
           "title": "Where they came from",
           "photo": "switzerland/zurich-grossmunster",
           "passages": [
@@ -71,7 +185,29 @@
                 "wcc-reformed-family"
               ]
             }
-          ]
+          ],
+          "map": {
+            "title": "Some countries with a Reformed church in the World Council of Churches",
+            "source": "wcc-reformed-family",
+            "countries": [
+              "united-kingdom",
+              "indonesia",
+              "madagascar",
+              "cameroon",
+              "congo",
+              "dr-congo",
+              "malawi",
+              "ghana",
+              "togo",
+              "lesotho",
+              "egypt",
+              "syria",
+              "lebanon",
+              "brazil",
+              "czechia",
+              "angola"
+            ]
+          }
         },
         {
           "title": "With other Christians",

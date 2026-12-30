@@ -50,6 +50,7 @@ const PAGES = [
 	'/great-churches',
 	'/guides',
 	'/guides/church-of-the-east',
+	'/guides/catholic',
 	'/guides/martyrs-and-witnesses',
 	'/guides/mission-trips',
 	'/guides/how-the-bible-reached-us',
