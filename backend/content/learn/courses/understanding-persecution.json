@@ -1,0 +1,1009 @@
+{
+  "kind": "course",
+  "order": 5,
+  "photo": "egypt/cairo-st-marks-cathedral",
+  "languages": {
+    "en": {
+      "title": "Understanding persecution",
+      "summary": "What Christians under pressure live with, what the numbers mean, and how to pray and help without doing harm. Six parts.",
+      "how": [
+        "Take the parts in order. Each one takes about 15 minutes alone, or an hour with a group.",
+        "The course is written for adults. It describes violence plainly but briefly. Read a part yourself before you share it with young people.",
+        "Leading a group? Read the leader’s notes before the first meeting. Someone in the room may know this at first hand."
+      ],
+      "quiz": {
+        "key": "understanding-persecution",
+        "order": 5,
+        "title": "Understanding persecution",
+        "summary": "Eighteen questions from the six-part course."
+      },
+      "lessons": [
+        {
+          "title": "What do we mean by persecution?",
+          "summary": "The word covers a great deal, from an insult at school to a prison camp. It helps to be clear.",
+          "photo": "archive/carthage-amphitheatre",
+          "aim": "To know what persecution is and is not, and to learn what freedom of religion means.",
+          "verse": "Keep in mind those in prison, as if you were in chains alongside them, and those who are being ill-treated, since you also live in a body.",
+          "verse_ref": "Hebrews 13:3",
+          "read": "John 15:18–27",
+          "welcome": "What comes into your mind when you hear the word persecution?",
+          "passages": [
+            {
+              "heading": "Blows and pressure",
+              "text": "Persecution means making people suffer because of what they believe. It can be violent. More often it is pressure: a family that throws out a daughter, a boss who will not hire, a law that forbids a meeting. Open Doors, a charity that works with persecuted Christians, scores both. It looks at violence, and at pressure in private, family, community, national and church life.",
+              "sources": [
+                "open-doors-list-2026"
+              ]
+            },
+            {
+              "text": "It is easy to use the word too loosely. An unkind joke hurts, but it is a different thing from a prison cell. If we use one word for both, those who lose their freedom or their lives are harder to hear.",
+              "sources": [
+                "open-doors-list-2026"
+              ]
+            },
+            {
+              "heading": "A promise the world made",
+              "text": "In 1948 the nations of the world agreed on a Universal Declaration of Human Rights. Article 18 says that everyone has the right to freedom of thought, conscience and religion. That includes the right to change your religion, and to live it out in worship, teaching and practice, alone or with others.",
+              "sources": [
+                "un-human-rights"
+              ]
+            },
+            {
+              "heading": "Words on paper",
+              "text": "Many countries have not kept it. In 2023 at least 45 limited people’s freedom to change their religion, and 43 banned some religious group. 85 gave special favour to one religion. Yet the constitutions of 147 promised freedom of religion in some form.",
+              "sources": [
+                "pew-restrictions-summary"
+              ]
+            },
+            {
+              "heading": "A lesson for the church",
+              "photo": "archive/vatican-council",
+              "text": "Christians were slow to learn this too. For centuries many churches thought that rulers should defend the true faith by force. In 1965 the Second Vatican Council declared that nobody should be made to act against their beliefs, and that this belongs to the dignity of every person.",
+              "sources": [
+                "vatican-religious-freedom"
+              ]
+            },
+            {
+              "text": "So this freedom is for everybody. A Christian who asks for it is asking for a Muslim neighbour too, and for a friend who believes in nothing.",
+              "sources": [
+                "un-human-rights",
+                "vatican-religious-freedom"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1948",
+              "text": "The Universal Declaration of Human Rights",
+              "source": "un-human-rights"
+            },
+            {
+              "when": "1965",
+              "text": "The Second Vatican Council speaks for religious freedom",
+              "source": "vatican-religious-freedom"
+            },
+            {
+              "when": "2023",
+              "text": "At least 45 countries limit the freedom to change religion",
+              "source": "pew-restrictions-summary"
+            }
+          ],
+          "places": [
+            {
+              "name": "Paris, where the Declaration was adopted",
+              "at": [
+                48.86,
+                2.35
+              ]
+            },
+            {
+              "name": "Rome",
+              "at": [
+                41.9,
+                12.5
+              ]
+            }
+          ],
+          "words": [
+            "persecution",
+            "religious-freedom",
+            "council",
+            "conversion"
+          ],
+          "points": [
+            "Persecution can be violence, and it can be steady pressure.",
+            "Freedom of religion includes the right to change your faith.",
+            "It is a freedom for everybody, or it is not freedom."
+          ],
+          "questions": [
+            "Where would you draw the line between being teased and being persecuted?",
+            "Hebrews tells us to keep prisoners in mind as if we were in chains beside them. What would change if we did?",
+            "Why might a country promise freedom in its constitution and refuse it in practice?",
+            "Is there anyone near you who is not free to follow their faith? What faith is it?"
+          ],
+          "prayers": [
+            "Father, open my eyes to people who suffer for their faith, and make me careful with my words."
+          ],
+          "action": "Read Article 18 of the Universal Declaration this week. It is only one sentence long.",
+          "leader": [
+            "Someone in your group may have lived through this. Ask them in private beforehand whether they want to speak, and what they want left out.",
+            "Never record this meeting or post pictures of it if such a person is there.",
+            "Do not let the group compare pains. All of them matter, and they are not all the same."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What two things does Open Doors score in each country?",
+              "answers": [
+                "Money and buildings",
+                "Violence and pressure",
+                "Prayers and hymns",
+                "Schools and hospitals"
+              ],
+              "answer": 1,
+              "reply": "The pressure is measured in private, family, community, national and church life.",
+              "source": "open-doors-list-2026"
+            },
+            {
+              "question": "What does Article 18 of the Universal Declaration protect?",
+              "answers": [
+                "Only worship in church",
+                "Only the largest religion in a land",
+                "Church buildings",
+                "Freedom of thought, conscience and religion"
+              ],
+              "answer": 3,
+              "reply": "It includes the freedom to change your religion.",
+              "source": "un-human-rights"
+            },
+            {
+              "question": "How many countries limited the freedom to change religion in 2023?",
+              "answers": [
+                "At least 45",
+                "None",
+                "Two",
+                "All of them"
+              ],
+              "answer": 0,
+              "reply": "Pew found that 43 also banned some religious group.",
+              "source": "pew-restrictions-summary"
+            }
+          ]
+        },
+        {
+          "title": "How many, and how do we know?",
+          "summary": "You will hear big numbers. They matter, and so does the way they are counted.",
+          "photo": "nigeria/abeokuta-st-peters",
+          "aim": "To read the best known figures with care, so that we can repeat them truthfully.",
+          "verse": "The first to state a case sounds right, until the other side comes and asks questions.",
+          "verse_ref": "Proverbs 18:17",
+          "read": "Proverbs 18:13–17",
+          "welcome": "Have you ever passed on a story and then found that it was not true?",
+          "passages": [
+            {
+              "heading": "One in seven",
+              "text": "Open Doors says that more than 388 million Christians face high levels of persecution and discrimination. That is one in seven of all Christians, one in five in Africa and two in five in Asia. It does not mean that 388 million people have been attacked. Most of them live with pressure.",
+              "sources": [
+                "open-doors-list-2026"
+              ]
+            },
+            {
+              "photo": "nigeria/lagos-holy-cross",
+              "text": "For its 2026 list Open Doors recorded 4,849 Christians killed for their faith in a year. Of these, 3,490 were in Nigeria. More than 224,000 were forced from their homes. These are the deaths it could record.",
+              "sources": [
+                "vn-open-doors-2026",
+                "open-doors-trends-2026"
+              ]
+            },
+            {
+              "heading": "Faith, land and guns",
+              "text": "Causes are often mixed. In Plateau State in Nigeria, farming communities are mostly Christian and herding communities mostly Muslim. They quarrel over land, and people are killed for the side they are on. Muslims have died in large numbers too. Some church leaders speak of genocide, and others point to land and to killers who are never punished.",
+              "sources": [
+                "hrw-nigeria-2013",
+                "ct-plateau-2023",
+                "vn-plateau-2023"
+              ]
+            },
+            {
+              "heading": "Another way to measure",
+              "text": "Pew Research Center measures something else. It does not count people. It asks in how many countries a group is harassed at all, from insults to killings. In 2023 the answer for Christians was 165, and for Muslims 143. These are the world’s two largest religious groups, and they live in more places than others do.",
+              "sources": [
+                "pew-harassment-2023"
+              ]
+            },
+            {
+              "heading": "How to say it",
+              "text": "Which is right? Both are, because they answer different questions. Say what a number counts, who counted and when. “Open Doors recorded 4,849 Christians killed in a year” is a careful sentence. “Millions of Christians are being killed” is not true, and it does the suffering no good.",
+              "sources": [
+                "vn-open-doors-2026",
+                "pew-harassment-2023"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "2023",
+              "text": "Christians are harassed in 165 countries, and Muslims in 143, says Pew",
+              "source": "pew-harassment-2023"
+            },
+            {
+              "when": "January 2026",
+              "text": "Open Doors publishes its 2026 list",
+              "source": "vn-open-doors-2026"
+            }
+          ],
+          "places": [
+            {
+              "name": "Abuja, Nigeria",
+              "at": [
+                9.06,
+                7.49
+              ]
+            },
+            {
+              "name": "Jos, Plateau State",
+              "at": [
+                9.9,
+                8.86
+              ]
+            }
+          ],
+          "words": [
+            "persecution",
+            "religious-freedom",
+            "refugee"
+          ],
+          "points": [
+            "388 million is a count of people who live with pressure or violence, not of people attacked.",
+            "Nigeria is where most of the recorded killings happened.",
+            "A careful number says who counted, what they counted and when."
+          ],
+          "questions": [
+            "Why do you think people pass on numbers without checking them?",
+            "Does it matter whether an attack was about faith, land or both? To whom?",
+            "Muslims are harassed in 143 countries. Did you know? How should Christians respond?",
+            "Which sentence about persecution have you heard that you would now say differently?"
+          ],
+          "prayers": [
+            "God of truth, guard my tongue. Comfort those who mourn in Nigeria, whatever name they give you."
+          ],
+          "action": "The next time you see a number about persecution online, find out who counted before you share it.",
+          "leader": [
+            "This part can feel dry. Read the names of the places slowly, and remember that each number is a person.",
+            "If the group starts to blame all Muslims, stop gently and go back to Plateau State, where both have died.",
+            "The site has a longer page on Plateau State, and one on the numbers, for those who want more."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What does the figure of 388 million mean?",
+              "answers": [
+                "That many Christians were killed",
+                "That many Christians face high levels of persecution and discrimination",
+                "That many Christians are in prison",
+                "That many Christians live in Africa"
+              ],
+              "answer": 1,
+              "reply": "It is one in seven of the world’s Christians. Most live with pressure, not attack.",
+              "source": "open-doors-list-2026"
+            },
+            {
+              "question": "In which country did Open Doors record most of the killings?",
+              "answers": [
+                "India",
+                "Mexico",
+                "Nigeria",
+                "Egypt"
+              ],
+              "answer": 2,
+              "reply": "It was 3,490 out of 4,849.",
+              "source": "vn-open-doors-2026"
+            },
+            {
+              "question": "What does Pew count?",
+              "answers": [
+                "Countries where a group is harassed",
+                "Church members",
+                "Martyrs since the year 33",
+                "Bibles sold"
+              ],
+              "answer": 0,
+              "reply": "In 2023 it was 165 countries for Christians and 143 for Muslims.",
+              "source": "pew-harassment-2023"
+            }
+          ]
+        },
+        {
+          "title": "Four kinds of pressure",
+          "summary": "No two places are alike. Knowing what kind of pressure people live under helps us to pray.",
+          "photo": "north-korea/pyongyang-river-morning",
+          "aim": "To recognise the main ways in which Christians are pressed, and to pray for each of them.",
+          "verse": "In every way we are under pressure, but not cornered; we are at a loss, but not utterly at a loss; we are hunted, but not deserted; we are thrown down, but not destroyed.",
+          "verse_ref": "2 Corinthians 4:8-9",
+          "read": "2 Corinthians 4:7–18",
+          "welcome": "What frightens you most: a law, a crowd, or the disapproval of your family?",
+          "passages": [
+            {
+              "heading": "The state",
+              "photo": "north-korea/pyongyang-korean-bible",
+              "text": "Sometimes it is the state. North Korea is first on the Open Doors list. A law of 2020 bans the Bible, and Christians and their children are put in a “hostile” class. Pyongyang was once called the Jerusalem of the East. Nobody can count its Christians now. Eritrea recognises only four religious groups, and others are treated most harshly.",
+              "sources": [
+                "open-doors-list-2026",
+                "od-north-korea",
+                "od-eritrea"
+              ]
+            },
+            {
+              "heading": "The law",
+              "photo": "pakistan/karachi-st-patricks-cathedral",
+              "text": "Sometimes it is a law that others use as a weapon. In Pakistan an accusation of insulting religion can mean years in prison, or a mob at the door. Asia Bibi, a Christian farm worker, was sentenced to death in 2010 after a quarrel, and cleared by the Supreme Court in 2018. Members of other small groups are at special risk too, among them Ahmadis.",
+              "sources": [
+                "hrw-pakistan-2010",
+                "hrw-pakistan-2019",
+                "hrw-pakistan-2025"
+              ]
+            },
+            {
+              "heading": "War",
+              "photo": "sudan/khartoum-st-matthews-cathedral",
+              "text": "Sometimes it is armed groups, or a war. At least 150 churches have been damaged or attacked in Sudan’s war. Mosques have been damaged as well, and nearly 14 million people have had to leave their homes. Even so, more than 5,000 Christians met in Omdurman in April 2026, on the site of a church that had been bombed.",
+              "sources": [
+                "ens-khartoum",
+                "aljazeera-khartoum",
+                "rns-sudan-2026"
+              ]
+            },
+            {
+              "heading": "Family and neighbours",
+              "text": "And sometimes it is the people closest to you. Open Doors counts family and community among the places where Christians feel pressure. In some Indigenous communities in Mexico, it reports, people who leave the local rituals risk fines, prison or losing their homes.",
+              "sources": [
+                "open-doors-list-2026",
+                "open-doors-mexico"
+              ]
+            },
+            {
+              "text": "Look at the faces around you when you worship. In many places nobody would dare to come together like that. In others, they come anyway.",
+              "sources": [
+                "od-north-korea",
+                "rns-sudan-2026"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "2010",
+              "text": "Asia Bibi is sentenced to death in Pakistan",
+              "source": "hrw-pakistan-2010"
+            },
+            {
+              "when": "2018",
+              "text": "The Supreme Court clears her",
+              "source": "hrw-pakistan-2019"
+            },
+            {
+              "when": "2020",
+              "text": "A new law in North Korea bans the Bible",
+              "source": "od-north-korea"
+            },
+            {
+              "when": "2023",
+              "text": "War breaks out in Sudan",
+              "source": "rns-sudan-2026"
+            }
+          ],
+          "places": [
+            {
+              "name": "Pyongyang",
+              "at": [
+                39.03,
+                125.75
+              ]
+            },
+            {
+              "name": "Asmara, Eritrea",
+              "at": [
+                15.34,
+                38.93
+              ]
+            },
+            {
+              "name": "Islamabad",
+              "at": [
+                33.69,
+                73.05
+              ]
+            },
+            {
+              "name": "Khartoum",
+              "at": [
+                15.5,
+                32.56
+              ]
+            },
+            {
+              "name": "Mexico City",
+              "at": [
+                19.43,
+                -99.13
+              ]
+            }
+          ],
+          "words": [
+            "blasphemy-law",
+            "house-church",
+            "persecution"
+          ],
+          "points": [
+            "Pressure can come from the state, from the law, from war or from family.",
+            "Others suffer beside Christians, and sometimes at the hands of the same people.",
+            "The church goes on meeting, even in ruins."
+          ],
+          "questions": [
+            "Which of the four kinds of pressure would be hardest for you?",
+            "Paul writes that he is thrown down, but not destroyed. What keeps people from being destroyed?",
+            "Why might a ruler be afraid of people who pray?",
+            "How can we care about Christians in Sudan without forgetting their neighbours?"
+          ],
+          "prayers": [
+            "Lord, be with your people who are pressed on every side. Do not let them be crushed."
+          ],
+          "action": "Choose one of these four kinds of pressure, and pray every day this week for people who live with it.",
+          "leader": [
+            "Use the names of countries when you pray, and nothing closer. Leave out names, towns and dates that you have heard privately.",
+            "The people named here are known all over the world. Do not add others.",
+            "Four small groups could each take one kind of pressure, and lead the prayers for it."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What did a law of 2020 ban in North Korea?",
+              "answers": [
+                "Travel by boat",
+                "The Bible",
+                "Music",
+                "Red clothes"
+              ],
+              "answer": 1,
+              "reply": "Open Doors puts North Korea first on its list.",
+              "source": "od-north-korea"
+            },
+            {
+              "question": "What happened to Asia Bibi in 2018?",
+              "answers": [
+                "She was elected to parliament",
+                "She became a bishop",
+                "The Supreme Court cleared her",
+                "She was sentenced to death"
+              ],
+              "answer": 2,
+              "reply": "She had been sentenced to death in 2010 after a quarrel.",
+              "source": "hrw-pakistan-2019"
+            },
+            {
+              "question": "What else has been damaged in Sudan’s war, besides churches?",
+              "answers": [
+                "Nothing",
+                "Only bridges",
+                "Only schools",
+                "Mosques"
+              ],
+              "answer": 3,
+              "reply": "Nearly 14 million people of all faiths have been forced from their homes.",
+              "source": "aljazeera-khartoum"
+            }
+          ]
+        },
+        {
+          "title": "When Christians did the harm",
+          "summary": "The church has been persecuted, and it has also persecuted others. We need to know both.",
+          "photo": "archive/jan-hus-burned",
+          "aim": "To be honest about our own history, so that we can speak about others with clean hands.",
+          "verse": "Why do you stare at the splinter in the eye of a brother or sister, and never notice the beam of wood in your own?",
+          "verse_ref": "Matthew 7:3",
+          "read": "Matthew 7:1–12",
+          "welcome": "Is it harder to forgive, or to ask for forgiveness?",
+          "passages": [
+            {
+              "heading": "From the arena to the throne",
+              "text": "For almost three hundred years Christians had no power, and some of them died for their faith. When rulers became Christians, that changed. In time some Christians used the power of the state against people of other beliefs, and against one another.",
+              "sources": [
+                "vatican-cyprian",
+                "vatican-religious-freedom"
+              ]
+            },
+            {
+              "heading": "A promise broken",
+              "photo": "archive/bethlehem-chapel-prague",
+              "text": "Jan Hus was a preacher in Prague who wanted the church to live by the Bible. He was promised a safe journey to a church council in 1414, and arrested when he got there. In 1415 he was burned. In 1999 Pope John Paul II said that he deeply regretted it.",
+              "sources": [
+                "ct-hus",
+                "vatican-hus-1999"
+              ]
+            },
+            {
+              "heading": "No friends on either side",
+              "photo": "archive/menno-simons",
+              "text": "Protestants did it as well. Anabaptists, who baptised only people old enough to believe, were opposed by Catholics and Protestants alike. Menno Simons spent years on the run, and one man was put to death just for giving him a bed.",
+              "sources": [
+                "ct-menno"
+              ]
+            },
+            {
+              "heading": "Forgive us",
+              "photo": "archive/torre-pellice-church",
+              "text": "In Easter week of 1655 soldiers went into the valleys of the Waldensians, in the mountains of Italy, and killed 1,712 people. In 2015 Pope Francis went to their church in Turin. In the name of the Lord Jesus Christ, he said, forgive us.",
+              "sources": [
+                "ct-waldensians",
+                "vatican-waldensians"
+              ]
+            },
+            {
+              "heading": "Closer to our own time",
+              "text": "It is not only long ago. In the war in Colombia that began in 1948, Protestant churches were burned, and one Catholic office admitted that Catholics had used violence. In Yelwa in Nigeria in 2004, armed Muslims killed at least 78 Christians, and then Christian fighters killed hundreds of Muslims.",
+              "sources": [
+                "ct-colombia-1957",
+                "hrw-nigeria-2013"
+              ]
+            },
+            {
+              "text": "Why tell these stories in a course about persecuted Christians? Because Jesus tells us to look at our own eye first. Those who have asked for forgiveness can speak about freedom, and be believed.",
+              "sources": [
+                "vatican-waldensians",
+                "vatican-religious-freedom"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1415",
+              "text": "Jan Hus is burned at Constance",
+              "source": "ct-hus"
+            },
+            {
+              "when": "1655",
+              "text": "The Easter killings in the Waldensian valleys",
+              "source": "ct-waldensians"
+            },
+            {
+              "when": "1848",
+              "text": "Waldensians are given full rights",
+              "source": "wcc-waldensian"
+            },
+            {
+              "when": "1999",
+              "text": "John Paul II regrets the death of Hus",
+              "source": "vatican-hus-1999"
+            },
+            {
+              "when": "2015",
+              "text": "Pope Francis asks the Waldensians for forgiveness",
+              "source": "vatican-waldensians"
+            }
+          ],
+          "places": [
+            {
+              "name": "Constance",
+              "at": [
+                47.66,
+                9.18
+              ]
+            },
+            {
+              "name": "Prague",
+              "at": [
+                50.09,
+                14.42
+              ]
+            },
+            {
+              "name": "Torre Pellice",
+              "at": [
+                44.82,
+                7.22
+              ]
+            },
+            {
+              "name": "Yelwa, Nigeria",
+              "at": [
+                8.85,
+                9.63
+              ]
+            }
+          ],
+          "words": [
+            "anabaptist",
+            "heresy",
+            "repentance",
+            "reformation"
+          ],
+          "points": [
+            "Christians have persecuted other Christians, and people of other beliefs.",
+            "Catholics did it, and Protestants did it.",
+            "Asking for forgiveness is part of defending freedom."
+          ],
+          "questions": [
+            "Which of these stories was new to you? How does it feel to hear it?",
+            "What makes people who have suffered turn on others?",
+            "Pope Francis asked forgiveness for things done 360 years before. Does that mean anything? Why?",
+            "Is there a group of people whom your church ought to ask for forgiveness?"
+          ],
+          "prayers": [
+            "Lord Jesus Christ, forgive us. Take the beam out of our own eye, and make us gentle."
+          ],
+          "action": "Learn about one group that your own church once treated badly, and pray for them.",
+          "leader": [
+            "Each tradition in the room will hear a story against itself. Say so at the start, and begin with your own.",
+            "This is not a contest about who did worse.",
+            "You can end by reading Pope Francis’s words to the Waldensians, or simply by praying the Lord’s Prayer."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "Why did Jan Hus think that he would be safe at the council?",
+              "answers": [
+                "He had an army",
+                "He had been promised a safe journey",
+                "Nobody knew that he was there",
+                "He was the emperor’s son"
+              ],
+              "answer": 1,
+              "reply": "He was arrested soon after he arrived, and was burned in 1415.",
+              "source": "ct-hus"
+            },
+            {
+              "question": "Who opposed the Anabaptists?",
+              "answers": [
+                "Catholics and Protestants",
+                "Only Catholics",
+                "Only Protestants",
+                "Nobody"
+              ],
+              "answer": 0,
+              "reply": "One man was put to death for giving Menno Simons a bed.",
+              "source": "ct-menno"
+            },
+            {
+              "question": "What did Pope Francis ask of the Waldensians in 2015?",
+              "answers": [
+                "To sell him a church",
+                "To become Catholics",
+                "To write a hymn",
+                "To forgive"
+              ],
+              "answer": 3,
+              "reply": "Many of their forebears had been killed or driven out by Catholic rulers.",
+              "source": "vatican-waldensians"
+            }
+          ]
+        },
+        {
+          "title": "Courage, and something stranger",
+          "summary": "Those who suffer do not all respond in the same way. Some have done what nobody expected, and forgiven.",
+          "photo": "egypt/cairo-st-marks-cathedral",
+          "country": "egypt",
+          "aim": "To listen to people who have suffered, without turning them into heroes who feel no pain.",
+          "verse": "Bless the people who persecute you. Bless them, and do not curse them.",
+          "verse_ref": "Romans 12:14",
+          "read": "Romans 12:14–21 and Matthew 5:43–48",
+          "welcome": "Who is the hardest person for you to pray for?",
+          "passages": [
+            {
+              "heading": "Twenty-one men",
+              "photo": "egypt/coptic-cairo-church-interior",
+              "text": "In February 2015 fighters of the so-called Islamic State killed 21 men in Libya. Twenty were Egyptians, and one was from Ghana. They were praying as they died. The Coptic Church remembers them each year on 15 February, and in 2023 the Catholic Church added them to its own list of martyrs.",
+              "sources": [
+                "vn-libya-martyrs"
+              ]
+            },
+            {
+              "heading": "Twelve seconds of silence",
+              "photo": "egypt/cairo-st-simon-monastery",
+              "text": "On Palm Sunday 2017 a guard at a cathedral in Alexandria turned a man with a bomb back through the metal detector. The guard died, and dozens inside lived. His widow spoke on television soon after. She was not angry with the man who did it, she said. She and her family forgave him. In the studio one of Egypt’s best known presenters fell silent for twelve seconds.",
+              "sources": [
+                "ct-egypt-forgive"
+              ]
+            },
+            {
+              "heading": "A bishop’s book",
+              "photo": "uganda/kabale-church-morning-mist",
+              "text": "In Uganda Bishop Festo Kivengere had watched men from his diocese shot by Idi Amin’s soldiers. His archbishop was murdered, and he had to flee. Later he wrote a book called I Love Idi Amin. He did not think that the killing was a small thing. He looked at the cross, and heard Jesus forgive.",
+              "sources": [
+                "dacb-kivengere",
+                "dacb-luwum"
+              ]
+            },
+            {
+              "heading": "No one may demand it",
+              "text": "Not everyone can say that, and nobody should be told to. When Desmond Tutu asked South Africans to forgive, some answered that it was too much to ask. The psalms are full of people who cry out for justice first.",
+              "sources": [
+                "wcc-tutu-tribute"
+              ]
+            },
+            {
+              "photo": "egypt/luxor-presbyterian-church",
+              "text": "To forgive is not to say that nothing should be done. After mobs attacked churches in Egypt in 2013, Human Rights Watch asked why police and soldiers had stood aside. Mercy and justice both belong to God.",
+              "sources": [
+                "hrw-egypt-2013"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1977",
+              "text": "Archbishop Janani Luwum is killed in Uganda",
+              "source": "dacb-luwum-c"
+            },
+            {
+              "when": "2013",
+              "text": "Mobs attack at least 42 churches in Egypt",
+              "source": "hrw-egypt-2013"
+            },
+            {
+              "when": "2015",
+              "text": "Twenty-one Christians are killed in Libya",
+              "source": "vn-libya-martyrs"
+            },
+            {
+              "when": "2017",
+              "text": "The Palm Sunday bombings in Egypt",
+              "source": "ct-egypt-forgive"
+            },
+            {
+              "when": "2023",
+              "text": "The 21 are added to the Catholic list of martyrs",
+              "source": "vn-libya-martyrs"
+            }
+          ],
+          "places": [
+            {
+              "name": "Alexandria",
+              "at": [
+                31.2,
+                29.92
+              ]
+            },
+            {
+              "name": "Cairo",
+              "at": [
+                30.04,
+                31.24
+              ]
+            },
+            {
+              "name": "Kabale, Uganda",
+              "at": [
+                -1.25,
+                29.99
+              ]
+            },
+            {
+              "name": "Cape Town",
+              "at": [
+                -33.93,
+                18.42
+              ]
+            }
+          ],
+          "words": [
+            "martyr",
+            "oriental-orthodox",
+            "grace"
+          ],
+          "points": [
+            "Christians of different churches now honour the same martyrs.",
+            "Some who have suffered most have forgiven, and it has moved people of other faiths.",
+            "Forgiveness is a gift. It can never be demanded, and it does not replace justice."
+          ],
+          "questions": [
+            "What do you think those twelve seconds of silence meant?",
+            "How can we admire people like this widow without making it sound easy?",
+            "What is the difference between forgiving someone and letting them go free?",
+            "Whom do you find it hard to pray for? You do not have to say the name aloud."
+          ],
+          "prayers": [
+            "Father, forgive us, as we forgive. Where I cannot do it yet, stay beside me."
+          ],
+          "action": "Pray each day this week for one person who has hurt you, if you can. If you cannot, tell God so.",
+          "leader": [
+            "Someone here may be living with violence at home. Say clearly that forgiving does not mean staying in danger.",
+            "Never ask people to share whom they need to forgive.",
+            "The widow’s words are on public record. Read them slowly, and do not explain them."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "Where did the 21 martyrs of Libya come from?",
+              "answers": [
+                "All from Libya",
+                "Egypt and Ghana",
+                "Spain and Italy",
+                "Uganda"
+              ],
+              "answer": 1,
+              "reply": "Twenty were Egyptian Copts, and one man was from Ghana.",
+              "source": "vn-libya-martyrs"
+            },
+            {
+              "question": "What did the widow of the guard in Alexandria do?",
+              "answers": [
+                "She left the country",
+                "She asked for money",
+                "She forgave the bomber on television",
+                "She refused to speak"
+              ],
+              "answer": 2,
+              "reply": "One of Egypt’s best known presenters fell silent for twelve seconds.",
+              "source": "ct-egypt-forgive"
+            },
+            {
+              "question": "What was the title of Festo Kivengere’s book?",
+              "answers": [
+                "I Love Idi Amin",
+                "The Long Road",
+                "Uganda Weeps",
+                "My Enemy"
+              ],
+              "answer": 0,
+              "reply": "He had watched men from his diocese being shot, and had to flee.",
+              "source": "dacb-kivengere"
+            }
+          ]
+        },
+        {
+          "title": "Praying, speaking and helping without doing harm",
+          "summary": "Good people have put others in danger by saying too much. There is a better way.",
+          "photo": "lebanon/worshippers-in-the-north",
+          "aim": "To learn how to pray, speak and help wisely.",
+          "verse": "If one part is in pain, all the parts share its pain; if one part is honored, all the parts share its joy.",
+          "verse_ref": "1 Corinthians 12:26",
+          "read": "1 Corinthians 12:12–27",
+          "welcome": "Has anyone ever tried to help you and made things worse?",
+          "passages": [
+            {
+              "heading": "Pray like Paul",
+              "text": "Pray for courage and for wisdom, for children, for neighbours, and for those who do the harm. When Paul wrote from prison he did not ask his friends to pray for his release. He asked them to pray that he would speak boldly. You can read it in Ephesians 6.",
+              "sources": [
+                "ephesians-6"
+              ]
+            },
+            {
+              "heading": "Say less",
+              "text": "Then be careful. A photo, a first name, the name of a village or the date of a baptism can lead the wrong people to someone’s door. Open Doors itself gives no exact number of Christians in Somalia, for their safety. On this site we leave out names and places where believers are at risk.",
+              "sources": [
+                "od-somalia"
+              ]
+            },
+            {
+              "heading": "Speak truthfully",
+              "text": "Speak up, too. Freedom of religion is a promise that governments have made, and they can be asked to keep it. Write to those who represent you. Be exact and polite, say where your facts come from, and ask for the same freedom for people of other faiths.",
+              "sources": [
+                "un-human-rights",
+                "pew-restrictions-summary"
+              ]
+            },
+            {
+              "heading": "Open the door",
+              "photo": "netherlands/maastricht-armenian-choir",
+              "text": "Look near home as well. More than 224,000 Christians had to leave their homes in a single year, Open Doors says, and some of the world’s refugees may live in your town. A lift to an appointment, help with a form or a seat at your table may be worth more than a campaign.",
+              "sources": [
+                "open-doors-trends-2026"
+              ]
+            },
+            {
+              "heading": "Receive",
+              "photo": "egypt/wadi-natrun-st-bishoy",
+              "text": "And be ready to receive. In 2017 millions of Egyptians watched a widow forgive. The church that suffers is not only a church to be helped. It has something to give to the rest of the body.",
+              "sources": [
+                "ct-egypt-forgive"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "About 60",
+              "text": "Paul writes and teaches as a prisoner in Rome",
+              "source": "acts-28"
+            },
+            {
+              "when": "1948",
+              "text": "Governments promise freedom of religion",
+              "source": "un-human-rights"
+            },
+            {
+              "when": "2025",
+              "text": "More than 224,000 Christians are forced from their homes, says Open Doors",
+              "source": "open-doors-trends-2026"
+            }
+          ],
+          "places": [
+            {
+              "name": "Rome",
+              "at": [
+                41.9,
+                12.5
+              ]
+            },
+            {
+              "name": "Mogadishu",
+              "at": [
+                2.05,
+                45.32
+              ]
+            },
+            {
+              "name": "Beirut",
+              "at": [
+                33.89,
+                35.5
+              ]
+            }
+          ],
+          "words": [
+            "intercession",
+            "refugee",
+            "house-church"
+          ],
+          "points": [
+            "Pray for people’s courage, and for their neighbours and those who hurt them.",
+            "Leave out names, places and pictures that could put someone in danger.",
+            "Help near home too, and be ready to learn from the church that suffers."
+          ],
+          "questions": [
+            "If you were in prison for your faith, what would you want people to pray for?",
+            "Think of something you shared about a Christian in danger. Would you share it now?",
+            "Whom could you write to about freedom of religion, and what would you ask?",
+            "What could a church under pressure teach yours?"
+          ],
+          "prayers": [
+            "One body, Lord, and one Spirit. When one of us suffers, let the rest of us feel it, and act."
+          ],
+          "action": "Do one thing this week: write a letter, welcome a newcomer, or pray with a friend for ten minutes.",
+          "leader": [
+            "Agree on a rule for the group: nothing that we hear about a person at risk leaves the room.",
+            "If you want to give as a group, choose an organisation that explains how it works and how it keeps people safe.",
+            "End by praying for each of the four kinds of pressure from part three."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What did Paul ask his friends to pray for when he was in prison?",
+              "answers": [
+                "That his guards would be punished",
+                "That he would speak boldly",
+                "That he would be given a palace",
+                "That the emperor would die"
+              ],
+              "answer": 1,
+              "reply": "You can read it at the end of his letter to the Ephesians.",
+              "source": "ephesians-6"
+            },
+            {
+              "question": "Why does Open Doors give no exact number of Christians in Somalia?",
+              "answers": [
+                "It never asked",
+                "There are too many to count",
+                "To keep them safe",
+                "The number changes daily"
+              ],
+              "answer": 2,
+              "reply": "A small detail can lead the wrong people to someone’s door.",
+              "source": "od-somalia"
+            },
+            {
+              "question": "For whom should Christians ask for freedom of religion?",
+              "answers": [
+                "For everybody",
+                "Only for their own church",
+                "Only for Christians",
+                "Only for people who can vote"
+              ],
+              "answer": 0,
+              "reply": "Article 18 promises it to everyone.",
+              "source": "un-human-rights"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

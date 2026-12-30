@@ -68,6 +68,8 @@ const PAGES = [
 	'/learn/story-of-the-church/kit',
 	'/learn/story-of-the-church/9',
 	'/learn/story-of-the-church/9/handout',
+	'/learn/church-in-asia/1',
+	'/learn/understanding-persecution/3',
 	'/learn/reading',
 	'/learn/family/colour-the-world',
 	'/learn/family/draw-a-church',
