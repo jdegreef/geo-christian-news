@@ -1,0 +1,110 @@
+{
+  "en": {
+    "summary": "Haiti was the first nation to free itself from slavery. Its churches have shared its long struggle with poverty, disaster and bad rule, and many stay open today in the middle of violence.",
+    "chapters": [
+      {
+        "period": "1492 to 1804",
+        "title": "Conquest, slavery and freedom",
+        "photo": "cap-haitien-cathedral",
+        "passages": [
+          {
+            "text": "Columbus reached the island in 1492, and Spanish rule destroyed its first people. Christianity came with that conquest. In 1697 the west of the island passed to France, which brought in Africans as slaves to grow sugar.",
+            "sources": [
+              "wcc-haiti"
+            ]
+          },
+          {
+            "text": "Enslaved people rose up and defeated the French army. In 1804 Haiti became the first country to win its freedom from both slavery and colonial rule. African beliefs lived on in Vodou, which still has a strong hold.",
+            "sources": [
+              "wcc-haiti"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1860 to 1911",
+        "title": "Two churches take root",
+        "photo": "anse-a-veau-cathedral",
+        "passages": [
+          {
+            "text": "On 28 March 1860 Haiti signed an agreement with the pope. It gave the head of state the right to name bishops.",
+            "sources": [
+              "vatican-haiti-1983-arrival"
+            ]
+          },
+          {
+            "text": "James Theodore Holly, a Black American priest, came in 1861 with 112 others to build a new life. Within seven months 47 were dead, among them his mother, his wife and two of his children. He stayed for fifty years.",
+            "sources": [
+              "bu-holly"
+            ]
+          },
+          {
+            "text": "In 1874 he became the first African American bishop of the Episcopal Church. He mended shoes and taught to pay his way. At his death his church had fifteen Haitian clergy, and schools and clinics.",
+            "sources": [
+              "bu-holly"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1900s",
+        "title": "Baptists, Pentecostals and others",
+        "photo": "grande-riviere-first-baptist",
+        "passages": [
+          {
+            "text": "Protestant missions had begun in the 19th century. In the 20th, Pentecostal and charismatic churches grew fast.",
+            "sources": [
+              "wcc-haiti"
+            ]
+          },
+          {
+            "text": "Baptist churches in the north joined in a convention, which has governed itself since 1964. It runs a university, a hospital and an eye clinic, and ordained its first woman pastor in 1998.",
+            "sources": [
+              "wcc-haiti-baptist"
+            ]
+          },
+          {
+            "text": "Pope John Paul II came in 1983. The president of the day used the visit to say he would give up the right to choose bishops.",
+            "sources": [
+              "vatican-haiti-1983-arrival"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "2010 to today",
+        "title": "Standing when the ground shakes",
+        "photo": "delatte-catholic-church",
+        "passages": [
+          {
+            "text": "The earthquake of January 2010 killed an estimated 200,000 people. Churches around the world sent help, and asked that Haiti’s foreign debt be cancelled.",
+            "sources": [
+              "ct-haiti-2025",
+              "wcc-haiti"
+            ]
+          },
+          {
+            "text": "Armed gangs have since spread through the capital and beyond. In August 2026 gunmen killed 47 people in the hills near the city, some of them in a church where they had fled for safety.",
+            "sources": [
+              "vatican-news-haiti"
+            ]
+          },
+          {
+            "text": "By December 2026 about 40 Catholic parishes in and around the capital had been forced to close.",
+            "sources": [
+              "vn-haiti-parishes-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "James Theodore Holly",
+        "years": "1829–1911",
+        "text": "Born free in Washington, he believed that Christ’s coming in the flesh meant caring for bodies as well as souls.",
+        "source": "bu-holly"
+      }
+    ]
+  }
+}

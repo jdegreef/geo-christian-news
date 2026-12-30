@@ -1,0 +1,160 @@
+{
+  "en": {
+    "summary": "Chile gave the world one of its first Pentecostal movements, begun by its own people. Its churches were divided by dictatorship, and the Catholic Church has been shaken by abuse.",
+    "chapters": [
+      {
+        "period": "1500s to 1810",
+        "title": "Conquest and the first churches",
+        "photo": "castro-san-francisco",
+        "passages": [
+          {
+            "text": "Spain conquered the land in the 16th century and brought the Catholic faith. The Mapuche people, who were there before, still live in the south.",
+            "sources": [
+              "wcc-chile"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1860s to 1925",
+        "title": "Room for others",
+        "photo": "frutillar-lutheran-church",
+        "passages": [
+          {
+            "text": "German Lutherans settled the south from the 1860s. Methodists, who began with a missionary paying his own way, opened schools and then preached in Spanish.",
+            "sources": [
+              "wcc-chile-lutheran",
+              "wcc-chile-methodist"
+            ]
+          },
+          {
+            "text": "Other churches could not be legally formed until 1925, when a new constitution separated church and state.",
+            "sources": [
+              "wcc-chile-lutheran"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1909 to 1932",
+        "title": "A Chilean Pentecost",
+        "photo": "concepcion-cathedral-inside",
+        "passages": [
+          {
+            "text": "Willis Hoover, a doctor turned Methodist minister in Valparaíso, had read of revival in India. In 1909 his people began to shout, sing, dance and speak in tongues.",
+            "sources": [
+              "ct-chile-1975",
+              "pew-pentecostal-chile"
+            ]
+          },
+          {
+            "text": "The Methodist leaders put him on trial. He and 37 Chileans formed the Methodist Pentecostal Church. One account dates this to September 1909, another to 1910. It split in the 1930s, and split again later.",
+            "sources": [
+              "ct-chile-1975",
+              "pew-pentecostal-chile"
+            ]
+          },
+          {
+            "text": "It took no money from abroad. Methodists themselves now describe it as a truly Chilean form of faith, breaking free from a foreign pattern. Protestants grew from 1.5% of the people in 1930 to 6.2% in 1970.",
+            "sources": [
+              "ct-chile-1975",
+              "wcc-chile-methodist",
+              "pew-pentecostal-chile"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1920 to 1952",
+        "title": "Prayer and justice",
+        "photo": "santiago-cathedral",
+        "passages": [
+          {
+            "text": "Juanita Fernández, of Santiago, became a Carmelite nun at 18 and died within a year. As Teresa of the Andes she is Chile’s first saint.",
+            "sources": [
+              "vatican-teresa-andes"
+            ]
+          },
+          {
+            "text": "Alberto Hurtado, a Jesuit and lawyer, founded Hogar de Cristo for the poor. It is now the country’s largest charity against poverty.",
+            "sources": [
+              "vatican-news-hurtado"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1973 to 1990",
+        "title": "Divided by dictatorship",
+        "passages": [
+          {
+            "text": "General Pinochet seized power in 1973. Catholics, Protestants and some Pentecostals formed a committee to defend the victims. Many Pentecostal and Protestant leaders sided with the army.",
+            "sources": [
+              "pew-pentecostal-chile",
+              "wcc-chile"
+            ]
+          },
+          {
+            "text": "In December 1974 Pinochet attended the opening of a vast Pentecostal church in Santiago, built with members’ own gifts and labour. Other Pentecostals protested, and some were exiled or killed.",
+            "sources": [
+              "ct-chile-1975",
+              "pew-pentecostal-chile"
+            ]
+          },
+          {
+            "text": "Lutherans split over it. Their leaders helped the persecuted, and most of the German-speaking congregations left.",
+            "sources": [
+              "wcc-chile-lutheran"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1999 to today",
+        "title": "Equal, and humbled",
+        "photo": "providencia-lutheran-choir",
+        "passages": [
+          {
+            "text": "A law in 1999 gave every church equal status.",
+            "sources": [
+              "wcc-chile"
+            ]
+          },
+          {
+            "text": "In January 2018 Pope Francis spoke in Santiago of his “pain and shame” at the abuse of children by clergy. That May all 34 of Chile’s bishops offered to resign, and asked victims to forgive them.",
+            "sources": [
+              "vatican-santiago-2018",
+              "vn-chile-2018"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Willis Hoover",
+        "years": "Methodist minister",
+        "text": "The American whose church in Valparaíso became the cradle of Chilean Pentecostalism.",
+        "source": "ct-chile-1975"
+      },
+      {
+        "name": "Teresa of the Andes",
+        "years": "1900–1920",
+        "text": "She called herself proud and stubborn by nature, and learned to pray her way through it.",
+        "source": "vatican-teresa-andes"
+      },
+      {
+        "name": "Alberto Hurtado",
+        "years": "Died 1952",
+        "text": "A priest who woke the country’s conscience about the poor. Declared a saint in 2005.",
+        "source": "vatican-news-hurtado"
+      },
+      {
+        "name": "Enrique Chávez",
+        "years": "Founded a church in 1945",
+        "text": "The bishop who began the Pentecostal Church of Chile. It grew among farm workers who had moved to the cities.",
+        "source": "wcc-chile-pentecostal"
+      }
+    ]
+  }
+}

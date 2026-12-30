@@ -69,6 +69,52 @@
       "other_names": ["Chilean", "Chileans"],
       "headline": "The birthplace of a Pentecostal movement of its own",
       "summary": "About two in three people in Chile are Christian, down from more than four in five in 2010. Its Pentecostal churches began with a revival in 1909 and were led by Chileans from early on.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "In a 2024 survey 46% of adults were Catholic, 19% Protestant and 33% had no religion. Most Protestants are Pentecostal.",
+          "sources": [
+            "pew-latin-america-identity",
+            "wcc-chile"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 86% of the people in 2010 to 68.3% in 2020, one of the sharpest falls in this part of the world. They are projected to be 52% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The abuse crisis did deep harm. The bishops admitted “grave mistakes and omissions”.",
+          "sources": [
+            "vn-chile-2018"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Wildfires in February 2024 destroyed homes and churches near Valparaíso. Some churches lost many of their own people.",
+          "sources": [
+            "ct-chile-2024"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "After the fires, churches and mission groups cleared rubble and began to rebuild neighbours’ houses.",
+          "sources": [
+            "ct-chile-2024"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The two Lutheran churches that split in the 1970s now talk and work together.",
+          "sources": [
+            "wcc-chile-lutheran"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1500s",
