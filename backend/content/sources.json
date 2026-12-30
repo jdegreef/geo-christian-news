@@ -8519,6 +8519,306 @@
     "url": "https://www.gutenberg.org/ebooks/35873",
     "terms": "Public domain in the United States. We link to it."
   },
+  "catechism-creeds": {
+    "title": "Catechism of the Catholic Church, on the creeds (185 to 197)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P14.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-canon": {
+    "title": "Catechism of the Catholic Church, on the books of the Bible (120 to 130)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__PR.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-incarnation": {
+    "title": "Catechism of the Catholic Church, on the Son of God made man (456 to 483)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1J.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-god": {
+    "title": "Catechism of the Catholic Church, on God the Father and the Trinity (232 to 267)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P17.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-original-sin": {
+    "title": "Catechism of the Catholic Church, on the fall and original sin (385 to 421)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1C.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-christ": {
+    "title": "Catechism of the Catholic Church, on the name Christ (436 to 440)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1F.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-resurrection": {
+    "title": "Catechism of the Catholic Church, on the resurrection of Jesus (638 to 658)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1S.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-return": {
+    "title": "Catechism of the Catholic Church, on the return of Christ (668 to 677)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1V.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-church": {
+    "title": "Catechism of the Catholic Church, on the word Church (751 to 780)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P27.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-marks": {
+    "title": "Catechism of the Catholic Church, on the Church as one, holy, catholic and apostolic (811 to 870)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P29.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-purgatory": {
+    "title": "Catechism of the Catholic Church, on purgatory (1030 to 1032)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P2N.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-baptism": {
+    "title": "Catechism of the Catholic Church, on baptism (1214 to 1216)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P3H.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-infants": {
+    "title": "Catechism of the Catholic Church, on who can receive baptism (1246 to 1255)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P3K.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-confirmation": {
+    "title": "Catechism of the Catholic Church, on confirmation (1302 to 1305)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P3S.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-eucharist-names": {
+    "title": "Catechism of the Catholic Church, on the names of the Eucharist (1328 to 1332)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P3Y.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-confession": {
+    "title": "Catechism of the Catholic Church, on penance and reconciliation (1423 to 1424)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P47.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-conversion": {
+    "title": "Catechism of the Catholic Church, on conversion (1427 to 1429)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P49.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-indulgences": {
+    "title": "Catechism of the Catholic Church, on indulgences (1471 to 1479)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P4G.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-anointing": {
+    "title": "Catechism of the Catholic Church, on the anointing of the sick (1499)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P4J.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-orders": {
+    "title": "Catechism of the Catholic Church, on bishops, priests and deacons (1554 to 1571)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P4U.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-ordination": {
+    "title": "Catechism of the Catholic Church, on ordination (1572 to 1574)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P4V.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-sin": {
+    "title": "Catechism of the Catholic Church, on sin (1849 to 1851)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P6A.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-justification": {
+    "title": "Catechism of the Catholic Church, on justification (1987 to 1995)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P6Y.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-grace": {
+    "title": "Catechism of the Catholic Church, on grace (1996 to 2005)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P6Z.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-beatitudes": {
+    "title": "Catechism of the Catholic Church, on the Beatitudes (1716 to 1717)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P5I.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-sunday": {
+    "title": "Catechism of the Catholic Church, on the Lord’s Day (2174 to 2188)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-intercession": {
+    "title": "Catechism of the Catholic Church, on prayer of intercession (2634 to 2636)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P98.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-amen": {
+    "title": "Catechism of the Catholic Church, on the end of the Lord’s Prayer (2855 to 2856)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__PAD.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-tradition": {
+    "title": "Catechism of the Catholic Church, on the apostolic Tradition (75 to 79)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__PK.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-scripture-tradition": {
+    "title": "Catechism of the Catholic Church, on Tradition and Scripture (80 to 83)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__PL.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-meditation": {
+    "title": "Catechism of the Catholic Church, on meditation (2705 to 2708)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P9L.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "oca-icons": {
+    "title": "Icons, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/icons",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-altar": {
+    "title": "Altar Table, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/altar-table",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-vestments": {
+    "title": "Vestments, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/vestments",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-church-year": {
+    "title": "Church Year, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/church-year",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-lent": {
+    "title": "Great Lent, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/great-lent",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-fasting": {
+    "title": "Lenten Fasting, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/lenten-fasting",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-ascension": {
+    "title": "Ascension, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/ascension1",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-epiphany": {
+    "title": "Epiphany, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/epiphany",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-holy-week": {
+    "title": "Holy Week, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/holy-week",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-palm-sunday": {
+    "title": "Lazarus Saturday and Palm Sunday, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/lazarus-saturday-and-palm-sunday",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-pentecost": {
+    "title": "Pentecost, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/pentecost-the-descent-of-the-holy-spirit",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-liturgy": {
+    "title": "The Divine Liturgy, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/the-divine-liturgy",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-epistle": {
+    "title": "Epistle, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/epistle",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-chrismation": {
+    "title": "Chrismation, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/chrismation",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-monasticism": {
+    "title": "Monasticism, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/monasticism",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-orders": {
+    "title": "Holy Orders, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-orders",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-baptism": {
+    "title": "Baptism, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/baptism",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-vespers": {
+    "title": "Vespers, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-daily-cycles-of-prayer/vespers",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "catechism-life-of-jesus": {
+    "title": "Catechism of the Catholic Church, on the life of Jesus (512 to 570)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1L.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
   "matthew-3": {
     "title": "Gospel of Matthew, chapter 3",
     "publisher": "New American Bible, on the Vatican website",
@@ -8770,6 +9070,24 @@
     "publisher": "Episcopal News Service",
     "url": "https://episcopalnewsservice.org/2015/07/29/site-cleaning-begins-at-haitis-holy-trinity-cathedral/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wb-older": {
+    "title": "Population ages 65 and above, % of total",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-births": {
+    "title": "Fertility rate, births per woman",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-ages": {
+    "title": "Population by five-year age group and sex, % of males and of females",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.POP.0004.MA.5Y",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
   },
   "chi-didache": {
     "title": "The Didache, abridged, translated by J. B. Lightfoot",

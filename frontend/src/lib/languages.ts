@@ -24,6 +24,7 @@ const ONLY_ENGLISH = [
 	'/[collection=collection]',
 	...COLLECTIONS.map((c) => c.path),
 	'/family-tree',
+	'/glossary',
 	'/children',
 	'/learn',
 	'/worship',
@@ -42,7 +43,9 @@ const ONLY_ENGLISH = [
 	'/freedom',
 	'/missionaries',
 	'/charts',
-	'/downloads'
+	'/downloads',
+	'/chart-builder',
+	'/facts/library'
 ];
 /** Sections with nothing in them yet, by language. No menu or page there links to them. */
 const NOT_YET: Partial<Record<Locale, string[]>> = {
