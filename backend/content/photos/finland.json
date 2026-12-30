@@ -13,5 +13,35 @@
         "caption": "A choir sings in Helsinki Cathedral, Finland"
       }
     }
+  },
+  {
+    "file": "petajavesi-old-church-winter",
+    "width": 1280,
+    "height": 960,
+    "credit": "Maaritti Siitonen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pet%C3%A4j%C3%A4veden_vanha_kirkko_talvella.jpg",
+    "languages": {
+      "en": {
+        "alt": "A dark log church and its bell tower among bare trees, in light snow",
+        "caption": "Petäjävesi Old Church in winter"
+      }
+    }
+  },
+  {
+    "file": "petajavesi-old-church-inside",
+    "width": 1197,
+    "height": 1600,
+    "credit": "Antti Bilund",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pet%C3%A4j%C3%A4vesi_Old_Church_interior_pulpit_choir.JPG",
+    "languages": {
+      "en": {
+        "alt": "A carved and painted pulpit, plain pews and a painting of the Last Supper inside a church of logs",
+        "caption": "Inside Petäjävesi Old Church"
+      }
+    }
   }
 ]

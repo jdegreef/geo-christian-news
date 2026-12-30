@@ -31,6 +31,7 @@ from .models import (
     CountryText,
     DayPrayer,
     Entry,
+    EssayPicture,
     Guide,
     LongStory,
     Passage,
@@ -47,6 +48,7 @@ KINDS = (
     "article",
     "guide",
     "worship",
+    "essay",
     "lesson",
     "topic",
     "story",
@@ -233,6 +235,16 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
             Item(
                 *("worship", None, set(), w.key, w.title, f"{w.page.title}: {w.place}", searched),
                 page=f"worship/{w.page.key}",
+            )
+        )
+    pictures = EssayPicture.objects.filter(essay__language=language).select_related("essay")
+    for p in pictures.order_by("essay__order", "order"):
+        searched = [(TITLE, p.title), (COUNTRY, p.essay.title), (BODY, p.text)]
+        searched.append((BODY, kinds.get("essay", "")))
+        items.append(
+            Item(
+                *("essay", None, set(), f"picture-{p.order + 1}", p.title, p.essay.title, searched),
+                page=f"photo-essays/{p.essay.key}",
             )
         )
     items += _lessons(language, kinds.get("lesson", ""))
