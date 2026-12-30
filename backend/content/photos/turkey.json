@@ -13,5 +13,20 @@
         "caption": "The Cathedral of the Holy Spirit, a Catholic church in Istanbul"
       }
     }
+  },
+  {
+    "file": "goreme-dark-church",
+    "width": 1600,
+    "height": 901,
+    "credit": "Rigorius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cappadocia_G%C3%B6reme_Dark-Church_20241003_144412.jpg",
+    "languages": {
+      "en": {
+        "alt": "Carved arches and dark openings in a pale rock face",
+        "caption": "The Dark Church in the rock at Göreme"
+      }
+    }
   }
 ]

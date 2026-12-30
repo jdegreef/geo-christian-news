@@ -164,5 +164,35 @@
         "caption": "Inside St Anthony’s Church in Katowice"
       }
     }
+  },
+  {
+    "file": "hungarian-pilgrims-walk-world-youth-day",
+    "width": 1600,
+    "height": 900,
+    "credit": "Rbalint",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hungarians_on_the_WYD_08.jpg",
+    "languages": {
+      "en": {
+        "alt": "Pilgrims with flags walking along a wide road",
+        "caption": "Hungarian pilgrims walk to World Youth Day in Poland"
+      }
+    }
+  },
+  {
+    "file": "pilgrims-tents-world-youth-day-krakow",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Syrio",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:GMG_2016_-_Tendopoli_dei_pellegrini.jpg",
+    "languages": {
+      "en": {
+        "alt": "Crowd of young pilgrims camping in a large open field",
+        "caption": "Pilgrims' tents at World Youth Day near Krakow, Poland"
+      }
+    }
   }
 ]
