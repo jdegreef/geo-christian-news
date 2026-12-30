@@ -13,5 +13,20 @@
         "caption": "Oslo Gospel Choir in Askøy, Norway"
       }
     }
+  },
+  {
+    "file": "borgund-stave-church-laerdal",
+    "width": 1033,
+    "height": 1600,
+    "credit": "Ximonic (Simo Räsänen)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Borgund_Stave_Church_in_L%C3%A6rdalen,_2013_June.jpg",
+    "languages": {
+      "en": {
+        "alt": "Dark wooden stave church in a green valley",
+        "caption": "Borgund Stave Church in Lærdal, Norway"
+      }
+    }
   }
 ]

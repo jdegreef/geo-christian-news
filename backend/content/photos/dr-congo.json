@@ -269,5 +269,20 @@
         "caption": "Campos em Bombo-Lumene, perto de Kinshasa"
       }
     }
+  },
+  {
+    "file": "baptism-congo-river",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Alfani Franck",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Un_baptis%C3%A9_sur_le_fleuve_Congo.jpg",
+    "languages": {
+      "en": {
+        "alt": "Three people standing waist-deep in a wide river for a baptism",
+        "caption": "A baptism in the Congo River in the Democratic Republic of the Congo"
+      }
+    }
   }
 ]
