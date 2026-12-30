@@ -5,8 +5,9 @@
 	import FactList, { withSource } from '#lib/FactList.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import Pills from '#lib/Pills.svelte';
+	import { hasSection } from '#lib/languages.ts';
 	import { m } from '#lib/paraglide/messages.js';
-	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import type { Named } from '#lib/types.ts';
 
 	/** A topic can have over a hundred facts, so it shows this many at a time. */
@@ -48,6 +49,12 @@
 		<a href={localizeHref('/mission-moment')}>{m.moment()}</a>
 		<span class="muted">{m.moment_intro()}</span>
 	</p>
+	{#if hasSection('/facts/library', getLocale())}
+		<p class="moment">
+			<a href={localizeHref('/facts/library')}>{m.library_title()}</a>
+			<span class="muted">{m.library_intro()}</span>
+		</p>
+	{/if}
 	<div class="choices">
 		{#each choices as { key, label, all, now } (key)}
 			<details class="card" bind:open={open[key]}>
