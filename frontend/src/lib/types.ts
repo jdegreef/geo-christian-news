@@ -252,6 +252,8 @@ export interface Country extends CountryCard {
 	/** There is a page at /countries/<slug>/children. */
 	has_childrens_page: boolean;
 	summary: string;
+	/** The church today, in the order it is told. Empty until it is written. */
+	state: (Passage & { aspect: 'churches' | 'growth' | 'challenges' | 'hope' })[];
 	history: (Line & { words: Words })[];
 	facts: Line[];
 	prayers: Prayer[];

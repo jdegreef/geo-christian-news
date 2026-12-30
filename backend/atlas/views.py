@@ -414,6 +414,12 @@ def country(request, slug):
             .values("name", slug=F("region__slug"))
             .first(),
             "figures": [_figure(f) for f in figures],
+            "state": [
+                {"aspect": line.aspect, **_passage(line, linker, seen)}
+                for line in place.state.filter(language=language)
+                .select_related("source")
+                .prefetch_related("also")
+            ],
             "history": [
                 {**line, "words": linker.runs(line["text"], seen)}
                 for line in _lines(place, language, Entry.Kind.HISTORY)

@@ -283,6 +283,35 @@ class Entry(models.Model):
         return self.text[:60]
 
 
+class StateLine(models.Model):
+    """A sourced line about a country's church today, under one of four headings."""
+
+    class Aspect(models.TextChoices):
+        CHURCHES = "churches", "Main churches"
+        GROWTH = "growth", "Growth or decline"
+        CHALLENGES = "challenges", "Challenges"
+        HOPE = "hope", "Signs of hope"
+
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="state")
+    aspect = models.CharField(max_length=10, choices=Aspect.choices)
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="state_lines")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_state_lines")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["country", "language", "order"], name="one_state_line_per_place"
+            )
+        ]
+
+    def __str__(self):
+        return self.text[:60]
+
+
 class Chapter(models.Model):
     """A chapter of a country's Christian history, on its own page."""
 

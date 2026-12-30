@@ -26,6 +26,7 @@ from .models import (
     Milestone,
     Passage,
     Person,
+    StateLine,
     Story,
 )
 from .search import SAME, START, _named, _vocabulary, distinct, find, stem, words
@@ -75,6 +76,12 @@ def _items(language: str, texts: dict[int, CountryText]) -> list[dict]:
         text = f"{e.label}: {e.text}" if e.label else e.text
         path = f"/countries/{page.country.slug}#{e.kind}-{index}"
         add(text, page.name, path, [e.source], [e.country_id])
+    today = StateLine.objects.filter(language=language, country__in=texts)
+    for line in today.select_related("source").prefetch_related("also"):
+        page = texts[line.country_id]
+        path = f"/countries/{page.country.slug}#state-{line.aspect}"
+        about = line.get_aspect_display()
+        add(line.text, page.name, path, sources(line), [line.country_id], about)
     passages = Passage.objects.filter(chapter__language=language, chapter__country__in=texts)
     for p in passages.select_related("chapter", "source").prefetch_related("also"):
         page = texts[p.chapter.country_id]

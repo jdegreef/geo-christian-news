@@ -33,6 +33,7 @@ const PAGES = [
 	'/countries/kenya/history',
 	'/countries/kenya/pack',
 	'/countries/kenya/prayer-sheet',
+	'/countries/malawi',
 	'/data',
 	'/downloads',
 	'/embed/country/kenya',

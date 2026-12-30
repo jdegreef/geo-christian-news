@@ -7,7 +7,7 @@ text, so a new article is linked from every page that already mentions it, and a
 
 import re
 
-from .models import Article, ArticlePassage, Entry, GuidePassage, Passage, Person, Story
+from .models import Article, ArticlePassage, Entry, GuidePassage, Passage, Person, StateLine, Story
 
 # Other names that begin with an article's title. They are never linked.
 SOMEONE_ELSE = ["Martin Luther King", "London Missionary Society"]
@@ -81,7 +81,8 @@ class Linker:
                 Entry.objects.filter(kind=Entry.Kind.HISTORY, language=language).values_list(
                     "country", "text"
                 )
-            ),
+            )
+            | places(StateLine.objects.filter(language=language).values_list("country", "text")),
             "histories": places(
                 Passage.objects.filter(chapter__language=language).values_list(
                     "chapter__country", "text"

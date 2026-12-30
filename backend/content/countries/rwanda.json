@@ -81,6 +81,67 @@
       "other_names": ["Rwandan", "Rwandans"],
       "headline": "A church learning to grieve, confess and heal",
       "summary": "Almost everyone in Rwanda is Christian. Revival began here in the 1930s, and in 1994 the country suffered a genocide in which churches, too, were found wanting. Many believers have worked for healing since.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is the largest. Anglicans, Presbyterians, Baptists and Seventh-day Adventists are the largest of the others.",
+          "sources": [
+            "wcc-rwanda"
+          ]
+        },
+        {
+          "aspect": "churches",
+          "text": "The World Council of Churches gives about 1 million Anglicans, 300,000 Presbyterians and 258,000 members in one group of Baptist churches. It does not say what year these figures are from.",
+          "sources": [
+            "wcc-rwanda-anglican",
+            "wcc-rwanda-presbyterian",
+            "wcc-rwanda-baptist"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Nearly everyone was already Christian in 2010, so the share has stayed at 97%. The number grew with the population, from about 10 million to about 13 million in 2020.",
+          "sources": [
+            "pew-composition"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Many new churches have appeared since 1994, above all Pentecostal ones.",
+          "sources": [
+            "wcc-rwanda"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "In 2024 officials inspected places of worship and closed those that broke the rules on buildings, safety and training. The government says more than 8,000 of about 14,000 fell short. Another count found just over 4,000 closed. In one Anglican diocese only 23 of 239 churches were still open.",
+          "sources": [
+            "cd-rwanda-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The government says the rules protect worshippers. Some pastors say they do not fit small village churches.",
+          "sources": [
+            "cd-rwanda-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "A training course made for African church leaders now counts towards the rules, so pastors who cannot afford university have a way to qualify.",
+          "sources": [
+            "cd-rwanda-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Since 1994 churches have worked to heal deep wounds. Presbyterians prepare young people to build peace, and Anglicans serve many who live with trauma.",
+          "sources": [
+            "wcc-rwanda-presbyterian",
+            "wcc-rwanda-anglican"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1900",

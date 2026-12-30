@@ -42,6 +42,7 @@ from .models import (
     Region,
     Report,
     Source,
+    StateLine,
     Story,
     Topic,
     WorldFigure,
@@ -233,7 +234,7 @@ class ContentTests(TestCase):
     def test_every_line_of_a_history_page_has_a_source(self):
         countries = self.client.get("/api/countries/").json()
         written = [c for c in countries if c["has_history_page"]]
-        self.assertEqual(len(written), 25)
+        self.assertEqual(len(written), 35)
         for country in written:
             body = self.client.get(f"/api/countries/{country['slug']}/history/").json()
             self.assertIs(body["finished"], country["finished"])
@@ -245,6 +246,18 @@ class ContentTests(TestCase):
             self.assertFalse(any("wikipedia" in s["url"] for s in sources))
         with self.assertRaises(IntegrityError), transaction.atomic():
             Chapter.objects.first().passages.create(order=99, text="Unsourced")
+
+    def test_the_church_today_covers_every_heading_with_sources(self):
+        described = set(StateLine.objects.values_list("country__slug", flat=True))
+        self.assertGreaterEqual(len(described), 10)
+        for slug in described:
+            lines = self.client.get(f"/api/countries/{slug}/").json()["state"]
+            self.assertEqual({line["aspect"] for line in lines}, set(StateLine.Aspect.values))
+            sources = [s for line in lines for s in line["sources"]]
+            self.assertTrue(all(line["sources"] for line in lines))
+            self.assertTrue(all(s["url"].startswith("https://") for s in sources))
+            self.assertFalse(any("wikipedia" in s["url"] for s in sources))
+        self.assertEqual(self.nigeria(language="xx").json().get("state", []), [])
 
     def test_every_mission_moment_finds_its_prayer_and_photo(self):
         marked = Entry.objects.filter(language="en", moment_prayer__isnull=False)
