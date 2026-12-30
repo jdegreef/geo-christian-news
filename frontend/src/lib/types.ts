@@ -1,3 +1,5 @@
+import type { Run } from '#lib/search.ts';
+
 export interface Source {
 	key: string;
 	title: string;
@@ -819,4 +821,59 @@ export interface CountryFreedom {
 	society: number | null;
 	answers: { key: string; ask: string; answer: string }[];
 	pressure: { year: number; value: number; source: Source } | null;
+}
+
+/** A figure for one year. */
+export interface YearPoint {
+	year: number;
+	/** Null where the source says only that it is under 0.1%. */
+	value: number | null;
+}
+
+/** One measure for the places a reader chose. "world" is the whole world, and has no name. */
+export interface ChartData {
+	measure: string;
+	/** Every measure there is to choose. */
+	measures: string[];
+	sources: Source[];
+	/** Oldest figure first. */
+	series: (Named & { has_page: boolean; points: YearPoint[] })[];
+	/** Chosen places the source has nothing on. */
+	missing: string[];
+}
+
+export type Religion = 'christian' | 'muslim' | 'none' | 'buddhist' | 'hindu' | 'jewish' | 'other';
+type Ages = Record<'men' | 'women', number[]>;
+
+/** The charts on a country's page. Each is null or missing where its source has nothing. */
+export interface CountryCharts extends Named {
+	religions: {
+		names: Religion[];
+		years: { year: number; values: (number | null)[] }[];
+		sources: Source[];
+	} | null;
+	/** Each age group's share of everyone, in steps of five years. The last is 80 and over. */
+	ages: (Ages & { year: number; world: Ages; sources: Source[] }) | null;
+	neighbours: Record<
+		string,
+		{ rows: (Named & YearPoint & { has_page: boolean })[]; sources: Source[] }
+	>;
+	since: Record<string, { country: YearPoint[]; world: YearPoint[]; sources: Source[] }>;
+}
+
+export type FactKind = 'fact' | 'number' | 'history' | 'moment' | 'article';
+
+/** A page of the fact library. */
+export interface Library {
+	everything: number;
+	query: string;
+	corrected: string;
+	partial: boolean;
+	counts: Record<FactKind, number>;
+	page: number;
+	pages: number;
+	found: number;
+	countries: Named[];
+	topics: Named[];
+	facts: { kind: FactKind; title: Run[]; text: Run[]; path: string; sources: Source[] }[];
 }

@@ -9071,6 +9071,24 @@
     "url": "https://episcopalnewsservice.org/2015/07/29/site-cleaning-begins-at-haitis-holy-trinity-cathedral/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
+  "wb-older": {
+    "title": "Population ages 65 and above, % of total",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-births": {
+    "title": "Fertility rate, births per woman",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-ages": {
+    "title": "Population by five-year age group and sex, % of males and of females",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.POP.0004.MA.5Y",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
   "ct-china-church": {
     "title": "From Foreign Mission to Chinese Church, by Daniel H. Bays (2008)",
     "publisher": "Christianity Today",
@@ -9287,12 +9305,6 @@
     "url": "https://church.observer/about",
     "terms": "Our own words."
   },
-  "catechism-baptism": {
-    "title": "Catechism of the Catholic Church, on baptism (1229 to 1233)",
-    "publisher": "The Holy See",
-    "url": "https://www.vatican.va/archive/ENG0015/__P3J.HTM",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "ct-albania": {
     "title": "Albania awakens from atheism (1991)",
     "publisher": "Christianity Today",
@@ -9453,6 +9465,12 @@
     "title": "Christian Worship: Unity in Cultural Diversity (1996)",
     "publisher": "The Lutheran World Federation",
     "url": "https://lutheranworld.org/sites/default/files/2022-02/lwf_studies_christian_worship_unity_cultural_diversity.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "catechism-baptism-rite": {
+    "title": "Catechism of the Catholic Church, on baptism (1229 to 1233)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P3J.HTM",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }

@@ -45,6 +45,7 @@ export const SECTIONS: (Link & { icon: IconName; hue: string; holds?: string[] }
 			'/freedom',
 			'/missionaries',
 			'/charts',
+			'/chart-builder',
 			'/downloads'
 		]
 	},
