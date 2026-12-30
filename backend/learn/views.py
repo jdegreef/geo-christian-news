@@ -8,7 +8,6 @@ from atlas.views import _chosen_photos, _language, _passage, _source
 
 from .models import Course, FamilySheet, Path, Quiz, ReadingList, Word
 
-
 # The photo at the top of the learning centre.
 LEAD = "home/ghana-church-members"
 
