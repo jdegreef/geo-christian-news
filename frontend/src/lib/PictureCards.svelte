@@ -8,15 +8,18 @@
 	let {
 		guides,
 		under = '/guides',
-		heading = 'h3'
+		heading = 'h3',
+		narrow = false
 	}: {
 		guides: Pick<PageCard, 'key' | 'title' | 'summary' | 'photo'>[];
 		under?: string;
 		heading?: 'h2' | 'h3';
+		/** Five to a row on a wide screen, not four. */
+		narrow?: boolean;
 	} = $props();
 </script>
 
-<ul>
+<ul class={{ narrow }}>
 	{#each guides as { key, title, summary, photo } (key)}
 		<li>
 			<a class="card" href={localizeHref(`${under}/${key}`)}>
@@ -45,6 +48,9 @@
 		display: grid;
 		grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
 		gap: 1.75rem 1.5rem;
+	}
+	.narrow {
+		grid-template-columns: repeat(auto-fill, minmax(min(12.5rem, 100%), 1fr));
 	}
 	li {
 		display: flex;
