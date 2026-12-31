@@ -46,6 +46,7 @@ from atlas.models import (
     Region,
     RegionText,
     Source,
+    StateLine,
     Story,
     StoryLink,
     Topic,
@@ -180,6 +181,7 @@ class Command(BaseCommand):
         country, _ = Country.objects.update_or_create(slug=slug, defaults={"iso2": data["iso2"]})
         country.figures.all().delete()
         country.entries.all().delete()
+        country.state.all().delete()
         country.prayers.all().delete()
         Figure.objects.bulk_create(
             Figure(country=country, **{**f, "source": self.sources[f["source"]]})
@@ -212,6 +214,18 @@ class Command(BaseCommand):
                     )
                     for order, line in enumerate(text.get(kind, []))
                 )
+            for order, line in enumerate(text.get("state", [])):
+                if line["aspect"] not in StateLine.Aspect.values:
+                    raise CommandError(f"{slug}: no heading called {line['aspect']}")
+                first, *also = [self.sources[key] for key in line["sources"]]
+                StateLine.objects.create(
+                    country=country,
+                    language=language,
+                    order=order,
+                    aspect=line["aspect"],
+                    text=line["text"],
+                    source=first,
+                ).also.set(also)
             Prayer.objects.bulk_create(
                 Prayer(country=country, language=language, weekday=day, **prayer)
                 for day, prayer in enumerate(text.get("prayers", []))

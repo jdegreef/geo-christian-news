@@ -1,0 +1,157 @@
+{
+  "en": {
+    "summary": "African evangelists did much to bring the gospel to Zimbabwe, and Zimbabweans founded some of southern Africa’s largest churches. Christians also took part in the long struggle over who should rule.",
+    "chapters": [
+      {
+        "period": "1560 to 1896",
+        "title": "First tries and a martyr",
+        "passages": [
+          {
+            "text": "Gonçalo da Silveira, a Portuguese Jesuit, reached the court of the Shona ruler at the end of 1560. He baptised the king within weeks. Then he was accused of being a spy, and killed.",
+            "sources": [
+              "dacb-silveira"
+            ]
+          },
+          {
+            "text": "Lasting Catholic work began only in 1879. Protestant missions spread from 1891. Basotho evangelists from the south had already crossed the Limpopo to preach, before the Dutch Reformed station at Morgenster opened.",
+            "sources": [
+              "vatican-bulawayo-1988",
+              "wcc-zimbabwe-reformed",
+              "wcc-zimbabwe-methodist"
+            ]
+          },
+          {
+            "text": "Bernard Mizeki, an Anglican teacher born in Mozambique, settled among the Shona in 1891. When people rose against the settlers in 1896 he was told to flee. He would not leave the Christians in his care, and was speared on the night of 18 June. Pilgrims still come each year.",
+            "sources": [
+              "dacb-mizeki"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1901 to 1930",
+        "title": "Land and dignity",
+        "photo": "mutare-methodist-church",
+        "passages": [
+          {
+            "text": "Arthur Cripps, an English priest who lived as one of the poor, fought the company that ran the country over its plan to take what land Africans had left. He bought farms where they could settle, and went everywhere on foot.",
+            "sources": [
+              "dacb-cripps"
+            ]
+          },
+          {
+            "text": "Matthew Zwimba, a chief’s son, had been dismissed as a Methodist teacher. In 1915 he founded the first independent church among the Shona, and spoke up for his people.",
+            "sources": [
+              "dacb-zwimba"
+            ]
+          },
+          {
+            "text": "Swedish Lutherans, who began in 1903 with evangelists from Natal, ordained their first African pastor in 1937.",
+            "sources": [
+              "wcc-zimbabwe-lutheran"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1925 to 1973",
+        "title": "Prophets of the Spirit",
+        "photo": "epworth-outdoor-worship",
+        "passages": [
+          {
+            "text": "Samuel Mutendi brought the Zion Christian Church home from South Africa. He built a holy city with schools and a place of healing, and was locked up several times by the colonial rulers.",
+            "sources": [
+              "dacb-mutendi"
+            ]
+          },
+          {
+            "text": "In 1932 two men from the east of the country each had a vision. Johane Maranke and Johane Masowe travelled and preached to Africans, calling them to turn from sin and healing the sick. Their followers are known as Apostles.",
+            "sources": [
+              "dacb-maranke",
+              "dacb-masowe"
+            ]
+          },
+          {
+            "text": "By Masowe’s death in 1973 he had more than half a million followers in nine countries.",
+            "sources": [
+              "dacb-masowe"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1953 to 1980",
+        "title": "The struggle for freedom",
+        "photo": "mutare-cathedral",
+        "passages": [
+          {
+            "text": "Garfield Todd, a missionary from New Zealand, became prime minister in 1953. His own party forced him out for wanting to give more Africans the vote.",
+            "sources": [
+              "dacb-todd"
+            ]
+          },
+          {
+            "text": "In 1965 the white government broke away from Britain. In 1968 the Methodist Abel Muzorewa became the first African to lead a major church in the country. He led the campaign that stopped a deal to put off majority rule for decades. He later headed a short-lived government that failed to end the war.",
+            "sources": [
+              "wcc-zimbabwe",
+              "dacb-muzorewa"
+            ]
+          },
+          {
+            "text": "Janice McLaughlin, an American Catholic sister, wrote reports on the war, was arrested, and was then deported. War hurt the churches too: the Methodists lost almost half their members in the 1970s. Independence came in 1980.",
+            "sources": [
+              "dacb-mclaughlin",
+              "wcc-zimbabwe-methodist",
+              "wcc-zimbabwe"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1998 to today",
+        "title": "Praying and speaking",
+        "photo": "harare-convention-singers",
+        "passages": [
+          {
+            "text": "The World Council of Churches held its 50th anniversary assembly in Harare in 1998, under the words “Turn to God, rejoice in hope”.",
+            "sources": [
+              "wcc-harare-1998"
+            ]
+          },
+          {
+            "text": "As elections were rigged and opponents harassed, church bodies sometimes spoke out. Some churches still backed the government.",
+            "sources": [
+              "wcc-zimbabwe"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Bernard Mizeki",
+        "years": "About 1861–1896",
+        "text": "He learned English, Dutch, French and eight African languages while working as a labourer, and helped to translate the Bible.",
+        "source": "dacb-mizeki"
+      },
+      {
+        "name": "Johane Maranke",
+        "years": "1912–1963",
+        "text": "For thirty years he travelled, often on foot, through southern Africa and as far north as Congo.",
+        "source": "dacb-maranke"
+      },
+      {
+        "name": "Samuel Mutendi",
+        "years": "About 1890–1976",
+        "text": "Founder of the Zion Christian Church in Zimbabwe. It had about 500,000 members in 1996.",
+        "source": "dacb-mutendi"
+      },
+      {
+        "name": "Arthur Shearly Cripps",
+        "years": "1869–1952",
+        "text": "He gave away food and clothes, and went blind at about sixty, but went on walking to his people with a friend to guide him.",
+        "source": "dacb-cripps"
+      }
+    ]
+  }
+}

@@ -38,6 +38,7 @@ from .models import (
     Person,
     Prayer,
     RegionText,
+    StateLine,
     Story,
     TopicText,
     WorshipEntry,
@@ -258,6 +259,14 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
         add(
             *(e.kind, [e.country], f"{e.kind}-{index}", e.label, e.text, source),
             publisher=e.source.publisher,
+        )
+    # A line on the church today is a fact too, and a match opens its heading.
+    today = StateLine.objects.filter(language=language).select_related("source", "country")
+    for line in today.order_by("country__slug", "order"):
+        source = f"{line.source.publisher} {line.source.title}"
+        add(
+            *("fact", [line.country], f"state-{line.aspect}", "", line.text, source),
+            publisher=line.source.publisher,
         )
     # The history page is searched as history, and a match opens the chapter it is in.
     passages = Passage.objects.filter(chapter__language=language)

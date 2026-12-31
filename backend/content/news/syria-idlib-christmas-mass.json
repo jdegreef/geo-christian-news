@@ -1,0 +1,28 @@
+{
+  "language": "en",
+  "countries": [
+    "syria"
+  ],
+  "topics": [
+    "worship",
+    "peace"
+  ],
+  "date": "2026-12-25",
+  "good_news": true,
+  "photo": "syria/maaloula-valley",
+  "headline": "A Syrian village fills its church at Christmas after years away",
+  "summary": "More than 100 people came to Mass on Christmas morning in a Christian village in Idlib, in north-west Syria, the Associated Press reports. The congregation has grown since last Christmas. A local official says about 90% of the residents have returned.",
+  "background": "Armed groups took over many Christians’ homes and farmland in Idlib during the war. The parish priest says most have been given back, but a small share has not. The church in Idlib city is still closed, because the Christians who fled the city have not returned. Euronews reports that a foundation linked to the Vatican is paying for 25 new homes in the area.",
+  "prayer": "Give thanks for families who are home again, and pray for safety for every community in Syria.",
+  "reviewer_note": "Two reports read. The 90% is one local official’s estimate. We left out the name of the village and of those quoted, though both reports name the village. The photo shows Maaloula, a different place: please check that the caption makes this clear enough.",
+  "links": [
+    {
+      "publisher": "Associated Press, on OPB",
+      "url": "https://www.opb.org/article/2026/12/25/in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-years-of-dispossession/"
+    },
+    {
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall"
+    }
+  ]
+}

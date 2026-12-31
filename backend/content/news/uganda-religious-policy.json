@@ -3,7 +3,9 @@
   "countries": [
     "uganda"
   ],
-  "topics": ["persecution"],
+  "topics": [
+    "persecution"
+  ],
   "date": "2026-12-11",
   "photo": "uganda/brick-church",
   "headline": "Ugandan religious leaders question plan to register places of worship",
@@ -15,6 +17,10 @@
     {
       "publisher": "Christian Daily International",
       "url": "https://www.christiandaily.com/news/ugandan-leaders-warn-policy-could-threaten-freedom-of-worship"
+    },
+    {
+      "publisher": "Daily Monitor",
+      "url": "https://www.monitor.co.ug/uganda/news/national/religious-leaders-govt-meet-over-new-policy-5674702"
     }
   ]
 }

@@ -1,9 +1,11 @@
 import logging
 from datetime import timedelta
+from functools import cache
 from itertools import groupby
 from math import ceil
 from urllib.parse import urljoin
 
+from django.conf import settings
 from django.core.exceptions import ValidationError
 from django.core.validators import validate_email
 from django.db import connection
@@ -17,6 +19,7 @@ from . import emails
 from .ask import answer
 from .feeds import feeds
 from .links import Linker
+from .management.commands.load_content import read
 from .models import (
     Album,
     Article,
@@ -118,6 +121,12 @@ def _history_years(language) -> dict[int, int]:
         _, ids, labels = zip(*group, strict=True)
         years.update(zip(ids, years_of(labels), strict=True))
     return years
+
+
+@cache
+def one_page_countries() -> dict[str, dict]:
+    """The dates and facts chosen for each country's infographic, by its slug."""
+    return read(settings.BASE_DIR / "content/infographics.json")
 
 
 def _text_or_404(slug, language) -> CountryText:
@@ -415,12 +424,19 @@ def country(request, slug):
             .values("name", slug=F("region__slug"))
             .first(),
             "figures": [_figure(f) for f in figures],
+            "state": [
+                {"aspect": line.aspect, **_passage(line, linker, seen)}
+                for line in place.state.filter(language=language)
+                .select_related("source")
+                .prefetch_related("also")
+            ],
             "history": [
                 {**line, "words": linker.runs(line["text"], seen)}
                 for line in _lines(place, language, Entry.Kind.HISTORY)
             ],
             "has_childrens_page": place.childrens_pages.filter(language=language).exists(),
             "has_history_page": place.chapters.filter(language=language).exists(),
+            "has_infographic": slug in one_page_countries(),
             "facts": _lines(place, language, Entry.Kind.FACT),
             "prayers": _prayers(place, language),
             "moments": _moments(place, language),

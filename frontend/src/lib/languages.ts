@@ -45,7 +45,8 @@ const ONLY_ENGLISH = [
 	'/charts',
 	'/downloads',
 	'/chart-builder',
-	'/facts/library'
+	'/facts/library',
+	'/infographics'
 ];
 /** Sections with nothing in them yet, by language. No menu or page there links to them. */
 const NOT_YET: Partial<Record<Locale, string[]>> = {
