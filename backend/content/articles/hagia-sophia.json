@@ -48,6 +48,12 @@
           "photo": "archive/hagia-sophia-christ-mosaic",
           "passages": [
             {
+              "text": "Two men designed it, Anthemius of Tralles and Isidore of Miletus. The work took from 532 to 537.",
+              "sources": [
+                "unesco-istanbul"
+              ]
+            },
+            {
               "text": "The building that stands today dates from the 6th century, when the city was the capital of the eastern Roman Empire. It became the model for a whole family of churches, and later of mosques.",
               "sources": [
                 "unesco-istanbul"
@@ -57,6 +63,23 @@
               "text": "An old story says that envoys of Prince Vladimir of Kyiv came to worship here before the baptism of Rus. They reported that they had not known whether they were in heaven or on earth.",
               "sources": [
                 "ct-rus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What the city gave the world",
+          "passages": [
+            {
+              "text": "Hagia Sophia is one of many treasures in the old city. The mosaics of Constantinople’s churches and palaces influenced art in both East and West. In the 1550s the architect Sinan built the great Süleymaniye Mosque in the same city.",
+              "sources": [
+                "unesco-istanbul"
+              ]
+            },
+            {
+              "text": "Its influence was felt far to the north. The cathedral of Saint Sophia in Kyiv was designed to rival it, as a sign that Kyiv was a new Constantinople.",
+              "sources": [
+                "unesco-kyiv"
               ]
             }
           ]
