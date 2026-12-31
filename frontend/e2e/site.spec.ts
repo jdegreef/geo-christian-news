@@ -473,6 +473,24 @@ test('the prayer of the day follows the reader’s own calendar, and moves on to
 	await expect(title).toHaveText(next!);
 });
 
+test('each day’s prayer has its background, figures and points to pray for', async ({ page }) => {
+	// Cameroon is the last in the round.
+	await page.goto('/pray?day=2027-07-18');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pray for Cameroon');
+	await page.getByRole('link', { name: 'Why we pray' }).click();
+	await expect(page.getByRole('heading', { name: 'Background' })).toBeInViewport();
+	expect(await page.locator('.points li').count()).toBeGreaterThan(2);
+	await expect(page.locator('#behind dt')).toHaveCount(4);
+	// Every line leads to its source.
+	const cited = await page
+		.locator('#behind sup a')
+		.evaluateAll((all) =>
+			all.map((a) => document.querySelector(a.getAttribute('href')!)?.querySelector('a')?.href)
+		);
+	expect(cited.length).toBeGreaterThan(4);
+	for (const url of cited) expect(url).toMatch(/^https:/);
+});
+
 test('a reader finds a country in the prayer calendar and opens its day', async ({ page }) => {
 	await page.goto('/pray');
 	await page.getByText('More prayers').click();

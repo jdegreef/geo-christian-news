@@ -241,6 +241,11 @@ export interface DayPrayer {
 	/** There is a page at /countries/<slug>. */
 	has_page: boolean;
 	photo: Photo | null;
+	/** These three come only when `full` is asked for. Empty in a language that has none yet. */
+	background?: Passage[];
+	/** Short things to pray for, one to a line. */
+	points?: string[];
+	figures?: Figure[];
 }
 
 export interface CountryFacts {

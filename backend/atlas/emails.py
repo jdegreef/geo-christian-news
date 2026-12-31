@@ -286,7 +286,8 @@ def daily_prayer(day: date, unsubscribe: str) -> dict | None:
         return None
     name = prayer.in_sentence
     pray = f"{settings.SITE_URL}/pray"
-    links = [("More prayers", pray)]
+    links = [("Sources and figures", f"{pray}?day={day.isoformat()}"), ("More prayers", pray)]
+    background = [line.text for line in prayer.background.all()]
     if prayer.country.texts.filter(language=LANGUAGE).exists():
         page = f"{settings.SITE_URL}/countries/{prayer.country.slug}"
         links.insert(0, (f"About {name}", page))
@@ -300,11 +301,18 @@ def daily_prayer(day: date, unsubscribe: str) -> dict | None:
             [
                 f"<strong>Pray for {escape(name)}</strong><br>{escape(prayer.title)}",
                 escape(prayer.text),
+                "<strong>Pray for</strong>" + "".join(f"<br>• {escape(p)}" for p in prayer.points),
+                "<strong>Background</strong><br>" + escape(" ".join(background)),
                 " &nbsp; ".join(_link(url, label) for label, url in links),
             ],
             footer + (f"<br>{escape(postal)}" if postal else ""),
         ),
         "text": f"Pray for {name}\n{prayer.title}\n\n{prayer.text}\n\n"
+        + "Pray for\n"
+        + "".join(f"- {point}\n" for point in prayer.points)
+        + "\nBackground\n"
+        + " ".join(background)
+        + "\n\n"
         + "".join(f"{label}: {url}\n" for label, url in links)
         + "\n"
         + f"{why}\nUnsubscribe: {unsubscribe}"

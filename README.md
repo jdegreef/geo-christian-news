@@ -161,7 +161,7 @@ French, Spanish and Portuguese each have 15 countries with their histories, the 
 
 `backend/content/prayer-year.json` gives every country in the world a day in turn, on the Pray page, the home page and in the daily email. `order` is the round, which began on 1 January 2027 and starts again after the last country. `/pray/calendar` lists every country's day, and `/pray?day=2027-03-05` opens one.
 
-Each prayer is read again months later, so it asks and gives thanks, and leaves out numbers, dates and news. Name no person or place at risk. `in_sentence` is for names that need "the": "Pray for the Netherlands". A country's own page keeps its week of seven prayers, from its country file.
+Each prayer is read again months later, so its `text` asks and gives thanks, and leaves out numbers, dates and news. Facts go in `background`: two or three short lines that say why we pray, each with its `sources`, and with a year for anything that will change. `points` are three to five short, specific things to pray for. They ask, and state no news, because they carry no source. The Pray page adds the population, Christian share, poverty and pressure figures by itself, from `world/`. Look through the backgrounds once a round, because news in them grows old. Name no person or place at risk. `in_sentence` is for names that need "the": "Pray for the Netherlands". A country's own page keeps its week of seven prayers, from its country file.
 
 ## Photos on Cloudflare R2
 

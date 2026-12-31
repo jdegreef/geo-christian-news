@@ -1320,7 +1320,8 @@ def prayers(request):
 def prayer_days(request):
     """Pray for the world, from the day numbered ``from`` (1 January 1970 is 0; default today).
 
-    Gives ``count`` days, or one whole round of the world.
+    Gives ``count`` days, or one whole round of the world. ``full=1`` adds each country's
+    background and figures. It needs a ``count``: Pew lets us show its figures, not its whole table.
     """
     language = _language(request)
     first, count = (request.query_params.get(name, "") for name in ("from", "count"))
@@ -1329,6 +1330,7 @@ def prayer_days(request):
     found = prayers_from(day, int(count) if _is_short_number(count, 2) else None, language)
     photos = _lead_photos(language)
     pages = set(CountryText.objects.filter(language=language).values_list("country_id", flat=True))
+    full = request.query_params.get("full") == "1" and _is_short_number(count, 1)
     return Response(
         [
             {
@@ -1340,10 +1342,38 @@ def prayer_days(request):
                 "text": prayer.text,
                 "has_page": prayer.country_id in pages,
                 "photo": photos.get(prayer.country_id),
+                **(_behind(prayer) if full else {}),
             }
             for day, prayer in found
         ]
     )
+
+
+# The figures beside a prayer, in the order a reader sees them.
+PRAYER_FIGURES = ["population", "christian_share", "poverty", "pressure"]
+
+
+def _behind(prayer) -> dict:
+    """What stands behind a day's prayer: why we pray, some figures and what to pray for."""
+    figures = prayer.country.world_figures.filter(measure__in=PRAYER_FIGURES)
+    return {
+        "background": [
+            {"text": line.text, "sources": [_source(s) for s in [line.source, *line.also.all()]]}
+            for line in prayer.background.select_related("source").prefetch_related("also")
+        ],
+        "points": prayer.points,
+        "figures": [
+            {
+                "measure": f.measure,
+                "year": f.year,
+                "value": float(f.value),
+                "source": _source(f.source),
+            }
+            for f in sorted(
+                figures.select_related("source"), key=lambda f: PRAYER_FIGURES.index(f.measure)
+            )
+        ],
+    }
 
 
 def _is_short_number(text: str, digits: int) -> bool:

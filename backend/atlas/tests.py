@@ -1208,6 +1208,28 @@ class PrayerYearTests(TestCase):
         for prayer in prayers:
             self.assertLessEqual(len(prayer.text.split()), 50, prayer.name)
 
+    def test_every_country_has_a_sourced_background_and_points_to_pray_for(self):
+        prayers = DayPrayer.objects.filter(language="en").prefetch_related("background")
+        for prayer in prayers:
+            self.assertIn(len(prayer.background.all()), (2, 3), prayer.name)
+            self.assertIn(len(prayer.points), range(3, 6), prayer.name)
+            for line in prayer.background.all():
+                self.assertLessEqual(len(line.text.split()), 45, prayer.name)
+            for point in prayer.points:
+                self.assertLessEqual(len(point.split()), 16, point)
+                self.assertFalse(point.endswith("."), point)
+
+    def test_the_background_comes_only_when_asked_for_and_never_for_the_whole_world(self):
+        day = self.days(count=1, full=1)[0]
+        prayer = DayPrayer.objects.get(country__slug=day["slug"], language="en")
+        self.assertEqual(day["points"], prayer.points)
+        self.assertEqual(len(day["background"]), prayer.background.count())
+        for line in [*day["background"], *day["figures"]]:
+            for source in line.get("sources") or [line["source"]]:
+                self.assertTrue(source["url"].startswith("https://"))
+        for found in (self.days(count=1), self.days(full=1), self.days(count=99, full=1)):
+            self.assertNotIn("figures", found[0])
+
     def test_odd_numbers_and_other_languages(self):
         for odd in ("-1", "x", "999999999", "²", ""):
             self.assertEqual(self.days(**{"from": odd, "count": 1}), self.days(count=1))
@@ -1296,6 +1318,8 @@ class EmailTests(TestCase):
         email = emails.daily_prayer(emails.today(), "https://x.example")
         self.assertEqual(email["subject"], f"Pray for {page['in_sentence']}: {page['title']}")
         self.assertIn(page["text"], email["text"])
+        for point in DayPrayer.objects.get(country__slug=page["slug"], language="en").points:
+            self.assertIn(point, email["text"])
 
     def test_the_email_links_only_to_a_country_page_that_exists(self):
         with_page = set(CountryText.objects.values_list("country__slug", flat=True))
