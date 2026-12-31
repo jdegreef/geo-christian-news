@@ -1,0 +1,401 @@
+{
+  "kind": "flagship",
+  "photo": "archive/jerzy-popieluszko",
+  "languages": {
+    "en": {
+      "title": "The church under communism",
+      "summary": "In the 20th century, governments from Berlin to Beijing tried to outlive religion. How believers lived through it, from Moscow to Tirana.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "A new kind of enemy",
+          "photo": "archive/patriarch-tikhon",
+          "passages": [
+            {
+              "text": "Christians had been persecuted before by rulers who had another god. The government that took power in Russia in 1917 wanted no god at all.",
+              "sources": [
+                "chi-russia-persecution",
+                "chi-russia-timeline"
+              ]
+            },
+            {
+              "text": "At least 28 bishops were murdered in three years, and thousands of priests were killed or put in prison. Patriarch Tikhon was held for more than a year.",
+              "sources": [
+                "oca-russia",
+                "chi-russia-persecution"
+              ]
+            },
+            {
+              "text": "In 1927 Metropolitan Sergius, who led the church by then, promised loyalty to the Soviet state. Was it a betrayal, or a way to keep the church doors open? Some would not follow him. They worshipped in secret, and became known as the Catacomb Church.",
+              "sources": [
+                "oca-russia",
+                "chi-russia-timeline"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "1937",
+          "photo": "russia/solovetsky-monastery",
+          "passages": [
+            {
+              "text": "In 1937 the government asked people in the census whether they believed in God. After twenty years of teaching that there was none, more than half still believed.",
+              "sources": [
+                "chi-russia-persecution"
+              ]
+            },
+            {
+              "text": "Stalin’s answer was terror. In four months more than 30,000 people of the church were arrested, among them 166 bishops and more than 9,000 priests. By November half of these clergy had been put to death.",
+              "sources": [
+                "chi-russia-persecution"
+              ]
+            },
+            {
+              "text": "A second wave came a generation later. There were about 22,000 open churches in 1960, and about 7,000 four years later.",
+              "sources": [
+                "chi-russia-timeline"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Open Orthodox churches in the Soviet Union",
+            "unit": "churches",
+            "rows": [
+              [
+                "1960",
+                22000
+              ],
+              [
+                "1964",
+                7000
+              ]
+            ],
+            "source": "chi-russia-timeline"
+          }
+        },
+        {
+          "title": "How it spread",
+          "passages": [
+            {
+              "text": "After the Second World War Communist governments took power across Eastern Europe, and then in China and beyond. They did not all do the same thing.",
+              "sources": [
+                "wcc-romania-reformed",
+                "ct-china-church"
+              ]
+            }
+          ],
+          "table": {
+            "columns": [
+              "What the state did",
+              "What the church did"
+            ],
+            "rows": [
+              {
+                "name": "Soviet Union",
+                "cells": [
+                  {
+                    "text": "Shot or jailed clergy, then closed churches by law and by pressure",
+                    "sources": [
+                      "chi-russia-persecution",
+                      "chi-russia-timeline"
+                    ]
+                  },
+                  {
+                    "text": "Some leaders promised loyalty. Others worshipped in secret. In 1965 two priests, Eshliman and Yakunin, wrote openly to protest",
+                    "sources": [
+                      "chi-russia-timeline"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Ukraine",
+                "cells": [
+                  {
+                    "text": "Outlawed the Ukrainian Greek Catholic Church in 1946",
+                    "sources": [
+                      "vatican-ukraine-2000"
+                    ]
+                  },
+                  {
+                    "text": "Its people worshipped in secret. Its head, Josyf Slipyj, was a prisoner for 18 years",
+                    "sources": [
+                      "vatican-ukraine-2000",
+                      "vatican-brest"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Romania",
+                "cells": [
+                  {
+                    "text": "Took the church schools, jailed pastors, and closed monasteries",
+                    "sources": [
+                      "wcc-romania-reformed",
+                      "wcc-romania-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "Met in secret, with places and times passed on in code",
+                    "sources": [
+                      "chi-wurmbrand"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Poland",
+                "cells": [
+                  {
+                    "text": "Brought in martial law in 1981. Its secret police murdered a priest in 1984",
+                    "sources": [
+                      "ipn-popieluszko"
+                    ]
+                  },
+                  {
+                    "text": "Cared for those who were punished, and said Mass for striking workers",
+                    "sources": [
+                      "ipn-popieluszko"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "East Germany",
+                "cells": [
+                  {
+                    "text": "Watched people. The secret police had almost 100,000 staff, and even more informers",
+                    "sources": [
+                      "wcc-berlin-wall"
+                    ]
+                  },
+                  {
+                    "text": "Opened church doors for prayers for peace",
+                    "sources": [
+                      "wcc-berlin-wall"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Albania",
+                "cells": [
+                  {
+                    "text": "Banned all religion in 1967. Of 440 Orthodox priests, 22 lived to see the end",
+                    "sources": [
+                      "wcc-albania",
+                      "wcc-albania-smashed"
+                    ]
+                  },
+                  {
+                    "text": "Waited, and hid what it could. One church bell was kept safe by a Muslim family",
+                    "sources": [
+                      "wcc-albania-smashed"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "China",
+                "cells": [
+                  {
+                    "text": "Closed every church in 1966",
+                    "sources": [
+                      "ct-china-house"
+                    ]
+                  },
+                  {
+                    "text": "Met in the hills at night and recited the Bible by heart",
+                    "sources": [
+                      "ct-china-house"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Ethiopia",
+                "cells": [
+                  {
+                    "text": "In 1982 closed all 14 congregations of the Meserete Kristos Church",
+                    "sources": [
+                      "iirf-overcomers"
+                    ]
+                  },
+                  {
+                    "text": "Its leaders spent years in prison. The church went on without its buildings",
+                    "sources": [
+                      "iirf-overcomers",
+                      "ct-ethiopia-1985"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Four people",
+          "passages": [
+            {
+              "name": "Josyf Slipyj",
+              "when": "Ukraine",
+              "photo": "archive/josyf-slipyj",
+              "text": "He led the Ukrainian Greek Catholic Church when the state outlawed it. He came through 18 years of prison and exile, and John Paul II called him one of the most powerful figures of his church in that century.",
+              "sources": [
+                "vatican-brest"
+              ]
+            },
+            {
+              "name": "Richard and Sabina Wurmbrand",
+              "when": "Romania",
+              "text": "In 1945 the new government called the church leaders of Romania together to praise it. One after another they did. “Wipe the shame from the face of Jesus,” Sabina told her husband. She knew that she might lose him. “I do not need a coward for a husband.” He spoke. In 1948 he was arrested, and he spent 14 years in prison. She was sent to a labour camp for three.",
+              "sources": [
+                "chi-wurmbrand"
+              ]
+            },
+            {
+              "name": "Jerzy Popiełuszko",
+              "when": "Poland",
+              "photo": "archive/jerzy-popieluszko",
+              "text": "A young priest who said Mass for steelworkers on strike in Warsaw, and helped those who were punished after martial law. The secret police murdered him in 1984.",
+              "sources": [
+                "ipn-popieluszko"
+              ]
+            },
+            {
+              "name": "Gudina Tumsa",
+              "when": "Ethiopia",
+              "photo": "archive/gudina-tumsa-grave",
+              "text": "He was general secretary of the Mekane Yesus church. In 1979 he was arrested and let go, and offered a way out of the country. He said no. “Here is my church and my congregation.” Weeks later he was abducted and killed.",
+              "sources": [
+                "dacb-gudina"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Albania, the hardest case",
+          "photo": "albania/sacred-heart-jesus-catholic-church-tirana",
+          "passages": [
+            {
+              "text": "More than 2,000 places of worship were taken or pulled down in 1967. Mosques went too, for this was a mostly Muslim country.",
+              "sources": [
+                "ct-albania"
+              ]
+            },
+            {
+              "text": "Father Simon Jubani was in prison for 23 years. On 4 November 1990, just released, he said Mass at a cemetery chapel, although religion was still banned. When nothing happened he did it again a week later. Tens of thousands came to a Mass, and a bell rang that a Muslim family had hidden and kept safe.",
+              "sources": [
+                "ct-albania",
+                "wcc-albania-smashed"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How it ended",
+          "photo": "archive/leipzig-nikolaikirche",
+          "passages": [
+            {
+              "text": "In June 1979 John Paul II stood in Victory Square in Warsaw and said that no one can shut Christ out of human history. Poland still had a Communist government.",
+              "sources": [
+                "vatican-warsaw-1979"
+              ]
+            },
+            {
+              "text": "In Leipzig people met in St Nicholas Church to pray for peace. The prayers grew into marches every Monday in 1989, with calls for freedom to travel. On 9 November the Berlin Wall fell.",
+              "sources": [
+                "wcc-berlin-wall"
+              ]
+            },
+            {
+              "text": "The churches did not bring it down by themselves. They were a place where people could stand together.",
+              "sources": [
+                "wcc-berlin-wall",
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What was left",
+          "photo": "archive/russia-1988-millennium",
+          "passages": [
+            {
+              "text": "In 1988 the Soviet state let the church celebrate a thousand years since the baptism of the Rus. Three years later there was no Soviet Union.",
+              "sources": [
+                "chi-russia-timeline"
+              ]
+            },
+            {
+              "text": "The number of Russians who called themselves Orthodox went from 31% in 1991 to 72% in 2008. But only a small number go to church each week.",
+              "sources": [
+                "pew-russia",
+                "pew-orthodox"
+              ]
+            },
+            {
+              "text": "In Albania the Orthodox Church has built 89 new churches and repaired 141 more.",
+              "sources": [
+                "wcc-albania"
+              ]
+            },
+            {
+              "text": "Trust is harder to rebuild than walls. Some Christians had praised the state in public, some had gone to prison, and some had hidden. Afterwards they had to share one church.",
+              "sources": [
+                "chi-wurmbrand",
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Where it is not over",
+          "photo": "north-korea/pyongyang-bongsu-church",
+          "passages": [
+            {
+              "text": "Communist parties still govern in China and Cuba, among other places, and one country is not like another. Our guide to the church in China tells its story.",
+              "sources": [
+                "wcc-cuba",
+                "od-china"
+              ]
+            },
+            {
+              "text": "In Cuba the churches lost many members after 1959. Since the 1990s they have had more freedom, and there has been a revival.",
+              "sources": [
+                "wcc-cuba"
+              ]
+            },
+            {
+              "text": "North Korea has the highest score on the Open Doors list of countries where it is hardest to be a Christian. The city of Pyongyang was once called the Jerusalem of the East.",
+              "sources": [
+                "open-doors-list-2026",
+                "od-north-korea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What they learned",
+          "photo": "romania/iasi-baptist-choir",
+          "passages": [
+            {
+              "text": "What carried people through was often small: a verse learned by heart, a hidden bell, a neighbour of another faith who kept quiet.",
+              "sources": [
+                "wcc-albania-smashed",
+                "ct-china-house"
+              ]
+            },
+            {
+              "text": "A church can live without buildings, without money and without leave. It cannot live without people who will take a risk for one another.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

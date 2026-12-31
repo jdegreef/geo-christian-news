@@ -8,6 +8,71 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "The Catholic Church"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "Catholics trace it to Christ and the apostles",
+                    "sources": [
+                      "wcc-catholic-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "1.42 billion baptised people in mid-2024",
+                    "sources": [
+                      "fides-2026"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "The Pope, as bishop of Rome, together with the bishops",
+                    "sources": [
+                      "catechism-bishops"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Main service",
+                "cells": [
+                  {
+                    "text": "The Mass, also called the Eucharist",
+                    "sources": [
+                      "catechism-eucharist"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Sacraments",
+                "cells": [
+                  {
+                    "text": "Seven, from baptism to marriage and the anointing of the sick",
+                    "sources": [
+                      "catechism-sacraments"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What Catholics believe",
           "passages": [
             {
@@ -40,7 +105,7 @@
         },
         {
           "title": "How they worship",
-          "photo": "home/kenya-communion",
+          "photo": "home/dominican-republic-mass",
           "passages": [
             {
               "text": "There are seven sacraments: baptism, confirmation, the Eucharist, reconciliation, anointing of the sick, holy orders and marriage.",
@@ -59,6 +124,64 @@
               "text": "Most Catholics belong to the Latin, or Western, church. In 2011 there were also 22 Eastern Catholic churches, each with its own leaders, prayers and customs, all in communion with the Pope.",
               "sources": [
                 "pew-traditions-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A Mass, step by step",
+          "passages": [
+            {
+              "name": "People come together",
+              "when": "To begin",
+              "photo": "brazil/sao-luis-entrance-song",
+              "text": "Catholics believe that Christ himself leads the Mass, though nobody sees him. The priest or bishop stands in his place. Readers and helpers all have a part, and so do the people, whose Amen shows that they are taking part.",
+              "sources": [
+                "catechism-mass"
+              ]
+            },
+            {
+              "name": "They listen",
+              "when": "The word",
+              "photo": "united-kingdom/london-soho-sunday-mass",
+              "text": "There are readings from the Old Testament, from the letters of the apostles and from the Gospels. A homily explains them. Then come prayers for people everywhere, and for those who govern.",
+              "sources": [
+                "catechism-mass"
+              ]
+            },
+            {
+              "name": "They bring gifts",
+              "when": "The offering",
+              "photo": "italy/brixen-cathedral-sunday",
+              "text": "Bread and wine are carried to the altar, sometimes in procession. The collection is part of this too. From the beginning, Christians have brought something to share with people in need.",
+              "sources": [
+                "catechism-mass"
+              ]
+            },
+            {
+              "name": "The priest gives thanks",
+              "when": "The heart of the Mass",
+              "photo": "honduras/catholic-mass-santa-lucia",
+              "text": "The priest thanks God for creation and for Jesus. He asks for the Holy Spirit to come upon the bread and wine, and repeats what Jesus said at his last supper. Catholics believe that they then truly become his body and blood.",
+              "sources": [
+                "catechism-mass",
+                "catechism-eucharist"
+              ]
+            },
+            {
+              "name": "They receive communion",
+              "when": "The Lord’s Prayer comes first",
+              "photo": "cameroon/outdoor-communion",
+              "text": "The people say the Lord’s Prayer, the bread is broken, and they come up to receive. Communion is for those who are baptised, share the church’s belief about it, and try to live by what Christ taught.",
+              "sources": [
+                "catechism-mass"
+              ]
+            },
+            {
+              "name": "If you visit",
+              "text": "You are welcome to sit, stand and sing with everyone else. If you are not Catholic, stay in your seat at communion, or ask someone beforehand what guests do there.",
+              "sources": [
+                "own-advice"
               ]
             }
           ]
@@ -126,6 +249,41 @@
                 "Oceania",
                 12
               ]
+            ]
+          },
+          "map": {
+            "title": "Where more than three in four people were Catholic, 2010",
+            "source": "pew-traditions",
+            "countries": [
+              "andorra",
+              "argentina",
+              "austria",
+              "bolivia",
+              "cape-verde",
+              "colombia",
+              "croatia",
+              "ecuador",
+              "equatorial-guinea",
+              "ireland",
+              "italy",
+              "liechtenstein",
+              "lithuania",
+              "malta",
+              "mexico",
+              "monaco",
+              "panama",
+              "paraguay",
+              "peru",
+              "philippines",
+              "poland",
+              "portugal",
+              "san-marino",
+              "seychelles",
+              "slovakia",
+              "spain",
+              "timor-leste",
+              "vatican-city",
+              "venezuela"
             ]
           }
         },

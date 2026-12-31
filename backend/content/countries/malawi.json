@@ -81,6 +81,45 @@
       "other_names": ["Malawian", "Malawians"],
       "headline": "The warm heart of a teaching church",
       "summary": "Nearly nine in ten Malawians are Christian. Mission schools shaped the country, African evangelists carried the gospel from village to village, and churches have spoken up for freedom.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is the largest. The Church of Central Africa Presbyterian comes next. Its synod for the south alone counts 1.8 million members. Pentecostals, Adventists, Anglicans and African independent churches are also large.",
+          "sources": [
+            "wcc-malawi",
+            "wcc-malawi-blantyre"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians rose from about 13 million in 2010 to 17 million in 2020, in step with the population. Their share has hardly moved: 86.9%, then 87.4%. It is projected to be 84.6% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "In 2024 the Catholic bishops wrote that hunger, disease, poverty and corruption had become worse, and that most people had lost hope in the government of the day.",
+          "sources": [
+            "vn-malawi-2024"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Drought in 2024 led to food shortages and higher prices.",
+          "sources": [
+            "cd-malawi-2025"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Before the 2025 election Presbyterian leaders told churches to stop inviting politicians to outbid one another with gifts. The church’s task, they said, is to help people to pray and choose well, not to back a party.",
+          "sources": [
+            "cd-malawi-2025"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1875",

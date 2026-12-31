@@ -4,7 +4,7 @@ from atlas import emails
 
 
 class Command(BaseCommand):
-    help = "Email last week's news to the readers of each country. Safe to run twice in a week."
+    help = "Email last week's news, of the world and of each country. Safe to run twice in a week."
 
     def add_arguments(self, parser):
         parser.add_argument("--preview", action="store_true", help="Print it, and send nothing.")
@@ -12,7 +12,7 @@ class Command(BaseCommand):
     def handle(self, *args, **options):
         day = emails.today()
         if options["preview"]:
-            for topic, email in emails.country_news(day, "(link)"):
+            for topic, email in emails.weekly_emails(day, "(link)"):
                 self.stdout.write(f"{topic}\n{email['subject']}\n\n{email['text']}\n\n")
             return
         if not emails.news_is_on():

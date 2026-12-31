@@ -34,6 +34,7 @@ from .models import (
     Prayer,
     Report,
     Source,
+    StateLine,
     Story,
     StoryLink,
     WorshipEntry,
@@ -69,6 +70,12 @@ class SourceAdmin(admin.ModelAdmin):
 class EntryAdmin(admin.ModelAdmin):
     list_display = ["text", "country", "kind", "language", "source"]
     list_filter = ["kind", "language", "country"]
+
+
+@admin.register(StateLine)
+class StateLineAdmin(admin.ModelAdmin):
+    list_display = ["text", "country", "aspect", "language", "source"]
+    list_filter = ["aspect", "language", "country"]
 
 
 class PassageInline(admin.StackedInline):

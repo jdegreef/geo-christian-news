@@ -1,0 +1,348 @@
+{
+  "kind": "compare",
+  "photo": "archive/reformation-wall-geneva",
+  "languages": {
+    "en": {
+      "title": "Six Protestant families, side by side",
+      "summary": "Lutheran, Reformed, Anglican, Baptist, Methodist and Pentecostal: where each began, what it cares about most, and who makes the decisions.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "One name, many churches",
+          "passages": [
+            {
+              "text": "Protestant is a name for many churches. Most go back to the Reformation in Europe in the 1500s, or to movements that grew out of it later.",
+              "sources": [
+                "pew-traditions-2011"
+              ]
+            },
+            {
+              "text": "What they share is the conviction that the Bible has the last word, and that people are made right with God by his grace, through faith.",
+              "sources": [
+                "pew-traditions-2011",
+                "wcc-lutheran-family",
+                "wcc-reformed-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Three that began in the 1500s",
+          "photo": "archive/marburg-colloquy",
+          "table": {
+            "columns": [
+              "Lutheran",
+              "Reformed and Presbyterian",
+              "Anglican"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "In Germany, in debates that Martin Luther set in motion",
+                    "sources": [
+                      "wcc-lutheran-family"
+                    ]
+                  },
+                  {
+                    "text": "In Switzerland and France, with Zwingli, Bullinger and Calvin",
+                    "sources": [
+                      "wcc-reformed-family"
+                    ]
+                  },
+                  {
+                    "text": "When the Church of England separated from Rome under Henry VIII",
+                    "sources": [
+                      "pew-traditions-2011"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "At its heart",
+                "cells": [
+                  {
+                    "text": "God makes people righteous as a gift, received in faith",
+                    "sources": [
+                      "wcc-lutheran-family"
+                    ]
+                  },
+                  {
+                    "text": "God is king over all of life",
+                    "sources": [
+                      "wcc-reformed-family"
+                    ]
+                  },
+                  {
+                    "text": "Common prayer, and a middle way between traditions",
+                    "sources": [
+                      "wcc-anglican-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How it is held together",
+                "cells": [
+                  {
+                    "text": "A shared faith, set out in the Augsburg Confession and Luther’s Small Catechism",
+                    "sources": [
+                      "wcc-lutheran-family"
+                    ]
+                  },
+                  {
+                    "text": "Ministers and elected elders, who meet in the local church, the region and the nation",
+                    "sources": [
+                      "wcc-reformed-family"
+                    ]
+                  },
+                  {
+                    "text": "Bishops in a historic line, and a book of common prayer",
+                    "sources": [
+                      "wcc-anglican-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Communion",
+                "cells": [
+                  {
+                    "text": "One of two sacraments at the centre of worship",
+                    "sources": [
+                      "wcc-lutheran-family"
+                    ]
+                  },
+                  {
+                    "text": "More often monthly than weekly",
+                    "sources": [
+                      "wcc-reformed-family"
+                    ]
+                  },
+                  {
+                    "text": "The central service",
+                    "sources": [
+                      "wcc-anglican-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Worship",
+                "cells": [
+                  {
+                    "text": "Forms that keep close to the ancient church, and vary with local culture",
+                    "sources": [
+                      "wcc-lutheran-family"
+                    ]
+                  },
+                  {
+                    "text": "Simple and orderly, with the sermon at the centre",
+                    "sources": [
+                      "wcc-reformed-family"
+                    ]
+                  },
+                  {
+                    "text": "Words that are shared across the world, and adapted in each country",
+                    "sources": [
+                      "wcc-anglican-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Size, by the family’s own count",
+                "cells": [
+                  {
+                    "text": "More than 78 million, in the churches of the Lutheran World Federation",
+                    "sources": [
+                      "lwf-who"
+                    ]
+                  },
+                  {
+                    "text": "80 million, in the World Communion of Reformed Churches",
+                    "sources": [
+                      "wcc-wcrc"
+                    ]
+                  },
+                  {
+                    "text": "Usually put at about 85 million",
+                    "sources": [
+                      "ru-gafcon"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Three that came later",
+          "photo": "ghana/kumasi-wesley",
+          "table": {
+            "columns": [
+              "Baptist",
+              "Methodist",
+              "Pentecostal"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "In the Netherlands in 1609, among English believers led by John Smyth",
+                    "sources": [
+                      "wcc-baptist-family"
+                    ]
+                  },
+                  {
+                    "text": "In England in the 1700s, with John and Charles Wesley",
+                    "sources": [
+                      "wcc-methodist-family"
+                    ]
+                  },
+                  {
+                    "text": "In several places. The best known is Azusa Street, Los Angeles, in 1906",
+                    "sources": [
+                      "wcc-pentecostal"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "At its heart",
+                "cells": [
+                  {
+                    "text": "A church is made of people who have each chosen Christ freely",
+                    "sources": [
+                      "wcc-baptist-family"
+                    ]
+                  },
+                  {
+                    "text": "God’s grace is for everyone, and it changes how people live",
+                    "sources": [
+                      "wcc-methodist-family"
+                    ]
+                  },
+                  {
+                    "text": "The Holy Spirit gives gifts today, as in the book of Acts",
+                    "sources": [
+                      "pew-movements-2011"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How it is held together",
+                "cells": [
+                  {
+                    "text": "Each church orders its own life. Unions of churches help, but do not rule",
+                    "sources": [
+                      "wcc-baptist-family"
+                    ]
+                  },
+                  {
+                    "text": "By a World Methodist Council of 76 churches",
+                    "sources": [
+                      "wcc-wmc"
+                    ]
+                  },
+                  {
+                    "text": "Loosely. There are denominations, independent churches and networks",
+                    "sources": [
+                      "wcc-pentecostal"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "What to look for",
+                "cells": [
+                  {
+                    "text": "Baptism of believers, and never of babies",
+                    "sources": [
+                      "wcc-baptist-family"
+                    ]
+                  },
+                  {
+                    "text": "Small groups that meet in the week, as the first Methodists did",
+                    "sources": [
+                      "wcc-methodist-family"
+                    ]
+                  },
+                  {
+                    "text": "Room for testimony, prayer for healing and gifts of the Spirit",
+                    "sources": [
+                      "wcc-pentecostal"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Size",
+                "cells": [
+                  {
+                    "text": "53 million baptised believers in the Baptist World Alliance. Children are not counted",
+                    "sources": [
+                      "cd-bwa"
+                    ]
+                  },
+                  {
+                    "text": "40 million, says the World Methodist Council",
+                    "sources": [
+                      "wcc-wmc"
+                    ]
+                  },
+                  {
+                    "text": "About 279 million in 2010, an estimate to treat with care",
+                    "sources": [
+                      "pew-movements-2011"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Read the numbers with care",
+          "photo": "home/ghana-church-members",
+          "passages": [
+            {
+              "text": "These figures cannot be lined up like runners in a race. Some count everyone who was baptised as a baby. Baptists count only those baptised as believers. The Pentecostal figure rests mostly on what churches say of themselves.",
+              "sources": [
+                "cd-bwa",
+                "pew-movements-2011"
+              ]
+            },
+            {
+              "text": "Many Christians also belong to more than one box. A charismatic Anglican in Nigeria shares much with a Pentecostal down the road.",
+              "sources": [
+                "pew-movements-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What brought them closer",
+          "passages": [
+            {
+              "text": "Lutherans, Reformed, Anglicans and Methodists have all joined a common statement with the Catholic Church on how God accepts people.",
+              "sources": [
+                "lwf-jddj-2019"
+              ]
+            },
+            {
+              "text": "In about 50 places churches from different families have gone further, and become one united church.",
+              "sources": [
+                "wcc-united-family"
+              ]
+            }
+          ],
+          "photo": "archive/dornakal-cathedral"
+        }
+      ]
+    }
+  }
+}

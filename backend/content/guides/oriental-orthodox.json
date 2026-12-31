@@ -8,6 +8,71 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "The Oriental Orthodox churches"
+            ],
+            "rows": [
+              {
+                "name": "Which churches",
+                "cells": [
+                  {
+                    "text": "Coptic, Ethiopian, Eritrean, Armenian, Syrian and Indian",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "About 60 million people",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "Each church governs itself, and all six share one faith",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Councils they accept",
+                "cells": [
+                  {
+                    "text": "Three: Nicaea, Constantinople and Ephesus",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Old name to avoid",
+                "cells": [
+                  {
+                    "text": "Monophysite, which others gave them by mistake",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What Oriental Orthodox Christians believe",
           "passages": [
             {
@@ -46,6 +111,54 @@
               "text": "In Ethiopia about three quarters of Orthodox Christians say they go to church every week, far more than among the Orthodox in most of Europe.",
               "sources": [
                 "pew-orthodox"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What you might see and hear",
+          "passages": [
+            {
+              "name": "Drums and a prayer staff",
+              "when": "Ethiopia and Eritrea",
+              "photo": "ethiopia/orthodox-priests-timkat-addis-ababa",
+              "text": "Three instruments lead the music: the drum, a metal rattle called the sistrum, and the prayer staff. The chants go back to Yared, who lived in the 500s, and so do the movements of the dance.",
+              "sources": [
+                "dacb-yared"
+              ]
+            },
+            {
+              "name": "A service all night",
+              "when": "Aksum",
+              "photo": "ethiopia/fasilides-bath-night-timkat-gondar",
+              "text": "A visitor to Saint Mary of Zion in Aksum found the air thick with incense, and the drums still going in the middle of the night. The old words were sung in Ge’ez, the ancient language of the church.",
+              "sources": [
+                "chi-tour"
+              ]
+            },
+            {
+              "name": "Coptic beside Arabic",
+              "when": "Egypt",
+              "photo": "egypt/coptic-cairo-church-interior",
+              "text": "The Coptic language died out in everyday life and lived on in church. In medieval service books it stands side by side with Arabic.",
+              "sources": [
+                "chi-tour"
+              ]
+            },
+            {
+              "name": "Candles in the stone",
+              "when": "Armenia",
+              "photo": "armenia/geghard-monastery-candles",
+              "text": "By tradition Armenia became the first Christian nation in 301. People still light candles at Geghard, one of its old monasteries.",
+              "sources": [
+                "vatican-armenia"
+              ]
+            },
+            {
+              "name": "If you visit",
+              "text": "Dress modestly, and watch what others do about shoes and about where men and women stand. Services are long, and nobody minds if you come and go quietly.",
+              "sources": [
+                "own-advice"
               ]
             }
           ]
@@ -99,7 +212,20 @@
                 "wcc-oriental-orthodox"
               ]
             }
-          ]
+          ],
+          "map": {
+            "title": "Where most Oriental Orthodox Christians live",
+            "source": "wcc-oriental-orthodox",
+            "countries": [
+              "ethiopia",
+              "egypt",
+              "eritrea",
+              "armenia",
+              "india",
+              "syria",
+              "lebanon"
+            ]
+          }
         },
         {
           "title": "With other Christians",

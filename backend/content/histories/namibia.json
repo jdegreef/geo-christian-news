@@ -1,0 +1,153 @@
+{
+  "en": {
+    "summary": "German and Finnish missions planted churches in Namibia. Its people suffered a genocide and then apartheid, and Namibian church leaders became some of the strongest voices for freedom.",
+    "chapters": [
+      {
+        "period": "1811 to 1870",
+        "title": "Learning the languages",
+        "photo": "maltahohe-lutheran-church",
+        "passages": [
+          {
+            "text": "Johann Schmelen, who had left Germany to avoid the army, was sent to southern Africa in 1811. He founded a mission at Bethany. With his Nama wife he put the Gospels into Nama. People said he “became a Nama to the Namas”.",
+            "sources": [
+              "dacb-schmelen"
+            ]
+          },
+          {
+            "text": "The Rhenish Mission from Germany followed in 1842. Carl Hahn worked for almost 20 years among the Herero with little to show for it, but wrote the first grammar of their language. At his invitation, Finnish Lutherans began work among the Ovambo in the north in 1870.",
+            "sources": [
+              "wcc-elcrn",
+              "dacb-hahn",
+              "wcc-elcin"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1884 to 1908",
+        "title": "Colony and genocide",
+        "passages": [
+          {
+            "text": "Germany took the land as a colony in 1884. From 1904 to 1908 its forces killed tens of thousands of Herero and Nama people. The World Council of Churches gives some 50,000 Herero dead in 1904 alone.",
+            "sources": [
+              "wcc-namibia",
+              "wcc-colonial-massacres"
+            ]
+          },
+          {
+            "text": "Many years later the Protestant church in Germany confessed to Namibians, and to God, the guilt of these crimes, and asked for forgiveness.",
+            "sources": [
+              "wcc-namibia-2017"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1910 to 1955",
+        "title": "New missions and African churches",
+        "photo": "windhoek-lutheran-church",
+        "passages": [
+          {
+            "text": "Catholics opened their first mission in the Kavango, at Nyangana, in 1910. Joseph Gotthardt, later their bishop, warned in 1923 that a great people does not accept being oppressed for long.",
+            "sources": [
+              "dacb-gotthardt"
+            ]
+          },
+          {
+            "text": "The Rhenish Mission was slow to let go. Hermann Vedder, who led it from 1937, trained many teachers but few pastors, and thought Africans were not ready to be clergy. In 1950 he took a seat in South Africa’s senate, and many Namibians were angry.",
+            "sources": [
+              "dacb-vedder"
+            ]
+          },
+          {
+            "text": "People began to leave. In 1946 three Nama leaders took their congregations into the African Methodist Episcopal Church. In 1955 Herero Christians, with their chief Hosea Kutako, formed the Oruuano church under Reinhard Ruzo.",
+            "sources": [
+              "dacb-ame-namibia",
+              "dacb-ruzo"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1947 to 1990",
+        "title": "The church and freedom",
+        "photo": "bishops-and-wives",
+        "passages": [
+          {
+            "text": "South Africa ruled the country and brought in apartheid. An Anglican priest, Theophilus Hamutumbangela, wrote down what police took from workers on their way home, and sent petitions to the United Nations.",
+            "sources": [
+              "wcc-namibia",
+              "dacb-hamutumbangela"
+            ]
+          },
+          {
+            "text": "In 1971 the Lutheran bishop Leonard Auala and Pastor Gowaseb wrote an open letter to South Africa’s prime minister. Auala often went to Pretoria to warn against apartheid.",
+            "sources": [
+              "dacb-auala"
+            ]
+          },
+          {
+            "text": "Namibians now led the churches. Lukas de Vries headed the Lutherans of the centre and south from 1972. James Kauluma became the first Namibian Anglican bishop in 1978, and Bonifatius Hausiku the first Catholic one in 1979.",
+            "sources": [
+              "dacb-de-vries",
+              "dacb-kauluma",
+              "dacb-hausiku"
+            ]
+          },
+          {
+            "text": "For years the northern Lutheran church lived in the middle of the war. Freedom came in 1990.",
+            "sources": [
+              "wcc-elcin",
+              "wcc-namibia"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1990 to today",
+        "title": "Remembering together",
+        "photo": "windhoek-christ-church",
+        "passages": [
+          {
+            "text": "In 2007 three Lutheran churches set up a joint council, hoping to become one.",
+            "sources": [
+              "wcc-elcin"
+            ]
+          },
+          {
+            "text": "In August 2018 Germany gave back human remains that had been taken from Namibia in colonial times. Namibian and German churches held a service in Berlin, where a bishop from each country preached together. “Let us learn from our past to write anew our future,” said the Namibian bishop, Ernst Gamxamûb.",
+            "sources": [
+              "lwf-namibia-2018"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Leonard Auala",
+        "years": "1908–1983",
+        "text": "He worked in the diamond mines before he became a teacher, a pastor and Namibia’s first Lutheran bishop. People trusted him as a father.",
+        "source": "dacb-auala"
+      },
+      {
+        "name": "Theophilus Hamutumbangela",
+        "years": "1917–1990",
+        "text": "An Anglican priest who once stood in a police queue with a trunk full of theology books, taking notes on how others were treated.",
+        "source": "dacb-hamutumbangela"
+      },
+      {
+        "name": "Reinhard Ruzo",
+        "years": "Led from 1955",
+        "text": "One of the first pastors ordained by the Rhenish Mission, in 1948, and the first leader of the Oruuano church.",
+        "source": "dacb-ruzo"
+      },
+      {
+        "name": "Thusnelda Hambuindja",
+        "years": "1923–about 1990",
+        "text": "She never went to school but learned to read. She prayed for the sick from childhood, and founded a church of her own in 1977.",
+        "source": "dacb-hambuindja"
+      }
+    ]
+  }
+}

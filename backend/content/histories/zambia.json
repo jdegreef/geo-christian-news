@@ -1,0 +1,144 @@
+{
+  "en": {
+    "summary": "Missions came to Zambia from many directions, and miners from many churches prayed together in its copper towns. That habit of working together shaped a country that now calls itself Christian.",
+    "chapters": [
+      {
+        "period": "1888 to 1915",
+        "title": "Missions from many lands",
+        "photo": "chitambo-first-church",
+        "passages": [
+          {
+            "text": "Portuguese priests came in the 16th and 17th centuries. Lasting mission work began only in the late 19th.",
+            "sources": [
+              "vatican-kitwe-1989"
+            ]
+          },
+          {
+            "text": "James Hemans, a Jamaican teacher, arrived in 1888. He was the first Black missionary the London Missionary Society sent to central Africa. People around Lake Tanganyika trusted him, but his white colleagues treated him badly and put him on menial work. He went home in 1906.",
+            "sources": [
+              "dacb-hemans"
+            ]
+          },
+          {
+            "text": "The first Catholic parish opened in 1891. Joseph Dupont, soon the first Catholic bishop, won the friendship of the Bemba. When a great chief was dying in 1898 he asked Dupont to take over his kingdom. The British were glad of the peace Dupont kept, but others thought he ruled like a soldier.",
+            "sources": [
+              "vatican-lusaka-1989",
+              "dacb-dupont"
+            ]
+          },
+          {
+            "text": "Many of the first workers were Africans from elsewhere. Ezekiel Masunyane, from Lesotho, taught and preached in the hot Zambezi valley for nearly twenty years. When his British colleague died in 1905 he buried him and carried on alone.",
+            "sources": [
+              "dacb-masunyane"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1902 to 1965",
+        "title": "Copper towns and one church",
+        "photo": "kitwe-two-churches",
+        "passages": [
+          {
+            "text": "Edwin Smith gave the Ila people the New Testament in their own language, finished in 1915. He had begun, he said, thinking himself far above them. He came to see that he was often the lesser man.",
+            "sources": [
+              "dacb-smith"
+            ]
+          },
+          {
+            "text": "Copper mines opened in the 1920s, and workers came from all over. Christians of different churches prayed side by side, then joined together. In 1965, a year after independence, they formed the United Church of Zambia.",
+            "sources": [
+              "wcc-zambia-united",
+              "wcc-zambia"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1953 to 1975",
+        "title": "Alice Lenshina",
+        "photo": "lubwa-village-church",
+        "passages": [
+          {
+            "text": "In 1953 Alice Lenshina said she had died and met Jesus, who taught her hymns and told her to fight witchcraft. Crowds came. By 1961 her movement claimed 100,000 followers.",
+            "sources": [
+              "dacb-lenshina-2",
+              "dacb-lenshina"
+            ]
+          },
+          {
+            "text": "The Presbyterians, who had baptised her, broke with her. One account says she was suspended in 1955, another that she was put out of the church in 1963. Her followers became the Lumpa Church.",
+            "sources": [
+              "dacb-lenshina-2",
+              "dacb-lenshina"
+            ]
+          },
+          {
+            "text": "Just before independence they clashed with the party of Kenneth Kaunda, soon to be president. One account says several hundred people died. Another says the government killed more than 700. The church was banned, and Lenshina was held until 1975.",
+            "sources": [
+              "dacb-lenshina-2",
+              "dacb-lenshina"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1980s",
+        "title": "Refugees who brought a church",
+        "passages": [
+          {
+            "text": "In the 1980s about 22,000 people fled war in Mozambique and settled at Ukwimi. Among them was Isaac Banda, a lay pastor over seventy. He gathered the believers, and they sent a man 500 kilometres to Lusaka to find their sister church. By his death about 2,000 people were meeting in four places.",
+            "sources": [
+              "dacb-banda"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1991 to today",
+        "title": "A Christian nation",
+        "photo": "lusaka-cathedral-outside",
+        "passages": [
+          {
+            "text": "In 1991 the president declared Zambia a Christian nation. The churches did not all agree. When the constitution was being revised in 2005, the question was opened again.",
+            "sources": [
+              "wcc-zambia"
+            ]
+          },
+          {
+            "text": "Before the election of August 2026 the Catholic bishops told politicians to keep campaigns out of churches. The church, they said, must never be a mouthpiece for any party.",
+            "sources": [
+              "vn-zambia-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "James Hemans",
+        "years": "1856–1908",
+        "text": "A Jamaican teacher and farmer. People sought him out even when he had been forbidden to teach.",
+        "source": "dacb-hemans"
+      },
+      {
+        "name": "Joseph Dupont",
+        "years": "1850–1930",
+        "text": "A French farmer’s son and former soldier, known in Zambia as Bwana Moto Moto, the man of fire.",
+        "source": "dacb-dupont"
+      },
+      {
+        "name": "Alice Lenshina",
+        "years": "About 1924–1978",
+        "text": "A prophet whose hymns and preaching drew huge crowds. Her church lived on in secret after it was banned.",
+        "source": "dacb-lenshina"
+      },
+      {
+        "name": "Isaac Banda",
+        "years": "1917–about 1991",
+        "text": "A Mozambican refugee who became a spiritual father to a camp full of exiles.",
+        "source": "dacb-banda"
+      }
+    ]
+  }
+}

@@ -3,7 +3,9 @@
   "countries": [
     "haiti"
   ],
-  "topics": ["peace"],
+  "topics": [
+    "peace"
+  ],
   "date": "2026-12-15",
   "photo": "haiti/cap-haitien-cathedral",
   "headline": "About 40 parishes closed around Haiti’s capital as gang violence goes on",
@@ -15,6 +17,10 @@
     {
       "publisher": "Agenzia Fides",
       "url": "https://www.fides.va/content/fides/en/news/2026/12/15/america-haiti-violence-and-humanitarian-crisis-elections-postpon.html"
+    },
+    {
+      "publisher": "Catholic World Report",
+      "url": "https://www.catholicworldreport.com/2026/08/12/haiti-bishop-says-gangs-target-church-as-violence-shuts-parishes-schools/"
     }
   ]
 }

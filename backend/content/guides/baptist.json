@@ -8,6 +8,71 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "Baptist churches"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "In the Netherlands in 1609, among English believers",
+                    "sources": [
+                      "wcc-baptist-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "53 million baptised believers in the Baptist World Alliance. Children are not counted",
+                    "sources": [
+                      "cd-bwa"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "Each local church orders its own life",
+                    "sources": [
+                      "wcc-baptist-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who is baptised",
+                "cells": [
+                  {
+                    "text": "People who have decided for themselves to follow Christ",
+                    "sources": [
+                      "wcc-baptist-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Creed",
+                "cells": [
+                  {
+                    "text": "None is required. The Bible alone is binding",
+                    "sources": [
+                      "wcc-baptist-family"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What Baptists believe",
           "passages": [
             {
@@ -31,6 +96,75 @@
           ]
         },
         {
+          "title": "Two hours in a Baptist church in Belarus",
+          "passages": [
+            {
+              "text": "A Baptist leader from Minsk described the service in 2015.",
+              "sources": [
+                "cal-belarus"
+              ]
+            },
+            {
+              "name": "No printed programme",
+              "when": "At the start",
+              "photo": "cameroon/yaounde-baptist-service",
+              "text": "In some churches in Belarus, nobody decides who will preach until ten minutes before the service. It opens with prayer. The pictures here are from Baptist churches in other countries.",
+              "sources": [
+                "cal-belarus"
+              ]
+            },
+            {
+              "name": "Sermon, song, sermon",
+              "when": "Two or three sermons",
+              "photo": "dr-congo/kinshasa-cbco",
+              "text": "A sermon may last 14 minutes and the next 17, with a hymn after each and a longer sermon to finish. Some churches used to have five.",
+              "sources": [
+                "cal-belarus"
+              ]
+            },
+            {
+              "name": "Prayer on the floor",
+              "when": "After each sermon",
+              "text": "Three or four people pray aloud as they are moved to. In the older churches they go down on their knees, on bare wood. Pastors call on the men, but most who pray are older women.",
+              "sources": [
+                "cal-belarus"
+              ]
+            },
+            {
+              "name": "Notes for the pastor",
+              "when": "In the middle",
+              "text": "For half an hour the people take over. They have sent up notes asking to tell what God has done for them, or to read a poem. Belarusians love poetry.",
+              "sources": [
+                "cal-belarus"
+              ]
+            },
+            {
+              "name": "The Lord’s Supper",
+              "when": "Once a month",
+              "text": "Most of these churches keep it monthly. The leader from Minsk had known it mainly as a time of sorrow. In America, for the first time in his life, he met it as a feast.",
+              "sources": [
+                "cal-belarus"
+              ]
+            },
+            {
+              "name": "A baptism",
+              "when": "Out of doors",
+              "photo": "latvia/baptist-baptism-service-river",
+              "text": "Baptism is for people old enough to choose it. In Latvia, over the border, some go down into a river.",
+              "sources": [
+                "wcc-baptist-family"
+              ]
+            },
+            {
+              "name": "If you visit",
+              "text": "This is one country. A Baptist church in Nagaland or Nashville may be louder, shorter or stricter. Only the baptism of believers will be the same.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
           "title": "Where they came from",
           "passages": [
             {
@@ -49,7 +183,7 @@
         },
         {
           "title": "Where they live today",
-          "photo": "dr-congo/kinshasa-cbco",
+          "photo": "myanmar/yangon-immanuel-baptist",
           "passages": [
             {
               "text": "The Baptist World Alliance represents 53 million baptised believers in 178,000 churches. Children are not included, because only baptised believers are counted.",
@@ -63,7 +197,20 @@
                 "wcc-baptist-family"
               ]
             }
-          ]
+          ],
+          "map": {
+            "title": "Countries where Baptists are strong",
+            "source": "wcc-baptist-family",
+            "countries": [
+              "united-states",
+              "india",
+              "myanmar",
+              "brazil",
+              "nigeria",
+              "romania",
+              "ukraine"
+            ]
+          }
         },
         {
           "title": "With other Christians",

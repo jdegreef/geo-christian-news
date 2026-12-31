@@ -1,0 +1,601 @@
+{
+  "kind": "flagship",
+  "photo": "archive/codex-amiatinus",
+  "languages": {
+    "en": {
+      "title": "How the Bible reached us",
+      "summary": "From scrolls and secret copies to a phone in your pocket: who wrote the Bible down, who chose its books, and who gave their lives to translate it.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "A library, not a single book",
+          "photo": "archive/ethiopian-gospel-1450",
+          "passages": [
+            {
+              "text": "The Bible looks like one book. It is closer to a library. Its writers worked over many centuries, and their words were copied by hand for most of the time since.",
+              "sources": [
+                "chi-bible-timeline"
+              ]
+            },
+            {
+              "text": "The first part, which Christians call the Old Testament, is the Bible of the Jewish people. One timeline puts its writing between about 1400 and 400 BC. Scholars still argue about the dates of many of its books.",
+              "sources": [
+                "chi-bible-timeline"
+              ]
+            },
+            {
+              "text": "Much of it was spoken before it was written. A prophet’s warning, a song or a saying was remembered because people knew that it had authority. The sayings were gathered into books, and the books into collections: the Law, the Prophets and the Writings.",
+              "sources": [
+                "chi-old-testament"
+              ]
+            },
+            {
+              "text": "Jesus and his apostles were born into a people who already had these Scriptures. The gospels show them quoting them, arguing over them and praying them.",
+              "sources": [
+                "chi-old-testament"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The first great translation",
+          "photo": "archive/origen",
+          "passages": [
+            {
+              "text": "Long before Jesus, many Jews lived in cities where people spoke Greek. In Alexandria in Egypt, between about 250 and 200 BC, their Scriptures were put into Greek.",
+              "sources": [
+                "chi-bible-timeline"
+              ]
+            },
+            {
+              "text": "A story grew up about it. Seventy-two scholars, it was said, were shut in 72 rooms, and when they came out their translations were nearly the same. The version is known as the Septuagint, from the Latin word for seventy.",
+              "sources": [
+                "chi-first-teachers"
+              ]
+            },
+            {
+              "text": "This was the Bible of the first Christians. When the good news went out to people who were not Jews, it already had a Bible in a language that they could read.",
+              "sources": [
+                "chi-first-teachers"
+              ]
+            },
+            {
+              "text": "Around the 230s Origen, a teacher from Alexandria, did something nobody had tried. He set out the Old Testament in six columns, with the Hebrew beside the Greek versions, so that a reader could see where they differed. It took him some 20 years.",
+              "sources": [
+                "ct-origen",
+                "vatican-origen"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Letters, gospels and a dangerous book",
+          "photo": "archive/carthage-amphitheatre",
+          "passages": [
+            {
+              "text": "The New Testament began as letters to be read aloud in churches, and as accounts of the life of Jesus. They were written in Greek in the first century.",
+              "sources": [
+                "chi-bible-timeline"
+              ]
+            },
+            {
+              "text": "Christians copied them and passed them on. That could cost a great deal. In the persecution that began in 303 the emperor Diocletian ordered their Scriptures to be handed over and destroyed.",
+              "sources": [
+                "chi-bible-timeline"
+              ]
+            },
+            {
+              "text": "So a church had to know which books were worth dying for. It also had to answer teachers with lists of their own. Around 140 a man named Marcion threw out the whole Old Testament, and kept only one gospel and some letters of Paul.",
+              "sources": [
+                "chi-bible-timeline",
+                "chi-writings"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Who chose the books?",
+          "photo": "archive/athanasius-icon",
+          "passages": [
+            {
+              "text": "No single person did, and no emperor did. Most of the books were in use everywhere from early on. The argument was about the edges.",
+              "sources": [
+                "chi-writings",
+                "chi-athanasius-canon"
+              ]
+            },
+            {
+              "text": "In his Easter letter for 367 Athanasius named 27 books. It is the first list we have that is the same as the New Testament today. A council at Carthage in North Africa gave the same list in 397.",
+              "sources": [
+                "chi-athanasius-canon",
+                "chi-bible-timeline"
+              ]
+            },
+            {
+              "text": "Even then not everyone agreed. In the same city, some twenty years later, the blind teacher Didymus still left out two short letters of John, and quoted books that Athanasius had left out.",
+              "sources": [
+                "chi-athanasius-canon"
+              ]
+            }
+          ],
+          "table": {
+            "columns": [
+              "About 200",
+              "About 325",
+              "367"
+            ],
+            "rows": [
+              {
+                "name": "Where the list comes from",
+                "cells": [
+                  {
+                    "text": "A list found in Italy, called the Muratorian list",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  },
+                  {
+                    "text": "Eusebius, the first historian of the church",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  },
+                  {
+                    "text": "A letter from Athanasius, bishop of Alexandria",
+                    "sources": [
+                      "chi-writings",
+                      "chi-athanasius-canon"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "The four gospels and Acts",
+                "cells": [
+                  {
+                    "text": "Yes. The first lines are lost, but it calls Luke the third gospel",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  },
+                  {
+                    "text": "Yes",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  },
+                  {
+                    "text": "Yes",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Twelve letters under Paul’s name, from Romans to Titus",
+                "cells": [
+                  {
+                    "text": "Yes",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  },
+                  {
+                    "text": "Yes",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  },
+                  {
+                    "text": "Yes",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Hebrews and James",
+                "cells": [
+                  {
+                    "text": "Not on the list",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  },
+                  {
+                    "text": "Not on the list of books agreed by all",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  },
+                  {
+                    "text": "Yes",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Revelation",
+                "cells": [
+                  {
+                    "text": "Yes",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  },
+                  {
+                    "text": "Yes, though he says that some disputed it",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  },
+                  {
+                    "text": "Yes",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Other books",
+                "cells": [
+                  {
+                    "text": "The Wisdom of Solomon and a Revelation of Peter",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  },
+                  {
+                    "text": "None",
+                    "sources": [
+                      "chi-writings"
+                    ]
+                  },
+                  {
+                    "text": "None. Nobody may add to them, he wrote",
+                    "sources": [
+                      "chi-athanasius-canon"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Why some Bibles are longer than others",
+          "photo": "archive/jerome-in-his-study",
+          "passages": [
+            {
+              "text": "Open a Catholic Bible and a Protestant one, and the New Testament is the same. The Old Testament is not.",
+              "sources": [
+                "chi-more-bibles"
+              ]
+            },
+            {
+              "text": "The Greek Bible of the early church held some Jewish books that were not in the Hebrew one, among them Tobit and Baruch. Some early teachers quoted them as Scripture. Others doubted them, Jerome among them.",
+              "sources": [
+                "chi-old-testament",
+                "chi-more-bibles",
+                "ct-jerome"
+              ]
+            },
+            {
+              "text": "At the Reformation the question was settled in two ways. Protestants followed the Hebrew Bible. The Catholic Church declared at the Council of Trent, in 1546, that the longer list was Scripture. Orthodox churches keep the extra books too.",
+              "sources": [
+                "chi-old-testament",
+                "chi-more-bibles",
+                "ct-jerome"
+              ]
+            },
+            {
+              "text": "Early copies of the King James Bible, a Protestant one, still had them in.",
+              "sources": [
+                "chi-more-bibles"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A Bible for the West",
+          "photo": "archive/jerome",
+          "passages": [
+            {
+              "text": "By the 300s most Christians in the West spoke Latin, and had many Latin Bibles that did not agree. In 382 the pope asked a brilliant and quarrelsome scholar named Jerome to put them in order.",
+              "sources": [
+                "ct-vulgate",
+                "vatican-jerome-1"
+              ]
+            },
+            {
+              "text": "He went further than anyone had asked. He moved to Bethlehem, to a monastery paid for by his friend Paula, a Roman noblewoman who knew the Scriptures well. There he learned from rabbis, and translated the Old Testament straight from the Hebrew. It all took him 23 years.",
+              "sources": [
+                "ct-jerome",
+                "vatican-jerome-1"
+              ]
+            },
+            {
+              "text": "His version is called the Vulgate, the common one. It was made so that ordinary people could understand. It was the Bible of western Europe for a thousand years, and for most of that time most people could not follow a word of it.",
+              "sources": [
+                "ct-jerome",
+                "ct-vulgate"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "New letters for the word of God",
+          "photo": "archive/cyril-and-methodius-matejko",
+          "passages": [
+            {
+              "text": "Some peoples had no letters for their language. Christians made them, so that the Bible could be read.",
+              "sources": [
+                "vatican-armenia",
+                "vatican-cyril-methodius"
+              ]
+            },
+            {
+              "name": "Armenian",
+              "when": "Early 400s",
+              "text": "Mesrop Mashtots made an alphabet for a people who had worshipped in Greek and Syriac. The Bible followed within years. Armenians still use his letters.",
+              "sources": [
+                "vatican-armenia",
+                "wcc-etchmiadzin"
+              ]
+            },
+            {
+              "name": "Slavonic",
+              "when": "860s",
+              "text": "Two brothers from Thessalonica, Cyril and Methodius, made an alphabet and began to translate the Gospels. A later form of it bears Cyril’s name, and is read today from Bulgaria to Siberia.",
+              "sources": [
+                "vatican-cyril-methodius"
+              ]
+            },
+            {
+              "name": "Cree",
+              "when": "1800s",
+              "photo": "archive/cree-syllabics-1841",
+              "text": "James Evans, a Methodist missionary at Norway House in Canada, made a way of writing Cree. It was used to print the first hymn book in the west of the country.",
+              "sources": [
+                "egp-methodism"
+              ]
+            },
+            {
+              "name": "Yoruba",
+              "when": "1800s",
+              "photo": "archive/yoruba-bible",
+              "text": "Samuel Ajayi Crowther had been freed from a slave ship as a boy. He settled how his own language should be written, and took the leading part in its Bible.",
+              "sources": [
+                "bu-crowther",
+                "dacb-crowther-e"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Copied by hand",
+          "photo": "archive/bede",
+          "passages": [
+            {
+              "text": "Before the printing press, every Bible was written out by hand. Much of that work was done in monasteries, which kept rooms for copying books.",
+              "sources": [
+                "vatican-cluny"
+              ]
+            },
+            {
+              "text": "The first whole Bible in English was copied by hand too. Oxford scholars around John Wycliffe made it in the 1380s, from the Latin. Everyone should hear God in their own tongue, he said, as Moses and the apostles had. A churchman complained that it was like throwing pearls to pigs.",
+              "sources": [
+                "ct-wycliffe",
+                "chi-bible-timeline"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The press",
+          "photo": "archive/gutenberg-bible",
+          "passages": [
+            {
+              "text": "In Mainz in Germany, probably late in 1455, Johann Gutenberg finished printing a Bible in Latin. It was the first great book in western Europe printed from metal type that could be moved and used again.",
+              "sources": [
+                "loc-gutenberg"
+              ]
+            },
+            {
+              "text": "Some copies were printed on animal skin. Only three of those are known to survive complete.",
+              "sources": [
+                "loc-gutenberg"
+              ]
+            },
+            {
+              "text": "In 1516 the scholar Erasmus printed the New Testament in Greek. Now a translator with a good mind and a desk could go behind the Latin.",
+              "sources": [
+                "chi-bible-timeline"
+              ]
+            },
+            {
+              "text": "Luther did it in German in eleven weeks, while he was in hiding. The printer is thought to have sold about 5,000 copies in two months. For the Old Testament he gathered a team, and had a butcher cut up sheep so that he could name each part of a sacrifice.",
+              "sources": [
+                "ct-luther-bible",
+                "ct-luther-people"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Burned for a book",
+          "photo": "archive/tyndale-foxe-martyrs",
+          "passages": [
+            {
+              "text": "In England it was against the law to translate the Bible without leave. William Tyndale asked for leave, was refused, and went abroad. His New Testament, made from the Greek, was smuggled home from 1525 and 1526.",
+              "sources": [
+                "ct-tyndale",
+                "chi-bible-timeline"
+              ]
+            },
+            {
+              "text": "He was betrayed in Antwerp, and in 1536 he was strangled and burned. His last prayer was for the king of England’s eyes to be opened.",
+              "sources": [
+                "ct-tyndale"
+              ]
+            },
+            {
+              "text": "Within a few years there was an English Bible in the churches, by the king’s order, and much of it was Tyndale’s. When nearly fifty scholars made the King James Version of 1611, one account says, they agreed with him eight times out of ten.",
+              "sources": [
+                "chi-bible-timeline",
+                "ct-tyndale",
+                "ct-kjv"
+              ]
+            },
+            {
+              "text": "It was not only in England that a Bible in plain words made trouble. In Greece, where the New Testament was first written, a version in everyday Greek led to riots in 1901.",
+              "sources": [
+                "ernie-greek-bible"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Around the world, and rarely alone",
+          "photo": "archive/carey-with-pandit",
+          "passages": [
+            {
+              "text": "From the 1600s missionaries carried the Bible into hundreds of languages. Their names are on the covers. The people who gave them the words are often left out.",
+              "sources": [
+                "dacb-onesimos",
+                "bu-carey"
+              ]
+            },
+            {
+              "name": "Algonquian",
+              "when": "1663",
+              "photo": "archive/john-eliot",
+              "text": "The first Bible printed in America was not in English. It was in the language of the people who lived there, translated by John Eliot.",
+              "sources": [
+                "ct-eliot"
+              ]
+            },
+            {
+              "name": "Tamil",
+              "when": "1700s",
+              "photo": "archive/ziegenbalg-print",
+              "text": "In a Danish trading post in the south of India, Bartholomäus Ziegenbalg printed the New Testament in Tamil. No other Indian language had one yet.",
+              "sources": [
+                "bu-ziegenbalg"
+              ]
+            },
+            {
+              "name": "Chinese",
+              "when": "1819",
+              "photo": "archive/robert-morrison",
+              "text": "Robert Morrison worked for a trading company by day and on the Bible when he could. With William Milne he finished it in 1819.",
+              "sources": [
+                "bu-morrison"
+              ]
+            },
+            {
+              "name": "Amharic",
+              "when": "1840",
+              "text": "An Ethiopian named Abu Rumi put the whole Bible into Amharic in Cairo, on Tuesdays and Saturdays. It filled 9,539 pages.",
+              "sources": [
+                "dacb-abu-rumi"
+              ]
+            },
+            {
+              "name": "Oromo",
+              "when": "1899",
+              "text": "Onesimos Nesib had been sold into slavery as a small child, and had lost much of his mother tongue. Aster Ganno, a young woman who had also been freed, gave him the words. She was not thanked in print.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How far it has come",
+          "photo": "north-korea/pyongyang-korean-bible",
+          "chart": {
+            "title": "What each of the world’s languages has",
+            "unit": "languages",
+            "rows": [
+              [
+                "The whole Bible",
+                812
+              ],
+              [
+                "The New Testament",
+                1879
+              ],
+              [
+                "Some books of the Bible",
+                1608
+              ],
+              [
+                "Nothing yet",
+                3095
+              ]
+            ],
+            "source": "wycliffe-statistics"
+          },
+          "passages": [
+            {
+              "text": "Of 7,394 languages in the world, 812 now have the whole Bible. Work is going on in 4,342.",
+              "sources": [
+                "wycliffe-statistics"
+              ]
+            },
+            {
+              "text": "Most of the languages with nothing are small. About 40 million people speak the 557 languages where translation is still needed and has not begun.",
+              "sources": [
+                "wycliffe-statistics"
+              ]
+            },
+            {
+              "text": "The work has not stopped being surprising. In 2025 the first parts of the Bible came out in Nigerian Sign Language, which about 800,000 people use.",
+              "sources": [
+                "ubs-listing-2025"
+              ]
+            },
+            {
+              "text": "And the biggest printer of Bibles is in a country with a Communist government. By June 2025 a press in Nanjing, in China, had printed more than 280 million.",
+              "sources": [
+                "ubs-amity"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Can we trust the copies?",
+          "photo": "archive/tyndale-new-testament",
+          "passages": [
+            {
+              "text": "The first pages are gone. What we have is copies, and copies of copies, and they do not agree in every word. Scholars like Origen and Jerome knew that very well, and compared them line by line.",
+              "sources": [
+                "ct-origen",
+                "ct-jerome"
+              ]
+            },
+            {
+              "text": "Some differences are larger. The book of Jeremiah is shorter in the Greek Bible than in the Hebrew one. Most modern Bibles tell you about such things in a note at the foot of the page.",
+              "sources": [
+                "chi-old-testament"
+              ]
+            },
+            {
+              "text": "Christians have not all drawn the same conclusions from this. What they share is the habit of going back to the oldest words they can find, and then of putting them into the newest ones.",
+              "sources": [
+                "chi-old-testament",
+                "ct-luther-bible"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

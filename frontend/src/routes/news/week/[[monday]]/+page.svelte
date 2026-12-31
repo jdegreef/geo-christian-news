@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Anniversaries from '#lib/Anniversaries.svelte';
+	import EmailSignup from '#lib/EmailSignup.svelte';
 	import Feasts from '#lib/Feasts.svelte';
 	import NewsMore from '#lib/NewsMore.svelte';
 	import PageHead from '#lib/PageHead.svelte';
@@ -11,7 +12,7 @@
 	import { PHOTOS } from '#lib/site.ts';
 	import type { Story } from '#lib/types.ts';
 
-	let { data } = $props();
+	let { data, form } = $props();
 	const week = $derived(data.week);
 	const span = (monday: string) => dateRange(monday, isoDay((dayOf(monday) ?? 0) + 6));
 	/** The briefing ends on its good news. */
@@ -105,6 +106,12 @@
 		</section>
 	{/if}
 </div>
+
+{#if data.weekEmail}
+	<section id="email" class="section col no-print">
+		<EmailSignup {form} title={m.week_email_title()} intro={m.week_email_intro()} />
+	</section>
+{/if}
 
 {#if week.on_this_day.length || week.coming_up.length}
 	<section class="section band">

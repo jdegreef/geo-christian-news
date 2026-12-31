@@ -1,0 +1,369 @@
+{
+  "kind": "flagship",
+  "photo": "archive/patriarch-athenagoras",
+  "languages": {
+    "en": {
+      "title": "The long road to unity",
+      "summary": "Jesus prayed that his followers would be one. This is how they came apart, and the story of the people who have tried to bring them together again.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "A prayer that has not yet been answered",
+          "photo": "archive/council-of-nicaea-icon",
+          "passages": [
+            {
+              "text": "On the night before he died Jesus prayed that all who would believe in him might be one, so that the world might believe. John wrote it down in the seventeenth chapter of his gospel.",
+              "sources": [
+                "owb"
+              ]
+            },
+            {
+              "text": "Two thousand years later the World Council of Churches has 356 member churches. The largest church of all, the Catholic Church, with 1.42 billion people, is not one of them.",
+              "sources": [
+                "wcc-about",
+                "wcc-catholic-family",
+                "fides-2026"
+              ]
+            },
+            {
+              "text": "This guide is about how that happened. It is also about how much has been mended, for that is less well known.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Four breaks",
+          "passages": [
+            {
+              "name": "431 to 451",
+              "when": "The East",
+              "photo": "archive/council-of-chalcedon",
+              "text": "Churches in Persia, and then in Egypt, Syria, Armenia and Ethiopia, parted from the rest over how to say that Christ is both God and human.",
+              "sources": [
+                "wcc-assyrian",
+                "ct-chalcedon",
+                "wcc-oriental-orthodox"
+              ]
+            },
+            {
+              "name": "1054 to 1204",
+              "when": "East and West",
+              "photo": "archive/walls-of-constantinople",
+              "text": "A cardinal and a patriarch condemned each other in 1054. People hardly noticed. What the East could not forget was 1204, when western knights on crusade broke into Constantinople and stripped its churches.",
+              "sources": [
+                "ct-schism",
+                "vatican-1204",
+                "choniates-1204"
+              ]
+            },
+            {
+              "name": "1517",
+              "when": "The West",
+              "photo": "archive/luther-at-worms",
+              "text": "The Reformation divided the West over grace, the Bible and who has the last word.",
+              "sources": [
+                "pew-traditions-2011",
+                "ct-luther-people"
+              ]
+            },
+            {
+              "name": "Ever since",
+              "when": "Within the families",
+              "photo": "archive/wesley-preaching-window",
+              "text": "Methodists left the Church of England. African Christians left mission churches that would not treat them as equals. Some of these partings were quarrels, and some were fresh starts.",
+              "sources": [
+                "wcc-methodist-family",
+                "wcc-aic-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Friends first",
+          "photo": "archive/john-r-mott",
+          "passages": [
+            {
+              "text": "It was mission that made the divisions hurt. Why should people in India or China become Presbyterians or Baptists, for reasons that lay in Europe three hundred years before?",
+              "sources": [
+                "wcc-1920",
+                "own-advice"
+              ]
+            },
+            {
+              "text": "In 1910 delegates from Protestant and Anglican mission societies met in Edinburgh, led by John Mott, an American Methodist who was never ordained. They agreed to leave matters of belief off the programme. But the subject would not go away.",
+              "sources": [
+                "wcc-1920",
+                "bu-mott"
+              ]
+            },
+            {
+              "text": "After the First World War the nations formed a league. Joseph Oldham, who had been Mott’s secretary at Edinburgh, wrote in 1920 of the beginning of a world league of churches.",
+              "sources": [
+                "wcc-1920"
+              ]
+            },
+            {
+              "text": "In 1927 the first world conference on what the churches believe, called Faith and Order, met at Lausanne.",
+              "sources": [
+                "wcc-sixth-fo"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Amsterdam, 1948",
+          "passages": [
+            {
+              "text": "Leaders of more than 100 churches voted in 1937 and 1938 to found a world council, and then war broke out. In 1948 it was founded at Amsterdam. Mott, by then an old man, was made its honorary president.",
+              "sources": [
+                "wcc-history",
+                "bu-mott"
+              ]
+            },
+            {
+              "text": "The council is not a church and does not rule any. It is a fellowship of churches, in more than 120 countries, that say together that Jesus Christ is Lord and Saviour. The Catholic Church is not a member, but it takes part in much of the work.",
+              "sources": [
+                "wcc-about",
+                "wcc-catholic-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Rome opens a window",
+          "photo": "archive/council-opening-procession",
+          "passages": [
+            {
+              "text": "In 1959 Pope John XXIII announced a council of all the Catholic bishops, and one of his hopes was Christian unity. He set up an office for it, and other churches were invited to come and watch.",
+              "sources": [
+                "ct-vatican-ii",
+                "vatican-john-xxiii"
+              ]
+            },
+            {
+              "text": "The council said that other Christians are rightly called brothers, and that people on both sides had been to blame.",
+              "sources": [
+                "vatican-ecumenism"
+              ]
+            },
+            {
+              "name": "A meeting in Jerusalem",
+              "when": "January 1964",
+              "photo": "archive/patriarch-athenagoras",
+              "text": "Pope Paul VI and Patriarch Athenagoras of Constantinople met in the city where the church was born. On 7 December 1965 a joint statement was read in Rome and in Istanbul at the same time. They took the condemnations of 1054 out of the memory of the church.",
+              "sources": [
+                "vatican-1054"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The long table",
+          "passages": [
+            {
+              "text": "Since then the churches have talked, patiently, about nearly everything that ever divided them. Here is what they have agreed.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ],
+          "table": {
+            "columns": [
+              "What they agreed",
+              "What is still open"
+            ],
+            "rows": [
+              {
+                "name": "Catholic and Coptic, 1973",
+                "cells": [
+                  {
+                    "text": "A shared statement of faith in Christ, after 1,500 years",
+                    "sources": [
+                      "vatican-coptic-1973"
+                    ]
+                  },
+                  {
+                    "text": "They are still not in full communion",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Many churches, Lima, 1982",
+                "cells": [
+                  {
+                    "text": "How far they agree on baptism, communion and ministry, in the most widely read text of its kind",
+                    "sources": [
+                      "wcc-bem"
+                    ]
+                  },
+                  {
+                    "text": "The text itself lists the differences that remain",
+                    "sources": [
+                      "wcc-bem"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Catholic and Assyrian, 1994",
+                "cells": [
+                  {
+                    "text": "They confess the same faith in Christ, and the old words of condemnation came in large part from misunderstanding",
+                    "sources": [
+                      "vatican-assyrian-1994"
+                    ]
+                  },
+                  {
+                    "text": "Full communion",
+                    "sources": [
+                      "vatican-assyrian-1994"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Eastern and Oriental Orthodox, since 1985",
+                "cells": [
+                  {
+                    "text": "Agreements about Christ",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "They are not yet in communion",
+                    "sources": [
+                      "wcc-oriental-orthodox"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Catholic and Lutheran, 1999",
+                "cells": [
+                  {
+                    "text": "We are put right with God by grace, through faith. Methodists, Anglicans and Reformed churches have joined them",
+                    "sources": [
+                      "lwf-jddj",
+                      "lwf-jddj-2019"
+                    ]
+                  },
+                  {
+                    "text": "The church, its ministry and the Lord’s table",
+                    "sources": [
+                      "vatican-lund"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Churches that became one",
+          "photo": "archive/dornakal-cathedral",
+          "passages": [
+            {
+              "text": "Some have gone further than talking. In 1947 Anglicans, Methodists, Presbyterians and Congregationalists in the south of India became the Church of South India.",
+              "sources": [
+                "wcc-csi"
+              ]
+            },
+            {
+              "text": "There are about 50 united churches in the world today. None of them found it easy. Each had to decide whose bishops, whose hymns and whose way of baptising.",
+              "sources": [
+                "wcc-united-family",
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Unity under pressure",
+          "photo": "archive/barmen-memorial",
+          "passages": [
+            {
+              "text": "In 1934 Lutheran, Reformed and United churches in Germany spoke together at Barmen, against those who wanted the church to serve the Nazi state. They had not made a statement together since the Reformation.",
+              "sources": [
+                "wcc-barmen"
+              ]
+            },
+            {
+              "text": "In 2015 twenty Copts and a Christian from Ghana were killed together on a beach in Libya. Eight years later Pope Francis put these Orthodox Christians on the Catholic list of martyrs. Those who killed them had not asked which church they belonged to.",
+              "sources": [
+                "vn-libya-martyrs",
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What stands in the way",
+          "passages": [
+            {
+              "text": "There are old questions: the authority of the Pope, who may be ordained, what happens at the Lord’s table. There are new ones too. Anglicans are divided among themselves over marriage and sexuality, and over who speaks for them.",
+              "sources": [
+                "vatican-lund",
+                "ct-schism",
+                "ru-gafcon"
+              ]
+            },
+            {
+              "text": "Many Pentecostals have kept their distance, partly because older churches turned them away. That is changing. They and the Catholic Church have held talks since 1972.",
+              "sources": [
+                "wcc-pentecostal"
+              ]
+            },
+            {
+              "text": "And some Christians do not want this kind of unity. They fear that it means agreeing on as little as possible. They would rather be one in spirit, and separate in everything else.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Back to Nicaea",
+          "photo": "archive/iznik-lake",
+          "passages": [
+            {
+              "text": "In October 2025 Christians from many churches met at a Coptic monastery in the Egyptian desert. It was only the sixth world conference on Faith and Order in almost a century. Their question was: where now for visible unity?",
+              "sources": [
+                "wcc-sixth-fo"
+              ]
+            },
+            {
+              "text": "A month later Pope Leo XIV stood with other church leaders at İznik in Turkey. In that place, 1,700 years before, bishops who still bore the scars of persecution had agreed on a creed. Catholics, Orthodox and the churches of the Reformation still share it.",
+              "sources": [
+                "vn-nicaea-2025",
+                "vatican-nicaea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What you can do",
+          "passages": [
+            {
+              "text": "Join the Week of Prayer for Christian Unity. The World Council of Churches offers prayers and readings for it each year, and anyone may use them.",
+              "sources": [
+                "wcc-week-of-prayer-2027"
+              ]
+            },
+            {
+              "text": "You could walk to the church on the next street. Go in, sit at the back, and listen for what you share.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

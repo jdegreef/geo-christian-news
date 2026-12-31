@@ -8,6 +8,71 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "African Instituted Churches"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "From the late 1800s, in many places",
+                    "sources": [
+                      "wcc-aic-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "More than 83 million, in an estimate from about 2002",
+                    "sources": [
+                      "wcc-aic-dictionary"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "Africans, from the beginning. Many churches grew round a prophet",
+                    "sources": [
+                      "wcc-aic-dictionary"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "At its heart",
+                "cells": [
+                  {
+                    "text": "The Holy Spirit, for healing, guidance and freedom from evil",
+                    "sources": [
+                      "wcc-aic-dictionary"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Other names",
+                "cells": [
+                  {
+                    "text": "Aladura, Zionist and Ethiopian, for different groups of them",
+                    "sources": [
+                      "wcc-aic-dictionary"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What they believe",
           "passages": [
             {
@@ -32,6 +97,51 @@
               "text": "Worship uses African music, dance and symbols, and engages the whole person. The scholar John Pobee, writing for the World Council of Churches, called these churches a place to feel at home.",
               "sources": [
                 "wcc-aic-dictionary"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What you might see and hear",
+          "passages": [
+            {
+              "name": "White clothes",
+              "when": "Aladura churches",
+              "text": "Many of these churches put on white robes to worship. When two leaders of the Church of the Lord walked through a town in white gowns, people asked who they were, and came to their house for prayer.",
+              "sources": [
+                "dacb-oshitelu"
+              ]
+            },
+            {
+              "name": "Drums and dance",
+              "when": "The whole person",
+              "text": "A faith that is all talk did not reach people, the scholar John Pobee wrote. These churches celebrate, with symbols, music and dance.",
+              "sources": [
+                "wcc-aic-dictionary"
+              ]
+            },
+            {
+              "name": "Prayer for healing",
+              "when": "With water",
+              "text": "People in eastern Nigeria knew the Aladura churches by four things: drums, white robes, prayer, and water used for healing.",
+              "sources": [
+                "dacb-oshitelu"
+              ]
+            },
+            {
+              "name": "Great gatherings",
+              "when": "Nkamba, DR Congo",
+              "photo": "archive/nkamba-celebration",
+              "text": "Kimbanguists meet in huge numbers at Nkamba, the village where Simon Kimbangu preached in 1921.",
+              "sources": [
+                "dacb-kimbangu"
+              ]
+            },
+            {
+              "name": "If you visit",
+              "text": "Ask what to wear, and whether to take off your shoes. Come with time to spare.",
+              "sources": [
+                "own-advice"
               ]
             }
           ]
@@ -86,6 +196,13 @@
               "sources": [
                 "wcc-aic-dictionary",
                 "wcc-aic-family"
+              ]
+            },
+            {
+              "text": "In 2021 the World Council of Churches ended the membership of the Kimbanguist church, over its teaching. That teaching had come to say that the Trinity took flesh in Kimbangu’s three sons.",
+              "sources": [
+                "wcc-kimbanguist-2021",
+                "dacb-kimbangu-f"
               ]
             }
           ]

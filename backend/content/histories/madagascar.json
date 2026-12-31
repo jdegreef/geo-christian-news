@@ -1,0 +1,171 @@
+{
+  "en": {
+    "summary": "The church in Madagascar grew strongest when it had no missionaries. Malagasy believers kept the faith through 26 years of persecution, and later led their own revivals.",
+    "chapters": [
+      {
+        "period": "1648 to 1835",
+        "title": "First seeds",
+        "photo": "antsiranana-church-night",
+        "passages": [
+          {
+            "text": "Two French Catholic priests reached Fort-Dauphin, in the south, in December 1648. One of them, Charles Nacquart, probably wrote most of the first Malagasy catechism. It was printed in 1657, seven years after his death.",
+            "sources": [
+              "dacb-nacquart"
+            ]
+          },
+          {
+            "text": "Lasting work began with the London Missionary Society, whose first missionaries landed in 1818. King Radama I asked David Jones and David Griffiths to open schools. They and others put the Bible into Malagasy, and it was printed in 1835. One account calls it the first Bible printed in an African language.",
+            "sources": [
+              "wcc-madagascar",
+              "dacb-griffiths"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1835 to 1861",
+        "title": "The years of hiding",
+        "passages": [
+          {
+            "text": "In 1835 Queen Ranavalona I banned Christianity. Believers met in secret.",
+            "sources": [
+              "dacb-rasalama",
+              "dacb-ranavalona"
+            ]
+          },
+          {
+            "text": "Rasalama, one of the first to be baptised, hid in a cave near her home. She was found in 1837 and given to a courtier as a slave. When she refused to work on a Sunday, she was condemned. She walked to her death praying and singing hymns, and was speared on 14 August. A church stands there now.",
+            "sources": [
+              "dacb-rasalama"
+            ]
+          },
+          {
+            "text": "When missionaries were let back in 1862, they found not a dead church but a very active one.",
+            "sources": [
+              "wcc-madagascar"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1868 to 1883",
+        "title": "A Christian queen",
+        "photo": "sabotsy-namehana-church",
+        "passages": [
+          {
+            "text": "As a girl, the princess Ramoma had joined secret prayer meetings. In 1868 she was crowned as Queen Ranavalona II. Instead of the royal idols, the people saw a Bible on a table.",
+            "sources": [
+              "dacb-ranavalona"
+            ]
+          },
+          {
+            "text": "She was baptised in 1869 by Andriambelo, a pastor who had lived through the persecution. She allowed freedom of religion, and ordered schooling for all children up to the age of 14, girls as well as boys. She also had idols destroyed across the land.",
+            "sources": [
+              "dacb-ranavalona"
+            ]
+          },
+          {
+            "text": "Lutherans from Norway came in 1866, and others from America in 1888.",
+            "sources": [
+              "wcc-madagascar-lutheran"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1883 to 1896",
+        "title": "War with France",
+        "photo": "antanifotsy-church",
+        "passages": [
+          {
+            "text": "When war came in 1883, the French priests had to leave. Victoire Rasoamanarivo, of the prime minister’s own family, protected the Catholics at court. Raphaël Rafiringa, a young teaching brother, led the mission and its schools. When the priests came back three years later, the church was alive.",
+            "sources": [
+              "dacb-rasoamanarivo",
+              "dacb-rafiringa"
+            ]
+          },
+          {
+            "text": "In 1896, the year after France took control, rebels turned on everything foreign. Among those killed was the French Jesuit Jacques Berthieu, who was offered his life if he would give up his faith, and refused.",
+            "sources": [
+              "dacb-berthieu",
+              "wcc-madagascar"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1894 to 1941",
+        "title": "Four revivals",
+        "photo": "antsiranana-lutheran-service",
+        "passages": [
+          {
+            "text": "Rainisoalambo was a healer and diviner. In 1894, poor, sick and alone, he dreamed that a figure in white told him to throw away his charms. He did, and felt well again. He and twelve others promised to learn to read, to keep their homes clean and to pray. The movement sent people on foot across the island.",
+            "sources": [
+              "dacb-rainisoalambo"
+            ]
+          },
+          {
+            "text": "Three more great revivals followed. One began at Ankaramalaza in 1941 with Nenilava, a young woman who was the wife of a church teacher. All four movements stayed inside the established churches.",
+            "sources": [
+              "dacb-nenilava"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1950 to today",
+        "title": "Union and crisis",
+        "photo": "antsiranana-red-church",
+        "passages": [
+          {
+            "text": "Lutherans became one self-governing church in 1950. In 1968 three Protestant churches united, after 18 years of talks. In 1969 Jérôme Rakotomalala became the first Malagasy cardinal.",
+            "sources": [
+              "wcc-madagascar-lutheran",
+              "wcc-madagascar",
+              "dacb-rakotomalala"
+            ]
+          },
+          {
+            "text": "Catholics, Anglicans, Lutherans and the united church formed a council together in 1980.",
+            "sources": [
+              "wcc-ffkm"
+            ]
+          },
+          {
+            "text": "In October 2025, after weeks of protest led by young people, the army removed the president. Looters burned the Bible Society’s building and about 2,700 Bibles. The council of churches called for an end to violence, and for prayer, justice and dialogue.",
+            "sources": [
+              "ct-madagascar-2025",
+              "cd-madagascar-2025"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Rasalama",
+        "years": "About 1810–1837",
+        "text": "The first Malagasy Christian martyr. Her walk to her death, singing, is still remembered.",
+        "source": "dacb-rasalama"
+      },
+      {
+        "name": "Victoire Rasoamanarivo",
+        "years": "1848–1894",
+        "text": "A noblewoman who went to Mass at dawn each day and cared for the poor. In 1989 she was the first Malagasy person to be declared blessed.",
+        "source": "dacb-rasoamanarivo"
+      },
+      {
+        "name": "Rainisoalambo",
+        "years": "About 1830–1904",
+        "text": "A diviner who became the leader of the first great revival. He died weeks before its first island-wide assembly.",
+        "source": "dacb-rainisoalambo"
+      },
+      {
+        "name": "Nenilava",
+        "years": "1920–1998",
+        "text": "As a child she asked, “Can God be seen?” From 1941 she led a revival that healed the sick and preached the gospel.",
+        "source": "dacb-nenilava"
+      }
+    ]
+  }
+}
