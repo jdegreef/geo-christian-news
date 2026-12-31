@@ -1,3 +1,5 @@
+import type { Run } from '#lib/search.ts';
+
 export interface Source {
 	key: string;
 	title: string;
@@ -27,7 +29,12 @@ export interface CountryCard {
 }
 
 /** A text in runs, each with the article its words lead to, if any. */
-export type Words = { text: string; article: string | null }[];
+export type Words = {
+	text: string;
+	article: string | null;
+	/** A word in the glossary, where no article is linked. */
+	word?: { key: string; meaning: string };
+}[];
 
 /** Words and what they rest on. */
 export interface Passage {
@@ -251,7 +258,11 @@ export interface Country extends CountryCard {
 	region: Named | null;
 	/** There is a page at /countries/<slug>/children. */
 	has_childrens_page: boolean;
+	/** There is a page at /countries/<slug>/infographic. */
+	has_infographic: boolean;
 	summary: string;
+	/** The church today, in the order it is told. Empty until it is written. */
+	state: (Passage & { aspect: 'churches' | 'growth' | 'challenges' | 'hope' })[];
 	history: (Line & { words: Words })[];
 	facts: Line[];
 	prayers: Prayer[];
@@ -454,6 +465,17 @@ export interface WorshipPage extends PageCard {
 	prayers: LordsPrayer[];
 }
 
+/** One picture of a photo essay, with what it adds to the story. */
+export interface EssayPicture extends Passage {
+	title: string;
+	photo: WallPhoto;
+}
+
+/** One story told in pictures, read from top to bottom. */
+export interface PhotoEssay extends PageCard {
+	pictures: EssayPicture[];
+}
+
 export interface GuideChart {
 	title: string;
 	/** '%', or a word such as "million". */
@@ -567,7 +589,7 @@ export interface Question {
 
 /** Steps to take in order: days of prayer, weeks for a group, or lessons. */
 export interface CourseCard extends Titled {
-	kind: 'journey' | 'group' | 'lessons';
+	kind: 'journey' | 'group' | 'lessons' | 'course';
 	summary: string;
 	photo: Photo | null;
 	/** How many steps it has. */
@@ -594,8 +616,15 @@ export interface Lesson {
 	/** A longer Bible reading to look up. */
 	read: string;
 	welcome: string;
-	passages: (Passage & { heading: string })[];
-	question: Question | null;
+	/** For a leader: what people should take away. */
+	aim: string;
+	passages: (Passage & { heading: string; photo: Photo | null })[];
+	dates: { when: string; text: string; source: Source }[];
+	/** `at`: latitude and longitude. */
+	places: { name: string; at: [number, number] }[];
+	words: { key: string; word: string; meaning: string }[];
+	points: string[];
+	quiz: Question[];
 	questions: string[];
 	prayers: string[];
 	action: string;
@@ -645,7 +674,38 @@ export type FamilySheet = SheetCard & {
 	sources: Source[];
 } & { [K in keyof SheetContent]: { kind: K; content: SheetContent[K] } }[keyof SheetContent];
 
+/** A way through the site for one kind of reader. */
+export type PathCard = Titled & { summary: string; photo: Photo | null };
+export interface Path extends PathCard {
+	intro: string[];
+	stages: { title: string; steps: { path: string; title: string; why: string }[] }[];
+}
+
+export const WORD_GROUPS = [
+	'belief',
+	'worship',
+	'people',
+	'churches',
+	'history',
+	'bible',
+	'mission'
+] as const;
+export interface GlossaryWord {
+	key: string;
+	word: string;
+	group: (typeof WORD_GROUPS)[number];
+	meaning: string;
+	more: string;
+	/** Where to read more, as "guides/orthodox". */
+	page: string;
+	sources: Source[];
+}
+
 export interface Learn {
+	photo: Photo | null;
+	paths: PathCard[];
+	/** How many words the glossary has. */
+	words: number;
 	courses: CourseCard[];
 	quizzes: QuizCard[];
 	sheets: SheetCard[];
@@ -742,4 +802,85 @@ export interface CountryFreedom {
 	society: number | null;
 	answers: { key: string; ask: string; answer: string }[];
 	pressure: { year: number; value: number; source: Source } | null;
+}
+
+/** A figure for one year. */
+export interface YearPoint {
+	year: number;
+	/** Null where the source says only that it is under 0.1%. */
+	value: number | null;
+}
+
+/** One measure for the places a reader chose. "world" is the whole world, and has no name. */
+export interface ChartData {
+	measure: string;
+	/** Every measure there is to choose. */
+	measures: string[];
+	sources: Source[];
+	/** Oldest figure first. */
+	series: (Named & { has_page: boolean; points: YearPoint[] })[];
+	/** Chosen places the source has nothing on. */
+	missing: string[];
+}
+
+export type Religion = 'christian' | 'muslim' | 'none' | 'buddhist' | 'hindu' | 'jewish' | 'other';
+type Ages = Record<'men' | 'women', number[]>;
+
+/** The charts on a country's page. Each is null or missing where its source has nothing. */
+export interface CountryCharts extends Named {
+	religions: {
+		names: Religion[];
+		years: { year: number; values: (number | null)[] }[];
+		sources: Source[];
+	} | null;
+	/** Each age group's share of everyone, in steps of five years. The last is 80 and over. */
+	ages: (Ages & { year: number; world: Ages; sources: Source[] }) | null;
+	neighbours: Record<
+		string,
+		{ rows: (Named & YearPoint & { has_page: boolean })[]; sources: Source[] }
+	>;
+	since: Record<string, { country: YearPoint[]; world: YearPoint[]; sources: Source[] }>;
+}
+
+export type FactKind = 'fact' | 'number' | 'history' | 'moment' | 'article';
+
+/** A page of the fact library. */
+export interface Library {
+	everything: number;
+	query: string;
+	corrected: string;
+	partial: boolean;
+	counts: Record<FactKind, number>;
+	page: number;
+	pages: number;
+	found: number;
+	countries: Named[];
+	topics: Named[];
+	facts: { kind: FactKind; title: Run[]; text: Run[]; path: string; sources: Source[] }[];
+}
+
+/** The lines on a country's one page, by their place in the country's own lists. */
+export interface CountryInfographic {
+	/** The country's name in a sentence, such as "the United Kingdom". */
+	in_sentence: string;
+	history: number[];
+	facts: number[];
+	/** The fact that says how far the counts of Christians differ, if they do. */
+	note: number | null;
+}
+
+/** The infographics page: the explainers, and the countries with one page to print. */
+export interface Infographics {
+	explainers: PageCard[];
+	countries: (Named & { photo: Photo | null })[];
+}
+
+/** A drawing with numbered parts, and what each of them is. */
+export interface Explainer extends PageCard {
+	/** The drawing in words. */
+	drawing: string;
+	note: string;
+	/** The guide that says more. */
+	guide: string;
+	steps: { title: string; passages: { text: string; sources: Source[] }[] }[];
 }

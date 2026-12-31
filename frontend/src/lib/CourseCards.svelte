@@ -36,7 +36,7 @@
 <style>
 	ul {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
+		grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
 		gap: 1.75rem 1.5rem;
 	}
 	li {

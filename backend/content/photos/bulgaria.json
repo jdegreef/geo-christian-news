@@ -13,5 +13,20 @@
         "caption": "Alexander Nevsky Cathedral in Sofia, Bulgaria"
       }
     }
+  },
+  {
+    "file": "orthodox-procession-theophany-gabrovo",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Ivan Ivanov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Theophany_Crucession_in_Bulgaria.jpg",
+    "languages": {
+      "en": {
+        "alt": "Orthodox clergy and banner carriers walking in a winter procession",
+        "caption": "An Orthodox procession for Theophany in Gabrovo, Bulgaria"
+      }
+    }
   }
 ]

@@ -2,6 +2,7 @@
 	import Compare from '#lib/Compare.svelte';
 	import FactList from '#lib/FactList.svelte';
 	import Gallery from '#lib/Gallery.svelte';
+	import CountryCharts from '#lib/CountryCharts.svelte';
 	import HundredPeople from '#lib/HundredPeople.svelte';
 	import JumpNav from '#lib/JumpNav.svelte';
 	import Linked from '#lib/Linked.svelte';
@@ -139,16 +140,36 @@
 
 	const sources = $derived([
 		...new Map<string, Source>(
-			[...country.figures, ...country.history, ...country.facts].map((x) => [
-				x.source.key,
-				x.source
-			])
+			[
+				...country.figures.map((f) => f.source),
+				...country.state.flatMap((line) => line.sources),
+				...[...country.history, ...country.facts].map((line) => line.source)
+			].map((source) => [source.key, source])
 		).values()
 	]);
+
+	/** Two pages of one publisher under a line are numbered, so that each link has its own name. */
+	function publisher(sources: Source[], n: number) {
+		const name = sources[n].publisher;
+		const before = sources.slice(0, n).filter((s) => s.publisher === name).length;
+		return before ? `${name} (${before + 1})` : name;
+	}
+
+	const state = $derived(
+		[
+			{ aspect: 'churches', title: m.state_churches() },
+			{ aspect: 'growth', title: m.state_growth() },
+			{ aspect: 'challenges', title: m.state_challenges() },
+			{ aspect: 'hope', title: m.state_hope() }
+		]
+			.map((part) => ({ ...part, lines: country.state.filter((l) => l.aspect === part.aspect) }))
+			.filter((part) => part.lines.length)
+	);
 
 	const jumps = $derived(
 		[
 			{ id: 'numbers', text: m.numbers(), show: true },
+			{ id: 'state', text: m.state_jump(), show: state.length },
 			{ id: 'photos', text: m.photos(), show: gallery.length },
 			{ id: 'news', text: m.nav_news(), show: country.stories.length },
 			{ id: 'pray', text: m.nav_pray(), show: country.prayers.length },
@@ -225,14 +246,43 @@
 			<h3 class="life">{m.life_in({ name: country.name })}</h3>
 			{@render tiles(life)}
 		{/if}
+		<CountryCharts charts={data.charts} />
 		{#if hasSection('/data', getLocale())}
 			<p class="more-numbers">
 				<a class="btn" href={localizeHref(`/then-and-now/${country.slug}`)}>{m.numbers_then()}</a>
 				<a class="btn" href={localizeHref(`/freedom/${country.slug}`)}>{m.numbers_freedom()}</a>
+				<a class="btn" href={localizeHref(`/facts/library?country=${country.slug}`)}>
+					{m.library_title()}
+				</a>
 			</p>
 		{/if}
 	</div>
 </section>
+
+{#if state.length}
+	<section id="state" class="section band">
+		<div class="col">
+			<div class="section-head"><h2>{m.state()}</h2></div>
+			<div class="state">
+				{#each state as part (part.aspect)}
+					<div id="state-{part.aspect}">
+						<h3>{part.title}</h3>
+						{#each part.lines as line, i (i)}
+							<p>
+								<Linked words={line.text} />
+								{#each line.sources as source, n (source.key)}
+									<a class="source" href={source.url} title={source.title}>
+										{publisher(line.sources, n)}
+									</a>{' '}
+								{/each}
+							</p>
+						{/each}
+					</div>
+				{/each}
+			</div>
+		</div>
+	</section>
+{/if}
 
 {#if gallery.length}
 	<section id="photos" class="section">
@@ -329,6 +379,9 @@
 					<h2>{m.facts()}</h2>
 					<p class="muted">{m.facts_intro()}</p>
 				</div>
+				{#if country.has_infographic}
+					<a href={localizeHref(`/countries/${country.slug}/infographic`)}>{m.info_get()}</a>
+				{/if}
 				<a href={localizeHref(`/countries/${country.slug}/pack`)}>{m.pack_get()}</a>
 				<a href={localizeHref('/facts')}>{m.facts_more()}</a>
 			</div>
@@ -442,6 +495,14 @@
 		padding-block-start: 0.35rem;
 		color: var(--text);
 	}
+	.state {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr));
+		gap: 2rem 3rem;
+	}
+	.state p {
+		margin-block-start: 0.75rem;
+	}
 	.time {
 		max-width: 52rem;
 	}
@@ -467,7 +528,8 @@
 		overflow-wrap: anywhere;
 	}
 	/* The line a search result or a shared link points at. */
-	li:target {
+	li:target,
+	.state > :target {
 		outline: 2px solid var(--gold);
 		outline-offset: 4px;
 		border-radius: var(--radius-sm);

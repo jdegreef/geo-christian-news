@@ -1,6 +1,6 @@
 {
   "kind": "lessons",
-  "order": 2,
+  "order": 12,
   "photo": "ethiopia/lalibela-courtyard",
   "languages": {
     "en": {
@@ -70,18 +70,20 @@
               "slug": "church-history"
             }
           ],
-          "question": {
-            "question": "Where were the followers of Jesus first called Christians?",
-            "answers": [
-              "Rome",
-              "Antioch",
-              "Bethlehem",
-              "Athens"
-            ],
-            "answer": 1,
-            "reply": "Antioch was a great city, in what is now Turkey. Believers there had begun to share the good news with Greeks as well as Jews.",
-            "source": "acts-11"
-          }
+          "quiz": [
+            {
+              "question": "Where were the followers of Jesus first called Christians?",
+              "answers": [
+                "Rome",
+                "Antioch",
+                "Bethlehem",
+                "Athens"
+              ],
+              "answer": 1,
+              "reply": "Antioch was a great city, in what is now Turkey. Believers there had begun to share the good news with Greeks as well as Jews.",
+              "source": "acts-11"
+            }
+          ]
         },
         {
           "title": "A church under suspicion",
@@ -133,18 +135,20 @@
               "slug": "faithful-unto-death"
             }
           ],
-          "question": {
-            "question": "Which writer from Carthage began Christian literature in Latin?",
-            "answers": [
-              "Tertullian",
-              "Benedict",
-              "Boniface",
-              "Francis"
-            ],
-            "answer": 0,
-            "reply": "He lived in North Africa about the year 200. It seems that the example of the martyrs drew him to Christ.",
-            "source": "vatican-tertullian"
-          }
+          "quiz": [
+            {
+              "question": "Which writer from Carthage began Christian literature in Latin?",
+              "answers": [
+                "Tertullian",
+                "Benedict",
+                "Boniface",
+                "Francis"
+              ],
+              "answer": 0,
+              "reply": "He lived in North Africa about the year 200. It seems that the example of the martyrs drew him to Christ.",
+              "source": "vatican-tertullian"
+            }
+          ]
         },
         {
           "title": "East, not only west",
@@ -187,18 +191,20 @@
               "slug": "every-tribe-and-tongue"
             }
           ],
-          "question": {
-            "question": "Which language do the old service books of the Church of the East use?",
-            "answers": [
-              "Latin",
-              "Greek",
-              "Aramaic",
-              "English"
-            ],
-            "answer": 2,
-            "reply": "Its people still pray in Aramaic. The church grew up outside the Roman empire, in what is now Iraq and western Iran.",
-            "source": "wcc-assyrian"
-          }
+          "quiz": [
+            {
+              "question": "Which language do the old service books of the Church of the East use?",
+              "answers": [
+                "Latin",
+                "Greek",
+                "Aramaic",
+                "English"
+              ],
+              "answer": 2,
+              "reply": "Its people still pray in Aramaic. The church grew up outside the Roman empire, in what is now Iraq and western Iran.",
+              "source": "wcc-assyrian"
+            }
+          ]
         },
         {
           "title": "The first Christian kingdoms",
@@ -239,18 +245,20 @@
             "Lord, you use people whom others overlook. Here I am."
           ],
           "books": [],
-          "question": {
-            "question": "By tradition, which was the first country to become officially Christian?",
-            "answers": [
-              "Italy",
-              "Armenia",
-              "England",
-              "Greece"
-            ],
-            "answer": 1,
-            "reply": "The traditional date is 301, when King Tiridates was won over by Gregory the Illuminator.",
-            "source": "vatican-armenia"
-          }
+          "quiz": [
+            {
+              "question": "By tradition, which was the first country to become officially Christian?",
+              "answers": [
+                "Italy",
+                "Armenia",
+                "England",
+                "Greece"
+              ],
+              "answer": 1,
+              "reply": "The traditional date is 301, when King Tiridates was won over by Gregory the Illuminator.",
+              "source": "vatican-armenia"
+            }
+          ]
         },
         {
           "title": "Into the desert",
@@ -297,18 +305,20 @@
               "slug": "life-of-antony"
             }
           ],
-          "question": {
-            "question": "What did Antony do after he heard Jesus’ words to the rich young man?",
-            "answers": [
-              "He became a king",
-              "He built a cathedral",
-              "He gave away what he had",
-              "He sailed to China"
-            ],
-            "answer": 2,
-            "reply": "He took the words as meant for him. Later he went into the desert to pray, and thousands followed.",
-            "source": "ct-antony"
-          }
+          "quiz": [
+            {
+              "question": "What did Antony do after he heard Jesus’ words to the rich young man?",
+              "answers": [
+                "He became a king",
+                "He built a cathedral",
+                "He gave away what he had",
+                "He sailed to China"
+              ],
+              "answer": 2,
+              "reply": "He took the words as meant for him. Later he went into the desert to pray, and thousands followed.",
+              "source": "ct-antony"
+            }
+          ]
         },
         {
           "title": "Who is Jesus? The Council of Nicaea",
@@ -357,18 +367,20 @@
               "slug": "key-teachings-of-athanasius-of-alexandria"
             }
           ],
-          "question": {
-            "question": "What did the Council of Nicaea say about Jesus, in 325?",
-            "answers": [
-              "That he was an angel",
-              "That he is truly God",
-              "That he was only a teacher",
-              "That he never lived"
-            ],
-            "answer": 1,
-            "reply": "Its creed, with words added in 381, is still said in churches all over the world.",
-            "source": "vatican-nicaea"
-          }
+          "quiz": [
+            {
+              "question": "What did the Council of Nicaea say about Jesus, in 325?",
+              "answers": [
+                "That he was an angel",
+                "That he is truly God",
+                "That he was only a teacher",
+                "That he never lived"
+              ],
+              "answer": 1,
+              "reply": "Its creed, with words added in 381, is still said in churches all over the world.",
+              "source": "vatican-nicaea"
+            }
+          ]
         },
         {
           "title": "Two great teachers",
@@ -419,18 +431,20 @@
               "slug": "letters-of-jerome"
             }
           ],
-          "question": {
-            "question": "What did Augustine hear in the garden?",
-            "answers": [
-              "“Take up and read”",
-              "“Go to Rome”",
-              "“Build an ark”",
-              "“Ring the bell”"
-            ],
-            "answer": 0,
-            "reply": "It was a child’s voice. He opened Paul’s letter to the Romans, and his life changed.",
-            "source": "ct-augustine"
-          }
+          "quiz": [
+            {
+              "question": "What did Augustine hear in the garden?",
+              "answers": [
+                "“Take up and read”",
+                "“Go to Rome”",
+                "“Build an ark”",
+                "“Ring the bell”"
+              ],
+              "answer": 0,
+              "reply": "It was a child’s voice. He opened Paul’s letter to the Romans, and his life changed.",
+              "source": "ct-augustine"
+            }
+          ]
         },
         {
           "title": "The first lasting division",
@@ -472,18 +486,20 @@
             "Holy Spirit, heal what we have broken, and begin with me."
           ],
           "books": [],
-          "question": {
-            "question": "What do we call the churches that did not accept the Council of Chalcedon?",
-            "answers": [
-              "Lutheran",
-              "Oriental Orthodox",
-              "Pentecostal",
-              "Methodist"
-            ],
-            "answer": 1,
-            "reply": "The Coptic, Armenian, Syrian and Ethiopian churches are among them.",
-            "source": "wcc-oriental-orthodox"
-          }
+          "quiz": [
+            {
+              "question": "What do we call the churches that did not accept the Council of Chalcedon?",
+              "answers": [
+                "Lutheran",
+                "Oriental Orthodox",
+                "Pentecostal",
+                "Methodist"
+              ],
+              "answer": 1,
+              "reply": "The Coptic, Armenian, Syrian and Ethiopian churches are among them.",
+              "source": "wcc-oriental-orthodox"
+            }
+          ]
         },
         {
           "title": "The road to China",
@@ -524,18 +540,20 @@
             "Lord, nothing done for you is lost. Bless the church in China today, and keep it."
           ],
           "books": [],
-          "question": {
-            "question": "When did Christians from Persia bring the gospel to China?",
-            "answers": [
-              "About 636",
-              "About 1492",
-              "About 1800",
-              "About 1950"
-            ],
-            "answer": 0,
-            "reply": "That is before Poland, Norway or Russia became Christian. A stone tablet at Xi’an records it.",
-            "source": "wcc-china"
-          }
+          "quiz": [
+            {
+              "question": "When did Christians from Persia bring the gospel to China?",
+              "answers": [
+                "About 636",
+                "About 1492",
+                "About 1800",
+                "About 1950"
+              ],
+              "answer": 0,
+              "reply": "That is before Poland, Norway or Russia became Christian. A stone tablet at Xi’an records it.",
+              "source": "wcc-china"
+            }
+          ]
         },
         {
           "title": "In their own words",
@@ -578,18 +596,20 @@
             "Thank you, Lord, that you understand every language. Help me to speak of you in words my neighbour knows."
           ],
           "books": [],
-          "question": {
-            "question": "What did Cyril and Methodius make for the Slavs?",
-            "answers": [
-              "A great wall",
-              "An alphabet",
-              "A new calendar",
-              "A crown"
-            ],
-            "answer": 1,
-            "reply": "With it they could write down the Bible and the prayers in the people’s own language.",
-            "source": "vatican-cyril-methodius"
-          }
+          "quiz": [
+            {
+              "question": "What did Cyril and Methodius make for the Slavs?",
+              "answers": [
+                "A great wall",
+                "An alphabet",
+                "A new calendar",
+                "A crown"
+              ],
+              "answer": 1,
+              "reply": "With it they could write down the Bible and the prayers in the people’s own language.",
+              "source": "vatican-cyril-methodius"
+            }
+          ]
         },
         {
           "title": "East and West drift apart",
@@ -631,18 +651,20 @@
             "Lord Jesus, make us one, as you and the Father are one."
           ],
           "books": [],
-          "question": {
-            "question": "Which city did knights from the West sack in 1204?",
-            "answers": [
-              "Constantinople",
-              "London",
-              "Kyiv",
-              "Alexandria"
-            ],
-            "answer": 0,
-            "reply": "It did more than the quarrel of 1054 to divide Orthodox and Catholic Christians.",
-            "source": "ct-schism"
-          }
+          "quiz": [
+            {
+              "question": "Which city did knights from the West sack in 1204?",
+              "answers": [
+                "Constantinople",
+                "London",
+                "Kyiv",
+                "Alexandria"
+              ],
+              "answer": 0,
+              "reply": "It did more than the quarrel of 1054 to divide Orthodox and Catholic Christians.",
+              "source": "ct-schism"
+            }
+          ]
         },
         {
           "title": "Stone and poverty",
@@ -686,18 +708,20 @@
               "slug": "st-francis-of-assisi"
             }
           ],
-          "question": {
-            "question": "How were the churches of Lalibela made?",
-            "answers": [
-              "They were carved out of solid rock",
-              "They were built of ice",
-              "They were woven from reeds",
-              "They were brought by ship"
-            ],
-            "answer": 0,
-            "reply": "There are eleven of them, and people still worship there.",
-            "source": "unesco-lalibela"
-          }
+          "quiz": [
+            {
+              "question": "How were the churches of Lalibela made?",
+              "answers": [
+                "They were carved out of solid rock",
+                "They were built of ice",
+                "They were woven from reeds",
+                "They were brought by ship"
+              ],
+              "answer": 0,
+              "reply": "There are eleven of them, and people still worship there.",
+              "source": "unesco-lalibela"
+            }
+          ]
         },
         {
           "title": "The friar who asked for a debate",
@@ -755,18 +779,20 @@
               "slug": "key-teachings-of-martin-luther"
             }
           ],
-          "question": {
-            "question": "What was Martin Luther protesting against in 1517?",
-            "answers": [
-              "The price of bread",
-              "The selling of indulgences",
-              "A new kind of music",
-              "The length of sermons"
-            ],
-            "answer": 1,
-            "reply": "They were papers that promised release from the punishment due to sins.",
-            "source": "ct-luther-people"
-          }
+          "quiz": [
+            {
+              "question": "What was Martin Luther protesting against in 1517?",
+              "answers": [
+                "The price of bread",
+                "The selling of indulgences",
+                "A new kind of music",
+                "The length of sermons"
+              ],
+              "answer": 1,
+              "reply": "They were papers that promised release from the punishment due to sins.",
+              "source": "ct-luther-people"
+            }
+          ]
         },
         {
           "title": "The Bible comes home",
@@ -806,18 +832,20 @@
             "Lord, thank you for those who suffered so that I could read your word. Help me to open it."
           ],
           "books": [],
-          "question": {
-            "question": "What happened to the first copies of Tyndale’s English New Testament?",
-            "answers": [
-              "They were smuggled into England",
-              "They were lost at sea",
-              "They were given to the king",
-              "They were written on stone"
-            ],
-            "answer": 0,
-            "reply": "He finished it in Germany in 1525. The authorities bought up copies to get rid of them.",
-            "source": "ct-tyndale"
-          }
+          "quiz": [
+            {
+              "question": "What happened to the first copies of Tyndale’s English New Testament?",
+              "answers": [
+                "They were smuggled into England",
+                "They were lost at sea",
+                "They were given to the king",
+                "They were written on stone"
+              ],
+              "answer": 0,
+              "reply": "He finished it in Germany in 1525. The authorities bought up copies to get rid of them.",
+              "source": "ct-tyndale"
+            }
+          ]
         },
         {
           "title": "With the ships",
@@ -859,18 +887,20 @@
             "God of justice, forgive what was done in your name. Teach us to serve before we speak."
           ],
           "books": [],
-          "question": {
-            "question": "What did Peter Claver do when a slave ship came into Cartagena?",
-            "answers": [
-              "He hid",
-              "He rang the bells",
-              "He took food and medicine to the people on board",
-              "He sailed away on it"
-            ],
-            "answer": 2,
-            "reply": "He served them for some forty years, with a team of interpreters.",
-            "source": "vaticannews-claver"
-          }
+          "quiz": [
+            {
+              "question": "What did Peter Claver do when a slave ship came into Cartagena?",
+              "answers": [
+                "He hid",
+                "He rang the bells",
+                "He took food and medicine to the people on board",
+                "He sailed away on it"
+              ],
+              "answer": 2,
+              "reply": "He served them for some forty years, with a team of interpreters.",
+              "source": "vaticannews-claver"
+            }
+          ]
         },
         {
           "title": "Faith without a priest",
@@ -911,18 +941,20 @@
             "Lord, make me able to pass on what I have been given."
           ],
           "books": [],
-          "question": {
-            "question": "How did the Catholic Church in Korea begin?",
-            "answers": [
-              "Korean scholars read Christian books",
-              "A king ordered it",
-              "A ship was wrecked there",
-              "Soldiers brought it"
-            ],
-            "answer": 0,
-            "reply": "In 1784 they sent one of their number to Beijing to be baptised. No missionary had come.",
-            "source": "vatican-korea-1984"
-          }
+          "quiz": [
+            {
+              "question": "How did the Catholic Church in Korea begin?",
+              "answers": [
+                "Korean scholars read Christian books",
+                "A king ordered it",
+                "A ship was wrecked there",
+                "Soldiers brought it"
+              ],
+              "answer": 0,
+              "reply": "In 1784 they sent one of their number to Beijing to be baptised. No missionary had come.",
+              "source": "vatican-korea-1984"
+            }
+          ]
         },
         {
           "title": "Hearts on fire",
@@ -973,18 +1005,20 @@
               "slug": "susanna-wesley-clarke"
             }
           ],
-          "question": {
-            "question": "What were the Moravian families doing in the storm that John Wesley never forgot?",
-            "answers": [
-              "Sleeping",
-              "Singing",
-              "Fishing",
-              "Arguing"
-            ],
-            "answer": 1,
-            "reply": "They told him that they were not afraid to die. He knew that he did not have their faith.",
-            "source": "ct-moravians"
-          }
+          "quiz": [
+            {
+              "question": "What were the Moravian families doing in the storm that John Wesley never forgot?",
+              "answers": [
+                "Sleeping",
+                "Singing",
+                "Fishing",
+                "Arguing"
+              ],
+              "answer": 1,
+              "reply": "They told him that they were not afraid to die. He knew that he did not have their faith.",
+              "source": "ct-moravians"
+            }
+          ]
         },
         {
           "title": "To the ends of the earth",
@@ -1043,18 +1077,20 @@
               "slug": "key-teachings-of-hudson-taylor"
             }
           ],
-          "question": {
-            "question": "What was William Carey’s trade before he became a pastor?",
-            "answers": [
-              "Sailor",
-              "Shoemaker",
-              "Printer",
-              "Baker"
-            ],
-            "answer": 1,
-            "reply": "He taught himself Greek and Hebrew, and served in India for 41 years.",
-            "source": "ct-carey"
-          }
+          "quiz": [
+            {
+              "question": "What was William Carey’s trade before he became a pastor?",
+              "answers": [
+                "Sailor",
+                "Shoemaker",
+                "Printer",
+                "Baker"
+              ],
+              "answer": 1,
+              "reply": "He taught himself Greek and Hebrew, and served in India for 41 years.",
+              "source": "ct-carey"
+            }
+          ]
         },
         {
           "title": "African voices",
@@ -1105,18 +1141,20 @@
               "slug": "tukutendereza"
             }
           ],
-          "question": {
-            "question": "What did the prophet Harris carry along the coast of West Africa?",
-            "answers": [
-              "A sword and a shield",
-              "A drum and a flag",
-              "A cross, a Bible and a bowl",
-              "A map and a clock"
-            ],
-            "answer": 2,
-            "reply": "The bowl was for baptising. More than 100,000 people were baptised in about eighteen months.",
-            "source": "dacb-harris"
-          }
+          "quiz": [
+            {
+              "question": "What did the prophet Harris carry along the coast of West Africa?",
+              "answers": [
+                "A sword and a shield",
+                "A drum and a flag",
+                "A cross, a Bible and a bowl",
+                "A map and a clock"
+              ],
+              "answer": 2,
+              "reply": "The bowl was for baptising. More than 100,000 people were baptised in about eighteen months.",
+              "source": "dacb-harris"
+            }
+          ]
         },
         {
           "title": "A worldwide church",
@@ -1177,18 +1215,20 @@
               "slug": "baptism-with-the-holy-spirit"
             }
           ],
-          "question": {
-            "question": "Where did about two thirds of the world’s Christians live in 1910?",
-            "answers": [
-              "Africa",
-              "Asia",
-              "Europe",
-              "South America"
-            ],
-            "answer": 2,
-            "reply": "By 2020 sub-Saharan Africa had the largest share, 31%, and Europe had 22%.",
-            "source": "pew-christianity-2011"
-          }
+          "quiz": [
+            {
+              "question": "Where did about two thirds of the world’s Christians live in 1910?",
+              "answers": [
+                "Africa",
+                "Asia",
+                "Europe",
+                "South America"
+              ],
+              "answer": 2,
+              "reply": "By 2020 sub-Saharan Africa had the largest share, 31%, and Europe had 22%.",
+              "source": "pew-christianity-2011"
+            }
+          ]
         }
       ]
     }

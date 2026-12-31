@@ -38,10 +38,12 @@ from .models import (
     Milestone,
     Passage,
     Photo,
+    PhotoEssay,
     Prayer,
     Region,
     Report,
     Source,
+    StateLine,
     Story,
     Topic,
     WorldFigure,
@@ -49,6 +51,7 @@ from .models import (
 )
 from .prayer_year import prayers_from
 from .timeline import years_of
+from .views import one_page_countries
 
 
 class ContentTests(TestCase):
@@ -233,7 +236,7 @@ class ContentTests(TestCase):
     def test_every_line_of_a_history_page_has_a_source(self):
         countries = self.client.get("/api/countries/").json()
         written = [c for c in countries if c["has_history_page"]]
-        self.assertEqual(len(written), 25)
+        self.assertEqual(len(written), 35)
         for country in written:
             body = self.client.get(f"/api/countries/{country['slug']}/history/").json()
             self.assertIs(body["finished"], country["finished"])
@@ -245,6 +248,18 @@ class ContentTests(TestCase):
             self.assertFalse(any("wikipedia" in s["url"] for s in sources))
         with self.assertRaises(IntegrityError), transaction.atomic():
             Chapter.objects.first().passages.create(order=99, text="Unsourced")
+
+    def test_the_church_today_covers_every_heading_with_sources(self):
+        described = set(StateLine.objects.values_list("country__slug", flat=True))
+        self.assertGreaterEqual(len(described), 10)
+        for slug in described:
+            lines = self.client.get(f"/api/countries/{slug}/").json()["state"]
+            self.assertEqual({line["aspect"] for line in lines}, set(StateLine.Aspect.values))
+            sources = [s for line in lines for s in line["sources"]]
+            self.assertTrue(all(line["sources"] for line in lines))
+            self.assertTrue(all(s["url"].startswith("https://") for s in sources))
+            self.assertFalse(any("wikipedia" in s["url"] for s in sources))
+        self.assertEqual(self.nigeria(language="xx").json().get("state", []), [])
 
     def test_every_mission_moment_finds_its_prayer_and_photo(self):
         marked = Entry.objects.filter(language="en", moment_prayer__isnull=False)
@@ -409,6 +424,30 @@ class ContentTests(TestCase):
             entry.passages.create(order=99, text="Unsourced")
         with self.assertRaises(IntegrityError), transaction.atomic():
             WorshipEntry.objects.filter(pk=entry.pk).update(words="Unsourced", words_source=None)
+
+    def test_every_photo_essay_is_sourced_and_credited(self):
+        folder = settings.BASE_DIR / "content" / "photo-essays"
+        listed = load_content.read(folder.with_suffix(".json"))
+        self.assertEqual(sorted(listed), sorted(path.stem for path in folder.glob("*.json")))
+        cards = self.client.get("/api/photo-essays/").json()
+        self.assertEqual([card["key"] for card in cards], list(listed))
+        for card in cards:
+            with self.subTest(essay=card["key"]):
+                self.assertIs(card["finished"], False)
+                pictures = self.client.get(f"/api/photo-essays/{card['key']}/").json()["pictures"]
+                self.assertTrue(10 <= len(pictures) <= 15)
+                for picture in pictures:
+                    self.assertTrue(picture["title"] and picture["text"] and picture["sources"])
+                    photo = picture["photo"]
+                    self.assertTrue(photo["alt"] and photo["credit"] and photo["license"])
+        essay = PhotoEssay.objects.first()
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            essay.pictures.create(order=99, photo="x", title="x", text="Unsourced")
+        self.assertEqual(self.client.get("/api/photo-essays/?language=fr").json(), [])
+        self.assertEqual(self.client.get("/api/photo-essays/atlantis/").status_code, 404)
+        found = self.client.get("/api/search/?q=lalibela&type=essay").json()["hits"]
+        self.assertEqual(found[0]["page"], "photo-essays/churches-cut-from-rock")
+        self.assertRegex(found[0]["anchor"], r"^picture-\d+$")
 
     def test_the_lords_prayer_is_in_a_hundred_languages_we_may_quote(self):
         prayers = self.client.get("/api/worship/lords-prayer/").json()["prayers"]
@@ -1576,6 +1615,55 @@ class FindNewsTests(TestCase):
         self.assertFalse(Lead.objects.exists())
 
 
+class ExplainerTests(TestCase):
+    """Countries on one page, and the drawings that explain things."""
+
+    def get(self, path, **params):
+        response = self.client.get(f"/api/{path}/", params)
+        self.assertEqual(response.status_code, 200, path)
+        return response.json()
+
+    def test_each_infographic_names_lines_its_country_has_once(self):
+        for slug, chosen in one_page_countries().items():
+            lines = Entry.objects.filter(country__slug=slug, language="en")
+            facts = [*chosen["facts"], *([chosen["note"]] if "note" in chosen else [])]
+            for label in chosen["history"]:
+                self.assertEqual(
+                    lines.filter(kind="history", label=label).count(), 1, (slug, label)
+                )
+            for words in facts:
+                found = lines.filter(kind="fact", text__startswith=words)
+                self.assertEqual(found.count(), 1, (slug, words))
+            self.assertEqual((len(chosen["history"]), len(chosen["facts"])), (6, 3), slug)
+
+    def test_every_infographic_opens_and_is_in_order(self):
+        listed = self.get("infographics")["countries"]
+        self.assertEqual({c["slug"] for c in listed}, set(one_page_countries()))
+        for country in listed:
+            self.assertTrue(self.get(f"countries/{country['slug']}")["has_infographic"])
+            self.assertTrue(country["photo"], country["slug"])
+            history = self.get(f"countries/{country['slug']}/infographic")["history"]
+            self.assertEqual(history, sorted(history), country["slug"])
+        self.assertFalse(self.get("countries/rwanda")["has_infographic"])
+        self.assertEqual(self.client.get("/api/countries/rwanda/infographic/").status_code, 404)
+
+    def test_every_step_of_an_explainer_has_a_source(self):
+        cards = self.get("infographics")["explainers"]
+        self.assertTrue(cards)
+        for card in cards:
+            self.assertTrue(card["photo"], card["key"])
+            page = self.get(f"infographics/{card['key']}")
+            self.get(f"guides/{page['guide']}")
+            for step in page["steps"]:
+                self.assertTrue(step["passages"])
+                self.assertTrue(all(p["sources"] for p in step["passages"]), step["title"])
+
+    def test_no_explainers_in_a_language_without_them(self):
+        self.assertEqual(self.get("infographics", language="fr")["explainers"], [])
+        path = "/api/infographics/orthodox-church/?language=fr"
+        self.assertEqual(self.client.get(path).status_code, 404)
+
+
 class NumbersTests(TestCase):
     """The world church in figures: content/numbers, and the files to download."""
 
@@ -1631,3 +1719,100 @@ class NumbersTests(TestCase):
         timelines = self.get("downloads/country-timelines")[1:]
         self.assertEqual({row[0] for row in timelines}, set(finished))
         self.assertEqual(self.client.get("/api/downloads/pew/").status_code, 404)
+
+
+class ChartTests(TestCase):
+    """The charts on country pages and in the chart builder: content/charts."""
+
+    def read(self, name):
+        return load_content.read(settings.BASE_DIR / f"content/charts/{name}.json")
+
+    def test_every_country_page_has_its_charts(self):
+        for slug in CountryText.objects.filter(language="en").values_list(
+            "country__slug", flat=True
+        ):
+            with self.subTest(slug):
+                data = self.client.get(f"/api/countries/{slug}/charts/").json()
+                for year in data["religions"]["years"]:
+                    total = sum(value or 0 for value in year["values"])
+                    # Pew rounds, and gives no figure under 0.1%.
+                    self.assertAlmostEqual(total, 100, delta=0.6)
+                self.assertEqual(
+                    [y["year"] for y in data["religions"]["years"]], [2010, 2020, 2070]
+                )
+                ages = data["ages"]
+                self.assertAlmostEqual(sum(ages["men"] + ages["women"]), 100, delta=0.6)
+                self.assertTrue(data["since"]["life_expectancy"]["country"])
+                for chart in data["neighbours"].values():
+                    self.assertIn(slug, [row["slug"] for row in chart["rows"]])
+                    self.assertTrue(all(row["year"] < 2030 for row in chart["rows"]))
+                    self.assertTrue(chart["sources"])
+
+    def test_religions_agree_with_the_figures_on_the_page(self):
+        figures = Figure.objects.filter(measure="christian_share", year__in=[2010, 2020])
+        shares = self.read("religions")["values"]
+        for figure in figures.select_related("country", "source"):
+            if figure.source.key.startswith("pew-") and figure.country.slug in shares:
+                share = shares[figure.country.slug][str(figure.year)][0]
+                self.assertAlmostEqual(float(figure.value), share, places=1, msg=figure)
+
+    def test_neighbours_are_real_places_and_never_the_country_itself(self):
+        places = set(Country.objects.values_list("slug", flat=True)) | {
+            p["slug"] for p in self.client.get("/api/places/").json()["places"]
+        }
+        for slug, beside in self.read("neighbours")["values"].items():
+            self.assertNotIn(slug, beside)
+            self.assertLessEqual({slug, *beside}, places)
+
+    def chart(self, **params):
+        return self.client.get("/api/chart/", params)
+
+    def test_a_chart_has_five_countries_at_most_and_the_world_last(self):
+        places = "world,kenya,ghana,italy,japan,peru,brazil,kenya,atlantis"
+        data = self.chart(measure="births", places=places).json()
+        found = [place["slug"] for place in data["series"]]
+        self.assertEqual(found, ["kenya", "ghana", "italy", "japan", "peru", "world"])
+        years = [point["year"] for point in data["series"][0]["points"]]
+        self.assertEqual(years, sorted(years))
+        self.assertEqual(data["sources"][0]["publisher"], "World Bank")
+
+    def test_a_chart_says_what_its_source_leaves_out(self):
+        data = self.chart(measure="pressure", places="nigeria,brazil").json()
+        self.assertEqual([place["slug"] for place in data["series"]], ["nigeria"])
+        self.assertEqual(data["missing"], ["Brazil"])
+        self.assertEqual(self.chart(measure="nonsense", places="kenya").status_code, 404)
+
+
+class LibraryTests(TestCase):
+    """The fact library: every sourced line on the site in one list."""
+
+    def library(self, **params):
+        return self.client.get("/api/library/", params).json()
+
+    def test_every_fact_has_a_source_and_a_place(self):
+        page, seen = 1, 0
+        while True:
+            data = self.library(page=page)
+            for fact in data["facts"]:
+                self.assertTrue(fact["sources"], fact)
+                self.assertTrue(fact["path"].startswith("/"), fact)
+                self.assertNotIn("{", "".join(run["text"] for run in fact["text"]))
+            seen += len(data["facts"])
+            if page == data["pages"] or page == 20:
+                break
+            page += 1
+        self.assertEqual(seen, min(data["everything"], 20 * 24))
+        self.assertEqual(sum(data["counts"].values()), data["everything"])
+
+    def test_words_and_choices_narrow_it(self):
+        data = self.library(q="kenya christians")
+        self.assertIn("Kenya", data["facts"][0]["title"][0]["text"])
+        self.assertTrue(any(run["mark"] for run in data["facts"][0]["text"]))
+        numbers = self.library(country="kenya", kind="number")
+        self.assertEqual({f["kind"] for f in numbers["facts"]}, {"number"})
+        self.assertEqual({f["path"] for f in numbers["facts"]}, {"/countries/kenya#numbers"})
+        self.assertEqual(self.library(q="zzzzqqq")["found"], 0)
+        self.assertEqual(self.library(page="nonsense")["page"], 1)
+
+    def test_only_in_the_languages_it_is_written_in(self):
+        self.assertEqual(self.client.get("/api/library/", {"language": "fr"}).status_code, 404)

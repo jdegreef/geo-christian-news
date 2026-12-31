@@ -4,10 +4,22 @@ from django.conf import settings
 from django.core.management import CommandError, call_command
 from django.test import TestCase
 
+from atlas.links import Linker
 from atlas.models import Source
 
 from . import content
-from .models import Course, FamilySheet, Lesson, LessonPassage, Quiz, QuizQuestion, ReadingList
+from .models import (
+    Course,
+    FamilySheet,
+    Lesson,
+    LessonDate,
+    LessonPassage,
+    Path,
+    Quiz,
+    QuizQuestion,
+    ReadingList,
+    Word,
+)
 
 
 class LearnTests(TestCase):
@@ -39,6 +51,7 @@ class LearnTests(TestCase):
         self.assertEqual(lengths["thirty-days"], ("journey", 30))
         self.assertEqual(lengths["one-church"], ("group", 4))
         self.assertEqual(lengths["church-history"], ("lessons", 20))
+        self.assertEqual(lengths["story-of-the-church"], ("course", 12))
 
     def test_every_lesson_states_facts_with_sources_and_has_a_verse_and_a_prayer(self):
         for course in Course.objects.all():
@@ -57,6 +70,8 @@ class LearnTests(TestCase):
         named = chain(
             Course.objects.values_list("photo", flat=True),
             Lesson.objects.values_list("photo", flat=True),
+            LessonPassage.objects.values_list("photo", flat=True),
+            Path.objects.values_list("photo", flat=True),
             QuizQuestion.objects.values_list("photo", flat=True),
         )
         for photo in {p for p in named if p}:
@@ -65,7 +80,10 @@ class LearnTests(TestCase):
         # A photo of a country that has no text in this language would silently vanish.
         for lesson in Lesson.objects.exclude(photo="").select_related("course"):
             page = self.get(f"courses/{lesson.course.key}/").json()
-            self.assertIsNotNone(page["lessons"][lesson.number - 1]["photo"], lesson.photo)
+            shown = page["lessons"][lesson.number - 1]
+            self.assertIsNotNone(shown["photo"], lesson.photo)
+            for passage, stored in zip(shown["passages"], lesson.passages.all(), strict=True):
+                self.assertEqual(bool(passage["photo"]), bool(stored.photo), stored.photo)
 
     def test_every_question_has_one_right_answer_among_different_ones(self):
         for q in QuizQuestion.objects.all():
@@ -85,8 +103,61 @@ class LearnTests(TestCase):
         lessons = self.get("courses/church-history/").json()["lessons"]
         quiz = self.get("quizzes/church-history/").json()["questions"]
         self.assertEqual(
-            [q["question"] for q in quiz], [lesson["question"]["question"] for lesson in lessons]
+            [q["question"] for q in quiz], [lesson["quiz"][0]["question"] for lesson in lessons]
         )
+
+    def test_every_part_of_a_full_course_has_all_that_a_leader_needs(self):
+        for course in Course.objects.filter(kind=Course.Kind.COURSE):
+            lessons = self.get(f"courses/{course.key}/", language=course.language).json()["lessons"]
+            for lesson in lessons:
+                for needed in (
+                    *("photo", "aim", "points", "places", "dates", "words", "read", "welcome"),
+                    *("questions", "leader", "action"),
+                ):
+                    self.assertTrue(lesson[needed], f"{lesson['title']} has no {needed}")
+                self.assertGreaterEqual(len(lesson["quiz"]), 3, lesson["title"])
+                self.assertTrue(all(d["source"]["url"] for d in lesson["dates"]))
+                for place in lesson["places"]:
+                    latitude, longitude = place["at"]
+                    self.assertTrue(-60 < latitude < 72 and -180 <= longitude <= 180, place)
+
+    def test_every_glossary_word_has_a_meaning_a_source_and_one_owner(self):
+        words = self.get("words/").json()
+        self.assertGreater(len(words), 100)
+        self.assertEqual(
+            [w["word"].casefold() for w in words], sorted(w["word"].casefold() for w in words)
+        )
+        self.assertTrue(all(w["meaning"] and w["sources"] for w in words))
+        forms = [f.casefold() for w in Word.objects.all() for f in [w.word, *w.forms]]
+        self.assertEqual(sorted(set(forms)), sorted(forms))
+
+    def test_a_word_is_explained_once_on_a_page_and_never_inside_an_articles_name(self):
+        for course in Course.objects.all():
+            for lesson in self.get(f"courses/{course.key}/").json()["lessons"]:
+                runs = [run for p in lesson["passages"] for run in p["text"]]
+                keys = [run["word"]["key"] for run in runs if run.get("word")]
+                self.assertEqual(len(set(keys)), len(keys), lesson["title"])
+        linker = Linker("en")
+        runs = linker.runs("The Reformation came. Then a bishop met other Bishops.", set())
+        linked = [(r["text"], r["article"], (r.get("word") or {}).get("key")) for r in runs]
+        self.assertIn(("The Reformation", "the-reformation", None), linked)
+        self.assertEqual([x for x in linked if x[2]], [("bishop", None, "bishop")])
+        self.assertEqual(
+            "".join(r["text"] for r in runs),
+            "The Reformation came. Then a bishop met other Bishops.",
+        )
+        self.assertFalse(any(r.get("word") for r in linker.runs("A bishop", set(), words=False)))
+
+    def test_every_path_has_stages_with_steps_and_a_reason_for_each(self):
+        paths = self.get().json()["paths"]
+        self.assertEqual(len(paths), 5)
+        for card in paths:
+            page = self.get(f"paths/{card['key']}/").json()
+            self.assertTrue(page["photo"] and page["intro"])
+            for stage in page["stages"]:
+                self.assertTrue(stage["title"] and stage["steps"])
+                for step in stage["steps"]:
+                    self.assertTrue(step["path"].startswith("/") and step["title"] and step["why"])
 
     def test_mixed_up_sheets_hold_every_answer_once(self):
         for sheet in FamilySheet.objects.filter(kind__in=["match", "timeline"]):
@@ -123,7 +194,10 @@ class LearnTests(TestCase):
             content.read = real
 
     def test_loading_again_adds_nothing_twice(self):
-        models = (Course, Lesson, LessonPassage, Quiz, QuizQuestion, FamilySheet, ReadingList)
+        models = (
+            *(Course, Lesson, LessonDate, LessonPassage, Quiz, QuizQuestion),
+            *(FamilySheet, ReadingList, Word, Path),
+        )
         before = [m.objects.count() for m in models]
         call_command("load_content", verbosity=0)
         self.assertEqual([m.objects.count() for m in models], before)
@@ -134,15 +208,22 @@ class LearnTests(TestCase):
         self.assertEqual(self.get("courses/thirty-days/", language="fr").status_code, 404)
 
     def test_what_does_not_exist_is_not_found(self):
-        for path in ("courses/atlantis/", "quizzes/atlantis/", "family/atlantis/"):
+        for path in (
+            "courses/atlantis/",
+            "paths/atlantis/",
+            "quizzes/atlantis/",
+            "family/atlantis/",
+        ):
             self.assertEqual(self.get(path).status_code, 404)
 
-    def test_search_finds_a_lesson_a_quiz_a_sheet_and_a_list(self):
+    def test_search_finds_every_kind_of_page(self):
         for query, page in (
             ("friar who asked for a debate", "learn/church-history/13"),
             ("which country is this", "learn/quizzes/which-country"),
             ("prayer passport", "learn/family/prayer-passport"),
             ("voices of the early church", "learn/reading"),
+            ("new christians", "learn/paths/new-christians"),
+            ("iconostasis", "glossary"),
         ):
             hits = self.client.get("/api/search/", {"q": query, "type": "lesson"}).json()["hits"]
             self.assertIn(page, [hit["page"] for hit in hits], query)

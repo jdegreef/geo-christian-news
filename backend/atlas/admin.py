@@ -20,6 +20,7 @@ from .models import (
     CountryText,
     DayPrayer,
     Entry,
+    EssayPicture,
     Figure,
     Guide,
     GuidePassage,
@@ -29,9 +30,11 @@ from .models import (
     Milestone,
     Passage,
     Person,
+    PhotoEssay,
     Prayer,
     Report,
     Source,
+    StateLine,
     Story,
     StoryLink,
     WorshipEntry,
@@ -67,6 +70,12 @@ class SourceAdmin(admin.ModelAdmin):
 class EntryAdmin(admin.ModelAdmin):
     list_display = ["text", "country", "kind", "language", "source"]
     list_filter = ["kind", "language", "country"]
+
+
+@admin.register(StateLine)
+class StateLineAdmin(admin.ModelAdmin):
+    list_display = ["text", "country", "aspect", "language", "source"]
+    list_filter = ["aspect", "language", "country"]
 
 
 class PassageInline(admin.StackedInline):
@@ -328,6 +337,19 @@ class WorshipEntryAdmin(admin.ModelAdmin):
     list_filter = ["page"]
     autocomplete_fields = ["countries"]
     inlines = [WorshipPassageInline]
+
+
+class EssayPictureInline(admin.StackedInline):
+    model = EssayPicture
+    extra = 0
+
+
+@admin.register(PhotoEssay)
+class PhotoEssayAdmin(admin.ModelAdmin):
+    list_display = ["title", "language", "finished"]
+    # A deploy would undo a change made here; the content file is where to set it.
+    readonly_fields = ["finished"]
+    inlines = [EssayPictureInline]
 
 
 @admin.register(LordsPrayer)

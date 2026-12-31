@@ -1,0 +1,101 @@
+{
+  "order": 5,
+  "photo": "archive/gutenberg-bible",
+  "languages": {
+    "en": {
+      "title": "Students",
+      "summary": "For school, for college, or because you want to know. With dates, maps and sources you can check.",
+      "intro": [
+        "Every fact here names its source. Follow the links, read the originals and quote those in your work, not this site.",
+        "Where sources disagree we say so. That is often the most interesting place to dig."
+      ],
+      "stages": [
+        {
+          "title": "Get the outline",
+          "steps": [
+            {
+              "path": "/learn/story-of-the-church",
+              "title": "The story of the church",
+              "why": "Two thousand years in twelve parts, with a map, dates and a quiz in each."
+            },
+            {
+              "path": "/spread",
+              "title": "How the faith spread",
+              "why": "Watch the map change, century by century."
+            },
+            {
+              "path": "/family-tree",
+              "title": "The family tree of churches",
+              "why": "Who came from whom."
+            },
+            {
+              "path": "/glossary",
+              "title": "Glossary",
+              "why": "More than a hundred church words, each with its source."
+            }
+          ]
+        },
+        {
+          "title": "Choose a continent",
+          "steps": [
+            {
+              "path": "/learn/church-in-africa",
+              "title": "The church in Africa",
+              "why": "Kingdoms, martyrs and movements that began there."
+            },
+            {
+              "path": "/learn/church-in-asia",
+              "title": "The church in Asia",
+              "why": "From the Silk Road to Seoul."
+            },
+            {
+              "path": "/learn/church-in-latin-america",
+              "title": "The church in Latin America",
+              "why": "Conquest, conscience and Pentecost."
+            }
+          ]
+        },
+        {
+          "title": "Go to the evidence",
+          "steps": [
+            {
+              "path": "/data",
+              "title": "The church in numbers",
+              "why": "Charts, with the data to download."
+            },
+            {
+              "path": "/then-and-now",
+              "title": "Then and now",
+              "why": "How each country has changed."
+            },
+            {
+              "path": "/articles",
+              "title": "Articles",
+              "why": "People, places and events in detail."
+            }
+          ]
+        },
+        {
+          "title": "Think it through",
+          "steps": [
+            {
+              "path": "/guides/is-christianity-western",
+              "title": "Is Christianity a western religion?",
+              "why": "A good essay question, with evidence."
+            },
+            {
+              "path": "/guides/women-who-shaped-the-church",
+              "title": "Women who shaped the church",
+              "why": "Names your textbook may have left out."
+            },
+            {
+              "path": "/learn/quizzes/who-am-i",
+              "title": "Who am I?",
+              "why": "Test yourself on the people."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

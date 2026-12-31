@@ -1013,6 +1013,12 @@
     "url": "https://www.vatican.va/archive/ENG0839/__PYM.HTM",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
+  "ephesians-6": {
+    "title": "Letter to the Ephesians, chapter 6",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__P10D.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
   "vatican-women-2007": {
     "title": "Women at the service of the Gospel (Benedict XVI, 14 February 2007)",
     "publisher": "The Holy See",
@@ -2729,6 +2735,12 @@
     "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
     "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
   },
+  "vatican-religious-freedom": {
+    "title": "Declaration on religious freedom, Dignitatis humanae (7 December 1965)",
+    "publisher": "Second Vatican Council, on the Vatican website",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
   "vatican-1054": {
     "title": "Joint Catholic-Orthodox declaration (7 Dec 1965)",
     "publisher": "The Holy See",
@@ -2985,6 +2997,12 @@
     "title": "World Watch List 2026, the list and the numbers",
     "publisher": "Open Doors",
     "url": "https://www.opendoors.org/en/persecution/countries/",
+    "terms": "Free to distribute with credit to Open Doors International."
+  },
+  "open-doors-trends-2026": {
+    "title": "Persecution trends, World Watch List 2026",
+    "publisher": "Open Doors International",
+    "url": "https://www.opendoors.org/en-US/persecution/persecution-trends/",
     "terms": "Free to distribute with credit to Open Doors International."
   },
   "vn-open-doors-2026": {
@@ -4413,6 +4431,12 @@
     "title": "Crackdown on Catholic-run hospitals and schools in Eritrea (July 2019)",
     "publisher": "Vatican News",
     "url": "https://www.vaticannews.va/en/church/news/2019-07/eritrea-christians-crackdown-catholic-run-hospitals-schools.print.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "acts-8": {
+    "title": "Acts of the Apostles, chapter 8",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/_PY2.HTM",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "acts-9": {
@@ -8518,5 +8542,1073 @@
     "publisher": "Project Gutenberg",
     "url": "https://www.gutenberg.org/ebooks/35873",
     "terms": "Public domain in the United States. We link to it."
+  },
+  "catechism-creeds": {
+    "title": "Catechism of the Catholic Church, on the creeds (185 to 197)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P14.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-canon": {
+    "title": "Catechism of the Catholic Church, on the books of the Bible (120 to 130)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__PR.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-incarnation": {
+    "title": "Catechism of the Catholic Church, on the Son of God made man (456 to 483)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1J.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-god": {
+    "title": "Catechism of the Catholic Church, on God the Father and the Trinity (232 to 267)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P17.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-original-sin": {
+    "title": "Catechism of the Catholic Church, on the fall and original sin (385 to 421)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1C.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-christ": {
+    "title": "Catechism of the Catholic Church, on the name Christ (436 to 440)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1F.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-resurrection": {
+    "title": "Catechism of the Catholic Church, on the resurrection of Jesus (638 to 658)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1S.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-return": {
+    "title": "Catechism of the Catholic Church, on the return of Christ (668 to 677)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1V.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-church": {
+    "title": "Catechism of the Catholic Church, on the word Church (751 to 780)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P27.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-marks": {
+    "title": "Catechism of the Catholic Church, on the Church as one, holy, catholic and apostolic (811 to 870)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P29.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-purgatory": {
+    "title": "Catechism of the Catholic Church, on purgatory (1030 to 1032)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P2N.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-baptism": {
+    "title": "Catechism of the Catholic Church, on baptism (1214 to 1216)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P3H.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-infants": {
+    "title": "Catechism of the Catholic Church, on who can receive baptism (1246 to 1255)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P3K.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-confirmation": {
+    "title": "Catechism of the Catholic Church, on confirmation (1302 to 1305)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P3S.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-eucharist-names": {
+    "title": "Catechism of the Catholic Church, on the names of the Eucharist (1328 to 1332)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P3Y.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-confession": {
+    "title": "Catechism of the Catholic Church, on penance and reconciliation (1423 to 1424)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P47.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-conversion": {
+    "title": "Catechism of the Catholic Church, on conversion (1427 to 1429)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P49.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-indulgences": {
+    "title": "Catechism of the Catholic Church, on indulgences (1471 to 1479)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P4G.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-anointing": {
+    "title": "Catechism of the Catholic Church, on the anointing of the sick (1499)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P4J.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-orders": {
+    "title": "Catechism of the Catholic Church, on bishops, priests and deacons (1554 to 1571)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P4U.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-ordination": {
+    "title": "Catechism of the Catholic Church, on ordination (1572 to 1574)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P4V.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-sin": {
+    "title": "Catechism of the Catholic Church, on sin (1849 to 1851)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P6A.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-justification": {
+    "title": "Catechism of the Catholic Church, on justification (1987 to 1995)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P6Y.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-grace": {
+    "title": "Catechism of the Catholic Church, on grace (1996 to 2005)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P6Z.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-beatitudes": {
+    "title": "Catechism of the Catholic Church, on the Beatitudes (1716 to 1717)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P5I.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-sunday": {
+    "title": "Catechism of the Catholic Church, on the Lord’s Day (2174 to 2188)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-intercession": {
+    "title": "Catechism of the Catholic Church, on prayer of intercession (2634 to 2636)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P98.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-amen": {
+    "title": "Catechism of the Catholic Church, on the end of the Lord’s Prayer (2855 to 2856)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__PAD.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-tradition": {
+    "title": "Catechism of the Catholic Church, on the apostolic Tradition (75 to 79)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__PK.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-scripture-tradition": {
+    "title": "Catechism of the Catholic Church, on Tradition and Scripture (80 to 83)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__PL.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "catechism-meditation": {
+    "title": "Catechism of the Catholic Church, on meditation (2705 to 2708)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P9L.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "oca-icons": {
+    "title": "Icons, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/icons",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-altar": {
+    "title": "Altar Table, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/altar-table",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-vestments": {
+    "title": "Vestments, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/vestments",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-church-year": {
+    "title": "Church Year, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/church-year",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-lent": {
+    "title": "Great Lent, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/great-lent",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-fasting": {
+    "title": "Lenten Fasting, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/lenten-fasting",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-ascension": {
+    "title": "Ascension, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/ascension1",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-epiphany": {
+    "title": "Epiphany, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/epiphany",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-holy-week": {
+    "title": "Holy Week, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/holy-week",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-palm-sunday": {
+    "title": "Lazarus Saturday and Palm Sunday, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/lazarus-saturday-and-palm-sunday",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-pentecost": {
+    "title": "Pentecost, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/pentecost-the-descent-of-the-holy-spirit",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-liturgy": {
+    "title": "The Divine Liturgy, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/the-divine-liturgy",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-epistle": {
+    "title": "Epistle, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/epistle",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-chrismation": {
+    "title": "Chrismation, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/chrismation",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-monasticism": {
+    "title": "Monasticism, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/monasticism",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-orders": {
+    "title": "Holy Orders, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-orders",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-baptism": {
+    "title": "Baptism, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/baptism",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-vespers": {
+    "title": "Vespers, in The Orthodox Faith (Thomas Hopko)",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-daily-cycles-of-prayer/vespers",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "catechism-life-of-jesus": {
+    "title": "Catechism of the Catholic Church, on the life of Jesus (512 to 570)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/archive/ENG0015/__P1L.HTM",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "matthew-3": {
+    "title": "Gospel of Matthew, chapter 3",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__PVC.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "matthew-21": {
+    "title": "Gospel of Matthew, chapter 21",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__PVU.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "romans-6": {
+    "title": "Letter to the Romans, chapter 6",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__PYU.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-popular-piety": {
+    "title": "Directory on Popular Piety and the Liturgy (2002)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "unesco-goreme": {
+    "title": "Göreme National Park and the Rock Sites of Cappadocia",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/357/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-vardzia": {
+    "title": "Vardzia-Khertvisi, on Georgia’s tentative list",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/5236/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-orheiul-vechi": {
+    "title": "Orheiul Vechi Archaeological Landscape, on Moldova’s tentative list (2017)",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/6220/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-urnes": {
+    "title": "Urnes Stave Church",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/58/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-petajavesi": {
+    "title": "Petäjävesi Old Church",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/584/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-maramures": {
+    "title": "Wooden Churches of Maramureş",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/904/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-kizhi": {
+    "title": "Kizhi Pogost",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/544/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-paramaribo": {
+    "title": "Historic Inner City of Paramaribo",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/940/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-georgetown": {
+    "title": "St. George’s Anglican Cathedral, on Guyana’s tentative list",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/272/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-iran-armenian": {
+    "title": "Armenian Monastic Ensembles of Iran",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1262/",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "ens-korea-125": {
+    "title": "Korean Anglicans celebrate 125 years of mission, ministry (2015)",
+    "publisher": "Episcopal News Service",
+    "url": "https://episcopalnewsservice.org/2015/10/03/korean-anglicans-celebrate-125-years-of-mission-ministry/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ens-ganghwa": {
+    "title": "Inter-Anglican Standing Commission on Unity, Faith and Order, meeting in Korea (2011)",
+    "publisher": "Episcopal News Service",
+    "url": "https://episcopalnewsservice.org/2011/12/12/inter-anglican-standing-commission-on-unity-faith-and-order/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-blessing-waters": {
+    "title": "Great Blessing of the Waters carries message that “God has acted decisively in the world”",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/great-blessing-of-the-waters-carries-message-that-god-has-acted-decisively-in-the-world",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-dronyi": {
+    "title": "Sosthenes Yangu Ayume Dronyi",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/uganda/dronyi-sosthenes/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-olowo": {
+    "title": "Yesero Tebba Olowo",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/uganda/olowo-yesero",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-matsikenyiri": {
+    "title": "Patrick Matsikenyiri",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/memories/matsikenyiri-patrick/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "calvin-genevan-psalter": {
+    "title": "A Reformed Approach to Psalmody: The Legacy of the Genevan Psalter",
+    "publisher": "Calvin Institute of Christian Worship",
+    "url": "https://worship.calvin.edu/resources/articles/reformed-approach-psalmody-legacy-genevan-psalter",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "lwf-hymnal-500": {
+    "title": "Germany: “Spreading faith through song”",
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/news/germany-spreading-faith-through-song",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-lourdes-2008": {
+    "title": "Homily at Lourdes for the 150th anniversary of the apparitions (14 September 2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2008/documents/hf_ben-xvi_hom_20080914_lourdes-apparizioni.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-lourdes-2026": {
+    "title": "Pope Leo a “pilgrim among pilgrims” in Lourdes (September 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2026-09/pope-leo-xiv-candlelit-procession-lourdes-prayer.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "ct-patrick-1998": {
+    "title": "Patrick the Saint (1998)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1998/10/patrick-saint/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-dublin-congress": {
+    "title": "Diarmuid Martin on the Dublin Eucharistic Congress (2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/roman_curia/pont_committees/eucharist-congr/documents/rc_committ_euchar_doc_20101109_base-martin_en.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "ot-paraskeva-2026": {
+    "title": "Over 30,000 faithful join procession honoring St. Paraskeva and St. Paisius in Iași (2026)",
+    "publisher": "Orthodox Times",
+    "url": "https://orthodoxtimes.com/over-30000-faithful-join-procession-honoring-st-paraskeva-and-st-paisius-in-iasi/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ot-paraskeva-pilgrims": {
+    "title": "Over 300,000 pilgrims expected at Iasi for Saint Parascheva’s feast",
+    "publisher": "Orthodox Times",
+    "url": "https://orthodoxtimes.com/over-300000-pilgrims-expected-at-iasi-for-saint-paraschevas-feast/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-divina-pastora-2020": {
+    "title": "Venezuela awaits the Divina Pastora, in Spanish (January 2020)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/iglesia/news/2020-01/venezuela-mensaje-por-la-divina-pastora-monsenor-basabe.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-kibeho-2021": {
+    "title": "Rwanda: 40 years since the apparitions of Kibeho, in French (November 2021)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/fr/afrique/news/2021-11/rwanda-40-ans-des-apparitions-a-kibeho.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-kibeho-2024": {
+    "title": "Poland’s President Duda visits Rwanda’s Kibeho Marian Shrine (February 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2024-02/poland-s-president-duda-visits-rwanda-s-kibeho-marian-shrine.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-youth-vigil-2016": {
+    "title": "Prayer vigil with young people, Kraków (30 July 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2016/july/documents/papa-francesco_20160730_polonia-veglia-giovani.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-youth-mass-2016": {
+    "title": "Mass for World Youth Day, Kraków (31 July 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20160731_omelia-polonia-gmg.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "ens-coventry-2013": {
+    "title": "Day two of the Archbishop of Canterbury’s prayer pilgrimage: Coventry (2013)",
+    "publisher": "Episcopal News Service",
+    "url": "https://episcopalnewsservice.org/pressreleases/day-two-of-the-archbishop-of-canterburys-prayer-pilgrimage-coventry/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "lwf-coventry": {
+    "title": "German Lutheran installed as Honorary Canon Theologian in Coventry",
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/news/german-lutheran-installed-honorary-canon-theologian-coventry",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ru-nagasaki-2025": {
+    "title": "80 Years Later: Remembering Nagasaki As Holy Ground (2025)",
+    "publisher": "Religion Unplugged",
+    "url": "https://religionunplugged.com/news/80-years-later-remembering-nagasaki-as-holy-ground",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-nagasaki-bell": {
+    "title": "80 years on, the bell of Nagasaki cathedral will ring again, in French (August 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/fr/eglise/news/2025-08/cloche-cathedrale-nagasaki.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-montecassino-2026": {
+    "title": "Pope Leo prays for peace at Montecassino Abbey (July 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2026-07/pope-leo-montecassino-abbey-st-benedict-pray-peace.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "lwf-dresden": {
+    "title": "Germany: Daring to trust, 30 years after the Peaceful Revolution in 1989",
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/news/daring-trust-30-years-after-peaceful-revolution-1989",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ot-st-michael-2025": {
+    "title": "Metropolitan of Kyiv: St. Michael’s Cathedral is a visible symbol of renewal (2025)",
+    "publisher": "Orthodox Times",
+    "url": "https://orthodoxtimes.com/metropolitan-of-kyiv-st-michaels-cathedral-is-a-visible-symbol-of-renewal-new-life-continuity-and-spirituality/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-st-michael": {
+    "title": "Why Ukraine Calls Upon Michael the Archangel (2022)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2022/04/michael-archangel-ukraine-kyiv-patron-saint/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ens-haiti-2015": {
+    "title": "Site cleaning begins at Haiti’s Holy Trinity Cathedral (2015)",
+    "publisher": "Episcopal News Service",
+    "url": "https://episcopalnewsservice.org/2015/07/29/site-cleaning-begins-at-haitis-holy-trinity-cathedral/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-lechaptois": {
+    "title": "Adolphe Lechaptois",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/tanzania/lechaptois-adolphe/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-bachmann": {
+    "title": "Traugott Bachmann",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/tanzania/bachmann-traugott/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-gutmann": {
+    "title": "Bruno Gutmann",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/tanzania/legacy-gutmann/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-nyerere": {
+    "title": "Julius Kambarage Nyerere",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/tanzania/nyerere/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kisanji": {
+    "title": "Teofilo Hiobo Kisanji",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/tanzania/kisanji/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-edmund-john": {
+    "title": "Edmund John",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/tanzania/edmund-john/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-johanssen": {
+    "title": "Ernst Johanssen",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/rwanda/johanssen-ernst/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-delhove": {
+    "title": "David E. Delhove",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/rwanda/delhove-david/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kinuka": {
+    "title": "Yosiya and Dorokasi Kinuka",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/rwanda/kinuka-yosiya/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kagame": {
+    "title": "Alexis Kagamé",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/rwanda/kagame-alexis/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-timneng": {
+    "title": "Michael Timneng",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/cameroon/timneng-michael/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-atangana": {
+    "title": "Charles Atangana Ntsama",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/cameroon/ntsama-charles/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-good": {
+    "title": "Adolphus Clemens Good",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/cameroon/good-adolphus/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kangsen": {
+    "title": "Jeremiah Chi Kangsen",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/cameroon/kangsen-jeremiah/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-ela": {
+    "title": "Jean-Marc Ela",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/cameroon/ela-jean-marc/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-rafiringa": {
+    "title": "Raphaël Rafiringa",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/madagascar/rafiringa-raphael/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-berthieu": {
+    "title": "Jacques Berthieu",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/madagascar/berthieu-jacques/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-rakotomalala": {
+    "title": "Jérôme Rakotomalala",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/madagascar/rakotomalala-jerome/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-chilembwe-2": {
+    "title": "John Chilembwe",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/malawi/chilembwe2-john/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kalilombe": {
+    "title": "Patrick Kalilombe",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/malawi/kalilombe-patrick/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kamwana": {
+    "title": "Elliott Kenan Kamwana",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/malawi/kamwana1-elliott/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-ame-namibia": {
+    "title": "Petrus Jod, Zachaus Thomas and Marcus Witbooi",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/namibia/jod-thomas-witbooi/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-de-vries": {
+    "title": "Johannes Lukas De Vries",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/namibia/devries-lukas/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-hambuindja": {
+    "title": "Thusnelda Hambuindja of Aminuis",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/namibia/hambuindja-thusnelda/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-hamutumbangela": {
+    "title": "Theofilus Hamutumbangela",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/namibia/hamutumbangela-theofilus/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-hausiku": {
+    "title": "Bonifatius Hausiku",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/namibia/hausiku-bonifatius/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-vedder": {
+    "title": "Hermann Heinrich Vedder",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/namibia/vedder-hermann/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-banda": {
+    "title": "Isaac Banda",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/zambia/banda-isaac/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-masunyane": {
+    "title": "Ezekiel Masunyane",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/zambia/masunyane-ezekiel/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-smith": {
+    "title": "Edwin W. Smith",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/zambia/legacy-smith/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-lenshina-2": {
+    "title": "Alice Lenshina Mulenga Mubisha",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/zambia/lenshina2-alice/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-cripps": {
+    "title": "Arthur Shearly Cripps",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/zimbabwe/cripps-arthur/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-mclaughlin": {
+    "title": "Janice McLaughlin",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/zimbabwe/mclaughlin-janice/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-mutendi": {
+    "title": "Samuel Mutendi",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/zimbabwe/mutendi-samuel/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-muzorewa": {
+    "title": "Abel Tendekayi Muzorewa",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/zimbabwe/muzorewa-abel/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-todd": {
+    "title": "Reginald Stephen Garfield Todd",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/zimbabwe/todd-reginald/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-zwimba": {
+    "title": "Matthew Chigaga Zwimba",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/zimbabwe/zwimba-matthew/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-ezanno": {
+    "title": "Joseph-François Ezanno",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/senegal/ezanno-josephf/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kobes": {
+    "title": "Aloÿs Kobès",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/senegal/kobes-aloys/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-rwanda-2014": {
+    "title": "To the Bishops of the Episcopal Conference of Rwanda on their ad Limina visit (3 April 2014)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2014/april/documents/papa-francesco_20140403_ad-limina-rwanda.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cd-rwanda-2026": {
+    "title": "Rwanda’s church regulations continue to reshape worship two years after mass closures (2026)",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/rwandas-church-regulations-continue-to-reshape-worship-two-years-after-mass-closures",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-ffkm": {
+    "title": "Council of Christian Churches in Madagascar",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/organization/council-of-christian-churches-in-madagascar",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-madagascar-2025": {
+    "title": "As Madagascar’s Government Topples, Pastors Call for Peace (2025)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/10/military-topples-madagascar-government",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cd-madagascar-2025": {
+    "title": "Madagascar church leaders call for peace and dialogue amid ongoing Gen-Z protests against government (2025)",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/madagascar-church-leaders-call-for-peace-and-dialogue-amid-ongoing-gen-z-protests-against-government",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-madagascar-2026": {
+    "title": "Les évêques malgaches sur la situation sociopolitique: «L’espérance est là» (2026) (in French)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/fr/eglise/news/2026-03/eveques-malgaches-situation-sociopolitique-l-esperance-est-la.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-malawi-2024": {
+    "title": "Malawi’s Catholic Bishops criticise the Government for poor governance (2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2024-02/malawi-s-catholic-bishops-criticise-the-government-for-poor-gove.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cd-malawi-2025": {
+    "title": "Religious leaders in Malawi ask members to “reject corrupt politicians” ahead of general elections (2025)",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/religious-leaders-in-malawi-ask-members-to-reject-corrupt-politicians-ahead-of-general-elections",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "lwf-namibia-2018": {
+    "title": "A Step on the Way to Reconciliation (2018)",
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/news/step-way-reconciliation",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-zambia-2026": {
+    "title": "Zambia’s Catholic Bishops urge priests and faithful to steer clear of partisan politics (2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2026-02/zambia-s-catholic-bishops-urge-priests-and-faithful-to-steer-cle.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cd-zimbabwe-2026": {
+    "title": "Zimbabwe church leaders warn against constitutional changes that could extend presidential term limits (2026)",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/zimbabwe-church-leaders-warn-against-constitutional-changes-that-could-extend-presidential-term-limits",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-zimbabwe-2026": {
+    "title": "Rev. Wilfred Dimingu: Church in Zimbabwe needs global church accompaniment (2026)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/rev-wilfred-dimingu-church-in-zimbabwe-needs-global-church-accompaniment",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-zimbabwe-assembly-2026": {
+    "title": "In Zimbabwe, “the church cannot retreat into private spirituality” (2026)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/in-zimbabwe-the-church-cannot-retreat-into-private-spirituality",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "lwf-senegal-2026": {
+    "title": "Senegal: from struggling student to one of the first pastors and president (2026)",
+    "publisher": "Lutheran World Federation",
+    "url": "https://lutheranworld.org/news/senegal-struggling-student-one-first-pastors-and-president",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-senegal-2024": {
+    "title": "Senegal: Inter-Religious Council for Peace set up (2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2024-06/senegal-inter-religious-council-for-peace-set-up.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "rhs-1860": {
+    "title": "An Ottoman Arab man of letters and the meanings of empire, c. 1860",
+    "publisher": "Transactions of the Royal Historical Society",
+    "url": "https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/an-ottoman-arab-man-of-letters-and-the-meanings-of-empire-c-1860/31DB40B9AF412DF1DAC50158F48E9A7D",
+    "terms": "CC BY 4.0. We state facts in our own words with a link."
+  },
+  "ccel-maronites": {
+    "title": "Maronites, in The New Schaff-Herzog Encyclopedia of Religious Knowledge",
+    "publisher": "Christian Classics Ethereal Library",
+    "url": "https://ccel.org/s/schaff/encyc07/htm/ii.viii.lxiii.iii.htm",
+    "terms": "Public domain in the United States. We link to it."
+  },
+  "wb-older": {
+    "title": "Population ages 65 and above, % of total",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-births": {
+    "title": "Fertility rate, births per woman",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "wb-ages": {
+    "title": "Population by five-year age group and sex, % of males and of females",
+    "publisher": "World Bank",
+    "url": "https://data.worldbank.org/indicator/SP.POP.0004.MA.5Y",
+    "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "unesco-assisi-evaluation": {
+    "title": "Assisi: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/990.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-chiloe-evaluation": {
+    "title": "Churches of Chiloé: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/971.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-philippines-evaluation": {
+    "title": "Baroque Churches of the Philippines: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/677.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-mtskheta-evaluation": {
+    "title": "Historical Monuments of Mtskheta: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/708.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-echmiatsin-evaluation": {
+    "title": "Cathedral and Churches of Echmiatsin: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/1011.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-kyiv-evaluation": {
+    "title": "Kyiv: Saint Sophia and the Monastery of the Caves: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/527.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-kyiv-danger": {
+    "title": "Sites of Kyiv and L’viv on the List of World Heritage in Danger (2023)",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/news/2608",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "vatican-notre-dame-2008": {
+    "title": "Homily at Vespers in Notre-Dame, Paris (Benedict XVI, 12 September 2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2008/documents/hf_ben-xvi_hom_20080912_parigi-vespri.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-myeongdong-2014": {
+    "title": "Homily at the Mass for peace and reconciliation, Seoul (Francis, 18 August 2014)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2014/documents/papa-francesco_20140818_corea-omelia-pace-riconciliazione.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-kangemi-2015": {
+    "title": "Visit to Kangemi, Nairobi (Francis, 27 November 2015)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2015/november/documents/papa-francesco_20151127_kenya-kangemi.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-namugongo-2015": {
+    "title": "Homily for the Martyrs of Uganda (Francis, 28 November 2015)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2015/documents/papa-francesco_20151128_uganda-omelia-martiri.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-guadalupe-2016": {
+    "title": "Homily at the Basilica of Guadalupe (Francis, 13 February 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20160213_omelia-messico-guadalupe.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-westminster-2010": {
+    "title": "Homily at Westminster Cathedral (Benedict XVI, 18 September 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2010/documents/hf_ben-xvi_hom_20100918_westminster.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-spurgeon-people": {
+    "title": "Charles Spurgeon",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/pastorsandpreachers/charles-spurgeon.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-church-building": {
+    "title": "The Orthodox Faith: Church Building",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/church-building",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-altar-table": {
+    "title": "The Orthodox Faith: Altar Table",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/altar-table",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-oblation-table": {
+    "title": "The Orthodox Faith: Oblation Table",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/oblation-table",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-architecture": {
+    "title": "Church Architecture and Orthodox Theology",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/questions/liturgicarts/church-architecture-orthodox-theology",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-how": {
+    "title": "How is the Bible translated?",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/blog/story/how-is-the-bible-translated/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-faqs": {
+    "title": "Frequently asked questions",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/about/faqs/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-translation": {
+    "title": "Translation: longer-term opportunities",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/play-your-part/join/longer-term-opportunities/translation/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-ife": {
+    "title": "Bearing fruit: Mary Gardner and the Ifè people",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/blog/story/bearing-fruit/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-fini": {
+    "title": "A journey of faith: translating Jonah",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/blog/story/a-journey-of-faith/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-kisi": {
+    "title": "A tool that serves all aspects of Bible translation",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/story/digital-media/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-ethiopian-sign": {
+    "title": "‘God truly sees, hears, and values me’ (2026)",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/blog/story/god-truly-sees-hears-and-values-me/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-ikoma": {
+    "title": "One country, five months, five New Testament launches!",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/blog/story/tanzania-new-testament-launches/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-marakwet": {
+    "title": "The complete beehive (2026)",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/blog/story/the-complete-beehive/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }

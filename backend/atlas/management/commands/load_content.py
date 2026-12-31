@@ -27,6 +27,7 @@ from atlas.models import (
     CountryText,
     DayPrayer,
     Entry,
+    EssayPicture,
     Feast,
     Figure,
     Guide,
@@ -39,11 +40,13 @@ from atlas.models import (
     Passage,
     Person,
     Photo,
+    PhotoEssay,
     PhotoText,
     Prayer,
     Region,
     RegionText,
     Source,
+    StateLine,
     Story,
     StoryLink,
     Topic,
@@ -94,6 +97,7 @@ class Command(BaseCommand):
         self.load_articles()
         learn.load(self.sources)
         self.load_worship()
+        self.load_photo_essays()
 
         created = sum(
             self.load_story(path.stem, read(path))
@@ -177,6 +181,7 @@ class Command(BaseCommand):
         country, _ = Country.objects.update_or_create(slug=slug, defaults={"iso2": data["iso2"]})
         country.figures.all().delete()
         country.entries.all().delete()
+        country.state.all().delete()
         country.prayers.all().delete()
         Figure.objects.bulk_create(
             Figure(country=country, **{**f, "source": self.sources[f["source"]]})
@@ -209,6 +214,18 @@ class Command(BaseCommand):
                     )
                     for order, line in enumerate(text.get(kind, []))
                 )
+            for order, line in enumerate(text.get("state", [])):
+                if line["aspect"] not in StateLine.Aspect.values:
+                    raise CommandError(f"{slug}: no heading called {line['aspect']}")
+                first, *also = [self.sources[key] for key in line["sources"]]
+                StateLine.objects.create(
+                    country=country,
+                    language=language,
+                    order=order,
+                    aspect=line["aspect"],
+                    text=line["text"],
+                    source=first,
+                ).also.set(also)
             Prayer.objects.bulk_create(
                 Prayer(country=country, language=language, weekday=day, **prayer)
                 for day, prayer in enumerate(text.get("prayers", []))
@@ -392,6 +409,30 @@ class Command(BaseCommand):
             WorshipPassage.objects.create(
                 entry=entry, order=place, text=passage["text"], source=first
             ).also.set(also)
+
+    def load_photo_essays(self):
+        """Stories in pictures, in order. Each picture must be one that we hold."""
+        held = {photo.key for photo in Photo.objects.select_related("country")}
+        PhotoEssay.objects.all().delete()
+        for order, (key, data) in enumerate(read(CONTENT / "photo-essays.json").items()):
+            pictures = read(CONTENT / "photo-essays" / f"{key}.json")
+            if missing := {data["photo"], *(p["photo"] for p in pictures)} - held:
+                raise CommandError(f"{key}: we hold no photo {', '.join(sorted(missing))}")
+            if not 10 <= len(pictures) <= 15:
+                raise CommandError(f"{key} has {len(pictures)} pictures, not 10 to 15")
+            for language, fields in data["languages"].items():
+                essay = PhotoEssay.objects.create(
+                    key=key, language=language, order=order, photo=data["photo"], **fields
+                )
+                for place, picture in enumerate(pictures):
+                    first, *also = [self.sources[key] for key in picture["sources"]]
+                    EssayPicture.objects.create(
+                        essay=essay,
+                        order=place,
+                        photo=picture["photo"],
+                        source=first,
+                        **picture["languages"][language],
+                    ).also.set(also)
 
     def load_lords_prayer(self, page, order, row, countries):
         LordsPrayer.objects.create(

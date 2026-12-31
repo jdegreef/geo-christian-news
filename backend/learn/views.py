@@ -6,7 +6,10 @@ from atlas.links import Linker
 from atlas.models import CountryText
 from atlas.views import _chosen_photos, _language, _passage, _source
 
-from .models import Course, FamilySheet, Quiz, ReadingList
+from .models import Course, FamilySheet, Path, Quiz, ReadingList, Word
+
+# The photo at the top of the learning centre.
+LEAD = "home/ghana-church-members"
 
 
 def _course_card(course, photos) -> dict:
@@ -20,14 +23,53 @@ def _course_card(course, photos) -> dict:
     }
 
 
+def _path_card(path, photos) -> dict:
+    return {
+        "key": path.key,
+        "title": path.title,
+        "summary": path.summary,
+        "photo": photos.get(path.photo),
+    }
+
+
+@api_view(["GET"])
+def path(request, key):
+    language = _language(request)
+    found = Path.objects.filter(key=key, language=language).first()
+    if found is None:
+        raise Http404
+    photos = _chosen_photos([found.photo], language)
+    return Response({**_path_card(found, photos), "intro": found.intro, "stages": found.stages})
+
+
+@api_view(["GET"])
+def words(request):
+    """The whole glossary, in the order of the alphabet."""
+    language = _language(request)
+    found = Word.objects.filter(language=language).select_related("source").prefetch_related("also")
+    return Response(
+        [
+            {
+                **{f: getattr(w, f) for f in ("key", "word", "group", "meaning", "more", "page")},
+                "sources": [_source(s) for s in [w.source, *w.also.all()]],
+            }
+            for w in sorted(found, key=lambda w: w.word.casefold())
+        ]
+    )
+
+
 @api_view(["GET"])
 def everything(request):
     """What there is to do, for the page that leads to all of it."""
     language = _language(request)
     courses = Course.objects.filter(language=language)
-    photos = _chosen_photos([c.photo for c in courses], language)
+    paths = Path.objects.filter(language=language)
+    photos = _chosen_photos([LEAD, *(x.photo for x in [*courses, *paths])], language)
     return Response(
         {
+            "photo": photos.get(LEAD) if paths else None,
+            "paths": [_path_card(p, photos) for p in paths],
+            "words": Word.objects.filter(language=language).count(),
             "courses": [_course_card(c, photos) for c in courses],
             "quizzes": [
                 {
@@ -66,22 +108,24 @@ def course(request, key):
     found = Course.objects.filter(key=key, language=language).first()
     if found is None:
         raise Http404
-    lessons = found.lessons.select_related("country", "quiz_question__source").prefetch_related(
-        "passages__source", "passages__also"
+    lessons = found.lessons.select_related("country").prefetch_related(
+        "passages__source", "passages__also", "dates__source", "quiz_questions__source"
     )
-    photos = _chosen_photos([found.photo, *(lesson.photo for lesson in lessons)], language)
+    chosen = [p.photo for lesson in lessons for p in lesson.passages.all()]
+    photos = _chosen_photos([found.photo, *(lesson.photo for lesson in lessons), *chosen], language)
+    meanings = {w.key: w for w in Word.objects.filter(language=language)}
     names = dict(CountryText.objects.filter(language=language).values_list("country_id", "name"))
     linker = Linker(language)
 
     def show(lesson):
         seen = set()
-        question = getattr(lesson, "quiz_question", None)
         return {
             **{
                 field: getattr(lesson, field)
                 for field in (
                     *("number", "title", "summary", "verse", "verse_ref", "read", "welcome"),
                     *("questions", "prayers", "action", "leader", "books"),
+                    *("aim", "points", "places"),
                 )
             },
             "photo": photos.get(lesson.photo),
@@ -89,10 +133,23 @@ def course(request, key):
             if lesson.country_id in names
             else None,
             "passages": [
-                {"heading": p.heading, **_passage(p, linker, seen)} for p in lesson.passages.all()
+                {
+                    "heading": p.heading,
+                    "photo": photos.get(p.photo),
+                    **_passage(p, linker, seen),
+                }
+                for p in lesson.passages.all()
             ],
-            # Its photo is already at the top of the lesson.
-            "question": _question(question, {}) if question else None,
+            "dates": [
+                {"when": d.when, "text": d.text, "source": _source(d.source)}
+                for d in lesson.dates.all()
+            ],
+            "words": [
+                {"key": key, "word": meanings[key].word, "meaning": meanings[key].meaning}
+                for key in lesson.words
+            ],
+            # The lesson's photo is already at the top of its page.
+            "quiz": [_question(q, {}) for q in lesson.quiz_questions.all()],
         }
 
     return Response(

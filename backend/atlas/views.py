@@ -1,9 +1,11 @@
 import logging
 from datetime import timedelta
+from functools import cache
 from itertools import groupby
 from math import ceil
 from urllib.parse import urljoin
 
+from django.conf import settings
 from django.core.exceptions import ValidationError
 from django.core.validators import validate_email
 from django.db import connection
@@ -17,6 +19,7 @@ from . import emails
 from .ask import answer
 from .feeds import feeds
 from .links import Linker
+from .management.commands.load_content import read
 from .models import (
     Album,
     Article,
@@ -32,6 +35,7 @@ from .models import (
     LongStory,
     Milestone,
     Photo,
+    PhotoEssay,
     PhotoText,
     Prayer,
     RegionText,
@@ -117,6 +121,12 @@ def _history_years(language) -> dict[int, int]:
         _, ids, labels = zip(*group, strict=True)
         years.update(zip(ids, years_of(labels), strict=True))
     return years
+
+
+@cache
+def one_page_countries() -> dict[str, dict]:
+    """The dates and facts chosen for each country's infographic, by its slug."""
+    return read(settings.BASE_DIR / "content/infographics.json")
 
 
 def _text_or_404(slug, language) -> CountryText:
@@ -414,12 +424,19 @@ def country(request, slug):
             .values("name", slug=F("region__slug"))
             .first(),
             "figures": [_figure(f) for f in figures],
+            "state": [
+                {"aspect": line.aspect, **_passage(line, linker, seen)}
+                for line in place.state.filter(language=language)
+                .select_related("source")
+                .prefetch_related("also")
+            ],
             "history": [
                 {**line, "words": linker.runs(line["text"], seen)}
                 for line in _lines(place, language, Entry.Kind.HISTORY)
             ],
             "has_childrens_page": place.childrens_pages.filter(language=language).exists(),
             "has_history_page": place.chapters.filter(language=language).exists(),
+            "has_infographic": slug in one_page_countries(),
             "facts": _lines(place, language, Entry.Kind.FACT),
             "prayers": _prayers(place, language),
             "moments": _moments(place, language),
@@ -469,7 +486,7 @@ def history(request, slug):
             "timeline": _lines(place, language, Entry.Kind.HISTORY),
             "people": [
                 {
-                    "name": linker.runs(p.name, set()),
+                    "name": linker.runs(p.name, set(), words=False),
                     "years": p.years,
                     "text": linker.runs(p.text, seen),
                     "source": _source(p.source),
@@ -679,7 +696,7 @@ def guide(request, key):
                     "passages": [
                         # The name comes first on the page, so it takes the link.
                         {
-                            "name": linker.runs(p.name, seen),
+                            "name": linker.runs(p.name, seen, words=False),
                             "when": p.when,
                             **_passage(p, linker, seen),
                         }
@@ -832,7 +849,7 @@ def article(request, key):
     )
 
 
-def _worship_card(page, photos) -> dict:
+def _page_card(page, photos) -> dict:
     return {
         "key": page.key,
         "title": page.title,
@@ -847,7 +864,7 @@ def worship(request):
     """The pages on worship around the world, in order."""
     pages = WorshipPage.objects.filter(language=_language(request))
     photos = _chosen_photos([page.photo for page in pages], _language(request))
-    return Response([_worship_card(page, photos) for page in pages])
+    return Response([_page_card(page, photos) for page in pages])
 
 
 @api_view(["GET"])
@@ -863,7 +880,7 @@ def worship_page(request, key):
     photos = _chosen_photos([page.photo, *(e.photo for e in entries)], page.language)
     return Response(
         {
-            **_worship_card(page, photos),
+            **_page_card(page, photos),
             "entries": [
                 {
                     **{name: getattr(e, name) for name in ("key", "group", "title", "place")},
@@ -895,6 +912,45 @@ def worship_page(request, key):
                     "source": _source(p.source),
                 }
                 for p in page.prayers.select_related("source")
+            ],
+        }
+    )
+
+
+@api_view(["GET"])
+def photo_essays(request):
+    """The stories told in pictures, in order."""
+    essays = PhotoEssay.objects.filter(language=_language(request))
+    photos = _chosen_photos([essay.photo for essay in essays], _language(request))
+    return Response([_page_card(essay, photos) for essay in essays])
+
+
+@api_view(["GET"])
+def photo_essay(request, key):
+    """One story in full: its pictures in order, each with its sourced text."""
+    essay = PhotoEssay.objects.filter(key=key, language=_language(request)).first()
+    if essay is None:
+        raise Http404
+    linker, seen, names = Linker(essay.language), set(), _names(essay.language)
+    pictures = essay.pictures.select_related("source").prefetch_related("also")
+    photos = _chosen_photos([essay.photo, *(p.photo for p in pictures)], essay.language)
+    countries = {c.slug: c for c in Country.objects.filter(pk__in=names)}
+
+    def place(name):
+        """The country a photo is filed under, if it has a page to go on to."""
+        country = countries.get(name.split("/")[0])
+        return country and {"slug": country.slug, "name": names[country.pk], "has_page": True}
+
+    return Response(
+        {
+            **_page_card(essay, photos),
+            "pictures": [
+                {
+                    "title": p.title,
+                    "photo": {**photos[p.photo], "country": place(p.photo)},
+                    **_passage(p, linker, seen),
+                }
+                for p in pictures
             ],
         }
     )

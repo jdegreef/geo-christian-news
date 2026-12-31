@@ -1,0 +1,69 @@
+{
+  "photo": "archive/yoruba-bible",
+  "guide": "how-many-languages-have-the-bible",
+  "languages": {
+    "en": {
+      "title": "How a Bible translation is made",
+      "summary": "It takes a team, a whole community and many years. Follow the work from a language that may have no alphabet to a Bible that people can read and hear.",
+      "drawing": "A winding path with eight stops. It starts with a map and letters, then an open book under a magnifying glass, a translator at a laptop, people listening under a tree, two people comparing texts, a page with corrections, a printed book beside a phone, and a crowd holding up a new book.",
+      "note": "This follows the way Wycliffe Bible Translators and its partners describe their work. Other teams may order the steps differently, and a text often goes round the checks more than once.",
+      "finished": false,
+      "steps": [
+        {
+          "title": "Lay the foundations",
+          "passages": [
+            { "text": "First, researchers learn which translations are needed. Local people have to want the work and own it, or the finished book may gather dust.", "sources": ["wycliffe-faqs", "wycliffe-how"] },
+            { "text": "Many languages have never been written down. The team then works with local people to make an alphabet and test it.", "sources": ["wycliffe-faqs", "wycliffe-how"] }
+          ]
+        },
+        {
+          "title": "Study the meaning",
+          "passages": [
+            { "text": "Before anyone writes a verse, the team studies carefully what the Bible text means. This is called exegesis.", "sources": ["wycliffe-ife", "wycliffe-translation"] }
+          ]
+        },
+        {
+          "title": "Write a first draft",
+          "passages": [
+            { "text": "Today local people usually translate into their own language, and workers from elsewhere come alongside to help.", "sources": ["wycliffe-faqs"] },
+            { "text": "Special software shows their draft beside the original languages and other translations.", "sources": ["wycliffe-faqs"] }
+          ]
+        },
+        {
+          "title": "Test it with the community",
+          "passages": [
+            { "text": "People who had no part in the translation read it and answer questions about it. If they misunderstand, the words need to change.", "sources": ["wycliffe-fini"] },
+            { "text": "For those who cannot read, the team can play a recording. A Kisi team in Tanzania planned to take the book of Jonah to the market place for people to hear.", "sources": ["wycliffe-kisi"] }
+          ]
+        },
+        {
+          "title": "Check it with a consultant",
+          "passages": [
+            { "text": "A translation consultant then checks that the text is faithful to the Bible’s meaning, and suggests changes.", "sources": ["wycliffe-ife", "wycliffe-fini"] }
+          ]
+        },
+        {
+          "title": "Revise, and check again",
+          "passages": [
+            { "text": "Drafting, checking and revising go round and round until the translation is accurate, clear and natural. Every one of the Bible’s 66 books goes through this.", "sources": ["wycliffe-translation", "wycliffe-how"] }
+          ]
+        },
+        {
+          "title": "Print it, record it, share it",
+          "passages": [
+            { "text": "The pages are laid out and printed. Many translations also become recordings and phone apps.", "sources": ["wycliffe-ife", "wycliffe-faqs"] },
+            { "text": "Where carrying a Bible is dangerous, an app may be the safest way to share it.", "sources": ["wycliffe-fini"] },
+            { "text": "Deaf communities need Scripture in sign language. By July 2026, 239 Bible stories had been put into Ethiopian Sign Language.", "sources": ["wycliffe-ethiopian-sign"] }
+          ]
+        },
+        {
+          "title": "Celebrate, and use it",
+          "passages": [
+            { "text": "The Ikoma people of Tanzania received their New Testament after 13 years of work. The Marakwet of Kenya celebrated their whole Bible in 2026, 43 years after work on their language began.", "sources": ["wycliffe-ikoma", "wycliffe-marakwet"] },
+            { "text": "The work does not end there. People learn to read their language, and churches begin to use the new Bible.", "sources": ["wycliffe-how", "wycliffe-faqs"] }
+          ]
+        }
+      ]
+    }
+  }
+}

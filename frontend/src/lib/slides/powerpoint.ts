@@ -25,7 +25,7 @@ export async function slidesAsPowerPoint(title: string, slides: Slide[]): Promis
 				page.addImage({ data: await photoAsJpeg(part), altText: part.alt, x, y, w, h });
 			} else if (part.kind === 'rect') {
 				page.addShape('rect', { x, y, w, h, fill: { color: hex(part.fill) } });
-			} else {
+			} else if (part.kind === 'text') {
 				const color = hex(part.color);
 				page.addText(
 					part.runs.map(({ text, link }) => ({

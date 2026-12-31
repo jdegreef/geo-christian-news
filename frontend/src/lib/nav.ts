@@ -45,6 +45,7 @@ export const SECTIONS: (Link & { icon: IconName; hue: string; holds?: string[] }
 			'/freedom',
 			'/missionaries',
 			'/charts',
+			'/chart-builder',
 			'/downloads'
 		]
 	},
@@ -60,10 +61,17 @@ export const SECTIONS: (Link & { icon: IconName; hue: string; holds?: string[] }
 			'/worship',
 			'/family-tree',
 			'/children',
+			'/glossary',
 			...COLLECTIONS.map(({ path }) => path)
 		]
 	},
-	{ path: '/photos', label: m.nav_photos, icon: 'photo', hue: 'slate' }
+	{
+		path: '/photos',
+		label: m.nav_photos,
+		icon: 'photo',
+		hue: 'slate',
+		holds: ['/photo-essays']
+	}
 ];
 
 /** More ways to see the numbers. The footer and the Compare page link to them. */
@@ -71,7 +79,9 @@ export const MORE: Card[] = [
 	{ path: '/data', label: m.data_title, intro: m.data_intro },
 	{ path: '/rankings', label: m.rank_title, intro: m.rank_intro },
 	{ path: '/needs', label: m.needs_title, intro: m.needs_intro },
-	{ path: '/facts', label: m.facts_title, intro: m.facts_page_intro }
+	{ path: '/facts', label: m.facts_title, intro: m.facts_page_intro },
+	{ path: '/facts/library', label: m.library_title, intro: m.library_intro },
+	{ path: '/chart-builder', label: m.builder_title, intro: m.builder_note }
 ];
 
 /** What there is to read. The footer and the Learn page link to it. */
@@ -79,7 +89,9 @@ export const READ: Card[] = [
 	{ path: '/guides', label: m.guides_title, intro: m.guides_intro },
 	{ path: '/articles', label: m.articles, intro: m.articles_intro },
 	{ path: '/worship', label: m.worship_title, intro: m.worship_intro },
+	{ path: '/photo-essays', label: m.essays_title, intro: m.essays_intro },
 	{ path: '/family-tree', label: m.tree_title, intro: m.tree_intro },
+	{ path: '/glossary', label: m.glossary_title, intro: m.glossary_intro },
 	...COLLECTIONS.map(({ path, title, intro }) => ({ path, label: title, intro }))
 ];
 

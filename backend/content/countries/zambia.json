@@ -81,6 +81,45 @@
       "other_names": ["Zambian", "Zambians"],
       "headline": "A nation where almost everyone is Christian",
       "summary": "About 98 in 100 Zambians are Christian, one of the highest shares in the world. Zambia’s president declared it a Christian nation in 1991, and churches still discuss what that should mean.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is the largest. The United Church of Zambia is next, and reports 3 million members. An estimate from 2000 said 35% of Christians were evangelical or Pentecostal.",
+          "sources": [
+            "wcc-zambia",
+            "wcc-zambia-united"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Almost everyone in Zambia is counted as Christian: 97.7% in 2010 and 98.3% in 2020. As the country grew, their number rose from about 14 million to 19 million. The share is projected to stay at about 98% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Politicians want the churches’ support. In 2026 the Catholic bishops told clergy and lay leaders not to take political gifts in return for influence.",
+          "sources": [
+            "vn-zambia-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Many people are poor, above all in the countryside, and many live with HIV.",
+          "sources": [
+            "wcc-zambia"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Churches train leaders together. A Reformed college that once served one church now trains pastors from many churches and countries.",
+          "sources": [
+            "wcc-zambia-reformed"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "16th and 17th centuries",
