@@ -141,6 +141,36 @@
 	</section>
 {/if}
 
+{#if data.courses.length}
+	<section class="section band">
+		<div class="col">
+			<div class="section-head">
+				<div>
+					<h2>{m.learn_title()}</h2>
+					<p class="muted">{m.learn_intro()}</p>
+				</div>
+				<a href={localizeHref('/learn')}>{m.home_learn()}</a>
+			</div>
+			<PictureCards guides={data.courses} under="/learn" />
+		</div>
+	</section>
+{/if}
+
+{#if data.essays.length}
+	<section class="section">
+		<div class="col">
+			<div class="section-head">
+				<div>
+					<h2>{m.essays_title()}</h2>
+					<p class="muted">{m.essays_intro()}</p>
+				</div>
+				<a href={localizeHref('/photo-essays')}>{m.essays_all()}</a>
+			</div>
+			<PictureCards guides={data.essays} under="/photo-essays" />
+		</div>
+	</section>
+{/if}
+
 {#if data.stories.length}
 	<section class="section">
 		<div class="col">

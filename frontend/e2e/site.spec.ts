@@ -371,6 +371,15 @@ test('the home page leads to a question, the week, the day and the 30 days of pr
 	await page.goto('/');
 	await main.getByRole('link', { name: /The world church as 100 people/ }).click();
 	await expect(page).toHaveURL('/hundred');
+	await page.goto('/');
+	const cards = (heading: string) =>
+		main
+			.locator('section')
+			.filter({ has: page.getByRole('heading', { name: heading }) })
+			.locator('li');
+	await expect(cards('The learning centre')).toHaveCount(4);
+	await cards('Stories in pictures').first().getByRole('link').first().click();
+	await expect(page).toHaveURL(/\/photo-essays\/.+/);
 });
 
 test('the home page photos move by themselves, and stop when the reader takes over', async ({
