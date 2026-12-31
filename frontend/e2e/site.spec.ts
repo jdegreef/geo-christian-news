@@ -790,7 +790,7 @@ test('a shared link carries a title, a description and a picture', async ({ page
 	expect(await content('description')).toContain('86%');
 	expect(await content('url')).toBe('https://church.observer/countries/kenya');
 	const picture = await request.get(new URL((await content('image'))!).pathname);
-	expect(picture.headers()['content-type']).toBe('image/png');
+	expect(picture.headers()['content-type']).toBe('image/jpeg');
 	// An unfinished page has noindex, and no canonical address to contradict it.
 	await page.goto('/countries/uganda');
 	await expect(page.locator('link[rel=canonical]')).toHaveCount(0);
@@ -1024,6 +1024,39 @@ test('every language has every word of the menus and buttons', () => {
 	for (const file of readdirSync('messages')) {
 		expect(keys(file.replace('.json', '')), file).toEqual(keys('en'));
 	}
+});
+
+test('a shared link shows the page’s own photo, with its credit', async ({ page, request }) => {
+	const picture = async (path: string) => {
+		await page.goto(path);
+		const address = await page.locator('meta[property="og:image"]').getAttribute('content');
+		return new URL(address!).pathname + new URL(address!).search;
+	};
+	const kenya = await picture('/countries/kenya');
+	expect(kenya).toMatch(/^\/share\/kenya\/.+\.jpg$/);
+	const response = await request.get(kenya);
+	expect(response.headers()['content-type']).toBe('image/jpeg');
+	// A page with no photo of its own is shared under our name.
+	expect(await picture('/compare')).toBe('/share.png');
+	// So is a photo whose credit is in letters our fonts lack: it is never shown without one.
+	const plain = await request.get('/share/south-korea/gwacheon-christmas-choir.jpg', {
+		maxRedirects: 0
+	});
+	expect(plain.headers().location).toBe('/share.png');
+	expect((await request.get('/share/kenya/none.jpg')).status()).toBe(404);
+});
+
+test('the rows of cards on the home page scroll sideways on a phone', async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto('/');
+	const rows = page.locator('ul.row');
+	expect(await rows.count()).toBeGreaterThan(2);
+	for (const row of await rows.all())
+		expect(await row.evaluate((el) => el.scrollWidth > el.clientWidth)).toBe(true);
+	// The page itself must not.
+	expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(
+		true
+	);
 });
 
 test('a country fits on one page to download, with every word written beside it', async ({

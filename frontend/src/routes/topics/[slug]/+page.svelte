@@ -92,7 +92,12 @@
 	</ul>
 {/snippet}
 
-<PageHead title={topic.name} description={topic.summary} listed={topic.finished} />
+<PageHead
+	title={topic.name}
+	description={topic.summary}
+	listed={topic.finished}
+	photo={topic.photo}
+/>
 
 {#if topic.photo}
 	<PhotoHero photos={[topic.photo]} folder="{PHOTOS}/{topic.photo.folder}" children={words} />

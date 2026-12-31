@@ -17,6 +17,7 @@
 	});
 	const labels: Record<string, (words: { year: string }) => string> = {
 		christians: m.christians,
+		christian_growth: m.christian_growth,
 		christian_share: m.christian_share,
 		population: m.population,
 		pressure: m.pressure_score,
@@ -24,9 +25,9 @@
 		life_expectancy: m.life_expectancy,
 		internet_share: m.internet_share
 	};
-	const PERCENT = ['christian_share', 'literacy', 'internet_share'];
+	const PERCENT = ['christian_growth', 'christian_share', 'literacy', 'internet_share'];
 	const shown = (f: Figure) =>
-		`${compact.format(f.value)}${PERCENT.includes(f.measure) ? '%' : ''}`;
+		`${f.measure === 'christian_growth' && f.value > 0 ? '+' : ''}${compact.format(f.value)}${PERCENT.includes(f.measure) ? '%' : ''}`;
 	const href = (question: string) => `?${new URLSearchParams({ q: question })}`;
 </script>
 

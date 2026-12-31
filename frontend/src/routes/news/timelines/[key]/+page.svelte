@@ -23,7 +23,12 @@
 	<p class="lead">{timeline.summary}</p>
 {/snippet}
 
-<PageHead title={timeline.title} description={timeline.summary} listed={timeline.finished} />
+<PageHead
+	title={timeline.title}
+	description={timeline.summary}
+	listed={timeline.finished}
+	photo={timeline.photo}
+/>
 
 {#if timeline.photo}
 	<PhotoHero photos={[timeline.photo]} folder="{PHOTOS}/{timeline.photo.folder}" children={words} />

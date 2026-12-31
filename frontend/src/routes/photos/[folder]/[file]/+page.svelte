@@ -11,7 +11,7 @@
 	const country = $derived(photo.country);
 </script>
 
-<PageHead title={photo.caption} description={photo.alt} listed={false} />
+<PageHead title={photo.caption} description={photo.alt} listed={false} {photo} />
 
 <article class="col">
 	<img

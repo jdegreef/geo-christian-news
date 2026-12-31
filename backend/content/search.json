@@ -54,6 +54,37 @@
         "life_expectancy": ["life expectancy"],
         "literacy": ["literacy", "can read"],
         "internet_share": ["internet"]
+      },
+      "trend": {
+        "moving": "grow growing growth grown shrink shrinking decline declining declined fall falling dying increase increasing decrease decreasing rise rising fast still change changing",
+        "subject": "church churches christian christians christianity",
+        "doubt": "estimate estimates differ apart disagree uncertain nobody",
+        "count": "million number share projected percent fell rose"
+      },
+      "pages": {
+        "/guides/how-many-christians": [
+          "How many Christians are there in the world?", "What is the number of Christians worldwide?",
+          "How many people are Christian?"
+        ],
+        "/guides/is-christianity-growing": [
+          "Is the church growing?", "Is Christianity growing in the world?",
+          "Is Christianity declining?", "Is Christianity growing or declining?"
+        ],
+        "/guides/where-do-christians-live#part-1": [
+          "Which country has the most Christians?", "Which countries have the most Christians?",
+          "What is the largest Christian country?"
+        ],
+        "/guides/how-many-persecuted#part-3": [
+          "Where are Christians persecuted most?", "Which country persecutes Christians the most?",
+          "Where is it hardest to be a Christian?", "What is the worst country for Christians?"
+        ],
+        "/guides/church-in-the-west#part-0": [
+          "Why is Christianity declining in Europe?", "Is Christianity declining in Europe?",
+          "Is the church dying in Europe?", "Is the church growing in Europe?",
+          "Is the church shrinking in Europe?"
+        ],
+        "/guides/pentecostal#part-0": ["What do Pentecostals believe?"],
+        "/guides/protestant#part-0": ["What do Protestants believe?"]
       }
     }
   },

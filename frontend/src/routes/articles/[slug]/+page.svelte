@@ -79,7 +79,12 @@
 	<p class="lead">{article.summary}</p>
 {/snippet}
 
-<PageHead title={article.title} description={article.summary} listed={article.finished} />
+<PageHead
+	title={article.title}
+	description={article.summary}
+	listed={article.finished}
+	photo={article.photo}
+/>
 
 {#if article.photo && !framed}
 	<PhotoHero photos={[article.photo]} folder="{PHOTOS}/{article.photo.folder}" children={words} />

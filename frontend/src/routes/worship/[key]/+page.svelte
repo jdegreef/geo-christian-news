@@ -33,7 +33,7 @@
 	<p class="lead">{page.summary}</p>
 {/snippet}
 
-<PageHead title={page.title} description={page.summary} listed={page.finished} />
+<PageHead title={page.title} description={page.summary} listed={page.finished} photo={page.photo} />
 
 {#if page.photo}
 	<PhotoHero photos={[page.photo]} folder="{PHOTOS}/{page.photo.folder}" children={words} />

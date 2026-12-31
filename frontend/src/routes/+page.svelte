@@ -136,7 +136,7 @@
 				</div>
 				<a href={localizeHref('/worship')}>{m.worship_all()}</a>
 			</div>
-			<PictureCards guides={data.worship} under="" />
+			<PictureCards row guides={data.worship} under="" />
 		</div>
 	</section>
 {/if}
@@ -151,7 +151,7 @@
 				</div>
 				<a href={localizeHref('/learn')}>{m.home_learn()}</a>
 			</div>
-			<PictureCards guides={data.courses} under="/learn" />
+			<PictureCards row guides={data.courses} under="/learn" />
 		</div>
 	</section>
 {/if}
@@ -166,7 +166,7 @@
 				</div>
 				<a href={localizeHref('/photo-essays')}>{m.essays_all()}</a>
 			</div>
-			<PictureCards guides={data.essays} under="/photo-essays" />
+			<PictureCards row guides={data.essays} under="/photo-essays" />
 		</div>
 	</section>
 {/if}
@@ -181,7 +181,7 @@
 				</div>
 				<a href={localizeHref('/family-tree')}>{m.tree_link()}</a>
 			</div>
-			<PictureCards guides={data.stories} />
+			<PictureCards row guides={data.stories} />
 		</div>
 	</section>
 {/if}
