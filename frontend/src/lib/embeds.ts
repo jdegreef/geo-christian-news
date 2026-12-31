@@ -10,6 +10,7 @@ const HEIGHTS: Record<string, number> = {
 	country: 690,
 	pentecostal: 650,
 	age: 650,
+	chart: 760,
 	pressure: 760
 };
 export const embedHeight = (chart: string) => HEIGHTS[chart] ?? 860;
@@ -17,5 +18,5 @@ export const embedHeight = (chart: string) => HEIGHTS[chart] ?? 860;
 /** The code that puts a chart on someone else's site. `path` is its page under /embed. */
 export function embedCode(chart: string, path: string, title: string) {
 	const name = `${title}, ${m.site_name()}`.replaceAll('&', '&amp;').replaceAll('"', '&quot;');
-	return `<iframe src="${SITE_URL}${localizeHref(path)}" title="${name}" width="100%" height="${embedHeight(chart)}" style="border:0;max-width:40rem" loading="lazy"></iframe>`;
+	return `<iframe src="${SITE_URL}${localizeHref(path).replaceAll('&', '&amp;')}" title="${name}" width="100%" height="${embedHeight(chart)}" style="border:0;max-width:40rem" loading="lazy"></iframe>`;
 }

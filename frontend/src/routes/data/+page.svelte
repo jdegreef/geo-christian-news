@@ -17,6 +17,8 @@
 		{
 			title: m.data_use,
 			pages: [
+				['/chart-builder', m.builder_title, m.builder_note],
+				['/facts/library', m.library_title, m.library_intro],
 				['/charts', m.charts_title, m.data_charts_line],
 				['/downloads', m.downloads_title, m.data_downloads_line]
 			]

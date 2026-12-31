@@ -1,0 +1,32 @@
+{
+  "en": {
+    "kinds": {
+      "fact": "",
+      "number": "statistics figures percent share",
+      "history": "",
+      "moment": "spread",
+      "article": "biography"
+    },
+    "numbers": {
+      "christians": "About {value} Christians lived in {place} in {year}.",
+      "weekly_churchgoers": "{value}% of Christians in {place} went to church every week in {year}.",
+      "weekly_catholics": "{value}% of Catholics in {place} went to church every week in {year}.",
+      "weekly_orthodox": "{value}% of Orthodox Christians in {place} went to church every week in {year}.",
+      "christian_share": "{value}% of the people of {place} were Christian in {year}.",
+      "muslim_share": "{value}% of the people of {place} were Muslim in {year}.",
+      "christian_growth": "The number of Christians in {place} grew by {value}% from 2010 to {year}.",
+      "muslim_growth": "The number of Muslims in {place} grew by {value}% from 2010 to {year}.",
+      "pressure": "Open Doors scores the pressure on Christians in {place} at {value} out of 100 in {year}.",
+      "population": "{value} people lived in {place} in {year}.",
+      "child_share": "{value}% of the people of {place} were under 15 in {year}.",
+      "urban_share": "{value}% of the people of {place} lived in towns and cities in {year}.",
+      "internet_share": "{value}% of the people of {place} used the internet in {year}.",
+      "literacy": "{value}% of adults in {place} could read and write in {year}.",
+      "life_expectancy": "A child born in {place} in {year} could expect to live {value} years.",
+      "poverty": "{value}% of the people of {place} lived on less than $3.00 a day in {year}."
+    },
+    "projections": {
+      "christian_share": "By {year}, {value}% of the people of {place} may be Christian, if today’s trends go on."
+    }
+  }
+}

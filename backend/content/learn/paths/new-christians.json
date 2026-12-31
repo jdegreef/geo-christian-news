@@ -1,0 +1,81 @@
+{
+  "order": 1,
+  "photo": "brazil/aracaju-baptism",
+  "languages": {
+    "en": {
+      "title": "New Christians",
+      "summary": "You have joined a family of more than two billion people. Come and meet them.",
+      "intro": [
+        "Following Jesus also means belonging to his people. This path shows you who they are, how they pray and where they came from.",
+        "Take one step a day, or one a week. You need no background at all, and any church word you do not know is in the glossary."
+      ],
+      "stages": [
+        {
+          "title": "Meet the family",
+          "steps": [
+            {
+              "path": "/guides/new-here",
+              "title": "New here? The world church in ten minutes",
+              "why": "Start with this short tour. It answers the first questions most people ask."
+            },
+            {
+              "path": "/guides/why-so-many-churches",
+              "title": "Why are there so many churches?",
+              "why": "You will soon notice that Christians differ. This tells you why, without taking sides."
+            },
+            {
+              "path": "/hundred",
+              "title": "If the church were 100 people",
+              "why": "A quick picture of who your brothers and sisters are."
+            }
+          ]
+        },
+        {
+          "title": "Learn to pray with them",
+          "steps": [
+            {
+              "path": "/worship/lords-prayer",
+              "title": "The Lord’s Prayer in 100 languages",
+              "why": "The prayer that Jesus taught, as Christians say it around the world."
+            },
+            {
+              "path": "/learn/thirty-days",
+              "title": "Thirty days with the world church",
+              "why": "One country, one story and one prayer each day for a month."
+            }
+          ]
+        },
+        {
+          "title": "Know your story",
+          "steps": [
+            {
+              "path": "/learn/story-of-the-church",
+              "title": "The story of the church",
+              "why": "Twelve parts, from Pentecost to today. Take your time over it."
+            },
+            {
+              "path": "/church-calendar",
+              "title": "The church’s year",
+              "why": "What Lent, Advent and Pentecost are, and when they come."
+            },
+            {
+              "path": "/glossary",
+              "title": "Church words made plain",
+              "why": "Look up any word that puzzles you."
+            }
+          ]
+        },
+        {
+          "title": "Go deeper",
+          "steps": [
+            {
+              "path": "/learn/reading",
+              "title": "Free books to read next",
+              "why": "Classics that have helped Christians for centuries. Begin with the list called Start here."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

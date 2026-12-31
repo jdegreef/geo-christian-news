@@ -1,0 +1,159 @@
+[
+  {
+    "photo": "armenia/echmiadzin-cathedral-choir",
+    "sources": [
+      "wcc-etchmiadzin"
+    ],
+    "languages": {
+      "en": {
+        "title": "An ancient church, still singing",
+        "text": "Armenia took Christianity as the religion of the state in 301, by its own tradition. The cathedral at Etchmiadzin is the centre of its church. The choir there sings in green robes and white veils."
+      }
+    }
+  },
+  {
+    "photo": "netherlands/dordrecht-organ",
+    "sources": [
+      "calvin-genevan-psalter"
+    ],
+    "languages": {
+      "en": {
+        "title": "Psalms for everyone",
+        "text": "John Calvin wanted the whole congregation to sing, and gave them the Psalms in verse. The tunes were finished in 1562, and churches in the Netherlands have kept them in their hymn books ever since. This great organ is in Dordrecht."
+      }
+    }
+  },
+  {
+    "photo": "germany/leipzig-brass-festival-service",
+    "sources": [
+      "lwf-hymnal-500"
+    ],
+    "languages": {
+      "en": {
+        "title": "From listening to singing",
+        "text": "In 1524 the first Protestant hymn books were printed in Germany. People who had listened in church now sang. Martin Luther said that anyone who believes the good news must sing it, cheerfully. Thousands of brass players came to this service in Leipzig."
+      }
+    }
+  },
+  {
+    "photo": "home/nigeria-cathedral-choir",
+    "sources": [
+      "diapason-lagos-choir"
+    ],
+    "languages": {
+      "en": {
+        "title": "The oldest choir in Nigeria",
+        "text": "The choir of the Cathedral Church of Christ in Lagos began in 1895. In 1993 Tolu Obajimi became its director, the first woman to hold such a post in any Nigerian church."
+      }
+    }
+  },
+  {
+    "photo": "uganda/adungu-harp-choir",
+    "sources": [
+      "dacb-dronyi"
+    ],
+    "languages": {
+      "en": {
+        "title": "The harp that was not allowed",
+        "text": "Church leaders in north-western Uganda once kept drums and the adungu, a bow harp, out of worship. They thought them pagan. In the 1960s Sosthenes Dronyi used African instruments all the same. Now nothing is played more in the churches there."
+      }
+    }
+  },
+  {
+    "photo": "rwanda/guitars-in-worship",
+    "sources": [
+      "dacb-olowo"
+    ],
+    "languages": {
+      "en": {
+        "title": "Room for the guitar",
+        "text": "The guitar had to be let in too. In Uganda, next door, only the piano and the organ were allowed until ministers such as Yesero Olowo brought in guitars and African instruments. He had to win people over patiently. These singers are in Rwanda."
+      }
+    }
+  },
+  {
+    "photo": "malawi/nurses-hymn",
+    "sources": [
+      "dacb-chinula"
+    ],
+    "languages": {
+      "en": {
+        "title": "Hymns in their own language",
+        "text": "Two nurses sing in a chapel in Malawi. The country has hymn writers of its own. Charles Chinula, a Presbyterian minister, wrote 21 hymns out of his own struggles while he translated The Pilgrim’s Progress into Tumbuka."
+      }
+    }
+  },
+  {
+    "photo": "zimbabwe/harare-convention-singers",
+    "sources": [
+      "dacb-matsikenyiri"
+    ],
+    "languages": {
+      "en": {
+        "title": "Choirs that compete",
+        "text": "Patrick Matsikenyiri was a leader of Methodist music in Zimbabwe. He helped to edit the church’s hymn book and ran choir competitions every year. These singers are leading worship at a convention in Harare."
+      }
+    }
+  },
+  {
+    "photo": "papua-new-guinea/lutheran-women-with-drums",
+    "sources": [
+      "wcc-png-lutheran"
+    ],
+    "languages": {
+      "en": {
+        "title": "Drums outside the church",
+        "text": "Lutherans came to Papua New Guinea from Germany in 1886. In the Second World War all the missionaries left, and local Christians kept the church going themselves. These women belong to a Lutheran group, and the drums are theirs."
+      }
+    }
+  },
+  {
+    "photo": "south-korea/gwacheon-christmas-choir",
+    "sources": [
+      "calvin-korean-songs"
+    ],
+    "languages": {
+      "en": {
+        "title": "A new sound for Korea",
+        "text": "Missionaries brought the organ, the choir and four-part harmony to Korea in the late 1800s. Koreans made them their own. Some now ask how to bring back older Korean music as well. This choir is singing at Christmas."
+      }
+    }
+  },
+  {
+    "photo": "romania/iasi-baptist-choir",
+    "sources": [
+      "wcc-baptist-family",
+      "wcc-romania-orthodox"
+    ],
+    "languages": {
+      "en": {
+        "title": "A choir at the front",
+        "text": "Romania is mostly Orthodox, but it also has many Baptists. This is the choir of the First Baptist Church in Iași."
+      }
+    }
+  },
+  {
+    "photo": "united-kingdom/sheringham-salvation-army-band",
+    "sources": [
+      "wcc-salvation-army-family"
+    ],
+    "languages": {
+      "en": {
+        "title": "Music in the street",
+        "text": "William and Catherine Booth founded what became the Salvation Army in London in 1865. It took its uniforms, flags and ranks from the army. This band is marching in Sheringham, in England."
+      }
+    }
+  },
+  {
+    "photo": "uganda/watoto-church-choir",
+    "sources": [
+      "ru-watoto-2024"
+    ],
+    "languages": {
+      "en": {
+        "title": "Songs after a war",
+        "text": "Watoto Church in Kampala began in 1984, in a cinema. During the civil war it took in children and women who had lost everything. This is its choir at an anniversary celebration."
+      }
+    }
+  }
+]

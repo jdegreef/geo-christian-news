@@ -1,0 +1,1537 @@
+{
+  "en": {
+    "abbot": {
+      "word": "abbot",
+      "forms": [
+        "abbots",
+        "abbess"
+      ],
+      "group": "people",
+      "meaning": "The head of a monastery of monks. An abbess leads a house of nuns.",
+      "sources": [
+        "vatican-benedict",
+        "vatican-hildegard"
+      ]
+    },
+    "abolition": {
+      "word": "abolition",
+      "forms": [
+        "abolitionist",
+        "abolitionists"
+      ],
+      "group": "history",
+      "meaning": "The ending of slavery, and the long campaign for it.",
+      "page": "articles/william-wilberforce",
+      "sources": [
+        "ct-wilberforce"
+      ]
+    },
+    "advent": {
+      "word": "Advent",
+      "forms": [],
+      "group": "worship",
+      "meaning": "The weeks before Christmas, when Christians get ready for the coming of Christ.",
+      "page": "church-calendar",
+      "sources": [
+        "catechism-life-of-jesus"
+      ]
+    },
+    "african-instituted": {
+      "word": "African Instituted Churches",
+      "forms": [
+        "african instituted church",
+        "african independent churches"
+      ],
+      "group": "churches",
+      "meaning": "Churches founded in Africa, by Africans.",
+      "page": "guides/african-instituted",
+      "sources": [
+        "wcc-aic-family",
+        "wcc-aic-dictionary"
+      ]
+    },
+    "altar": {
+      "word": "altar",
+      "forms": [
+        "altars"
+      ],
+      "group": "worship",
+      "meaning": "The table at the front of many churches where communion is celebrated.",
+      "sources": [
+        "oca-altar"
+      ]
+    },
+    "amen": {
+      "word": "amen",
+      "forms": [],
+      "group": "worship",
+      "meaning": "The word that ends a prayer. It means “so be it”.",
+      "sources": [
+        "catechism-amen"
+      ]
+    },
+    "anabaptist": {
+      "word": "Anabaptist",
+      "forms": [
+        "anabaptists"
+      ],
+      "group": "churches",
+      "meaning": "One of the Christians of the 1500s who baptised only people old enough to believe.",
+      "more": "Both Catholics and Lutherans persecuted them. The Mennonites come from them.",
+      "page": "articles/menno-simons",
+      "sources": [
+        "wcc-mennonites-germany",
+        "ct-menno"
+      ]
+    },
+    "anglican": {
+      "word": "Anglican",
+      "forms": [
+        "anglicans",
+        "episcopal"
+      ],
+      "group": "churches",
+      "meaning": "Belonging to the worldwide family of churches that grew from the Church of England.",
+      "more": "In some countries, such as the United States, the church is called Episcopal.",
+      "page": "guides/anglican",
+      "sources": [
+        "wcc-anglican-family"
+      ]
+    },
+    "anointing": {
+      "word": "anointing",
+      "forms": [
+        "anointed"
+      ],
+      "group": "worship",
+      "meaning": "Marking a person with oil and prayer. Catholics and others do so for the sick.",
+      "linked": false,
+      "sources": [
+        "catechism-anointing"
+      ]
+    },
+    "apartheid": {
+      "word": "apartheid",
+      "forms": [],
+      "group": "history",
+      "meaning": "The laws that kept people of different races apart in South Africa, from 1948 until the free election of 1994.",
+      "more": "White Reformed churches defended them. Desmond Tutu and many others spoke against them.",
+      "page": "countries/south-africa/history",
+      "sources": [
+        "wcc-south-africa",
+        "wcc-tutu-tribute"
+      ]
+    },
+    "apostle": {
+      "word": "apostle",
+      "forms": [
+        "apostles",
+        "apostolic"
+      ],
+      "group": "people",
+      "meaning": "One of the first witnesses whom Jesus sent out, such as Peter and Paul.",
+      "more": "The word is also used for someone who first brought the faith to a people, as Boniface did to Germany.",
+      "sources": [
+        "catechism-tradition",
+        "1cor-15",
+        "vatican-boniface"
+      ]
+    },
+    "archbishop": {
+      "word": "archbishop",
+      "forms": [
+        "archbishops"
+      ],
+      "group": "people",
+      "meaning": "A senior bishop.",
+      "sources": [
+        "wcc-england"
+      ]
+    },
+    "ascension": {
+      "word": "Ascension",
+      "forms": [],
+      "group": "worship",
+      "meaning": "The return of the risen Jesus to heaven, kept forty days after Easter.",
+      "page": "church-calendar",
+      "sources": [
+        "oca-ascension",
+        "vn-feast-ascension"
+      ]
+    },
+    "baptism": {
+      "word": "baptism",
+      "forms": [
+        "baptisms",
+        "baptise",
+        "baptised",
+        "baptises",
+        "baptising"
+      ],
+      "group": "worship",
+      "meaning": "Washing with water, in the name of the Father, the Son and the Holy Spirit, by which a person becomes a Christian or shows that they have become one.",
+      "more": "The Greek word means to plunge. Many churches baptise babies. Others, such as the Baptists, baptise only people who can profess faith for themselves.",
+      "sources": [
+        "catechism-baptism",
+        "wcc-baptist-family",
+        "wcc-eastern-orthodox"
+      ]
+    },
+    "baptist": {
+      "word": "Baptist",
+      "forms": [
+        "baptists"
+      ],
+      "group": "churches",
+      "meaning": "Belonging to churches that baptise people when they can profess faith for themselves.",
+      "page": "guides/baptist",
+      "sources": [
+        "wcc-baptist-family"
+      ]
+    },
+    "beatitudes": {
+      "word": "Beatitudes",
+      "forms": [],
+      "group": "bible",
+      "meaning": "The sayings of Jesus that begin “Blessed are…”, in the Gospel of Matthew.",
+      "sources": [
+        "catechism-beatitudes"
+      ]
+    },
+    "bible": {
+      "word": "Bible",
+      "forms": [],
+      "group": "bible",
+      "meaning": "The holy book of Christians, made up of the Old Testament and the New Testament.",
+      "more": "The Old Testament came first, and is shared with Jewish people. The New Testament tells of Jesus and the first Christians, in 27 books.",
+      "linked": false,
+      "sources": [
+        "catechism-canon"
+      ]
+    },
+    "translation": {
+      "word": "Bible translation",
+      "forms": [
+        "bible translations",
+        "bible translator",
+        "bible translators"
+      ],
+      "group": "bible",
+      "meaning": "Putting the Bible into another language.",
+      "more": "Christians have done so from the first centuries, and the work goes on.",
+      "page": "bible-translation",
+      "sources": [
+        "wycliffe-statistics",
+        "ct-vulgate"
+      ]
+    },
+    "bishop": {
+      "word": "bishop",
+      "forms": [
+        "bishops"
+      ],
+      "group": "people",
+      "meaning": "A church leader who has care of many churches in an area.",
+      "more": "Catholics, the Orthodox and Anglicans see their bishops as standing in a line that goes back to the apostles. Many Protestant churches have none.",
+      "sources": [
+        "catechism-orders",
+        "wcc-anglican-family",
+        "wcc-reformed-family"
+      ]
+    },
+    "blasphemy-law": {
+      "word": "blasphemy law",
+      "forms": [
+        "blasphemy laws",
+        "blasphemy"
+      ],
+      "group": "mission",
+      "meaning": "A law that punishes insults to God or to a religion.",
+      "more": "In Pakistan such laws have been used to blackmail people and to take their land.",
+      "page": "guides/pakistan-blasphemy-law",
+      "sources": [
+        "hrw-pakistan-2025"
+      ]
+    },
+    "canon": {
+      "word": "canon",
+      "forms": [],
+      "group": "bible",
+      "meaning": "The list of books that belong to the Bible.",
+      "more": "The Catholic Church counts 46 books in the Old Testament and 27 in the New.",
+      "linked": false,
+      "sources": [
+        "catechism-canon"
+      ]
+    },
+    "canonisation": {
+      "word": "canonisation",
+      "forms": [
+        "canonised",
+        "canonise",
+        "beatified",
+        "beatification"
+      ],
+      "group": "people",
+      "meaning": "The act by which the Catholic Church declares that someone is a saint.",
+      "more": "Beatification is an earlier step on the way.",
+      "sources": [
+        "vatican-kateri-2012",
+        "vatican-korea-2014",
+        "vatican-korea-1984"
+      ]
+    },
+    "cardinal": {
+      "word": "cardinal",
+      "forms": [
+        "cardinals"
+      ],
+      "group": "people",
+      "meaning": "A senior adviser to the pope. Cardinals choose the next one.",
+      "linked": false,
+      "sources": [
+        "vatican-leo-xiv"
+      ]
+    },
+    "catechism": {
+      "word": "catechism",
+      "forms": [
+        "catechisms",
+        "catechist",
+        "catechists"
+      ],
+      "group": "mission",
+      "meaning": "A book or course that teaches the faith, often by question and answer.",
+      "more": "Martin Luther wrote a small one. A catechist is someone who teaches it.",
+      "sources": [
+        "wcc-lutheran-family"
+      ]
+    },
+    "cathedral": {
+      "word": "cathedral",
+      "forms": [
+        "cathedrals"
+      ],
+      "group": "churches",
+      "meaning": "The main church of a bishop.",
+      "linked": false,
+      "sources": [
+        "catechism-ordination"
+      ]
+    },
+    "catholic": {
+      "word": "Catholic",
+      "forms": [
+        "catholics"
+      ],
+      "group": "churches",
+      "meaning": "Belonging to the worldwide church that is led by its bishops together with the pope.",
+      "more": "The word means “universal”.",
+      "linked": false,
+      "page": "guides/catholic",
+      "sources": [
+        "catechism-bishops",
+        "catechism-marks"
+      ]
+    },
+    "charismatic": {
+      "word": "charismatic",
+      "forms": [
+        "charismatics"
+      ],
+      "group": "churches",
+      "meaning": "A Christian who shares many Pentecostal beliefs and practices, but belongs to another church.",
+      "page": "guides/pentecostal",
+      "sources": [
+        "pew-movements-2011"
+      ]
+    },
+    "chrismation": {
+      "word": "chrismation",
+      "forms": [],
+      "group": "worship",
+      "meaning": "The Orthodox name for confirmation, given together with baptism.",
+      "sources": [
+        "oca-chrismation"
+      ]
+    },
+    "church": {
+      "word": "church",
+      "forms": [],
+      "group": "churches",
+      "meaning": "The people who belong to Christ, in one place or in all the world. Also the building where they meet.",
+      "more": "The Greek word means a people called together.",
+      "linked": false,
+      "sources": [
+        "catechism-church"
+      ]
+    },
+    "clergy": {
+      "word": "clergy",
+      "forms": [],
+      "group": "people",
+      "meaning": "People who are ordained: bishops, priests, ministers and deacons.",
+      "sources": [
+        "oca-orders",
+        "catechism-orders"
+      ]
+    },
+    "colonialism": {
+      "word": "colonialism",
+      "forms": [
+        "colonial"
+      ],
+      "group": "mission",
+      "meaning": "The rule of one country over the land and people of another.",
+      "more": "Missions often travelled with colonial power, and some missionaries opposed it.",
+      "sources": [
+        "wcc-aic-family",
+        "bu-crowther"
+      ]
+    },
+    "communion": {
+      "word": "communion",
+      "forms": [
+        "holy communion",
+        "the lord’s supper"
+      ],
+      "group": "worship",
+      "meaning": "The meal of bread and wine that Jesus gave his followers at the Last Supper.",
+      "more": "It is also called the Eucharist, which means thanksgiving, the Lord’s Supper or the breaking of bread. Christians differ over how Christ is present in it. A communion can also mean a family of churches that share this meal.",
+      "linked": false,
+      "sources": [
+        "catechism-eucharist-names",
+        "wcc-anglican-family"
+      ]
+    },
+    "confession": {
+      "word": "confession",
+      "forms": [
+        "confessions"
+      ],
+      "group": "worship",
+      "meaning": "Telling God our sins. In Catholic and Orthodox churches this is also done with a priest, who declares God’s forgiveness.",
+      "more": "A confession can also be a church’s written statement of its faith, such as the Augsburg Confession.",
+      "linked": false,
+      "sources": [
+        "catechism-confession",
+        "wcc-eastern-orthodox",
+        "wcc-lutheran-family"
+      ]
+    },
+    "confirmation": {
+      "word": "confirmation",
+      "forms": [
+        "confirmed"
+      ],
+      "group": "worship",
+      "meaning": "A rite in which a baptised person is strengthened by the Holy Spirit.",
+      "more": "Orthodox churches call it chrismation, and give it together with baptism, even to babies.",
+      "linked": false,
+      "sources": [
+        "catechism-confirmation",
+        "oca-chrismation",
+        "wcc-eastern-orthodox"
+      ]
+    },
+    "convent": {
+      "word": "convent",
+      "forms": [
+        "convents"
+      ],
+      "group": "churches",
+      "meaning": "A house where a community of nuns or sisters lives.",
+      "sources": [
+        "vatican-teresa-avila"
+      ]
+    },
+    "conversion": {
+      "word": "conversion",
+      "forms": [
+        "conversions"
+      ],
+      "group": "belief",
+      "meaning": "Turning to Christ, whether for the first time or again.",
+      "more": "For evangelicals a personal conversion, or being born again, stands at the heart of faith. Catholics also speak of conversion as a turning that goes on all through life.",
+      "page": "guides/evangelical",
+      "sources": [
+        "pew-movements-2011",
+        "catechism-conversion"
+      ]
+    },
+    "council": {
+      "word": "council",
+      "forms": [],
+      "group": "history",
+      "meaning": "A meeting of church leaders to settle questions for the whole church.",
+      "more": "The first great council met at Nicaea in 325.",
+      "linked": false,
+      "page": "articles/council-of-nicaea",
+      "sources": [
+        "vatican-nicaea",
+        "wcc-eastern-orthodox"
+      ]
+    },
+    "creed": {
+      "word": "creed",
+      "forms": [
+        "creeds"
+      ],
+      "group": "belief",
+      "meaning": "A short statement of what Christians believe, often said aloud in worship.",
+      "more": "The Nicene Creed goes back to the councils of 325 and 381. It is the most widely shared of all.",
+      "page": "articles/council-of-nicaea",
+      "sources": [
+        "catechism-creeds",
+        "vatican-nicaea"
+      ]
+    },
+    "crusade": {
+      "word": "crusade",
+      "forms": [
+        "crusades",
+        "crusader",
+        "crusaders"
+      ],
+      "group": "history",
+      "meaning": "One of the wars of the Middle Ages to which popes called western Christians.",
+      "more": "The First Crusade was called in 1095. In 1204 crusaders sacked Constantinople, a Christian city.",
+      "sources": [
+        "ct-schism",
+        "vatican-athens-2001"
+      ]
+    },
+    "deacon": {
+      "word": "deacon",
+      "forms": [
+        "deacons",
+        "deaconess"
+      ],
+      "group": "people",
+      "meaning": "A minister whose calling is to serve. The word means “servant”.",
+      "sources": [
+        "oca-orders",
+        "catechism-orders"
+      ]
+    },
+    "denomination": {
+      "word": "denomination",
+      "forms": [
+        "denominations"
+      ],
+      "group": "churches",
+      "meaning": "A family of local churches with a shared name, history and leadership.",
+      "page": "guides/why-so-many-churches",
+      "sources": [
+        "wcc-wea",
+        "wcc-united-family"
+      ]
+    },
+    "diaspora": {
+      "word": "diaspora",
+      "forms": [],
+      "group": "churches",
+      "meaning": "A people scattered from their homeland to live in other countries.",
+      "page": "guides/diaspora-churches",
+      "sources": [
+        "ct-denmark-migrants"
+      ]
+    },
+    "diocese": {
+      "word": "diocese",
+      "forms": [
+        "dioceses"
+      ],
+      "group": "churches",
+      "meaning": "The area that is in the care of one bishop.",
+      "sources": [
+        "catechism-bishops"
+      ]
+    },
+    "disciple": {
+      "word": "disciple",
+      "forms": [
+        "disciples"
+      ],
+      "group": "people",
+      "meaning": "Someone who follows and learns from Jesus.",
+      "sources": [
+        "acts-11"
+      ]
+    },
+    "easter": {
+      "word": "Easter",
+      "forms": [],
+      "group": "worship",
+      "meaning": "The feast of the resurrection of Jesus, and the greatest day of the Christian year.",
+      "more": "Orthodox churches use an older calendar to find the date, so their Easter often falls later.",
+      "linked": false,
+      "page": "church-calendar",
+      "sources": [
+        "wcc-easter-date",
+        "catechism-resurrection",
+        "oca-church-year"
+      ]
+    },
+    "eastern-catholic": {
+      "word": "Eastern Catholic",
+      "forms": [
+        "eastern catholics",
+        "greek catholic",
+        "greek catholics"
+      ],
+      "group": "churches",
+      "meaning": "A church that keeps eastern customs and prayers, and is in communion with the pope.",
+      "sources": [
+        "pew-traditions-2011"
+      ]
+    },
+    "ecumenical": {
+      "word": "ecumenical",
+      "forms": [
+        "ecumenism"
+      ],
+      "group": "churches",
+      "meaning": "Concerned with the unity of all Christians.",
+      "more": "It is also used of the great councils of the early church, which spoke for the whole church.",
+      "sources": [
+        "vatican-ecumenism",
+        "wcc-eastern-orthodox"
+      ]
+    },
+    "elder": {
+      "word": "elder",
+      "forms": [
+        "elders"
+      ],
+      "group": "people",
+      "meaning": "A person chosen to lead a church together with others.",
+      "more": "In Reformed and Presbyterian churches ministers and elected elders lead together.",
+      "linked": false,
+      "page": "guides/reformed",
+      "sources": [
+        "wcc-reformed-family",
+        "ct-calvin"
+      ]
+    },
+    "epiphany": {
+      "word": "Epiphany",
+      "forms": [],
+      "group": "worship",
+      "meaning": "A feast on 6 January. The name means “shining forth”.",
+      "more": "In the West it recalls the wise men who came to Jesus. In the East it celebrates his baptism.",
+      "page": "church-calendar",
+      "sources": [
+        "oca-epiphany",
+        "vn-feast-epiphany"
+      ]
+    },
+    "epistle": {
+      "word": "epistle",
+      "forms": [
+        "epistles"
+      ],
+      "group": "bible",
+      "meaning": "A letter, above all one of the letters in the New Testament.",
+      "sources": [
+        "oca-epistle"
+      ]
+    },
+    "eucharist": {
+      "word": "Eucharist",
+      "forms": [
+        "eucharistic"
+      ],
+      "group": "worship",
+      "meaning": "Another name for communion, from the Greek word for thanksgiving.",
+      "sources": [
+        "catechism-eucharist-names"
+      ]
+    },
+    "evangelical": {
+      "word": "evangelical",
+      "forms": [
+        "evangelicals"
+      ],
+      "group": "churches",
+      "meaning": "Belonging to a movement, found in many churches, that stresses personal conversion, trust in the Bible and sharing the faith.",
+      "page": "guides/evangelical",
+      "sources": [
+        "pew-movements-2011"
+      ]
+    },
+    "evangelist": {
+      "word": "evangelist",
+      "forms": [
+        "evangelists"
+      ],
+      "group": "people",
+      "meaning": "Someone who tells others the good news.",
+      "sources": [
+        "wcc-evangelical-family"
+      ]
+    },
+    "fasting": {
+      "word": "fasting",
+      "forms": [
+        "fast days",
+        "fasted"
+      ],
+      "group": "worship",
+      "meaning": "Going without food, or without some foods, for a time, in order to pray.",
+      "more": "In the Coptic Church most Wednesdays and Fridays are fast days.",
+      "sources": [
+        "oca-fasting",
+        "wcc-coptic"
+      ]
+    },
+    "friar": {
+      "word": "friar",
+      "forms": [
+        "friars"
+      ],
+      "group": "people",
+      "meaning": "A member of a brotherhood, such as the Franciscans or Dominicans, whose life is prayer and preaching among the people.",
+      "sources": [
+        "vatican-francis",
+        "ct-dominic"
+      ]
+    },
+    "good-friday": {
+      "word": "Good Friday",
+      "forms": [],
+      "group": "worship",
+      "meaning": "The day on which Christians remember the death of Jesus on the cross.",
+      "page": "church-calendar",
+      "sources": [
+        "vn-feast-good-friday"
+      ]
+    },
+    "gospel": {
+      "word": "gospel",
+      "forms": [
+        "gospels"
+      ],
+      "group": "belief",
+      "meaning": "The good news that God has come to us in Jesus Christ, who died and rose again for everyone.",
+      "more": "With a capital letter, a Gospel is also one of the four books of the Bible that tell the life of Jesus: Matthew, Mark, Luke and John.",
+      "linked": false,
+      "sources": [
+        "1cor-15",
+        "catechism-canon",
+        "catechism-tradition"
+      ]
+    },
+    "grace": {
+      "word": "grace",
+      "forms": [],
+      "group": "belief",
+      "meaning": "God’s free and undeserved kindness and help.",
+      "more": "Churches have argued over how grace works. Catholics, Lutherans, Methodists and Reformed churches now say together that we are accepted by God through grace, and not because we have earned it.",
+      "linked": false,
+      "sources": [
+        "catechism-grace",
+        "lwf-jddj-2019"
+      ]
+    },
+    "heresy": {
+      "word": "heresy",
+      "forms": [
+        "heresies",
+        "heretic",
+        "heretics"
+      ],
+      "group": "belief",
+      "meaning": "Teaching that a church holds to be against the faith.",
+      "more": "What one church called heresy another sometimes called the truth, so this site says who used the word.",
+      "sources": [
+        "ct-hus"
+      ]
+    },
+    "holiness": {
+      "word": "Holiness movement",
+      "forms": [
+        "holiness churches",
+        "holiness church"
+      ],
+      "group": "history",
+      "meaning": "A movement in American Methodism in the 1800s that sought a life wholly given to God.",
+      "more": "The Church of the Nazarene, the Salvation Army and, in part, Pentecostalism came from it.",
+      "page": "guides/methodist",
+      "sources": [
+        "wcc-holiness-family"
+      ]
+    },
+    "holy-week": {
+      "word": "Holy Week",
+      "forms": [
+        "palm sunday"
+      ],
+      "group": "worship",
+      "meaning": "The week before Easter, which follows Jesus from his entry into Jerusalem to his death.",
+      "more": "It begins with Palm Sunday, named after the branches that the crowds carried.",
+      "page": "church-calendar",
+      "sources": [
+        "oca-holy-week",
+        "oca-palm-sunday"
+      ]
+    },
+    "house-church": {
+      "word": "house church",
+      "forms": [
+        "house churches"
+      ],
+      "group": "churches",
+      "meaning": "A group of Christians that meets in a home.",
+      "more": "Some do so by choice, and others because they are not allowed a building.",
+      "sources": [
+        "acts-2"
+      ]
+    },
+    "icon": {
+      "word": "icon",
+      "forms": [
+        "icons"
+      ],
+      "group": "worship",
+      "meaning": "A holy picture of Christ, Mary or the saints, used in prayer.",
+      "more": "Orthodox Christians honour icons, which they see as windows between heaven and earth.",
+      "page": "guides/orthodox",
+      "sources": [
+        "oca-icons",
+        "orthodox-visit"
+      ]
+    },
+    "iconostasis": {
+      "word": "iconostasis",
+      "forms": [],
+      "group": "worship",
+      "meaning": "The screen of icons that stands before the altar in an Orthodox church.",
+      "sources": [
+        "oca-icons",
+        "orthodox-visit"
+      ]
+    },
+    "incarnation": {
+      "word": "Incarnation",
+      "forms": [
+        "incarnate"
+      ],
+      "group": "belief",
+      "meaning": "The belief that the Son of God became a human being in Jesus.",
+      "more": "The Gospel of John says that the Word became flesh. Christians mark the Incarnation at Christmas.",
+      "sources": [
+        "catechism-incarnation",
+        "oca-icons"
+      ]
+    },
+    "indigenous": {
+      "word": "Indigenous",
+      "forms": [],
+      "group": "mission",
+      "meaning": "Belonging to the peoples who lived in a land before settlers came.",
+      "linked": false,
+      "sources": [
+        "vatican-maskwacis"
+      ]
+    },
+    "indulgence": {
+      "word": "indulgence",
+      "forms": [
+        "indulgences"
+      ],
+      "group": "belief",
+      "meaning": "In Catholic teaching, a release from the punishment that is still due for sins already forgiven.",
+      "more": "The sale of indulgences outraged Jan Hus and, a century later, Martin Luther.",
+      "page": "articles/martin-luther",
+      "sources": [
+        "catechism-indulgences",
+        "ct-hus",
+        "ct-luther-people"
+      ]
+    },
+    "intercession": {
+      "word": "intercession",
+      "forms": [
+        "intercessions",
+        "intercede"
+      ],
+      "group": "worship",
+      "meaning": "Praying for other people.",
+      "sources": [
+        "catechism-intercession"
+      ]
+    },
+    "jesuit": {
+      "word": "Jesuit",
+      "forms": [
+        "jesuits"
+      ],
+      "group": "people",
+      "meaning": "A member of the Society of Jesus, a Catholic order founded by Ignatius of Loyola.",
+      "more": "The pope approved it in 1540. It is known for its schools and missions.",
+      "page": "articles/ignatius-of-loyola",
+      "sources": [
+        "ct-loyola"
+      ]
+    },
+    "justification": {
+      "word": "justification",
+      "forms": [],
+      "group": "belief",
+      "meaning": "Being put right with God.",
+      "more": "Martin Luther taught that it is received by faith alone, as a gift. The question divided the western church in the 1500s. In 1999 Catholics and Lutherans signed a statement of what they agree on.",
+      "page": "guides/lutheran",
+      "sources": [
+        "catechism-justification",
+        "wcc-lutheran-family",
+        "lwf-jddj-2019"
+      ]
+    },
+    "kingdom-of-god": {
+      "word": "kingdom of God",
+      "forms": [
+        "kingdom of heaven"
+      ],
+      "group": "belief",
+      "meaning": "God’s good rule, which Jesus announced: already here where people follow him, and still to come in full.",
+      "sources": [
+        "catechism-return",
+        "catechism-conversion"
+      ]
+    },
+    "laity": {
+      "word": "laity",
+      "forms": [
+        "lay people",
+        "lay person",
+        "layman",
+        "laywoman"
+      ],
+      "group": "people",
+      "meaning": "All the members of a church who are not ordained.",
+      "more": "Lay people founded the church in Korea.",
+      "sources": [
+        "catechism-bishops",
+        "vatican-korea-1984"
+      ]
+    },
+    "lent": {
+      "word": "Lent",
+      "forms": [],
+      "group": "worship",
+      "meaning": "The forty days or so of prayer, fasting and giving that lead to Easter.",
+      "page": "church-calendar",
+      "sources": [
+        "oca-lent",
+        "vn-feast-ash-wednesday"
+      ]
+    },
+    "liturgy": {
+      "word": "liturgy",
+      "forms": [
+        "liturgies",
+        "liturgical",
+        "divine liturgy"
+      ],
+      "group": "worship",
+      "meaning": "The set order of prayers and actions in a church’s worship.",
+      "more": "The word means a common work. The main Orthodox service is called the Divine Liturgy.",
+      "page": "guides/orthodox",
+      "sources": [
+        "oca-liturgy",
+        "wcc-eastern-orthodox"
+      ]
+    },
+    "lutheran": {
+      "word": "Lutheran",
+      "forms": [
+        "lutherans"
+      ],
+      "group": "churches",
+      "meaning": "Belonging to the churches that follow the teaching of Martin Luther.",
+      "page": "guides/lutheran",
+      "sources": [
+        "wcc-lutheran-family"
+      ]
+    },
+    "martyr": {
+      "word": "martyr",
+      "forms": [
+        "martyrs",
+        "martyred",
+        "martyrdom"
+      ],
+      "group": "people",
+      "meaning": "Someone who is killed for their faith.",
+      "page": "guides/martyrs-and-witnesses",
+      "sources": [
+        "dacb-lwanga",
+        "vatican-korea-1984"
+      ]
+    },
+    "mass": {
+      "word": "Mass",
+      "forms": [],
+      "group": "worship",
+      "meaning": "The Catholic name for the service in which the Eucharist is celebrated.",
+      "more": "It comes from the Latin words that send the people out at the end of the service.",
+      "linked": false,
+      "page": "guides/catholic",
+      "sources": [
+        "catechism-eucharist-names"
+      ]
+    },
+    "messiah": {
+      "word": "Messiah",
+      "forms": [],
+      "group": "belief",
+      "meaning": "A Hebrew word that means “anointed”: the one God had promised to send.",
+      "more": "Christ is the same word in Greek. To call Jesus “Christ” is to say that he is that promised one.",
+      "sources": [
+        "catechism-christ"
+      ]
+    },
+    "methodist": {
+      "word": "Methodist",
+      "forms": [
+        "methodists"
+      ],
+      "group": "churches",
+      "meaning": "Belonging to the churches that grew from the revival led by John and Charles Wesley.",
+      "page": "guides/methodist",
+      "sources": [
+        "wcc-methodist-family"
+      ]
+    },
+    "mission": {
+      "word": "mission",
+      "forms": [],
+      "group": "mission",
+      "meaning": "The church’s calling to share the good news and to serve, near and far.",
+      "linked": false,
+      "sources": [
+        "carey-enquiry",
+        "acts-11"
+      ]
+    },
+    "missionary": {
+      "word": "missionary",
+      "forms": [
+        "missionaries"
+      ],
+      "group": "people",
+      "meaning": "Someone who is sent to share the faith, often in another country or culture.",
+      "page": "missionaries",
+      "sources": [
+        "carey-enquiry",
+        "wcc-moravian-family"
+      ]
+    },
+    "monastery": {
+      "word": "monastery",
+      "forms": [
+        "monasteries",
+        "abbey",
+        "abbeys"
+      ],
+      "group": "churches",
+      "meaning": "A place where monks or nuns live, work and pray together.",
+      "sources": [
+        "oca-monasticism",
+        "vatican-benedict"
+      ]
+    },
+    "monk": {
+      "word": "monk",
+      "forms": [
+        "monks",
+        "nun",
+        "nuns"
+      ],
+      "group": "people",
+      "meaning": "A man who lives by a rule of prayer, work and simplicity, usually in a community.",
+      "more": "A woman who does so is a nun.",
+      "sources": [
+        "oca-monasticism",
+        "vatican-benedict"
+      ]
+    },
+    "ordination": {
+      "word": "ordination",
+      "forms": [
+        "ordained",
+        "ordain",
+        "ordinations"
+      ],
+      "group": "people",
+      "meaning": "The act by which a church sets someone apart as a deacon, priest, minister or bishop, usually by the laying on of hands.",
+      "sources": [
+        "catechism-ordination",
+        "catechism-orders"
+      ]
+    },
+    "oriental-orthodox": {
+      "word": "Oriental Orthodox",
+      "forms": [],
+      "group": "churches",
+      "meaning": "The ancient churches of Egypt, Ethiopia, Eritrea, Armenia, Syria and India that did not accept the Council of Chalcedon in 451.",
+      "page": "guides/oriental-orthodox",
+      "sources": [
+        "wcc-oriental-orthodox"
+      ]
+    },
+    "original-sin": {
+      "word": "original sin",
+      "forms": [],
+      "group": "belief",
+      "meaning": "The teaching that people are born into a world, and with a nature, already wounded by sin.",
+      "sources": [
+        "catechism-original-sin",
+        "catechism-infants"
+      ]
+    },
+    "orthodox": {
+      "word": "Orthodox",
+      "forms": [],
+      "group": "churches",
+      "meaning": "Belonging to a family of self-governing eastern churches, many of them in Eastern Europe and the Middle East.",
+      "linked": false,
+      "page": "guides/orthodox",
+      "sources": [
+        "wcc-eastern-orthodox"
+      ]
+    },
+    "parable": {
+      "word": "parable",
+      "forms": [
+        "parables"
+      ],
+      "group": "bible",
+      "meaning": "A short story that Jesus told to make people think.",
+      "sources": [
+        "catechism-life-of-jesus"
+      ]
+    },
+    "parish": {
+      "word": "parish",
+      "forms": [
+        "parishes"
+      ],
+      "group": "churches",
+      "meaning": "A local church and the people or area that it serves.",
+      "sources": [
+        "catechism-sunday"
+      ]
+    },
+    "patriarch": {
+      "word": "patriarch",
+      "forms": [
+        "patriarchs",
+        "patriarchate"
+      ],
+      "group": "people",
+      "meaning": "The head of one of the ancient eastern churches.",
+      "sources": [
+        "wcc-eastern-orthodox",
+        "wcc-assyrian"
+      ]
+    },
+    "pentecost": {
+      "word": "Pentecost",
+      "forms": [],
+      "group": "worship",
+      "meaning": "The day when the Holy Spirit came upon the first Christians in Jerusalem, kept fifty days after Easter.",
+      "more": "People from many nations heard them, each in their own language.",
+      "page": "church-calendar",
+      "sources": [
+        "acts-2",
+        "oca-pentecost",
+        "vn-feast-pentecost"
+      ]
+    },
+    "pentecostal": {
+      "word": "Pentecostal",
+      "forms": [
+        "pentecostals"
+      ],
+      "group": "churches",
+      "meaning": "Belonging to churches that seek the power and gifts of the Holy Spirit today, such as healing and speaking in tongues.",
+      "page": "guides/pentecostal",
+      "sources": [
+        "pew-movements-2011",
+        "wcc-pentecostal"
+      ]
+    },
+    "persecution": {
+      "word": "persecution",
+      "forms": [
+        "persecuted",
+        "persecutions",
+        "persecute"
+      ],
+      "group": "mission",
+      "meaning": "Being treated badly, or harmed, because of what you believe.",
+      "more": "It can mean pressure at home or at work, unfair laws, prison or violence. This site tries to say which.",
+      "page": "guides/how-many-persecuted",
+      "sources": [
+        "open-doors-list-2026",
+        "un-human-rights"
+      ]
+    },
+    "pilgrimage": {
+      "word": "pilgrimage",
+      "forms": [
+        "pilgrimages",
+        "pilgrim",
+        "pilgrims"
+      ],
+      "group": "worship",
+      "meaning": "A journey to a holy place, made as a prayer.",
+      "sources": [
+        "vatican-juan-diego"
+      ]
+    },
+    "pope": {
+      "word": "pope",
+      "forms": [
+        "popes"
+      ],
+      "group": "people",
+      "meaning": "The bishop of Rome, who leads the Catholic Church.",
+      "more": "Catholics believe that he follows the apostle Peter. The head of the Coptic Orthodox Church is also called pope.",
+      "page": "guides/catholic",
+      "sources": [
+        "catechism-bishops",
+        "vatican-tawadros"
+      ]
+    },
+    "presbyterian": {
+      "word": "Presbyterian",
+      "forms": [
+        "presbyterians"
+      ],
+      "group": "churches",
+      "meaning": "A Reformed church led by ministers and elected elders together, without bishops.",
+      "page": "guides/reformed",
+      "sources": [
+        "wcc-reformed-family"
+      ]
+    },
+    "priest": {
+      "word": "priest",
+      "forms": [
+        "priests"
+      ],
+      "group": "people",
+      "meaning": "A person ordained to lead worship, celebrate communion and care for people, in Catholic, Orthodox and Anglican churches.",
+      "more": "In Orthodox churches married men may become priests.",
+      "linked": false,
+      "sources": [
+        "catechism-orders",
+        "wcc-eastern-orthodox"
+      ]
+    },
+    "protestant": {
+      "word": "Protestant",
+      "forms": [
+        "protestants"
+      ],
+      "group": "churches",
+      "meaning": "Belonging to the many churches that grew from the Reformation of the 1500s, or from later movements among them.",
+      "page": "guides/protestant",
+      "sources": [
+        "pew-traditions-2011"
+      ]
+    },
+    "psalm": {
+      "word": "psalm",
+      "forms": [
+        "psalms"
+      ],
+      "group": "bible",
+      "meaning": "One of the songs and prayers in the Book of Psalms, in the Old Testament.",
+      "sources": [
+        "catechism-canon",
+        "oca-vespers"
+      ]
+    },
+    "purgatory": {
+      "word": "purgatory",
+      "forms": [],
+      "group": "belief",
+      "meaning": "In Catholic teaching, a cleansing after death for those who die in God’s friendship but are not yet ready for heaven.",
+      "sources": [
+        "catechism-purgatory"
+      ]
+    },
+    "reformation": {
+      "word": "Reformation",
+      "forms": [],
+      "group": "history",
+      "meaning": "The movement of the 1500s that set out to reform the western church, and that divided it.",
+      "more": "It began in Germany with Martin Luther, and led to the Protestant churches.",
+      "page": "articles/the-reformation",
+      "sources": [
+        "pew-traditions-2011",
+        "ct-luther-people"
+      ]
+    },
+    "refugee": {
+      "word": "refugee",
+      "forms": [
+        "refugees"
+      ],
+      "group": "mission",
+      "meaning": "Someone who has had to flee their country because of danger.",
+      "linked": false,
+      "sources": [
+        "vatican-lesvos"
+      ]
+    },
+    "religious-freedom": {
+      "word": "religious freedom",
+      "forms": [
+        "freedom of religion"
+      ],
+      "group": "mission",
+      "meaning": "The right to believe, to change what you believe, and to practise your faith, alone or with others.",
+      "more": "Article 18 of the Universal Declaration of Human Rights sets it out.",
+      "page": "freedom",
+      "sources": [
+        "un-human-rights"
+      ]
+    },
+    "repentance": {
+      "word": "repentance",
+      "forms": [
+        "repent",
+        "repented"
+      ],
+      "group": "belief",
+      "meaning": "Turning back to God: a change of mind that leads to a change of life.",
+      "sources": [
+        "oca-baptism",
+        "catechism-conversion"
+      ]
+    },
+    "resurrection": {
+      "word": "resurrection",
+      "forms": [],
+      "group": "belief",
+      "meaning": "The raising of Jesus from the dead on the third day, and the raising of all people at the end.",
+      "more": "Christians call it the centre of their faith. Easter celebrates it, and so does every Sunday.",
+      "sources": [
+        "catechism-resurrection",
+        "1cor-15",
+        "catechism-sunday"
+      ]
+    },
+    "revival": {
+      "word": "revival",
+      "forms": [
+        "revivals"
+      ],
+      "group": "history",
+      "meaning": "A time when faith comes alive again in many people at once.",
+      "page": "guides/great-revivals",
+      "sources": [
+        "ct-pyongyang",
+        "ct-second-awakening"
+      ]
+    },
+    "rosary": {
+      "word": "rosary",
+      "forms": [],
+      "group": "worship",
+      "meaning": "A Catholic prayer that dwells on the life of Jesus, with his mother Mary.",
+      "sources": [
+        "catechism-meditation"
+      ]
+    },
+    "sacrament": {
+      "word": "sacrament",
+      "forms": [
+        "sacraments",
+        "sacramental"
+      ],
+      "group": "worship",
+      "meaning": "A holy act, such as baptism or communion, in which God’s grace is given or shown through things we can see and touch.",
+      "more": "Catholics count seven. Lutherans and Anglicans count two, baptism and communion.",
+      "sources": [
+        "catechism-sacraments",
+        "wcc-lutheran-family",
+        "wcc-anglican-family"
+      ]
+    },
+    "saint": {
+      "word": "saint",
+      "forms": [
+        "saints"
+      ],
+      "group": "people",
+      "meaning": "A person known for a holy life, now with God.",
+      "more": "Catholic and Orthodox Christians ask the saints to pray for them. The Catholic Church declares some people saints in a ceremony called canonisation.",
+      "linked": false,
+      "sources": [
+        "catechism-saints",
+        "wcc-eastern-orthodox",
+        "vatican-kateri-2012"
+      ]
+    },
+    "salvation": {
+      "word": "salvation",
+      "forms": [],
+      "group": "belief",
+      "meaning": "Being rescued by God from sin and death, and brought into life with God.",
+      "more": "Orthodox Christians often speak of it as sharing in God’s own life, by grace.",
+      "linked": false,
+      "sources": [
+        "wcc-orthodoxy-dictionary",
+        "wcc-methodist-family"
+      ]
+    },
+    "schism": {
+      "word": "schism",
+      "forms": [
+        "schisms"
+      ],
+      "group": "history",
+      "meaning": "A split in the church.",
+      "more": "The split between the Catholic and Orthodox churches is usually dated to 1054, though it came about slowly.",
+      "page": "articles/east-west-schism",
+      "sources": [
+        "ct-schism",
+        "wcc-eastern-orthodox"
+      ]
+    },
+    "second-coming": {
+      "word": "Second Coming",
+      "forms": [],
+      "group": "belief",
+      "meaning": "The belief that Jesus will come again in glory, to judge the living and the dead.",
+      "sources": [
+        "catechism-return"
+      ]
+    },
+    "sin": {
+      "word": "sin",
+      "forms": [
+        "sins"
+      ],
+      "group": "belief",
+      "meaning": "Turning away from God and from the good, in what we do, say or want.",
+      "linked": false,
+      "sources": [
+        "catechism-sin"
+      ]
+    },
+    "speaking-in-tongues": {
+      "word": "speaking in tongues",
+      "forms": [
+        "spoke in tongues",
+        "speak in tongues"
+      ],
+      "group": "worship",
+      "meaning": "Praying or praising God in words that the speaker has not learned, as a gift of the Holy Spirit.",
+      "more": "The book of Acts tells of it at Pentecost. It is common in Pentecostal and charismatic churches.",
+      "page": "guides/pentecostal",
+      "sources": [
+        "acts-2",
+        "pew-movements-2011"
+      ]
+    },
+    "synod": {
+      "word": "synod",
+      "forms": [
+        "synods"
+      ],
+      "group": "churches",
+      "meaning": "A meeting of church leaders, or the body that governs a church.",
+      "sources": [
+        "wcc-reformed-family"
+      ]
+    },
+    "testament": {
+      "word": "testament",
+      "forms": [
+        "old testament",
+        "new testament"
+      ],
+      "group": "bible",
+      "meaning": "One of the two parts of the Bible, the Old and the New.",
+      "linked": false,
+      "sources": [
+        "catechism-canon"
+      ]
+    },
+    "theosis": {
+      "word": "theosis",
+      "forms": [],
+      "group": "belief",
+      "meaning": "The Orthodox teaching that people are saved in order to share, by grace, in the life of God.",
+      "page": "guides/orthodox",
+      "sources": [
+        "wcc-orthodoxy-dictionary"
+      ]
+    },
+    "tradition": {
+      "word": "Tradition",
+      "forms": [],
+      "group": "belief",
+      "meaning": "The faith handed down from the apostles through the life of the church.",
+      "more": "For Catholics and the Orthodox, Tradition and the Bible belong together. Protestants hold that every tradition must be judged by the Bible.",
+      "linked": false,
+      "page": "guides/catholic-and-protestant",
+      "sources": [
+        "catechism-tradition",
+        "catechism-scripture-tradition",
+        "wcc-lutheran-family",
+        "wcc-orthodoxy-dictionary"
+      ]
+    },
+    "trinity": {
+      "word": "Trinity",
+      "forms": [],
+      "group": "belief",
+      "meaning": "The Christian belief that the one God is Father, Son and Holy Spirit.",
+      "more": "Three persons, and one God. Most churches, Catholic, Orthodox and Protestant, share this belief, and baptise in the name of the Father, the Son and the Holy Spirit.",
+      "page": "guides/new-here",
+      "sources": [
+        "catechism-god",
+        "wcc-pentecostal"
+      ]
+    },
+    "vespers": {
+      "word": "vespers",
+      "forms": [],
+      "group": "worship",
+      "meaning": "Evening prayer.",
+      "more": "In the Orthodox Church the day of worship begins at sunset, so vespers comes first.",
+      "sources": [
+        "oca-vespers"
+      ]
+    },
+    "vestments": {
+      "word": "vestments",
+      "forms": [
+        "vestment"
+      ],
+      "group": "worship",
+      "meaning": "The special clothes that clergy wear to lead worship.",
+      "sources": [
+        "oca-vestments"
+      ]
+    },
+    "vulgate": {
+      "word": "Vulgate",
+      "forms": [],
+      "group": "bible",
+      "meaning": "The Latin Bible, much of it the work of Jerome, that western Christians used for a thousand years.",
+      "page": "articles/vulgate",
+      "sources": [
+        "ct-vulgate"
+      ]
+    }
+  }
+}

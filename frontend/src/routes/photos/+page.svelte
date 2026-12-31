@@ -135,6 +135,16 @@
 	{#if !gallery.lead || gallery.page > 1}<h1>{title}</h1>{/if}
 	{#if !data.album && !data.place}
 		<PhotoAlbums {albums} />
+		{#if data.essays.length}
+			<div class="essays">
+				<h2>{m.essays_title()}</h2>
+				<ul>
+					{#each data.essays as { key, title } (key)}
+						<li><a href={localizeHref(`/photo-essays/${key}`)}>{title}</a></li>
+					{/each}
+				</ul>
+			</div>
+		{/if}
 	{:else}
 		<Pills label={m.photos_albums()} items={pills} />
 	{/if}
@@ -200,6 +210,37 @@
 		display: grid;
 		gap: 1.5rem;
 		padding-block: 2rem 1.5rem;
+	}
+	.essays {
+		display: grid;
+		gap: 0.75rem;
+	}
+	.essays h2 {
+		font-size: var(--fs-h3);
+	}
+	.essays ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	.essays a {
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+		padding: 0.4rem 1rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-pill);
+		background: var(--surface);
+		color: var(--text);
+		font-weight: 600;
+		font-size: var(--fs-small);
+	}
+	.essays a:hover {
+		border-color: var(--accent);
+		text-decoration: none;
 	}
 	.choose {
 		display: flex;

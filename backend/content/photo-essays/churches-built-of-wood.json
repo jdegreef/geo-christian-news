@@ -1,0 +1,159 @@
+[
+  {
+    "photo": "norway/borgund-stave-church-laerdal",
+    "sources": [
+      "unesco-urnes"
+    ],
+    "languages": {
+      "en": {
+        "title": "Norway’s stave churches",
+        "text": "Norway’s stave churches are wooden churches from the Middle Ages. The one at Urnes, built in the 12th and 13th centuries, mixes Viking and Celtic art with the round-arched style of Europe’s stone churches. This one is at Borgund."
+      }
+    }
+  },
+  {
+    "photo": "finland/petajavesi-old-church-winter",
+    "sources": [
+      "unesco-petajavesi"
+    ],
+    "languages": {
+      "en": {
+        "title": "Three years’ work",
+        "text": "This Lutheran church in central Finland was built of logs between 1763 and 1765. It is a country church, of a kind found only in this eastern part of Scandinavia."
+      }
+    }
+  },
+  {
+    "photo": "finland/petajavesi-old-church-inside",
+    "sources": [
+      "unesco-petajavesi"
+    ],
+    "languages": {
+      "en": {
+        "title": "New ideas and old ones",
+        "text": "Inside, the plan follows Renaissance ideas, with everything arranged around the centre. The wooden vaults look back to the Gothic churches of an earlier age."
+      }
+    }
+  },
+  {
+    "photo": "romania/sat-sugatag-wooden-church",
+    "sources": [
+      "unesco-maramures"
+    ],
+    "languages": {
+      "en": {
+        "title": "Tall, narrow and shingled",
+        "text": "In Maramureş, in the north of Romania, village churches are narrow and high, with a slim tower at the west end and a roof of wooden shingles. Eight of them are World Heritage sites. This is another in the same region, at Sat-Șugatag."
+      }
+    }
+  },
+  {
+    "photo": "ukraine/zhovkva-wooden-church",
+    "sources": [
+      "unesco-tserkvas"
+    ],
+    "languages": {
+      "en": {
+        "title": "Logs laid flat",
+        "text": "Orthodox and Greek Catholic villagers in the Carpathians and the country around them built with logs laid flat, one on another. Most such churches have three parts in a row, each under its own dome or roof. This one is in Zhovkva, in Ukraine."
+      }
+    }
+  },
+  {
+    "photo": "ukraine/yaremche-wooden-church",
+    "sources": [
+      "unesco-tserkvas"
+    ],
+    "languages": {
+      "en": {
+        "title": "A whole small world",
+        "text": "A church like this was rarely alone. Beside it there might be a wooden bell tower, a gatehouse and a graveyard. Inside stood a screen covered in icons, and often painted walls. This church is at Yaremche, in the Ukrainian mountains."
+      }
+    }
+  },
+  {
+    "photo": "russia/moscow-wooden-st-george",
+    "sources": [
+      "unesco-kizhi"
+    ],
+    "languages": {
+      "en": {
+        "title": "The carpenters of the north",
+        "text": "Russia’s most famous wooden churches stand on Kizhi, an island in Lake Onega, where carpenters of the 18th century built as boldly as any architect. This smaller log church stands at Kolomenskoye in Moscow."
+      }
+    }
+  },
+  {
+    "photo": "chile/castro-san-francisco",
+    "sources": [
+      "unesco-chiloe"
+    ],
+    "languages": {
+      "en": {
+        "title": "Built like boats",
+        "text": "About 70 wooden churches stand on the islands of Chiloé, off the coast of Chile. Jesuits began the work and Franciscans carried it on. Farmers, fishermen and sailors did the building, and joined the timbers as they would in a boat. This one is in Castro."
+      }
+    }
+  },
+  {
+    "photo": "suriname/wooden-catholic-cathedral-paramaribo",
+    "sources": [
+      "unesco-paramaribo"
+    ],
+    "languages": {
+      "en": {
+        "title": "A cathedral of timber",
+        "text": "Most of old Paramaribo, the capital of Suriname, is made of wood. So is its Catholic cathedral of 1885, in a style that Europe used for stone."
+      }
+    }
+  },
+  {
+    "photo": "guyana/wooden-anglican-cathedral-georgetown",
+    "sources": [
+      "unesco-georgetown"
+    ],
+    "languages": {
+      "en": {
+        "title": "Forty-three metres of timber",
+        "text": "The Anglican cathedral in Georgetown, Guyana, was built between 1889 and 1894. Only its low foundation walls are stone. It rises 43.59 metres, and in 1985 an architects’ journal called it the largest wooden church building in the world."
+      }
+    }
+  },
+  {
+    "photo": "south-korea/ganghwa-anglican-interior",
+    "sources": [
+      "ens-korea-125",
+      "ens-ganghwa"
+    ],
+    "languages": {
+      "en": {
+        "title": "A Korean church from the start",
+        "text": "Anglican missionaries landed in Korea in 1890. They wanted the church to belong to Korea, and some of its buildings follow the country’s own style. This one is on Ganghwa island, the site of an early mission."
+      }
+    }
+  },
+  {
+    "photo": "new-zealand/raukokore-church-inside",
+    "sources": [
+      "wcc-new-zealand"
+    ],
+    "languages": {
+      "en": {
+        "title": "Words in Māori",
+        "text": "The first Anglican sermon in New Zealand was preached on Christmas Day 1814, under the protection of a Māori chief. Teaching in the Māori language soon spread. At Raukokore, words in Māori run above the altar."
+      }
+    }
+  },
+  {
+    "photo": "papua-new-guinea/enga-thatched-church",
+    "sources": [
+      "vatican-news-png"
+    ],
+    "languages": {
+      "en": {
+        "title": "Bright walls, grass roof",
+        "text": "About 95 per cent of people in Papua New Guinea are Christians, by one Catholic account. This small church, painted blue and yellow under its thatch, is in the highlands of Enga."
+      }
+    }
+  }
+]

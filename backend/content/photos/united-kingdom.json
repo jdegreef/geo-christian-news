@@ -403,5 +403,50 @@
         "caption": "A ponte de corda de Carrick-a-Rede, no condado de Antrim"
       }
     }
+  },
+  {
+    "file": "coventry-cathedral-ruins",
+    "width": 1600,
+    "height": 1053,
+    "credit": "Andrew Walker",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coventry_Cathedral_Ruins_with_Rainbow_edit.jpg",
+    "languages": {
+      "en": {
+        "alt": "A rainbow over the roofless red stone walls of a cathedral",
+        "caption": "The ruins of the old cathedral in Coventry"
+      }
+    }
+  },
+  {
+    "file": "coventry-father-forgive",
+    "width": 1280,
+    "height": 720,
+    "credit": "Rubbish computer",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Father_Forgive_cross_at_Coventry_Cathedral_ruins.jpg",
+    "languages": {
+      "en": {
+        "alt": "A rough wooden cross on a stone altar, with the words Father Forgive on the wall behind",
+        "caption": "The altar in the ruins of Coventry Cathedral"
+      }
+    }
+  },
+  {
+    "file": "coventry-cathedral-inside",
+    "width": 1280,
+    "height": 1079,
+    "credit": "David Iliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coventry_Cathedral_Interior%2C_West_Midlands%2C_UK_-_Diliff.jpg",
+    "languages": {
+      "en": {
+        "alt": "A tall modern cathedral with a wall of bright stained glass and a ribbed wooden ceiling",
+        "caption": "Inside the new cathedral in Coventry"
+      }
+    }
   }
 ]

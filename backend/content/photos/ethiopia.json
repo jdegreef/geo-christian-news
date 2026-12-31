@@ -269,5 +269,50 @@
         "caption": "Um sacerdote sentado junto às igrejas de rocha de Lalibela"
       }
     }
+  },
+  {
+    "file": "orthodox-priests-timkat-addis-ababa",
+    "width": 1600,
+    "height": 900,
+    "credit": "Jean Rebiffé",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Timkat_priests.jpg",
+    "languages": {
+      "en": {
+        "alt": "Row of priests in white robes holding prayer sticks",
+        "caption": "Orthodox priests at Timkat in Addis Ababa, Ethiopia"
+      }
+    }
+  },
+  {
+    "file": "fasilides-bath-night-timkat-gondar",
+    "width": 1600,
+    "height": 1200,
+    "credit": "DonCamillo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fasilides%27_bath_at_night_Timqet_19012018.jpg",
+    "languages": {
+      "en": {
+        "alt": "Festival lights reflected in a pool at night during Timkat",
+        "caption": "Fasilides' bath at night during Timkat in Gondar, Ethiopia"
+      }
+    }
+  },
+  {
+    "file": "fasilides-bath-timkat-blessing-gondar",
+    "width": 1600,
+    "height": 1200,
+    "credit": "DonCamillo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fasilides%27_bath_after_the_blessing_Timqet_19012018.jpg",
+    "languages": {
+      "en": {
+        "alt": "Crowd in the water of a historic bath during Timkat",
+        "caption": "Fasilides' bath after the Timkat blessing in Gondar, Ethiopia"
+      }
+    }
   }
 ]

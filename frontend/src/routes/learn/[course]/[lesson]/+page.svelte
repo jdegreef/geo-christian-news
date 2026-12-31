@@ -5,7 +5,7 @@
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import Quiz from '#lib/Quiz.svelte';
 	import References from '#lib/References.svelte';
-	import { STEP } from '#lib/learn.ts';
+	import { STEP, sourcesIn } from '#lib/learn.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { progress } from '#lib/progress.svelte.ts';
@@ -18,7 +18,7 @@
 	const photo = $derived(lesson.photo);
 	const mine = progress(() => course.key);
 	const done = $derived(mine.done.includes(lesson.number));
-	const references = $derived(numbered(lesson.passages.flatMap((p) => p.sources)));
+	const references = $derived(numbered(sourcesIn([lesson])));
 	const path = $derived(`/learn/${course.key}`);
 </script>
 
@@ -41,12 +41,12 @@
 	{/if}
 
 	<article class="section col">
-		<LessonText kind={course.kind} {lesson} {references} />
+		<LessonText kind={course.kind} {lesson} {references} photos />
 
-		{#if lesson.question}
+		{#if lesson.quiz.length}
 			<section>
 				<h2>{m.learn_check()}</h2>
-				<Quiz questions={[lesson.question]} />
+				<Quiz questions={lesson.quiz} />
 			</section>
 		{/if}
 
@@ -56,6 +56,7 @@
 				<ul>
 					{#each lesson.leader as note (note)}<li>{note}</li>{/each}
 				</ul>
+				<p class="kit"><a href={localizeHref(`${path}/kit`)}>{m.learn_kit_open()}</a></p>
 			</details>
 		{/if}
 
@@ -141,6 +142,9 @@
 		padding-block-end: 1.25rem;
 		padding-inline: 2.5rem 1.25rem;
 		list-style: disc;
+	}
+	.kit {
+		padding: 0 1.25rem 1.25rem;
 	}
 	.finish {
 		display: flex;
