@@ -102,7 +102,6 @@
 		margin-block: 2.5rem 0.5rem;
 	}
 	ol {
-		max-width: 52rem;
 		margin-block: 1.5rem;
 	}
 	li {

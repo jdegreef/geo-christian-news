@@ -73,6 +73,10 @@
 	"week_history": "This week in history",
 	"week_next": "Coming up",
 	"week_others": "Other weeks",
+	"week_sheet": "Print the Sunday sheet",
+	"sheet_from": "Reported by {names}",
+	"pray_story": "Pray this story",
+	"pray_amen": "Amen",
 	"week_email_title": "Get the week’s news by email",
 	"week_email_intro": "The church this week: the main stories from around the world, good news and three prayers. One email every Monday. Unsubscribe whenever you like.",
 	"week_confirm_title": "Confirm your weekly email",
@@ -1030,5 +1034,14 @@
 	"info_words": "The same in words",
 	"info_alt": "{title}, as a picture. Everything on it is written below.",
 	"info_send": "The church in {name} on one page: {address}",
-	"info_guide": "Read the guide"
+	"info_guide": "Read the guide",
+	"churches_title": "For churches",
+	"churches_intro": "Slides, handouts, prayers and maps for your services and groups. All of it is free, with every source given.",
+	"churches_sunday": "This Sunday",
+	"churches_sunday_get": "Get the slide and the words",
+	"churches_packs": "A pack for any country",
+	"churches_packs_intro": "Slides with speaker notes, a handout and a prayer sheet. Choose a country to get its pack.",
+	"churches_more": "More for your church",
+	"glance_note": "Other sources can give different counts.",
+	"glance_facts": "See the facts"
 }
