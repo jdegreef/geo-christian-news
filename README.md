@@ -140,7 +140,7 @@ These pages make themselves from published stories: `/news/week` (the newest wee
 
 `/news`, each story's page and `/news/how-we-check` carry a `noindex` tag until the owner decides there is enough news for Google. So do `/rankings` and `/needs`, until the owner has seen them, and `/data` and the pages it leads to.
 
-**What Google may list (the owner's choice, December 2026: in stages).** The home page, About, and the first 15 countries with their histories. The country list, Compare, Pray, Facts and Mission moment carry `noindex` by rule, whatever the countries' switches say. Guides and articles come next, when the owner says so. Tests in both halves of the code hold this list, so change them with it.
+**What Google may list (the owner's choice, December 2026: in stages).** The home page, About, and the first 15 countries with their histories, and 10 guides and 20 articles (listed in `backend/atlas/tests.py`), with the lists that lead to them. The country list, Compare, Pray, Facts and Mission moment carry `noindex` by rule, whatever the countries' switches say. More pages come when the owner has reviewed them and says so. Tests in both halves of the code hold this list, so change them with it.
 
 Give each country `"other_names"` in its file ("Kenyan", "DRC"), so search recognises them.
 
