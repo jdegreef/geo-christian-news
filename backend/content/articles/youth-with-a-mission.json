@@ -1,0 +1,87 @@
+{
+  "kind": "society",
+  "year": 1960,
+  "countries": [
+    "united-states",
+    "germany"
+  ],
+  "tradition": "evangelical",
+  "photo": "archive/university-of-the-nations-kona",
+  "languages": {
+    "en": {
+      "title": "Youth With A Mission",
+      "names": [
+        "YWAM"
+      ],
+      "summary": "A movement that made it normal for young people to go on a short mission trip, whatever their church.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1960",
+          "sources": [
+            "ywam-founders"
+          ]
+        },
+        {
+          "label": "Founders",
+          "text": "Loren and Darlene Cunningham",
+          "sources": [
+            "ywam-founders"
+          ]
+        },
+        {
+          "label": "Workers",
+          "text": "Tens of thousands, full-time and part-time",
+          "sources": [
+            "ywam-about"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "More than 180 countries",
+          "sources": [
+            "ywam-about"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Waves on a map",
+          "passages": [
+            {
+              "text": "In 1956 Loren Cunningham, a student from California, was in the Bahamas. He said he saw a picture of waves breaking over the continents, and that the waves were young people.",
+              "sources": [
+                "ywam-founders",
+                "emq-cunningham"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Young, short-term and from any church",
+          "passages": [
+            {
+              "text": "Mission boards at the time wanted trained people for long service. Youth With A Mission took young volunteers from any church, for a few months.",
+              "sources": [
+                "emq-cunningham"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "No head office",
+          "passages": [
+            {
+              "text": "The movement is a loose family of teams and training centres, each responsible for its own work. That is one reason why nobody can give an exact number of workers.",
+              "sources": [
+                "ywam-about",
+                "emq-cunningham"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

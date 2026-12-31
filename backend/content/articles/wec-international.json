@@ -1,0 +1,82 @@
+{
+  "kind": "society",
+  "year": 1913,
+  "countries": [
+    "united-kingdom",
+    "dr-congo"
+  ],
+  "tradition": "evangelical",
+  "photo": "archive/ct-studd",
+  "languages": {
+    "en": {
+      "title": "WEC International",
+      "names": [
+        "Heart of Africa Mission",
+        "C.T. Studd"
+      ],
+      "summary": "The mission that a famous English cricketer started when he was past fifty and in poor health.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1913, as the Heart of Africa Mission",
+          "sources": [
+            "wec-au-history"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "C.T. Studd",
+          "sources": [
+            "wec-au-history"
+          ]
+        },
+        {
+          "label": "Workers",
+          "text": "More than 1,900",
+          "sources": [
+            "wec-africa"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "More than 90 countries",
+          "sources": [
+            "wec-africa"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A cricketer in the Congo",
+          "passages": [
+            {
+              "text": "C.T. Studd had played cricket for England and had been a missionary in China. In 1913 he set out for the Congo with Alfred Buxton, a young man of about twenty.",
+              "sources": [
+                "wec-au-history",
+                "wec-au-origins"
+              ]
+            },
+            {
+              "text": "He died at Ibambi in the Congo in 1931.",
+              "sources": [
+                "wec-au-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "After Studd",
+          "passages": [
+            {
+              "text": "Norman Grubb, his son-in-law, led the mission after him and took it into many more countries. It has been called WEC International since 1982.",
+              "sources": [
+                "wec-au-history"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -5,12 +5,50 @@
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
-	import { placeName } from '#lib/types.ts';
+	import { placeName, type PlacedArticle } from '#lib/types.ts';
 
 	let { data } = $props();
 	const collection = $derived(COLLECTIONS.find((c) => c.kind === data.kind)!);
+	const groups = $derived(
+		(collection.groups ?? [])
+			.map((group) => ({
+				...group,
+				// Those without a photo come last, so that they leave no gaps between the pictures.
+				articles: data.articles
+					.filter((a) => collection.groups?.find((g) => g.fits(a)) === group)
+					.toSorted((a, b) => Number(!a.photo) - Number(!b.photo))
+			}))
+			.filter((group) => group.articles.length)
+	);
 	const others = $derived(COLLECTIONS.filter((c) => c.kind !== data.kind));
 </script>
+
+{#snippet cards(articles: PlacedArticle[], Heading: 'h2' | 'h3')}
+	<ul>
+		{#each articles as { key, title, summary, photo, countries } (key)}
+			<li>
+				{#if photo}
+					<img
+						src="{PHOTOS}/{photo.folder}/{photo.file}-800.webp"
+						width={photo.width}
+						height={photo.height}
+						alt={photo.alt}
+						style:object-position={photo.focus}
+						loading="lazy"
+					/>
+				{/if}
+				<p class="eyebrow">
+					{countries.map((c) => c.name ?? placeName(c, getLocale())).join(', ')}
+				</p>
+				<svelte:element this={Heading} class="title">
+					<a href={localizeHref(`/articles/${key}`)}>{title}</a>
+				</svelte:element>
+				<p class="muted">{summary}</p>
+				{#if photo}<p class="credit muted"><PhotoCredit {photo} /></p>{/if}
+			</li>
+		{/each}
+	</ul>
+{/snippet}
 
 <PageHead
 	title={collection.title()}
@@ -24,28 +62,14 @@
 		<p class="lead">{collection.intro()}</p>
 		{#if collection.note}<p class="note small muted">{collection.note()}</p>{/if}
 
-		<ul>
-			{#each data.articles as { key, title, summary, photo, countries } (key)}
-				<li>
-					{#if photo}
-						<img
-							src="{PHOTOS}/{photo.folder}/{photo.file}-800.webp"
-							width={photo.width}
-							height={photo.height}
-							alt={photo.alt}
-							style:object-position={photo.focus}
-							loading="lazy"
-						/>
-					{/if}
-					<p class="eyebrow">
-						{countries.map((c) => c.name ?? placeName(c, getLocale())).join(', ')}
-					</p>
-					<h2><a href={localizeHref(`/articles/${key}`)}>{title}</a></h2>
-					<p class="muted">{summary}</p>
-					{#if photo}<p class="credit muted"><PhotoCredit {photo} /></p>{/if}
-				</li>
-			{/each}
-		</ul>
+		{#each groups as { id, title, articles } (id)}
+			<section {id} class="group">
+				<h2>{title()}</h2>
+				{@render cards(articles, 'h3')}
+			</section>
+		{:else}
+			{@render cards(data.articles, 'h2')}
+		{/each}
 
 		<p class="others">
 			{m.nav_see_also()}
@@ -88,21 +112,24 @@
 	.eyebrow {
 		color: var(--muted);
 	}
-	h2 {
+	.group {
+		margin-block-start: 3rem;
+	}
+	.title {
 		margin-block: 0.25rem 0.4rem;
 		font-size: var(--fs-h3);
 		line-height: 1.3;
 	}
-	h2 a {
+	.title a {
 		color: var(--text);
 	}
 	/* The whole card leads to the page. */
-	h2 a::after {
+	.title a::after {
 		content: '';
 		position: absolute;
 		inset: 0;
 	}
-	li:hover h2 a {
+	li:hover .title a {
 		color: var(--accent);
 	}
 	/* Above the link that covers the card, so the credit's own links work. */

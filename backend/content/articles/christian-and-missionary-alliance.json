@@ -1,0 +1,95 @@
+{
+  "kind": "society",
+  "year": 1887,
+  "countries": [
+    "united-states",
+    "dr-congo",
+    "china",
+    "vietnam"
+  ],
+  "tradition": "protestant",
+  "languages": {
+    "en": {
+      "title": "The Christian and Missionary Alliance",
+      "names": [
+        "Christian and Missionary Alliance"
+      ],
+      "summary": "A movement for mission, begun by a pastor in New York, that only later agreed to call itself a church.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1887, Old Orchard, Maine",
+          "sources": [
+            "cma-history"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Albert Benjamin Simpson",
+          "sources": [
+            "cma-history"
+          ]
+        },
+        {
+          "label": "Workers",
+          "text": "More than 650, 2025",
+          "sources": [
+            "cma-impact-2025"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "70 countries, 2025",
+          "sources": [
+            "cma-impact-2025"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Two societies become one",
+          "passages": [
+            {
+              "text": "Albert Simpson was a Canadian pastor in New York. A small team linked to him went to the Congo in 1884. In 1887 he founded two societies, one for spiritual life and one for mission, and they joined in 1897.",
+              "sources": [
+                "cma-history",
+                "awf-timeline"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Robert Jaffray",
+          "passages": [
+            {
+              "text": "Robert Jaffray, another Canadian, went to Wuzhou in south China in 1897. He opened work in Vietnam too. One account dates that to 1911, and another to 1916.",
+              "sources": [
+                "bdcc-jaffray",
+                "awf-timeline"
+              ]
+            },
+            {
+              "text": "He later moved to what is now Indonesia, and died in a Japanese prison camp in 1945.",
+              "sources": [
+                "bdcc-jaffray"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A church after all",
+          "passages": [
+            {
+              "text": "The Alliance in the United States formally became a denomination in 1974.",
+              "sources": [
+                "cma-history",
+                "awf-timeline"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

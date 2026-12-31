@@ -1,0 +1,85 @@
+{
+  "kind": "society",
+  "year": 1959,
+  "countries": [
+    "india"
+  ],
+  "tradition": "evangelical",
+  "languages": {
+    "en": {
+      "title": "The Friends Missionary Prayer Band",
+      "names": [
+        "Friends Missionary Prayer Band"
+      ],
+      "summary": "An Indian mission that grew out of prayer groups, and whose workers are supported by ordinary Indian Christians.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1959, as a prayer movement in Tamil Nadu",
+          "sources": [
+            "faith2share-fmpb-50"
+          ]
+        },
+        {
+          "label": "First workers sent",
+          "text": "June 1967",
+          "sources": [
+            "faith2share-fmpb-50"
+          ]
+        },
+        {
+          "label": "Workers",
+          "text": "722",
+          "sources": [
+            "worldanglican-fmpb"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "24 states of India, 2024",
+          "sources": [
+            "fmpb-focus-152"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Prayer first",
+          "passages": [
+            {
+              "text": "It began at a camp in December 1959, when a group of young people promised to pray for India. They prayed for years before they sent anyone.",
+              "sources": [
+                "faith2share-fmpb-50",
+                "mf-fmpb"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Then people",
+          "passages": [
+            {
+              "text": "The first five workers were sent on 9 June 1967.",
+              "sources": [
+                "faith2share-fmpb-50"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Joined to older churches",
+          "passages": [
+            {
+              "text": "The mission does not set up a denomination of its own. In one region so many people came to faith that the Church of North India formed a new diocese for them.",
+              "sources": [
+                "hedlund-india",
+                "mf-fmpb"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

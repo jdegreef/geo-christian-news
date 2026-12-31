@@ -1,0 +1,97 @@
+{
+  "kind": "society",
+  "year": 1867,
+  "countries": [
+    "italy",
+    "sudan",
+    "uganda"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/comboni-statue-limone",
+  "languages": {
+    "en": {
+      "title": "The Comboni Missionaries",
+      "names": [
+        "Comboni Missionaries",
+        "Daniel Comboni"
+      ],
+      "summary": "The mission of Daniel Comboni, an Italian bishop in Khartoum who wanted Africans to lead the work in Africa.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1 June 1867, Verona, Italy",
+          "sources": [
+            "dacb-comboni",
+            "comboni-uganda"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Daniel Comboni",
+          "sources": [
+            "vatican-comboni"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "1,569 in 2024",
+          "sources": [
+            "ch-comboni"
+          ]
+        },
+        {
+          "label": "Sisters",
+          "text": "Founded in 1872",
+          "sources": [
+            "comboni-uganda"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Save Africa through Africa",
+          "passages": [
+            {
+              "text": "Comboni had seen many missionaries die in Sudan. In 1864, while praying in Rome, he wrote a plan to train Africans to carry the faith to Africa. Its motto was “Save Africa through Africa”.",
+              "sources": [
+                "vatican-comboni"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Khartoum",
+          "passages": [
+            {
+              "text": "He became bishop for central Africa in 1877, and worked against the slave trade in Sudan.",
+              "sources": [
+                "vatican-comboni",
+                "dacb-comboni"
+              ]
+            },
+            {
+              "text": "He died in Khartoum on 10 October 1881, aged 50, as the Mahdist rising was beginning.",
+              "sources": [
+                "vatican-comboni",
+                "dacb-comboni"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What came after",
+          "passages": [
+            {
+              "text": "His followers became a religious congregation in 1885. Pope John Paul II declared Comboni a saint on 5 October 2003.",
+              "sources": [
+                "comboni-uganda",
+                "vatican-comboni"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

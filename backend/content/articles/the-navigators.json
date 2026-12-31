@@ -1,0 +1,86 @@
+{
+  "kind": "society",
+  "year": 1933,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "evangelical",
+  "photo": "archive/navigators-glen-eyrie",
+  "languages": {
+    "en": {
+      "title": "The Navigators",
+      "names": [
+        "Dawson Trotman"
+      ],
+      "summary": "A mission that began when a timber worker taught one sailor to read the Bible for himself.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1933, California",
+          "sources": [
+            "navigators-trotman"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Dawson Trotman",
+          "sources": [
+            "navigators-trotman"
+          ]
+        },
+        {
+          "label": "Workers in another culture",
+          "text": "1,200",
+          "sources": [
+            "navigators-about"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "More than 100 countries",
+          "sources": [
+            "navigators-about"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "One sailor",
+          "passages": [
+            {
+              "text": "Dawson Trotman spent his evenings teaching a sailor named Les Spencer how to study the Bible, pray and learn verses by heart. When a friend asked Spencer what had changed him, Trotman told him to teach the friend himself.",
+              "sources": [
+                "navigators-trotman",
+                "navigators-kenya"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "One to one",
+          "passages": [
+            {
+              "text": "That became the method: each person learns from one other, and then teaches someone else. It spread through the American navy in the Second World War.",
+              "sources": [
+                "navigators-trotman",
+                "navigators-kenya"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The Navigators now work with students, soldiers, neighbours and people at work.",
+              "sources": [
+                "navigators-about"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

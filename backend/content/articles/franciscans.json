@@ -1,0 +1,108 @@
+{
+  "kind": "society",
+  "year": 1209,
+  "countries": [
+    "italy",
+    "israel",
+    "mexico",
+    "china"
+  ],
+  "tradition": "catholic",
+  "photo": "italy/assisi-san-francesco",
+  "languages": {
+    "en": {
+      "title": "The Franciscans",
+      "names": [
+        "Franciscans",
+        "Order of Friars Minor"
+      ],
+      "summary": "The brothers of Francis of Assisi, who have looked after holy places in Jerusalem for centuries and reached Beijing long before most Europeans.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Family",
+          "text": "Friars who follow Francis of Assisi",
+          "sources": [
+            "ofm-friars-2021"
+          ]
+        },
+        {
+          "label": "Official name",
+          "text": "Order of Friars Minor",
+          "sources": [
+            "ofm-friars-2021"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "12,127 friars, December 2021",
+          "sources": [
+            "ofm-friars-2021"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "119 countries",
+          "sources": [
+            "ofm-friars-2021"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The Holy Land",
+          "photo": "israel/palm-sunday-church-holy-sepulchre-jerusalem",
+          "passages": [
+            {
+              "text": "In 1217 the young order set up a province for the Holy Land. Franciscans are still there, looking after places linked with the life of Jesus and the parishes around them.",
+              "sources": [
+                "custodia-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "An archbishop in Beijing",
+          "passages": [
+            {
+              "text": "John of Montecorvino, an Italian friar, preached in the capital of the Mongol rulers of China. In 1307 the pope made him its archbishop.",
+              "sources": [
+                "cath-enc-montecorvino",
+                "bdcc-montecorvino"
+              ]
+            },
+            {
+              "text": "Seven more friars were made bishops to help him. Only three lived to reach China.",
+              "sources": [
+                "cath-enc-montecorvino"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Twelve in Mexico",
+          "passages": [
+            {
+              "text": "Twelve friars led by Martín de Valencia landed in Mexico in 1524, soon after the Spanish conquest. They are remembered as the Twelve Apostles of Mexico.",
+              "sources": [
+                "ebsco-twelve"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "One of several branches",
+          "passages": [
+            {
+              "text": "The Order of Friars Minor is one branch of a wider family. The Capuchins are a separate order, and so are the many congregations of Franciscan sisters.",
+              "sources": [
+                "ofm-friars-2021",
+                "newadvent-capuchins"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
