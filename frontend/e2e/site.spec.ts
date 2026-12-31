@@ -53,6 +53,10 @@ test('the pages that grow out of the news stay out of search engines', async ({ 
 	// With every story still a draft, no page may show one.
 	await page.goto('/news/timelines/plateau-violence');
 	await expect(page.getByText('Our report')).toHaveCount(0);
+	// A week with no stories offers no sheet to print.
+	await page.goto('/news/week');
+	await expect(page.getByRole('link', { name: 'Print the Sunday sheet' })).toHaveCount(0);
+	expect((await page.goto('/news/week/2026-12-21/sheet'))?.status()).toBe(404);
 });
 
 test('a reader finds out how stories are chosen, checked and corrected', async ({ page }) => {
