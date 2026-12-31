@@ -8,6 +8,73 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "The Orthodox Church"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "With Christ and the apostles, the Orthodox say, without a break since",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "300 million in the World Council of Churches’ figure. Pew’s is lower",
+                    "sources": [
+                      "wcc-eastern-orthodox",
+                      "pew-orthodox"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "Each church governs itself. The Patriarch of Constantinople is first among equals",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Main service",
+                "cells": [
+                  {
+                    "text": "The Divine Liturgy",
+                    "sources": [
+                      "orthodox-visit"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "What you notice first",
+                "cells": [
+                  {
+                    "text": "Icons, candles, incense and singing",
+                    "sources": [
+                      "orthodox-visit",
+                      "oca-kingdom"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What Orthodox Christians believe",
           "passages": [
             {
@@ -63,6 +130,73 @@
           ]
         },
         {
+          "title": "The Divine Liturgy, step by step",
+          "passages": [
+            {
+              "name": "A candle at the door",
+              "when": "As you go in",
+              "photo": "georgia/tbilisi-kashveti-candles",
+              "text": "People take a candle, place it before an icon and say a prayer of their own. Then they go through to join the others. Some churches have pews, and some have hardly a seat.",
+              "sources": [
+                "orthodox-visit"
+              ]
+            },
+            {
+              "name": "Incense",
+              "when": "Before it begins",
+              "photo": "kazakhstan/orthodox-prayers-ascension-cathedral-almaty",
+              "text": "The priest or deacon goes round the whole church with incense, past the altar and every icon.",
+              "sources": [
+                "oca-kingdom"
+              ]
+            },
+            {
+              "name": "The Gospel comes in",
+              "when": "The first procession",
+              "photo": "united-states/minneapolis-orthodox-liturgy",
+              "text": "The clergy carry the book of the Gospels to the altar through the middle doors of the icon screen. Later it is read aloud. Alleluia is sung before it, and a sermon follows.",
+              "sources": [
+                "oca-small",
+                "oca-gospel"
+              ]
+            },
+            {
+              "name": "The bread and wine come in",
+              "when": "The second procession",
+              "text": "They are carried solemnly into the middle of the church and on to the altar. The choir sings of laying aside all earthly cares.",
+              "sources": [
+                "oca-great"
+              ]
+            },
+            {
+              "name": "The creed",
+              "when": "I believe",
+              "text": "Nearly every prayer in the service says we. Here each person says I, because nobody can believe for someone else.",
+              "sources": [
+                "oca-love"
+              ]
+            },
+            {
+              "name": "Communion",
+              "when": "On a spoon",
+              "text": "The people receive the bread and wine together, from a spoon. Babies and small children who belong to the church receive as well.",
+              "sources": [
+                "oca-comm"
+              ]
+            },
+            {
+              "name": "Bread to take home",
+              "when": "At the end",
+              "photo": "canada/toronto-greek-palm-sunday",
+              "text": "People kiss the cross that the priest holds, and take a piece of blessed bread. Many take some for a person who could not come. Guests may have it too, though communion itself is for the Orthodox.",
+              "sources": [
+                "oca-dismiss",
+                "orthodox-visit"
+              ]
+            }
+          ]
+        },
+        {
           "title": "Where it came from",
           "photo": "archive/hagia-sophia",
           "passages": [
@@ -104,8 +238,33 @@
               "sources": [
                 "pew-orthodox"
               ]
+            },
+            {
+              "text": "Armenia and Eritrea have Orthodox majorities too, but their churches belong to the Oriental Orthodox family.",
+              "sources": [
+                "pew-traditions",
+                "wcc-oriental-orthodox"
+              ]
             }
-          ]
+          ],
+          "map": {
+            "title": "Where most people were Eastern Orthodox, 2010",
+            "source": "pew-traditions",
+            "countries": [
+              "belarus",
+              "bulgaria",
+              "cyprus",
+              "georgia",
+              "greece",
+              "moldova",
+              "montenegro",
+              "north-macedonia",
+              "romania",
+              "russia",
+              "serbia",
+              "ukraine"
+            ]
+          }
         },
         {
           "title": "With other Christians",

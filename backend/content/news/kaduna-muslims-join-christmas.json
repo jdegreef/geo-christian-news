@@ -1,0 +1,28 @@
+{
+  "language": "en",
+  "countries": [
+    "nigeria"
+  ],
+  "topics": [
+    "neighbours",
+    "peace"
+  ],
+  "date": "2026-12-25",
+  "good_news": true,
+  "photo": "nigeria/lagos-cathedral-marina",
+  "headline": "More than 400 Muslims join a church’s Christmas service in Kaduna",
+  "summary": "More than 400 Muslims from across northern Nigeria joined Christians for a Christmas service at a church in Kaduna on 25 December, Nigerian broadcasters report. They shared a meal and exchanged gifts. The church’s pastor, Yohanna Buru, said it was the 16th year they had met like this.",
+  "background": "The guests came from Sunni, Shia and Tijaniyya Sufi groups. Christian and Muslim speakers asked young people to refuse religious violence and false news, and to keep the peace in the 2027 elections.",
+  "prayer": "Give thanks for friendships that have lasted 16 years, and pray for peaceful elections in Nigeria.",
+  "reviewer_note": "Two reports read, both from state broadcasters, and both rest on what the organisers said. The number is theirs. The pastor is a public figure who speaks to the press about this event each year. The photo is of a cathedral in Lagos, not Kaduna.",
+  "links": [
+    {
+      "publisher": "Voice of Nigeria",
+      "url": "https://von.gov.ng/over-400-muslims-join-christmas-celebration-in-kaduna/"
+    },
+    {
+      "publisher": "Radio Nigeria Kaduna",
+      "url": "https://www.radionigeriakaduna.gov.ng/2026/12/26/christmas-celebration-muslims-christians-strengthen-bonds-of-peace-unity-in-kaduna/"
+    }
+  ]
+}

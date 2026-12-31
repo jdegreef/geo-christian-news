@@ -1,0 +1,28 @@
+{
+  "language": "en",
+  "countries": [
+    "united-kingdom"
+  ],
+  "topics": [
+    "growth",
+    "worship"
+  ],
+  "date": "2026-11-13",
+  "good_news": true,
+  "photo": "united-kingdom/ely-cathedral-choir",
+  "headline": "Church of England attendance rises for a fifth year, but is still below 2019",
+  "summary": "About 707,000 people went to a Church of England service in a typical week in 2025, up 0.8% on the year before, the church’s yearly count shows. Christmas services drew 1.96 million, up 5.2%. Adult baptisms rose by more than 1,000 to 9,900.",
+  "background": "Attendance fell sharply in the pandemic and has not fully recovered. An early release of the figures in May compared them with 2019, when 854,000 came in a typical week.",
+  "prayer": "Give thanks for adults newly baptised, and pray for the churches that welcome them.",
+  "reviewer_note": "Two reports read, both based on the church’s own count, Statistics for Mission 2025. The date is the day it was published, so this is older than our other stories. The 2019 figure comes from the May report.",
+  "links": [
+    {
+      "publisher": "Church of England, on Anglican Ink",
+      "url": "https://anglican.ink/2026/11/13/coe-church-attendance-grows-for-fifth-year-in-a-row/"
+    },
+    {
+      "publisher": "Christian Today",
+      "url": "https://www.christiantoday.com/news/church-of-england-celebrates-continued-post-pandemic-growth"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "language": "en",
+  "countries": [
+    "vatican-city"
+  ],
+  "topics": [
+    "peace"
+  ],
+  "date": "2026-12-25",
+  "photo": "italy/santa-severa-christmas-mass",
+  "headline": "Pope Leo asks the world to wake up to children suffering in war",
+  "summary": "In his Christmas message, Pope Leo XIV spoke of the “darkness and cold” that children are enduring in Ukraine, and of suffering in Gaza and Sudan. About 25,000 people heard him in St Peter’s Square on 25 December, the Associated Press reports.",
+  "background": "He called for consciences to wake up, and thanked those who serve the sick, the poor and migrants. He also praised people “who believe in the power of law and not in the law of power”.",
+  "prayer": "Pray for children in Ukraine, Gaza and Sudan, and for all who care for them.",
+  "reviewer_note": "Checked against the full message, which is the first link, and an Associated Press report. The photo shows a Christmas Mass elsewhere in Italy, not the Vatican.",
+  "links": [
+    {
+      "publisher": "The Holy See (full message)",
+      "url": "https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
+    },
+    {
+      "publisher": "Associated Press, on OPB",
+      "url": "https://opb.org/article/2026/12/25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan"
+    }
+  ]
+}

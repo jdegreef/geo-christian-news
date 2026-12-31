@@ -1,0 +1,138 @@
+{
+  "en": {
+    "summary": "Christians are a small minority in Senegal. They have had African priests since the 1840s, gave the country its first president, and live in unusual friendship with their Muslim neighbours.",
+    "chapters": [
+      {
+        "period": "15th century to 1819",
+        "title": "An island of light and shame",
+        "photo": "goree-saint-charles",
+        "passages": [
+          {
+            "text": "Portuguese ships called at Gorée Island from the 15th century, with priests on board. They did little to reach the mainland. The island also became a sign of the slave trade. Pope John Paul II, who came in 1992, called it a place marked by both grace and sin.",
+            "sources": [
+              "vatican-goree"
+            ]
+          },
+          {
+            "text": "In 1819 the Sisters of Saint Joseph of Cluny came to run hospitals. Their founder, Anne-Marie Javouhey, arrived in 1822 and found a weak and discouraged church.",
+            "sources": [
+              "dacb-javouhey"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1825 to 1872",
+        "title": "African priests",
+        "photo": "saint-louis-cathedral-organ",
+        "passages": [
+          {
+            "text": "Javouhey believed that Africans must bring the gospel to Africa. She sent young Senegalese to study in France. Three became priests in about 1840, and by 1843 they had opened a secondary school in Saint-Louis.",
+            "sources": [
+              "dacb-javouhey",
+              "dacb-boilat",
+              "dacb-moy"
+            ]
+          },
+          {
+            "text": "One of them, Pierre Boilat, wrote and drew a famous book about Senegal’s peoples. He also believed that French ways were better, and that Africans should adopt them.",
+            "sources": [
+              "dacb-boilat"
+            ]
+          },
+          {
+            "text": "Missionaries went from Gorée to found the Dakar mission in 1846. Bishop Aloÿs Kobès ordained his first African priest, Guillaume Jouga, in 1864. He also began an order of African sisters. Many of his missionaries died young.",
+            "sources": [
+              "vatican-goree",
+              "dacb-kobes"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1888 to 1938",
+        "title": "Popenguine and the villages",
+        "photo": "popenguine-basilica",
+        "passages": [
+          {
+            "text": "The first pilgrimage to Popenguine, by the sea, was held on 22 May 1888. It still draws crowds every year.",
+            "sources": [
+              "vatican-popenguine",
+              "religion-unplugged-senegal"
+            ]
+          },
+          {
+            "text": "Joseph Ezanno spent 35 years on Fadiout, an island of fishing people. He was priest, doctor and helper, and wrote about the Serer language. Most of the islanders became Catholic.",
+            "sources": [
+              "dacb-ezanno"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1960 to 1994",
+        "title": "A Christian president and an African cardinal",
+        "photo": "dakar-cathedral-front",
+        "passages": [
+          {
+            "text": "Senegal became independent in 1960. Its first president, Léopold Sédar Senghor, was a Christian in a mostly Muslim land. In 1981 he handed power to a Muslim of his own free will.",
+            "sources": [
+              "religion-unplugged-senegal"
+            ]
+          },
+          {
+            "text": "Hyacinthe Thiandoum, born in Popenguine, became the first Senegalese archbishop of Dakar in 1962 and a cardinal in 1976. He tried to make peace in the country’s political quarrels, and guided the African bishops’ meeting in Rome in 1994.",
+            "sources": [
+              "dacb-thiandoum"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1974 to today",
+        "title": "A young Lutheran church",
+        "photo": "dakar-protestant-church",
+        "passages": [
+          {
+            "text": "Finnish Lutherans came in 1974 and worked with Serer Christians. The first people were baptised in 1978. Among them was Mamadou Thomas Diouf. His Muslim family stopped paying his school fees, but he stayed, and later led the church.",
+            "sources": [
+              "lwf-senegal-2026"
+            ]
+          },
+          {
+            "text": "The Finnish missionaries have now handed over the running of the church to Senegalese leaders.",
+            "sources": [
+              "lwf-senegal-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Anne-Marie Javouhey",
+        "years": "1779–1851",
+        "text": "A French farmer’s daughter who worked against slavery and for an African clergy. Her house on Gorée is remembered as an antislavery memorial.",
+        "source": "dacb-javouhey"
+      },
+      {
+        "name": "Pierre Boilat",
+        "years": "Priest from 1841",
+        "text": "One of the first Senegalese priests, and a writer and artist who recorded his country’s peoples.",
+        "source": "dacb-boilat"
+      },
+      {
+        "name": "Joseph Ezanno",
+        "years": "1873–1938",
+        "text": "The priest of Fadiout, who said he was glad to give his life for the island and for Senegal.",
+        "source": "dacb-ezanno"
+      },
+      {
+        "name": "Hyacinthe Thiandoum",
+        "years": "1921–2004",
+        "text": "Archbishop and cardinal. He promised to serve “all the people I will meet on my way”, not only his own church.",
+        "source": "dacb-thiandoum"
+      }
+    ]
+  }
+}

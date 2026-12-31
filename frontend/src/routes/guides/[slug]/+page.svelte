@@ -2,12 +2,14 @@
 	import BarChart from '#lib/BarChart.svelte';
 	import Cite from '#lib/Cite.svelte';
 	import Contents from '#lib/Contents.svelte';
+	import GuideMap from '#lib/GuideMap.svelte';
 	import Linked from '#lib/Linked.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import Picture from '#lib/Picture.svelte';
 	import PictureCards from '#lib/PictureCards.svelte';
 	import References from '#lib/References.svelte';
+	import SideBySide from '#lib/SideBySide.svelte';
 	import StoryList from '#lib/StoryList.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
@@ -24,14 +26,18 @@
 			question: m.guides_questions,
 			practical: m.guides_practical,
 			stories: m.guides_stories,
-			headline: m.behind_title
+			headline: m.behind_title,
+			flagship: m.guides_flagship,
+			compare: m.guides_compare
 		}[guide.kind]()
 	);
 	const references = $derived(
 		numbered(
 			guide.sections.flatMap((s) => [
 				...s.passages.flatMap((p) => p.sources),
-				...(s.chart ? [s.chart.source] : [])
+				...(s.table?.rows ?? []).flatMap((row) => row.cells.flatMap((cell) => cell.sources)),
+				...(s.chart ? [s.chart.source] : []),
+				...(s.map ? [s.map.source] : [])
 			])
 		)
 	);
@@ -46,13 +52,29 @@
 	const traditions = $derived(more('tradition'));
 	const questions = $derived(more('question'));
 	const stories = $derived(more('stories'));
+	const flagships = $derived(more('flagship'));
+	const practical = $derived(more('practical'));
+	// A comparison leads on to the traditions it compares as well.
+	const comparisons = $derived(
+		guide.kind === 'tradition' ? data.others.filter((g) => g.kind === 'compare') : more('compare')
+	);
 	const news = $derived(guide.kind === 'headline');
+	const WORDS_A_MINUTE = 200;
+	const minutes = $derived(
+		Math.round(
+			guide.sections
+				.flatMap((s) => s.passages.flatMap((p) => p.text.map((run) => run.text)))
+				.join(' ')
+				.split(/\s+/).length / WORDS_A_MINUTE
+		)
+	);
 </script>
 
 {#snippet words()}
 	<p class="eyebrow">{label}</p>
 	<h1>{guide.title}</h1>
 	<p class="lead">{guide.summary}</p>
+	{#if guide.kind === 'flagship'}<p>{m.guides_minutes({ n: minutes })}</p>{/if}
 {/snippet}
 
 <PageHead
@@ -81,8 +103,13 @@
 						<h3><Linked words={passage.name} /></h3>
 						{#if passage.when}<p class="when muted">{passage.when}</p>{/if}
 					{/if}
+					{#if passage.photo}<Picture photo={passage.photo} />{/if}
 					<p><Linked words={passage.text} /><Cite sources={passage.sources} {references} /></p>
 				{/each}
+				{#if section.table}
+					<SideBySide table={section.table} title={section.title} {references} />
+				{/if}
+				{#if section.map}<GuideMap spot={section.map} {references} />{/if}
 				{#if section.chart}
 					<figure class="card">
 						<figcaption>
@@ -110,6 +137,24 @@
 			<div>
 				<h2>{m.behind_more()}</h2>
 				<PictureCards guides={data.others.filter((g) => g.kind === 'headline')} />
+			</div>
+		{/if}
+		{#if flagships.length}
+			<div>
+				<h2>{guide.kind === 'start' ? m.guides_flagship() : m.guides_more_flagship()}</h2>
+				<PictureCards guides={flagships} />
+			</div>
+		{/if}
+		{#if practical.length}
+			<div>
+				<h2>{m.guides_practical()}</h2>
+				<PictureCards guides={practical} />
+			</div>
+		{/if}
+		{#if comparisons.length}
+			<div>
+				<h2>{m.guides_compare()}</h2>
+				<PictureCards guides={comparisons} />
 			</div>
 		{/if}
 		{#if traditions.length}
@@ -176,6 +221,7 @@
 		line-height: 1.75;
 	}
 	.words h3 {
+		clear: both;
 		margin-block-start: 2.25rem;
 	}
 	.words .when {

@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import CopyButton from '#lib/CopyButton.svelte';
 	import CountryCards from '#lib/CountryCards.svelte';
+	import EmailSignup from '#lib/EmailSignup.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import StoryList from '#lib/StoryList.svelte';
@@ -11,7 +12,7 @@
 	import { PHOTOS, SITE_HOST } from '#lib/site.ts';
 	import { placeName } from '#lib/types.ts';
 
-	let { data } = $props();
+	let { data, form } = $props();
 	const story = $derived(data.story);
 	const photo = $derived(story.photo);
 	/** What explains the story, the closest first. */
@@ -142,6 +143,12 @@
 	</div>
 </article>
 
+{#if data.weekEmail}
+	<section id="email" class="signup col no-print">
+		<EmailSignup {form} title={m.week_email_title()} intro={m.week_email_intro()} />
+	</section>
+{/if}
+
 {#if data.more.length}
 	<section class="section band no-print">
 		<div class="col">
@@ -157,6 +164,9 @@
 <style>
 	article {
 		padding-block: clamp(1.5rem, 4vw, 3rem) clamp(3.5rem, 7vw, 5.5rem);
+	}
+	.signup {
+		padding-block-end: clamp(3.5rem, 7vw, 5.5rem);
 	}
 	.back {
 		margin-block-end: 1.75rem;

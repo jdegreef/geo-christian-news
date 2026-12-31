@@ -81,6 +81,53 @@
       "other_names": ["Malagasy"],
       "headline": "The island church that grew in secret",
       "summary": "Three in four people in Madagascar are Christian. When a queen banned the faith in 1835, believers met in secret for 26 years. When missionaries came back, they found a living church.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Church of Jesus Christ in Madagascar, formed by a union in 1968, is the largest Protestant church. It belongs to a council of churches with the Catholic, Lutheran and Anglican churches.",
+          "sources": [
+            "wcc-madagascar",
+            "wcc-ffkm"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The church is growing. There were about 16 million Christians in 2010 and 21 million in 2020, and their share of the people rose from 70% to 74.2%. Even so, it is projected to fall to 65.5% by 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The country has been unsettled since the army removed the president in October 2025. In March 2026 the Catholic bishops’ coordinator spoke of calm on the surface, but of a situation that was still unstable.",
+          "sources": [
+            "ct-madagascar-2025",
+            "vn-madagascar-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Many people are poor, and early in 2026 a cyclone brought floods and heavy damage to the north-west.",
+          "sources": [
+            "vn-madagascar-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Though many are poor themselves, church members gave all they could to people hit by that cyclone.",
+          "sources": [
+            "vn-madagascar-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Revival movements that began more than a century ago are still a source of strength in the Lutheran, Reformed, Anglican and Catholic churches.",
+          "sources": [
+            "dacb-nenilava"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1648",

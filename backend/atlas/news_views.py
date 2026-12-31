@@ -12,6 +12,7 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
 from . import emails
+from .briefing import spread_out
 from .church_year import falls_in
 from .links import Linker
 from .models import Anniversary, Feast, LongStory, Story
@@ -28,9 +29,6 @@ from .views import (
 )
 
 WEEK = timedelta(7)
-# A briefing is read in about five minutes. The rest of the week's stories follow as headlines.
-IN_FULL = 8
-FROM_ONE_REGION = 2
 # A week with fewer stories than this doesn't open the page by itself.
 ENOUGH = 4
 
@@ -44,20 +42,6 @@ def _date(text: str | None) -> date | None:
         return date.fromisoformat(text or "")
     except ValueError:
         return None
-
-
-def _spread_out(stories) -> list:
-    """The week's stories to tell in full, newest first: a turn for each region, then a second."""
-    chosen, used = [], Counter()
-    for turn in range(1, FROM_ONE_REGION + 1):
-        for story in stories:
-            regions = {country.region_id for country in story.countries.all()}
-            if story in chosen or len(chosen) == IN_FULL:
-                continue
-            if all(used[region] < turn for region in regions):
-                chosen.append(story)
-                used.update(regions)
-    return chosen
 
 
 @api_view(["GET"])
@@ -76,7 +60,7 @@ def week(request):
     if monday not in weeks and "of" in request.query_params:
         raise Http404
     found = Story.objects.filter(date__range=(monday, monday + timedelta(6)))
-    chosen = {s.pk for s in _spread_out(_published(language, found))}
+    chosen = {s.pk for s in spread_out(_published(language, found))}
     return Response(
         {
             "monday": monday,

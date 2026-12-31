@@ -1,0 +1,27 @@
+{
+  "language": "en",
+  "countries": [
+    "united-states"
+  ],
+  "topics": [
+    "care"
+  ],
+  "date": "2026-12-27",
+  "good_news": true,
+  "photo": "united-states/galveston-baptist-volunteers",
+  "headline": "Churches in south Georgia gather supplies for families flooded at Christmas",
+  "summary": "Churches and a Christian school around Douglas, in the US state of Georgia, are collecting food, bedding and baby supplies for people whose homes were flooded just before Christmas. The town’s mayor estimates that 150 to 200 buildings in the county were damaged.",
+  "background": "Georgia Baptist Disaster Relief expects to send 50 to 60 volunteers to clear mud, wet plaster and fallen trees from homes free of charge. The state’s governor declared an emergency in several counties on Christmas Eve.",
+  "prayer": "Pray for families who have lost their homes, and give thanks for neighbours who are helping them.",
+  "reviewer_note": "Two local reports read. One man died in the flood; we left this out of the story, so please decide whether it should say so. The photo shows Baptist volunteers in Galveston, Texas, not this flood.",
+  "links": [
+    {
+      "publisher": "WALB",
+      "url": "https://www.walb.com/2026/12/28/church-being-church-south-georgia-communities-rally-around-coffee-county-flood-victims/"
+    },
+    {
+      "publisher": "Atlanta News First",
+      "url": "https://www.atlantanewsfirst.com/2026/12/27/metro-atlanta-disaster-relief-organization-prepares-help-flood-victims-south-georgia/"
+    }
+  ]
+}

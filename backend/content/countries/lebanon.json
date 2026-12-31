@@ -81,6 +81,52 @@
       "other_names": ["Lebanese"],
       "headline": "An ancient church that will not give up hope",
       "summary": "The gospel reached Lebanon in the first century. More than a quarter of its people are Christian today, in many different churches. War and hardship have driven many away, and others have chosen to stay.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Maronite Church is the largest. Next to it live Greek Orthodox, Armenian and Syrian Orthodox Christians, several smaller Catholic churches, and small Protestant ones.",
+          "sources": [
+            "wcc-lebanon"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 33.8% of the people in 2010 to 27.9% in 2020, or about 1.6 million. They are projected to be 18.5% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "War between Israel and Hezbollah returned in March 2026. In December about 400,000 people in the south were still driven from their homes.",
+          "sources": [
+            "vatican-news-lebanon-war",
+            "vatican-news-lebanon-christmas"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Emigration has weakened churches for many years. The Protestant synod of Syria and Lebanon has lost many members to the Americas, Australia and Scandinavia.",
+          "sources": [
+            "wcc-syria-synod"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "A Catholic school in Marjaayoun, near the border, opened its classrooms again in September 2026 after three years of lessons online. Pupils touched and kissed the walls.",
+          "sources": [
+            "vatican-news-lebanon-christmas"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The Protestant synod’s schools in Lebanon and Syria teach about 12,500 pupils of every religion.",
+          "sources": [
+            "wcc-syria-synod"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1st century",

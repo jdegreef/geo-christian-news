@@ -8,6 +8,71 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "The Church of the East"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "In what is now Iraq and western Iran, by tradition with the apostles Thomas, Thaddeus and Bartholomew",
+                    "sources": [
+                      "wcc-assyrian"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "About 323,000 in the Assyrian Church of the East",
+                    "sources": [
+                      "wcc-assyrian"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "The Catholicos-Patriarch",
+                    "sources": [
+                      "wcc-assyrian"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Language of worship",
+                "cells": [
+                  {
+                    "text": "Aramaic",
+                    "sources": [
+                      "wcc-assyrian"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Farthest reach",
+                "cells": [
+                  {
+                    "text": "China, in the 600s",
+                    "sources": [
+                      "wcc-assyrian"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What it believes",
           "passages": [
             {
@@ -74,7 +139,18 @@
                 "wcc-assyrian"
               ]
             }
-          ]
+          ],
+          "map": {
+            "title": "Its main centres in the Middle East and India",
+            "source": "wcc-assyrian",
+            "countries": [
+              "iraq",
+              "iran",
+              "syria",
+              "lebanon",
+              "india"
+            ]
+          }
         },
         {
           "title": "With other Christians",

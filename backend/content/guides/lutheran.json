@@ -8,6 +8,71 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "Lutheran churches"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "In Germany in the 1500s, with Martin Luther",
+                    "sources": [
+                      "wcc-lutheran-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "More than 78 million, in the Lutheran World Federation",
+                    "sources": [
+                      "lwf-who"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "Each church governs itself. The federation links 153 of them",
+                    "sources": [
+                      "lwf-who"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Main service",
+                "cells": [
+                  {
+                    "text": "Readings, a sermon and holy communion",
+                    "sources": [
+                      "wcc-lutheran-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Sacraments",
+                "cells": [
+                  {
+                    "text": "Two, baptism and holy communion",
+                    "sources": [
+                      "wcc-lutheran-family"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What Lutherans believe",
           "passages": [
             {
@@ -43,6 +108,63 @@
           ]
         },
         {
+          "title": "A Sunday service, step by step",
+          "passages": [
+            {
+              "name": "The people gather",
+              "when": "From everywhere",
+              "photo": "germany/bad-godesberg-sunday-service",
+              "text": "Lutherans studied worship in many cultures, and found the same five steps under all of it. The first is only this, that people come together. How they do it, and what they sing, is different in every place.",
+              "sources": [
+                "lwf-worship-culture"
+              ]
+            },
+            {
+              "name": "The word is read and preached",
+              "when": "At the centre",
+              "photo": "sweden/roke-service",
+              "text": "The reading of the Bible, and a sermon on it, have been at the heart of Lutheran worship from the start.",
+              "sources": [
+                "wcc-lutheran-family"
+              ]
+            },
+            {
+              "name": "They pray for others",
+              "when": "The needs of the world",
+              "photo": "poland/chorzow-martin-luther-church",
+              "text": "Before they eat they ask for God’s help, for the church and for everyone else.",
+              "sources": [
+                "lwf-worship-culture"
+              ]
+            },
+            {
+              "name": "They share the meal",
+              "when": "Bread and wine",
+              "photo": "denmark/worship-cathedral-our-lady-copenhagen",
+              "text": "Holy communion comes from Jesus himself, Lutherans say, and so it belongs to every culture on earth.",
+              "sources": [
+                "lwf-worship-culture"
+              ]
+            },
+            {
+              "name": "They are sent out",
+              "when": "Into the week",
+              "photo": "papua-new-guinea/lutheran-women-with-drums",
+              "text": "The service ends by sending people back into the world, because God has work for them there.",
+              "sources": [
+                "lwf-worship-culture"
+              ]
+            },
+            {
+              "name": "If you visit",
+              "text": "Many Lutheran churches welcome any baptised Christian to communion, but not all do. Ask before the service starts.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
           "title": "Where they came from",
           "photo": "archive/martin-luther",
           "passages": [
@@ -73,7 +195,30 @@
                 "wcc-lutheran-family"
               ]
             }
-          ]
+          ],
+          "map": {
+            "title": "Some countries with a Lutheran church in the World Council of Churches",
+            "source": "wcc-lutheran-family",
+            "countries": [
+              "norway",
+              "sweden",
+              "denmark",
+              "finland",
+              "iceland",
+              "estonia",
+              "latvia",
+              "germany",
+              "united-states",
+              "canada",
+              "brazil",
+              "ethiopia",
+              "tanzania",
+              "madagascar",
+              "namibia",
+              "indonesia",
+              "papua-new-guinea"
+            ]
+          }
         },
         {
           "title": "With other Christians",

@@ -81,6 +81,53 @@
       "other_names": ["Senegalese"],
       "headline": "A small church among friends",
       "summary": "Christians are a small minority in Senegal, where almost everyone is Muslim. Families often include both faiths, and neighbours share each other’s feasts.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Catholics have a cathedral in Dakar and gather each year at Popenguine. Among Protestants, the Lutheran church has 13 parishes and 24 pastors.",
+          "sources": [
+            "religion-unplugged-senegal",
+            "dacb-thiandoum",
+            "lwf-senegal-2026"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians numbered about 400,000 in 2020. Their share fell from 3.4% in 2010 to 2.4%, and is projected to be 1.1% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Someone who leaves a Muslim family for a church can lose its support, as an older Lutheran leader remembers.",
+          "sources": [
+            "lwf-senegal-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The Lutheran church now runs itself, without Finnish missionaries in charge. It has had to cut its budget and close many programmes.",
+          "sources": [
+            "lwf-senegal-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Muslims walk with Christians on the road to Popenguine, and imams are welcomed there by name.",
+          "sources": [
+            "religion-unplugged-senegal"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In 2024 Muslims, Catholics, Protestants and followers of traditional religions set up a council for peace. It wants to stop conflicts before they start.",
+          "sources": [
+            "vn-senegal-2024"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "15th century",

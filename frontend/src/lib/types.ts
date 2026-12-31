@@ -258,7 +258,11 @@ export interface Country extends CountryCard {
 	region: Named | null;
 	/** There is a page at /countries/<slug>/children. */
 	has_childrens_page: boolean;
+	/** There is a page at /countries/<slug>/infographic. */
+	has_infographic: boolean;
 	summary: string;
+	/** The church today, in the order it is told. Empty until it is written. */
+	state: (Passage & { aspect: 'churches' | 'growth' | 'challenges' | 'hope' })[];
 	history: (Line & { words: Words })[];
 	facts: Line[];
 	prayers: Prayer[];
@@ -418,7 +422,15 @@ export interface PageCard extends Titled {
 
 /** A page that explains the world church, as a list of guides shows it. */
 export interface GuideCard extends PageCard {
-	kind: 'start' | 'tradition' | 'question' | 'practical' | 'stories' | 'headline';
+	kind:
+		| 'start'
+		| 'tradition'
+		| 'question'
+		| 'practical'
+		| 'stories'
+		| 'headline'
+		| 'flagship'
+		| 'compare';
 	/** Behind the headline: the keys of the stories it explains. */
 	stories: string[];
 }
@@ -480,14 +492,29 @@ export interface GuideChart {
 	source: Source;
 }
 
+/** Countries that a guide picks out on a map. */
+export interface GuideMap {
+	title: string;
+	places: Pick<WorldPlace, 'slug' | 'iso2' | 'name' | 'has_page'>[];
+	source: Source;
+}
+
+/** What a guide sets side by side. Each row has one cell for each column. */
+export interface GuideTable {
+	columns: string[];
+	rows: { name: string; cells: Passage[] }[];
+}
+
 export interface Guide extends GuideCard {
 	languages: Languages;
 	sections: {
 		title: string;
 		photo: Photo | null;
 		/** In a guide to people or movements each has a name, and when and where it was. */
-		passages: (Passage & { name: Words; when: string })[];
+		passages: (Passage & { name: Words; when: string; photo: Photo | null })[];
+		table: GuideTable | null;
 		chart: GuideChart | null;
+		map: GuideMap | null;
 	}[];
 }
 
@@ -855,4 +882,30 @@ export interface Library {
 	countries: Named[];
 	topics: Named[];
 	facts: { kind: FactKind; title: Run[]; text: Run[]; path: string; sources: Source[] }[];
+}
+
+/** The lines on a country's one page, by their place in the country's own lists. */
+export interface CountryInfographic {
+	/** The country's name in a sentence, such as "the United Kingdom". */
+	in_sentence: string;
+	history: number[];
+	facts: number[];
+	/** The fact that says how far the counts of Christians differ, if they do. */
+	note: number | null;
+}
+
+/** The infographics page: the explainers, and the countries with one page to print. */
+export interface Infographics {
+	explainers: PageCard[];
+	countries: (Named & { photo: Photo | null })[];
+}
+
+/** A drawing with numbered parts, and what each of them is. */
+export interface Explainer extends PageCard {
+	/** The drawing in words. */
+	drawing: string;
+	note: string;
+	/** The guide that says more. */
+	guide: string;
+	steps: { title: string; passages: { text: string; sources: Source[] }[] }[];
 }

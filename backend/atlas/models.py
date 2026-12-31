@@ -283,6 +283,35 @@ class Entry(models.Model):
         return self.text[:60]
 
 
+class StateLine(models.Model):
+    """A sourced line about a country's church today, under one of four headings."""
+
+    class Aspect(models.TextChoices):
+        CHURCHES = "churches", "Main churches"
+        GROWTH = "growth", "Growth or decline"
+        CHALLENGES = "challenges", "Challenges"
+        HOPE = "hope", "Signs of hope"
+
+    country = models.ForeignKey(Country, on_delete=models.CASCADE, related_name="state")
+    aspect = models.CharField(max_length=10, choices=Aspect.choices)
+    language = models.CharField(max_length=10)
+    order = models.PositiveSmallIntegerField()
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="state_lines")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_state_lines")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["country", "language", "order"], name="one_state_line_per_place"
+            )
+        ]
+
+    def __str__(self):
+        return self.text[:60]
+
+
 class Chapter(models.Model):
     """A chapter of a country's Christian history, on its own page."""
 
@@ -368,6 +397,8 @@ class Guide(models.Model):
         PRACTICAL = "practical", "Practical help"
         HEADLINE = "headline", "Behind the headline"
         STORIES = "stories", "People and movements"
+        FLAGSHIP = "flagship", "In depth"
+        COMPARE = "compare", "Side by side"
 
     key = models.SlugField()
     language = models.CharField(max_length=10)
@@ -403,7 +434,7 @@ class Guide(models.Model):
 
 
 class GuideSection(models.Model):
-    """Part of a guide, with a bar chart if its figures are easier to see than to read."""
+    """Part of a guide. A bar chart, a map or a table can stand with its passages."""
 
     guide = models.ForeignKey(Guide, on_delete=models.CASCADE, related_name="sections")
     order = models.PositiveSmallIntegerField()
@@ -419,11 +450,25 @@ class GuideSection(models.Model):
     photo = models.CharField(
         max_length=100, blank=True, help_text="A photo we hold, to go with the text."
     )
+    columns = models.JSONField(
+        default=list, blank=True, help_text="The headings of its table: what is set side by side."
+    )
+    map_title = models.CharField(max_length=120, blank=True)
+    map_countries = models.JSONField(
+        default=list, blank=True, help_text="The countries its map picks out, by their slugs."
+    )
+    map_source = models.ForeignKey(
+        Source, null=True, blank=True, on_delete=models.PROTECT, related_name="guide_maps"
+    )
 
     class Meta:
         ordering = ["order"]
         constraints = [
             models.UniqueConstraint(fields=["guide", "order"], name="one_guide_section_per_place"),
+            models.CheckConstraint(
+                condition=Q(map_countries=[]) | Q(map_source__isnull=False),
+                name="guide_map_has_a_source",
+            ),
             models.CheckConstraint(
                 condition=Q(chart_rows=[]) | Q(chart_source__isnull=False),
                 name="guide_chart_has_a_source",
@@ -437,7 +482,8 @@ class GuideSection(models.Model):
 class GuidePassage(models.Model):
     """A paragraph of a guide. ``source`` is required; ``also`` holds any further ones.
 
-    A guide to people or movements gives each its own passage, headed by ``name``.
+    A guide to people or movements gives each its own passage, headed by ``name``. In a table
+    each cell is a passage: ``name`` is its row and ``column`` its place in the row.
     """
 
     section = models.ForeignKey(GuideSection, on_delete=models.CASCADE, related_name="passages")
@@ -446,6 +492,10 @@ class GuidePassage(models.Model):
     when = models.CharField(
         max_length=120, blank=True, help_text='Under the name: when and where, as "203, Carthage".'
     )
+    photo = models.CharField(
+        max_length=100, blank=True, help_text="A photo we hold, to show this step or person."
+    )
+    column = models.PositiveSmallIntegerField(null=True, blank=True)
     text = models.TextField()
     source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="guide_passages")
     also = models.ManyToManyField(Source, blank=True, related_name="also_guide_passages")
