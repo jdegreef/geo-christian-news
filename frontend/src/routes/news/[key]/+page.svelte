@@ -1,10 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { page } from '$app/state';
 	import CopyButton from '#lib/CopyButton.svelte';
 	import CountryCards from '#lib/CountryCards.svelte';
 	import EmailSignup from '#lib/EmailSignup.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import PhotoCredit from '#lib/PhotoCredit.svelte';
+	import PrayStory from '#lib/PrayStory.svelte';
 	import StoryList from '#lib/StoryList.svelte';
 	import StoryPlaces from '#lib/StoryPlaces.svelte';
 	import { m } from '#lib/paraglide/messages.js';
@@ -88,6 +90,7 @@
 				<section class="prayer">
 					<h2 class="eyebrow">{m.news_prayer()}</h2>
 					<p>{story.prayer}</p>
+					<PrayStory {story} />
 				</section>
 			{/if}
 			<section>
@@ -99,6 +102,14 @@
 				</ul>
 				<p class="small">
 					<a href={localizeHref('/news/how-we-check')}>{m.check_link()}</a>
+				</p>
+				<p class="small no-print">
+					<a
+						href="{localizeHref('/report')}?page={encodeURIComponent(page.url.pathname)}"
+						rel="nofollow"
+					>
+						{m.report_title()}
+					</a>
 				</p>
 			</section>
 		</div>
@@ -231,6 +242,9 @@
 	.prayer {
 		padding-inline-start: 1.5rem;
 		border-inline-start: 3px solid var(--gold);
+	}
+	.prayer :global(.btn) {
+		margin-block-start: 1rem;
 	}
 	.prayer h2 {
 		color: var(--muted);
