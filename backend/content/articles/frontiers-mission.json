@@ -1,0 +1,67 @@
+{
+  "kind": "society",
+  "year": 1982,
+  "countries": [
+    "united-states",
+    "united-kingdom"
+  ],
+  "tradition": "evangelical",
+  "languages": {
+    "en": {
+      "title": "Frontiers, the mission agency",
+      "names": [
+        "Greg Livingstone"
+      ],
+      "summary": "A mission begun in 1982 that sends small teams to Muslim peoples and to no one else.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1982",
+          "sources": [
+            "frontiers-uk-history"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Greg Livingstone, 1939 to 2025",
+          "sources": [
+            "wciu-livingstone"
+          ]
+        },
+        {
+          "label": "Field workers",
+          "text": "More than 1,100, from 30 nations",
+          "sources": [
+            "ecfa-frontiers"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A gap in the map",
+          "passages": [
+            {
+              "text": "Greg Livingstone saw that very few missionaries were working among Muslims. He founded Frontiers in 1982 for that one purpose.",
+              "sources": [
+                "frontiers-uk-history",
+                "wciu-livingstone"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Small teams",
+          "passages": [
+            {
+              "text": "Its workers go in teams that make many of their own decisions.",
+              "sources": [
+                "frontiers-uk-history"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
