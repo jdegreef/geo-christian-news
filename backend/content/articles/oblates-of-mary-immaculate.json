@@ -1,0 +1,100 @@
+{
+  "kind": "society",
+  "year": 1816,
+  "countries": [
+    "france",
+    "canada"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/eugene-de-mazenod",
+  "languages": {
+    "en": {
+      "title": "The Oblates of Mary Immaculate",
+      "names": [
+        "Oblates of Mary Immaculate",
+        "Missionary Oblates"
+      ],
+      "summary": "A French society that went to the far north of Canada, and that has apologised for its part in the residential schools there.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "25 January 1816, Aix-en-Provence, France",
+          "sources": [
+            "omi-ireland-mazenod"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Eugene de Mazenod",
+          "sources": [
+            "omi-ireland-mazenod"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "3,331, January 2026",
+          "sources": [
+            "omi-statistics-2026"
+          ]
+        },
+        {
+          "label": "Largest region",
+          "text": "Africa and Madagascar, with 965 members",
+          "sources": [
+            "omi-statistics-2026"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Missionaries of Provence",
+          "passages": [
+            {
+              "text": "Eugene de Mazenod gathered a few priests at Aix in 1816 to preach to country people in the south of France. The pope approved the society, under its present name, on 17 February 1826.",
+              "sources": [
+                "omi-ireland-mazenod",
+                "encyclopedia-oblates"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The residential schools in Canada",
+          "passages": [
+            {
+              "text": "The Oblates ran many of the residential schools in Canada that took Indigenous children from their families. The school at Kamloops was in their charge from 1890 to 1969.",
+              "sources": [
+                "omilacombe-schools",
+                "cfjc-kamloops"
+              ]
+            },
+            {
+              "text": "The Oblates in Canada apologised in 1991 for their part in the system. They did so again in 2021 and promised to open their records.",
+              "sources": [
+                "omilacombe-schools"
+              ]
+            },
+            {
+              "text": "In June 2021 the chief at Kamloops said that the school’s records had not yet been handed over.",
+              "sources": [
+                "cfjc-kamloops"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "Africa and Madagascar now have more Oblates than any other region.",
+              "sources": [
+                "omi-statistics-2026"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

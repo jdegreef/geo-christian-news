@@ -1,0 +1,90 @@
+{
+  "kind": "society",
+  "year": 1895,
+  "countries": [
+    "kenya",
+    "tanzania",
+    "uganda",
+    "dr-congo"
+  ],
+  "tradition": "evangelical",
+  "languages": {
+    "en": {
+      "title": "The Africa Inland Mission",
+      "names": [
+        "Africa Inland Mission"
+      ],
+      "summary": "A mission that nearly ended in its second year, and from which the Africa Inland Church in Kenya grew.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1895",
+          "sources": [
+            "aim-history"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Peter Cameron Scott",
+          "sources": [
+            "aim-history",
+            "aim-us-history"
+          ]
+        },
+        {
+          "label": "Workers",
+          "text": "More than 900",
+          "sources": [
+            "aim-benevity"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "More than 20 African nations, and Africans living elsewhere",
+          "sources": [
+            "aim-booklet"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Sixteen months",
+          "passages": [
+            {
+              "text": "Peter Cameron Scott left for East Africa with a small party on 17 August 1895. He died in December 1896. Others died or went home, and the mission almost came to an end.",
+              "sources": [
+                "aim-history",
+                "aim-us-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Kijabe",
+          "passages": [
+            {
+              "text": "Charles Hurlburt took over, and in 1903 made Kijabe in Kenya the centre of the work. It became known for its school and hospital.",
+              "sources": [
+                "aim-us-history",
+                "wheaton-aim"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A church of its own",
+          "passages": [
+            {
+              "text": "The churches in Kenya that grew from the mission became the Africa Inland Church.",
+              "sources": [
+                "aim-us-history",
+                "wheaton-aim"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

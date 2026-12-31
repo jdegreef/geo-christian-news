@@ -11,7 +11,9 @@
     "en": {
       "title": "The China Inland Mission",
       "names": [
-        "China Inland Mission"
+        "China Inland Mission",
+        "Overseas Missionary Fellowship",
+        "OMF International"
       ],
       "summary": "The mission that Hudson Taylor founded in 1865, whose workers wore Chinese dress and were promised no salary.",
       "finished": false,
@@ -42,6 +44,14 @@
           "text": "Overseas Missionary Fellowship",
           "sources": [
             "ct-taylor"
+          ]
+        },
+        {
+          "label": "Workers today",
+          "text": "1,400, says its British branch; it partners with more than 2,500, says its main site",
+          "sources": [
+            "omf-uk-about",
+            "omf-about"
           ]
         }
       ],
@@ -111,6 +121,26 @@
               "text": "Foreign mission work in China was cut short after the communists took power in 1949. The mission carried on under a new name.",
               "sources": [
                 "ct-taylor"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A new start across East Asia",
+          "passages": [
+            {
+              "text": "The mission ordered its workers to leave China in 1950, and the last of them got out in 1953. It chose to go on, and opened work in countries such as Thailand, Japan and the Philippines, with its headquarters in Singapore.",
+              "sources": [
+                "omf-za-story",
+                "archiveshub-cim"
+              ]
+            },
+            {
+              "text": "In 1964 it became the Overseas Missionary Fellowship. From about that time Asians joined as missionaries. Patrick Fung became its first Asian leader in 2006.",
+              "sources": [
+                "omf-za-story",
+                "archiveshub-cim",
+                "omf-uk-about"
               ]
             }
           ]

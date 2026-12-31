@@ -49,6 +49,13 @@
           "sources": [
             "vaticannews-white"
           ]
+        },
+        {
+          "label": "Members",
+          "text": "1,063 on 1 January 2026",
+          "sources": [
+            "mafr-statistics"
+          ]
         }
       ],
       "sections": [
@@ -115,6 +122,17 @@
               "text": "In 1888 Lavigerie went from capital to capital in Europe to speak against slavery, using what his missionaries had seen. His campaign led to conferences against it in Brussels and Paris.",
               "sources": [
                 "dacb-lavigerie"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The society had 1,063 members at the start of 2026, seventeen fewer than a year before.",
+              "sources": [
+                "mafr-statistics"
               ]
             }
           ]

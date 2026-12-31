@@ -79,7 +79,9 @@ export const MORE: Card[] = [
 	{ path: '/data', label: m.data_title, intro: m.data_intro },
 	{ path: '/rankings', label: m.rank_title, intro: m.rank_intro },
 	{ path: '/needs', label: m.needs_title, intro: m.needs_intro },
-	{ path: '/facts', label: m.facts_title, intro: m.facts_page_intro }
+	{ path: '/facts', label: m.facts_title, intro: m.facts_page_intro },
+	{ path: '/facts/library', label: m.library_title, intro: m.library_intro },
+	{ path: '/chart-builder', label: m.builder_title, intro: m.builder_note }
 ];
 
 /** What there is to read. The footer and the Learn page link to it. */
