@@ -15,7 +15,8 @@
       "title": "The Church Missionary Society",
       "names": [
         "Church Missionary Society",
-        "CMS"
+        "CMS",
+        "Church Mission Society"
       ],
       "summary": "The Anglican society, founded in 1799, that began much of the church in East and West Africa, and changed its mind about who should lead it.",
       "finished": false,
@@ -46,6 +47,13 @@
           "text": "230 Europeans, 148 Africans and Asians",
           "sources": [
             "bu-venn"
+          ]
+        },
+        {
+          "label": "Reach today",
+          "text": "More than 40 countries",
+          "sources": [
+            "cms-justgiving"
           ]
         }
       ],
@@ -116,6 +124,24 @@
               "text": "The Anglican Church of Kenya looks back to Krapf as its founder.",
               "sources": [
                 "dacb-krapf"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The society is now called the Church Mission Society. In 2010 the South American Mission Society joined it.",
+              "sources": [
+                "cms-225",
+                "cms-sams"
+              ]
+            },
+            {
+              "text": "It also trains people to start new kinds of church in Britain. Almost 1,000 students have taken the course.",
+              "sources": [
+                "cms-225"
               ]
             }
           ]

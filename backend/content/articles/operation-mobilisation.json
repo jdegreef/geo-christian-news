@@ -1,0 +1,99 @@
+{
+  "kind": "society",
+  "year": 1957,
+  "countries": [
+    "united-states",
+    "mexico"
+  ],
+  "tradition": "evangelical",
+  "photo": "archive/logos-hope-dublin",
+  "languages": {
+    "en": {
+      "title": "Operation Mobilisation",
+      "names": [
+        "Logos Hope"
+      ],
+      "summary": "The mission of George Verwer, best known for ships that carry books from port to port.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1957, with a trip to Mexico",
+          "sources": [
+            "om-ca-history"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "George Verwer",
+          "sources": [
+            "om-ca-history"
+          ]
+        },
+        {
+          "label": "Workers",
+          "text": "More than 5,000",
+          "sources": [
+            "guidestar-om"
+          ]
+        },
+        {
+          "label": "Ships",
+          "text": "Logos, Doulos, Logos II, Logos Hope and Doulos Hope",
+          "sources": [
+            "om-ca-history",
+            "heart-om-ships"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A truck of books",
+          "passages": [
+            {
+              "text": "George Verwer was a student when he and two friends drove to Mexico in 1957 with Christian books. The work moved to Europe and took the name Operation Mobilisation a few years later.",
+              "sources": [
+                "om-ca-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The ships",
+          "passages": [
+            {
+              "text": "The mission bought its first ship, Logos, in October 1970, and it sailed in 1971. Doulos joined it in 1977.",
+              "sources": [
+                "heart-om-ships",
+                "om-ca-history"
+              ]
+            },
+            {
+              "text": "Logos ran aground and was lost in 1988. Everyone on board survived. The mission replaced it.",
+              "sources": [
+                "heart-om-ships"
+              ]
+            },
+            {
+              "text": "Visitors come aboard for the book fair. The mission counts about 50 million visitors in 150 countries since the beginning.",
+              "sources": [
+                "heart-om-ships"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "Logos Hope and the smaller Doulos Hope are at sea now. Most of the mission’s workers serve on land.",
+              "sources": [
+                "om-ca-history"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

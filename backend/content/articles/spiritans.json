@@ -1,0 +1,91 @@
+{
+  "kind": "society",
+  "year": 1703,
+  "countries": [
+    "france",
+    "senegal",
+    "tanzania"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/spiritan-seminary-sebire",
+  "languages": {
+    "en": {
+      "title": "The Spiritans",
+      "names": [
+        "Spiritans",
+        "Holy Ghost Fathers",
+        "Congregation of the Holy Spirit"
+      ],
+      "summary": "A congregation that began among poor students in Paris in 1703 and became one of the main Catholic missions in Africa.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "Pentecost 1703, Paris",
+          "sources": [
+            "spiritans-history"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Claude Poullart des Places",
+          "sources": [
+            "spiritans-history"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "More than 2,700",
+          "sources": [
+            "aciafrica-spiritans"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "About 60 countries",
+          "sources": [
+            "aciafrica-spiritans"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poor students in Paris",
+          "passages": [
+            {
+              "text": "Claude Poullart des Places gave up a career in law and opened a house for poor students who wanted to be priests. He died in 1709, still a young man.",
+              "sources": [
+                "spiritans-history",
+                "spiritans-net-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A second founder",
+          "passages": [
+            {
+              "text": "François Libermann, a rabbi’s son who had become a Catholic, had begun a society of his own for mission to Africans. The two joined in 1848, and he is remembered as the second founder.",
+              "sources": [
+                "spiritans-history",
+                "spiritans-net-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bagamoyo",
+          "passages": [
+            {
+              "text": "In 1868 they opened a mission at Bagamoyo, on the coast of what is now Tanzania, with a village for people freed from slavery. It taught trades as well as the faith.",
+              "sources": [
+                "spiritans-us-africa",
+                "dailynews-bagamoyo"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

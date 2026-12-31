@@ -1,0 +1,86 @@
+{
+  "kind": "society",
+  "year": 1874,
+  "countries": [
+    "united-states",
+    "switzerland"
+  ],
+  "tradition": "smaller-families",
+  "photo": "archive/john-nevins-andrews",
+  "languages": {
+    "en": {
+      "title": "Adventist Mission",
+      "names": [],
+      "summary": "The mission of the Seventh-day Adventist Church, which sent its first official missionary to Switzerland in 1874.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "First official missionary",
+          "text": "John Nevins Andrews, 1874",
+          "sources": [
+            "adventist-andrews"
+          ]
+        },
+        {
+          "label": "Sent by",
+          "text": "The Seventh-day Adventist Church",
+          "sources": [
+            "adventist-andrews"
+          ]
+        },
+        {
+          "label": "Workers from abroad",
+          "text": "804 long-term workers in 2017",
+          "sources": [
+            "adventist-mission-2017"
+          ]
+        },
+        {
+          "label": "Church’s reach",
+          "text": "212 countries and territories",
+          "sources": [
+            "adventist-statistics"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A widower and his children",
+          "passages": [
+            {
+              "text": "John Nevins Andrews left Boston on 15 September 1874 with his two children, and settled in Neuchâtel in Switzerland. Michael Czechowski had preached Adventist beliefs in Europe before him, but without the church’s backing.",
+              "sources": [
+                "adventist-andrews",
+                "adventist-150"
+              ]
+            },
+            {
+              "text": "Andrews started a paper in French in 1876. He died of tuberculosis in Basel in 1883.",
+              "sources": [
+                "adventist-andrews"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Local pioneers",
+          "passages": [
+            {
+              "text": "In 1990 the church set up Global Mission to reach places where it had no members. Most of its workers are lay people who plant churches in their own culture.",
+              "sources": [
+                "esda-global-mission",
+                "gm-25-years"
+              ]
+            },
+            {
+              "text": "About 2,000 of these pioneers were at work in 2017.",
+              "sources": [
+                "adventist-mission-2017"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
