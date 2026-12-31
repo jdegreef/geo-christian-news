@@ -1,0 +1,309 @@
+{
+  "kind": "flagship",
+  "photo": "archive/vellore-hospital",
+  "languages": {
+    "en": {
+      "title": "How Christians came to care for the sick and teach",
+      "summary": "In Rome, falling ill was your own problem. The story of how churches came to run hospitals and schools, from a plague in the year 250 to a night of three knocks in India.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "If you fell ill in Rome",
+          "photo": "archive/constantine",
+          "passages": [
+            {
+              "text": "The Roman Empire had roads, baths and more than 5,000 cities. It had no public hospital. There were army infirmaries, and temples where the sick slept and hoped that a god would heal them in a dream. Most people had their family or nobody.",
+              "sources": [
+                "chi-hospital-roman",
+                "chi-poorhouse"
+              ]
+            },
+            {
+              "text": "Rich men gave gifts to their cities, and were honoured for it. But nobody thought of the sick poor as people whom a city ought to help.",
+              "sources": [
+                "chi-healing-city"
+              ]
+            },
+            {
+              "text": "Then a new group of people began to act as if it were their duty. They had a reason. Every human being is made in the image of God. And Jesus had said that whatever was done to the least of his brothers and sisters was done to him.",
+              "sources": [
+                "chi-hospital-roman",
+                "chi-poorhouse"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "1,500 people on a list",
+          "photo": "archive/cyprian-of-carthage",
+          "passages": [
+            {
+              "text": "At first this was done from house to house. Deacons went to see who was ill or hungry, and told the priest. On Sundays there was a collection for them.",
+              "sources": [
+                "chi-healing-city"
+              ]
+            },
+            {
+              "text": "We know some numbers. In 251 the bishop of Rome wrote that his church was supporting more than 1,500 widows and people in need.",
+              "sources": [
+                "chi-healing-city"
+              ]
+            },
+            {
+              "text": "In those same years a plague was crossing the empire. In Rome, it was said, up to 5,000 people died in a day. People put the sick out into the street. In Carthage bishop Cyprian told Christians to look after everyone, and not only their own.",
+              "sources": [
+                "chi-hospital-roman",
+                "ct-health-plan"
+              ]
+            },
+            {
+              "text": "They had no medicine that worked. But food, water and someone at the bedside can cut deaths in an epidemic by as much as two-thirds. So people lived, and remembered who had stayed.",
+              "sources": [
+                "ct-health-plan",
+                "chi-hospital-roman"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The first hospitals",
+          "photo": "archive/basil-the-great",
+          "passages": [
+            {
+              "text": "Around 370, in Caesarea in what is now Turkey, a bishop built a new kind of place outside the town. It had room for the poor and for people with leprosy. It had doctors and nurses. Many historians call it the first hospital.",
+              "sources": [
+                "chi-basil-healing",
+                "vatican-basil"
+              ]
+            },
+            {
+              "text": "The bishop was Basil. His friend Gregory told people to go and look at it. It was greater than the seven wonders of the world, he said, because those had only brought glory to the men who built them.",
+              "sources": [
+                "chi-basil-healing"
+              ]
+            },
+            {
+              "name": "Constantinople",
+              "when": "About 400",
+              "photo": "archive/john-chrysostom",
+              "text": "John Chrysostom built hospitals with doctors, attendants and cooks. What use is a table full of golden cups, he asked the rich, if your brother is dying of hunger?",
+              "sources": [
+                "chi-poorhouse"
+              ]
+            },
+            {
+              "name": "Rome",
+              "when": "Before 400",
+              "text": "Fabiola, a wealthy widow, opened the first one in the West. She carried people in from the street on her own shoulders, and washed wounds that others could not bear to look at.",
+              "sources": [
+                "chi-poorhouse"
+              ]
+            },
+            {
+              "name": "Constantinople again",
+              "when": "600s",
+              "text": "By now one hospital in the city had two chief doctors who took turns month by month and saw each patient every day. Trained assistants worked under them, and lamps were kept lit through the night.",
+              "sources": [
+                "chi-poorhouse"
+              ]
+            },
+            {
+              "text": "Even an enemy noticed. The emperor Julian, who wanted to bring the old gods back, complained that Christians supported not only their own poor but his as well. It made his side look bad.",
+              "sources": [
+                "chi-poorhouse"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Monks, princesses and friars",
+          "photo": "archive/elizabeth-of-hungary",
+          "passages": [
+            {
+              "text": "In western Europe it took longer. Monasteries took in guests as if they were Christ, and copied medical books, but they did not run hospitals as Constantinople did. Those came back with the growth of towns after the year 1000.",
+              "sources": [
+                "chi-poorhouse"
+              ]
+            },
+            {
+              "text": "In Jerusalem an order of knights, the Order of St John, ran a great hospital for pilgrims. In Rome the pope founded one in 1204.",
+              "sources": [
+                "chi-poorhouse"
+              ]
+            },
+            {
+              "text": "In Marburg in Germany a young widow who had been a princess used what was left of her money to build another. Elizabeth of Hungary spent the last three years of her life there, washing and feeding the sick, and died at 24.",
+              "sources": [
+                "vatican-elizabeth-hungary"
+              ]
+            },
+            {
+              "text": "In Siena, when plague came back in 1374 and most who could leave had left, Catherine and her friends stayed.",
+              "sources": [
+                "ct-catherine-siena"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Letters by candlelight",
+          "photo": "archive/bede",
+          "passages": [
+            {
+              "text": "Teaching has the same roots. Around 200 there was already a Christian school in Alexandria. In the West, when the Roman schools had gone, monasteries and cathedrals kept reading alive.",
+              "sources": [
+                "dacb-pantaenus",
+                "vatican-cluny"
+              ]
+            },
+            {
+              "text": "In the 700s a monk named Bede wrote schoolbooks in the north of England on spelling, poetry, time and nature. He had come to the monastery at the age of seven, and said that he always took delight in learning, teaching and writing.",
+              "sources": [
+                "vatican-bede"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sunday, the only free day",
+          "photo": "archive/aburi-girls-school",
+          "passages": [
+            {
+              "text": "In the 1780s many children in Britain worked in factories six days a week. An Anglican named Robert Raikes became the champion of a simple idea. On the one free day, teach them to read.",
+              "sources": [
+                "ct-sunday-schools"
+              ]
+            },
+            {
+              "text": "That is what a Sunday school was. The Bible was the reading book, and children learned to write by copying out verses. By the middle of the 1800s nearly every child in Britain and America went to one. When the state opened schools for all, in the 1870s, Sunday schools kept only the lessons about faith.",
+              "sources": [
+                "ct-sunday-schools"
+              ]
+            },
+            {
+              "text": "Missions carried schools abroad. In China theirs were the first modern schools, and the first to let girls in. In Ghana the Presbyterian Church, which grew from the Basel Mission, still runs more than a thousand.",
+              "sources": [
+                "ct-china-church",
+                "wcc-pcg"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A nurse with a badge",
+          "photo": "home/malawi-nurses-singing",
+          "passages": [
+            {
+              "text": "In 1836 a poor parish in Germany had a pastor, Theodor Fliedner, who could not leave things alone. His wife told him to buy the largest house in Kaiserswerth and make it a hospital. They had almost no money. By October it was open.",
+              "sources": [
+                "chi-fliedner"
+              ]
+            },
+            {
+              "text": "It trained women as deaconesses, with real lessons in nursing. Florence Nightingale was one of those who came to learn. When Fliedner died in 1864 there were dozens of such houses in Europe and the United States.",
+              "sources": [
+                "chi-fliedner"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Three knocks",
+          "photo": "archive/pandita-ramabai",
+          "passages": [
+            {
+              "text": "One night in India in 1894 there were three knocks at the door of an American mission house. Three young women nearby were in trouble in childbirth. There was no woman doctor to treat them, and all three died.",
+              "sources": [
+                "bu-scudder"
+              ]
+            },
+            {
+              "text": "The missionary’s daughter, Ida Scudder, had been sure that she would never be a missionary. She went home, became a doctor, and came back. In 1918 she opened a medical school for women at Vellore. It is now one of the largest medical centres in Asia.",
+              "sources": [
+                "bu-scudder"
+              ]
+            },
+            {
+              "text": "Near Pune, Pandita Ramabai was building something of the same size. By 1905 more than 2,000 widows, orphans and women in flight from famine lived in her care, with a school, a hospital and printing presses.",
+              "sources": [
+                "ct-ramabai-guru",
+                "bu-ramabai"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The harder side",
+          "photo": "archive/childrens-shoes-memorial-spirit-catcher",
+          "passages": [
+            {
+              "text": "It is not all a story to be proud of. In Canada churches ran residential schools for the government. They were meant to make Indigenous children give up their own ways. Many were abused, and at least 3,200 died. In 2022 Pope Francis went there to ask forgiveness.",
+              "sources": [
+                "ce-residential",
+                "vatican-maskwacis"
+              ]
+            },
+            {
+              "text": "Even good schools could teach children to look down on their own parents. John Chilembwe of Malawi, who built seven schools himself, came to see that dressing and acting like Europeans did not win Africans respect.",
+              "sources": [
+                "dacb-chilembwe"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "chart": {
+            "title": "What the Catholic Church runs around the world",
+            "unit": "places",
+            "rows": [
+              [
+                "Primary schools",
+                103666
+              ],
+              [
+                "Nursery schools",
+                75448
+              ],
+              [
+                "Secondary schools",
+                51810
+              ],
+              [
+                "Homes for old, ill or disabled people",
+                16263
+              ],
+              [
+                "Clinics",
+                13646
+              ],
+              [
+                "Orphanages",
+                8138
+              ],
+              [
+                "Hospitals",
+                5397
+              ]
+            ],
+            "source": "fides-2026"
+          },
+          "passages": [
+            {
+              "text": "The work goes on, and much of it is now led by the countries that missionaries once went to. In a poor district of Nairobi, a centre begun in 1985 by an Irish nun and a priest runs schools and clinics for people of every religion.",
+              "sources": [
+                "ru-mukuru"
+              ]
+            },
+            {
+              "text": "Hospitals and schools belong to everyone now, and in most places the state does most of the work. But the question that began it has not gone away. Who will look after the one with nobody?",
+              "sources": [
+                "chi-healing-city"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -333,6 +333,7 @@ class Command(BaseCommand):
     def load_guides(self):
         """The guides to the world church, in the order their list gives."""
         Guide.objects.all().delete()
+        self.places = set(Country.objects.values_list("slug", flat=True))
         for order, key in enumerate(read(CONTENT / "guides.json")):
             data = read(CONTENT / "guides" / f"{key}.json")
             for language, fields in data["languages"].items():
@@ -350,30 +351,38 @@ class Command(BaseCommand):
                     self.load_guide_section(guide, place, section)
 
     def load_guide_section(self, guide, order, fields):
-        chart = fields.get("chart")
+        chart, spot, table = (fields.get(part) for part in ("chart", "map", "table"))
+        extras = {}
+        if chart:
+            extras |= {f"chart_{name}": chart[name] for name in ("title", "unit", "rows")}
+            extras["chart_source"] = self.sources[chart["source"]]
+        if spot:
+            if missing := set(spot["countries"]) - self.places:
+                raise CommandError(f"{guide.key} maps unknown places: {', '.join(missing)}")
+            extras |= {f"map_{name}": spot[name] for name in ("title", "countries")}
+            extras["map_source"] = self.sources[spot["source"]]
+        if table:
+            extras["columns"] = table["columns"]
         section = GuideSection.objects.create(
             guide=guide,
             order=order,
             title=fields["title"],
             photo=fields.get("photo", ""),
-            **{
-                "chart_title": chart["title"],
-                "chart_unit": chart["unit"],
-                "chart_rows": chart["rows"],
-                "chart_source": self.sources[chart["source"]],
-            }
-            if chart
-            else {},
+            **extras,
         )
-        for place, passage in enumerate(fields["passages"]):
+        passages = list(fields.get("passages", []))
+        for row in table["rows"] if table else []:
+            if len(row["cells"]) != len(table["columns"]):
+                raise CommandError(f"{guide.key}: “{row['name']}” does not fill its table")
+            for column, cell in enumerate(row["cells"]):
+                passages.append({"name": row["name"], "column": column, **cell})
+        for place, passage in enumerate(passages):
             first, *also = [self.sources[key] for key in passage["sources"]]
             GuidePassage.objects.create(
                 section=section,
                 order=place,
-                name=passage.get("name", ""),
-                when=passage.get("when", ""),
-                text=passage["text"],
                 source=first,
+                **{name: value for name, value in passage.items() if name != "sources"},
             ).also.set(also)
 
     def load_worship(self):

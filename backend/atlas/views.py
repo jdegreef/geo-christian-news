@@ -674,17 +674,32 @@ def guides(request):
     return Response([_guide_card(guide, photos) for guide in found])
 
 
+def _guide_table(section, linker, seen) -> dict:
+    """What a guide sets side by side: each row's name, then one passage for each column."""
+    rows = {}
+    for cell in section.passages.all():
+        if cell.column is not None:
+            rows.setdefault(cell.name, []).append(_passage(cell, linker, seen))
+    return {
+        "columns": section.columns,
+        "rows": [{"name": name, "cells": cells} for name, cells in rows.items()],
+    }
+
+
 @api_view(["GET"])
 def guide(request, key):
     """One guide in full, every passage and chart with its sources."""
     found = Guide.objects.filter(key=key, language=_language(request)).first()
     if found is None:
         raise Http404
-    sections = found.sections.select_related("chart_source").prefetch_related(
+    sections = found.sections.select_related("chart_source", "map_source").prefetch_related(
         "passages__source", "passages__also"
     )
     linker, seen = Linker(found.language), set()
-    photos = _chosen_photos([found.photo, *[s.photo for s in sections]], found.language)
+    pictured = [part.photo for s in sections for part in (s, *s.passages.all())]
+    photos = _chosen_photos([found.photo, *pictured], found.language)
+    mapped = any(s.map_countries for s in sections)
+    places = {p["slug"]: p for p in _places(found.language).values()} if mapped else {}
     return Response(
         {
             **_guide_card(found, photos),
@@ -698,10 +713,13 @@ def guide(request, key):
                         {
                             "name": linker.runs(p.name, seen, words=False),
                             "when": p.when,
+                            "photo": photos.get(p.photo),
                             **_passage(p, linker, seen),
                         }
                         for p in s.passages.all()
+                        if p.column is None
                     ],
+                    "table": _guide_table(s, linker, seen) if s.columns else None,
                     "chart": {
                         "title": s.chart_title,
                         "unit": s.chart_unit,
@@ -709,6 +727,16 @@ def guide(request, key):
                         "source": _source(s.chart_source),
                     }
                     if s.chart_rows
+                    else None,
+                    "map": {
+                        "title": s.map_title,
+                        "places": [
+                            {key: places[slug][key] for key in ("slug", "iso2", "name", "has_page")}
+                            for slug in s.map_countries
+                        ],
+                        "source": _source(s.map_source),
+                    }
+                    if s.map_countries
                     else None,
                 }
                 for s in sections

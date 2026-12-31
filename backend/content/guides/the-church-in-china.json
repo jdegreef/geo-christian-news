@@ -1,0 +1,443 @@
+{
+  "kind": "flagship",
+  "photo": "china/beijing-church-of-the-saviour",
+  "languages": {
+    "en": {
+      "title": "The church in China",
+      "summary": "It arrived in 635, vanished, came back, and was declared finished. Fourteen centuries of Christians in China, and why nobody can say how many there are today.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "A stone in the ground",
+          "photo": "china/xian-church-stone",
+          "passages": [
+            {
+              "text": "In 1623 workmen digging near the old capital, now Xi’an, struck a large stone. It was carved in Chinese, and had stood for the first time in 781. It told of the coming of the Christian faith.",
+              "sources": [
+                "ct-xian-stele"
+              ]
+            },
+            {
+              "text": "The stone says that a missionary named Alopen came to the emperor’s court in 635, and was made welcome. He belonged to the Church of the East, whose centre was in Persia. When he came there were not yet churches in Norway or Poland.",
+              "sources": [
+                "ct-xian-stele",
+                "wcc-assyrian",
+                "wcc-norway",
+                "vatican-slavs"
+              ]
+            },
+            {
+              "text": "So Christianity did not come to China with European ships. It came by land, along the roads of the silk traders, with Christians from Asia.",
+              "sources": [
+                "ct-xian-stele",
+                "wcc-china"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The scholar from the West",
+          "photo": "archive/matteo-ricci",
+          "passages": [
+            {
+              "text": "The first churches died out, and later missions came and went. Then in 1582 an Italian Jesuit named Matteo Ricci arrived. He gave some twenty years to the language and the books of China before he entered Beijing in 1601.",
+              "sources": [
+                "vatican-ricci",
+                "bdcc-ricci"
+              ]
+            },
+            {
+              "text": "He wrote in Chinese about friendship and about God. A Chinese who became a Christian, he held, did not have to stop being loyal to China. The gospel did not destroy what was good in the old wisdom. It completed it.",
+              "sources": [
+                "vatican-ricci"
+              ]
+            },
+            {
+              "text": "Not all rulers agreed. In 1724 the emperor condemned the Catholic faith as false teaching. When John Paul II remembered Ricci in 2001, he called him a bridge, and also asked the Chinese to forgive the times when Christians had hurt them.",
+              "sources": [
+                "pew-china-christianity",
+                "vatican-ricci"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bibles, gunboats and Chinese clothes",
+          "photo": "archive/lammermuir-party",
+          "passages": [
+            {
+              "text": "Robert Morrison, the first Protestant missionary, landed at Guangzhou in 1807. The government did not want its people to mix with foreigners, so he stayed by taking a job as translator with the East India Company. He finished the Chinese Bible with William Milne in 1819.",
+              "sources": [
+                "encyclopedia-china",
+                "bu-morrison"
+              ]
+            },
+            {
+              "text": "After a war with Britain, China was forced to open some of its ports to foreigners. Missionaries came in through the same gate as the traders. This would be held against the church for more than a century.",
+              "sources": [
+                "ct-hudson-taylor",
+                "ct-china-church"
+              ]
+            },
+            {
+              "text": "Hudson Taylor wanted to get away from the ports. He put on Chinese dress, wore his hair as Chinese men did, and sent people inland. Unmarried women went too, which shocked many. Lottie Moon gave forty years to the north of the country, and said that it was harder to give yourself to a people than to give yourself to mission work.",
+              "sources": [
+                "ct-hudson-taylor",
+                "bu-moon"
+              ]
+            },
+            {
+              "name": "What they built",
+              "text": "Mission schools were the first places where Chinese people could get a modern education, and the first to take girls. Mission hospitals saved tens of thousands of lives. Missionaries also joined the fight against opium and against the binding of girls’ feet.",
+              "sources": [
+                "ct-china-church"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "1900",
+          "photo": "archive/hudson-taylor",
+          "passages": [
+            {
+              "text": "Anger at foreign powers broke out in 1900. Fighters known as the Boxers killed foreigners, and the Chinese Christians whom they saw as traitors.",
+              "sources": [
+                "ct-china-church"
+              ]
+            },
+            {
+              "text": "One historian says that they killed about 250 missionaries and missionary children, and 20,000 or more Chinese Christians. Another count gives 200 missionaries and 30,000 Chinese Christians. By either count, at least 80 Chinese believers died for every missionary.",
+              "sources": [
+                "ct-china-church",
+                "ct-china-timeline"
+              ]
+            },
+            {
+              "text": "Then the armies of eight nations came, and in revenge killed at least as many other Chinese people. It was a disaster for China.",
+              "sources": [
+                "ct-china-church"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A golden age, and what it hid",
+          "photo": "china/shanghai-holy-trinity-cathedral",
+          "passages": [
+            {
+              "text": "What followed was a surprise. China wanted reform, and mission schools had waiting lists. The first president of the new republic in 1912, Sun Yat-sen, was a baptised Christian. The number of Protestant missionaries rose from 1,300 in 1905 to 8,000 in 1925.",
+              "sources": [
+                "ct-china-church"
+              ]
+            },
+            {
+              "text": "But who was in charge? At the great missionary conference of 1907 there were more than a thousand delegates, and about six of them were Chinese. The first Chinese Catholic bishops of modern times were not consecrated until 1926. Even when Chinese Christians had the titles, foreigners mostly held the money.",
+              "sources": [
+                "ct-china-church"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Churches that owed nothing to anyone",
+          "photo": "china/yunnan-village-church",
+          "passages": [
+            {
+              "text": "From the 1920s another kind of church grew up, begun and led by Chinese people. By 1949 perhaps a quarter of China’s Protestants belonged to one.",
+              "sources": [
+                "ct-china-church"
+              ]
+            },
+            {
+              "name": "John Sung",
+              "when": "1901 to 1944",
+              "text": "He took a doctorate in chemistry in the United States. On the ship home, it is told, he threw his diplomas into the sea, and kept only one to show his father. For a dozen years he preached to huge crowds in China and across South-East Asia.",
+              "sources": [
+                "ct-china-church"
+              ]
+            },
+            {
+              "name": "Watchman Nee",
+              "when": "Died 1972",
+              "text": "He began a movement in Shanghai that others called the Little Flock. It had no pastors, and every member was expected to take part. He was arrested in 1952 and died in a labour camp twenty years later.",
+              "sources": [
+                "ct-china-house",
+                "ct-china-timeline"
+              ]
+            },
+            {
+              "name": "Mary Stone",
+              "when": "From 1920",
+              "text": "She started a mission and a Bible school in Shanghai. Its young musicians and preachers, the Bethel Band, carried revival all over the country.",
+              "sources": [
+                "ct-china-church",
+                "ct-china-timeline"
+              ]
+            },
+            {
+              "name": "Wang Mingdao",
+              "when": "1900 to 1991",
+              "text": "He built up an independent church in Beijing. When the Japanese occupiers tried to control the churches he refused, and kept a coffin in his house in case.",
+              "sources": [
+                "ct-china-house"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The three selves",
+          "photo": "china/hangzhou-sigong-church",
+          "passages": [
+            {
+              "text": "The Communists won the civil war in 1949. Within a few years every foreign missionary was gone. In 1950 the premier, Zhou Enlai, met Protestant leaders and told them that the church was welcome, as long as it cut its ties with foreign powers.",
+              "sources": [
+                "ct-china-church",
+                "ct-china-worship"
+              ]
+            },
+            {
+              "text": "Y. T. Wu, a Christian editor, took this up with conviction. The church, he said, must govern itself, support itself and spread by itself. These three selves were an old missionary hope. Now they became the name of a movement watched over by the state. 400,000 people signed its first statement.",
+              "sources": [
+                "ct-china-worship"
+              ]
+            },
+            {
+              "text": "Some signed gladly, some in fear, and some would not sign. Christians were made to denounce their own leaders at public meetings. Wang Mingdao was arrested in 1955. He broke down and confessed, was let go, took back his confession, and spent more than twenty years in prison.",
+              "sources": [
+                "ct-china-house"
+              ]
+            },
+            {
+              "text": "Catholics were divided too. A Patriotic Association began to choose bishops without the pope in 1958. Others stayed loyal to Rome in secret.",
+              "sources": [
+                "ct-china-timeline",
+                "pew-china-christianity"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The years of silence",
+          "photo": "china/zhujiajiao-church-river",
+          "passages": [
+            {
+              "text": "In 1966 Mao Zedong set the young against everything old. Every church in China was closed. Bibles were burned. Pastors were sent to labour camps, those of the approved church as well. It looked like the end of the church.",
+              "sources": [
+                "ct-china-house",
+                "ct-china-worship"
+              ]
+            },
+            {
+              "text": "It was not over. Miners met deep in the pits, with hymnbooks and copied verses made to look like Mao’s Little Red Book. Miao villagers in the south-west hid their Bibles in mountain caves and climbed up to read them.",
+              "sources": [
+                "ct-china-house"
+              ]
+            },
+            {
+              "text": "Around the city of Wenzhou people had no church, no pastor and no Bible. They met in the hills at night and recited what they knew by heart. By 1974 there were said to be 50,000 of them.",
+              "sources": [
+                "ct-china-house"
+              ]
+            },
+            {
+              "text": "Much of this was the work of women with little schooling, who learned Scripture by heart and passed it on to their children and neighbours.",
+              "sources": [
+                "ct-china-house"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Open doors",
+          "photo": "china/hangzhou-cathedral-inside",
+          "passages": [
+            {
+              "text": "Mao died in 1976, and from 1978 the churches began to open again. Officials expected a few old people. They got crowds.",
+              "sources": [
+                "ct-china-worship"
+              ]
+            },
+            {
+              "text": "Protestants came back without their old names. There were no longer Baptists or Methodists or Anglicans, only Christians. The China Christian Council, formed in 1980, still speaks for the registered churches, and reports 26 million members.",
+              "sources": [
+                "ct-china-worship",
+                "wcc-china"
+              ]
+            },
+            {
+              "text": "In the countryside, preachers from Henan and Anhui went from village to village. One of the songs that spread with them came from a farm girl, Lu Xiaomin. There are more than 2,200 of her Canaan Hymns now.",
+              "sources": [
+                "ct-china-house",
+                "ct-lu-xiaomin"
+              ]
+            },
+            {
+              "text": "After the army crushed the protests of June 1989, many students and scholars lost their faith in politics and began to look elsewhere. People spoke of a Christianity fever.",
+              "sources": [
+                "ct-china-fever"
+              ]
+            },
+            {
+              "text": "And in Nanjing a press began to print Bibles. By June 2025 it had made more than 280 million, and 95.9 million of those were for China.",
+              "sources": [
+                "ubs-amity"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Two churches, or one?",
+          "passages": [
+            {
+              "text": "Outsiders often speak of an official church and an underground church, as if one were false and one true. On the ground it is less neat. Many registered churches began as meetings in a home that grew too large. Many still hold meetings in homes as well.",
+              "sources": [
+                "ct-china-house"
+              ]
+            },
+            {
+              "text": "The state has grown stricter. Some registered churches have been pulled down over building rules, and since 2017 meetings without approval have been pressed to register or stop. Bible apps have gone from the app stores, and rules made in 2025 limit what clergy may share online.",
+              "sources": [
+                "pew-china-christianity",
+                "od-china"
+              ]
+            }
+          ],
+          "table": {
+            "columns": [
+              "Registered churches",
+              "House churches"
+            ],
+            "rows": [
+              {
+                "name": "Legal?",
+                "cells": [
+                  {
+                    "text": "Yes. They come under state-approved bodies",
+                    "sources": [
+                      "ct-china-worship",
+                      "pew-china-christianity"
+                    ]
+                  },
+                  {
+                    "text": "No, though for long periods they have been left alone",
+                    "sources": [
+                      "ct-china-house",
+                      "od-china"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "What a Sunday is like",
+                "cells": [
+                  {
+                    "text": "A full church, robed clergy or a plain pulpit, a choir, a long sermon",
+                    "sources": [
+                      "ct-china-worship"
+                    ]
+                  },
+                  {
+                    "text": "A flat, an office or a farmhouse. Many have split into groups of 10 to 20",
+                    "sources": [
+                      "od-china"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Why people choose it",
+                "cells": [
+                  {
+                    "text": "They can meet openly, have a building, and baptise in public",
+                    "sources": [
+                      "ct-china-worship"
+                    ]
+                  },
+                  {
+                    "text": "They want to worship and share their faith without the Party looking on",
+                    "sources": [
+                      "ct-china-house"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "What it costs",
+                "cells": [
+                  {
+                    "text": "Limits on what may be taught and where, and officials who take part in church affairs",
+                    "sources": [
+                      "ct-china-worship",
+                      "od-china"
+                    ]
+                  },
+                  {
+                    "text": "The risk of raids and arrest, greater in some places and years than in others",
+                    "sources": [
+                      "od-china",
+                      "ct-china-house"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "How many Christians are there?",
+          "chart": {
+            "title": "What Chinese adults told researchers, 2018",
+            "unit": "%",
+            "rows": [
+              [
+                "Say that Christianity is their religion",
+                2
+              ],
+              [
+                "Believe in the Christian God and no other gods",
+                3
+              ],
+              [
+                "Believe in the Christian God, perhaps with others",
+                7
+              ],
+              [
+                "Have any tie to Christianity at all",
+                8
+              ]
+            ],
+            "source": "pew-china-christianity"
+          },
+          "passages": [
+            {
+              "text": "It depends on the question, and on who is brave enough to answer it. Party members are not allowed to have a religion. Many others would rather not tell a stranger.",
+              "sources": [
+                "pew-china-christianity"
+              ]
+            },
+            {
+              "text": "Pew, which relies on surveys, says 25.7 million in 2020, or 1.8% of the people. Open Doors, which works with churches, says 96.7 million. We show both, because we cannot tell you which is right.",
+              "sources": [
+                "pew-composition",
+                "od-china"
+              ]
+            },
+            {
+              "text": "Has the growth stopped? In surveys the share of Christians has been flat since 2010. That may be the truth. Or people may have grown more careful about what they say.",
+              "sources": [
+                "pew-china-christianity"
+              ]
+            },
+            {
+              "text": "There is no doubt about the longer story. In 1949 China had about 700,000 Protestants, by the World Council of Churches’ figure, or perhaps a million. By any count there are many times more today.",
+              "sources": [
+                "wcc-china",
+                "ct-china-house"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

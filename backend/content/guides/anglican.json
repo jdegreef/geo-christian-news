@@ -8,6 +8,73 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "Anglican churches"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "In the British Isles. The Church of England left Rome in the 1500s",
+                    "sources": [
+                      "wcc-anglican-family",
+                      "pew-traditions-2011"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "Usually put at about 85 million",
+                    "sources": [
+                      "ru-gafcon"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "Bishops. The Archbishop of Canterbury has been the focus of unity, which some now dispute",
+                    "sources": [
+                      "wcc-anglican-family",
+                      "cd-gafcon"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Main service",
+                "cells": [
+                  {
+                    "text": "Holy communion, with words from a prayer book",
+                    "sources": [
+                      "wcc-anglican-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Sacraments",
+                "cells": [
+                  {
+                    "text": "Two from Christ himself, baptism and communion. Other rites, such as marriage, are called sacramental",
+                    "sources": [
+                      "wcc-anglican-family"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What Anglicans believe",
           "passages": [
             {
@@ -44,6 +111,45 @@
           ]
         },
         {
+          "title": "One prayer book, three Sundays",
+          "passages": [
+            {
+              "name": "Lagos",
+              "when": "Nigeria",
+              "photo": "nigeria/lagos-cathedral-choir",
+              "text": "A writer described the Cathedral Church of Christ in 2008. The day started at 7:15 with communion, and no choir. At 9:15 the choir sang morning prayer, while the children had a church of their own. In the evening there was evensong, or hymns for everyone.",
+              "sources": [
+                "diapason-lagos-choir"
+              ]
+            },
+            {
+              "name": "Sydney",
+              "when": "Australia",
+              "photo": "australia/sydney-saint-james-choir",
+              "text": "At Saint James’ the choir sings the ten o’clock communion. The words come from Australia’s modern prayer book, but other services keep the old one.",
+              "sources": [
+                "sjks-services"
+              ]
+            },
+            {
+              "name": "Arusha",
+              "when": "Tanzania",
+              "photo": "tanzania/arusha-christ-church-cathedral",
+              "text": "The service has the same shape as the others, but it is full of choirs and dancing. You can enjoy the dance even if you know no Swahili, said one of the choir leaders.",
+              "sources": [
+                "wcc-arusha-worship"
+              ]
+            },
+            {
+              "name": "If you visit",
+              "text": "You will be handed a book or a sheet with all the words, and told when to stand. Most Anglican churches welcome any baptised Christian to communion.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
           "title": "Where they came from",
           "photo": "archive/thomas-cranmer",
           "passages": [
@@ -72,7 +178,31 @@
                 "ru-gafcon"
               ]
             }
-          ]
+          ],
+          "map": {
+            "title": "Some countries with an Anglican church in the World Council of Churches",
+            "source": "wcc-anglican-family",
+            "countries": [
+              "united-kingdom",
+              "ireland",
+              "united-states",
+              "canada",
+              "australia",
+              "new-zealand",
+              "nigeria",
+              "uganda",
+              "kenya",
+              "tanzania",
+              "rwanda",
+              "burundi",
+              "south-sudan",
+              "sudan",
+              "japan",
+              "south-korea",
+              "philippines",
+              "brazil"
+            ]
+          }
         },
         {
           "title": "A family under strain",

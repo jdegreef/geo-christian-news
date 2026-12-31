@@ -8,6 +8,133 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "Began",
+              "In worship",
+              "Known for"
+            ],
+            "rows": [
+              {
+                "name": "Moravians",
+                "cells": [
+                  {
+                    "text": "Bohemia, 1457",
+                    "sources": [
+                      "wcc-moravian-family"
+                    ]
+                  },
+                  {
+                    "text": "Singing, and a simple shared meal called the love feast",
+                    "sources": [
+                      "chi-moravian-glossary"
+                    ]
+                  },
+                  {
+                    "text": "Sending missionaries early, and far",
+                    "sources": [
+                      "wcc-moravian-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Mennonites",
+                "cells": [
+                  {
+                    "text": "The Anabaptists of the 1500s",
+                    "sources": [
+                      "wcc-moravian-family"
+                    ]
+                  },
+                  {
+                    "text": "Baptism for those who choose it",
+                    "sources": [
+                      "wcc-moravian-family"
+                    ]
+                  },
+                  {
+                    "text": "Refusing violence",
+                    "sources": [
+                      "wcc-moravian-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Quakers",
+                "cells": [
+                  {
+                    "text": "North-west England, 1652",
+                    "sources": [
+                      "wcc-moravian-family"
+                    ]
+                  },
+                  {
+                    "text": "Silence in some meetings, a pastor in others",
+                    "sources": [
+                      "wcc-moravian-family"
+                    ]
+                  },
+                  {
+                    "text": "Peace work, and a Nobel prize in 1947",
+                    "sources": [
+                      "wcc-moravian-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Adventists",
+                "cells": [
+                  {
+                    "text": "United States, organised in 1863",
+                    "sources": [
+                      "wcc-adventist-family"
+                    ]
+                  },
+                  {
+                    "text": "Saturday, not Sunday",
+                    "sources": [
+                      "wcc-adventist-family"
+                    ]
+                  },
+                  {
+                    "text": "More than 6,000 schools, and hospitals",
+                    "sources": [
+                      "wcc-adventist-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Salvation Army",
+                "cells": [
+                  {
+                    "text": "London, 1865",
+                    "sources": [
+                      "wcc-salvation-army-family"
+                    ]
+                  },
+                  {
+                    "text": "Hymns to popular tunes",
+                    "sources": [
+                      "ct-william-booth"
+                    ]
+                  },
+                  {
+                    "text": "Uniforms, and help for people in need",
+                    "sources": [
+                      "wcc-salvation-army-family"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "Moravians",
           "photo": "archive/herrnhut-hall",
           "passages": [
@@ -84,6 +211,43 @@
               "text": "William and Catherine Booth began their mission in London in 1865. It took the name Salvation Army, with uniforms and ranks, in 1878. Preaching and practical help for people in poverty go together, and women have been able to hold every rank from the earliest days.",
               "sources": [
                 "wcc-salvation-army-family"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A meal and a basin of water",
+          "passages": [
+            {
+              "text": "Several small families keep customs that others have let go.",
+              "sources": [
+                "own-advice"
+              ]
+            },
+            {
+              "name": "The love feast",
+              "when": "Moravians",
+              "text": "On 13 August 1727 the quarrelling people of Herrnhut made peace in church, and did not want to go home. Count Zinzendorf had food sent round so that they could stay together. Moravians went on holding love feasts, often with only fresh bread and coffee.",
+              "sources": [
+                "chi-moravian-glossary",
+                "wcc-moravian-family"
+              ]
+            },
+            {
+              "name": "Washing feet",
+              "when": "Brethren",
+              "text": "The Church of the Brethren keeps its love feast about twice a year. People tie on a towel, kneel, and wash one another’s feet, as Jesus did. Then they eat a meal and share communion. In some churches it is silent, but in most there is talk and laughter.",
+              "sources": [
+                "chi-love-feast"
+              ]
+            },
+            {
+              "name": "Silence",
+              "when": "Quakers",
+              "text": "At the first Quaker meetings there was no minister, no baptism, and no bread and wine. People sat in silence until someone felt moved to speak. Some Friends still worship so.",
+              "sources": [
+                "ct-fox",
+                "wcc-moravian-family"
               ]
             }
           ]
