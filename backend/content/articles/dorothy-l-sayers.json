@@ -99,7 +99,14 @@
           "title": "Good tables",
           "passages": [
             {
-              "text": "The church tells a carpenter not to get drunk and to come on Sundays, she wrote. What it should tell him is that the first thing his faith asks of him is to make good tables. People are most themselves, she believed, when they are making something.",
+              "text": "The church tells a carpenter not to get drunk and to come on Sundays, she wrote. What it should tell him is that the first thing his faith asks of him is to make good tables.",
+              "sources": [
+                "ct-sayers"
+              ]
+            },
+            {
+              "text": "Man is never truly himself except when he is actively creating something.",
+              "quoted": "Dorothy L. Sayers",
               "sources": [
                 "ct-sayers"
               ]

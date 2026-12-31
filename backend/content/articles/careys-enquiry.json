@@ -1,0 +1,120 @@
+{
+  "kind": "document",
+  "year": 1792,
+  "countries": [
+    "united-kingdom",
+    "india"
+  ],
+  "tradition": "baptist",
+  "photo": "archive/carey-with-pandit",
+  "languages": {
+    "en": {
+      "title": "Carey’s Enquiry",
+      "summary": "The short book of 1792 in which a village shoemaker and pastor argued that Christians must take the gospel to the whole world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Published",
+          "text": "1792",
+          "sources": [
+            "ct-carey"
+          ]
+        },
+        {
+          "label": "Author",
+          "text": "William Carey",
+          "sources": [
+            "chi-carey-inquiry"
+          ]
+        },
+        {
+          "label": "About",
+          "text": "The duty of Christians to take the gospel to every nation",
+          "sources": [
+            "chi-carey-inquiry"
+          ]
+        },
+        {
+          "label": "Led to",
+          "text": "The Baptist Missionary Society",
+          "sources": [
+            "ct-carey"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The question",
+          "passages": [
+            {
+              "text": "Many Protestants thought that Jesus’ command to go to all nations had been meant for the first apostles, and was finished. Carey answered them one step at a time. If the command to teach is over, so is the command to baptise. And so is the promise that comes with it, that Jesus will be with his people always.",
+              "sources": [
+                "chi-carey-inquiry"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "No more excuses",
+          "passages": [
+            {
+              "text": "Others said that there was enough to do at home. Carey agreed that there was. But people in Britain had churches, ministers and Bibles, he said, and others had none of these.",
+              "sources": [
+                "chi-carey-inquiry"
+              ]
+            },
+            {
+              "text": "It only requires that we should have as much love to the souls of our fellow-creatures, and fellow sinners, as they have for the profits arising from a few otter-skins",
+              "quoted": "William Carey, comparing missionaries with traders",
+              "sources": [
+                "chi-carey-inquiry"
+              ]
+            },
+            {
+              "text": "Merchants crossed the world, lived hard and learned strange languages for the sake of trade. So distance, danger and language could not be the real reason why Christians stayed at home.",
+              "sources": [
+                "chi-carey-inquiry"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Pray, and do something",
+          "passages": [
+            {
+              "text": "We must not be contented however with praying, without exerting ourselves in the use of means for the obtaining of those things we pray for.",
+              "quoted": "William Carey",
+              "sources": [
+                "chi-carey-inquiry"
+              ]
+            },
+            {
+              "text": "Prayer comes first in his plan, because it is the one thing in which Christians of every church can join. Then comes a society with a committee, careful choice of people, and money. Anyone could give a penny a week.",
+              "sources": [
+                "chi-carey-inquiry"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Reading it now",
+          "passages": [
+            {
+              "text": "Carey’s words for other peoples are those of his time. He calls them savage and barbarous. In the same pages he says that the hatred met by Europeans was often their own fault, because of how they behaved.",
+              "sources": [
+                "chi-carey-inquiry"
+              ]
+            },
+            {
+              "text": "He wanted each church to start its own society, not because he liked division but because there was room enough for all. William Carey sailed for India the next year.",
+              "sources": [
+                "chi-carey-inquiry",
+                "ct-carey"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

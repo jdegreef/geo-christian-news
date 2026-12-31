@@ -1,0 +1,145 @@
+{
+  "kind": "document",
+  "year": 95,
+  "countries": [],
+  "photo": "archive/didache-first-lines",
+  "languages": {
+    "en": {
+      "title": "The Didache",
+      "names": [
+        "Didache",
+        "Teaching of the Twelve Apostles"
+      ],
+      "summary": "A short handbook for churches, among the oldest Christian writings outside the Bible. It tells ordinary believers how to baptise, pray, fast and share a meal.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "What it is",
+          "text": "A handbook for church life",
+          "sources": [
+            "chi-didache"
+          ]
+        },
+        {
+          "label": "Written",
+          "text": "Around the end of the first century. Some put it later",
+          "sources": [
+            "chi-early-texts",
+            "chi-didache"
+          ]
+        },
+        {
+          "label": "Author",
+          "text": "Unknown",
+          "sources": [
+            "chi-early-texts"
+          ]
+        },
+        {
+          "label": "Name",
+          "text": "From the Greek for “teaching”",
+          "sources": [
+            "chi-didache"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Two ways",
+          "passages": [
+            {
+              "text": "The Didache opens with a choice between a way of life and a way of death. Each comes with a list of what the people on it do. New believers seem to have learned this before they were baptised, which would make it one of the first courses in the faith.",
+              "sources": [
+                "chi-early-texts",
+                "chi-didache"
+              ]
+            },
+            {
+              "text": "After that it turns to practical matters: baptism, fasting, Communion, visiting teachers, and how to live while waiting for Jesus to return.",
+              "sources": [
+                "chi-didache"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How to baptise",
+          "passages": [
+            {
+              "text": "If you do not have running water, then baptize in still water. The water should be cold, but if you do not have cold water, then use warm. If you have neither, then just pour water on the head three times in the name of the Father, the Son and the Holy Spirit.",
+              "quoted": "The Didache, on baptism",
+              "sources": [
+                "chi-didache"
+              ]
+            },
+            {
+              "text": "This is a church that cares about doing things well, and also knows that not every town has a river. Christians still disagree about how much water baptism needs. This is one of the oldest answers we have.",
+              "sources": [
+                "chi-didache"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A prayer over the bread",
+          "passages": [
+            {
+              "text": "As this broken bread was scattered upon the mountains and being gathered together became one, so may your Church be gathered together from the ends of the earth into your kingdom",
+              "quoted": "The Didache, on giving thanks for the bread",
+              "sources": [
+                "chi-didache"
+              ]
+            },
+            {
+              "text": "The grain grew on many hills and became one loaf. The prayer asks that Christians in many places may become one people in the same way. Believers are also told to say the Lord’s Prayer three times a day, and to fast on Wednesdays and Fridays.",
+              "sources": [
+                "chi-didache"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Spotting a fraud",
+          "passages": [
+            {
+              "text": "Preachers travelled from town to town, and some of them lived off the churches they visited. The Didache tells people to welcome each one as they would the Lord, and then gives them some blunt tests.",
+              "sources": [
+                "chi-didache"
+              ]
+            },
+            {
+              "text": "But he must not stay more than one day, or two if necessary: but if he stays three days, he is a false prophet. When an apostle leaves you, give him nothing except bread until he finds shelter. If he asks for money, he is a false prophet.",
+              "quoted": "The Didache, on visiting apostles",
+              "sources": [
+                "chi-didache"
+              ]
+            },
+            {
+              "text": "Teaching the truth is not enough. A prophet who does not do what he teaches is false too. A visitor who wants to settle down should work for his bread.",
+              "sources": [
+                "chi-didache"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why it is not in the Bible",
+          "passages": [
+            {
+              "text": "Some early Christians thought that the Didache was inspired by God. When the church settled which books belong in the New Testament, it left this one out.",
+              "sources": [
+                "chi-didache"
+              ]
+            },
+            {
+              "text": "It is still precious to historians. Most early Christian writing deals with great questions of belief. This shows an ordinary church on an ordinary Sunday: people meet, own up to their sins, make peace with one another, and break bread.",
+              "sources": [
+                "chi-didache"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

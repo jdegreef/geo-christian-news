@@ -1,0 +1,142 @@
+{
+  "kind": "person",
+  "year": 1829,
+  "countries": [
+    "south-africa"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/tiyo-soga",
+  "languages": {
+    "en": {
+      "title": "Tiyo Soga",
+      "names": [],
+      "summary": "The first Xhosa man to be ordained a minister. He gave his people hymns, a Pilgrim’s Progress and pride in being African.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1829",
+          "sources": [
+            "dacb-soga-b"
+          ]
+        },
+        {
+          "label": "Died",
+          "text": "August 1871",
+          "sources": [
+            "dacb-soga-b",
+            "dacb-soga-e"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Hymns and translations into Xhosa",
+          "sources": [
+            "dacb-soga-e",
+            "dacb-soga-c"
+          ]
+        },
+        {
+          "label": "Married",
+          "text": "Janet Burnside, from Scotland",
+          "sources": [
+            "dacb-soga-b"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A mother’s choice",
+          "passages": [
+            {
+              "text": "Tiyo Soga’s father was a councillor to the Xhosa chief Ngqika. He had eight wives. Tiyo’s mother, Nosuthu, became a Christian, asked to be released from the marriage, and took her son to a mission. His father had once been sent by the chief to hear what Ntsikana was preaching.",
+              "sources": [
+                "dacb-soga-b"
+              ]
+            },
+            {
+              "text": "War closed his school in 1846. He studied at night by the light of a wood fire that his mother lit. When the head of the school went home to Scotland, he offered to take Tiyo along and pay for it himself.",
+              "sources": [
+                "dacb-soga-b"
+              ]
+            },
+            {
+              "text": "My son belongs to God; wherever he goes God is with him … he is as much in God’s care in Scotland as he is here with me",
+              "quoted": "Nosuthu, letting her son go",
+              "sources": [
+                "dacb-soga-b"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Between two wars",
+          "passages": [
+            {
+              "text": "He was baptised in Scotland in 1848 and came home to teach. Some families took their children out of his school, because he had not been circumcised and so did not count as a man. On Christmas Day 1850, in another war, the mission was burned down and he barely escaped.",
+              "sources": [
+                "dacb-soga-b"
+              ]
+            },
+            {
+              "text": "He would not join the chief’s side, and he turned down a job with the government. He went back to Glasgow to study, so that he could “learn better how to preach Christ”. He was ordained in December 1856.",
+              "sources": [
+                "dacb-soga-b",
+                "dacb-soga-e"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Married in a divided land",
+          "passages": [
+            {
+              "text": "He married Janet Burnside, a Scot, and they sailed to South Africa in 1857. People in Port Elizabeth stared at a Black man with a white woman on his arm. White people accused him of trying to be an Englishman, and many Xhosa did not trust him either.",
+              "sources": [
+                "dacb-soga-b",
+                "dacb-soga-c"
+              ]
+            },
+            {
+              "text": "The country was starving when they arrived. That year many Xhosa had killed their cattle. He began a mission at Emgwali, among his own people, and travelled widely from there.",
+              "sources": [
+                "dacb-soga-b"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Words for his people",
+          "passages": [
+            {
+              "text": "He put the first part of John Bunyan’s Pilgrim’s Progress into Xhosa, helped to revise the Xhosa Bible, and translated most of the New Testament himself. He also wrote down Xhosa proverbs, fables and customs, so that they would not be lost. His hymns are still sung.",
+              "sources": [
+                "dacb-soga-e",
+                "dacb-soga-c"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What he told his sons",
+          "passages": [
+            {
+              "text": "He was often ill, with tuberculosis, and his last posting was too much for him. He died in the arms of a friend, with his mother beside him. He was about 42.",
+              "sources": [
+                "dacb-soga-b",
+                "dacb-soga-e"
+              ]
+            },
+            {
+              "text": "He told his sons never to be ashamed of their African blood, which was as good as any. They should be proud of their Scottish mother too. One became a doctor and missionary, one a historian, one a journalist and one a vet.",
+              "sources": [
+                "dacb-soga-b",
+                "dacb-soga-e"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

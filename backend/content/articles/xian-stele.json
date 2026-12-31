@@ -1,0 +1,128 @@
+{
+  "kind": "document",
+  "year": 781,
+  "countries": [
+    "china"
+  ],
+  "tradition": "church-of-the-east",
+  "photo": "china/xian-church-stone",
+  "languages": {
+    "en": {
+      "title": "The Xi’an stele",
+      "names": [
+        "Xi’an stele",
+        "Nestorian stele"
+      ],
+      "summary": "A tall stone, carved in 781, that tells how Christians reached China in 635. It lay buried for centuries.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Set up",
+          "text": "781",
+          "sources": [
+            "ct-xian-stele"
+          ]
+        },
+        {
+          "label": "Written by",
+          "text": "Adam, a missionary from Persia",
+          "sources": [
+            "ct-xian-stele"
+          ]
+        },
+        {
+          "label": "Languages",
+          "text": "Chinese, with some Syriac",
+          "sources": [
+            "ct-xian-stele"
+          ]
+        },
+        {
+          "label": "Found again",
+          "text": "1623",
+          "sources": [
+            "ct-xian-stele"
+          ]
+        },
+        {
+          "label": "Now in",
+          "text": "The Beilin Museum, Xi’an",
+          "sources": [
+            "ct-xian-stele"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A bishop at court",
+          "passages": [
+            {
+              "text": "In 635 a bishop called Alopen arrived in Chang’an, now Xi’an, which was then the capital of China. He belonged to the Church of the East, whose home was in Persia. The emperor Taizong received him, and invited him to translate his scriptures in the palace library.",
+              "sources": [
+                "ct-xian-stele"
+              ]
+            },
+            {
+              "text": "The emperor read them for himself and judged that they were true and good for people to know. Three years later he ordered a church to be built in the city, with 21 monks.",
+              "sources": [
+                "ct-xian-stele"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What the stone says",
+          "passages": [
+            {
+              "text": "The stone was put up in a churchyard almost 150 years later. It has 1,780 Chinese characters. They tell of the Trinity, the birth of Jesus and the kindness of the emperors.",
+              "sources": [
+                "ct-xian-stele"
+              ]
+            },
+            {
+              "text": "hid his glory and came to this world, humbling himself as a man",
+              "quoted": "The stele, on the Messiah",
+              "sources": [
+                "ct-xian-stele"
+              ]
+            },
+            {
+              "text": "It borrows many words from the religions that Chinese people knew. Churches are called temples and clergy are called monks. The Holy Spirit is a clean wind. Many Christians have defended this. Others say that the message was watered down.",
+              "sources": [
+                "ct-xian-stele"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Lost",
+          "passages": [
+            {
+              "text": "In 845 another emperor set out to destroy Buddhism, and banned other foreign religions with it. Christianity had been in China for 210 years, and it vanished. It had depended on the court and had not reached many ordinary people. The stone was buried.",
+              "sources": [
+                "ct-xian-stele"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Found",
+          "passages": [
+            {
+              "text": "In 1623 workmen digging outside Xi’an struck it. A Chinese Christian saw what it was and sent a copy to Li Zhizao, a government minister who had become a Christian through Matteo Ricci. Li published it.",
+              "sources": [
+                "ct-xian-stele"
+              ]
+            },
+            {
+              "text": "It changed the story. Christianity had not come to China for the first time with Europeans in the 1500s. In the early 1900s a Danish adventurer tried to buy the stone and take it to London. The government stopped him, and he left with a copy.",
+              "sources": [
+                "ct-xian-stele"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -83,7 +83,14 @@
           "title": "A Bible with notes in it",
           "passages": [
             {
-              "text": "At 48 Bach bought Luther’s Bible in three volumes, with a commentary, and he wrote in it. He corrected mistakes and underlined verses. Beside a passage about music in the temple he noted that where music is played with reverence, God is always present in his grace.",
+              "text": "At 48 Bach bought Luther’s Bible in three volumes, with a commentary, and he wrote in it. He corrected mistakes and underlined verses. Beside a passage about music in the temple he added a thought of his own.",
+              "sources": [
+                "ct-bach-life"
+              ]
+            },
+            {
+              "text": "At a reverent performance of music, God is always at hand with his gracious presence.",
+              "quoted": "Johann Sebastian Bach, a note in his Bible",
               "sources": [
                 "ct-bach-life"
               ]

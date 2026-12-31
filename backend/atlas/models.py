@@ -563,6 +563,7 @@ class Article(models.Model):
         CITY = "city", "City"
         BUILDING = "building", "Church building"
         SUNDAY = "sunday", "A Sunday with one church"
+        DOCUMENT = "document", "Original document"
 
     key = models.SlugField()
     language = models.CharField(max_length=10)
@@ -645,6 +646,11 @@ class ArticlePassage(models.Model):
     section = models.ForeignKey(ArticleSection, on_delete=models.CASCADE, related_name="passages")
     order = models.PositiveSmallIntegerField()
     text = models.TextField()
+    quoted = models.CharField(
+        max_length=200,
+        blank=True,
+        help_text="If the text is someone's own words, who said it, or where in a document it is.",
+    )
     source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="article_passages")
     also = models.ManyToManyField(Source, blank=True, related_name="also_article_passages")
 

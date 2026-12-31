@@ -1,0 +1,172 @@
+{
+  "kind": "person",
+  "year": 1917,
+  "countries": [
+    "el-salvador"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/oscar-romero-tomb",
+  "languages": {
+    "en": {
+      "title": "Oscar Romero",
+      "names": [
+        "Óscar Romero",
+        "Archbishop Romero"
+      ],
+      "summary": "The quiet archbishop of San Salvador who became the voice of the poor. He was shot at the altar in 1980.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Born",
+          "text": "1917",
+          "sources": [
+            "vn-romero-saint"
+          ]
+        },
+        {
+          "label": "Ordained",
+          "text": "1942, in Rome",
+          "sources": [
+            "vn-romero-saint"
+          ]
+        },
+        {
+          "label": "Archbishop of San Salvador",
+          "text": "1977 to 1980",
+          "sources": [
+            "vn-romero-saint",
+            "vn-romero"
+          ]
+        },
+        {
+          "label": "Killed",
+          "text": "24 March 1980",
+          "sources": [
+            "vn-romero"
+          ]
+        },
+        {
+          "label": "Declared a saint",
+          "text": "14 October 2018",
+          "sources": [
+            "vn-romero"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A safe choice",
+          "passages": [
+            {
+              "text": "Romero learned to be a carpenter, but at 13 he said that he wanted to be a priest. He was studious and shy. When he became archbishop in 1977, people with power were pleased. They expected no trouble from him.",
+              "sources": [
+                "vn-romero-saint"
+              ]
+            },
+            {
+              "text": "El Salvador was breaking apart. A few families held the wealth and most people had no land. Death squads kept it that way.",
+              "sources": [
+                "vn-romero",
+                "vn-romero-saint"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Three weeks later",
+          "passages": [
+            {
+              "text": "He had been archbishop for three weeks when his friend Rutilio Grande, a priest who worked with poor farm workers, was murdered together with an old man and a boy.",
+              "sources": [
+                "vn-romero-saint"
+              ]
+            },
+            {
+              "text": "When I looked at Rutilio lying there dead, I thought… I, too, have to walk the same path.",
+              "quoted": "Oscar Romero",
+              "sources": [
+                "vn-romero-saint"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A voice on the radio",
+          "passages": [
+            {
+              "text": "Every week he preached on the radio, and read out who had been taken, tortured or killed. No other programme in the country had so many listeners. He spoke against the government and against the guerrillas too, and against the United States for sending weapons.",
+              "sources": [
+                "vn-romero-saint"
+              ]
+            },
+            {
+              "text": "Five more of his priests were killed while he was archbishop. Some of his fellow bishops turned against him. Pope Paul VI stood by him.",
+              "sources": [
+                "vn-romero",
+                "vn-romero-2018"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The last sermon",
+          "passages": [
+            {
+              "text": "On 23 March 1980 he spoke directly to the soldiers. Most of them were baptised, so he was their pastor too.",
+              "sources": [
+                "vn-romero-saint"
+              ]
+            },
+            {
+              "text": "No soldier is obliged to obey an order contrary to the law of God",
+              "quoted": "Oscar Romero, 23 March 1980",
+              "sources": [
+                "vn-romero-saint"
+              ]
+            },
+            {
+              "text": "In the name of God, he told them, stop the repression. The next evening he said Mass in the chapel of the hospital where he lived. He had just preached about the grain of wheat that dies and bears fruit. A gunman fired once from the door.",
+              "sources": [
+                "vn-romero-saint",
+                "vn-romero",
+                "vn-romero-2018"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "After his death",
+          "passages": [
+            {
+              "text": "The civil war went on for twelve years, and more than 75,000 people died.",
+              "sources": [
+                "vn-romero"
+              ]
+            },
+            {
+              "text": "For years some in his own church opposed making him a saint. They feared that it would look like approval of liberation theology. Pope Francis said that Romero had gone on being a martyr after his death, because of what was said about him, even by priests and bishops.",
+              "sources": [
+                "vn-romero-2018",
+                "vatican-romero-2015"
+              ]
+            },
+            {
+              "text": "Giving one’s life does not only mean being killed",
+              "quoted": "Oscar Romero, quoted by Pope Francis",
+              "sources": [
+                "vatican-romero-2015"
+              ]
+            },
+            {
+              "text": "Francis declared him a saint in 2018, wearing the belt that Romero had on when he was shot. It was stained with his blood. Many other churches honour him too.",
+              "sources": [
+                "vn-romero",
+                "vn-romero-2018"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

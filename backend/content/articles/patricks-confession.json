@@ -1,0 +1,145 @@
+{
+  "kind": "document",
+  "year": 460,
+  "countries": [
+    "ireland"
+  ],
+  "photo": "archive/patrick-preaching",
+  "languages": {
+    "en": {
+      "title": "Patrick’s Confession",
+      "names": [
+        "Confession of Saint Patrick"
+      ],
+      "summary": "The life story of Saint Patrick in his own words: a slave, a runaway, and a bishop who went back to the people who had captured him.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Written",
+          "text": "In the 400s, near the end of his life",
+          "sources": [
+            "chi-patrick"
+          ]
+        },
+        {
+          "label": "Author",
+          "text": "Patrick, bishop in Ireland",
+          "sources": [
+            "chi-patrick"
+          ]
+        },
+        {
+          "label": "Kind of writing",
+          "text": "A defence of his work, and a prayer of thanks",
+          "sources": [
+            "chi-patrick"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "How it begins",
+          "passages": [
+            {
+              "text": "I am Patrick, a sinner, unlearned, the least of all the faithful, and utterly despised by many.",
+              "quoted": "Patrick’s Confession, the opening",
+              "sources": [
+                "chi-patrick"
+              ]
+            },
+            {
+              "text": "It is not how great men usually began their life stories. Patrick was writing to answer people who thought him unfit. He does not say that they are wrong about his learning. He says that God used him anyway.",
+              "sources": [
+                "chi-patrick"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Praying in the snow",
+          "passages": [
+            {
+              "text": "He was about 16 when raiders took him from Britain to Ireland as a slave. He had not cared about God. Out with the sheep, that changed.",
+              "sources": [
+                "chi-patrick"
+              ]
+            },
+            {
+              "text": "I used to get up for prayer before daylight, through snow, through frost, through rain, and I felt no harm",
+              "quoted": "Patrick, on his years as a slave",
+              "sources": [
+                "chi-patrick"
+              ]
+            },
+            {
+              "text": "One night, in his sleep, he heard a voice telling him that his ship was ready. It was perhaps 200 miles off. He ran away and found it.",
+              "sources": [
+                "chi-patrick"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The voice of the Irish",
+          "passages": [
+            {
+              "text": "Back with his family in Britain, he had a dream of a man who came from Ireland with countless letters. He took one and began to read, and seemed to hear a crowd of people calling with one voice.",
+              "sources": [
+                "chi-patrick"
+              ]
+            },
+            {
+              "text": "We ask thee, boy, come and walk among us once more.",
+              "quoted": "What Patrick heard in his dream",
+              "sources": [
+                "chi-patrick"
+              ]
+            },
+            {
+              "text": "He was so moved that he could not read on. After many years, he says, God gave the Irish what they had cried for.",
+              "sources": [
+                "chi-patrick"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The women who suffered most",
+          "passages": [
+            {
+              "text": "Patrick is proud of those who came to faith, and above all of the women. Many of them followed Christ against their parents’ will. He knew what slavery was, and he saves his strongest words for those who were still in it.",
+              "sources": [
+                "chi-patrick"
+              ]
+            },
+            {
+              "text": "But the Lord gave His grace to many of His maidens; for, though they are forbidden to do so, they follow Him bravely.",
+              "quoted": "Patrick, on women in slavery",
+              "sources": [
+                "chi-patrick"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How it ends",
+          "passages": [
+            {
+              "text": "He longed to see his home and his friends again, but believed that he was bound to stay. He asks that nobody give him the credit for anything he did. It was the gift of God.",
+              "sources": [
+                "chi-patrick"
+              ]
+            },
+            {
+              "text": "This is my confession before I die.",
+              "quoted": "Patrick’s Confession, the last line",
+              "sources": [
+                "chi-patrick"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

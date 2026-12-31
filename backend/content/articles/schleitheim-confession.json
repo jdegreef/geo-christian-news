@@ -1,0 +1,131 @@
+{
+  "kind": "document",
+  "year": 1527,
+  "countries": [
+    "switzerland"
+  ],
+  "photo": "archive/schleitheim-title-page",
+  "languages": {
+    "en": {
+      "title": "The Schleitheim Confession",
+      "names": [
+        "Schleitheim Confession"
+      ],
+      "summary": "Seven articles agreed by hunted Christians in a Swiss village in 1527. Baptism is for believers, the church is apart from the world, and Christians do not use the sword.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Date",
+          "text": "24 February 1527",
+          "sources": [
+            "chi-schleitheim"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "Schleitheim, Switzerland",
+          "sources": [
+            "chi-schleitheim"
+          ]
+        },
+        {
+          "label": "Mainly by",
+          "text": "Michael Sattler, once the prior of a monastery",
+          "sources": [
+            "chi-schleitheim"
+          ]
+        },
+        {
+          "label": "Made by",
+          "text": "The Swiss Brethren, who were Anabaptists",
+          "sources": [
+            "chi-schleitheim"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A movement in danger",
+          "passages": [
+            {
+              "text": "The Anabaptists were only two years old. They were being arrested and killed, and their best teachers were dying. Some of their followers had begun to behave wildly, and some talked of taking up arms. Leaders met in Schleitheim to say what they stood for.",
+              "sources": [
+                "chi-schleitheim"
+              ]
+            },
+            {
+              "text": "They did not try to cover the whole faith. They listed only the points on which they differed from the state churches, or from their own wilder friends.",
+              "sources": [
+                "chi-schleitheim"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Baptism",
+          "passages": [
+            {
+              "text": "Baptism shall be given to all those who have learned repentance and amendment of life, and who believe truly that their sins are taken away by Christ",
+              "quoted": "Article 1, on baptism",
+              "sources": [
+                "chi-schleitheim"
+              ]
+            },
+            {
+              "text": "That ruled out baptising babies, which Catholics, Luther and Zwingli all did.",
+              "sources": [
+                "chi-schleitheim"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The sword",
+          "passages": [
+            {
+              "text": "The government, they said, has the sword from God, to punish the wicked and protect the good. But a follower of Christ may not use it, even to defend others. Nor should a Christian serve as a magistrate or swear an oath.",
+              "sources": [
+                "chi-schleitheim"
+              ]
+            },
+            {
+              "text": "Christ teaches and commands us to learn of him, for He is meek and lowly in heart",
+              "quoted": "Article 6, on the sword",
+              "sources": [
+                "chi-schleitheim"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Apart from the world",
+          "passages": [
+            {
+              "text": "This is the fiercest part. The confession sees only light and darkness, with nothing in between, and tells believers to keep away from the worship of Catholics and Protestants alike. The main tool for keeping the church pure was the ban, which put out members who would not change after two private warnings.",
+              "sources": [
+                "chi-schleitheim"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it cost",
+          "passages": [
+            {
+              "text": "Michael Sattler was caught on his way home, with a copy of the confession on him. He was tortured and burned alive in May 1527. His wife was drowned.",
+              "sources": [
+                "chi-sattler"
+              ]
+            },
+            {
+              "text": "The confession outlived them. It is the first clear statement of an idea that many churches now take for granted: that a church is a company of people who have chosen to believe, and not everyone who lives in a country.",
+              "sources": [
+                "chi-schleitheim"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

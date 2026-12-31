@@ -538,7 +538,16 @@ export interface Branch {
 /** An article, as a list of articles shows it. */
 export interface ArticleCard extends Titled {
 	kind:
-		'person' | 'church' | 'event' | 'place' | 'bible' | 'society' | 'city' | 'building' | 'sunday';
+		| 'person'
+		| 'church'
+		| 'event'
+		| 'place'
+		| 'bible'
+		| 'society'
+		| 'city'
+		| 'building'
+		| 'sunday'
+		| 'document';
 	summary: string;
 	/** Search engines may list the page. */
 	finished: boolean;
@@ -561,7 +570,12 @@ export interface Article extends Omit<PlacedArticle, 'tradition'> {
 	tradition: Titled | null;
 	/** Those it names who have an article of their own. */
 	people: Titled[];
-	sections: { title: string; photo: Photo | null; passages: Passage[] }[];
+	sections: {
+		title: string;
+		photo: Photo | null;
+		/** One that is someone's own words says in `quoted` who said it, or where it stands. */
+		passages: (Passage & { quoted: string })[];
+	}[];
 	/** Every page that mentions it. */
 	linked_from: {
 		articles: Titled[];

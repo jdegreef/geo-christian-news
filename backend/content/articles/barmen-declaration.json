@@ -1,5 +1,5 @@
 {
-  "kind": "event",
+  "kind": "document",
   "year": 1934,
   "countries": [
     "germany"
@@ -73,6 +73,13 @@
               "sources": [
                 "wcc-barmen",
                 "ct-bonhoeffer"
+              ]
+            },
+            {
+              "text": "Jesus Christ, as he is attested to us in Holy Scripture, is the one Word of God whom we have to hear, and whom we have to trust and obey in life and in death.",
+              "quoted": "Barmen Declaration, first article",
+              "sources": [
+                "ct-barmen"
               ]
             },
             {

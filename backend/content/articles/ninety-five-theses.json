@@ -1,0 +1,130 @@
+{
+  "kind": "document",
+  "year": 1517,
+  "countries": [
+    "germany"
+  ],
+  "tradition": "lutheran",
+  "photo": "archive/ninety-five-theses-1517",
+  "languages": {
+    "en": {
+      "title": "The Ninety-five Theses",
+      "names": [
+        "Ninety-five Theses",
+        "95 Theses",
+        "95 theses",
+        "Ninety-Five Theses"
+      ],
+      "summary": "Points for a debate about indulgences, written by Martin Luther in 1517. The debate never took place, and the Reformation did.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Date",
+          "text": "31 October 1517",
+          "sources": [
+            "ct-luther-theses"
+          ]
+        },
+        {
+          "label": "Author",
+          "text": "Martin Luther",
+          "sources": [
+            "chi-theses"
+          ]
+        },
+        {
+          "label": "Language",
+          "text": "Latin, soon translated into German",
+          "sources": [
+            "chi-theses"
+          ]
+        },
+        {
+          "label": "Official title",
+          "text": "Disputation on the Power and Efficacy of Indulgences",
+          "sources": [
+            "chi-theses"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "An invitation to argue",
+          "passages": [
+            {
+              "text": "Luther was a professor, and this was how professors opened a discussion. He wrote in Latin, for other scholars. No one came to debate. Instead the theses were put into German and passed from hand to hand, and there was uproar.",
+              "sources": [
+                "chi-theses"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The first line",
+          "passages": [
+            {
+              "text": "When our Lord and Master, Jesus Christ, says “Repent ye,” etc., he means that the entire life of the faithful should be a repentance.",
+              "quoted": "Thesis 1",
+              "sources": [
+                "chi-theses"
+              ]
+            },
+            {
+              "text": "An indulgence was a letter that cut short the punishment due for sins. People paid for it. Luther’s point is that turning back to God is not something to be done once and paid for. It lasts a whole life.",
+              "sources": [
+                "chi-theses"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Money in the box",
+          "passages": [
+            {
+              "text": "They preach human folly who pretend that as soon as money in the coffer rings a soul from purgatory springs.",
+              "quoted": "Thesis 27",
+              "sources": [
+                "chi-theses"
+              ]
+            },
+            {
+              "text": "This was aimed at Johann Tetzel, who was selling indulgences. The money was helping to build Saint Peter’s in Rome. Luther still thought that the pope would be on his side if he only knew. The pope, he wrote, would rather sell the church than build it from the savings of the poor.",
+              "sources": [
+                "chi-theses"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The poor come first",
+          "passages": [
+            {
+              "text": "Christians should be taught that whoever sees a person in need and, instead of helping him, uses his money for an indulgence, obtains not an indulgence of the pope but the displeasure of God.",
+              "quoted": "Thesis 45",
+              "sources": [
+                "chi-theses"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Not yet a new church",
+          "passages": [
+            {
+              "text": "Read today, the theses are milder than their fame. Luther did not attack indulgences as such, only the abuse of them. But without fully knowing it, he had pulled at something that held up a good deal else.",
+              "sources": [
+                "chi-theses"
+              ]
+            },
+            {
+              "text": "Within two months Tetzel answered with theses of his own. The pope, he said, stands above the whole church and its councils. The quarrel had moved from money to power, and it did not stop there.",
+              "sources": [
+                "chi-theses"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "kind": "document",
+  "year": 1965,
+  "countries": [
+    "italy"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/paul-vi-at-the-council",
+  "languages": {
+    "en": {
+      "title": "Nostra Aetate",
+      "summary": "The Second Vatican Council’s short statement on other religions. It ended the Catholic Church’s centuries of blaming Jewish people for the death of Jesus.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Date",
+          "text": "28 October 1965",
+          "sources": [
+            "vatican-nostra-milestone"
+          ]
+        },
+        {
+          "label": "Vote",
+          "text": "2,221 for, 88 against",
+          "sources": [
+            "vatican-nostra-milestone"
+          ]
+        },
+        {
+          "label": "Name",
+          "text": "Latin for “in our time”, its first words",
+          "sources": [
+            "vatican-nostra-aetate",
+            "vatican-nostra-milestone"
+          ]
+        },
+        {
+          "label": "Drafting led by",
+          "text": "Cardinal Augustin Bea",
+          "sources": [
+            "vatican-nostra-milestone"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A visit in 1960",
+          "passages": [
+            {
+              "text": "In June 1960 a French Jewish historian, Jules Isaac, came to see Pope John XXIII. He had lost his family at Auschwitz. He had given his life to showing how Christian teaching had fed hatred of Jews, and he asked the pope to act. The pope put the matter before the council.",
+              "sources": [
+                "vn-nostra-60"
+              ]
+            },
+            {
+              "text": "Cardinal Bea said that the question was as old as Christianity, but that the murder of millions of Jews by the Nazis had made it urgent.",
+              "sources": [
+                "vatican-nostra-milestone"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "On the Jewish people",
+          "passages": [
+            {
+              "text": "what happened in His passion cannot be charged against all the Jews, without distinction, then alive, nor against the Jews of today",
+              "quoted": "Nostra Aetate, section 4",
+              "sources": [
+                "vatican-nostra-aetate"
+              ]
+            },
+            {
+              "text": "The council recalled that Jesus, Mary and the apostles were Jews, and that God does not take back his gifts. It condemned hatred of Jews at any time and by anyone.",
+              "sources": [
+                "vatican-nostra-aetate"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "On other religions",
+          "passages": [
+            {
+              "text": "The Catholic Church rejects nothing that is true and holy in these religions.",
+              "quoted": "Nostra Aetate, section 2",
+              "sources": [
+                "vatican-nostra-aetate"
+              ]
+            },
+            {
+              "text": "Hinduism and Buddhism are named with respect. Muslims are said to worship the one God and to honour Jesus as a prophet. The text admits that there have been many quarrels between Christians and Muslims, and asks both to forget the past and work together for justice and peace.",
+              "sources": [
+                "vatican-nostra-aetate"
+              ]
+            },
+            {
+              "text": "It does not say that all religions are the same. The church, it says, must always proclaim Christ as the way, the truth and the life.",
+              "sources": [
+                "vatican-nostra-aetate"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it did",
+          "passages": [
+            {
+              "text": "The first plan had been for a statement about Judaism alone. In the end it covered all religions, and it was the first time that the Catholic Church had given teaching on them in this way.",
+              "sources": [
+                "vatican-nostra-milestone",
+                "vn-nostra-60"
+              ]
+            },
+            {
+              "text": "Sixty years later a French historian who works for friendship between Jews and Christians said that it had changed how the two see each other. He also warned that old prejudices were coming back, even in churches.",
+              "sources": [
+                "vn-nostra-60"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

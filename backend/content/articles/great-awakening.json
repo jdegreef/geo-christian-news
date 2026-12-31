@@ -1,0 +1,129 @@
+{
+  "kind": "event",
+  "year": 1740,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "protestant",
+  "photo": "archive/whitefield-preaching-bolton",
+  "languages": {
+    "en": {
+      "title": "The Great Awakening",
+      "names": [
+        "Great Awakening"
+      ],
+      "summary": "The revival that swept Britain’s American colonies in the 1730s and 1740s, and left American Christianity changed.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "When",
+          "text": "From the 1730s, with its peak in 1740",
+          "sources": [
+            "chi-awakening-1740"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "The British colonies in North America",
+          "sources": [
+            "chi-awakening-1740",
+            "chi-awakening"
+          ]
+        },
+        {
+          "label": "Best known preachers",
+          "text": "George Whitefield, Jonathan Edwards and Gilbert Tennent",
+          "sources": [
+            "chi-awakening-1740",
+            "chi-awakening"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "First sparks",
+          "passages": [
+            {
+              "text": "It began in several places at once. Theodore Frelinghuysen preached to Dutch settlers in New Jersey. William Tennent, from Ireland, trained young preachers in a log house on his farm. People mocked it as the Log College.",
+              "sources": [
+                "chi-awakening-1740",
+                "chi-awakening"
+              ]
+            },
+            {
+              "text": "In 1734 it reached Northampton, Massachusetts, where Jonathan Edwards was pastor. He believed that more than 300 people were converted in half a year.",
+              "sources": [
+                "chi-awakening"
+              ]
+            },
+            {
+              "text": "it was never so full of Love, nor of Joy, and yet so full of distress, as it was then",
+              "quoted": "Jonathan Edwards, on his town in 1735",
+              "sources": [
+                "chi-awakening"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The farmer who ran for his horse",
+          "passages": [
+            {
+              "text": "In the autumn of 1740 George Whitefield preached through New England almost every day for more than a month, to crowds of up to eight thousand. Nathan Cole, a farmer, heard that he would be twelve miles away. He left his field, ran for his horse, and rode off with his wife as if they were running for their lives.",
+              "sources": [
+                "chi-awakening-1740"
+              ]
+            },
+            {
+              "text": "My hearing him preach gave me a heart wound",
+              "quoted": "Nathan Cole, a farmer in Connecticut",
+              "sources": [
+                "chi-awakening-1740"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Old Lights and New Lights",
+          "passages": [
+            {
+              "text": "Not everyone was glad. Some ministers thought that the weeping and shouting were dangerous. Their leader was Charles Chauncy of Boston. Others were carried away and behaved wildly.",
+              "sources": [
+                "chi-awakening"
+              ]
+            },
+            {
+              "text": "“I’m sorry to see you here again,” Chauncy told Whitefield in the street. “And so is the Devil,” said Whitefield.",
+              "sources": [
+                "chi-awakening"
+              ]
+            },
+            {
+              "text": "Edwards took a middle way. Strong feelings prove nothing, he said, but bad behaviour by some does not prove that the whole work is false.",
+              "sources": [
+                "chi-awakening"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What it left",
+          "passages": [
+            {
+              "text": "Most of its leaders were Calvinists in the older churches, but Baptists and Methodists gained the most in the end. American Protestants have looked for revival ever since.",
+              "sources": [
+                "chi-awakening-1740"
+              ]
+            },
+            {
+              "text": "Historians wonder whether people who had learned to question their ministers found it easier, a generation later, to throw off a king.",
+              "sources": [
+                "chi-awakening-1740"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

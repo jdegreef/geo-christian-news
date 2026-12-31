@@ -1,0 +1,142 @@
+{
+  "kind": "event",
+  "year": 1904,
+  "countries": [
+    "united-kingdom"
+  ],
+  "tradition": "protestant",
+  "photo": "archive/moriah-chapel-loughor",
+  "languages": {
+    "en": {
+      "title": "The Welsh Revival",
+      "names": [
+        "Welsh Revival",
+        "Welsh revival"
+      ],
+      "summary": "For about a year from 1904, chapels in Wales were full night after night. News of it stirred Christians in India, Korea and Los Angeles.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "When",
+          "text": "1904 to 1905",
+          "sources": [
+            "chi-welsh-revival"
+          ]
+        },
+        {
+          "label": "Where",
+          "text": "Wales",
+          "sources": [
+            "chi-welsh-revival"
+          ]
+        },
+        {
+          "label": "Best known leader",
+          "text": "Evan Roberts, a former coal miner",
+          "sources": [
+            "chi-welsh-revival",
+            "chi-evan-roberts"
+          ]
+        },
+        {
+          "label": "New believers",
+          "text": "Estimates run from 80,000 to 162,000",
+          "sources": [
+            "chi-welsh-revival"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Florrie Evans stands up",
+          "passages": [
+            {
+              "text": "It did not start with a famous preacher. In February 1904, at a young people’s meeting in New Quay, a girl called Florrie Evans said a few words.",
+              "sources": [
+                "chi-welsh-revival"
+              ]
+            },
+            {
+              "text": "I am not able to say very much today but I love the Lord Jesus with all my heart—he died for me.",
+              "quoted": "Florrie Evans, New Quay, 1904",
+              "sources": [
+                "chi-welsh-revival"
+              ]
+            },
+            {
+              "text": "The room went quiet, and then the whole gathering was stirred. Young people carried it to the churches around them.",
+              "sources": [
+                "chi-welsh-revival"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bend us",
+          "passages": [
+            {
+              "text": "Evan Roberts had gone down the mine at 11 and worked there for twelve years. In September 1904, when he was studying to be a minister, he heard a preacher pray that God would bend them. He fell to his knees and asked God to bend him.",
+              "sources": [
+                "chi-evan-roberts",
+                "chi-welsh-revival"
+              ]
+            },
+            {
+              "text": "He went home to Loughor and asked to speak. Seventeen people stayed to listen. Within two weeks the chapel was packed.",
+              "sources": [
+                "chi-evan-roberts"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Nights without a sermon",
+          "passages": [
+            {
+              "text": "Roberts rarely came with a sermon prepared, and some nights he did not preach at all. Young women sang and told their stories. People prayed aloud, wept and lost track of time. Women took part in public worship more than ever before.",
+              "sources": [
+                "chi-welsh-revival"
+              ]
+            },
+            {
+              "text": "Pubs emptied. In some courts there were no criminal cases to hear, and in one place the police formed a choir. Old debts were paid and old enemies made peace. The stories also say that pit ponies had to be retrained, because the miners had stopped swearing at them.",
+              "sources": [
+                "chi-welsh-revival",
+                "chi-evan-roberts"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Too much for one man",
+          "passages": [
+            {
+              "text": "In Liverpool in 1905 Roberts claimed to have a direct message from God against one of the churches there, and there was an uproar. Even a friendly biographer thought that he had claimed too much. He was exhausted. About a year later he left public life, and he gave himself to prayer.",
+              "sources": [
+                "chi-welsh-revival",
+                "chi-evan-roberts"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Around the world",
+          "passages": [
+            {
+              "text": "The fire spread by newspaper, by letter and by people. Historians trace links from Wales to revivals in India in 1905, Los Angeles in 1906 and Korea in 1907. The one in Los Angeles was the Azusa Street Revival.",
+              "sources": [
+                "chi-welsh-revival"
+              ]
+            },
+            {
+              "text": "Church membership in Wales rose sharply. Many of those converted became ministers and missionaries.",
+              "sources": [
+                "chi-welsh-revival"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

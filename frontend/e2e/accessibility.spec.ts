@@ -8,6 +8,7 @@ const PAGES = [
 	'/articles',
 	'/articles/athanasius-of-alexandria',
 	'/articles/council-of-chalcedon',
+	'/articles/didache',
 	'/bible-translation',
 	'/chart-builder',
 	'/chart-builder?m=pressure&c=nigeria&c=kenya',
