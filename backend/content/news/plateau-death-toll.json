@@ -3,7 +3,10 @@
   "countries": [
     "nigeria"
   ],
-  "topics": ["persecution", "peace"],
+  "topics": [
+    "persecution",
+    "peace"
+  ],
   "date": "2026-12-09",
   "photo": "nigeria/lagos-holy-cross",
   "headline": "How many died in Plateau? Reports differ",
@@ -16,6 +19,10 @@
     {
       "publisher": "EWTN News",
       "url": "https://www.ewtnnews.com/world/africa/nigeria-arrests-7-suspects-in-massacres-of-christian-communities-hundreds-still-at-large"
+    },
+    {
+      "publisher": "Aid to the Church in Need",
+      "url": "https://www.churchinneed.org/nigeria-death-toll-rises-to-134-following-attacks/"
     }
   ]
 }

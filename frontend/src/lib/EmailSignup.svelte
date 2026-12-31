@@ -2,8 +2,16 @@
 	import { enhance } from '$app/forms';
 	import { m } from '#lib/paraglide/messages.js';
 
-	/** `form`: what came of the last try. */
-	let { form }: { form: { email: string; status: number } | null } = $props();
+	/** `form`: what came of the last try. `title`, `intro`: what the reader signs up for. */
+	let {
+		form,
+		title = m.email_title(),
+		intro = m.email_intro()
+	}: {
+		form: { email: string; status: number } | null;
+		title?: string;
+		intro?: string;
+	} = $props();
 	let sending = $state(false);
 
 	const problem = $derived(
@@ -19,8 +27,8 @@
 
 <div class="card">
 	<div>
-		<h2>{m.email_title()}</h2>
-		<p class="muted">{m.email_intro()}</p>
+		<h2>{title}</h2>
+		<p class="muted">{intro}</p>
 	</div>
 	<div role="status">
 		{#if form?.status === 204}<p class="sent">{m.email_check({ email: form.email })}</p>{/if}

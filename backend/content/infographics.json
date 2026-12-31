@@ -1,0 +1,107 @@
+{
+  "nigeria": {
+    "history": ["1842", "1864", "1884", "1930", "1976", "1998"],
+    "facts": ["Nigerian mission agencies count", "Half of Nigeria’s people", "The Christian Health Association of Nigeria"],
+    "note": "Estimates differ."
+  },
+  "ethiopia": {
+    "history": ["300s", "1200s", "1840", "1937", "1959", "2018"],
+    "facts": ["78% of Orthodox Ethiopians say they go", "87% of Orthodox Ethiopians fast", "East Oromo"],
+    "note": "Estimates differ."
+  },
+  "dr-congo": {
+    "history": ["1491", "1624", "1878", "1917", "1921", "1964"],
+    "facts": ["In 2015, 72% of primary pupils", "Protestant and Catholic health networks", "Nearly half of DR Congo’s people"],
+    "note": "Estimates differ."
+  },
+  "kenya": {
+    "history": ["1631", "1844", "1875", "1914", "1937", "1973"],
+    "facts": ["Protestants are Kenya’s largest", "Kenyans trust religious leaders", "Kenya’s two main Christian health networks"]
+  },
+  "ghana": {
+    "history": ["1482", "1766", "1828", "1871", "1914", "1962"],
+    "facts": ["Pentecostals and Charismatics make up 44%", "More than eight in ten Christians in Ghana fast", "Dagaare"]
+  },
+  "united-states": {
+    "history": ["1784", "1816", "1845", "1886", "1950s and 1960s", "2025"],
+    "facts": ["In a 2023-24 survey, 62%", "44% of adults pray", "The Christian share of adults fell"]
+  },
+  "united-kingdom": {
+    "history": ["597", "1530s", "1690", "1700s", "1910", "2021"],
+    "facts": ["In the 2021 census, 46.2%", "In Wales, more people", "Methodists are the fourth"]
+  },
+  "brazil": {
+    "history": ["1500s", "1824", "1891", "1911", "1955", "2007"],
+    "facts": ["In a 2024 survey, 46%", "76% of Brazilian adults pray", "Even among Brazilians with no religion"]
+  },
+  "philippines": {
+    "history": ["1565", "1637", "1872", "1902", "1948", "2015"],
+    "facts": ["In a 2026 survey, 76%", "79% of Filipino adults pray", "Almost half the local churches"]
+  },
+  "india": {
+    "history": ["52", "1653", "1828", "1905", "1947", "1970"],
+    "facts": ["About half of India’s Christians", "77% of Indian Christians pray", "Nagaland had a Christian majority"],
+    "note": "Sources disagree on how many Christians India has."
+  },
+  "south-korea": {
+    "history": ["1784", "1791 to 1866", "1884", "1907", "1919", "1984"],
+    "facts": ["48% of South Koreans had no religion", "Catholics grew from 5%", "Korean churches have sent thousands"]
+  },
+  "mexico": {
+    "history": ["1500s", "1531", "1873", "1930", "1979", "2000"],
+    "facts": ["In the 2020 census, 77.7%", "59% of Mexican adults go", "The Presbyterian Church is the largest"]
+  },
+  "egypt": {
+    "history": ["1st century", "About 294", "328", "642", "1854", "1973"],
+    "facts": ["The Coptic Orthodox Church is the largest", "The Copts are descended", "More than 5,000 monks"],
+    "note": "Open Doors counts about 10.2 million"
+  },
+  "italy": {
+    "history": ["1st century", "529", "1184", "1208", "1929", "2015"],
+    "facts": ["Italy had about 48 million", "13% of people in Italy", "The Waldensian movement began"]
+  },
+  "south-africa": {
+    "history": ["1738", "1799", "1856", "1911", "1984", "1994"],
+    "facts": ["The Zion Christian Church is the largest", "The Northern Cape has the largest", "By 1990"]
+  },
+  "uganda": {
+    "history": ["1877", "1886", "1893", "1935", "1969", "1977"],
+    "facts": ["Within 25 years", "Mengo Hospital", "More than four in ten"]
+  },
+  "indonesia": {
+    "history": ["1546", "1612", "1864", "1930", "1966", "2024"],
+    "facts": ["Indonesia counts Protestants", "The Communion of Churches in Indonesia", "The architect of Jakarta’s"]
+  },
+  "armenia": {
+    "history": ["1st century", "301", "Early 5th century", "451", "1915", "2001"],
+    "facts": ["95% of adults in Armenia", "Worship in the Armenian", "More than 2 million Armenians"]
+  },
+  "germany": {
+    "history": ["8th century", "1517", "16th century", "1934", "1989", "2009"],
+    "facts": ["36% of people in Germany", "Twenty regional churches", "The Evangelical Church in Germany has parishes"]
+  },
+  "russia": {
+    "history": ["About 988", "1589", "1917–1918", "Soviet years", "1991", "2022"],
+    "facts": ["Russia has more Orthodox Christians", "Among Orthodox adults in Russia", "Baptists, Pentecostals"]
+  },
+  "ukraine": {
+    "history": ["988", "1596", "1946", "1991", "2019", "2022"],
+    "facts": ["The share of adults who say they are Orthodox", "Ukraine had about 35 million Orthodox", "The Council of Churches and Religious"]
+  },
+  "poland": {
+    "history": ["966", "1079", "16th century", "1939–1945", "1979", "1991"],
+    "facts": ["45% of Catholics in Poland", "The largest Protestant church in Poland", "Catholic, Orthodox and Lutheran charities"]
+  },
+  "greece": {
+    "history": ["1st century", "732", "1453", "1850", "2001", "2016"],
+    "facts": ["76% of adults in Greece", "By the end of the 2nd century", "Lydia, who sold purple cloth"]
+  },
+  "canada": {
+    "history": ["1534", "1787", "19th and 20th centuries", "1925", "2012", "2022"],
+    "facts": ["35% of people in Canada", "About one in ten members of the Anglican", "The United Church of Canada, formed in 1925"]
+  },
+  "colombia": {
+    "history": ["1654", "1856", "1914", "1968", "2013", "2017"],
+    "facts": ["60% of adults in Colombia", "About half of Colombia’s Protestants", "The Catholic Church in Colombia has often"]
+  }
+}

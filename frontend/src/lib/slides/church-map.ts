@@ -10,7 +10,7 @@ const LAND = '#e8dfcf';
 
 /** The church's map as a picture, the shape of a slide, with the names of its countries. */
 export async function churchMapPicture(title: string, chosen: Named[]): Promise<Blob> {
-	await loadFonts();
+	await loadFonts([title, ...chosen.map(({ name }) => name)].join(' '));
 	const canvas = document.createElement('canvas');
 	[canvas.width, canvas.height] = [WIDTH, HEIGHT];
 	const context = canvas.getContext('2d')!;

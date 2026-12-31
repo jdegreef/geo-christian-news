@@ -1,0 +1,156 @@
+{
+  "en": {
+    "summary": "Lebanon has been home to Christians since the first century, and to many different churches at once. It has been a shelter for them and also, more than once, a battlefield.",
+    "chapters": [
+      {
+        "period": "1st to 12th century",
+        "title": "An old Christian land",
+        "photo": "byblos-saint-john",
+        "passages": [
+          {
+            "text": "The land became Christian from the first century. After the Arab conquest of the 7th century it still had the largest share of Christians in the Middle East.",
+            "sources": [
+              "wcc-lebanon"
+            ]
+          },
+          {
+            "text": "The Maronites, who trace their church to the 4th century, became its largest community. In 1182 they joined with Rome. Some later turned against this, and the break was not healed until 1215.",
+            "sources": [
+              "wcc-lebanon",
+              "ccel-maronites"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1445 to 1736",
+        "title": "Rome and the mountain",
+        "photo": "bsharri-cathedral",
+        "passages": [
+          {
+            "text": "Links with Rome grew slowly. In 1584 a college for Maronites opened there and produced famous scholars. Church meetings in 1596 and 1736 brought in more Catholic rules.",
+            "sources": [
+              "ccel-maronites"
+            ]
+          },
+          {
+            "text": "But the Maronites kept much of their own: worship in Syriac, their own saints and fasts, and parish priests who may marry.",
+            "sources": [
+              "ccel-maronites"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1808 to 1858 and after",
+        "title": "Holy men in hard times",
+        "photo": "harissa-hillside",
+        "passages": [
+          {
+            "text": "The monk Nimatullah Al-Hardini lived through civil wars in 1840 and 1845 and suffered with his people. A brother told him to go away and live alone. He answered that struggling for goodness among others was worth more.",
+            "sources": [
+              "vatican-hardini"
+            ]
+          },
+          {
+            "text": "Another monk, Charbel Makhlouf, wrote nothing and lived a hidden life, yet pilgrims now come to his tomb by the thousand every month.",
+            "sources": [
+              "vatican-charbel-2025"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1840s to 1861",
+        "title": "New churches and a terrible summer",
+        "passages": [
+          {
+            "text": "American missionaries arrived in the early 19th century, and Protestants were legally recognised in 1848. Butrus al-Bustani, who left the Maronites to join them, wrote that everyone should be free to believe.",
+            "sources": [
+              "wcc-syria-synod",
+              "rhs-1860"
+            ]
+          },
+          {
+            "text": "In 1860 war broke out between Christians and Druze on Mount Lebanon. It lasted barely a month and left Christian towns such as Zahleh in ruins. Violence spread to Damascus. Bustani answered with papers calling the people to live as one country.",
+            "sources": [
+              "rhs-1860"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1916 to 1943",
+        "title": "Hunger, refugees and a new country",
+        "photo": "beirut-armenian-catholic",
+        "passages": [
+          {
+            "text": "In the famine of 1916 Patriarch Elias Hoayek worked to feed the starving. In 1919 he spoke for Lebanon at the Paris peace conference. He is called the father of Greater Lebanon.",
+            "sources": [
+              "vatican-news-hoayek"
+            ]
+          },
+          {
+            "text": "Armenians who had survived the massacres found refuge across the Middle East. In 1930 one of their two head churches settled at Antelias, near Beirut.",
+            "sources": [
+              "wcc-cilicia"
+            ]
+          },
+          {
+            "text": "France ruled until 1943. The new state shared power among Christians, Muslims and Druze.",
+            "sources": [
+              "wcc-lebanon"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1975 to today",
+        "title": "War, and living together",
+        "photo": "beirut-cathedral-and-mosque",
+        "passages": [
+          {
+            "text": "Civil war ravaged the country from 1975 to 1990. Churches and schools were damaged, and some congregations were scattered.",
+            "sources": [
+              "wcc-lebanon",
+              "wcc-syria-synod"
+            ]
+          },
+          {
+            "text": "Pope Leo XIV came to Beirut in December 2025 and met leaders of many faiths in a square where minarets and bell towers stand side by side. Three months later war returned.",
+            "sources": [
+              "vatican-beirut-2025",
+              "vatican-news-lebanon-war"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Nimatullah Al-Hardini",
+        "years": "1808–1858",
+        "text": "A Maronite monk, bookbinder and teacher, now a saint. A monk’s first care, he said, should be not to hurt his brothers.",
+        "source": "vatican-hardini"
+      },
+      {
+        "name": "Charbel Makhlouf",
+        "years": "Monk and saint",
+        "text": "People came to him for comfort and advice while he lived, and still come to his tomb. Pope Leo XIV said he teaches people who live in noise how to be silent.",
+        "source": "vatican-charbel-2025"
+      },
+      {
+        "name": "Butrus al-Bustani",
+        "years": "A writer of the 19th century",
+        "text": "A Protestant thinker who called for respect between religions after the war of 1860.",
+        "source": "rhs-1860"
+      },
+      {
+        "name": "Elias Hoayek",
+        "years": "Patriarch from 1899 to 1931",
+        "text": "He led the Maronites for over thirty years and founded an order of sisters. He was beatified in 2026.",
+        "source": "vatican-news-hoayek"
+      }
+    ]
+  }
+}

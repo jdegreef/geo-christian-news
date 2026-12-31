@@ -75,6 +75,54 @@
       "other_names": ["Namibian", "Namibians"],
       "headline": "A Lutheran nation that prayed its way to freedom",
       "summary": "Nine in ten Namibians are Christian, and Lutherans are the largest group. Churches here lived through a colonial genocide and then stood against apartheid until freedom came in 1990.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The two largest churches are both Lutheran. One is strongest in the north, and gives a membership of about 609,000. The other works mostly in the centre and south.",
+          "sources": [
+            "wcc-namibia",
+            "wcc-elcin"
+          ]
+        },
+        {
+          "aspect": "churches",
+          "text": "Catholics, Anglicans, Methodists and others work with them in a council of churches. There are Pentecostal and independent churches too.",
+          "sources": [
+            "wcc-namibia"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians grew from about 2 million in 2010 to 2.5 million in 2020. Their share of the people fell from 96.1% to 90.5%, and is projected to be 88% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The pain of the genocide is not over. At their world assembly in Windhoek in 2017, Lutherans said that truth and justice are needed if people are to heal.",
+          "sources": [
+            "lwf-namibia-2018",
+            "wcc-namibia-2017"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Three Lutheran churches that once served different peoples, among them German speakers, have a joint council and hope to become one church.",
+          "sources": [
+            "wcc-elcin",
+            "wcc-elcrn"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Lutheran medical services in the north include two large hospitals, with more than 5,000 staff and volunteers.",
+          "sources": [
+            "wcc-elcin"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1811",

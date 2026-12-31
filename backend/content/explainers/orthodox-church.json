@@ -1,0 +1,69 @@
+{
+  "photo": "united-states/minneapolis-orthodox-liturgy",
+  "guide": "orthodox",
+  "languages": {
+    "en": {
+      "title": "Inside an Orthodox church",
+      "summary": "Every part of an Orthodox church has a meaning. Walk from the entrance to the altar and see what each one is for.",
+      "drawing": "A cutaway drawing of an Orthodox church, seen from the side. The entrance is on the left. In the middle, under a dome with an icon of Christ, people stand to worship. On the right a screen of icons stands before the altar table.",
+      "note": "This is one simple example. Orthodox churches differ from country to country. Some have one dome and some have five or more. Many of the earliest were long halls with rows of pillars.",
+      "finished": false,
+      "steps": [
+        {
+          "title": "The narthex",
+          "passages": [
+            { "text": "This is the entrance hall, and it stands for this world. People stop here to light a candle and say a prayer of their own before they join the others.", "sources": ["oca-church-building", "orthodox-visit"] },
+            { "text": "Some services begin here, such as the prayers before a baptism.", "sources": ["oca-architecture"] }
+          ]
+        },
+        {
+          "title": "The nave",
+          "passages": [
+            { "text": "The main part of the church is where the people gather. They pray here and honour the icons, and the readers and singers do their part.", "sources": ["oca-architecture"] },
+            { "text": "Baptisms, weddings and funerals take place here too.", "sources": ["oca-architecture"] }
+          ]
+        },
+        {
+          "title": "The dome",
+          "passages": [
+            { "text": "The dome stands for the heavens. It usually holds an icon of Christ the Almighty, called the Pantocrator, looking down on the people.", "sources": ["oca-architecture", "orthodox-visit"] },
+            { "text": "Its round shape is a way of saying that God is not far away: in Christ, heaven and earth are brought together.", "sources": ["oca-church-building"] }
+          ]
+        },
+        {
+          "title": "The icons",
+          "passages": [
+            { "text": "Icons show Christ, his mother Mary, the saints, the angels and events from the Bible. Orthodox Christians see them as windows between earth and heaven.", "sources": ["orthodox-visit"] },
+            { "text": "People often place a lit candle before an icon as they pray.", "sources": ["orthodox-visit"] }
+          ]
+        },
+        {
+          "title": "The icon screen",
+          "passages": [
+            { "text": "The iconostasis stands between the nave and the altar. It is there to show that the people are one with Christ, Mary, the angels and the saints.", "sources": ["oca-icons"] },
+            { "text": "In the middle are the royal gates, with Mary and the child Jesus on one side and Christ in glory on the other. The gates often show the four writers of the Gospels.", "sources": ["oca-icons"] }
+          ]
+        },
+        {
+          "title": "The altar table",
+          "passages": [
+            { "text": "The whole church is centred on this table, where the bread and wine of the Eucharist are offered. The book of the Gospels always rests on it.", "sources": ["oca-altar-table"] },
+            { "text": "The area around it stands for the kingdom of God. Only those who serve there go in.", "sources": ["oca-church-building", "oca-architecture"] }
+          ]
+        },
+        {
+          "title": "The table of preparation",
+          "passages": [
+            { "text": "To the left of the altar, as the people face it, is a smaller table. The bread and wine are made ready here before the liturgy.", "sources": ["oca-oblation-table"] }
+          ]
+        },
+        {
+          "title": "Mary above the altar",
+          "passages": [
+            { "text": "High on the wall over the altar there is often a large icon of Mary with the child Jesus. It is called the image of the church, because Christ is to live in every believer.", "sources": ["orthodox-visit", "oca-icons"] }
+          ]
+        }
+      ]
+    }
+  }
+}

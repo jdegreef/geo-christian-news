@@ -81,6 +81,53 @@
       "other_names": ["Tanzanian", "Tanzanians", "Zanzibar"],
       "headline": "A growing church beside Muslim neighbours",
       "summary": "About two in three Tanzanians are Christian and three in ten are Muslim. Catholics and Lutherans are the largest churches, and believers have long worked together across church lines.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is the oldest and largest, with about half of all Tanzania’s Christians.",
+          "sources": [
+            "wcc-tanzania"
+          ]
+        },
+        {
+          "aspect": "churches",
+          "text": "Lutherans come next. Their church had over 6 million members in 2025. Anglicans, Baptists, Moravians, the Africa Inland Church, Pentecostals and Adventists are also strong.",
+          "sources": [
+            "wcc-tanzania-2025",
+            "wcc-tanzania-lutheran",
+            "wcc-tanzania"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The church is growing. There were about 28 million Christians in 2010 and 39 million in 2020, and their share of the people rose from 61.7% to 64.7%. It is projected to stay near 65% until 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Many people were killed when protests around the October 2025 election were put down. Two weeks later the government had given no death toll, while human rights groups said thousands had died. Some families were still looking for the bodies of those they had lost.",
+          "sources": [
+            "wcc-tanzania-2025"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Lutheran and Catholic leaders spoke with one voice against the killing. Lutherans gave a week to prayer, and asked the government to listen to the people and bring justice.",
+          "sources": [
+            "wcc-tanzania-2025"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The Lutheran church takes part in talks with Muslims so that both can live side by side in peace.",
+          "sources": [
+            "wcc-tanzania-lutheran"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1863",

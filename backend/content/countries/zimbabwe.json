@@ -81,6 +81,51 @@
       "other_names": ["Zimbabwean", "Zimbabweans"],
       "headline": "A praying people in hard times",
       "summary": "Almost nine in ten Zimbabweans are Christian. Alongside the mission churches are large churches founded by African prophets, whose members meet in white robes in the open air.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "African independent churches are among the largest, above all the Apostles, the Zion churches and a Pentecostal church, the Zimbabwe Assemblies of God Africa.",
+          "sources": [
+            "wcc-zimbabwe",
+            "dacb-maranke"
+          ]
+        },
+        {
+          "aspect": "churches",
+          "text": "Methodists, Lutherans and Reformed Christians run schools, and the Lutherans and Reformed run hospitals too. Catholics and Anglicans are also long established.",
+          "sources": [
+            "wcc-zimbabwe-methodist",
+            "wcc-zimbabwe-reformed",
+            "wcc-zimbabwe-lutheran",
+            "dacb-cripps",
+            "vatican-bulawayo-1988"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians rose from about 11 million in 2010 to 13.5 million in 2020, and their share from 84.4% to 87.2%. It is projected to be 86.4% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "In July 2026 a law lengthened the terms of the president and parliament from five years to seven. Catholic, Protestant and evangelical leaders had warned against it together. The council of churches says the people should have voted on it first.",
+          "sources": [
+            "cd-zimbabwe-2026",
+            "wcc-zimbabwe-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Leaders from three church bodies now speak with one voice. World church leaders came to Harare in July 2026 to stand with them.",
+          "sources": [
+            "cd-zimbabwe-2026",
+            "wcc-zimbabwe-assembly-2026"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1560",

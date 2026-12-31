@@ -87,6 +87,59 @@
       "other_names": ["Cameroonian", "Cameroonians"],
       "headline": "First reached by believers from Jamaica",
       "summary": "About seven in ten Cameroonians are Christian and one in four is Muslim. Freed Jamaicans helped to bring the gospel in the 1840s. Today the church prays for peace in the north and the west.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Cameroon has many churches, and several of the largest Protestant ones are Presbyterian or Reformed. The Presbyterian Church of Cameroon gives 1.8 million members. The Presbyterian Church in Cameroon, a separate church, has between 1 and 1.5 million.",
+          "sources": [
+            "wcc-cameroon-epc",
+            "dacb-kangsen"
+          ]
+        },
+        {
+          "aspect": "churches",
+          "text": "The Native Baptist Church, which began in 1897, has about 500 local churches.",
+          "sources": [
+            "wcc-cameroon-native-baptist"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians rose from about 14 million in 2010 to 18 million in 2020. Their share of the people slipped from 71.7% to 69.8%, because the number of Muslims grew faster. By 2070 the share is projected to be 64.2%.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "In the north-west, south-west and far north, violence has cost lives, driven families from home and kept children out of school.",
+          "sources": [
+            "vatican-cameroon-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Open Doors gives Cameroon 70 out of 100 for pressure on Christians in its 2026 list.",
+          "sources": [
+            "open-doors-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In Bamenda, Christian and Muslim leaders work together to mediate between the two sides. An imam gave thanks that the crisis had not become a war of religion.",
+          "sources": [
+            "vatican-bamenda-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The far north was long thought of as a Muslim area. The Presbyterian Church of Cameroon now has two pastors who come from there.",
+          "sources": [
+            "wcc-cameroon-epc"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1845",
