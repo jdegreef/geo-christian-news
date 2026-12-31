@@ -1,15 +1,13 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
 	import { page } from '$app/state';
 	import CopyButton from '#lib/CopyButton.svelte';
-	import DownloadButton from '#lib/DownloadButton.svelte';
 	import { withSource } from '#lib/FactList.svelte';
+	import MadePicture from '#lib/MadePicture.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import Pills from '#lib/Pills.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS, SITE_HOST } from '#lib/site.ts';
-	import { slideAsPicture } from '#lib/slides/canvas.ts';
 	import { SHAPES, factCard, type Shape } from '#lib/slides/card.ts';
 	import { creditRuns, runsText } from '#lib/slides/pack.ts';
 
@@ -66,51 +64,6 @@
 		{ key: 'story', text: m.share_story() },
 		{ key: 'wide', text: m.share_wide() }
 	]);
-
-	// What the page shows is the very file the reader gets.
-	let picture = $state.raw<{ url: string; blob: Blob }>();
-	let failed = $state(false);
-	$effect(() => {
-		let url = '';
-		let old = false;
-		picture = undefined;
-		failed = false;
-		slideAsPicture(card, SHAPES[shape].w).then(
-			(blob) => {
-				if (old) return;
-				url = URL.createObjectURL(blob);
-				picture = { url, blob };
-			},
-			(cause) => {
-				console.error('Picture not made', cause);
-				if (!old) failed = true;
-			}
-		);
-		return () => {
-			old = true;
-			URL.revokeObjectURL(url);
-		};
-	});
-
-	// Phones can hand the picture straight to WhatsApp and the rest. Many computers can't.
-	let canShare = $state(false);
-	let shareFailed = $state(false);
-	onMount(() => {
-		const sample = new File([''], 'a.jpg', { type: 'image/jpeg' });
-		canShare = navigator.canShare?.({ files: [sample] }) ?? false;
-	});
-	async function share(blob: Blob) {
-		shareFailed = false;
-		try {
-			await navigator.share({
-				files: [new File([blob], file, { type: 'image/jpeg' })],
-				text: words
-			});
-		} catch (cause) {
-			// The reader closing the share sheet is not a failure.
-			shareFailed = !(cause instanceof DOMException && cause.name === 'AbortError');
-		}
-	}
 </script>
 
 <!-- Never in search engines: it repeats the country page. -->
@@ -124,32 +77,14 @@
 		<h1>{m.share_title({ name: country.name })}</h1>
 		<p class="intro">{m.share_intro()}</p>
 		<div class="maker">
-			<div class="result">
-				<div
-					class={['picture', shape]}
-					style:aspect-ratio="{SHAPES[shape].w} / {SHAPES[shape].h}"
-					aria-busy={!picture && !failed}
-				>
-					{#if picture}<img src={picture.url} alt={card.title} />{/if}
-				</div>
-				<div class="actions">
-					{#if picture}
-						{const { blob } = $derived(picture)}
-						{#if canShare}
-							<button class="btn btn-solid" onclick={() => share(blob)}>{m.share_send()}</button>
-						{/if}
-						<DownloadButton
-							label={m.share_download()}
-							{file}
-							make={async () => blob}
-							solid={!canShare}
-						/>
-					{/if}
-					<span class="small" role="status">
-						{failed ? m.download_failed() : shareFailed ? m.share_failed() : ''}
-					</span>
-				</div>
-			</div>
+			<!-- The whole of a tall picture should fit on the screen. -->
+			<MadePicture
+				slide={card}
+				width={SHAPES[shape].w}
+				{file}
+				{words}
+				widest={shape === 'story' ? '24rem' : undefined}
+			/>
 			<div class="choices">
 				<div>
 					<h2>{m.share_shape()}</h2>
@@ -242,28 +177,6 @@
 			grid-template-columns: 1.1fr 1fr;
 			gap: 3rem;
 		}
-	}
-	.picture {
-		overflow: hidden;
-		border: 1px solid var(--border);
-		border-radius: var(--radius-sm);
-		background: var(--surface-2);
-	}
-	/* The whole of a tall picture should fit on the screen. */
-	.story {
-		max-width: 24rem;
-	}
-	.picture img {
-		display: block;
-		width: 100%;
-	}
-	.actions {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		gap: 0.75rem;
-		min-height: 44px;
-		margin-block-start: 1rem;
 	}
 	.choices {
 		display: grid;

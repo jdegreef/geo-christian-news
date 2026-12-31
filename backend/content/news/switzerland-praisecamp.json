@@ -3,7 +3,9 @@
   "countries": [
     "switzerland"
   ],
-  "topics": ["worship"],
+  "topics": [
+    "worship"
+  ],
   "date": "2026-12-16",
   "photo": "switzerland/zurich-grossmunster",
   "headline": "More than 7,000 expected at Swiss Christian youth camp over New Year",
@@ -15,6 +17,10 @@
     {
       "publisher": "Christian Daily International",
       "url": "https://www.christiandaily.com/news/swiss-youth-to-gather-in-basel-for-praisecamp-with-more-than-7-000-expected"
+    },
+    {
+      "publisher": "Bluewin",
+      "url": "https://www.bluewin.ch/en/news/major-christian-youth-gathering-praisecamp-in-basel-li.3733749"
     }
   ]
 }

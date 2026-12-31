@@ -1,0 +1,91 @@
+{
+  "kind": "society",
+  "year": 1951,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "evangelical",
+  "photo": "archive/bill-and-vonette-bright",
+  "languages": {
+    "en": {
+      "title": "Cru",
+      "names": [
+        "Campus Crusade for Christ"
+      ],
+      "summary": "A student mission from a university in Los Angeles that made one of the most watched films about Jesus.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1951, University of California, Los Angeles",
+          "sources": [
+            "cru-history"
+          ]
+        },
+        {
+          "label": "Founders",
+          "text": "Bill and Vonette Bright",
+          "sources": [
+            "cru-founders"
+          ]
+        },
+        {
+          "label": "Earlier name",
+          "text": "Campus Crusade for Christ",
+          "sources": [
+            "cru-history"
+          ]
+        },
+        {
+          "label": "Staff and reach",
+          "text": "More than 16,000, in more than 190 countries",
+          "sources": [
+            "cru-fact-sheet"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Students first",
+          "passages": [
+            {
+              "text": "Bill and Vonette Bright began to talk about faith with students at the University of California in Los Angeles in 1951.",
+              "sources": [
+                "cru-history",
+                "cru-founders"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Four points and a film",
+          "passages": [
+            {
+              "text": "In 1965 the movement printed its message as a small booklet, the Four Spiritual Laws. It has been translated into more than 200 languages.",
+              "sources": [
+                "cru-history"
+              ]
+            },
+            {
+              "text": "The film “Jesus” came out in 1979 and follows the Gospel of Luke. It has been dubbed into a great many languages and is still shown in villages with no cinema.",
+              "sources": [
+                "cru-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Beyond the campus",
+          "passages": [
+            {
+              "text": "The work now also reaches families, athletes and cities. In many countries it goes by a local name.",
+              "sources": [
+                "cru-fact-sheet"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

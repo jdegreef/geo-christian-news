@@ -1,0 +1,94 @@
+{
+  "kind": "society",
+  "year": 1872,
+  "countries": [
+    "italy",
+    "uruguay"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/maria-mazzarello",
+  "languages": {
+    "en": {
+      "title": "The Salesian Sisters",
+      "names": [
+        "Salesian Sisters",
+        "Daughters of Mary Help of Christians"
+      ],
+      "summary": "The sisters whom John Bosco and Maria Mazzarello founded in an Italian village in 1872, and who reached South America five years later.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "5 August 1872, Mornese, Italy",
+          "sources": [
+            "fma-vatican-150",
+            "dmhc-history"
+          ]
+        },
+        {
+          "label": "Official name",
+          "text": "Daughters of Mary Help of Christians",
+          "sources": [
+            "fma-vatican-150"
+          ]
+        },
+        {
+          "label": "First superior",
+          "text": "Maria Domenica Mazzarello",
+          "sources": [
+            "dmhc-history"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "97 countries in 2022",
+          "sources": [
+            "fma-vatican-150"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A village in the hills",
+          "passages": [
+            {
+              "text": "Maria Mazzarello and a group of young women in Mornese, in the north of Italy, became the first sisters on 5 August 1872. John Bosco had asked them to do for girls what he did for boys.",
+              "sources": [
+                "fma-vatican-150",
+                "dmhc-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Across the Atlantic",
+          "passages": [
+            {
+              "text": "The first missionary sisters left for Uruguay in November 1877.",
+              "sources": [
+                "dmhc-history"
+              ]
+            },
+            {
+              "text": "Mazzarello died in 1881, aged 44. The church later declared her a saint.",
+              "sources": [
+                "dmhc-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The sisters teach and care for girls, young people and women. In 2022, when they turned 150, they were in 97 countries.",
+              "sources": [
+                "fma-vatican-150"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -47,6 +47,23 @@
       ],
       "sections": [
         {
+          "title": "Before the war",
+          "passages": [
+            {
+              "text": "When Kolbe was young he had a dream about two cords, one white and one red. He did not choose between them, but accepted both.",
+              "sources": [
+                "vatican-kolbe"
+              ]
+            },
+            {
+              "text": "He trained as a priest in Poland and in Rome. He had a deep love for Mary, and put all his work under her care. In Poland he founded a community called Niepokalanów, the city of the Immaculate, and as a missionary in Japan he made another.",
+              "sources": [
+                "vatican-kolbe"
+              ]
+            }
+          ]
+        },
+        {
           "title": "A volunteer",
           "passages": [
             {
@@ -77,6 +94,12 @@
               "text": "Gajowniczek survived. He was there when John Paul II said Mass at the camp in 1979, and again in Rome in 1982, when the pope declared Kolbe a saint and a martyr.",
               "sources": [
                 "vatican-auschwitz-1979",
+                "vatican-kolbe"
+              ]
+            },
+            {
+              "text": "Kolbe had been honoured as a holy man since 1971, but not as a martyr. Bishops from both Poland and Germany asked for him to be given that name.",
+              "sources": [
                 "vatican-kolbe"
               ]
             }

@@ -1,0 +1,84 @@
+{
+  "kind": "society",
+  "year": 1948,
+  "countries": [
+    "nigeria"
+  ],
+  "tradition": "protestant",
+  "languages": {
+    "en": {
+      "title": "The Evangelical Missionary Society of ECWA",
+      "names": [
+        "Evangelical Missionary Society"
+      ],
+      "summary": "A Nigerian society, begun in 1948, whose missionaries are Africans sent and paid for by African churches.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1948, as the African Missionary Society",
+          "sources": [
+            "ems-about"
+          ]
+        },
+        {
+          "label": "Sent by",
+          "text": "ECWA, the Evangelical Church Winning All",
+          "sources": [
+            "ems-about"
+          ]
+        },
+        {
+          "label": "Missionaries",
+          "text": "About 1,830 couples",
+          "sources": [
+            "ems-numbers"
+          ]
+        },
+        {
+          "label": "Best-known leader",
+          "text": "Panya Baba, 1970 to 1988",
+          "sources": [
+            "dacb-baba"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "From mission field to mission",
+          "passages": [
+            {
+              "text": "The society began in 1948 among churches that had grown out of the Sudan Interior Mission. It took its present name in 1964.",
+              "sources": [
+                "ems-about",
+                "ecwa-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Panya Baba",
+          "passages": [
+            {
+              "text": "Panya Baba led the society from 1970 to 1988. He also helped Nigerian missions to work together, and founded their national association.",
+              "sources": [
+                "dacb-baba"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The society gives its strength in couples, because husband and wife are both counted as missionaries. It had about 1,830.",
+              "sources": [
+                "ems-numbers"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

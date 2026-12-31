@@ -1,0 +1,1641 @@
+{
+  "kind": "course",
+  "order": 2,
+  "photo": "malawi/nurses-choir",
+  "languages": {
+    "en": {
+      "title": "The church in Africa",
+      "summary": "From the desert road in Acts to 697 million Christians: two thousand years of African faith in eight parts.",
+      "how": [
+        "The course goes roughly in order of time, from Egypt in the first century to today. Each part takes about 15 minutes alone, or an hour with a group.",
+        "Every part has a map, dates, a Bible passage, questions and a short quiz.",
+        "Leading a group? The leader’s kit has slides, a handout and a plan for each meeting."
+      ],
+      "quiz": {
+        "key": "church-in-africa",
+        "order": 2,
+        "title": "The church in Africa",
+        "summary": "Twenty-four questions from the eight-part course."
+      },
+      "lessons": [
+        {
+          "title": "The first Africans in the story",
+          "summary": "Africa was in the church’s story from the first pages, and gave it teachers, martyrs and monks.",
+          "photo": "egypt/cairo-hanging-church",
+          "country": "egypt",
+          "aim": "To see that Christianity is not new in Africa, and did not first arrive there with Europeans.",
+          "verse": "Then Philip spoke up. Starting from that very Scripture, he made Jesus known to him as good news.",
+          "verse_ref": "Acts 8:35",
+          "read": "Acts 8:26–40",
+          "welcome": "When you picture an early Christian, where does that person live?",
+          "passages": [
+            {
+              "heading": "A man in a chariot",
+              "text": "On the desert road to Gaza, an Ethiopian official sits in his chariot reading Isaiah. Philip explains the passage to him and baptises him, and he goes home full of joy. The Ethiopian Orthodox Church remembers him as the one who first brought the faith to his country. No other record of him survives.",
+              "sources": [
+                "acts-8",
+                "eotc-origins"
+              ]
+            },
+            {
+              "photo": "egypt/coptic-cairo-church-interior",
+              "text": "People from Egypt and Libya had already been in the crowd at Pentecost. By tradition the evangelist Mark founded the church in Egypt. Alexandria soon ranked with Rome and Antioch among the leading churches of the world.",
+              "sources": [
+                "acts-2",
+                "wcc-coptic"
+              ]
+            },
+            {
+              "heading": "Teachers and martyrs",
+              "photo": "archive/origen",
+              "text": "Alexandria had a famous Christian school. Pantaenus led it first, then Clement, and after him Origen. They read the Bible with great care, and looked for meanings below the surface.",
+              "sources": [
+                "dacb-pantaenus"
+              ]
+            },
+            {
+              "photo": "archive/hippo-regius",
+              "text": "Further west, in Carthage, Christians prayed and wrote in Latin. The young mother Perpetua and the enslaved woman Felicity died there side by side in the early 200s. Augustine, one of the most widely read Christian writers of all, came from what is now Algeria.",
+              "sources": [
+                "ct-perpetua",
+                "vatican-augustine-1"
+              ]
+            },
+            {
+              "heading": "Into the desert",
+              "photo": "egypt/wadi-natrun-st-bishoy",
+              "text": "In Egypt some believers went into the desert to give their whole lives to prayer. Anthony gave up what he had. Pachomius gathered monks into communities with a shared rule, and more than 5,000 people lived in them when he died in 346. Monks and nuns all over the world still learn from them.",
+              "sources": [
+                "dacb-anthony",
+                "dacb-pachomius"
+              ]
+            },
+            {
+              "text": "In 451 a council at Chalcedon tried to put into words how Christ is both God and human. Most Egyptian Christians could not accept what it wrote. The Coptic Church went its own way, and it lives on today after nearly two thousand years.",
+              "sources": [
+                "ct-chalcedon",
+                "wcc-oriental-history"
+              ]
+            },
+            {
+              "heading": "What lasted, and what did not",
+              "text": "In Latin-speaking North Africa the churches faded away over the centuries. In Egypt they did not. One thing we know is that Egyptians prayed in Coptic, the language of their own people.",
+              "sources": [
+                "vatican-libya",
+                "wcc-coptic"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "By tradition, the 1st century",
+              "text": "Mark founds the church in Egypt",
+              "source": "wcc-coptic"
+            },
+            {
+              "when": "Early 200s",
+              "text": "Perpetua and Felicity die in Carthage",
+              "source": "ct-perpetua"
+            },
+            {
+              "when": "284",
+              "text": "The Coptic calendar starts its count, in memory of the martyrs",
+              "source": "ct-egypt-forgive"
+            },
+            {
+              "when": "346",
+              "text": "Pachomius dies, with more than 5,000 people in his communities",
+              "source": "dacb-pachomius"
+            },
+            {
+              "when": "451",
+              "text": "The Council of Chalcedon divides the churches",
+              "source": "ct-chalcedon"
+            }
+          ],
+          "places": [
+            {
+              "name": "Alexandria",
+              "at": [
+                31.2,
+                29.92
+              ]
+            },
+            {
+              "name": "Carthage",
+              "at": [
+                36.85,
+                10.32
+              ]
+            },
+            {
+              "name": "Hippo",
+              "at": [
+                36.88,
+                7.75
+              ]
+            },
+            {
+              "name": "Wadi Natrun",
+              "at": [
+                30.32,
+                30.36
+              ]
+            },
+            {
+              "name": "Gaza",
+              "at": [
+                31.5,
+                34.47
+              ]
+            }
+          ],
+          "words": [
+            "martyr",
+            "monk",
+            "oriental-orthodox",
+            "council"
+          ],
+          "points": [
+            "Africans were in the church from its first pages.",
+            "Egypt gave the world church some of its first monks and some of its greatest teachers.",
+            "The Coptic Church has lasted for nearly two thousand years."
+          ],
+          "questions": [
+            "What do you notice about how Philip begins his talk with the Ethiopian official?",
+            "Did anything in this part surprise you? Why do you think you had not heard it before?",
+            "Why might it matter that people have the Bible in their own language?",
+            "What could a busy person learn from the first monks?"
+          ],
+          "prayers": [
+            "Lord, thank you for the first Christians of Africa. Keep the churches of Egypt strong today."
+          ],
+          "action": "Read one page by an early African Christian this week. Augustine’s Confessions is a good place to start.",
+          "leader": [
+            "Put a map of Africa where everyone can see it, and leave it up for the whole course.",
+            "The word Ethiopian in Acts 8 may mean a kingdom on the Nile south of Egypt. Ethiopian Christians have claimed this man for many centuries, and both things can be said.",
+            "Why some churches lasted and others did not has no single answer. Let people think aloud."
+          ],
+          "books": [
+            {
+              "slug": "confessions"
+            },
+            {
+              "slug": "life-of-antony"
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What was the Ethiopian official reading when Philip met him?",
+              "answers": [
+                "The Psalms",
+                "A letter from Paul",
+                "The prophet Isaiah",
+                "The Gospel of Mark"
+              ],
+              "answer": 2,
+              "reply": "Philip began from that passage and told him the good news about Jesus.",
+              "source": "acts-8"
+            },
+            {
+              "question": "Who gathered monks into communities with a shared rule?",
+              "answers": [
+                "Pachomius",
+                "Perpetua",
+                "Pantaenus",
+                "Mark"
+              ],
+              "answer": 0,
+              "reply": "More than 5,000 people lived in his communities by the time he died in 346.",
+              "source": "dacb-pachomius"
+            },
+            {
+              "question": "What is Coptic?",
+              "answers": [
+                "A kind of icon",
+                "A city in Libya",
+                "The name of a council",
+                "The last form of the ancient Egyptian language"
+              ],
+              "answer": 3,
+              "reply": "Christians wrote it with Greek letters and seven more signs. The church still prays in it.",
+              "source": "wcc-coptic"
+            }
+          ]
+        },
+        {
+          "title": "Kingdoms of the cross",
+          "summary": "Along the Nile and in the highlands of Ethiopia, African kings and queens ruled Christian lands for centuries.",
+          "photo": "ethiopia/lalibela-bete-meskel",
+          "country": "ethiopia",
+          "aim": "To meet the Christian kingdoms of Aksum and Nubia, and to see how a church can last.",
+          "verse": "High officials will come out of Egypt; Cush will quickly lift its hands in prayer to God.",
+          "verse_ref": "Psalm 68:31",
+          "read": "Psalm 68:28–35",
+          "welcome": "What is the oldest church you have ever been inside?",
+          "passages": [
+            {
+              "heading": "The boy who became a bishop",
+              "text": "Two boys from Tyre came to the court of Aksum, in the north of what is now Ethiopia and Eritrea. One of them, Frumentius, grew up to be trusted with the work of government. He could have gone home. He went to Alexandria instead and asked for a bishop, and Bishop Athanasius sent him back as the bishop himself.",
+              "sources": [
+                "dacb-frumentius"
+              ]
+            },
+            {
+              "photo": "archive/ezana-stone",
+              "text": "King Ezana’s own coins tell what happened next. Some of them carry a crescent and disc, signs of the old religion. Others carry a cross.",
+              "sources": [
+                "aethiopica-ezana"
+              ]
+            },
+            {
+              "heading": "Books, monks and rock",
+              "photo": "archive/ethiopian-gospel-1450",
+              "text": "Ethiopia soon had books of its own. The two illustrated Garima Gospels have been dated to between the 300s and the 600s. A monk named Tekle Haymanot carried the faith into the centre of the country in the 1200s, and most of the monasteries of Ethiopia trace their beginning to him.",
+              "sources": [
+                "aethiopica-bible",
+                "dacb-tekle-d"
+              ]
+            },
+            {
+              "photo": "archive/lalibela-bete-giyorgis",
+              "text": "At Lalibela eleven churches were cut down into solid rock. Tradition says that King Lalibela made them as a new Jerusalem, for pilgrims who could no longer reach the old one. Archaeologists now think that they grew out of an older local way of carving into rock. Pilgrims have been coming since the 12th century.",
+              "sources": [
+                "unesco-lalibela",
+                "antiquity-lalibela"
+              ]
+            },
+            {
+              "heading": "Cathedrals on the Nile",
+              "photo": "sudan/faras-nativity",
+              "text": "North of Ethiopia, in what is now Sudan, there were three more Christian kingdoms. Missionaries came to them from Constantinople in the 500s. In 652 Nubia made a treaty with the Muslim rulers of Egypt, and it kept its independence for centuries. The treaty had a dark side, because each year Nubia sent slaves to Egypt.",
+              "sources": [
+                "dacb-sudan"
+              ]
+            },
+            {
+              "text": "Archaeologists have found more than a hundred Nubian churches. War slowly wore the kingdoms down, and the last of them fell in 1504.",
+              "sources": [
+                "dacb-sudan"
+              ]
+            },
+            {
+              "heading": "The woman who would not give in",
+              "photo": "archive/lake-tana-monastery",
+              "text": "Ethiopia’s church had its own hard years. In 1622 Emperor Susenyos made the country Catholic, and many saw it as an attack on the church of their ancestors. The noblewoman Walatta Petros left her husband and her riches, stood trial, was sent into exile, and would not give in. In 1632 the emperor did.",
+              "sources": [
+                "dacb-walatta-petros",
+                "dacb-susenyos"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "About 330",
+              "text": "Frumentius is made the first bishop of Aksum",
+              "source": "dacb-ezana"
+            },
+            {
+              "when": "652",
+              "text": "Nubia makes a treaty with the Muslim rulers of Egypt",
+              "source": "dacb-sudan"
+            },
+            {
+              "when": "1200s",
+              "text": "Tekle Haymanot takes the faith into central Ethiopia",
+              "source": "dacb-tekle"
+            },
+            {
+              "when": "1504",
+              "text": "The last Christian kingdom in Nubia falls",
+              "source": "dacb-sudan"
+            },
+            {
+              "when": "1632",
+              "text": "Ethiopia returns to its Orthodox faith",
+              "source": "dacb-susenyos"
+            }
+          ],
+          "places": [
+            {
+              "name": "Aksum",
+              "at": [
+                14.13,
+                38.72
+              ]
+            },
+            {
+              "name": "Lalibela",
+              "at": [
+                12.03,
+                39.04
+              ]
+            },
+            {
+              "name": "Old Dongola",
+              "at": [
+                18.22,
+                30.74
+              ]
+            },
+            {
+              "name": "Lake Tana",
+              "at": [
+                12.0,
+                37.3
+              ]
+            },
+            {
+              "name": "Alexandria",
+              "at": [
+                31.2,
+                29.92
+              ]
+            }
+          ],
+          "words": [
+            "oriental-orthodox",
+            "monastery",
+            "pilgrimage",
+            "abbot"
+          ],
+          "points": [
+            "Aksum had a Christian king in the 300s.",
+            "Christian kingdoms stood in what is now Sudan for about 900 years.",
+            "A woman with no army helped to keep the old faith of Ethiopia alive."
+          ],
+          "questions": [
+            "Frumentius went for help before he went home. What does that tell you about him?",
+            "Why build a Jerusalem in your own land? What helps you to feel close to the places in the Bible?",
+            "What does it do to a church when the ruler of the land chooses its faith?",
+            "Walatta Petros lost a great deal for what she believed. What would be hardest for you to lose?"
+          ],
+          "prayers": [
+            "God of the nations, thank you for faith that has lasted so long. Give peace to Ethiopia, Eritrea and Sudan."
+          ],
+          "action": "Look at the photos of Lalibela again, and thank God for the people who prayed there before you were born.",
+          "leader": [
+            "Dates for Frumentius differ by a few years from source to source. “About 330” is good enough.",
+            "Do not hide the hard parts. The treaty with Egypt was paid for with slaves.",
+            "Someone may ask about Christians in Sudan today. Pray for them, and keep names and places out of what you say."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What do King Ezana’s coins show?",
+              "answers": [
+                "A map of the Nile",
+                "That he had been to Rome",
+                "That the king changed from the old religion to the cross",
+                "That he could not write"
+              ],
+              "answer": 2,
+              "reply": "Some carry a crescent and disc, and others a cross.",
+              "source": "aethiopica-ezana"
+            },
+            {
+              "question": "How were the churches of Lalibela made?",
+              "answers": [
+                "They were built of brick",
+                "They were carved down into the rock",
+                "They were made of cedar wood",
+                "They were brought from Egypt in pieces"
+              ],
+              "answer": 1,
+              "reply": "There are eleven of them, and drains, trenches and passages run between them.",
+              "source": "unesco-lalibela"
+            },
+            {
+              "question": "Where were the Christian kingdoms of Nubia?",
+              "answers": [
+                "In what is now Sudan",
+                "In what is now Kenya",
+                "In what is now Morocco",
+                "In what is now Ghana"
+              ],
+              "answer": 0,
+              "reply": "More than a hundred of their churches have been found along the Nile.",
+              "source": "dacb-sudan"
+            }
+          ]
+        },
+        {
+          "title": "A king, a prophet and the slave ships",
+          "summary": "The kingdom of Kongo chose Christianity for itself, and was betrayed by people who shared its faith.",
+          "photo": "archive/kongo-crucifix",
+          "country": "dr-congo",
+          "aim": "To see how an African kingdom made the faith its own, and to look honestly at the slave trade.",
+          "verse": "He has told you, mortal, what is good. And what does the LORD ask of you except to do justice, to love loyalty, and to walk humbly with your God?",
+          "verse_ref": "Micah 6:8",
+          "read": "Micah 6:6–8",
+          "welcome": "Have you ever been let down by someone who should have known better?",
+          "passages": [
+            {
+              "heading": "A king who chose",
+              "photo": "archive/mbanza-kongo-old-view",
+              "text": "In 1491 the king of Kongo was baptised by Portuguese priests, and before long he went back to his old religion. His son Afonso did not. As king he founded schools for boys and for girls, and sent young nobles to study in Portugal. His own son Henrique became a bishop in 1518.",
+              "sources": [
+                "dacb-afonso",
+                "cup-crusade"
+              ]
+            },
+            {
+              "photo": "archive/kongo-crucifix-b",
+              "text": "Nobody had conquered Kongo, and nobody forced it. The historian John Thornton says that this is why its people could shape a church of their own. By 1624 there was a catechism in their language, Kikongo.",
+              "sources": [
+                "thornton-kongo-church"
+              ]
+            },
+            {
+              "heading": "Teachers who sold people",
+              "text": "Afonso asked for priests, doctors and teachers. Some came. Others, sent to teach, went into the business of buying and selling people. He tried to stop the trade, or at least to control it, and the dealers laughed at him. On Easter Sunday in 1539 a group of Portuguese tried to kill him at Mass.",
+              "sources": [
+                "dacb-afonso"
+              ]
+            },
+            {
+              "photo": "archive/kongo-crucifix-braids",
+              "text": "It must be said plainly. Christians bought and sold Africans, and the church in Africa grew up beside that crime. On the coast of what is now Ghana, chaplains led prayers inside the forts of the slave trade.",
+              "sources": [
+                "dacb-afonso",
+                "dacb-quaque"
+              ]
+            },
+            {
+              "text": "Jacobus Capitein shows how tangled it was. He had been enslaved as a child and taken to the Netherlands. In 1742 he argued at university that slavery did not go against Christian freedom. He was ordained, and served at the fort of Elmina until he died a few years later.",
+              "sources": [
+                "dacb-capitein"
+              ]
+            },
+            {
+              "heading": "Kimpa Vita",
+              "photo": "archive/kimpa-vita-statue",
+              "text": "By 1700 civil war had left Kongo’s capital in ruins. A young woman named Kimpa Vita said that Saint Anthony spoke through her, and that Jesus had been born among her own people. Thousands followed her to the empty city. She called on its rulers to make peace.",
+              "sources": [
+                "dacb-kimpa-d",
+                "dacb-kimpa"
+              ]
+            },
+            {
+              "text": "In 1706 she was burned as a heretic, at about 21. People still argue about her teaching. Her longing was plain enough, for a country at peace, and a Christ who was not a stranger to Africa.",
+              "sources": [
+                "dacb-kimpa-d",
+                "dacb-kimpa"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1482",
+              "text": "The first Mass on the coast of what is now Ghana, at Elmina",
+              "source": "kenny-tropical-africa"
+            },
+            {
+              "when": "1491",
+              "text": "The king of Kongo is baptised",
+              "source": "dacb-afonso"
+            },
+            {
+              "when": "1518",
+              "text": "Henrique of Kongo becomes a bishop",
+              "source": "cup-crusade"
+            },
+            {
+              "when": "1624",
+              "text": "A catechism in Kikongo is in use",
+              "source": "thornton-kongo-church"
+            },
+            {
+              "when": "1706",
+              "text": "Kimpa Vita is burned at the stake",
+              "source": "dacb-kimpa-d"
+            }
+          ],
+          "places": [
+            {
+              "name": "Mbanza Kongo",
+              "at": [
+                -6.27,
+                14.24
+              ]
+            },
+            {
+              "name": "Elmina",
+              "at": [
+                5.08,
+                -1.35
+              ]
+            },
+            {
+              "name": "São Tomé",
+              "at": [
+                0.34,
+                6.73
+              ]
+            },
+            {
+              "name": "Benin City",
+              "at": [
+                6.34,
+                5.62
+              ]
+            },
+            {
+              "name": "Mombasa",
+              "at": [
+                -4.05,
+                39.67
+              ]
+            }
+          ],
+          "words": [
+            "catechism",
+            "heresy",
+            "bishop",
+            "colonialism"
+          ],
+          "points": [
+            "Kongo chose the faith for itself, and most of its people came to accept it.",
+            "Christians took part in the slave trade, and some argued that it was right.",
+            "Kimpa Vita wanted peace for her people and a Christ who was close to them."
+          ],
+          "questions": [
+            "King Afonso kept his faith after Christians had treated him badly. How do you think he managed it?",
+            "How could people pray inside a slave fort? What might we be failing to see today?",
+            "Kimpa Vita said that Jesus was Kongolese. What was she right about, and where would you disagree?",
+            "How do you picture Jesus? Where did that picture come from?"
+          ],
+          "prayers": [
+            "Lord, forgive what has been done in your name. Teach us to do justice, to love mercy and to walk humbly with you."
+          ],
+          "action": "Find out one thing that is being done against slavery today, and pray for the people who do it.",
+          "leader": [
+            "This is a heavy part, and it may touch the family history of people in the room. Leave time and silence.",
+            "Do not rush to comfort. Micah 6 says what God asks for.",
+            "Accounts differ about Kimpa Vita’s baby. One says that the child died with her, and a later one that it was spared."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "Who made Kongo a Christian kingdom?",
+              "answers": [
+                "A Portuguese army",
+                "King Afonso",
+                "A bishop from Rome",
+                "Simon Kimbangu"
+              ],
+              "answer": 1,
+              "reply": "He was king from about 1506 to 1543, and founded schools for boys and for girls.",
+              "source": "dacb-afonso"
+            },
+            {
+              "question": "What did some of the men sent to teach in Kongo do?",
+              "answers": [
+                "They sold people as slaves",
+                "They built a cathedral",
+                "They wrote the first Kikongo Bible",
+                "They went home at once"
+              ],
+              "answer": 0,
+              "reply": "Afonso tried to stop them, or at least to control the trade.",
+              "source": "dacb-afonso"
+            },
+            {
+              "question": "What did Kimpa Vita ask of the rulers of Kongo?",
+              "answers": [
+                "To give her a throne",
+                "To send away every priest",
+                "To move to the coast",
+                "To make peace"
+              ],
+              "answer": 3,
+              "reply": "Rival families had been fighting for decades, and the capital lay empty.",
+              "source": "dacb-kimpa-d"
+            }
+          ]
+        },
+        {
+          "title": "Freed, and going home",
+          "summary": "People who had been taken off slave ships carried the gospel back to their own towns.",
+          "photo": "archive/crowther-with-missionaries",
+          "country": "nigeria",
+          "aim": "To see that Africans were the main carriers of the gospel in Africa in the 1800s.",
+          "verse": "When the LORD turned things around for Zion, we were like people in a dream.",
+          "verse_ref": "Psalm 126:1",
+          "read": "Psalm 126",
+          "welcome": "What does the word home mean to you?",
+          "passages": [
+            {
+              "heading": "The boy at breakfast",
+              "photo": "archive/samuel-ajayi-crowther",
+              "text": "Ajayi was about 13. His family was at breakfast when raiders burned the town and led them away with ropes round their necks. He was sold several times, once for a horse. A British navy ship stopped the slave ship that carried him, and he was set free in Sierra Leone.",
+              "sources": [
+                "ct-crowther",
+                "dacb-crowther-e"
+              ]
+            },
+            {
+              "photo": "sierra-leone/zion-church-freetown",
+              "text": "Thousands of people like him were set down in Sierra Leone, and many became Christians. By 1842 some of the Yoruba families had bought ships and were sailing home. They asked for missionaries to come with them.",
+              "sources": [
+                "dacb-wilhelm"
+              ]
+            },
+            {
+              "heading": "Hannah, the mother of Samuel",
+              "photo": "nigeria/abeokuta-st-peters",
+              "text": "Ajayi, now called Samuel Crowther, went too. Within weeks he learned that his mother and sisters were alive in a village nearby. They had been apart for 25 years. At first, he wrote, they could only sit and look at each other. His mother was one of the first people baptised there.",
+              "sources": [
+                "dacb-crowther-e",
+                "ct-crowther"
+              ]
+            },
+            {
+              "photo": "archive/crowther-bible-and-glasses",
+              "text": "Crowther settled how Yoruba should be written, and helped to give his people the Bible in it. In 1864 he was made a bishop in Canterbury Cathedral. In his last years, young European missionaries pushed him and his African colleagues aside. In 2014 the Archbishop of Canterbury spoke of shame and regret at how he had been treated.",
+              "sources": [
+                "dacb-crowther-e",
+                "cup-niger",
+                "ct-crowther"
+              ]
+            },
+            {
+              "heading": "Not only missionaries",
+              "photo": "south-africa/genadendal-church",
+              "text": "He was one of many. In South Africa an old woman named Magdalena Tikhuie had led believers under a pear tree for almost fifty years without a missionary. In Ghana 25 people from the Caribbean settled at Akropong in 1843 and helped the church there to take root.",
+              "sources": [
+                "dacb-tikhuie",
+                "pcg-history"
+              ]
+            },
+            {
+              "heading": "Finding the words",
+              "text": "Aster Ganno had been rescued from slavery, and Onesimos Nesib had been sold several times as a child. Together they put the Bible into Oromo, a language of Ethiopia. She wrote down five hundred songs, stories and proverbs from memory to help him find the words. When the New Testament came out, nobody thanked her in print.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            },
+            {
+              "photo": "archive/yoruba-bible",
+              "text": "A Bible in your own language changes who can lead. Once people could read it for themselves, they no longer had to wait for someone from abroad to tell them what it said.",
+              "sources": [
+                "bu-crowther",
+                "dacb-kivebulaya-f"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1792",
+              "text": "Missionaries find Magdalena Tikhuie still leading her church",
+              "source": "dacb-tikhuie"
+            },
+            {
+              "when": "1842",
+              "text": "Freed Yoruba families sail home with the gospel",
+              "source": "dacb-wilhelm"
+            },
+            {
+              "when": "1843",
+              "text": "Christians from the Caribbean settle at Akropong",
+              "source": "pcg-history"
+            },
+            {
+              "when": "1864",
+              "text": "Samuel Ajayi Crowther becomes a bishop",
+              "source": "cup-niger"
+            },
+            {
+              "when": "1871",
+              "text": "The Bible is printed in Twi",
+              "source": "dacb-christaller"
+            },
+            {
+              "when": "1899",
+              "text": "The Bible is printed in Oromo",
+              "source": "dacb-onesimos"
+            }
+          ],
+          "places": [
+            {
+              "name": "Freetown",
+              "at": [
+                8.48,
+                -13.23
+              ]
+            },
+            {
+              "name": "Abeokuta",
+              "at": [
+                7.15,
+                3.35
+              ]
+            },
+            {
+              "name": "Akropong",
+              "at": [
+                5.97,
+                -0.09
+              ]
+            },
+            {
+              "name": "Genadendal",
+              "at": [
+                -34.03,
+                19.55
+              ]
+            },
+            {
+              "name": "Massawa",
+              "at": [
+                15.61,
+                39.45
+              ]
+            }
+          ],
+          "words": [
+            "translation",
+            "missionary",
+            "abolition",
+            "ordination"
+          ],
+          "points": [
+            "Freed people asked for the gospel to go home with them.",
+            "Africans translated the Bible, or did much of the work and were not thanked.",
+            "Samuel Ajayi Crowther was honoured by the church, and then badly wronged by it."
+          ],
+          "questions": [
+            "Which moment in Crowther’s story stays with you?",
+            "Who are the Aster Gannos you know, people whose work nobody has thanked?",
+            "What should a church do when it finds that it has treated someone unjustly?",
+            "Which verse do you know best in the language you grew up with?"
+          ],
+          "prayers": [
+            "God of freedom, you bring captives home. Set free everyone who is enslaved today."
+          ],
+          "action": "Thank someone this week whose work in your church usually goes unseen.",
+          "leader": [
+            "The story of Ajayi’s capture is hard to hear. Read it slowly, and let there be a pause.",
+            "Psalm 126 was sung by people who had come home from exile. Read it once for them, and once for the freed families of Freetown.",
+            "If people in your group speak several languages, ask for one verse in each."
+          ],
+          "books": [
+            {
+              "slug": "samuel-ajayi-crowther-a-life"
+            },
+            {
+              "slug": "journal-of-an-expedition-up-the-niger"
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Where was Ajayi set free?",
+              "answers": [
+                "In Brazil",
+                "In London",
+                "In Sierra Leone",
+                "In Egypt"
+              ],
+              "answer": 2,
+              "reply": "A British navy ship had stopped the slave ship. He became a Christian there and took the name Samuel Crowther.",
+              "source": "ct-crowther"
+            },
+            {
+              "question": "Who helped Onesimos Nesib find the Oromo words he lacked?",
+              "answers": [
+                "Aster Ganno",
+                "Kimpa Vita",
+                "Hannah Crowther",
+                "Queen Victoria"
+              ],
+              "answer": 0,
+              "reply": "She wrote down five hundred riddles, proverbs, stories and songs from memory.",
+              "source": "dacb-onesimos"
+            },
+            {
+              "question": "What had Magdalena Tikhuie kept safe for almost fifty years?",
+              "answers": [
+                "A silver cup",
+                "A church bell",
+                "A letter from the king",
+                "A Dutch New Testament"
+              ],
+              "answer": 3,
+              "reply": "She read from it to the believers, and showed it to the missionaries wrapped in sheepskin.",
+              "source": "dacb-tikhuie"
+            }
+          ]
+        },
+        {
+          "title": "Faith that cost everything",
+          "summary": "In Madagascar and Uganda, young churches were tested by rulers who were afraid of them.",
+          "photo": "archive/munyonyo-martyrs-monument",
+          "country": "uganda",
+          "aim": "To remember the martyrs of Madagascar and Uganda, and to ask what made them so steady.",
+          "verse": "Those who kill the body have no power to kill the soul, so do not be afraid of them. Be afraid instead of him who can destroy soul and body alike in hell.",
+          "verse_ref": "Matthew 10:28",
+          "read": "Matthew 10:26–33",
+          "welcome": "Is there something you would never give up, whatever it cost?",
+          "passages": [
+            {
+              "heading": "The song on the way to the hill",
+              "text": "In the 1820s missionaries opened schools in Madagascar. Then a new queen, Ranavalona, came to the throne, and in 1835 she made Christianity a crime. The missionaries had to go. That same year the Bible was printed in Malagasy, so it stayed when they left.",
+              "sources": [
+                "dacb-rasalama",
+                "dacb-griffiths"
+              ]
+            },
+            {
+              "photo": "archive/ambohipotsy-church",
+              "text": "Rasalama, a young woman, was arrested and given to a man of the court as a slave. She worked hard for him, but she would not work on a Sunday. For that she was condemned. On 14 August 1837 she was led through the city, praying and singing hymns all the way, and there she was killed.",
+              "sources": [
+                "dacb-rasalama"
+              ]
+            },
+            {
+              "text": "Christians went on meeting in secret. One who came was a girl of the royal family. In 1868 she became queen, already a believer, and prayed with pastors who had lived through the persecution on the night before she was crowned.",
+              "sources": [
+                "dacb-ranavalona"
+              ]
+            },
+            {
+              "photo": "archive/antananarivo-cathedral",
+              "text": "Later it was the Catholics’ turn to be alone. When war with France drove out their priests in 1883, a noblewoman named Victoire Rasoamanarivo and a union of lay people kept the church together for two years.",
+              "sources": [
+                "dacb-rasoamanarivo"
+              ]
+            },
+            {
+              "heading": "Twenty-six young men",
+              "photo": "uganda/kampala-namirembe-cathedral-hill",
+              "text": "Christianity reached the court of Buganda, in what is now Uganda, in 1877. King Mwanga was 18 when he came to the throne. He was afraid that Europeans wanted his land, and his fear turned on the Christians in his own palace.",
+              "sources": [
+                "dacb-uganda"
+              ]
+            },
+            {
+              "photo": "archive/munyonyo-martyrs-site",
+              "text": "Charles Lwanga looked after the young pages, taught them the faith and protected them from the king’s sexual demands. In May 1886 they were asked whether they were Christians. They said yes. Sixteen Catholics and ten Anglicans were condemned. They waited for a week together, praying and singing, and died at Namugongo.",
+              "sources": [
+                "dacb-lwanga"
+              ]
+            },
+            {
+              "heading": "Dying together",
+              "photo": "archive/apolo-kivebulaya",
+              "text": "The two missions had been rivals. Their martyrs were not. The killings did not stop the church, and Ugandans were soon carrying the faith over the mountains to their neighbours.",
+              "sources": [
+                "dacb-uganda",
+                "dacb-kivebulaya-f"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1835",
+              "text": "Christianity is banned in Madagascar, and the Bible is printed in Malagasy",
+              "source": "dacb-griffiths"
+            },
+            {
+              "when": "1837",
+              "text": "Rasalama dies",
+              "source": "dacb-rasalama"
+            },
+            {
+              "when": "1868",
+              "text": "A Christian queen is crowned in Madagascar",
+              "source": "dacb-ranavalona"
+            },
+            {
+              "when": "1877",
+              "text": "Anglican missionaries reach Buganda",
+              "source": "dacb-uganda"
+            },
+            {
+              "when": "1886",
+              "text": "The martyrs of Namugongo",
+              "source": "dacb-lwanga"
+            },
+            {
+              "when": "1964",
+              "text": "Twenty-two of the Uganda Martyrs are named saints",
+              "source": "dacb-lwanga"
+            }
+          ],
+          "places": [
+            {
+              "name": "Antananarivo",
+              "at": [
+                -18.91,
+                47.52
+              ]
+            },
+            {
+              "name": "Namugongo",
+              "at": [
+                0.4,
+                32.65
+              ]
+            },
+            {
+              "name": "Kampala",
+              "at": [
+                0.32,
+                32.58
+              ]
+            },
+            {
+              "name": "Boga, Congo",
+              "at": [
+                1.03,
+                29.95
+              ]
+            }
+          ],
+          "words": [
+            "martyr",
+            "saint",
+            "persecution",
+            "laity"
+          ],
+          "points": [
+            "Rasalama sang on the way to her death, and people in Madagascar still tell of it.",
+            "Lay people, many of them women, kept churches alive when their leaders were gone.",
+            "Catholics and Anglicans died together at Namugongo."
+          ],
+          "questions": [
+            "Jesus says “do not be afraid”. How can anyone obey that?",
+            "Rasalama kept Sunday at the cost of her life. What is Sunday for you?",
+            "What do you think the 26 young men said to each other in that last week?",
+            "Rival churches found that they were one family. What would bring the churches in your town closer?"
+          ],
+          "prayers": [
+            "Lord, thank you for those who loved you more than life. Make me faithful in what you ask of me today."
+          ],
+          "action": "Keep next Sunday free for worship and rest, and thank God for Rasalama.",
+          "leader": [
+            "Young people may be in the room. Say that Lwanga protected the pages from the king’s demands, and leave it there.",
+            "If anyone is troubled by the talk of abuse, make sure they know whom they can speak to.",
+            "How many died in Uganda is not known. Histories say about 100 or about 200 Christians in all."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "Why was Rasalama condemned?",
+              "answers": [
+                "She had stolen food",
+                "She would not work on a Sunday",
+                "She had left the country",
+                "She had written a book"
+              ],
+              "answer": 1,
+              "reply": "When her master was angry she told him what she believed. She was sentenced as a rebel against the queen.",
+              "source": "dacb-rasalama"
+            },
+            {
+              "question": "Who kept the Catholic church in Madagascar together when its priests had to leave?",
+              "answers": [
+                "A new bishop",
+                "French soldiers",
+                "The queen",
+                "Victoire Rasoamanarivo and other lay people"
+              ],
+              "answer": 3,
+              "reply": "They did it for two years. The missionaries came back in 1885 to a living church.",
+              "source": "dacb-rasoamanarivo"
+            },
+            {
+              "question": "Who died at Namugongo in 1886?",
+              "answers": [
+                "Catholics and Anglicans together",
+                "Only missionaries",
+                "Soldiers of the king",
+                "Pilgrims from Egypt"
+              ],
+              "answer": 0,
+              "reply": "They were held together for a week beforehand, and prayed and sang.",
+              "source": "dacb-lwanga"
+            }
+          ]
+        },
+        {
+          "title": "Churches with an African voice",
+          "summary": "Africans began to found churches of their own, and some of them drew greater crowds than any mission.",
+          "photo": "archive/nkamba-celebration",
+          "country": "dr-congo",
+          "aim": "To understand why Africans founded their own churches, and what they gave to the wider church.",
+          "verse": "‘In the last days it will happen, God says, that I will pour out my Spirit on all humanity. Your sons and your daughters will prophesy; your young men will see visions, and your old men will have dreams.",
+          "verse_ref": "Acts 2:17",
+          "read": "Acts 2:14–21",
+          "welcome": "Where do you feel most at home when you worship God?",
+          "passages": [
+            {
+              "heading": "A church of our own",
+              "photo": "archive/kimbanguists-kinshasa",
+              "text": "By the late 1800s many African Christians were tired of being led by others. In South Africa, Mangena Mokone said that Black ministers were paid badly and not understood. In 1892 he left the Methodists and founded the Ethiopian Church. In Lagos, Mojola Agbebi and his friends had already formed a Baptist church under their own leaders.",
+              "sources": [
+                "dacb-mokone",
+                "dacb-agbebi"
+              ]
+            },
+            {
+              "heading": "The man with the cross",
+              "text": "In July 1913 a man in a white robe crossed the river into Ivory Coast with two women who sang. William Wadé Harris, a Liberian, carried a cross, a Bible and a bowl for baptising. In village after village he told people to burn their charms and turn to the one God.",
+              "sources": [
+                "dacb-harris"
+              ]
+            },
+            {
+              "text": "In about 18 months more than 100,000 people were baptised. Missionaries in the same area had won some 2,000 in more than 15 years. The French rulers grew afraid of him and threw him out. He had told people to wait for teachers with the Bible, and when Methodists arrived ten years later they found whole congregations waiting.",
+              "sources": [
+                "dacb-harris"
+              ]
+            },
+            {
+              "heading": "Six months, thirty years",
+              "photo": "archive/simon-kimbangu",
+              "text": "In 1921 Simon Kimbangu began to preach and pray for the sick in Congo, and thousands walked to hear him. After six months the Belgian rulers arrested him. He was sentenced to death, and then to life in prison, and he died there thirty years later. His followers met in secret for years, until the ban ended as Congo became independent in 1960. Today theirs is one of the largest churches ever founded in Africa.",
+              "sources": [
+                "dacb-kimbangu",
+                "dacb-kimbangu-b",
+                "dacb-kimbangu-f"
+              ]
+            },
+            {
+              "heading": "A driver and a farm girl",
+              "photo": "archive/joseph-ayo-babalola",
+              "text": "In Nigeria, Joseph Babalola was driving a steamroller when he heard a call to preach. In 1930 crowds filled the fields at Ilesa, and the revival spread from town to town. In South Africa, Christina Nku, a farm worker’s daughter, had a vision of a church with twelve doors, and built one. It was one of the few large churches on the continent to be founded by a woman.",
+              "sources": [
+                "dacb-babalola",
+                "dacb-nku"
+              ]
+            },
+            {
+              "heading": "A place to feel at home",
+              "photo": "archive/nkamba-temple-crowd",
+              "text": "These churches prayed in African languages, danced to African music and took dreams and healing seriously. One scholar called them a place to feel at home. The World Council of Churches credits them with most of the growth of Christianity in Africa in the later 1900s.",
+              "sources": [
+                "wcc-aic-dictionary",
+                "wcc-aic-family"
+              ]
+            },
+            {
+              "text": "Not every new teaching was accepted. The Kimbanguist Church came to say that the Trinity had taken flesh in Kimbangu’s sons. In 2021 the World Council of Churches ended its membership.",
+              "sources": [
+                "dacb-kimbangu-f",
+                "wcc-kimbanguist-2021"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1888",
+              "text": "Christians in Lagos form a Baptist church under their own leaders",
+              "source": "dacb-agbebi"
+            },
+            {
+              "when": "1892",
+              "text": "Mangena Mokone founds the Ethiopian Church",
+              "source": "dacb-mokone"
+            },
+            {
+              "when": "1913",
+              "text": "Harris crosses into Ivory Coast",
+              "source": "dacb-harris"
+            },
+            {
+              "when": "1921",
+              "text": "Kimbangu preaches for six months",
+              "source": "dacb-kimbangu-f"
+            },
+            {
+              "when": "1930",
+              "text": "Revival at Ilesa, Nigeria",
+              "source": "dacb-babalola"
+            }
+          ],
+          "places": [
+            {
+              "name": "Lagos",
+              "at": [
+                6.45,
+                3.4
+              ]
+            },
+            {
+              "name": "Pretoria",
+              "at": [
+                -25.75,
+                28.19
+              ]
+            },
+            {
+              "name": "Grand-Bassam",
+              "at": [
+                5.21,
+                -3.74
+              ]
+            },
+            {
+              "name": "Nkamba",
+              "at": [
+                -5.6,
+                14.83
+              ]
+            },
+            {
+              "name": "Ilesa",
+              "at": [
+                7.62,
+                4.74
+              ]
+            }
+          ],
+          "words": [
+            "african-instituted",
+            "revival",
+            "apartheid",
+            "evangelist"
+          ],
+          "points": [
+            "Many Africans left mission churches because they were not treated as equals.",
+            "Harris, Kimbangu and Babalola drew huge crowds without being sent by anyone abroad.",
+            "These churches made room for African music, language and leadership."
+          ],
+          "questions": [
+            "Why did people listen to Harris when they had not listened to the missionaries?",
+            "What makes a church a place to feel at home? What would make it so for someone new?",
+            "Leaving a church is painful. When might it be right?",
+            "How can Christians test a new teaching fairly?"
+          ],
+          "prayers": [
+            "Holy Spirit, you give your gifts to all people. Help your church to hear every voice."
+          ],
+          "action": "Learn a worship song from an African church this week, and sing it with someone.",
+          "leader": [
+            "Play some music from an African church as people arrive, if you can.",
+            "People may hold strong views on healing and prophecy. Let them say what they have seen, and keep coming back to Acts 2.",
+            "Be fair about the Kimbanguist Church. Tell both what it suffered and why other churches disagree with it."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What did William Wadé Harris carry with him?",
+              "answers": [
+                "A sword and a shield",
+                "A letter from a bishop",
+                "A cross, a Bible and a bowl",
+                "A drum"
+              ],
+              "answer": 2,
+              "reply": "He also wore a white robe, and two women who sang walked with him.",
+              "source": "dacb-harris"
+            },
+            {
+              "question": "How long did Simon Kimbangu preach before he was arrested?",
+              "answers": [
+                "About six months",
+                "About ten years",
+                "One day",
+                "Thirty years"
+              ],
+              "answer": 0,
+              "reply": "He then spent thirty years in prison, until he died in 1951.",
+              "source": "dacb-kimbangu"
+            },
+            {
+              "question": "What was Joseph Babalola’s work before he was a preacher?",
+              "answers": [
+                "He was a fisherman",
+                "He was a teacher",
+                "He was a soldier",
+                "He drove a steamroller"
+              ],
+              "answer": 3,
+              "reply": "He heard the call as he was working on the road to Ilesa.",
+              "source": "dacb-babalola"
+            }
+          ]
+        },
+        {
+          "title": "Walking in the light",
+          "summary": "Revival taught East Africans to tell the truth to one another, and then to dictators.",
+          "photo": "archive/janani-luwum-westminster",
+          "country": "south-africa",
+          "aim": "To see how a changed heart and public courage belong together.",
+          "verse": "But if we walk in the light, just as he is in the light, we share fellowship with one another, and the blood of Jesus, his Son, goes on cleansing us from every sin.",
+          "verse_ref": "1 John 1:7",
+          "read": "1 John 1:5–10",
+          "welcome": "Is it harder to admit that you are wrong, or to tell someone powerful that they are?",
+          "passages": [
+            {
+              "heading": "Two friends in Kampala",
+              "photo": "uganda/kampala-namirembe-windows",
+              "text": "In 1929 two friends read the Bible and prayed together in Kampala. Simeoni Nsibambi was a Ugandan who had left a government job to preach. Joe Church was a tired young missionary doctor. A few years later revival broke out at Church’s hospital in Rwanda.",
+              "sources": [
+                "dacb-balokole"
+              ]
+            },
+            {
+              "photo": "uganda/kabale-church-morning-mist",
+              "text": "People confessed their sins openly and put wrongs right. African and European Christians treated one another as equals, which was rare then. Their song, “Tukutendereza Yesu”, is sung across East Africa to this day. Some church leaders found them hard to live with, and in 1941 a college sent a group of them away.",
+              "sources": [
+                "dacb-balokole",
+                "dacb-uganda"
+              ]
+            },
+            {
+              "heading": "The archbishop’s letter",
+              "photo": "uganda/gulu-st-philips-cathedral",
+              "text": "One of those shaped by the revival was Janani Luwum, archbishop in Uganda under the dictator Idi Amin. In February 1977 he took a letter of protest against the killings to Amin himself. Days later he was arrested. The radio said that he had died in a car crash. His body had bullet wounds.",
+              "sources": [
+                "dacb-luwum",
+                "dacb-luwum-c"
+              ]
+            },
+            {
+              "photo": "archive/lake-bunyonyi",
+              "text": "Bishop Festo Kivengere escaped with his family. Later he wrote a book called I Love Idi Amin. Jesus forgave from the cross, he said, and so he had to forgive.",
+              "sources": [
+                "dacb-kivengere",
+                "dacb-luwum"
+              ]
+            },
+            {
+              "heading": "I will not leave",
+              "photo": "archive/gudina-tumsa-grave",
+              "text": "In Ethiopia, where a military council had taken power, friends offered the Lutheran leader Gudina Tumsa a way out of the country. “Here is my church and my congregation”, he said, and stayed. He was killed in July 1979.",
+              "sources": [
+                "dacb-gudina"
+              ]
+            },
+            {
+              "heading": "Reading the Bible again",
+              "photo": "archive/beyers-naude",
+              "text": "In South Africa, white churches had given apartheid a defence from the Bible. Beyers Naudé, a white minister, went back to his Bible after police shot 69 peaceful protesters at Sharpeville in 1960. He changed his mind, and it cost him his pulpit. Albert Luthuli, a church deacon, led the African National Congress and won the Nobel Peace Prize.",
+              "sources": [
+                "wcc-south-africa",
+                "dacb-naude",
+                "dacb-luthuli"
+              ]
+            },
+            {
+              "photo": "archive/desmond-tutu",
+              "text": "Archbishop Desmond Tutu preached against apartheid with courage and with laughter. When freedom came in 1994 he led the Truth and Reconciliation Commission, and listened for months to people who had suffered. He asked the country to forgive. Some said that it was too much to ask of them.",
+              "sources": [
+                "wcc-tutu-tribute"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1933",
+              "text": "Revival begins at Gahini, Rwanda",
+              "source": "dacb-balokole"
+            },
+            {
+              "when": "1960",
+              "text": "Police shoot 69 protesters at Sharpeville",
+              "source": "dacb-naude"
+            },
+            {
+              "when": "1977",
+              "text": "Archbishop Janani Luwum is killed",
+              "source": "dacb-luwum-c"
+            },
+            {
+              "when": "1979",
+              "text": "Gudina Tumsa is killed in Ethiopia",
+              "source": "dacb-gudina"
+            },
+            {
+              "when": "1986",
+              "text": "The Belhar Confession rejects dividing people by race",
+              "source": "wcc-urcsa"
+            },
+            {
+              "when": "1994",
+              "text": "South Africa votes, in its first election open to all",
+              "source": "wcc-south-africa"
+            }
+          ],
+          "places": [
+            {
+              "name": "Kampala",
+              "at": [
+                0.32,
+                32.58
+              ]
+            },
+            {
+              "name": "Gahini, Rwanda",
+              "at": [
+                -1.84,
+                30.48
+              ]
+            },
+            {
+              "name": "Addis Ababa",
+              "at": [
+                9.01,
+                38.75
+              ]
+            },
+            {
+              "name": "Sharpeville",
+              "at": [
+                -26.69,
+                27.87
+              ]
+            },
+            {
+              "name": "Cape Town",
+              "at": [
+                -33.93,
+                18.42
+              ]
+            }
+          ],
+          "words": [
+            "revival",
+            "confession",
+            "apartheid",
+            "repentance"
+          ],
+          "points": [
+            "Revival in East Africa began with honesty, prayer and friendship across race.",
+            "Church leaders died because they told the truth to rulers.",
+            "The same Bible was used to defend apartheid and to end it, so how we read it matters."
+          ],
+          "questions": [
+            "What does it mean to walk in the light with other people? What makes it hard?",
+            "Festo Kivengere forgave Idi Amin. Does forgiving mean that there should be no justice?",
+            "How could faithful people read the Bible and defend apartheid? What might we be misreading now?",
+            "Is there a letter of protest that your church should write?"
+          ],
+          "prayers": [
+            "Lord Jesus, show me what I need to put right. Give church leaders courage to tell the truth."
+          ],
+          "action": "Put one thing right with one person this week.",
+          "leader": [
+            "Do not ask people to confess private sins in the group. Offer a quiet moment for prayer instead.",
+            "The questions about forgiveness are not simple. Never press someone who has been hurt to forgive.",
+            "If people have family in one of these countries, let them speak first."
+          ],
+          "books": [
+            {
+              "slug": "tukutendereza"
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What did Janani Luwum take to Idi Amin?",
+              "answers": [
+                "A gift of gold",
+                "A letter of protest",
+                "A new constitution",
+                "A request for land"
+              ],
+              "answer": 1,
+              "reply": "The Anglican bishops had written against the killings. He was arrested soon afterwards.",
+              "source": "dacb-luwum-c"
+            },
+            {
+              "question": "What made Beyers Naudé change his mind about apartheid?",
+              "answers": [
+                "A visit to Rome",
+                "An order from the government",
+                "The Bible, which he studied again after Sharpeville",
+                "A dream"
+              ],
+              "answer": 2,
+              "reply": "He lost his standing as a minister for it, and was banned in 1977.",
+              "source": "dacb-naude"
+            },
+            {
+              "question": "What did Desmond Tutu lead after apartheid ended?",
+              "answers": [
+                "The army",
+                "The Truth and Reconciliation Commission",
+                "A new political party",
+                "The World Council of Churches"
+              ],
+              "answer": 1,
+              "reply": "He put forgiveness at its centre, and listened for months to people who had suffered.",
+              "source": "wcc-tutu-tribute"
+            }
+          ]
+        },
+        {
+          "title": "The church in Africa today",
+          "summary": "Almost one Christian in three lives in Africa south of the Sahara, and the African church now sends missionaries to the world.",
+          "photo": "home/ghana-church-members",
+          "aim": "To see the size and the energy of the African church today, and to pray for it with understanding.",
+          "verse": "Tell the nations of his glory, and all the peoples of the wonders he has done.",
+          "verse_ref": "Psalm 96:3",
+          "read": "Psalm 96",
+          "welcome": "What do you hear about Africa in the news? What do you think you are not hearing?",
+          "passages": [
+            {
+              "heading": "The numbers",
+              "photo": "home/dr-congo-kinshasa-worship",
+              "text": "In 1910 about 9% of people in Africa south of the Sahara were Christians. By 2010 it was 63%. In 2020 the region had 697 million Christians, more than any other part of the world.",
+              "sources": [
+                "pew-christianity-2011",
+                "pew-christian-change"
+              ]
+            },
+            {
+              "photo": "uganda/watoto-church-choir",
+              "text": "Most of that growth now comes from families. African Christians are young, and more than four in ten Ugandans are under 15. If present trends go on, more than half of all the world’s Christians will live in this region by 2070.",
+              "sources": [
+                "pew-christian-change",
+                "wb-children",
+                "pew-future-christians"
+              ]
+            },
+            {
+              "heading": "A Sunday in Africa",
+              "photo": "tanzania/shinyanga-choir",
+              "text": "Worship has found its own forms. In 1988 Rome approved a Mass for the Catholics of what is now DR Congo, made to be fully African. In Ghana, Pentecostals and Charismatics are the largest group of Christians. In Ethiopia, priests still pray in the ancient language Ge’ez.",
+              "sources": [
+                "vn-zaire-rite",
+                "irf-ghana",
+                "wcc-ethiopian"
+              ]
+            },
+            {
+              "heading": "Sent from Africa",
+              "photo": "united-kingdom/bristol-first-born-church",
+              "text": "In 1969 Pope Paul VI told African Christians that they were now missionaries to themselves. Today they are missionaries to others. Nigerian agencies count about 15,600 missionaries. A church that began in Lagos in 1952 has started more than 800 congregations in the United Kingdom.",
+              "sources": [
+                "vatican-uganda-1969",
+                "missio-nexus",
+                "ct-uk-churches"
+              ]
+            },
+            {
+              "photo": "malawi/nurses-hymn",
+              "text": "Churches also run clinics and schools, and speak up in public. In Congo, Christians marched for democracy in 1992 and some paid with their lives. When Pope Francis came to Kinshasa in 2023, he asked a vast crowd to lay down their arms and be missionaries of peace.",
+              "sources": [
+                "okapi-1992",
+                "vn-ndolo"
+              ]
+            },
+            {
+              "heading": "What to pray for",
+              "text": "There is grief as well. Many Christians in the Sahel and in parts of Nigeria, Sudan and the Horn of Africa live with violence, and many of their Muslim neighbours do too. Open Doors counts Nigeria as the country where most Christians were killed for their faith in its latest report.",
+              "sources": [
+                "vn-open-doors-2026",
+                "hrw-nigeria-2013"
+              ]
+            },
+            {
+              "photo": "zambia/lusaka-dean-greeting",
+              "text": "African Christians do not need pity. They are the largest part of the family, and they have a great deal to teach the rest of it.",
+              "sources": [
+                "pew-christian-change"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1910",
+              "text": "About 9% of people south of the Sahara are Christians",
+              "source": "pew-christianity-2011"
+            },
+            {
+              "when": "1969",
+              "text": "Paul VI is the first pope to visit Africa",
+              "source": "vatican-uganda-1969"
+            },
+            {
+              "when": "1988",
+              "text": "The Zaire Rite is approved",
+              "source": "vn-zaire-rite"
+            },
+            {
+              "when": "2010",
+              "text": "The share of Christians reaches 63%",
+              "source": "pew-christianity-2011"
+            },
+            {
+              "when": "2020",
+              "text": "697 million Christians live south of the Sahara",
+              "source": "pew-christian-change"
+            }
+          ],
+          "places": [
+            {
+              "name": "Kinshasa",
+              "at": [
+                -4.32,
+                15.31
+              ]
+            },
+            {
+              "name": "Lagos",
+              "at": [
+                6.45,
+                3.4
+              ]
+            },
+            {
+              "name": "Accra",
+              "at": [
+                5.6,
+                -0.19
+              ]
+            },
+            {
+              "name": "Kampala",
+              "at": [
+                0.32,
+                32.58
+              ]
+            },
+            {
+              "name": "Addis Ababa",
+              "at": [
+                9.01,
+                38.75
+              ]
+            },
+            {
+              "name": "Lusaka",
+              "at": [
+                -15.41,
+                28.28
+              ]
+            }
+          ],
+          "words": [
+            "diaspora",
+            "charismatic",
+            "mission",
+            "liturgy"
+          ],
+          "points": [
+            "More Christians live in Africa south of the Sahara than in any other region.",
+            "African churches send missionaries across the world.",
+            "Joy and grief live side by side in the African church, and it asks for our prayers."
+          ],
+          "questions": [
+            "Which number in this part surprised you most?",
+            "What could your church learn from an African church? How could you begin?",
+            "A Nigerian pastor comes to your town as a missionary. How would you welcome them?",
+            "Looking back over eight parts, whose story will you tell to someone else?"
+          ],
+          "prayers": [
+            "Lord, bless your church in Africa. Give it peace, wise leaders and joy, and make me ready to learn."
+          ],
+          "action": "Visit an African church near you, or watch a service from one online, and thank God for it.",
+          "leader": [
+            "Invite someone from an African church to join you for this part, and give them time to speak.",
+            "Africa has more than fifty countries. Remind people that no single picture fits them all.",
+            "Finish by praying through the map, country by country."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "How many Christians lived in Africa south of the Sahara in 2020?",
+              "answers": [
+                "About 70 million",
+                "About 200 million",
+                "About 697 million",
+                "About 2 billion"
+              ],
+              "answer": 2,
+              "reply": "That was 31% of all the Christians in the world.",
+              "source": "pew-christian-change"
+            },
+            {
+              "question": "How did the share of Christians there change between 1910 and 2010?",
+              "answers": [
+                "It rose from about 9% to 63%",
+                "It fell by half",
+                "It stayed the same",
+                "It rose from 60% to 63%"
+              ],
+              "answer": 0,
+              "reply": "Few changes in the history of the church have been so large or so quick.",
+              "source": "pew-christianity-2011"
+            },
+            {
+              "question": "What did Pope Paul VI tell African Christians in 1969?",
+              "answers": [
+                "To wait for more missionaries",
+                "To learn Latin",
+                "To build a great cathedral",
+                "That they were now missionaries to themselves"
+              ],
+              "answer": 3,
+              "reply": "He was in Kampala, on the first visit of a pope to Africa.",
+              "source": "vatican-uganda-1969"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

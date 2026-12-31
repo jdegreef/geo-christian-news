@@ -46,6 +46,31 @@
           ]
         },
         {
+          "title": "Six to eight weeks on one part of the world",
+          "steps": [
+            {
+              "path": "/learn/church-in-africa",
+              "title": "The church in Africa",
+              "why": "Eight parts, from Egypt to Kinshasa."
+            },
+            {
+              "path": "/learn/church-in-asia",
+              "title": "The church in Asia",
+              "why": "Seven parts, on the continent where Christianity began."
+            },
+            {
+              "path": "/learn/church-in-latin-america",
+              "title": "The church in Latin America",
+              "why": "Seven parts, from the conquest to today."
+            },
+            {
+              "path": "/learn/understanding-persecution",
+              "title": "Understanding persecution",
+              "why": "Six parts. Read the notes for leaders before you begin."
+            }
+          ]
+        },
+        {
           "title": "Pray as a group",
           "steps": [
             {

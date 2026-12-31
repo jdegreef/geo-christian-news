@@ -1,4 +1,5 @@
 <script lang="ts">
+	import EmailSignup from '#lib/EmailSignup.svelte';
 	import NewsMore from '#lib/NewsMore.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import Pills from '#lib/Pills.svelte';
@@ -8,7 +9,7 @@
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import { placeName, type Place } from '#lib/types.ts';
 
-	let { data } = $props();
+	let { data, form } = $props();
 	const nameOf = (place: Place) => placeName(place, getLocale()) ?? place.iso2;
 	const stories = $derived(data.stories);
 	const chosen = $derived(data.place ?? data.subject);
@@ -103,6 +104,11 @@
 					{/each}
 				</ul>
 			</div>
+		</section>
+	{/if}
+	{#if data.weekEmail}
+		<section id="email" class="section col no-print">
+			<EmailSignup {form} title={m.week_email_title()} intro={m.week_email_intro()} />
 		</section>
 	{/if}
 	<NewsMore />

@@ -258,6 +258,8 @@ export interface Country extends CountryCard {
 	region: Named | null;
 	/** There is a page at /countries/<slug>/children. */
 	has_childrens_page: boolean;
+	/** There is a page at /countries/<slug>/infographic. */
+	has_infographic: boolean;
 	summary: string;
 	/** The church today, in the order it is told. Empty until it is written. */
 	state: (Passage & { aspect: 'churches' | 'growth' | 'challenges' | 'hope' })[];
@@ -520,12 +522,14 @@ export interface ArticleCard extends Titled {
 	photo: Photo | null;
 }
 
-/** A city, church building or Sunday, as the page that lists its kind shows it. */
+/** A city, church building, Sunday or mission, as the page that lists its kind shows it. */
 export interface PlacedArticle extends ArticleCard {
 	countries: Place[];
+	/** The key of the guide to its family of churches, or empty. */
+	tradition: string;
 }
 
-export interface Article extends PlacedArticle {
+export interface Article extends Omit<PlacedArticle, 'tradition'> {
 	languages: Languages;
 	/** Further photos, shown together. */
 	gallery: Photo[];
@@ -855,4 +859,30 @@ export interface Library {
 	countries: Named[];
 	topics: Named[];
 	facts: { kind: FactKind; title: Run[]; text: Run[]; path: string; sources: Source[] }[];
+}
+
+/** The lines on a country's one page, by their place in the country's own lists. */
+export interface CountryInfographic {
+	/** The country's name in a sentence, such as "the United Kingdom". */
+	in_sentence: string;
+	history: number[];
+	facts: number[];
+	/** The fact that says how far the counts of Christians differ, if they do. */
+	note: number | null;
+}
+
+/** The infographics page: the explainers, and the countries with one page to print. */
+export interface Infographics {
+	explainers: PageCard[];
+	countries: (Named & { photo: Photo | null })[];
+}
+
+/** A drawing with numbered parts, and what each of them is. */
+export interface Explainer extends PageCard {
+	/** The drawing in words. */
+	drawing: string;
+	note: string;
+	/** The guide that says more. */
+	guide: string;
+	steps: { title: string; passages: { text: string; sources: Source[] }[] }[];
 }

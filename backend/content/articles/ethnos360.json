@@ -1,0 +1,96 @@
+{
+  "kind": "society",
+  "year": 1942,
+  "countries": [
+    "united-states",
+    "bolivia",
+    "venezuela"
+  ],
+  "tradition": "evangelical",
+  "languages": {
+    "en": {
+      "title": "Ethnos360",
+      "names": [
+        "New Tribes Mission"
+      ],
+      "summary": "A mission to remote peoples, long called New Tribes Mission, with a record that includes great risk, strong criticism and a grave failure to protect children.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1942",
+          "sources": [
+            "e360-founded"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Paul Fleming",
+          "sources": [
+            "e360-founded"
+          ]
+        },
+        {
+          "label": "Name",
+          "text": "New Tribes Mission until 2017",
+          "sources": [
+            "e360-founded"
+          ]
+        },
+        {
+          "label": "Members and reach",
+          "text": "About 3,000, in more than 30 countries, 2023",
+          "sources": [
+            "e360-update-2023"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Five men in Bolivia",
+          "passages": [
+            {
+              "text": "In 1943 five of its first missionaries were killed in Bolivia when they looked for the Ayoré people. The first friendly meeting came on 12 August 1947.",
+              "sources": [
+                "e360-history",
+                "e360-founded"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Told to leave Venezuela",
+          "passages": [
+            {
+              "text": "In October 2005 President Hugo Chávez announced that the mission must leave Venezuela. He accused it of spying and of exploiting the people. The mission denied this, and some Indigenous leaders spoke up for it. Some anthropologists had criticised it for decades.",
+              "sources": [
+                "ct-ntm-venezuela",
+                "aj-ntm-venezuela"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Abuse at a school",
+          "passages": [
+            {
+              "text": "In 2010 an independent inquiry found that children of missionaries had been abused, sexually and in other ways, at the mission’s boarding school in Senegal in the 1980s, and that leaders had failed them. More than twenty children were sexually abused.",
+              "sources": [
+                "grace-fanda",
+                "ct-ntm-2010",
+                "nbc-ntm-2019"
+              ]
+            },
+            {
+              "text": "The mission admitted that its leaders were to blame and said that it had sinned against the pupils. At that time nobody had been charged with a crime. In 2019 former pupils told their story again on American television.",
+              "sources": [
+                "ct-ntm-2010",
+                "nbc-ntm-2019"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

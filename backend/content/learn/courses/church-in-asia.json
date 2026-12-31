@@ -1,0 +1,1407 @@
+{
+  "kind": "course",
+  "order": 3,
+  "photo": "south-korea/gwacheon-christmas-choir",
+  "languages": {
+    "en": {
+      "title": "The church in Asia",
+      "summary": "From Antioch to Xi’an, Kerala, Nagasaki and Seoul: seven parts on the continent where Christianity began.",
+      "how": [
+        "Each part stands on its own, so you can begin with the country you care about most. Allow 15 minutes alone, or an hour with a group.",
+        "Every part has a map, dates, a Bible passage, questions and a short quiz.",
+        "Leading a group? The leader’s kit has slides, a handout and a plan for each meeting."
+      ],
+      "quiz": {
+        "key": "church-in-asia",
+        "order": 3,
+        "title": "The church in Asia",
+        "summary": "Twenty-one questions from the seven-part course."
+      },
+      "lessons": [
+        {
+          "title": "The faith that went east",
+          "summary": "Christianity began in Asia, and reached China before it reached much of northern Europe.",
+          "photo": "armenia/khor-virap-mount-ararat",
+          "country": "armenia",
+          "aim": "To see that Asia was the first home of the church, and to meet its great eastern missions.",
+          "verse": "When Jesus had been born in Bethlehem of Judea, in the days of King Herod, magi from the east arrived in Jerusalem with a question: “Where is the newborn king of the Jews? We saw his star when it rose, and we have come to worship him.”",
+          "verse_ref": "Matthew 2:1-2",
+          "read": "Matthew 2:1–12",
+          "welcome": "If you drew a map of the early church, which way would the arrows point?",
+          "passages": [
+            {
+              "heading": "An Asian beginning",
+              "photo": "israel/palm-sunday-church-holy-sepulchre-jerusalem",
+              "text": "Jesus was born in Asia. So were all of his first followers. The first church met in Jerusalem, and people were first called Christians at Antioch, in what is now Turkey. Paul and Barnabas set out from Antioch towards the west. Others went east, and their names are mostly forgotten.",
+              "sources": [
+                "acts-2",
+                "acts-11"
+              ]
+            },
+            {
+              "heading": "A king and a pit",
+              "photo": "armenia/khor-virap-altar",
+              "text": "By tradition Armenia became the first Christian country, in 301. The story tells that King Tiridates kept Gregory in a pit for 13 years, and that Gregory then prayed for the king and he was healed. A century later Mesrop Mashtots made an alphabet for Armenian, so that people could read the Bible in it.",
+              "sources": [
+                "vatican-armenia",
+                "ct-armenia"
+              ]
+            },
+            {
+              "heading": "Along the Silk Road",
+              "photo": "iran/st-thaddeus-monastery",
+              "text": "Outside the Roman empire, in what is now Iraq and Iran, the Church of the East grew up. It prayed in Aramaic, a language close to the one Jesus spoke, and it still does. For centuries it was one of the great missionary churches of the world.",
+              "sources": [
+                "wcc-assyrian"
+              ]
+            },
+            {
+              "photo": "china/xian-church-stone",
+              "text": "In 635 a missionary named Alopen arrived at the court of the emperor of China, and was welcomed. A stone tablet put up in Xi’an in 781 tells the story, and it is still there to be read. Poland and Norway became Christian some three hundred years after Alopen.",
+              "sources": [
+                "ct-xian-stele",
+                "vatican-slavs",
+                "wcc-norway"
+              ]
+            },
+            {
+              "heading": "A long misunderstanding",
+              "text": "The Church of the East held that Christ is both Son of God and Son of Man, but would not use some of the words that other churches used. Others called it heretical for 1,500 years. In 1994 its patriarch and Pope John Paul II declared that they confess the same faith.",
+              "sources": [
+                "wcc-assyrian",
+                "vatican-assyrian-1994"
+              ]
+            },
+            {
+              "photo": "lebanon/byblos-saint-john",
+              "text": "Persecution and conquest pushed this church back into the mountains, and it is small today. In Lebanon, Syria, Iraq and Iran, Christians still pray in churches whose roots go back to the first centuries.",
+              "sources": [
+                "wcc-assyrian",
+                "wcc-lebanon",
+                "wcc-iran"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "301",
+              "text": "By tradition, Armenia becomes a Christian country",
+              "source": "vatican-armenia"
+            },
+            {
+              "when": "Early 400s",
+              "text": "Mesrop Mashtots makes the Armenian alphabet",
+              "source": "vatican-armenia"
+            },
+            {
+              "when": "635",
+              "text": "Alopen reaches the emperor’s court in China",
+              "source": "ct-xian-stele"
+            },
+            {
+              "when": "781",
+              "text": "The stone tablet is put up in Xi’an",
+              "source": "ct-xian-stele"
+            },
+            {
+              "when": "1994",
+              "text": "The Church of the East and Rome declare one faith in Christ",
+              "source": "vatican-assyrian-1994"
+            }
+          ],
+          "places": [
+            {
+              "name": "Jerusalem",
+              "at": [
+                31.78,
+                35.22
+              ]
+            },
+            {
+              "name": "Antioch",
+              "at": [
+                36.2,
+                36.16
+              ]
+            },
+            {
+              "name": "Etchmiadzin",
+              "at": [
+                40.16,
+                44.29
+              ]
+            },
+            {
+              "name": "Baghdad",
+              "at": [
+                33.31,
+                44.37
+              ]
+            },
+            {
+              "name": "Xi’an",
+              "at": [
+                34.27,
+                108.95
+              ]
+            }
+          ],
+          "words": [
+            "patriarch",
+            "oriental-orthodox",
+            "tradition",
+            "heresy"
+          ],
+          "points": [
+            "Christianity began in Asia, and spread east as well as west.",
+            "Armenia calls itself the first Christian nation.",
+            "A missionary was welcomed at the Chinese court in 635."
+          ],
+          "questions": [
+            "What surprised you most about this map of the early church?",
+            "Alopen crossed a continent, and we know almost nothing about him. What would you ask him?",
+            "Two churches disagreed about words for 1,500 years. Have you seen a quarrel that was mostly about words?",
+            "Many people think of Christianity as Western. How would you answer a friend who said so?"
+          ],
+          "prayers": [
+            "Lord Jesus, you were born in Asia. Bless the old churches of the Middle East, and keep them in their homes."
+          ],
+          "action": "Tell someone this week about Alopen, or the stone at Xi’an.",
+          "leader": [
+            "Trace the Silk Road on the map with a finger, from Antioch to Xi’an. It is a very long way.",
+            "The story of Gregory and the king was written down long after it happened. Tell it as Armenians do, and say so.",
+            "If you have Christians from the Middle East in your group, let them speak about home, and do not press them."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What does the stone tablet in Xi’an describe?",
+              "answers": [
+                "A battle",
+                "The arrival of the church in China",
+                "The life of the emperor’s mother",
+                "A trade in silk"
+              ],
+              "answer": 1,
+              "reply": "It was put up in 781, and tells of Alopen’s welcome in 635.",
+              "source": "ct-xian-stele"
+            },
+            {
+              "question": "Which country is by tradition the first to become Christian?",
+              "answers": [
+                "Armenia",
+                "Greece",
+                "Italy",
+                "Japan"
+              ],
+              "answer": 0,
+              "reply": "Armenians date it to 301.",
+              "source": "vatican-armenia"
+            },
+            {
+              "question": "In which language does the Church of the East pray?",
+              "answers": [
+                "Latin",
+                "Greek",
+                "Aramaic",
+                "Tamil"
+              ],
+              "answer": 2,
+              "reply": "It is close to the language that Jesus spoke.",
+              "source": "wcc-assyrian"
+            }
+          ]
+        },
+        {
+          "title": "The people of Saint Thomas",
+          "summary": "The church in south India is far older than the ships from Europe that claimed to discover it.",
+          "photo": "india/kerala-parumala-church",
+          "country": "india",
+          "aim": "To meet the ancient church of India, and to see why it had to defend itself against other Christians.",
+          "verse": "Then he said to Thomas, “Put your finger here; see my hands. Bring your hand and put it into my side. Do not be unbelieving any longer, but believing.”",
+          "verse_ref": "John 20:27",
+          "read": "John 20:24–29",
+          "welcome": "Do you find it easy or hard to believe what other people tell you?",
+          "passages": [
+            {
+              "heading": "The apostle on the coast",
+              "photo": "india/chennai-san-thome-basilica",
+              "text": "Christians in Kerala say that the apostle Thomas landed on their coast in the year 52. In twenty years, the story goes, he founded seven places of worship. The date rests on tradition. What is sure is that by the 200s the church there had ties of faith and trade with the churches of Persia.",
+              "sources": [
+                "wcc-malankara"
+              ]
+            },
+            {
+              "heading": "Christians meet Christians",
+              "photo": "india/panaji-immaculate-conception",
+              "text": "For more than a thousand years they kept their own customs and ran their own affairs. Then in 1498 Portuguese ships arrived. The Portuguese found Christians already there, and told them that they were doing it wrong. They were to obey the pope and worship in the Latin way.",
+              "sources": [
+                "wcc-malankara",
+                "wcc-mar-thoma"
+              ]
+            },
+            {
+              "heading": "The oath at the bent cross",
+              "photo": "archive/coonan-cross-church",
+              "text": "In 1653 crowds gathered at a leaning cross in Cochin and swore that they would no longer obey the foreign church authorities. Unity did not come out of it. One part of the community stayed with Rome. Another turned to the Syrian Orthodox Church of Antioch.",
+              "sources": [
+                "wcc-malankara"
+              ]
+            },
+            {
+              "text": "In 1836 some of them began to reform their old church by the Bible, which could now be read in Malayalam. That movement became the Mar Thoma Church. It kept many eastern customs and lives in communion with the Anglicans.",
+              "sources": [
+                "wcc-mar-thoma"
+              ]
+            },
+            {
+              "heading": "One root, many branches",
+              "text": "In 1912 the Malankara Orthodox Church chose its own head in India. The quarrel over that choice went all the way to the Supreme Court, and it has not fully ended.",
+              "sources": [
+                "wcc-malankara"
+              ]
+            },
+            {
+              "heading": "The one who came",
+              "photo": "india/our-lady-of-dolours-basilica",
+              "text": "Thomas is remembered in the Gospel for doubting. In Kerala he is remembered for coming. A third of the Syro-Malabar Catholics, who also trace their church to him, now live outside Kerala, and their communities are spread across Europe and beyond.",
+              "sources": [
+                "john-20",
+                "vn-syro-malabar"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "52",
+              "text": "By tradition, Thomas lands in Kerala",
+              "source": "wcc-malankara"
+            },
+            {
+              "when": "1498",
+              "text": "The Portuguese arrive",
+              "source": "wcc-malankara"
+            },
+            {
+              "when": "1653",
+              "text": "The oath at the bent cross in Cochin",
+              "source": "wcc-malankara"
+            },
+            {
+              "when": "1836",
+              "text": "A movement for reform begins, and later becomes the Mar Thoma Church",
+              "source": "wcc-mar-thoma"
+            },
+            {
+              "when": "1912",
+              "text": "The Malankara Orthodox Church chooses its own head",
+              "source": "wcc-malankara"
+            }
+          ],
+          "places": [
+            {
+              "name": "Cochin",
+              "at": [
+                9.97,
+                76.24
+              ]
+            },
+            {
+              "name": "Chennai",
+              "at": [
+                13.08,
+                80.27
+              ]
+            },
+            {
+              "name": "Goa",
+              "at": [
+                15.5,
+                73.91
+              ]
+            },
+            {
+              "name": "Baghdad",
+              "at": [
+                33.31,
+                44.37
+              ]
+            }
+          ],
+          "words": [
+            "apostle",
+            "tradition",
+            "schism",
+            "eastern-catholic"
+          ],
+          "points": [
+            "By its own tradition the church in Kerala is almost as old as Christianity.",
+            "European Christians tried to take control of it, and in 1653 it swore to be free.",
+            "It is now several churches with one root."
+          ],
+          "questions": [
+            "Thomas asked to see for himself, and Jesus did not turn him away. What does that say to you?",
+            "Imagine that visitors came to your church and told you to change everything. How would you feel?",
+            "When is it right to keep an old custom, and when to change it?",
+            "Is there a quarrel in your own church family that needs prayer?"
+          ],
+          "prayers": [
+            "My Lord and my God, thank you for the church of Saint Thomas. Heal what is divided in it, and in us."
+          ],
+          "action": "Ask an older Christian in your church about a custom, and find out where it came from.",
+          "leader": [
+            "Say clearly what is tradition and what is history. Indian Christians do too, and hold the tradition dear.",
+            "Try not to make villains of anyone. The Portuguese brought real faith as well as real force.",
+            "If someone in your group is from Kerala, ask them which of these churches they belong to."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What happened at the bent cross in Cochin in 1653?",
+              "answers": [
+                "A cathedral was opened",
+                "The Bible was printed",
+                "People swore to be free of foreign church control",
+                "Thomas was buried"
+              ],
+              "answer": 2,
+              "reply": "The community was divided from then on.",
+              "source": "wcc-malankara"
+            },
+            {
+              "question": "What helped the reform that led to the Mar Thoma Church?",
+              "answers": [
+                "A new king",
+                "A dream",
+                "A war with Portugal",
+                "The Bible in Malayalam"
+              ],
+              "answer": 3,
+              "reply": "The movement began in 1836, and set out to reform an ancient church by the Bible.",
+              "source": "wcc-mar-thoma"
+            },
+            {
+              "question": "With which churches did the Christians of Kerala have early ties?",
+              "answers": [
+                "The churches of Persia",
+                "The churches of Ireland",
+                "The churches of Ethiopia",
+                "The churches of Spain"
+              ],
+              "answer": 0,
+              "reply": "The link goes back to the 200s, and was one of faith and trade.",
+              "source": "wcc-malankara"
+            }
+          ]
+        },
+        {
+          "title": "Ships, friars and hidden Christians",
+          "summary": "Missionaries came to Asia with traders and soldiers. Some learned to listen, and some believers went on without them.",
+          "photo": "philippines/paoay-church",
+          "country": "philippines",
+          "aim": "To compare three stories, in the Philippines, Japan and China, of how the gospel met a culture.",
+          "verse": "With the weak I became weak, to win over the weak. To all people I have become all things, so that one way or another I may save some.",
+          "verse_ref": "1 Corinthians 9:22",
+          "read": "1 Corinthians 9:19–23",
+          "welcome": "Have you ever lived among people whose ways were strange to you?",
+          "passages": [
+            {
+              "heading": "The man with the bell",
+              "photo": "archive/francis-xavier",
+              "text": "Francis Xavier came to Goa in the 1540s and walked the streets ringing a bell to gather children. He learned prayers by heart in languages he could hardly speak. He also used the power of the Portuguese, and approved when it was turned on the old churches of the East. In 1549 he reached Japan.",
+              "sources": [
+                "ct-xavier",
+                "vatican-news-japan"
+              ]
+            },
+            {
+              "heading": "In secret",
+              "text": "The church in Japan grew to more than 300,000 people. Then its rulers turned against it. In 1597 twenty-six Christians were crucified at Nagasaki. One of them, Paul Miki, forgave his killers from the cross. In 1614 the faith was banned.",
+              "sources": [
+                "vatican-news-japan",
+                "vn-miki"
+              ]
+            },
+            {
+              "photo": "archive/japan-baptism-bowl",
+              "text": "With no priests, hidden Christians passed on the faith to their children in secret. About 300 years after Xavier, when missionaries could come again, some 100,000 Christians near Nagasaki were still keeping it.",
+              "sources": [
+                "ct-xavier",
+                "vn-japan"
+              ]
+            },
+            {
+              "heading": "A faith made their own",
+              "photo": "archive/manila-san-agustin",
+              "text": "In the Philippines the friars came with a Spanish army in 1565. Most did not force baptism. They asked people to learn the faith first, and taught in local languages. But men were made to work on the churches, and the priest often held the real power in the town.",
+              "sources": [
+                "wcc-ifi",
+                "ct-philippines"
+              ]
+            },
+            {
+              "photo": "archive/binondo-church",
+              "text": "Filipinos made that faith their own. In Lent they sang the story of Christ’s suffering, and heard their own suffering in it. Lorenzo Ruiz, a married man from Manila, died for his faith in Nagasaki in 1637. He was the first Filipino to be named a saint.",
+              "sources": [
+                "ct-philippines",
+                "vatican-ruiz"
+              ]
+            },
+            {
+              "heading": "The wise man from the West",
+              "photo": "archive/matteo-ricci",
+              "text": "In China the Jesuit Matteo Ricci took another way. He studied for some twenty years before he entered Beijing in 1601. He wrote in Chinese about friendship, and scholars came to his house. A Chinese Christian did not have to stop being Chinese, he said. Many in his own church disagreed with him.",
+              "sources": [
+                "vatican-ricci"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1549",
+              "text": "Francis Xavier arrives in Japan",
+              "source": "vatican-news-japan"
+            },
+            {
+              "when": "1565",
+              "text": "Spanish friars and soldiers come to the Philippines",
+              "source": "wcc-ifi"
+            },
+            {
+              "when": "1597",
+              "text": "Twenty-six Christians are crucified at Nagasaki",
+              "source": "vatican-news-japan"
+            },
+            {
+              "when": "1601",
+              "text": "Matteo Ricci enters Beijing",
+              "source": "vatican-ricci"
+            },
+            {
+              "when": "1614",
+              "text": "Christianity is banned in Japan",
+              "source": "vatican-ruiz"
+            },
+            {
+              "when": "1637",
+              "text": "Lorenzo Ruiz dies at Nagasaki",
+              "source": "vatican-ruiz"
+            }
+          ],
+          "places": [
+            {
+              "name": "Goa",
+              "at": [
+                15.5,
+                73.91
+              ]
+            },
+            {
+              "name": "Manila",
+              "at": [
+                14.6,
+                120.98
+              ]
+            },
+            {
+              "name": "Nagasaki",
+              "at": [
+                32.75,
+                129.87
+              ]
+            },
+            {
+              "name": "Beijing",
+              "at": [
+                39.9,
+                116.4
+              ]
+            },
+            {
+              "name": "Cebu",
+              "at": [
+                10.3,
+                123.9
+              ]
+            }
+          ],
+          "words": [
+            "jesuit",
+            "friar",
+            "colonialism",
+            "martyr"
+          ],
+          "points": [
+            "Hidden Christians in Japan kept the faith for more than 200 years without priests.",
+            "Filipinos took a faith that came with soldiers and made it their own.",
+            "Matteo Ricci believed that the gospel completes what is good in a culture."
+          ],
+          "questions": [
+            "What do you think Paul means when he says that he has become all things to all people? Where is the limit?",
+            "If your church lost its building and its leaders tomorrow, what would you teach your children?",
+            "What is good in your own culture, and what does the gospel question?",
+            "Can faith that arrives with an army be real? What would make it so?"
+          ],
+          "prayers": [
+            "Lord, teach us to listen before we speak. Bless the Christians of Japan, the Philippines and China."
+          ],
+          "action": "Learn a prayer or a verse by heart this week, one you could pass on without a book.",
+          "leader": [
+            "The question about hidden Christians works well in pairs. Give people time.",
+            "Keep Christians in China today in your prayers, and do not repeat names or places you may have heard privately.",
+            "If you have Filipino friends in the group, ask how the Pasyon is sung."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What did Matteo Ricci do before he entered Beijing?",
+              "answers": [
+                "He built a fleet",
+                "He studied China’s language and books for some twenty years",
+                "He asked for an army",
+                "He walked from Rome"
+              ],
+              "answer": 1,
+              "reply": "He came to know the teaching of Confucius so well that he could explain it to others.",
+              "source": "vatican-ricci"
+            },
+            {
+              "question": "What did missionaries find near Nagasaki in the 1800s?",
+              "answers": [
+                "An empty cathedral",
+                "A letter from Xavier",
+                "A Spanish fort",
+                "Christians who had kept the faith in secret"
+              ],
+              "answer": 3,
+              "reply": "There were some 100,000 of them, after more than 200 years.",
+              "source": "ct-xavier"
+            },
+            {
+              "question": "Who was Lorenzo Ruiz?",
+              "answers": [
+                "A Spanish governor",
+                "A Jesuit from Rome",
+                "A married man from Manila",
+                "A Japanese trader"
+              ],
+              "answer": 2,
+              "reply": "He is honoured as the first martyr of the Philippines.",
+              "source": "vatican-ruiz"
+            }
+          ]
+        },
+        {
+          "title": "A church begun by readers",
+          "summary": "Koreans found the faith in books, founded their own church, and paid dearly for it.",
+          "photo": "south-korea/seoul-chungdong-methodist",
+          "country": "south-korea",
+          "aim": "To see how lay people can start a church, and how prayer shaped Korean Christianity.",
+          "verse": "They read from the book, from the law of God, clearly, and they gave the sense, so that the people understood what was read.",
+          "verse_ref": "Nehemiah 8:8",
+          "read": "Nehemiah 8:1–12",
+          "welcome": "Which book has changed your life?",
+          "passages": [
+            {
+              "heading": "Before any missionary",
+              "text": "Christianity came to Korea in books. Scholars read what Christians had written in Chinese, and they were moved by it. In 1784 one of them, Yi Seung-hun, went to Beijing, was baptised, came home and baptised his friends. There was no priest in the country. Lay people had founded the church.",
+              "sources": [
+                "ct-korea",
+                "vatican-korea-1984"
+              ]
+            },
+            {
+              "photo": "south-korea/yeoju-prayer-cave",
+              "text": "Nobles and outcasts, men and women, prayed together. That broke every rule of their society. When a Chinese priest was smuggled in, a woman named Kang Wan-suk hid him in her own house. She was put to death in 1801.",
+              "sources": [
+                "ct-korea"
+              ]
+            },
+            {
+              "heading": "A hundred years of danger",
+              "photo": "archive/andrew-kim-taegon-statue",
+              "text": "Persecution came in wave after wave until 1866. Pope John Paul II spoke of some ten thousand martyrs. Families fled to the hills and lived by making pots, and the faith went with them.",
+              "sources": [
+                "vatican-korea-1984",
+                "ct-korea"
+              ]
+            },
+            {
+              "heading": "A Gospel in a trader’s pack",
+              "photo": "south-korea/ganghwa-anglican-church",
+              "text": "Protestants have the same kind of story. In the 1870s young Korean traders in Manchuria helped to translate the New Testament. One of them, Suh Sang-ryun, carried Luke’s Gospel home, and a church began in his town. When American missionaries came in 1884, Koreans were already reading.",
+              "sources": [
+                "ct-korea",
+                "wcc-pck"
+              ]
+            },
+            {
+              "heading": "The sound of many waters",
+              "photo": "archive/jangdaehyun-church-pyongyang",
+              "text": "In January 1907 hundreds of men met in Pyongyang to study the Bible. The leader asked two or three to pray. So many began at once that he told them all to pray aloud together, and it sounded like falling water. People confessed their sins late into the night. Koreans still pray like this.",
+              "sources": [
+                "ct-pyongyang"
+              ]
+            },
+            {
+              "heading": "Faith and freedom",
+              "photo": "archive/seoul-march-1919",
+              "text": "Three years later Japan took over the country. On 1 March 1919 thirty-three Koreans signed a declaration of independence. Sixteen of them were Christians, though Christians were fewer than one person in fifty.",
+              "sources": [
+                "ct-korea",
+                "ct-march-first"
+              ]
+            },
+            {
+              "photo": "south-korea/gwacheon-christmas-choir",
+              "text": "Pyongyang, where the revival began, is now the capital of North Korea. After the war many Christians fled south. Others stayed, and went underground. In the South almost one person in three is a Christian.",
+              "sources": [
+                "ct-pyongyang",
+                "od-north-korea",
+                "pew-composition"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1784",
+              "text": "Yi Seung-hun is baptised in Beijing and comes home",
+              "source": "ct-korea"
+            },
+            {
+              "when": "1866",
+              "text": "The last great wave of persecution begins",
+              "source": "vatican-korea-1984"
+            },
+            {
+              "when": "1884",
+              "text": "Presbyterian missionaries arrive, and find Koreans with the New Testament",
+              "source": "ct-korea"
+            },
+            {
+              "when": "1907",
+              "text": "The Pyongyang revival",
+              "source": "ct-pyongyang"
+            },
+            {
+              "when": "1919",
+              "text": "Koreans declare their independence",
+              "source": "ct-march-first"
+            }
+          ],
+          "places": [
+            {
+              "name": "Seoul",
+              "at": [
+                37.57,
+                126.98
+              ]
+            },
+            {
+              "name": "Pyongyang",
+              "at": [
+                39.03,
+                125.75
+              ]
+            },
+            {
+              "name": "Beijing",
+              "at": [
+                39.9,
+                116.4
+              ]
+            },
+            {
+              "name": "Shenyang, Manchuria",
+              "at": [
+                41.8,
+                123.43
+              ]
+            }
+          ],
+          "words": [
+            "laity",
+            "revival",
+            "confession",
+            "translation"
+          ],
+          "points": [
+            "Lay people founded both the Catholic and the first Protestant churches in Korea.",
+            "About ten thousand Catholics died for their faith in less than a century.",
+            "The revival of 1907 taught Koreans to pray aloud together."
+          ],
+          "questions": [
+            "Why might the authorities have been afraid of people who only met to read?",
+            "In Nehemiah 8 people weep, and then they feast. Why both?",
+            "What would happen in your church if everyone prayed aloud at once?",
+            "How do you hold together love of your country and faith in Christ?"
+          ],
+          "prayers": [
+            "Lord, make us hungry for your word. Comfort your people in North Korea, and bring divided families together."
+          ],
+          "action": "Read the whole Gospel of Luke this week, the book that Suh Sang-ryun carried home.",
+          "leader": [
+            "Try praying aloud all together for one minute, if your group is willing. It feels strange at first.",
+            "When you pray for North Korea, pray in general terms. We leave out details that could put people in danger.",
+            "Those who came late to faith through reading may have a story to tell here."
+          ],
+          "books": [
+            {
+              "slug": "gospel-of-luke"
+            }
+          ],
+          "quiz": [
+            {
+              "question": "How did Christianity first come to Korea?",
+              "answers": [
+                "With an army",
+                "Through books",
+                "With a shipwreck",
+                "Through a royal wedding"
+              ],
+              "answer": 1,
+              "reply": "Scholars read Christian writings in Chinese, and sent one of their number to Beijing to be baptised.",
+              "source": "ct-korea"
+            },
+            {
+              "question": "What did Suh Sang-ryun carry home?",
+              "answers": [
+                "Luke’s Gospel",
+                "A printing press",
+                "A flag",
+                "A bell"
+              ],
+              "answer": 0,
+              "reply": "His home town became known as the cradle of Protestant Christianity in Korea.",
+              "source": "ct-korea"
+            },
+            {
+              "question": "What happened in Pyongyang in 1907?",
+              "answers": [
+                "A cathedral burned down",
+                "The first Korean priest was ordained",
+                "A treaty was signed",
+                "A revival broke out at a Bible study course"
+              ],
+              "answer": 3,
+              "reply": "Hundreds prayed aloud together, and confessed their sins late into the night.",
+              "source": "ct-pyongyang"
+            }
+          ]
+        },
+        {
+          "title": "Words, widows and villages",
+          "summary": "In the 1800s the Bible was put into dozens of languages, and those whom society looked down on read it as good news.",
+          "photo": "archive/carey-with-pandit",
+          "country": "india",
+          "aim": "To see how translation, and care for people at the bottom, changed the church in Asia.",
+          "verse": "Instead, God chose what the world counts foolish, to put the wise to shame. God chose what the world counts weak, to put the strong to shame.",
+          "verse_ref": "1 Corinthians 1:27",
+          "read": "1 Corinthians 1:26–31",
+          "welcome": "Who gets left out in the place where you live?",
+          "passages": [
+            {
+              "heading": "The Bible speaks Tamil",
+              "photo": "archive/serampore-college",
+              "text": "In 1706 two young Germans landed at Tranquebar in south India. One of them, Bartholomäus Ziegenbalg, learned Tamil and gave India its first complete New Testament in one of its own languages. William Carey, an English shoemaker, came to Bengal in 1793. With Indian scholars he put the Bible into dozens of languages.",
+              "sources": [
+                "bu-ziegenbalg",
+                "bu-carey"
+              ]
+            },
+            {
+              "photo": "archive/adoniram-judson",
+              "text": "In Burma, now Myanmar, Adoniram Judson was locked up for 21 months during a war, and his wife Ann kept him alive with food and with pleading. She died soon after he was freed. He finished the whole Bible in Burmese in 1834.",
+              "sources": [
+                "bu-judson",
+                "bu-ann-judson"
+              ]
+            },
+            {
+              "heading": "A home called freedom",
+              "photo": "archive/pandita-ramabai",
+              "text": "Pandita Ramabai knew 18,000 verses of the Hindu scriptures by heart, and had watched her parents and sister starve. In her day a widow, even a child, was expected to live shut away. She became a Christian, spoke up for widows, and opened a home called Mukti, which means freedom. By 1905 more than 2,000 people were in its care. She gave twelve years to putting the Bible into simple Marathi.",
+              "sources": [
+                "ct-ramabai-guru",
+                "bu-ramabai",
+                "ct-ramabai"
+              ]
+            },
+            {
+              "heading": "From the bottom up",
+              "photo": "archive/dornakal-cathedral",
+              "text": "From the 1860s whole communities of Dalits, the people at the bottom of the caste order, came into the church. V. S. Azariah, the first Indian to be an Anglican bishop, saw about 200,000 people join his. He gave them a church where they belonged.",
+              "sources": [
+                "pew-pentecostal-india",
+                "bu-azariah"
+              ]
+            },
+            {
+              "photo": "india/medak-cathedral",
+              "text": "In 1910 Azariah spoke to a great mission conference in Edinburgh. You have given your goods to feed the poor, he told the missionaries, and your bodies to be burned. “We also ask for love. Give us friends.”",
+              "sources": [
+                "ct-missions-1972",
+                "bu-azariah"
+              ]
+            },
+            {
+              "heading": "A people’s church",
+              "photo": "archive/nommensen-statue-tarutung",
+              "text": "On Sumatra the Batak people had turned the first missionaries away. Ludwig Nommensen settled among them in the 1860s, and a chief became his friend. He trained Batak teachers from early on. When he died in 1918 the church had 180,000 members and 788 teachers who also preached. Today it is the largest Protestant church in Indonesia.",
+              "sources": [
+                "bu-nommensen",
+                "wcc-batak"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1706",
+              "text": "Ziegenbalg lands at Tranquebar",
+              "source": "bu-ziegenbalg"
+            },
+            {
+              "when": "1793",
+              "text": "William Carey reaches Calcutta",
+              "source": "bu-carey"
+            },
+            {
+              "when": "1819",
+              "text": "The whole Bible is translated into Chinese by Robert Morrison and William Milne",
+              "source": "bu-morrison"
+            },
+            {
+              "when": "1865",
+              "text": "The first Batak Christians are baptised by Nommensen",
+              "source": "bu-nommensen"
+            },
+            {
+              "when": "1905",
+              "text": "Revival at Mukti, India",
+              "source": "ct-ramabai"
+            },
+            {
+              "when": "1912",
+              "text": "V. S. Azariah becomes a bishop",
+              "source": "bu-azariah"
+            }
+          ],
+          "places": [
+            {
+              "name": "Tranquebar",
+              "at": [
+                11.03,
+                79.85
+              ]
+            },
+            {
+              "name": "Serampore",
+              "at": [
+                22.75,
+                88.34
+              ]
+            },
+            {
+              "name": "Mukti, Kedgaon",
+              "at": [
+                18.5,
+                74.4
+              ]
+            },
+            {
+              "name": "Dornakal",
+              "at": [
+                17.44,
+                80.15
+              ]
+            },
+            {
+              "name": "Tarutung, Sumatra",
+              "at": [
+                2.01,
+                98.96
+              ]
+            }
+          ],
+          "words": [
+            "translation",
+            "missionary",
+            "ordination",
+            "conversion"
+          ],
+          "points": [
+            "The Bible came into dozens of Asian languages, with Asian scholars doing much of the work.",
+            "Widows, Dalits and mountain peoples heard it as news of their own worth.",
+            "Asian leaders asked missionaries for friendship, and not only for help."
+          ],
+          "questions": [
+            "“Give us friends.” What is the difference between helping people and being their friend?",
+            "Why do you think people at the bottom of society so often hear the gospel first?",
+            "Ramabai was careful about joining any one church. What did she see that others missed?",
+            "What would you find hardest to translate into another language: grace, sin, or something else?"
+          ],
+          "prayers": [
+            "God, you chose the weak things of the world. Lift up everyone who is looked down on, and make me a friend."
+          ],
+          "action": "Share a meal this week with someone you have so far only helped, or only greeted.",
+          "leader": [
+            "Caste is painful to talk about, and it has not vanished, in the church or outside it. Listen more than you explain.",
+            "Azariah’s sentence is the heart of this part. Read it aloud twice.",
+            "Compare a verse in several languages, if people have Bibles on their phones."
+          ],
+          "books": [
+            {
+              "slug": "pandita-ramabai-a-life"
+            },
+            {
+              "slug": "things-as-they-are"
+            }
+          ],
+          "quiz": [
+            {
+              "question": "What does the name Mukti mean?",
+              "answers": [
+                "Freedom",
+                "Mother",
+                "River",
+                "Silence"
+              ],
+              "answer": 0,
+              "reply": "Pandita Ramabai opened the home for widows, orphans and women fleeing famine.",
+              "source": "ct-ramabai-guru"
+            },
+            {
+              "question": "What did V. S. Azariah ask of the missionaries in Edinburgh?",
+              "answers": [
+                "More money",
+                "A new hymn book",
+                "To go home",
+                "To be friends"
+              ],
+              "answer": 3,
+              "reply": "“We also ask for love,” he said. “Give us friends.”",
+              "source": "ct-missions-1972"
+            },
+            {
+              "question": "Who did much of the preaching in the Batak church?",
+              "answers": [
+                "Dutch soldiers",
+                "Visiting bishops",
+                "Batak teachers",
+                "Traders from India"
+              ],
+              "answer": 2,
+              "reply": "There were 788 teacher-preachers when Nommensen died in 1918.",
+              "source": "bu-nommensen"
+            }
+          ]
+        },
+        {
+          "title": "Salt in the city",
+          "summary": "In the last hundred years Christians in Asia have stood with workers, prisoners and crowds in the street.",
+          "photo": "archive/edsa-shrine",
+          "country": "philippines",
+          "aim": "To see how small churches, and one large one, have served the public good.",
+          "verse": "You are the salt for the earth. But if salt goes flat, what can give it back its saltiness? It is good for nothing anymore but to be thrown out and walked on.",
+          "verse_ref": "Matthew 5:13",
+          "read": "Matthew 5:13–16",
+          "welcome": "Can a small group of people change a whole country? Have you seen it happen?",
+          "passages": [
+            {
+              "heading": "A student in the slum",
+              "photo": "archive/kagawa-haru",
+              "text": "Toyohiko Kagawa was still a student when he moved into Shinkawa, the worst slum in Kobe, Japan. He lived there to serve people in body and in soul. Later he helped factory workers and poor farmers to ask for their rights. In 1921 he gathered young people who promised to pray, care for the poor and tell others about Christ.",
+              "sources": [
+                "bu-kagawa"
+              ]
+            },
+            {
+              "heading": "Four churches become one",
+              "photo": "india/kolkata-st-pauls-interior",
+              "text": "In 1947 Anglicans, Methodists, Presbyterians and Congregationalists in south India became one church. It had taken thirty years of talking. Azariah had worked for it for twenty of them, and had died before he could see it.",
+              "sources": [
+                "wcc-csi",
+                "bu-azariah"
+              ]
+            },
+            {
+              "photo": "archive/mother-teresa",
+              "text": "In Calcutta in 1948 a teacher named Teresa put on a white sari with a blue border and went to live among the poorest people. When she died her sisters were at work in 123 countries.",
+              "sources": [
+                "vatican-teresa"
+              ]
+            },
+            {
+              "heading": "Four days in February",
+              "photo": "philippines/manila-quiapo-crowd",
+              "text": "In the Philippines Ferdinand Marcos ruled by martial law from 1972. Church workers visited prisoners and wrote down what soldiers did, and some paid with their lives. In February 1986 Cardinal Jaime Sin asked people over the radio to go into the streets. When the Catholic station was silenced, an evangelical one helped to carry the news. After four days Marcos was gone.",
+              "sources": [
+                "ct-philippines",
+                "pew-pentecostal-philippines"
+              ]
+            },
+            {
+              "text": "In South Korea Christians were divided over their own military rulers. Most evangelicals worked with them. Others stood with workers and prisoners, and asked what God was doing among people who suffer.",
+              "sources": [
+                "pew-pentecostal-korea",
+                "wcc-korea"
+              ]
+            },
+            {
+              "heading": "A tunnel in Jakarta",
+              "photo": "indonesia/jakarta-cathedral-christmas",
+              "text": "Indonesia has more Muslims than Christians by about eight to one, and there have been terrible days between them. There is friendship as well. The great mosque in Jakarta was designed by a Christian, and a tunnel now joins it to the Catholic cathedral. The pope and the Grand Imam met there in 2024.",
+              "sources": [
+                "pew-composition",
+                "pew-global-change",
+                "wcc-moluccas",
+                "vatican-indonesia-2024"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1921",
+              "text": "Kagawa gathers the Friends of Jesus",
+              "source": "bu-kagawa"
+            },
+            {
+              "when": "1947",
+              "text": "The Church of South India is formed",
+              "source": "wcc-csi"
+            },
+            {
+              "when": "1948",
+              "text": "Mother Teresa goes to live among the poor of Calcutta",
+              "source": "vatican-teresa"
+            },
+            {
+              "when": "1986",
+              "text": "People power in Manila",
+              "source": "ct-philippines"
+            },
+            {
+              "when": "2024",
+              "text": "The pope and the Grand Imam meet in Jakarta",
+              "source": "vatican-indonesia-2024"
+            }
+          ],
+          "places": [
+            {
+              "name": "Kobe",
+              "at": [
+                34.69,
+                135.2
+              ]
+            },
+            {
+              "name": "Kolkata",
+              "at": [
+                22.57,
+                88.36
+              ]
+            },
+            {
+              "name": "Medak",
+              "at": [
+                18.05,
+                78.26
+              ]
+            },
+            {
+              "name": "Manila",
+              "at": [
+                14.6,
+                120.98
+              ]
+            },
+            {
+              "name": "Seoul",
+              "at": [
+                37.57,
+                126.98
+              ]
+            },
+            {
+              "name": "Jakarta",
+              "at": [
+                -6.17,
+                106.83
+              ]
+            }
+          ],
+          "words": [
+            "ecumenical",
+            "cardinal",
+            "evangelical",
+            "mission"
+          ],
+          "points": [
+            "Kagawa saw prayer, care for the poor and telling others about Christ as one life.",
+            "Filipino Christians of different churches helped to bring down a dictator without war.",
+            "Christians in Asia have often had to learn how to be good neighbours as a minority."
+          ],
+          "questions": [
+            "What does salt do? What would people miss if your church closed?",
+            "Kagawa moved in, and did not only visit. What difference does that make?",
+            "Churches in the Philippines and Korea disagreed about politics. How can Christians disagree well?",
+            "Is there a tunnel you could build, a way to meet neighbours of another faith?"
+          ],
+          "prayers": [
+            "Lord, make us salt and light where we live. Give us courage, patience and good humour."
+          ],
+          "action": "Find one need within ten minutes’ walk of your church, and ask the people there what would help.",
+          "leader": [
+            "Politics will come up. Agree at the start that people can disagree and stay friends.",
+            "Do not tell the Jakarta story as if all were well. Say both things, the wounds and the friendship.",
+            "Finish with the last question. It may lead somewhere."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "Where did Toyohiko Kagawa choose to live as a student?",
+              "answers": [
+                "In a monastery",
+                "In a slum in Kobe",
+                "In a palace in Tokyo",
+                "On a farm"
+              ],
+              "answer": 1,
+              "reply": "It was called Shinkawa, and some 7,500 people lived there.",
+              "source": "bu-kagawa"
+            },
+            {
+              "question": "How did Cardinal Sin call people into the streets of Manila in 1986?",
+              "answers": [
+                "By letter",
+                "By ringing bells",
+                "By radio",
+                "From a ship"
+              ],
+              "answer": 2,
+              "reply": "After four days the dictator, Ferdinand Marcos, was gone.",
+              "source": "ct-philippines"
+            },
+            {
+              "question": "What joins the great mosque and the Catholic cathedral in Jakarta?",
+              "answers": [
+                "A tunnel",
+                "A railway",
+                "A shared roof",
+                "A market"
+              ],
+              "answer": 0,
+              "reply": "The mosque was designed by a Christian. The pope and the Grand Imam met there in 2024.",
+              "source": "vatican-indonesia-2024"
+            }
+          ]
+        },
+        {
+          "title": "The church in Asia today",
+          "summary": "Christians are few in most of Asia, and there are hundreds of millions of them.",
+          "photo": "philippines/quezon-city-simbang-gabi",
+          "country": "philippines",
+          "aim": "To see the variety of the church in Asia now, and to pray for it wisely.",
+          "verse": "Do not be afraid, my little flock. Your Father has gladly chosen to give you the kingdom.",
+          "verse_ref": "Luke 12:32",
+          "read": "Luke 12:22–34",
+          "welcome": "What is it like to be one of a few, at work, at school or in your family?",
+          "passages": [
+            {
+              "heading": "Few, and many",
+              "photo": "philippines/ibaan-simbang-gabi",
+              "text": "In Asia and the Pacific fewer than one person in ten is a Christian, and in the Middle East and North Africa it is the same. Yet the Philippines had about 103 million Christians in 2020. Indonesia had about 28 million.",
+              "sources": [
+                "pew-christian-change",
+                "pew-future-christians",
+                "pew-composition"
+              ]
+            },
+            {
+              "photo": "china/yunnan-village-church",
+              "text": "Counting is hard. Pew’s figure for India is 2.2% of the people, and Open Doors says 5%. For China, Pew gives about 25.7 million Christians, and others say many more. Where it can cost you something to say that you believe, people are careful about what they tell a stranger.",
+              "sources": [
+                "pew-composition",
+                "open-doors-india",
+                "pew-china-christianity"
+              ]
+            },
+            {
+              "heading": "No two alike",
+              "photo": "singapore/new-creation-service",
+              "text": "Every kind of church is here. Nearly half of the Christians in Singapore were raised in another religion or in none. In Lebanon almost three people in ten are Christians. In Japan it is about one in fifty, and has been for years. In Seoul one Pentecostal church had more than half a million members by 1988.",
+              "sources": [
+                "pew-switching-christianity",
+                "pew-composition",
+                "pew-pentecostal-korea"
+              ]
+            },
+            {
+              "heading": "Under pressure",
+              "photo": "india/bangalore-baptist-hospital",
+              "text": "Life can be hard. Open Doors says that two in five Christians in Asia face high levels of persecution or discrimination. Laws in a number of Indian states limit conversion, and Human Rights Watch says that they are misused against Christians and Muslims. India’s government rejects such reports as unfair. A law of 2020 in North Korea bans the Bible.",
+              "sources": [
+                "open-doors-list-2026",
+                "hrw-india-2026",
+                "od-north-korea"
+              ]
+            },
+            {
+              "heading": "Sent and scattered",
+              "photo": "philippines/dumaguete-silliman-church",
+              "text": "Asian Christians are also on the move. More than two million Filipinos were working abroad in 2023, and their churches prepare them to share their faith as they go. Most Catholics in the Gulf are workers from the Philippines and India. Chinese Christians in Italy helped to turn an old hotel in Rome into a school for pastors.",
+              "sources": [
+                "ct-filipino-workers",
+                "vn-uae-catholics",
+                "ct-migrants-europe"
+              ]
+            },
+            {
+              "photo": "philippines/manila-cathedral-christmas",
+              "text": "For nine days before Christmas, Catholics in the Philippines go to Mass at dawn. In 2025 more than 30,000 people did the same in Dubai. People who gather in the dark and wait for the light are as good a picture as any of the church in Asia.",
+              "sources": [
+                "ct-simbang-gabi",
+                "vn-dubai-tagle"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1988",
+              "text": "Yoido Full Gospel Church in Seoul has more than 500,000 members",
+              "source": "pew-pentecostal-korea"
+            },
+            {
+              "when": "2020",
+              "text": "The Philippines has about 103 million Christians",
+              "source": "pew-future-christians"
+            },
+            {
+              "when": "2023",
+              "text": "More than two million Filipinos are working abroad",
+              "source": "ct-filipino-workers"
+            },
+            {
+              "when": "2025",
+              "text": "More than 30,000 people come to the Filipino dawn Masses in Dubai",
+              "source": "vn-dubai-tagle"
+            }
+          ],
+          "places": [
+            {
+              "name": "Manila",
+              "at": [
+                14.6,
+                120.98
+              ]
+            },
+            {
+              "name": "Singapore",
+              "at": [
+                1.29,
+                103.85
+              ]
+            },
+            {
+              "name": "Seoul",
+              "at": [
+                37.57,
+                126.98
+              ]
+            },
+            {
+              "name": "Tokyo",
+              "at": [
+                35.68,
+                139.69
+              ]
+            },
+            {
+              "name": "Beirut",
+              "at": [
+                33.89,
+                35.5
+              ]
+            },
+            {
+              "name": "Dubai",
+              "at": [
+                25.2,
+                55.27
+              ]
+            }
+          ],
+          "words": [
+            "diaspora",
+            "persecution",
+            "religious-freedom",
+            "house-church"
+          ],
+          "points": [
+            "Christians are a small share of the people in most of Asia, and still number many millions.",
+            "Many live with pressure, so numbers are hard to know.",
+            "Asian Christians carry their faith with them when they move for work."
+          ],
+          "questions": [
+            "“Do not be afraid, my little flock.” What does that sound like to a church of one in fifty?",
+            "Why is it hard to count Christians, and why do we want to?",
+            "Who from Asia lives or works near you? What might they teach you about faith?",
+            "Which story from these seven parts will you keep?"
+          ],
+          "prayers": [
+            "Good Shepherd, guard your little flock across Asia. Give them joy before dawn."
+          ],
+          "action": "Get up before dawn one day this week to pray for the church in one Asian country.",
+          "leader": [
+            "Give each person one country from the list to pray for, and let them find it on the map.",
+            "In public prayer for places where Christians are in danger, leave out names, places and anything heard in confidence.",
+            "If you can, end with food from an Asian country, made by someone who grew up with it."
+          ],
+          "books": [
+            {
+              "slug": "with-and-without-christ"
+            }
+          ],
+          "quiz": [
+            {
+              "question": "How many Christians did the Philippines have in 2020?",
+              "answers": [
+                "About 1 million",
+                "About 10 million",
+                "About 50 million",
+                "About 103 million"
+              ],
+              "answer": 3,
+              "reply": "Only the United States, Brazil and Mexico had more.",
+              "source": "pew-future-christians"
+            },
+            {
+              "question": "Why do counts of Christians in India and China differ so much?",
+              "answers": [
+                "Nobody has tried to count",
+                "People may be careful about what they say, and researchers count in different ways",
+                "The countries are too small",
+                "The numbers are kept in Latin"
+              ],
+              "answer": 1,
+              "reply": "For India, Pew says 2.2% of the people and Open Doors says 5%.",
+              "source": "open-doors-india"
+            },
+            {
+              "question": "When do Filipino Catholics go to Mass at dawn?",
+              "answers": [
+                "On nine days before Christmas",
+                "On New Year’s Day",
+                "Every Monday",
+                "In the week after Easter"
+              ],
+              "answer": 0,
+              "reply": "Filipinos keep the custom abroad too. More than 30,000 people came in Dubai in 2025.",
+              "source": "vn-dubai-tagle"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

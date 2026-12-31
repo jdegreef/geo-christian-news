@@ -1,10 +1,11 @@
 import { error } from '@sveltejs/kit';
 import { getLocale } from '#lib/paraglide/runtime.js';
 import { api } from '#lib/server/api.ts';
+import { weekEmailActions, weekEmailOpen } from '#lib/server/week-email.ts';
 import { placeName, type Named, type Place, type Story } from '#lib/types.ts';
 
 export const load = async ({ fetch, url }) => {
-	const all = await api<Story[]>(fetch, 'news/');
+	const [all, weekEmail] = await Promise.all([api<Story[]>(fetch, 'news/'), weekEmailOpen(fetch)]);
 	const locale = getLocale();
 
 	const places = new Map<string, Place & { count: number }>();
@@ -25,6 +26,7 @@ export const load = async ({ fetch, url }) => {
 
 	const name = (place: Place) => placeName(place, locale) ?? place.iso2;
 	return {
+		weekEmail,
 		stories: all.filter(
 			(story) =>
 				(!place || story.countries.some((c) => c.slug === place.slug)) &&
@@ -36,3 +38,5 @@ export const load = async ({ fetch, url }) => {
 		topics: [...topics.values()].sort((a, b) => a.name.localeCompare(b.name, locale))
 	};
 };
+
+export const actions = weekEmailActions;

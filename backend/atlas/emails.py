@@ -5,7 +5,7 @@ Only when the reader confirms does the address go to Resend, which also handles 
 
 The prayer and the country news are two lists ("segments") at Resend. Which countries a reader
 follows is kept there too: each country is a "topic", and its news goes only to readers who
-chose that topic.
+chose that topic. The weekly briefing on the whole world is one more topic on the news list.
 """
 
 import json
@@ -20,6 +20,7 @@ from django.conf import settings
 from django.core import signing
 from django.core.cache import cache
 
+from .briefing import spread_out
 from .models import CountryText, DayPrayer, Story
 from .prayer_year import prayers_from
 
@@ -36,6 +37,9 @@ CONFIRMATIONS_PER_ADDRESS = 3
 # The rest of the 100 tell the owner about mistakes readers report.
 NOTICES_A_DAY = 10
 MOST_FOLLOWED = 20
+# Followed like a country, but it is the week's news from everywhere. No country has this slug.
+WEEK = "week"
+WEEK_TOPIC = "The church this week"
 # Resend takes only a few calls a second.
 PAUSE = 0.6
 
@@ -116,6 +120,16 @@ def send_confirmation(address: str) -> None:
 
 
 def send_news_confirmation(address: str, slugs: list[str]) -> None:
+    if slugs == [WEEK]:
+        _send_link(
+            address,
+            "/news/week/confirm",
+            signing.dumps([address, slugs], salt=NEWS_SALT),
+            f"Confirm your weekly email: {WEEK_TOPIC}",
+            "Please confirm that you want the week’s news of the world church by email from "
+            "Church Observer. It comes on Mondays, once a week at most.",
+        )
+        return
     names = [names.in_sentence for names in _followable().filter(country__slug__in=slugs)]
     _send_link(
         address,
@@ -197,7 +211,9 @@ def _followable():
 
 
 def followable(slugs: list[str]) -> list[str]:
-    """Those of ``slugs`` that are countries a reader can follow, each once."""
+    """Those of ``slugs`` that a reader can follow, each once. The briefing is chosen by itself."""
+    if slugs == [WEEK]:
+        return slugs
     return list(
         _followable().filter(country__slug__in=slugs).values_list("country__slug", flat=True)
     )
@@ -228,14 +244,14 @@ def _topic(country: DayPrayer) -> str:
 
 def follow(address: str, slugs: list[str]) -> None:
     topics = {topic["name"]: topic["id"] for topic in _rows("topics")}
-    chosen = set()
-    for country in _followable().filter(country__slug__in=slugs):
-        name = _topic(country)
+    chosen = [_topic(country) for country in _followable().filter(country__slug__in=slugs)]
+    if slugs == [WEEK]:
+        chosen = [WEEK_TOPIC]
+    for name in chosen:
         if name not in topics:
             # At Resend, "opt_out" means that nobody gets it until they choose it.
             body = {"name": name, "default_subscription": "opt_out"}
             topics[name] = call("POST", "topics", body)["id"]
-        chosen.add(name)
     came_back = _join(address, settings.RESEND_NEWS_SEGMENT_ID)
     call(
         "PATCH",
@@ -316,15 +332,12 @@ def send_daily_prayer(day: date) -> bool:
     return True
 
 
-def country_news(day: date, unsubscribe: str) -> list[tuple[str, dict]]:
-    """Each country's email for the week that ended on the last Monday, with its topic's name.
-
-    It holds the stories a person approved in that week, whatever day the news itself is from.
-    A country with none has no email.
-    """
+def _approved_last_week(day: date):
+    """The stories a person approved in the week that ended on the last Monday, newest first,
+    whatever day the news itself is from."""
     monday = day - timedelta(day.weekday())
     end = datetime(monday.year, monday.month, monday.day, tzinfo=UTC)
-    stories = (
+    return (
         Story.objects.filter(
             language=LANGUAGE,
             status=Story.Status.PUBLISHED,
@@ -334,8 +347,12 @@ def country_news(day: date, unsubscribe: str) -> list[tuple[str, dict]]:
         .order_by("-date", "key")
         .prefetch_related("countries")
     )
+
+
+def country_news(day: date, unsubscribe: str) -> list[tuple[str, dict]]:
+    """Each country's email for last week, with its topic's name. No news, no email."""
     by_country = {}
-    for story in stories:
+    for story in _approved_last_week(day):
         for country in story.countries.all():
             by_country.setdefault(country.pk, []).append(story)
     return [
@@ -346,39 +363,96 @@ def country_news(day: date, unsubscribe: str) -> list[tuple[str, dict]]:
 
 def _news_email(country: DayPrayer, stories: list[Story], unsubscribe: str) -> dict:
     name = country.in_sentence
-    links = [f"{settings.SITE_URL}/news/{story.key}" for story in stories]
-    why = f"You get this because you follow {name} on Church Observer."
+    return _stories_email(
+        f"{country.name}: {stories[0].headline}",
+        [(f"This week’s news from {name}", stories)],
+        f"You get this because you follow {name} on Church Observer.",
+        unsubscribe,
+    )
+
+
+def weekly_briefing(day: date, unsubscribe: str) -> list[tuple[str, dict]]:
+    """Last week's news from everywhere, ending on the good news. Empty if there was none."""
+    stories = list(_approved_last_week(day))
+    full = spread_out(stories)
+    if not full:
+        return []
+    news = [story for story in full if not story.good_news]
+    good = [story for story in full if story.good_news]
+    lead = (news or good)[0]
+    prayers = [story.prayer for story in full if story.prayer][:3]
+    email = _stories_email(
+        f"{WEEK_TOPIC}: {lead.headline}",
+        [(WEEK_TOPIC, news), ("Good news" if news else WEEK_TOPIC, good)],
+        "You get this because you asked for the week’s news from Church Observer.",
+        unsubscribe,
+        prayers=prayers,
+        also=[story for story in stories if story not in full],
+    )
+    return [(WEEK_TOPIC, email)]
+
+
+def _stories_email(
+    subject: str,
+    parts: list[tuple[str, list[Story]]],
+    why: str,
+    unsubscribe: str,
+    prayers: list[str] = (),
+    also: list[Story] = (),
+) -> dict:
+    """An email of stories in brief, each with a link to its page. ``parts``: title and stories."""
     postal = settings.EMAIL_POSTAL_ADDRESS
     change = "Unsubscribe, or change what you get"
-    footer = f'{why}<br><a href="{unsubscribe}" style="color:#6e6358">{change}</a>'
-    return {
-        "from": settings.EMAIL_FROM,
-        "subject": f"{country.name}: {stories[0].headline}",
-        "html": _page(
-            [f"<strong>This week’s news from {escape(name)}</strong>"]
-            + [
+    html, text = [], []
+
+    def title(words):
+        html.append(f"<strong>{escape(words)}</strong>")
+        text.append(words)
+
+    for words, stories in parts:
+        if not stories:
+            continue
+        title(words)
+        for story in stories:
+            url = f"{settings.SITE_URL}/news/{story.key}"
+            html.append(
                 f"<strong>{escape(story.headline)}</strong><br>{escape(story.summary)}<br>"
                 + _link(url, "Read the story and its sources")
-                for story, url in zip(stories, links, strict=True)
-            ],
-            footer + (f"<br>{escape(postal)}" if postal else ""),
-        ),
-        "text": f"This week’s news from {name}\n\n"
-        + "".join(
-            f"{story.headline}\n{story.summary}\n{url}\n\n"
-            for story, url in zip(stories, links, strict=True)
-        )
-        + f"{why}\n{change}: {unsubscribe}"
+            )
+            text.append(f"{story.headline}\n{story.summary}\n{url}")
+    if prayers:
+        title("Pray with the week’s news")
+        html += map(escape, prayers)
+        text += prayers
+    if also:
+        title("Also this week")
+        for story in also:
+            url = f"{settings.SITE_URL}/news/{story.key}"
+            html.append(_link(url, story.headline))
+            text.append(f"{story.headline}\n{url}")
+    footer = f'{escape(why)}<br><a href="{unsubscribe}" style="color:#6e6358">{change}</a>'
+    return {
+        "from": settings.EMAIL_FROM,
+        "subject": subject,
+        "html": _page(html, footer + (f"<br>{escape(postal)}" if postal else "")),
+        "text": "\n\n".join(text)
+        + f"\n\n{why}\n{change}: {unsubscribe}"
         + (f"\n{postal}" if postal else ""),
     }
 
 
-def send_country_news(day: date) -> tuple[list[str], list[str]]:
-    """Send last week's news to the readers of each country. Gives what went, and what failed.
+def weekly_emails(day: date, unsubscribe: str) -> list[tuple[str, dict]]:
+    """Everything that goes out on a Monday: the briefing, then each country's news."""
+    return weekly_briefing(day, unsubscribe) + country_news(day, unsubscribe)
 
+
+def send_country_news(day: date) -> tuple[list[str], list[str]]:
+    """Send last week's news to those who chose the briefing or a country.
+
+    Gives what went, and what failed.
     Safe to run again in the same week: what has gone is not sent twice.
     """
-    ready = country_news(day, "{{{RESEND_UNSUBSCRIBE_URL}}}")
+    ready = weekly_emails(day, "{{{RESEND_UNSUBSCRIBE_URL}}}")
     topics = {topic["name"]: topic["id"] for topic in _rows("topics")}
     gone = _sent()
     week = (day - timedelta(day.weekday() + 7)).isoformat()
