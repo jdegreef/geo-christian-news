@@ -95,7 +95,7 @@ Files in `backend/content/` load on every deploy.
 
 ### Packs for churches
 
-`/countries/<slug>/pack` offers slides, a handout and a prayer sheet, all made from the country's own content, so they are never out of date and nothing extra needs writing. Slides are described once, as plain data, in `frontend/src/lib/slides/pack.ts`; the reader's browser draws them on the page and writes the PowerPoint file, so the server does no work. The two sheets are ordinary pages with print styles. Packs always carry `noindex`, because they repeat the country page.
+`/churches` gathers everything a church can use, with this Sunday's mission moment and every country's pack. `/countries/<slug>/pack` offers slides, a handout and a prayer sheet, all made from the country's own content, so they are never out of date and nothing extra needs writing. Slides are described once, as plain data, in `frontend/src/lib/slides/pack.ts`; the reader's browser draws them on the page and writes the PowerPoint file, so the server does no work. The two sheets are ordinary pages with print styles. Packs always carry `noindex`, because they repeat the country page.
 
 ### Infographics and explainers
 
