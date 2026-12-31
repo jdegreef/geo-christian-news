@@ -15,7 +15,7 @@ from learn.models import Word
 from .models import Article, ArticlePassage, Entry, GuidePassage, Passage, Person, StateLine, Story
 
 # Other names that begin with an article's title. They are never linked.
-SOMEONE_ELSE = ["Martin Luther King", "London Missionary Society"]
+SOMEONE_ELSE = ["Martin Luther King"]
 
 
 class Linker:

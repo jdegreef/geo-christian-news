@@ -189,7 +189,9 @@ test('a reader follows links from a history to an article, and on to others', as
 	await page.getByRole('main').getByRole('link', { name: 'All articles' }).click();
 	await expect(page.getByRole('heading', { name: 'Churches and movements' })).toBeVisible();
 	await page.getByRole('link', { name: 'Mission societies' }).click();
-	await expect(page.getByRole('link', { name: 'The Basel Mission' })).toBeInViewport();
+	await expect(
+		page.locator('#society').getByRole('link', { name: 'The Franciscans' })
+	).toBeInViewport();
 	expect((await page.goto('/articles/atlantis'))?.status()).toBe(404);
 });
 
@@ -494,7 +496,13 @@ test('a reader finds a country in the prayer calendar and opens its day', async 
 });
 
 test('a reader goes from a list of great churches to one of them and back', async ({ page }) => {
-	for (const path of ['/cities', '/great-churches', '/sundays', '/guides/mission-trips']) {
+	for (const path of [
+		'/cities',
+		'/great-churches',
+		'/sundays',
+		'/mission-organizations',
+		'/guides/mission-trips'
+	]) {
 		await page.goto(path);
 		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
 	}

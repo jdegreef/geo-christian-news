@@ -1,0 +1,80 @@
+{
+  "kind": "society",
+  "year": 1994,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "orthodox",
+  "languages": {
+    "en": {
+      "title": "The Orthodox Christian Mission Center",
+      "names": [
+        "Orthodox Christian Mission Center"
+      ],
+      "summary": "The shared mission agency of Orthodox churches in the United States, small in number and rare of its kind.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1984 or 1985, as the mission centre of the Greek Archdiocese",
+          "sources": [
+            "hchc-ocmc",
+            "scoba-ocmc"
+          ]
+        },
+        {
+          "label": "For all Orthodox churches in the country",
+          "text": "1994",
+          "sources": [
+            "hchc-ocmc"
+          ]
+        },
+        {
+          "label": "Place",
+          "text": "St. Augustine, Florida",
+          "sources": [
+            "hchc-ocmc"
+          ]
+        },
+        {
+          "label": "Missionaries",
+          "text": "30 in 2022–23",
+          "sources": [
+            "ocmc-report-2023"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "From one church to all",
+          "passages": [
+            {
+              "text": "The Greek Orthodox Archdiocese moved its mission centre to St. Augustine in Florida in the middle of the 1980s. The first full-time missionaries went to Africa by the end of 1985.",
+              "sources": [
+                "hchc-ocmc"
+              ]
+            },
+            {
+              "text": "In 1994 the centre became the agency of all the main Orthodox churches in the country, and took its present name.",
+              "sources": [
+                "hchc-ocmc"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why it is here",
+          "passages": [
+            {
+              "text": "It reported 30 missionaries in its year 2022–23, far fewer than most organizations in this section. It is here because it brings the Orthodox churches of a whole country together in mission.",
+              "sources": [
+                "ocmc-report-2023",
+                "hchc-ocmc"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

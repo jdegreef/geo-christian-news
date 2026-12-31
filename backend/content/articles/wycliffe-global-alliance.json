@@ -1,0 +1,95 @@
+{
+  "kind": "society",
+  "year": 1942,
+  "countries": [
+    "united-states",
+    "guatemala"
+  ],
+  "tradition": "evangelical",
+  "languages": {
+    "en": {
+      "title": "The Wycliffe Global Alliance",
+      "names": [
+        "Wycliffe Global Alliance",
+        "Wycliffe Bible Translators",
+        "Cameron Townsend"
+      ],
+      "summary": "The family of organizations that translates the Bible, named after the English reformer John Wycliffe.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1942, as Wycliffe Bible Translators",
+          "sources": [
+            "wycliffe-us-story"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "William Cameron Townsend",
+          "sources": [
+            "wycliffe-us-story"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "More than 100 organizations",
+          "sources": [
+            "wycliffe-alliance"
+          ]
+        },
+        {
+          "label": "Sister organization",
+          "text": "SIL International",
+          "sources": [
+            "tsha-sil"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The wrong language",
+          "passages": [
+            {
+              "text": "Townsend went to Guatemala in 1917 to sell Bibles in Spanish, and found that many people there spoke Cakchiquel. He learned it, and finished a New Testament in it about 1931.",
+              "sources": [
+                "motb-wycliffe",
+                "wycliffe-us-story"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Counting translations",
+          "passages": [
+            {
+              "text": "Wycliffe finished its first translation in 1951 and its 500th in 2000.",
+              "sources": [
+                "wycliffe-us-story",
+                "wycliffe-sg-history"
+              ]
+            },
+            {
+              "text": "In 1999 it adopted a goal called Vision 2025: that a translation should be under way in every language that needs one.",
+              "sources": [
+                "wycliffe-sg-history",
+                "wycliffe-us-story"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "An alliance",
+          "passages": [
+            {
+              "text": "Wycliffe is now an alliance of more than 100 organizations and churches from many countries, and is no longer one mission run from America.",
+              "sources": [
+                "wycliffe-alliance"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "kind": "society",
+  "year": 1945,
+  "countries": [
+    "united-states",
+    "united-kingdom",
+    "mexico",
+    "south-sudan",
+    "ecuador",
+    "uganda"
+  ],
+  "tradition": "evangelical",
+  "photo": "uganda/kajjansi-mission-aircraft",
+  "languages": {
+    "en": {
+      "title": "Mission Aviation Fellowship",
+      "names": [],
+      "summary": "Pilots who had flown in the Second World War and then used small planes to reach places without roads.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1945, in Britain and the United States",
+          "sources": [
+            "maf-us-history",
+            "maf-uk-history"
+          ]
+        },
+        {
+          "label": "First flight",
+          "text": "23 February 1946, Betty Greene at the controls",
+          "sources": [
+            "maf-greene"
+          ]
+        },
+        {
+          "label": "Aircraft",
+          "text": "More than 115, 2025",
+          "sources": [
+            "maf-uk-2025"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "More than 25 countries, 2025",
+          "sources": [
+            "maf-uk-2025"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Betty Greene",
+          "passages": [
+            {
+              "text": "Betty Greene had flown for the American forces as one of the Women Airforce Service Pilots. On 23 February 1946 she flew two Bible translators to Mexico, the first flight of the American fellowship.",
+              "sources": [
+                "maf-greene",
+                "wheaton-greene"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Britain and Sudan",
+          "passages": [
+            {
+              "text": "Three men in Britain had the same idea at the end of the war. Their work in Sudan began in 1950.",
+              "sources": [
+                "maf-uk-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ecuador, 1956",
+          "passages": [
+            {
+              "text": "Nate Saint, one of the fellowship’s pilots, was killed with four other missionaries in Ecuador in 1956. They had been trying to make friends with the Waorani people.",
+              "sources": [
+                "maf-us-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The planes carry patients, medicine, food, teachers and church workers of many kinds.",
+              "sources": [
+                "maf-uk-2025",
+                "maf-uk-history"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
