@@ -95,7 +95,7 @@ Files in `backend/content/` load on every deploy.
 
 ### Packs for churches
 
-`/countries/<slug>/pack` offers slides, a handout and a prayer sheet, all made from the country's own content, so they are never out of date and nothing extra needs writing. Slides are described once, as plain data, in `frontend/src/lib/slides/pack.ts`; the reader's browser draws them on the page and writes the PowerPoint file, so the server does no work. The two sheets are ordinary pages with print styles. Packs always carry `noindex`, because they repeat the country page.
+`/churches` gathers everything a church can use, with this Sunday's mission moment and every country's pack. `/countries/<slug>/pack` offers slides, a handout and a prayer sheet, all made from the country's own content, so they are never out of date and nothing extra needs writing. Slides are described once, as plain data, in `frontend/src/lib/slides/pack.ts`; the reader's browser draws them on the page and writes the PowerPoint file, so the server does no work. The two sheets are ordinary pages with print styles. Packs always carry `noindex`, because they repeat the country page.
 
 ### Infographics and explainers
 
@@ -134,7 +134,7 @@ When someone shares a page, messaging apps show the page's own photo. `/share/<f
    **The weekly round.** Aim for five to seven new drafts a week, each resting on two independent reports, with at least one in three good news. Not two copies of the same agency's report: those are one source. A person's own memory or a church's own event may rest on one. A second report whose headline or address names someone we protect is not linked. Then a person reviews them in one sitting, by Sunday if they are to be in Monday's email.
 4. **Correct.** Change the story in the admin and say what was wrong in `correction`, which readers see. Any change to a published story takes it off the site, and its shared link stops working, until a person publishes it again.
 
-These pages make themselves from published stories: `/news/week` (the newest week with at least four stories, up to eight of them in full, no more than two from one region), `/news/good` (stories with "Good news" ticked in the admin, or `"good_news": true` in a new file) and the timelines. All of them, `/on-this-day` and `/church-calendar` carry `noindex` until the owner opens them.
+These pages make themselves from published stories: `/news/week/sheet` (one side of paper for a church to print: up to five of the week's stories, two of them good news, and three prayers), `/news/week` (the newest week with at least four stories, up to eight of them in full, no more than two from one region), `/news/good` (stories with "Good news" ticked in the admin, or `"good_news": true` in a new file) and the timelines. All of them, `/on-this-day` and `/church-calendar` carry `noindex` until the owner opens them.
 
 `/news/how-we-check` tells readers all this. Change it whenever the way we work changes, or when a new source fills a gap it names.
 

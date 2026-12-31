@@ -73,6 +73,10 @@
 	"week_history": "Esta semana en la historia",
 	"week_next": "Próximamente",
 	"week_others": "Otras semanas",
+	"week_sheet": "Imprimir la hoja del domingo",
+	"sheet_from": "Según {names}",
+	"pray_story": "Orar por esta noticia",
+	"pray_amen": "Amén",
 	"week_email_title": "Recibe las noticias de la semana por correo",
 	"week_email_intro": "La Iglesia esta semana: las principales noticias del mundo, buenas noticias y tres oraciones. Un correo cada lunes. Cancela la suscripción cuando quieras.",
 	"week_confirm_title": "Confirma tu correo semanal",
@@ -1036,5 +1040,14 @@
 	"info_words": "Lo mismo en palabras",
 	"info_alt": "{title}, en imagen. Todo su contenido está escrito abajo.",
 	"info_send": "La Iglesia en una página ({name}): {address}",
-	"info_guide": "Leer la guía"
+	"info_guide": "Leer la guía",
+	"churches_title": "Para las iglesias",
+	"churches_intro": "Diapositivas, folletos, oraciones y mapas para sus cultos y grupos. Todo es gratis e indica cada fuente.",
+	"churches_sunday": "Este domingo",
+	"churches_sunday_get": "Ver la diapositiva y el texto",
+	"churches_packs": "Material de cada país",
+	"churches_packs_intro": "Diapositivas con notas, un folleto y una hoja de oración. Elija un país para ver su material.",
+	"churches_more": "Más para su iglesia",
+	"glance_note": "Otras fuentes pueden dar cifras distintas.",
+	"glance_facts": "Ver los datos"
 }

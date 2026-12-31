@@ -120,6 +120,16 @@
 	</section>
 {/if}
 
+<section class="section">
+	<div class="col glossary">
+		<div>
+			<h2>{m.churches_title()}</h2>
+			<p>{m.churches_intro()}</p>
+		</div>
+		<a class="btn" href={localizeHref('/churches')}>{m.churches_more()}</a>
+	</div>
+</section>
+
 <section class="section" id="read">
 	<div class="col">
 		<div class="section-head">

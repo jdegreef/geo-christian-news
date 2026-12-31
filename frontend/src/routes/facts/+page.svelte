@@ -2,6 +2,7 @@
 	import { tick } from 'svelte';
 	import { afterNavigate } from '$app/navigation';
 	import CopyButton from '#lib/CopyButton.svelte';
+	import FindPills from '#lib/FindPills.svelte';
 	import FactList, { withSource } from '#lib/FactList.svelte';
 	import PageHead from '#lib/PageHead.svelte';
 	import Pills from '#lib/Pills.svelte';
@@ -59,7 +60,13 @@
 		{#each choices as { key, label, all, now } (key)}
 			<details class="card" bind:open={open[key]}>
 				<summary>{label}</summary>
-				<div class="list"><Pills {label} items={pills(key, all, now)} /></div>
+				<div class="list">
+					{#if key === 'country'}
+						<FindPills {label} items={pills(key, all, now)} />
+					{:else}
+						<Pills {label} items={pills(key, all, now)} />
+					{/if}
+				</div>
 			</details>
 		{/each}
 	</div>

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import Compare from '#lib/Compare.svelte';
+	import FindPills from '#lib/FindPills.svelte';
 	import PageHead from '#lib/PageHead.svelte';
-	import Pills from '#lib/Pills.svelte';
 	import { MORE } from '#lib/nav.ts';
 	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
@@ -85,9 +85,16 @@
 	<div class="col">
 		<h1>{m.compare()}</h1>
 		<p class="muted">{m.compare_intro()}</p>
-		<h2 class="choose">{m.compare_choose()}</h2>
-		<Pills label={m.compare_choose()} items={pills} />
-		<p class="small muted help">{m.compare_choose_help()}</p>
+		<details class="card choose">
+			<summary>
+				{m.compare_choose()}
+				<span class="small muted">{picked.map((c) => c.name).join(', ')}</span>
+			</summary>
+			<div class="list">
+				<p class="small muted">{m.compare_choose_help()}</p>
+				<FindPills label={m.compare_choose()} items={pills} />
+			</div>
+		</details>
 		<Compare countries={picked} />
 	</div>
 </section>
@@ -171,11 +178,22 @@
 
 <style>
 	.choose {
-		margin-block: 1.75rem 0.75rem;
-		font-size: var(--fs-h3);
+		margin-block: 1.75rem 2rem;
 	}
-	.help {
-		margin-block: 0.75rem 2rem;
+	summary {
+		padding: 0.75rem 1.25rem;
+		font-weight: 600;
+		cursor: pointer;
+	}
+	summary span {
+		display: block;
+		font-weight: 400;
+	}
+	.list {
+		padding: 0.25rem 1.25rem 1.25rem;
+	}
+	.list > p {
+		margin-block-end: 0.75rem;
 	}
 	.scroll {
 		--names: min(11rem, 45vw);
