@@ -123,9 +123,17 @@
           "title": "The end",
           "passages": [
             {
-              "text": "He came home from Oslo to be confined again. He was old and nearly blind. In July 1967 he was struck by a train near his home and killed.",
+              "text": "He came home from Oslo to be confined again. He was old and nearly blind. In July 1967 he was fatally injured near his home. An inquest that year said that a train had struck him.",
               "sources": [
-                "dacb-luthuli-b"
+                "dacb-luthuli-b",
+                "maverick-luthuli-2025"
+              ]
+            },
+            {
+              "text": "In October 2025 a South African court set that finding aside. It ruled that he had been beaten to death by the apartheid police.",
+              "sources": [
+                "maverick-luthuli-2025",
+                "timeslive-luthuli-2025"
               ]
             },
             {
