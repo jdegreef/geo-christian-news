@@ -1,0 +1,85 @@
+{
+  "kind": "society",
+  "year": 1953,
+  "countries": [
+    "ghana"
+  ],
+  "tradition": "pentecostal",
+  "languages": {
+    "en": {
+      "title": "The Church of Pentecost",
+      "names": [
+        "Church of Pentecost"
+      ],
+      "summary": "A church that grew up in Ghana around an Irish missionary and now has members in most countries of the world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1937, when James McKeown came to the Gold Coast",
+          "sources": [
+            "hts-cop"
+          ]
+        },
+        {
+          "label": "Present name",
+          "text": "1 August 1962",
+          "sources": [
+            "cop-uk-history"
+          ]
+        },
+        {
+          "label": "Missionaries",
+          "text": "331 at the end of 2025",
+          "sources": [
+            "cop-statistics"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "210 nations besides Ghana",
+          "sources": [
+            "cop-statistics"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "James McKeown",
+          "passages": [
+            {
+              "text": "The Apostolic Church in Britain sent James McKeown, from Northern Ireland, to the Gold Coast in 1937. He gave African leaders wide freedom.",
+              "sources": [
+                "hts-cop",
+                "walker-cop"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "On its own",
+          "passages": [
+            {
+              "text": "McKeown and most of the Ghanaian members broke with the Apostolic Church in 1953. Their church became the Church of Pentecost on 1 August 1962.",
+              "sources": [
+                "hts-cop",
+                "cop-uk-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Carried by migrants",
+          "passages": [
+            {
+              "text": "Much of the growth abroad came from Ghanaians who moved for work or study and started to meet for prayer. The church then sent them pastors and missionaries.",
+              "sources": [
+                "walker-cop"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

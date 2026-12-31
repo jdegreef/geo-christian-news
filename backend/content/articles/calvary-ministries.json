@@ -1,0 +1,75 @@
+{
+  "kind": "society",
+  "year": 1975,
+  "countries": [
+    "nigeria"
+  ],
+  "tradition": "evangelical",
+  "languages": {
+    "en": {
+      "title": "CAPRO",
+      "names": [
+        "Calvary Ministries"
+      ],
+      "summary": "A Nigerian mission founded by young people in 1975, with workers in more than forty countries.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1975, Zaria, Nigeria",
+          "sources": [
+            "capro-new-about",
+            "capro-ng-about"
+          ]
+        },
+        {
+          "label": "Full name",
+          "text": "Calvary Ministries",
+          "sources": [
+            "capro-about"
+          ]
+        },
+        {
+          "label": "Missionaries",
+          "text": "More than 700",
+          "sources": [
+            "capro-about"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "43 countries",
+          "sources": [
+            "capro-about"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Young people in Zaria",
+          "passages": [
+            {
+              "text": "A group of young Nigerians began to preach in the north of their country in the 1970s. They were attacked on one of their journeys, and came away more certain that they should go on. Bayo Famonure led them.",
+              "sources": [
+                "capro-new-about",
+                "afrigo-capro"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Africans sending Africans",
+          "passages": [
+            {
+              "text": "Most of its support has come from Nigerian Christians. Its missionaries now come from many African countries.",
+              "sources": [
+                "afrigo-capro",
+                "capro-about"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "kind": "society",
+  "year": 1893,
+  "countries": [
+    "nigeria",
+    "ethiopia"
+  ],
+  "tradition": "evangelical",
+  "languages": {
+    "en": {
+      "title": "SIM International",
+      "names": [
+        "Sudan Interior Mission"
+      ],
+      "summary": "A mission that failed twice in West Africa before it took root, and that helped to start one of the largest churches in Nigeria.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1893",
+          "sources": [
+            "sim-history-full"
+          ]
+        },
+        {
+          "label": "Founders",
+          "text": "Walter Gowans, Thomas Kent and Rowland Bingham",
+          "sources": [
+            "sim-history-full"
+          ]
+        },
+        {
+          "label": "Earlier name",
+          "text": "Sudan Interior Mission",
+          "sources": [
+            "sim-history"
+          ]
+        },
+        {
+          "label": "Workers",
+          "text": "More than 4,000 on one page of its own; 1,600 missionaries on a partner’s page",
+          "sources": [
+            "sim-ils",
+            "sim-forum"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Two graves and two failures",
+          "passages": [
+            {
+              "text": "Three young men landed in Lagos in 1893 and wanted to go inland. Gowans and Kent died of fever in 1894. Bingham went home.",
+              "sources": [
+                "sim-history-full",
+                "sim-history"
+              ]
+            },
+            {
+              "text": "Malaria ended a second attempt as well. A third party opened a base at Patigi, in what is now Nigeria, in 1902.",
+              "sources": [
+                "sim-history-full",
+                "ecwa-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A church that sends",
+          "passages": [
+            {
+              "text": "The churches that grew from the work in Nigeria are now ECWA, which has a mission of its own, the Evangelical Missionary Society.",
+              "sources": [
+                "ecwa-history",
+                "ems-about"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "Several other missions have joined SIM over the years. It says that its workers come from more than 60 nations and serve in more than 70 countries.",
+              "sources": [
+                "sim-ils",
+                "sim-history-full"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

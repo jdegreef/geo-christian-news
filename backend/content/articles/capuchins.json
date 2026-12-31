@@ -1,0 +1,95 @@
+{
+  "kind": "society",
+  "year": 1528,
+  "countries": [
+    "italy",
+    "angola",
+    "dr-congo"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/mbanza-kongo-old-view",
+  "languages": {
+    "en": {
+      "title": "The Capuchins",
+      "names": [
+        "Capuchins"
+      ],
+      "summary": "A stricter branch of the Franciscan family, whose friars worked in the kingdom of Kongo from 1645.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1525, approved in 1528",
+          "sources": [
+            "ofmcap-history",
+            "newadvent-capuchins"
+          ]
+        },
+        {
+          "label": "First leader",
+          "text": "Matteo da Bascio, an Italian friar",
+          "sources": [
+            "newadvent-capuchins"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "10,572 friars, end of 2015",
+          "sources": [
+            "ofmcap-statistics"
+          ]
+        },
+        {
+          "label": "Family",
+          "text": "Franciscan",
+          "sources": [
+            "newadvent-capuchins"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Back to the beginning",
+          "passages": [
+            {
+              "text": "In 1525 Matteo da Bascio, an Italian friar, wanted to live as simply as Francis of Assisi had. The pope approved the new way of life in 1528.",
+              "sources": [
+                "newadvent-capuchins",
+                "ofmcap-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Kongo",
+          "photo": "archive/kongo-crucifix",
+          "passages": [
+            {
+              "text": "Twelve Capuchins reached the mouth of the Congo River in May 1645. The kingdom of Kongo had had Christian kings since long before they came.",
+              "sources": [
+                "psu-fromont"
+              ]
+            },
+            {
+              "text": "Some of the friars left written and painted records of what they saw. Historians still use them to study central Africa in those years.",
+              "sources": [
+                "psu-fromont"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The first martyr",
+          "passages": [
+            {
+              "text": "Fidelis of Sigmaringen, a German Capuchin, was killed in 1622 while preaching in Switzerland. He is called the first martyr of the order.",
+              "sources": [
+                "newadvent-capuchins"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

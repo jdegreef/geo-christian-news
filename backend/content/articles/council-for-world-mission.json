@@ -1,0 +1,81 @@
+{
+  "kind": "society",
+  "year": 1795,
+  "countries": [
+    "united-kingdom",
+    "singapore"
+  ],
+  "tradition": "reformed",
+  "photo": "archive/ship-duff-tahiti",
+  "languages": {
+    "en": {
+      "title": "The Council for World Mission",
+      "names": [
+        "Council for World Mission",
+        "London Missionary Society"
+      ],
+      "summary": "The old London Missionary Society, which handed its power to the churches it had planted.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1795, as the London Missionary Society",
+          "sources": [
+            "cwm-history"
+          ]
+        },
+        {
+          "label": "Present form",
+          "text": "1977",
+          "sources": [
+            "cwm-history"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "36 churches",
+          "sources": [
+            "cwm-about"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The ship Duff",
+          "passages": [
+            {
+              "text": "Christians of several churches founded the society in London in September 1795. Its first ship, the Duff, sailed in August 1796 with thirty missionaries and reached Tahiti in March 1797.",
+              "sources": [
+                "slnsw-lms",
+                "archiveshub-lms"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "David Livingstone and others",
+          "photo": "archive/david-livingstone",
+          "passages": [
+            {
+              "text": "Its best-known missionary was David Livingstone.",
+              "sources": [
+                "cwm-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Everyone at one table",
+          "passages": [
+            {
+              "text": "In 1977 the society gave way to a council in which every church has a say, whether it once sent missionaries or received them. Two other British missions came into it as well.",
+              "sources": [
+                "cwm-history"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

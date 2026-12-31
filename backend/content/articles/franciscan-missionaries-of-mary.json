@@ -1,0 +1,88 @@
+{
+  "kind": "society",
+  "year": 1877,
+  "countries": [
+    "india",
+    "france",
+    "china"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/franciscan-missionaries-of-mary-india",
+  "languages": {
+    "en": {
+      "title": "The Franciscan Missionaries of Mary",
+      "names": [
+        "Franciscan Missionaries of Mary"
+      ],
+      "summary": "A congregation of women founded in the hills of south India in 1877 for mission to the whole world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "6 January 1877, Ootacamund, India",
+          "sources": [
+            "fmm-vatican-passion"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Mary of the Passion, from Nantes in France",
+          "sources": [
+            "fmm-vatican-passion"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "Almost 5,000 sisters, reported in 2025",
+          "sources": [
+            "fmm-vn-2025"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "71 countries",
+          "sources": [
+            "fmm-reach"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Begun in India",
+          "passages": [
+            {
+              "text": "Mary of the Passion was a French sister working in India. After a painful division in her community she and others began again at Ootacamund, and the pope approved the new institute in January 1877.",
+              "sources": [
+                "fmm-vatican-passion"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "China, 1900",
+          "passages": [
+            {
+              "text": "Seven of the sisters were killed in China in 1900, during the Boxer rising. They were declared saints in 2000.",
+              "sources": [
+                "fmm-vatican-passion",
+                "fmm-au-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The founder was beatified in 2002. Her sisters still move between continents, and in India they work with people on the edge of society.",
+              "sources": [
+                "fmm-vatican-passion",
+                "fmm-vn-2025"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

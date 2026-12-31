@@ -1,0 +1,66 @@
+{
+  "kind": "society",
+  "year": 1979,
+  "countries": [
+    "india"
+  ],
+  "tradition": "evangelical",
+  "languages": {
+    "en": {
+      "title": "The Gospel Echoing Missionary Society",
+      "names": [
+        "Gospel Echoing Missionary Society"
+      ],
+      "summary": "An Indian society, known as GEMS, that runs schools and medical work in the north of the country.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Registered",
+          "text": "1979",
+          "sources": [
+            "gems-contact"
+          ]
+        },
+        {
+          "label": "Known as",
+          "text": "GEMS",
+          "sources": [
+            "gems-contact"
+          ]
+        },
+        {
+          "label": "Workers",
+          "text": "2,418",
+          "sources": [
+            "icu-gems"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "From south to north",
+          "passages": [
+            {
+              "text": "A young man from south India moved north in 1972 to begin the work.",
+              "sources": [
+                "mgm-gems"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Schools and medicine",
+          "passages": [
+            {
+              "text": "The society runs schools, some of them for children from very poor families, and gives medical care.",
+              "sources": [
+                "gems-contact",
+                "mgm-gems"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

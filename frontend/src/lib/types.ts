@@ -518,12 +518,14 @@ export interface ArticleCard extends Titled {
 	photo: Photo | null;
 }
 
-/** A city, church building or Sunday, as the page that lists its kind shows it. */
+/** A city, church building, Sunday or mission, as the page that lists its kind shows it. */
 export interface PlacedArticle extends ArticleCard {
 	countries: Place[];
+	/** The key of the guide to its family of churches, or empty. */
+	tradition: string;
 }
 
-export interface Article extends PlacedArticle {
+export interface Article extends Omit<PlacedArticle, 'tradition'> {
 	languages: Languages;
 	/** Further photos, shown together. */
 	gallery: Photo[];

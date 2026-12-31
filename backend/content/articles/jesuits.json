@@ -1,0 +1,115 @@
+{
+  "kind": "society",
+  "year": 1540,
+  "countries": [
+    "italy",
+    "india",
+    "japan",
+    "china",
+    "argentina",
+    "brazil",
+    "ethiopia"
+  ],
+  "tradition": "catholic",
+  "photo": "argentina/san-ignacio-mini-ruins",
+  "languages": {
+    "en": {
+      "title": "The Jesuits",
+      "names": [
+        "Jesuits",
+        "Society of Jesus"
+      ],
+      "summary": "The Catholic order that Ignatius of Loyola and his companions began in 1540, which reached Japan within ten years and was once closed down by a pope.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1540, approved by Pope Paul III",
+          "sources": [
+            "jesuits-global-history"
+          ]
+        },
+        {
+          "label": "Official name",
+          "text": "Society of Jesus",
+          "sources": [
+            "jesuits-global-history"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "13,768, reported in 2025",
+          "sources": [
+            "america-jesuits-2025"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "110 countries",
+          "sources": [
+            "america-jesuits-2025"
+          ]
+        },
+        {
+          "label": "Closed down",
+          "text": "1773 to 1814",
+          "sources": [
+            "jesuits-1814",
+            "historytoday-jesuits"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Sent at once",
+          "photo": "archive/japan-baptism-bowl",
+          "passages": [
+            {
+              "text": "Pope Paul III approved the new order in 1540. Francis Xavier, one of the first companions, was soon on his way to Asia. He reached Goa in India in May 1542.",
+              "sources": [
+                "jesuits-global-history",
+                "ewtn-xavier"
+              ]
+            },
+            {
+              "text": "In 1549 he sailed on to Japan with two other Jesuits and a Japanese convert named Anjirō. He died in December 1552 on the island of Shangchuan, within sight of China, still looking for a way in.",
+              "sources": [
+                "jcap-xavier",
+                "ewtn-xavier"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Closed and opened again",
+          "passages": [
+            {
+              "text": "Pope Clement XIV closed the order in 1773. It lived on in Russia, where the pope’s order was not carried out.",
+              "sources": [
+                "historytoday-jesuits",
+                "jesuits-1814"
+              ]
+            },
+            {
+              "text": "Pope Pius VII restored it for the whole world in 1814, forty-one years later.",
+              "sources": [
+                "jesuits-1814"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The order counted 13,768 members in 110 countries in 2025. Pope Francis, who died that year, was a Jesuit.",
+              "sources": [
+                "america-jesuits-2025"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
