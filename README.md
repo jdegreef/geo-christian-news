@@ -106,9 +106,13 @@ Files in `backend/content/` load on every deploy.
 
 Every fact has a "Make a picture" button, which opens `/countries/<slug>/share`. The reader picks a shape and one of the country's photos, and the browser draws the picture, so new facts and photos need nothing extra. It starts with the photo matched to the fact as its mission moment, or else the country's lead photo. The source, our name and the photo's credit are part of every picture; keep them there. The shapes are in `frontend/src/lib/slides/card.ts`.
 
+### Pictures for shared links
+
+When someone shares a page, messaging apps show the page's own photo. `/share/<folder>/<file>.jpg` draws it when asked for: the photo, our name, and the photo's credit, which a news story's calls a library photo. Give `PageHead` the page's `photo` and the rest follows. The credit is always there; when our fonts lack its letters (Cyrillic, Korean and others), or a page has no photo, the picture is `/share.png` instead. `MALLOC_ARENA_MAX=2` in the start command keeps the server's memory low while it draws.
+
 ### Tools for visitors
 
-- **Ask (`/ask`).** Answers are our own lines, word for word, each with its sources. `backend/atlas/ask.py` picks them by matching words; no AI writes anything, and it costs nothing. When nothing matches well it says so. The words it leaves out or treats as alike are under `ask` in `search.json`.
+- **Ask (`/ask`).** Answers are our own lines, word for word, each with its sources. `backend/atlas/ask.py` picks them by matching words; no AI writes anything, and it costs nothing. When nothing matches well it says so. The words it leaves out or treats as alike are under `ask` in `search.json`. A question that a guide's title or heading asks too gets that guide's answer; `pages` there lists other wordings for one. "Is the church growing in …?" gets the figures for each year we have, and with any count of Christians come the country page's facts that say other counts differ.
 - **Your church's world map (`/church-map`).** The church's name and countries live only in the page's address, so nothing is stored. The browser draws the picture.
 - **Listen.** The button in the header reads a page aloud with the browser's own voice, so it is free. Some browsers make that voice on their maker's servers. Where no voice starts, the reader is told so. `frontend/src/lib/speech.ts` decides what is read: headings and text, not menus, tables or references. Put `data-silent` on anything else it should skip.
 - **Report a mistake (`/report`).** Reports are kept in the admin, under Reports, with the page they are about and nothing about the reader. Set `REPORTS_TO` on the API service to have them emailed too, at most 10 a day. It needs `RESEND_API_KEY`. Never write the address in this repository.

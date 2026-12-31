@@ -9,17 +9,20 @@
 		guides,
 		under = '/guides',
 		heading = 'h3',
-		narrow = false
+		narrow = false,
+		row = false
 	}: {
 		guides: Pick<PageCard, 'key' | 'title' | 'summary' | 'photo'>[];
 		under?: string;
 		heading?: 'h2' | 'h3';
 		/** Five to a row on a wide screen, not four. */
 		narrow?: boolean;
+		/** On a phone, one row to swipe along, so that a page with many of these stays short. */
+		row?: boolean;
 	} = $props();
 </script>
 
-<ul class={{ narrow }}>
+<ul class={{ narrow, row }}>
 	{#each guides as { key, title, summary, photo } (key)}
 		<li>
 			<a class="card" href={localizeHref(`${under}/${key}`)}>
@@ -51,6 +54,25 @@
 	}
 	.narrow {
 		grid-template-columns: repeat(auto-fill, minmax(min(12.5rem, 100%), 1fr));
+	}
+	@media (max-width: 639.98px) {
+		.row {
+			grid-auto-flow: column;
+			grid-template-columns: none;
+			/* Part of the next card shows, so a reader sees there is more. */
+			grid-auto-columns: min(17rem, 78%);
+			gap: 1rem;
+			overflow-x: auto;
+			/* Room for a focus ring, which the scrolling box would cut off. */
+			margin: -4px;
+			padding: 4px;
+			padding-block-end: 0.75rem;
+			scroll-snap-type: x proximity;
+			scroll-padding-inline: 4px;
+		}
+		.row li {
+			scroll-snap-align: start;
+		}
 	}
 	li {
 		display: flex;

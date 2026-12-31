@@ -28,7 +28,12 @@
 	}
 </script>
 
-<PageHead title={essay.title} description={essay.summary} listed={essay.finished} />
+<PageHead
+	title={essay.title}
+	description={essay.summary}
+	listed={essay.finished}
+	photo={essay.photo}
+/>
 
 {#if essay.photo}
 	<PhotoHero photos={[essay.photo]} folder="{PHOTOS}/{essay.photo.folder}">

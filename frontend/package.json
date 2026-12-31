@@ -12,7 +12,7 @@
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build",
-		"start": "node build",
+		"start": "MALLOC_ARENA_MAX=2 node build",
 		"prepare": "paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide --strategy url baseLocale && svelte-kit sync",
 		"check": "npm run prepare && svelte-check --tsconfig ./tsconfig.json",
 		"format": "prettier --write .",
@@ -39,5 +39,9 @@
 		"svelte-check": "^4.8.0",
 		"typescript": "^6.0.3",
 		"vite": "^8.4.2"
+	},
+	"dependencies": {
+		"fontkit": "^3.1.1",
+		"sharp": "^0.35.6"
 	}
 }

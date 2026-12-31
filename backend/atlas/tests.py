@@ -1,3 +1,4 @@
+import json
 import re
 from datetime import UTC, date, datetime, timedelta
 from email.utils import format_datetime
@@ -1445,6 +1446,15 @@ class ReportTests(TestCase):
         self.assertEqual(set(Report.objects.values_list("page", flat=True)), {""})
 
 
+class SharePictureTests(TestCase):
+    def test_every_photo_gives_its_credit_whichever_shelf_it_is_on(self):
+        for key in ("kenya/kericho-sacred-heart", "archive/desmond-tutu"):
+            found = self.client.get(f"/api/photos/{key}/credit/").json()
+            self.assertTrue(found["credit"] and found["license"], key)
+        for key in ("ghana/kericho-sacred-heart", "kenya/none"):
+            self.assertEqual(self.client.get(f"/api/photos/{key}/credit/").status_code, 404)
+
+
 class AskTests(TestCase):
     def ask(self, question, language="en"):
         response = self.client.get("/api/ask/", {"q": question, "language": language})
@@ -1478,6 +1488,35 @@ class AskTests(TestCase):
         for question in ("Who won the World Cup in 1998?", "best pizza recipe", "", "?", "the"):
             found = self.ask(question)
             self.assertEqual((found["answers"], found["figures"]), ([], []), question)
+
+    def test_whether_the_church_is_growing_gets_figures_over_time_and_other_counts(self):
+        found = self.ask("Is the church growing in Iran?")
+        shares = [f["year"] for f in found["figures"] if f["measure"] == "christian_share"]
+        self.assertEqual(shares, [2010, 2020])
+        # Counts for Iran are far apart, and the answer has to say so.
+        self.assertIn("far apart", found["answers"][0]["text"])
+        self.assertEqual(self.ask("Is Islam growing in Iran?")["figures"], [])
+
+    def test_a_question_one_of_our_guides_asks_gets_its_answer(self):
+        for question, page in {
+            "How many Christians are there in the world?": "/guides/how-many-christians",
+            "Which country has the most Christians?": "/guides/where-do-christians-live",
+            "Is the church growing?": "/guides/is-christianity-growing",
+            "What do Orthodox Christians believe?": "/guides/orthodox",
+        }.items():
+            answers = self.ask(question)["answers"]
+            self.assertEqual({a["path"].split("#")[0] for a in answers}, {page}, question)
+            self.assertTrue(any(a["sources"] for a in answers), question)
+        # An answer about the world is not one about a continent.
+        africa = self.ask("How many Christians are there in Africa?")["answers"]
+        self.assertNotEqual(africa[0]["path"], "/guides/how-many-christians")
+
+    def test_every_page_listed_for_a_question_exists(self):
+        listed = json.loads((settings.BASE_DIR / "content" / "search.json").read_text())
+        for path, questions in listed["en"]["ask"]["pages"].items():
+            for question in questions:
+                paths = [a["path"] for a in self.ask(question)["answers"]]
+                self.assertIn(path, paths, question)
 
     def test_draft_news_is_never_an_answer(self):
         story = Story.objects.exclude(summary="").first()

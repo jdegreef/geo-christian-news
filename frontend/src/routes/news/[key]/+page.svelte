@@ -40,6 +40,7 @@
 	description={story.summary}
 	published={story.date}
 	listed={false}
+	{photo}
 />
 
 <article class="col">

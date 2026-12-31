@@ -14,7 +14,7 @@
 	];
 </script>
 
-<PageHead title={m.about_title()} description={m.about_intro()} />
+<PageHead title={m.about_title()} description={m.about_intro()} photo={data.photo} />
 {#snippet words()}
 	<h1>{m.about_title()}</h1>
 	<p class="lead">{m.about_intro()}</p>

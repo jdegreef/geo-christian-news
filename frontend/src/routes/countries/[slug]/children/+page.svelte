@@ -68,6 +68,7 @@
 	title={m.children_link({ name })}
 	description={m.children_description({ name })}
 	listed={country.finished}
+	photo={country.photo}
 />
 
 <div class="childrens-page">

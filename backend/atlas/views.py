@@ -364,6 +364,17 @@ def photo(request, folder, file):
 
 
 @api_view(["GET"])
+def photo_credit(request, folder, file):
+    """What the picture for a shared link needs of any photo we hold, the archive's too."""
+    held = Photo.objects.filter(file=file).select_related("country")
+    photo = next((p for p in held if p.folder == folder), None)
+    if photo is None:
+        raise Http404
+    names = ("width", "height", "focus", "credit", "license")
+    return Response({name: getattr(photo, name) for name in names})
+
+
+@api_view(["GET"])
 def countries(request):
     """Every country with a name in this language, and its figures, for lists and comparisons."""
     language = _language(request)

@@ -55,7 +55,12 @@
 	<p class="lead">{guide.summary}</p>
 {/snippet}
 
-<PageHead title={guide.title} description={guide.summary} listed={guide.finished} />
+<PageHead
+	title={guide.title}
+	description={guide.summary}
+	listed={guide.finished}
+	photo={guide.photo}
+/>
 
 {#if guide.photo}
 	<PhotoHero photos={[guide.photo]} folder="{PHOTOS}/{guide.photo.folder}" children={words} />

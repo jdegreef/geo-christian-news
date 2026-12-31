@@ -37,7 +37,12 @@
 	<p class="lead">{history.summary}</p>
 {/snippet}
 
-<PageHead {title} description={history.summary} listed={history.finished} />
+<PageHead
+	{title}
+	description={history.summary}
+	listed={history.finished}
+	photo={history.photos[0]}
+/>
 
 {#if history.photos.length}
 	<PhotoHero photos={history.photos} folder="{PHOTOS}/{history.slug}" children={words} />

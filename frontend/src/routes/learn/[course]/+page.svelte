@@ -22,7 +22,7 @@
 	<p class="lead">{course.summary}</p>
 {/snippet}
 
-<PageHead title={course.title} description={course.summary} listed={false} />
+<PageHead title={course.title} description={course.summary} listed={false} photo={course.photo} />
 {#if course.photo}
 	<PhotoHero photos={[course.photo]} folder="{PHOTOS}/{course.photo.folder}" children={words} />
 {:else}

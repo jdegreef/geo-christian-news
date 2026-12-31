@@ -176,7 +176,12 @@
 	</ul>
 {/snippet}
 
-<PageHead title={country.name} description={country.summary} listed={country.finished} />
+<PageHead
+	title={country.name}
+	description={country.summary}
+	listed={country.finished}
+	photo={country.photos[0]}
+/>
 
 {#snippet words()}
 	<h1 class="country">{country.name}</h1>

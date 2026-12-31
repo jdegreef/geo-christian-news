@@ -45,7 +45,7 @@
 	const read = READ.map(({ path, label, intro }) => ({ path, title: label(), summary: intro() }));
 </script>
 
-<PageHead title={m.learn_title()} description={m.learn_intro()} listed={false} />
+<PageHead title={m.learn_title()} description={m.learn_intro()} listed={false} photo={hero} />
 
 {#snippet words()}
 	<h1>{m.learn_title()}</h1>

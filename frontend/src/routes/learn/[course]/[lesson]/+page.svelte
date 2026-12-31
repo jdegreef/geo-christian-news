@@ -31,7 +31,7 @@
 	<p class="lead">{lesson.summary}</p>
 {/snippet}
 
-<PageHead title={lesson.title} description={lesson.summary} listed={false} />
+<PageHead title={lesson.title} description={lesson.summary} listed={false} photo={lesson.photo} />
 
 {#key lesson.number}
 	{#if photo}
