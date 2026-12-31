@@ -1,0 +1,381 @@
+{
+  "kind": "flagship",
+  "photo": "armenia/khor-virap-mount-ararat",
+  "languages": {
+    "en": {
+      "title": "Monks, nuns and monasteries",
+      "summary": "They walked into the desert to be alone, and the world came after them. How people who gave up everything shaped farming, music, books, missions and prayer.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "A man walks into the desert",
+          "photo": "archive/monastery-of-st-anthony",
+          "passages": [
+            {
+              "text": "In Egypt, late in the 200s, a young man named Antony heard the words of Jesus read in church. Sell what you have and give to the poor. He took them as meant for him.",
+              "sources": [
+                "ct-antony",
+                "dacb-anthony"
+              ]
+            },
+            {
+              "text": "He lived in tombs, then in a ruined fort, and at last by a spring near the Red Sea. He wanted to be alone with God. It did not work. So many people followed that one writer thought there were ten thousand monks in the desert in his time.",
+              "sources": [
+                "ct-antony",
+                "dacb-anthony"
+              ]
+            },
+            {
+              "text": "Athanasius, the bishop of Alexandria, wrote his life. It spread quickly, and led thousands to become monks.",
+              "sources": [
+                "ct-antony",
+                "vatican-athanasius"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Not alone",
+          "photo": "archive/pachomius",
+          "passages": [
+            {
+              "text": "Pachomius had been a soldier. As a prisoner he was fed by strangers who turned out to be Christians, and he never forgot it. He gathered people into houses where they prayed, worked and ate together under one rule. When he died in 346 there were more than 5,000 monks in nine monasteries. His sister led two houses of nuns.",
+              "sources": [
+                "dacb-pachomius"
+              ]
+            },
+            {
+              "text": "These are the two ways of the monk ever since. One is the hermit, alone with God. The other is the community. Most monks and nuns have lived the second, and honoured the first.",
+              "sources": [
+                "dacb-pachomius",
+                "ct-antony"
+              ]
+            },
+            {
+              "text": "Women were there from the beginning. In Jerusalem Melania founded a monastery for women in 374, six years before there was one beside it for men. In Bethlehem Paula built houses for women, and paid for Jerome’s.",
+              "sources": [
+                "chi-monastic-timeline",
+                "ct-jerome"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "East and West",
+          "photo": "greece/meteora-rousanou-monastery",
+          "table": {
+            "columns": [
+              "In the East",
+              "In the West"
+            ],
+            "rows": [
+              {
+                "name": "Who shaped it",
+                "cells": [
+                  {
+                    "text": "Basil, a bishop in what is now Turkey, in the 300s",
+                    "sources": [
+                      "vatican-basil"
+                    ]
+                  },
+                  {
+                    "text": "Benedict, an abbot in Italy, in the 500s",
+                    "sources": [
+                      "vatican-benedict"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How they are grouped",
+                "cells": [
+                  {
+                    "text": "There are no separate orders. Monks and nuns look to Basil as a guide",
+                    "sources": [
+                      "vatican-basil"
+                    ]
+                  },
+                  {
+                    "text": "Many orders, such as Benedictines, Cistercians and Carthusians",
+                    "sources": [
+                      "chi-monastic-timeline"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who becomes a bishop",
+                "cells": [
+                  {
+                    "text": "Bishops are chosen from among the monks. A parish priest may be a married man",
+                    "sources": [
+                      "wcc-eastern-orthodox"
+                    ]
+                  },
+                  {
+                    "text": "Most bishops are not monks. Priests of the Latin church are as a rule unmarried, monks or not",
+                    "sources": [
+                      "wcc-catholic-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "A place to picture",
+                "cells": [
+                  {
+                    "text": "Mount Athos in Greece, or the caves of Kyiv",
+                    "sources": [
+                      "unesco-athos",
+                      "unesco-kyiv"
+                    ]
+                  },
+                  {
+                    "text": "Monte Cassino in Italy, or Cluny in France",
+                    "sources": [
+                      "vatican-benedict",
+                      "vatican-cluny"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Pray and work",
+          "photo": "archive/benedict-of-nursia",
+          "passages": [
+            {
+              "text": "Around 530, on a hill south of Rome, Benedict wrote what he called a little rule for beginners. It divides the day between prayer, work and reading. Nobody owns anything. The abbot must listen even to the youngest, because God often shows the youngest what is best.",
+              "sources": [
+                "ct-benedict",
+                "vatican-benedict",
+                "chi-monastic-timeline"
+              ]
+            },
+            {
+              "text": "It asked for less than others had asked, and so it lasted. Guests were to be welcomed as if they were Christ. Within a few centuries most monasteries in western Europe lived by it.",
+              "sources": [
+                "chi-poorhouse",
+                "ct-benedict"
+              ]
+            },
+            {
+              "text": "Some rules were harsher. In the monasteries of the Irishman Columbanus a monk who wished to hit another had 40 days on bread and water, and if he drew blood it was three years. Columbanus also made puns on the names of popes.",
+              "sources": [
+                "ct-columbanus"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The day of a monk",
+          "photo": "germany/beuron-monk-choir-stalls",
+          "passages": [
+            {
+              "text": "Monks measure the day by prayer and not by the clock. Several times between night and night they stop work and go to church to sing the psalms. Benedict called it the work of God, and said that nothing should be put before it.",
+              "sources": [
+                "chi-monastic",
+                "vatican-benedict"
+              ]
+            },
+            {
+              "text": "Between the prayers there is work. Monks have farmed, brewed, taught, copied books and cooked. In Paris in the 1600s a lay brother named Lawrence, who had no learning, said that he was as close to God among the pots and pans of the kitchen as in the chapel.",
+              "sources": [
+                "ct-benedict",
+                "ct-brother-lawrence"
+              ]
+            },
+            {
+              "text": "At meals somebody reads aloud, and the rest are quiet. Silence is not a punishment. The monks of Cluny said that it kept the heart ready for prayer.",
+              "sources": [
+                "vatican-cluny"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Islands and wild coasts",
+          "photo": "archive/iona-abbey",
+          "passages": [
+            {
+              "text": "In Ireland the monastery, not the city, was the heart of the church. From there monks went abroad. Columba went to the island of Iona in the 500s, and Aidan from Iona to Lindisfarne in the north of England. Columbanus walked across Europe as far as Italy. He and his followers founded at least 60 houses.",
+              "sources": [
+                "ct-celtic",
+                "bede-book-3",
+                "ct-columbanus"
+              ]
+            },
+            {
+              "text": "Such places were rich and hard to defend. In 806 Vikings came to Iona and killed the monks there. Others began again.",
+              "sources": [
+                "chi-monastic-timeline"
+              ]
+            },
+            {
+              "text": "Much of northern and eastern Europe first heard the gospel from monks. Boniface went from England to Germany, and sent home for nuns as well as monks to come and teach.",
+              "sources": [
+                "vatican-boniface"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Growing rich, and starting again",
+          "photo": "archive/bernard-of-clairvaux",
+          "passages": [
+            {
+              "text": "Here is a pattern that comes back again and again. Monks give up everything. People admire them and give them land. The house grows rich, and somebody leaves it to be poor.",
+              "sources": [
+                "chi-monastic"
+              ]
+            },
+            {
+              "name": "Cluny",
+              "when": "About 910",
+              "text": "A new house in France answered to nobody but the pope, so that no lord could meddle. At its height nearly 1,200 monasteries followed its lead. Its abbots pressed fighting men to keep days of truce.",
+              "sources": [
+                "vatican-cluny"
+              ]
+            },
+            {
+              "name": "Cîteaux",
+              "when": "1098",
+              "text": "Some monks found all that too grand. They wanted Benedict’s Rule in its plain form. In 1112 Bernard joined them with some thirty friends and brothers, and by the middle of the century there were more than 350 of their houses.",
+              "sources": [
+                "ct-bernard",
+                "chi-monastic"
+              ]
+            },
+            {
+              "name": "Francis and Clare",
+              "when": "Early 1200s",
+              "photo": "archive/san-damiano",
+              "text": "A cloth merchant’s son in Assisi went further. His brothers would own nothing, not even a house, and they would live among people and not behind walls. Clare left home by night to join him, and won the pope’s leave for her sisters to be as poor.",
+              "sources": [
+                "vatican-francis",
+                "vatican-clare"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What came out of the silence",
+          "photo": "archive/hildegard-scivias",
+          "passages": [
+            {
+              "name": "Books",
+              "text": "Before printing, the monks’ copying rooms kept both the Bible and the classics of Rome and Greece alive. Monasteries also ran schools.",
+              "sources": [
+                "vatican-cluny"
+              ]
+            },
+            {
+              "name": "Music",
+              "when": "1100s",
+              "text": "Hildegard, an abbess on the Rhine, wrote songs for her sisters that are recorded today. She also wrote on medicine, preached in public in her old age, and told an emperor that he would be sorry.",
+              "sources": [
+                "vatican-hildegard-2",
+                "vatican-hildegard-2012"
+              ]
+            },
+            {
+              "name": "History",
+              "when": "731",
+              "photo": "archive/bede",
+              "text": "Almost all that we know of how the English became Christian comes from a book by Bede, a monk who hardly ever left home.",
+              "sources": [
+                "vatican-bede",
+                "bede-history"
+              ]
+            },
+            {
+              "name": "Letters for a language",
+              "text": "The Bible in Slavonic began with two brothers, one of them a monk. Armenian letters came from a monk too.",
+              "sources": [
+                "vatican-cyril-methodius",
+                "vatican-armenia"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The Reformation closes the doors",
+          "photo": "archive/katharina-von-bora",
+          "passages": [
+            {
+              "text": "Martin Luther had been a friar for years. He came to believe that nobody is nearer to God for having taken vows. He married Katharina von Bora, a nun who had run away from her convent. It shocked a great many people.",
+              "sources": [
+                "ct-luther-people"
+              ]
+            },
+            {
+              "text": "Catholics had reformers of their own. In Spain Teresa of Ávila founded 17 convents where nuns could live simply and pray. Ignatius of Loyola began an order that gave up singing the hours together, so that its members could go anywhere at short notice.",
+              "sources": [
+                "vatican-teresa-avila",
+                "ct-loyola"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Africa’s holy islands",
+          "photo": "archive/lake-tana-monastery",
+          "passages": [
+            {
+              "text": "The church there tells of nine saints who came from abroad, founded monasteries and put books into Geez.",
+              "sources": [
+                "wcc-ethiopian"
+              ]
+            },
+            {
+              "text": "In the 1200s Tekle Haymanot studied for more than twenty years before he came home and founded the house now called Debre Libanos. Most of the country’s monasteries trace themselves to him.",
+              "sources": [
+                "dacb-tekle-d"
+              ]
+            },
+            {
+              "text": "In the 1600s, when the emperor changed the country’s faith, a noblewoman named Walatta Petros refused. She went from place to place, was sent into exile, and founded seven communities.",
+              "sources": [
+                "dacb-walatta-petros"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Monks today",
+          "photo": "egypt/wadi-natrun-st-bishoy",
+          "passages": [
+            {
+              "text": "In Egypt the desert is full again. The World Council of Churches’ page counts more than 1,000 Coptic monks and about 600 nuns. In October 2025 Christians from all over the world met at one of their monasteries, Saint Bishoy, to talk about unity.",
+              "sources": [
+                "wcc-coptic",
+                "wcc-sixth-fo"
+              ]
+            },
+            {
+              "text": "On Mount Athos in Greece about 1,400 monks live in some 20 monasteries. Its first constitution was signed by an emperor in 972. Women may not enter.",
+              "sources": [
+                "unesco-athos"
+              ]
+            },
+            {
+              "text": "Communities still begin. When Mother Teresa walked out of her convent in 1948 she was alone. From 1980 her sisters had houses even in most of the Communist countries.",
+              "sources": [
+                "vatican-teresa"
+              ]
+            },
+            {
+              "text": "Most Christians will never live like this. But nearly all of them pray with words, tunes and habits that somebody first tried out in a monastery.",
+              "sources": [
+                "vatican-cluny",
+                "vatican-basil"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

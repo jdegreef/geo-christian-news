@@ -1,0 +1,368 @@
+{
+  "kind": "flagship",
+  "photo": "home/kenya-communion",
+  "languages": {
+    "en": {
+      "title": "Mission from everywhere to everywhere",
+      "summary": "The old picture is a European in a boat. It was never the whole story, and today many missionaries are Brazilian, Korean, Filipino or Nigerian.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "Throw away the old picture",
+          "photo": "archive/white-fathers-caravan-1888",
+          "passages": [
+            {
+              "text": "Ask people to draw a missionary, and many will draw a white man in a sun hat. There were such people, and some of them gave their lives. But they are one chapter.",
+              "sources": [
+                "own-advice"
+              ]
+            },
+            {
+              "text": "The first missionaries were Jews from Asia. The first to reach China came from Persia. The first Baptist to preach in Jamaica had been a slave himself, in Georgia.",
+              "sources": [
+                "acts-11",
+                "wcc-assyrian",
+                "bu-liele"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Six journeys",
+          "passages": [
+            {
+              "name": "From Antioch to Europe",
+              "when": "About the year 50",
+              "photo": "archive/lydia-baptistery-philippi",
+              "text": "Paul crossed from Asia to Philippi. The first person there to believe was a trader named Lydia, and the church met in her house.",
+              "sources": [
+                "acts-16"
+              ]
+            },
+            {
+              "name": "From Persia to China",
+              "when": "635",
+              "photo": "china/xian-church-stone",
+              "text": "Alopen, of the Church of the East, came to the court of the emperor, and was made welcome.",
+              "sources": [
+                "ct-xian-stele"
+              ]
+            },
+            {
+              "name": "From Ireland to Scotland and Europe",
+              "when": "From the 500s",
+              "photo": "archive/columba-preaching",
+              "text": "Columba sailed to Iona with twelve companions. Columbanus crossed what are now Germany and Switzerland, and died in Italy in 613.",
+              "sources": [
+                "ct-celtic",
+                "bede-book-3",
+                "ct-columbanus"
+              ]
+            },
+            {
+              "name": "From Herrnhut to the Caribbean",
+              "when": "1732",
+              "photo": "archive/herrnhut-hall",
+              "text": "Moravians from one small German village went to enslaved people on St Thomas. Within 20 years more than 70 of its people had gone out, from a village of fewer than 600.",
+              "sources": [
+                "wcc-moravian-family",
+                "ct-zinzendorf"
+              ]
+            },
+            {
+              "name": "From Georgia to Jamaica",
+              "when": "1783",
+              "photo": "archive/first-african-baptist-savannah",
+              "text": "George Liele, the first African American to be ordained, preached in Jamaica ten years before William Carey sailed for India.",
+              "sources": [
+                "bu-liele",
+                "wcc-jamaica"
+              ]
+            },
+            {
+              "name": "From Sierra Leone to Nigeria",
+              "when": "1840s",
+              "photo": "archive/samuel-ajayi-crowther",
+              "text": "Yoruba people freed from slave ships went home with the gospel. One of them, Samuel Ajayi Crowther, became a bishop.",
+              "sources": [
+                "dacb-crowther-e",
+                "dacb-wilhelm"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The great century, and its shadow",
+          "photo": "archive/serampore-college",
+          "passages": [
+            {
+              "text": "In 1792 William Carey, a shoemaker, argued that Christians should go to the whole world. Merchants went everywhere for money, he wrote, even for the slave trade.",
+              "sources": [
+                "bu-carey",
+                "ct-carey"
+              ]
+            },
+            {
+              "text": "Many followed. In China they opened the first modern schools, taught girls, and built hospitals. In southern Africa they helped to put Tswana into writing.",
+              "sources": [
+                "ct-china-church",
+                "dacb-moffat"
+              ]
+            },
+            {
+              "text": "They also travelled on the ships of empires, and were not always able to see it. Some told people to give up dances and names that had nothing wrong with them. In the 1880s young Europeans pushed aside Bishop Crowther’s African clergy.",
+              "sources": [
+                "ct-philippines-us",
+                "dacb-crowther-e",
+                "bu-crowther"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The women who would not wait",
+          "passages": [
+            {
+              "name": "Mary Slessor",
+              "when": "Calabar, Nigeria, from 1876",
+              "photo": "archive/slessor-court",
+              "text": "A mill worker from Dundee. She learned Efik before anything else, gave up her heavy clothes, ate what her neighbours ate, and brought up eight rescued children as her own. “I am ready to go anywhere,” she said, “provided it be forward.”",
+              "sources": [
+                "dacb-slessor"
+              ]
+            },
+            {
+              "name": "Amanda Smith",
+              "when": "England, India and Africa, from 1878",
+              "photo": "archive/amanda-smith",
+              "text": "Born a slave in Maryland. She preached on three continents, and made it harder for her own church to say that a woman could not.",
+              "sources": [
+                "bu-amanda-smith"
+              ]
+            },
+            {
+              "name": "Lottie Moon",
+              "when": "China, from the early 1870s",
+              "photo": "archive/lottie-moon",
+              "text": "She was sent to teach children, and thought that this was not enough. It is fairly easy to give yourself to mission work, she once said. It is much harder to give yourself to a people.",
+              "sources": [
+                "bu-moon"
+              ]
+            },
+            {
+              "name": "Ida Scudder",
+              "when": "Vellore, India",
+              "photo": "archive/vellore-hospital",
+              "text": "One night in 1894 three women in childbirth died because there was no woman doctor. She became one, and in 1918 opened a medical school for women.",
+              "sources": [
+                "bu-scudder"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Two voices at Edinburgh",
+          "photo": "archive/dornakal-cathedral",
+          "passages": [
+            {
+              "text": "In 1910 the World Missionary Conference met in Edinburgh. Of 1,215 delegates, 18 came from Asia and one from Africa.",
+              "sources": [
+                "wcc-1920"
+              ]
+            },
+            {
+              "text": "Yet the two speeches that people remembered were by V. S. Azariah of India and Cheng Ching-yi of China. Azariah thanked the missionaries for all that they had given. Then he said: “We also ask for love. Give us friends.”",
+              "sources": [
+                "wcc-1920",
+                "ct-missions-1972"
+              ]
+            },
+            {
+              "text": "He had already founded two Indian mission societies, and gone himself to people who spoke another language.",
+              "sources": [
+                "bu-azariah"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The map turns over",
+          "photo": "home/dr-congo-kinshasa-worship",
+          "passages": [
+            {
+              "text": "In 1900 more than 80% of all Christians lived in Europe and North America. Now it is about 25%.",
+              "sources": [
+                "ct-senders-2020"
+              ]
+            },
+            {
+              "text": "When the centre of the church moves, so do its missionaries.",
+              "sources": [
+                "own-advice"
+              ]
+            },
+            {
+              "text": "Nigeria comes fifth. Its own mission agencies count about 15,600 missionaries. India has some 30,000, but most of them work inside India, among people of other languages.",
+              "sources": [
+                "ct-senders-2020",
+                "missio-nexus"
+              ]
+            },
+            {
+              "text": "And the country that receives the most? The United States, with 38,000.",
+              "sources": [
+                "ct-senders-2020"
+              ]
+            }
+          ],
+          "chart": {
+            "title": "Who sends the most missionaries abroad, 2020",
+            "unit": "missionaries",
+            "rows": [
+              [
+                "United States",
+                135000
+              ],
+              [
+                "Brazil",
+                40000
+              ],
+              [
+                "South Korea",
+                35000
+              ],
+              [
+                "Philippines",
+                25000
+              ]
+            ],
+            "source": "ct-senders-2020"
+          },
+          "map": {
+            "title": "The five largest senders in 2020",
+            "source": "ct-senders-2020",
+            "countries": [
+              "united-states",
+              "brazil",
+              "south-korea",
+              "philippines",
+              "nigeria"
+            ]
+          }
+        },
+        {
+          "title": "Meet the senders",
+          "passages": [
+            {
+              "name": "South Korea",
+              "when": "A great wave, growing older",
+              "photo": "south-korea/seoul-myungsung-church",
+              "text": "In 1974 it had 24 missionaries abroad. In 2023 one count found 21,917, in 170 countries. That count is lower than the one above, because the two do not include the same people. Two thirds of them are now over 50, and Korean churches ask who will come after them.",
+              "sources": [
+                "ct-korea-missions",
+                "ct-senders-2020"
+              ]
+            },
+            {
+              "name": "Brazil",
+              "when": "Since the 1900s",
+              "photo": "brazil/aracaju-baptism",
+              "text": "Missionaries once came to Brazil from Italy and Sweden. Now Brazilians go out. Few large cities in Europe are without a Spanish-speaking or Brazilian congregation.",
+              "sources": [
+                "pew-pentecostal-brazil",
+                "ct-senders-2020",
+                "ct-europe-revival"
+              ]
+            },
+            {
+              "name": "The Philippines",
+              "when": "More than the figure shows",
+              "photo": "philippines/manila-quiapo-crowd",
+              "text": "Most of those counted are Catholics. The figure leaves out the many Filipinos who work abroad in other jobs, and are missionaries as well.",
+              "sources": [
+                "ct-senders-2020"
+              ]
+            },
+            {
+              "name": "Nigeria",
+              "when": "Often without an agency",
+              "photo": "nigeria/abuja-national-church",
+              "text": "Some churches send people directly. One initiative alone had 4,000 Nigerian missionaries in 31 countries.",
+              "sources": [
+                "ct-senders-2020",
+                "missio-nexus"
+              ]
+            },
+            {
+              "name": "India",
+              "when": "At home",
+              "text": "One Indian prayer band sends missionaries, and will not take money from abroad to pay them. It wants Indian Christians to know that the work is theirs.",
+              "sources": [
+                "mn-lessons"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Most go where the church already is",
+          "passages": [
+            {
+              "text": "About 97% of the world’s 450,000 missionaries go to people who already have some access to the gospel, a report for the Lausanne Movement says. More go to Europe than to Asia, where 60% of the world’s people live.",
+              "sources": [
+                "ct-senders-2020"
+              ]
+            },
+            {
+              "text": "Is that wrong? Some say that it is the great scandal of modern mission. Others answer that Europe needs the gospel too, and that a church which has grown cold can be warmed by a visitor.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mission without a plan",
+          "photo": "germany/idstein-pentecost-service",
+          "passages": [
+            {
+              "text": "Most of those who carry the faith across borders have never been called missionaries. They are migrants.",
+              "sources": [
+                "own-advice"
+              ]
+            },
+            {
+              "text": "In 2020 about 131 million Christians were living outside the country of their birth. Migrants have begun thousands of churches in Europe.",
+              "sources": [
+                "pew-christian-migrants",
+                "ct-europe-revival"
+              ]
+            },
+            {
+              "text": "In 2025 the cardinals chose as pope a man from Chicago who had spent years as a missionary in Peru, and had become a citizen there.",
+              "sources": [
+                "vatican-leo-xiv"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Take the baton",
+          "passages": [
+            {
+              "text": "In February 1995 Christians from eight island nations of the Pacific met to pray. A leader from the Solomon Islands called the visitors from Australia and New Zealand to come to the front and kneel.",
+              "sources": [
+                "mn-lessons"
+              ]
+            },
+            {
+              "text": "He thanked God that white people had brought the gospel to his islands. Then he said that it was their turn too. Take the baton with us, he prayed. Let us run together. We need each other.",
+              "sources": [
+                "mn-lessons"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "kind": "flagship",
+  "photo": "tanzania/zanzibar-cathedral-inside",
+  "languages": {
+    "en": {
+      "title": "Christians and slavery",
+      "summary": "Christians bought and sold people, wrote books to defend it, and led the fight to end it. Some were enslaved themselves. An honest account, with the names on every side.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "A hard story to tell",
+          "photo": "archive/st-peter-claver-church",
+          "passages": [
+            {
+              "text": "Two things are true, and each is often told without the other. Christians took a leading part in ending the slave trade. And for centuries before that, churches had lived with slavery, profited from it and defended it.",
+              "sources": [
+                "ct-wilberforce",
+                "irsh-brotherhoods"
+              ]
+            },
+            {
+              "text": "There is a third part that is told least. Many of the people in chains were Christians, or became Christians. They read the same Bible as their owners and heard something else in it.",
+              "sources": [
+                "ct-slave-religion"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In the Roman world",
+          "photo": "archive/carthage-amphitheatre",
+          "passages": [
+            {
+              "text": "The first churches grew up in an empire that ran on slavery. Masters and slaves sat in the same room and shared the same bread. In Christ, Paul wrote, there is neither slave nor free. He also told slaves to obey their masters, and masters to treat them as people who had a master too.",
+              "sources": [
+                "owb"
+              ]
+            },
+            {
+              "text": "In a letter of a few lines he sent a runaway slave named Onesimus home to his owner. Take him back, he wrote, as more than a slave: as a dear brother. For two thousand years Christians have argued about what he meant to happen next.",
+              "sources": [
+                "owb"
+              ]
+            },
+            {
+              "text": "In the early 200s a noblewoman named Perpetua and a slave named Felicity were killed together in the arena at Carthage. The church remembered both, side by side.",
+              "sources": [
+                "perpetua-passion",
+                "ct-perpetua"
+              ]
+            },
+            {
+              "text": "Patrick, who brought the gospel to much of Ireland, had been taken there as a slave when he was a boy. In his old age he wrote about women in slavery who followed Christ, and said that they suffered most.",
+              "sources": [
+                "patrick-confession"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ships from Africa",
+          "photo": "archive/mbanza-kongo-old-view",
+          "passages": [
+            {
+              "text": "In the 1400s Portugal and Spain began to claim lands far from Europe. Letters from popes, in 1452, 1455 and 1493, gave their kings leave to take the land and to rule over those who lived there.",
+              "sources": [
+                "vn-discovery"
+              ]
+            },
+            {
+              "text": "The kingdom of Kongo, in the west of central Africa, had chosen Christianity for itself. Its king Afonso founded schools for boys and girls. He asked Portugal for teachers and doctors. Men who had been sent to teach began to buy and sell his people. He tried to stop the trade, or at least to control it, and the dealers laughed at him.",
+              "sources": [
+                "dacb-afonso"
+              ]
+            },
+            {
+              "text": "The church was not a bystander. In Brazil it justified slavery for centuries.",
+              "sources": [
+                "irsh-brotherhoods"
+              ]
+            },
+            {
+              "text": "In the Dutch fort at Elmina, in what is now Ghana, the chaplain was a man who had been enslaved as a child. Jacobus Capitein had studied in the Netherlands, and in 1742 he wrote a thesis to show that slavery did not conflict with Christian freedom.",
+              "sources": [
+                "dacb-capitein"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Into the holds",
+          "photo": "archive/peter-claver-tomb",
+          "passages": [
+            {
+              "text": "About 10,000 people a year were landed at Cartagena, in what is now Colombia. From 1610 a Jesuit named Peter Claver went down into the ships to meet them, with food, medicine and interpreters. He did it for about forty years, and signed himself the slave of the Africans for ever.",
+              "sources": [
+                "vaticannews-claver",
+                "vatican-cartagena"
+              ]
+            },
+            {
+              "text": "He pressed owners to treat the people he baptised as fellow Christians. He did not bring the trade to an end, and it went on for two centuries after him.",
+              "sources": [
+                "vaticannews-claver",
+                "ct-wilberforce"
+              ]
+            },
+            {
+              "text": "In Brazil enslaved Christians made something of their own. They were forbidden to form any group except a Catholic brotherhood. So they joined brotherhoods, where they helped one another in sickness and at death. Later some of them bought people’s freedom.",
+              "sources": [
+                "irsh-brotherhoods"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The first to say no",
+          "photo": "archive/john-newton",
+          "passages": [
+            {
+              "text": "In 1688 four Christians in Germantown, Pennsylvania, wrote a letter to their fellow Quakers. Would any of us, they asked, want to be sold and made a slave for life? Then we may not do it to others. The meeting passed the letter upwards, as too weighty to decide, and it was lost for more than a century.",
+              "sources": [
+                "chi-germantown"
+              ]
+            },
+            {
+              "text": "Famous preachers of the next century did not all follow. George Whitefield preached to enslaved people, and also wrote that Georgia could not do well without slaves. Jonathan Edwards owned people.",
+              "sources": [
+                "tyerman-whitefield",
+                "ct-whitefield",
+                "princeton-edwards-slavery"
+              ]
+            },
+            {
+              "text": "John Newton is the best known case of a slow awakening. He was a captain of slave ships after his conversion as well as before it. As a captain, he wrote, he had never had a doubt, and no friend had ever raised one. It was more than thirty years before he printed what he had seen. His heart, he said, now shuddered at it.",
+              "sources": [
+                "ct-newton",
+                "newton-slave-trade"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The long campaign",
+          "photo": "archive/william-wilberforce",
+          "passages": [
+            {
+              "text": "In Britain a small group of friends, set out to end the trade. Thomas Clarkson collected the evidence. William Wilberforce took it into Parliament. His bills failed eight times between 1791 and 1805, and passed in 1807.",
+              "sources": [
+                "ct-wilberforce"
+              ]
+            },
+            {
+              "text": "Ordinary people joined in. In 1792 William Carey wrote of families who had stopped buying sugar from the West Indies because slaves produced it. Let them give what they save to missions, he said.",
+              "sources": [
+                "carey-enquiry"
+              ]
+            },
+            {
+              "text": "The law of 1807 ended the trade by British ships. It did not free anyone who was already a slave. That took until 1833, when the news was brought to Wilberforce three days before he died.",
+              "sources": [
+                "ct-wilberforce"
+              ]
+            }
+          ],
+          "table": {
+            "columns": [
+              "What happened"
+            ],
+            "rows": [
+              {
+                "name": "1688",
+                "cells": [
+                  {
+                    "text": "Quakers in Germantown, Pennsylvania, write the first known protest against slavery in the American colonies",
+                    "sources": [
+                      "chi-germantown"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "1787",
+                "cells": [
+                  {
+                    "text": "Richard Allen, once enslaved, walks out of a church in Philadelphia where Black worshippers are pulled from their knees",
+                    "sources": [
+                      "pew-black-history",
+                      "wcc-ame"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "1807",
+                "cells": [
+                  {
+                    "text": "Britain ends its slave trade",
+                    "sources": [
+                      "ct-wilberforce"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "1834",
+                "cells": [
+                  {
+                    "text": "Slavery is abolished in Jamaica. Baptists there had taken a leading part in the struggle",
+                    "sources": [
+                      "wcc-jamaica"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "1845",
+                "cells": [
+                  {
+                    "text": "Baptists in the United States divide over whether a slaveholder may be a missionary",
+                    "sources": [
+                      "ct-sbc-1995",
+                      "wcc-abcusa"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "1888",
+                "cells": [
+                  {
+                    "text": "Cardinal Lavigerie goes from capital to capital in Europe to speak against the slave trade inside Africa",
+                    "sources": [
+                      "dacb-lavigerie"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "The church in the ravine",
+          "photo": "archive/first-african-baptist-savannah",
+          "passages": [
+            {
+              "text": "The strongest Christian case against slavery was made by the people who lived under it. In the American colonies masters worried that baptism might make a slave free. By 1706 at least six colonies had passed laws to say that it did not.",
+              "sources": [
+                "pew-black-history"
+              ]
+            },
+            {
+              "text": "Many masters forbade meetings for prayer. People met anyway, at night, in cabins and woods and ravines, and some were flogged for it. The song Steal Away to Jesus could be a sign that there was a meeting that night.",
+              "sources": [
+                "ct-slave-religion",
+                "pew-black-history"
+              ]
+            },
+            {
+              "name": "George Liele",
+              "when": "Born about 1750",
+              "photo": "jamaica/jamaican-ministers",
+              "text": "Born enslaved in Virginia and set free in 1778, he preached first in Georgia. Then he went to Jamaica, ten years before William Carey sailed for India. He was jailed more than once, and prepared the way for others.",
+              "sources": [
+                "bu-liele"
+              ]
+            },
+            {
+              "name": "Richard Allen",
+              "when": "Born 1760",
+              "photo": "archive/richard-allen-portrait",
+              "text": "He bought his freedom, preached, and founded the African Methodist Episcopal Church. In the yellow fever of 1793 he and others nursed a city that treated them as less than equal.",
+              "sources": [
+                "ct-allen",
+                "wcc-ame"
+              ]
+            },
+            {
+              "name": "Sojourner Truth",
+              "when": "Born about 1797",
+              "photo": "archive/sojourner-truth",
+              "text": "She walked away from her owner, went to court for her son, and won. Then she travelled the country to tell the truth, as her new name said.",
+              "sources": [
+                "truth-narrative",
+                "ct-sojourner-truth"
+              ]
+            },
+            {
+              "name": "Harriet Tubman",
+              "when": "Escaped 1849",
+              "photo": "archive/harriet-tubman",
+              "text": "She got away, and went back again and again for others. She had told God that she would hold steady on to him, and that he must see her through.",
+              "sources": [
+                "ct-tubman",
+                "nps-tubman"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Set free, and sent",
+          "photo": "archive/crowther-and-dandeson",
+          "passages": [
+            {
+              "text": "After 1807 British navy ships stopped slavers on the coast of Africa and put the people ashore in Sierra Leone. One of them was a Yoruba boy named Ajayi. He became Samuel Ajayi Crowther, the first African Anglican bishop, and took a leading part in the Yoruba Bible.",
+              "sources": [
+                "ct-crowther",
+                "dacb-crowther-e",
+                "bu-crowther"
+              ]
+            },
+            {
+              "text": "Christianity came to much of West Africa in this way, with Africans who had been freed and wanted to go home. In 1842 a group in Freetown asked for missionaries to come with them, not the other way round.",
+              "sources": [
+                "dacb-wilhelm"
+              ]
+            },
+            {
+              "text": "Jamaican Christians did the same. In 1842, a few years after they were free, they set up a mission of their own to Africa.",
+              "sources": [
+                "wcc-jamaica"
+              ]
+            },
+            {
+              "text": "In Ethiopia Onesimos Nesib and Aster Ganno, both of them freed from slavery, gave the Oromo people the Bible in 1899.",
+              "sources": [
+                "dacb-onesimos"
+              ]
+            },
+            {
+              "text": "The Anglican cathedral in Zanzibar stands on the site of the last slave market there.",
+              "sources": [
+                "unesco-stone-town",
+                "unesco-stone-town-nomination"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Saying sorry",
+          "photo": "archive/dexter-avenue-church",
+          "passages": [
+            {
+              "text": "In 1995, a hundred and fifty years after it was formed, the Southern Baptist Convention apologised to African Americans, and repented of racism. A Black pastor who was one of its leaders accepted. Other Black leaders said that it had come late, and that they would wait to see what changed.",
+              "sources": [
+                "ct-sbc-1995"
+              ]
+            },
+            {
+              "text": "In 2023 the Vatican rejected the idea that those old letters of the popes had given anyone a right to take land from its people. The letters did not reflect the equal dignity of Indigenous peoples, it said, and it asked for pardon.",
+              "sources": [
+                "vn-discovery"
+              ]
+            },
+            {
+              "text": "Why did it take so long to see? Newton’s answer is still worth hearing. Nobody around him had ever asked.",
+              "sources": [
+                "newton-slave-trade"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

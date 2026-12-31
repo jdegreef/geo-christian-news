@@ -8,6 +8,71 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "Pentecostal and charismatic Christians"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "In several places. The best known is Azusa Street, Los Angeles, in 1906",
+                    "sources": [
+                      "wcc-pentecostal"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "279 million Pentecostals and 305 million charismatics in 2010, as estimates",
+                    "sources": [
+                      "pew-movements-2011"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "No one body. Most churches join no wider council",
+                    "sources": [
+                      "wcc-pentecostal"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "At its heart",
+                "cells": [
+                  {
+                    "text": "Baptism in the Holy Spirit, and the gifts that may follow",
+                    "sources": [
+                      "pew-movements-2011"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "What you notice first",
+                "cells": [
+                  {
+                    "text": "People telling what God has done for them",
+                    "sources": [
+                      "wcc-pentecostal"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What they believe",
           "passages": [
             {
@@ -42,6 +107,61 @@
           ]
         },
         {
+          "title": "A Sunday at a very large church",
+          "passages": [
+            {
+              "name": "Arriving",
+              "when": "Seoul, from seven in the morning",
+              "photo": "south-korea/seoul-yoido-cross",
+              "text": "You could take Yoido Full Gospel Church for a sports arena, a reporter wrote, but for the giant cross. Church officials said in 2017 that nearly 200,000 people came each week.",
+              "sources": [
+                "gbh-yoido"
+              ]
+            },
+            {
+              "name": "The music",
+              "when": "120 singers",
+              "photo": "south-korea/gwacheon-christmas-choir",
+              "text": "The choir wears white robes and sings with a full orchestra. Screens and headphones carry the service in other languages. The picture shows the choir of another Korean church.",
+              "sources": [
+                "gbh-yoido"
+              ]
+            },
+            {
+              "name": "Hands raised",
+              "when": "Praying aloud",
+              "photo": "home/united-states-raised-hands",
+              "text": "At times people close their eyes, lift their hands and speak in tongues. The picture is from Missouri.",
+              "sources": [
+                "gbh-yoido"
+              ]
+            },
+            {
+              "name": "Someone’s story",
+              "when": "Testimony",
+              "text": "A woman of 55 told the reporter that she had once been walking past. She heard the preaching, and began to cry. Now she was there with her family.",
+              "sources": [
+                "gbh-yoido"
+              ]
+            },
+            {
+              "name": "The small group",
+              "when": "In the week",
+              "text": "In 1982 the Seoul church already had 200,000 members. It looked after them in home groups of 10 to 15, led by thousands of ordinary members.",
+              "sources": [
+                "ct-yoido-1982"
+              ]
+            },
+            {
+              "name": "If you visit",
+              "text": "Expect it to be loud and friendly. Nobody will make you raise your hands. If someone offers to pray for you, you may say yes or no.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
           "title": "Where they came from",
           "photo": "archive/azusa-street-leaders",
           "passages": [
@@ -67,7 +187,7 @@
         },
         {
           "title": "Where they live today",
-          "photo": "south-korea/seoul-yoido-cross",
+          "photo": "burundi/pentecostal-church-bujumbura",
           "passages": [
             {
               "text": "Estimates for 2010 gave 279 million Pentecostals and 305 million charismatics, together about 27% of all Christians. These rest mainly on figures from churches themselves, so treat them with care.",
@@ -81,7 +201,26 @@
                 "pew-movements-2011"
               ]
             }
-          ]
+          ],
+          "chart": {
+            "title": "Where Pentecostals live, 2010",
+            "unit": "%",
+            "source": "pew-movements-2011",
+            "rows": [
+              [
+                "Sub-Saharan Africa",
+                44
+              ],
+              [
+                "Americas",
+                37
+              ],
+              [
+                "Asia and the Pacific",
+                16
+              ]
+            ]
+          }
         },
         {
           "title": "With other Christians",

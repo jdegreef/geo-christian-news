@@ -422,7 +422,15 @@ export interface PageCard extends Titled {
 
 /** A page that explains the world church, as a list of guides shows it. */
 export interface GuideCard extends PageCard {
-	kind: 'start' | 'tradition' | 'question' | 'practical' | 'stories' | 'headline';
+	kind:
+		| 'start'
+		| 'tradition'
+		| 'question'
+		| 'practical'
+		| 'stories'
+		| 'headline'
+		| 'flagship'
+		| 'compare';
 	/** Behind the headline: the keys of the stories it explains. */
 	stories: string[];
 }
@@ -484,14 +492,29 @@ export interface GuideChart {
 	source: Source;
 }
 
+/** Countries that a guide picks out on a map. */
+export interface GuideMap {
+	title: string;
+	places: Pick<WorldPlace, 'slug' | 'iso2' | 'name' | 'has_page'>[];
+	source: Source;
+}
+
+/** What a guide sets side by side. Each row has one cell for each column. */
+export interface GuideTable {
+	columns: string[];
+	rows: { name: string; cells: Passage[] }[];
+}
+
 export interface Guide extends GuideCard {
 	languages: Languages;
 	sections: {
 		title: string;
 		photo: Photo | null;
 		/** In a guide to people or movements each has a name, and when and where it was. */
-		passages: (Passage & { name: Words; when: string })[];
+		passages: (Passage & { name: Words; when: string; photo: Photo | null })[];
+		table: GuideTable | null;
 		chart: GuideChart | null;
+		map: GuideMap | null;
 	}[];
 }
 

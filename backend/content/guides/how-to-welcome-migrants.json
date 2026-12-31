@@ -1,0 +1,215 @@
+{
+  "kind": "practical",
+  "photo": "united-kingdom/london-soho-sunday-mass",
+  "languages": {
+    "en": {
+      "title": "How a church can welcome migrants",
+      "summary": "From the first hello to shared leadership, with what churches in Europe have learned.",
+      "finished": false,
+      "sections": [
+        {
+          "title": "They are often Christians already",
+          "photo": "home/australia-choir",
+          "passages": [
+            {
+              "text": "People tend to picture a migrant as someone of another faith. Yet nearly half of all the people in the world who live outside the country of their birth are Christians.",
+              "sources": [
+                "pew-christian-migrants"
+              ]
+            },
+            {
+              "text": "So the family at the door may not be guests of the church. They may be members of it whom you have not met.",
+              "sources": [
+                "own-advice"
+              ]
+            },
+            {
+              "text": "The Bible has a good deal to say about this. “You shall love him as yourself,” God told Israel about the stranger, “for you were strangers in the land of Egypt.” Jesus said that whoever welcomes a stranger welcomes him.",
+              "sources": [
+                "vatican-migrants-2018",
+                "owb"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Four words",
+          "photo": "poland/krakow-st-stanislaus-procession",
+          "passages": [
+            {
+              "text": "In 2018 Pope Francis put the whole task into four words. They make a good plan for any church. The first column below follows him. The second is our own list of ideas.",
+              "sources": [
+                "vatican-migrants-2018",
+                "own-advice"
+              ]
+            }
+          ],
+          "table": {
+            "columns": [
+              "What it means",
+              "What you could do"
+            ],
+            "rows": [
+              {
+                "name": "Welcome",
+                "cells": [
+                  {
+                    "text": "See the person first, and meet what is needed now",
+                    "sources": [
+                      "vatican-migrants-2018"
+                    ]
+                  },
+                  {
+                    "text": "Learn names, and how to say them. Sit with someone. Offer a meal at home, not only coffee at the back",
+                    "sources": [
+                      "own-advice"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Protect",
+                "cells": [
+                  {
+                    "text": "Stand up for people’s dignity and rights, whatever their papers say",
+                    "sources": [
+                      "vatican-migrants-2018"
+                    ]
+                  },
+                  {
+                    "text": "Find a good adviser on the law and keep the number by the door. Do not give legal advice yourself",
+                    "sources": [
+                      "own-advice"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Promote",
+                "cells": [
+                  {
+                    "text": "Help people to use what they can do",
+                    "sources": [
+                      "vatican-migrants-2018"
+                    ]
+                  },
+                  {
+                    "text": "Ask what work someone did at home. Offer a language class, and help with forms and with school",
+                    "sources": [
+                      "own-advice"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Integrate",
+                "cells": [
+                  {
+                    "text": "Not to make people the same, but to let each side be enriched by the other",
+                    "sources": [
+                      "vatican-migrants-2018"
+                    ]
+                  },
+                  {
+                    "text": "Read the gospel in two languages. Sing a song that somebody brought with them",
+                    "sources": [
+                      "own-advice"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "What churches in Europe have learned",
+          "photo": "germany/hamburg-seafarers-prayer-room",
+          "passages": [
+            {
+              "text": "A study looked at 74 Protestant congregations in 22 countries of Europe that serve migrants. By 2020 newcomers were the majority in about one in five of them.",
+              "sources": [
+                "ct-migrants-europe"
+              ]
+            },
+            {
+              "text": "A year after Russia invaded Ukraine in 2022, a Polish bishop said that there was not one parish in Poland that had not helped refugees.",
+              "sources": [
+                "vn-poland-refugees"
+              ]
+            },
+            {
+              "text": "In many cities migrants have not waited to be asked. They have begun thousands of churches of their own.",
+              "sources": [
+                "ct-europe-revival"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Next door to another church",
+          "photo": "nigeria/lagos-cathedral-choir",
+          "passages": [
+            {
+              "text": "A pastor in Antwerp leads a church of about 70 people from DR Congo, Chad, Ghana, Nigeria and Cameroon. When it makes a decision, someone from each culture has a part. He would rather that churches of different kinds worked together than that they were compared.",
+              "sources": [
+                "ct-migrant-churches-belgium"
+              ]
+            },
+            {
+              "text": "Perhaps such a church uses your hall on a Sunday afternoon. Eat together. Pray for each other by name. Exchange preachers once a year. Give them a key, and a say in how the building is used.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mistakes to avoid",
+          "passages": [
+            {
+              "name": "Seeing only needs",
+              "text": "A nurse, a deacon and a choir leader may be sitting in the back row. Ask what people would like to give, before you ask what they lack.",
+              "sources": [
+                "vatican-migrants-2018",
+                "own-advice"
+              ]
+            },
+            {
+              "name": "Strings attached",
+              "text": "Help is help. Nobody should have to come to a service to be given food or a language lesson.",
+              "sources": [
+                "own-advice"
+              ]
+            },
+            {
+              "name": "Asking for the story",
+              "text": "Do not press people to tell how they came. They may have lost someone on the way. Let them choose when, and whether, to speak. Never put their photo on your website without asking.",
+              "sources": [
+                "own-advice"
+              ]
+            },
+            {
+              "name": "Welcoming for ever",
+              "text": "In the end a welcome is not enough. Those who are always welcomed are always guests. The aim is that they read, preach, keep the accounts and make decisions with everyone else.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Start this week",
+          "photo": "home/malawi-nurses-singing",
+          "passages": [
+            {
+              "text": "Find out who is already in your town. Ask one person what they miss most from their church at home. Then ask whether they would do it here.",
+              "sources": [
+                "own-advice"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

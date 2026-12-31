@@ -8,6 +8,73 @@
       "finished": false,
       "sections": [
         {
+          "title": "At a glance",
+          "table": {
+            "columns": [
+              "Protestant churches"
+            ],
+            "rows": [
+              {
+                "name": "Began",
+                "cells": [
+                  {
+                    "text": "In Europe in the 1500s, with many new families since",
+                    "sources": [
+                      "pew-traditions-2011"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "How many",
+                "cells": [
+                  {
+                    "text": "About 801 million in 2010, on a broad count",
+                    "sources": [
+                      "pew-traditions-2011"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Who leads",
+                "cells": [
+                  {
+                    "text": "No single person or office. Some have bishops, some elders, and in others each church decides",
+                    "sources": [
+                      "wcc-anglican-family",
+                      "wcc-reformed-family",
+                      "wcc-baptist-family"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "What they share",
+                "cells": [
+                  {
+                    "text": "Grace, faith, and the Bible as the final authority",
+                    "sources": [
+                      "pew-traditions-2011"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Largest named families",
+                "cells": [
+                  {
+                    "text": "Anglican, Lutheran, Baptist and Reformed",
+                    "sources": [
+                      "pew-movements-2011"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
           "title": "What Protestants believe",
           "passages": [
             {
@@ -30,6 +97,57 @@
                 "wcc-reformed-family",
                 "wcc-baptist-family",
                 "pew-movements-2011"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Five Sundays, five churches",
+          "passages": [
+            {
+              "name": "Anglican",
+              "when": "Lagos, Nigeria",
+              "photo": "nigeria/lagos-cathedral-choir",
+              "text": "In 2008 there was communion at 7:15, sung prayer at 9:15, and communion again at 11:15. At five people came back for evensong or hymns. The organ has 3,700 pipes.",
+              "sources": [
+                "diapason-lagos-choir",
+                "diapason-lagos-organs"
+              ]
+            },
+            {
+              "name": "Presbyterian",
+              "when": "Wellington, New Zealand",
+              "photo": "new-zealand/kaikoura-presbyterian",
+              "text": "At Saint John’s the people confess their sins together, and are told at once that they are forgiven. The aisles are narrow, because the builders were thinking of the sermon and not of communion. The picture shows another Presbyterian church, in Kaikōura.",
+              "sources": [
+                "cal-redding"
+              ]
+            },
+            {
+              "name": "Baptist",
+              "when": "Belarus",
+              "photo": "latvia/baptist-baptism-service-river",
+              "text": "The service lasts two hours, with two or three sermons and a song after each. People send notes up to the pastor, asking to tell their story or read a poem. The picture is of a Baptist baptism across the border in Latvia.",
+              "sources": [
+                "cal-belarus"
+              ]
+            },
+            {
+              "name": "Evangelical",
+              "when": "Cairo, Egypt",
+              "photo": "egypt/cairo-kasr-el-dobara-church",
+              "text": "Kasr El Dobara holds nine services through the week, for about 12,000 people, and broadcasts them across the Middle East.",
+              "sources": [
+                "biola-kasr-el-dobara"
+              ]
+            },
+            {
+              "name": "Pentecostal",
+              "when": "Seoul, South Korea",
+              "photo": "south-korea/seoul-yoido-cross",
+              "text": "At Yoido Full Gospel Church the first service begins at seven in the morning. There are 120 singers in white robes and a full orchestra. Some people raise their hands and speak in tongues.",
+              "sources": [
+                "gbh-yoido"
               ]
             }
           ]
@@ -99,6 +217,45 @@
                 "Europe",
                 13
               ]
+            ]
+          },
+          "map": {
+            "title": "Where most people were Protestant, 2010",
+            "source": "pew-traditions",
+            "countries": [
+              "antigua-and-barbuda",
+              "bahamas",
+              "barbados",
+              "botswana",
+              "central-african-republic",
+              "congo",
+              "denmark",
+              "eswatini",
+              "fiji",
+              "finland",
+              "ghana",
+              "iceland",
+              "jamaica",
+              "kenya",
+              "liberia",
+              "malawi",
+              "marshall-islands",
+              "namibia",
+              "norway",
+              "papua-new-guinea",
+              "samoa",
+              "solomon-islands",
+              "south-africa",
+              "st-kitts-and-nevis",
+              "st-vincent-and-grenadines",
+              "sweden",
+              "tonga",
+              "tuvalu",
+              "united-kingdom",
+              "united-states",
+              "vanuatu",
+              "zambia",
+              "zimbabwe"
             ]
           }
         },
