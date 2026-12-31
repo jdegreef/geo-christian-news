@@ -477,7 +477,12 @@ class ContentTests(TestCase):
             found.facts.create(order=99, label="x", text="Unsourced")
 
     # These have a page that lists them all, so readers find them without a mention elsewhere.
-    IN_COLLECTIONS = {Article.Kind.CITY, Article.Kind.BUILDING, Article.Kind.SUNDAY}
+    IN_COLLECTIONS = {
+        Article.Kind.CITY,
+        Article.Kind.BUILDING,
+        Article.Kind.SUNDAY,
+        Article.Kind.SOCIETY,
+    }
 
     def test_every_article_is_joined_to_the_rest_of_the_site(self):
         names = [n for a in Article.objects.all() for n in [a.title, *a.names]]
@@ -506,7 +511,11 @@ class ContentTests(TestCase):
             )
             for card in cards:
                 with self.subTest(article=card["key"]):
-                    self.assertTrue(card["photo"] and card["countries"])
+                    self.assertTrue(card["countries"])
+                    if kind == Article.Kind.SOCIETY:
+                        self.assertTrue(card["tradition"], "It decides the group it is shown in")
+                    else:
+                        self.assertTrue(card["photo"])
 
     def test_every_photo_an_article_names_for_its_gallery_is_shown(self):
         for article in Article.objects.exclude(gallery=[]):

@@ -1,0 +1,86 @@
+{
+  "kind": "society",
+  "year": 1819,
+  "countries": [
+    "united-states",
+    "liberia"
+  ],
+  "tradition": "methodist",
+  "photo": "archive/wyandot-mission-church",
+  "languages": {
+    "en": {
+      "title": "United Methodist Global Ministries",
+      "names": [],
+      "summary": "A mission society that American Methodists started in 1819 because of what a Black preacher was doing among the Wyandotte people.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "5 April 1819, New York",
+          "sources": [
+            "gbgm-history"
+          ]
+        },
+        {
+          "label": "Sent by",
+          "text": "The United Methodist Church",
+          "sources": [
+            "gbgm-history"
+          ]
+        },
+        {
+          "label": "Missionaries",
+          "text": "189, 2025",
+          "sources": [
+            "gbgm-missionaries"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "More than 60 countries, 2025",
+          "sources": [
+            "gbgm-missionaries"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "John Stewart",
+          "passages": [
+            {
+              "text": "John Stewart, a free Black man, went on his own to preach among the Wyandotte people in Ohio. News of his work moved Methodists in New York to found a missionary society on 5 April 1819.",
+              "sources": [
+                "umc-bicentennial",
+                "gbgm-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Liberia",
+          "passages": [
+            {
+              "text": "Melville Cox was the first missionary whom the society sent overseas. He landed in Liberia on 8 March 1833 and died there within months.",
+              "sources": [
+                "gbgm-history",
+                "umc-bicentennial"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The agency moved from New York to Atlanta in 2016, partly to be nearer to the churches it serves. Its missionaries now come from many countries and go to many others.",
+              "sources": [
+                "umnews-atlanta",
+                "gbgm-missionaries"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

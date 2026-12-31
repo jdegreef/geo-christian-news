@@ -1,0 +1,87 @@
+{
+  "kind": "society",
+  "year": 1950,
+  "countries": [
+    "india",
+    "venezuela"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/mother-teresa-tomb",
+  "languages": {
+    "en": {
+      "title": "The Missionaries of Charity",
+      "names": [
+        "Missionaries of Charity"
+      ],
+      "summary": "The sisters in white and blue whom Mother Teresa gathered in Calcutta to serve the poorest people.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "7 October 1950, Calcutta",
+          "sources": [
+            "mc-history"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Mother Teresa",
+          "sources": [
+            "mc-history"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "5,076 sisters, reported in 2025",
+          "sources": [
+            "ncr-mc-75"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "754 homes in 138 countries, reported in 2025",
+          "sources": [
+            "catholicconnect-mc-75"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Calcutta",
+          "photo": "archive/mother-teresa",
+          "passages": [
+            {
+              "text": "The new congregation was approved on 7 October 1950. In 1952 the sisters opened a home for dying people at Kalighat.",
+              "sources": [
+                "mc-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Out of India",
+          "passages": [
+            {
+              "text": "The first house abroad opened in 1965 at Cocorote in Venezuela.",
+              "sources": [
+                "mc-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Seventy-five years on",
+          "passages": [
+            {
+              "text": "The congregation marked its 75th year in October 2025. Its homes take in people who are dying, abandoned children and others with nobody to care for them.",
+              "sources": [
+                "ncr-mc-75",
+                "catholicconnect-mc-75"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

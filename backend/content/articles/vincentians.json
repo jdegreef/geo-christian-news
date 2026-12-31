@@ -1,0 +1,94 @@
+{
+  "kind": "society",
+  "year": 1625,
+  "countries": [
+    "france",
+    "madagascar"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/vincentian-chinese-priests",
+  "languages": {
+    "en": {
+      "title": "The Vincentians",
+      "names": [
+        "Congregation of the Mission",
+        "Lazarists"
+      ],
+      "summary": "The priests whom Vincent de Paul formed to preach to poor country people in France.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "17 April 1625, France",
+          "sources": [
+            "newadvent-cm",
+            "famvin-cm-2026"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Vincent de Paul",
+          "sources": [
+            "newadvent-cm"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "2,927, reported in 2025",
+          "sources": [
+            "stjohns-vincentian"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "102 countries",
+          "sources": [
+            "famvin-400"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A sermon in a village",
+          "passages": [
+            {
+              "text": "On 25 January 1617 Vincent de Paul preached at Folleville in the north of France and saw how little care the country people had been given. He later called it the first sermon of the mission.",
+              "sources": [
+                "famvin-cm-2026"
+              ]
+            },
+            {
+              "text": "A contract signed on 17 April 1625 paid for a small band of priests to go from village to village.",
+              "sources": [
+                "newadvent-cm"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Madagascar",
+          "passages": [
+            {
+              "text": "In 1648 the first of them sailed for Madagascar. The mission was costly in lives, and it closed in 1674.",
+              "sources": [
+                "newadvent-cm"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The congregation turned 400 in 2025. It is part of a large family that also takes in the Daughters of Charity.",
+              "sources": [
+                "famvin-400",
+                "stjohns-vincentian"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
