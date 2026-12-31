@@ -1030,5 +1030,14 @@
 	"info_words": "O mesmo em palavras",
 	"info_alt": "{title}, em imagem. Todo o conteúdo está escrito abaixo.",
 	"info_send": "A Igreja em uma página ({name}): {address}",
-	"info_guide": "Ler o guia"
+	"info_guide": "Ler o guia",
+	"churches_title": "Para as igrejas",
+	"churches_intro": "Slides, folhetos, orações e mapas para seus cultos e grupos. Tudo é gratuito, com todas as fontes indicadas.",
+	"churches_sunday": "Neste domingo",
+	"churches_sunday_get": "Ver o slide e o texto",
+	"churches_packs": "Material de cada país",
+	"churches_packs_intro": "Slides com notas, um folheto e uma folha de oração. Escolha um país para ver o material.",
+	"churches_more": "Mais para sua igreja",
+	"glance_note": "Outras fontes podem dar números diferentes.",
+	"glance_facts": "Ver os fatos"
 }

@@ -61,6 +61,13 @@ export const kinds: { type: Kind; label: () => string }[] = [
 	{ type: 'prayer', label: m.search_prayer }
 ];
 
+/** Text as we compare it: without accents or capitals. */
+export const plain = (text: string) =>
+	text
+		.normalize('NFD')
+		.replace(/\p{Diacritic}/gu, '')
+		.toLowerCase();
+
 export const total = (found: Found) =>
 	found.named.length + Object.values(found.counts).reduce((sum, n) => sum + n, 0);
 

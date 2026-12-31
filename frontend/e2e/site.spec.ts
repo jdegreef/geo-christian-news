@@ -125,7 +125,16 @@ test('search engines may list the finished countries and nothing else', async ({
 		'kenya/share',
 		'kenya/infographic'
 	];
-	const lists = ['countries', 'compare', 'pray', 'facts', 'mission-moment', 'children', 'news'];
+	const lists = [
+		'countries',
+		'compare',
+		'pray',
+		'facts',
+		'mission-moment',
+		'children',
+		'news',
+		'churches'
+	];
 	const tools = ['ask', 'follow', 'church-map?c=kenya', 'report'];
 	const read = [
 		'guides',
@@ -521,6 +530,8 @@ test('a comparison keeps the chosen countries in its address', async ({ page }) 
 	await page.goto('/compare?c=ghana,kenya');
 	const columns = page.locator('thead th');
 	await expect(columns).toHaveText(['Measure', 'Ghana', 'Kenya']);
+	await page.getByText('Choose countries').click();
+	await page.getByLabel('Find a country').fill('niger');
 	await page
 		.getByRole('navigation', { name: 'Choose countries' })
 		.getByRole('link', { name: 'Nigeria' })
@@ -541,6 +552,31 @@ test('the email sign-up is hidden until the email service is set up', async ({ p
 	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
 	await page.getByRole('button', { name: 'Yes, send me the daily prayer' }).click();
 	await expect(page.getByRole('alert')).toBeVisible();
+});
+
+test('a pastor finds a country’s pack from the page for churches', async ({ page }) => {
+	await page.goto('/churches');
+	await expect(page.getByRole('img', { name: /^Pray for/ })).toBeVisible();
+	const packs = page.getByRole('navigation', { name: 'A pack for any country' });
+	await page.getByLabel('Find a country').fill('KEN');
+	await expect(packs.getByRole('link')).toHaveText(['Kenya']);
+	await page.getByLabel('Find a country').fill('atlantis');
+	await expect(page.getByText('No country has that name.')).toBeVisible();
+	await page.getByLabel('Find a country').fill('kenya');
+	await packs.getByRole('link', { name: 'Kenya' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Kenya: a pack for your church');
+});
+
+test('a country page opens with its key facts, then its story', async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto('/countries/nigeria');
+	const glance = page.getByRole('heading', { name: 'At a glance' });
+	await expect(glance).toBeInViewport();
+	await expect(page.locator('.glance dd a.source')).toHaveCount(4);
+	const top = async (id: string) => (await page.locator(id).boundingBox())!.y;
+	expect(await top('#history')).toBeLessThan(await top('#numbers'));
+	// The chart of religions already draws 2010 and 2070.
+	await expect(page.locator('#numbers .tiles').first()).not.toContainText('2070');
 });
 
 test('a pastor downloads the slides about a country and opens its two sheets', async ({ page }) => {

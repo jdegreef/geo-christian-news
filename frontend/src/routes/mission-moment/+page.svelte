@@ -36,6 +36,7 @@
 
 <section class="section band">
 	<div class="col">
+		<p class="eyebrow"><a href={localizeHref('/churches')}>{m.churches_title()}</a></p>
 		<h1>{m.moment_title()}</h1>
 		<p class="intro">{m.moment_intro()}</p>
 		{#if found && slide && words}

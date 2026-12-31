@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { m } from '#lib/paraglide/messages.js';
+	import { plain } from '#lib/search.ts';
 	import type { Named } from '#lib/types.ts';
 
 	/** Tick boxes for every country, by part of the world. They work in a plain form too. */
@@ -13,11 +14,6 @@
 		onchange?: () => void;
 	} = $props();
 
-	const plain = (text: string) =>
-		text
-			.normalize('NFD')
-			.replace(/\p{Diacritic}/gu, '')
-			.toLowerCase();
 	let find = $state('');
 	const wanted = $derived(plain(find.trim()));
 	const matches = (country: Named) => plain(country.name).includes(wanted);
