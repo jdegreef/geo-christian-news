@@ -51,6 +51,7 @@ from .models import (
 )
 from .prayer_year import prayers_from
 from .timeline import years_of
+from .views import one_page_countries
 
 
 class ContentTests(TestCase):
@@ -1584,6 +1585,55 @@ class FindNewsTests(TestCase):
     def test_only_an_editor_can_look(self):
         self.client.post(reverse("admin:atlas_lead_find"))
         self.assertFalse(Lead.objects.exists())
+
+
+class ExplainerTests(TestCase):
+    """Countries on one page, and the drawings that explain things."""
+
+    def get(self, path, **params):
+        response = self.client.get(f"/api/{path}/", params)
+        self.assertEqual(response.status_code, 200, path)
+        return response.json()
+
+    def test_each_infographic_names_lines_its_country_has_once(self):
+        for slug, chosen in one_page_countries().items():
+            lines = Entry.objects.filter(country__slug=slug, language="en")
+            facts = [*chosen["facts"], *([chosen["note"]] if "note" in chosen else [])]
+            for label in chosen["history"]:
+                self.assertEqual(
+                    lines.filter(kind="history", label=label).count(), 1, (slug, label)
+                )
+            for words in facts:
+                found = lines.filter(kind="fact", text__startswith=words)
+                self.assertEqual(found.count(), 1, (slug, words))
+            self.assertEqual((len(chosen["history"]), len(chosen["facts"])), (6, 3), slug)
+
+    def test_every_infographic_opens_and_is_in_order(self):
+        listed = self.get("infographics")["countries"]
+        self.assertEqual({c["slug"] for c in listed}, set(one_page_countries()))
+        for country in listed:
+            self.assertTrue(self.get(f"countries/{country['slug']}")["has_infographic"])
+            self.assertTrue(country["photo"], country["slug"])
+            history = self.get(f"countries/{country['slug']}/infographic")["history"]
+            self.assertEqual(history, sorted(history), country["slug"])
+        self.assertFalse(self.get("countries/rwanda")["has_infographic"])
+        self.assertEqual(self.client.get("/api/countries/rwanda/infographic/").status_code, 404)
+
+    def test_every_step_of_an_explainer_has_a_source(self):
+        cards = self.get("infographics")["explainers"]
+        self.assertTrue(cards)
+        for card in cards:
+            self.assertTrue(card["photo"], card["key"])
+            page = self.get(f"infographics/{card['key']}")
+            self.get(f"guides/{page['guide']}")
+            for step in page["steps"]:
+                self.assertTrue(step["passages"])
+                self.assertTrue(all(p["sources"] for p in step["passages"]), step["title"])
+
+    def test_no_explainers_in_a_language_without_them(self):
+        self.assertEqual(self.get("infographics", language="fr")["explainers"], [])
+        path = "/api/infographics/orthodox-church/?language=fr"
+        self.assertEqual(self.client.get(path).status_code, 404)
 
 
 class NumbersTests(TestCase):

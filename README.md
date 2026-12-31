@@ -96,6 +96,13 @@ Files in `backend/content/` load on every deploy.
 
 `/countries/<slug>/pack` offers slides, a handout and a prayer sheet, all made from the country's own content, so they are never out of date and nothing extra needs writing. Slides are described once, as plain data, in `frontend/src/lib/slides/pack.ts`; the reader's browser draws them on the page and writes the PowerPoint file, so the server does no work. The two sheets are ordinary pages with print styles. Packs always carry `noindex`, because they repeat the country page.
 
+### Infographics and explainers
+
+`/infographics` lists both. They carry `noindex`: the first because they repeat the country page, the second until someone has reviewed them.
+
+- **A country on one page**, at `/countries/<slug>/infographic`: one sheet of A4 to print or send, drawn in the reader's browser from the country's own figures, history and facts. `backend/content/infographics.json` chooses what there is room for: six dates by their label and three facts by their first words, both in English. Where counts of Christians differ, name the fact that says so as the `note`, and it stands right under the numbers. If you reword a line named there, change it there too; a test tells you. A country gets its page, and the link to it, by being in that file. The layout is in `frontend/src/lib/slides/infographic.ts`.
+- **An explainer** is a drawing with numbers on it, and a few sourced sentences for each. The words are in `backend/content/explainers/<key>.json`, with its own `"finished"` switch. `drawing` describes the picture for people who can't see it. The drawing is a component in `frontend/src/lib/drawings/`, and `DRAWINGS` in `frontend/src/routes/infographics/[key]/+page.svelte` says where its numbers go. Draw a tradition's church as its own members would recognise it.
+
 ### Charts and downloads for others
 
 `/charts` gives churches the code to put a chart on their own site. The charts are the pages under `/embed`, the only ones another site may show in a frame. Each carries its source and a link back; keep them there. `/embed/chart` shows a chart a reader made in `/chart-builder`. The numbers behind one can be downloaded only when they are the World Bank's. Offer only figures whose terms allow it: Wycliffe's do not say, so there is no chart of them.

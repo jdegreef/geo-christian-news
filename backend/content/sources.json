@@ -1013,6 +1013,12 @@
     "url": "https://www.vatican.va/archive/ENG0839/__PYM.HTM",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
+  "ephesians-6": {
+    "title": "Letter to the Ephesians, chapter 6",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/__P10D.HTM",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
   "vatican-women-2007": {
     "title": "Women at the service of the Gospel (Benedict XVI, 14 February 2007)",
     "publisher": "The Holy See",
@@ -2729,6 +2735,12 @@
     "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
     "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
   },
+  "vatican-religious-freedom": {
+    "title": "Declaration on religious freedom, Dignitatis humanae (7 December 1965)",
+    "publisher": "Second Vatican Council, on the Vatican website",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
   "vatican-1054": {
     "title": "Joint Catholic-Orthodox declaration (7 Dec 1965)",
     "publisher": "The Holy See",
@@ -2985,6 +2997,12 @@
     "title": "World Watch List 2026, the list and the numbers",
     "publisher": "Open Doors",
     "url": "https://www.opendoors.org/en/persecution/countries/",
+    "terms": "Free to distribute with credit to Open Doors International."
+  },
+  "open-doors-trends-2026": {
+    "title": "Persecution trends, World Watch List 2026",
+    "publisher": "Open Doors International",
+    "url": "https://www.opendoors.org/en-US/persecution/persecution-trends/",
     "terms": "Free to distribute with credit to Open Doors International."
   },
   "vn-open-doors-2026": {
@@ -4413,6 +4431,12 @@
     "title": "Crackdown on Catholic-run hospitals and schools in Eritrea (July 2019)",
     "publisher": "Vatican News",
     "url": "https://www.vaticannews.va/en/church/news/2019-07/eritrea-christians-crackdown-catholic-run-hospitals-schools.print.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "acts-8": {
+    "title": "Acts of the Apostles, chapter 8",
+    "publisher": "New American Bible, on the Vatican website",
+    "url": "https://www.vatican.va/archive/ENG0839/_PY2.HTM",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "acts-9": {
@@ -9424,5 +9448,167 @@
     "publisher": "World Bank",
     "url": "https://data.worldbank.org/indicator/SP.POP.0004.MA.5Y",
     "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "unesco-assisi-evaluation": {
+    "title": "Assisi: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/990.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-chiloe-evaluation": {
+    "title": "Churches of Chiloé: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/971.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-philippines-evaluation": {
+    "title": "Baroque Churches of the Philippines: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/677.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-mtskheta-evaluation": {
+    "title": "Historical Monuments of Mtskheta: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/708.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-echmiatsin-evaluation": {
+    "title": "Cathedral and Churches of Echmiatsin: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/1011.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-kyiv-evaluation": {
+    "title": "Kyiv: Saint Sophia and the Monastery of the Caves: advisory body evaluation",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/archive/advisory_body_evaluation/527.pdf",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "unesco-kyiv-danger": {
+    "title": "Sites of Kyiv and L’viv on the List of World Heritage in Danger (2023)",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/news/2608",
+    "terms": "Copyright UNESCO. We state facts in our own words with a link."
+  },
+  "vatican-notre-dame-2008": {
+    "title": "Homily at Vespers in Notre-Dame, Paris (Benedict XVI, 12 September 2008)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2008/documents/hf_ben-xvi_hom_20080912_parigi-vespri.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-myeongdong-2014": {
+    "title": "Homily at the Mass for peace and reconciliation, Seoul (Francis, 18 August 2014)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2014/documents/papa-francesco_20140818_corea-omelia-pace-riconciliazione.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-kangemi-2015": {
+    "title": "Visit to Kangemi, Nairobi (Francis, 27 November 2015)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2015/november/documents/papa-francesco_20151127_kenya-kangemi.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-namugongo-2015": {
+    "title": "Homily for the Martyrs of Uganda (Francis, 28 November 2015)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2015/documents/papa-francesco_20151128_uganda-omelia-martiri.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-guadalupe-2016": {
+    "title": "Homily at the Basilica of Guadalupe (Francis, 13 February 2016)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2016/documents/papa-francesco_20160213_omelia-messico-guadalupe.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-westminster-2010": {
+    "title": "Homily at Westminster Cathedral (Benedict XVI, 18 September 2010)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2010/documents/hf_ben-xvi_hom_20100918_westminster.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-spurgeon-people": {
+    "title": "Charles Spurgeon",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/history/people/pastorsandpreachers/charles-spurgeon.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-church-building": {
+    "title": "The Orthodox Faith: Church Building",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/church-building",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-altar-table": {
+    "title": "The Orthodox Faith: Altar Table",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/altar-table",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-oblation-table": {
+    "title": "The Orthodox Faith: Oblation Table",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-building/oblation-table",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "oca-architecture": {
+    "title": "Church Architecture and Orthodox Theology",
+    "publisher": "Orthodox Church in America",
+    "url": "https://www.oca.org/questions/liturgicarts/church-architecture-orthodox-theology",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-how": {
+    "title": "How is the Bible translated?",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/blog/story/how-is-the-bible-translated/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-faqs": {
+    "title": "Frequently asked questions",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/about/faqs/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-translation": {
+    "title": "Translation: longer-term opportunities",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/play-your-part/join/longer-term-opportunities/translation/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-ife": {
+    "title": "Bearing fruit: Mary Gardner and the Ifè people",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/blog/story/bearing-fruit/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-fini": {
+    "title": "A journey of faith: translating Jonah",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/blog/story/a-journey-of-faith/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-kisi": {
+    "title": "A tool that serves all aspects of Bible translation",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/story/digital-media/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-ethiopian-sign": {
+    "title": "‘God truly sees, hears, and values me’ (2026)",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/blog/story/god-truly-sees-hears-and-values-me/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-ikoma": {
+    "title": "One country, five months, five New Testament launches!",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/blog/story/tanzania-new-testament-launches/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wycliffe-marakwet": {
+    "title": "The complete beehive (2026)",
+    "publisher": "Wycliffe Bible Translators",
+    "url": "https://wycliffe.org.uk/blog/story/the-complete-beehive/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }
