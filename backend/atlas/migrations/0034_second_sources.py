@@ -73,7 +73,7 @@ def add_links(apps, schema_editor):
 
 class Migration(migrations.Migration):
     dependencies = [
-        ("atlas", "0031_weekly_churchgoers"),
+        ("atlas", "0033_state_of_the_church"),
     ]
 
     operations = [migrations.RunPython(add_links, migrations.RunPython.noop)]
