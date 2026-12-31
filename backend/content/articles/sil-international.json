@@ -1,0 +1,94 @@
+{
+  "kind": "society",
+  "year": 1934,
+  "countries": [
+    "united-states",
+    "mexico"
+  ],
+  "tradition": "evangelical",
+  "languages": {
+    "en": {
+      "title": "SIL International",
+      "names": [
+        "Summer Institute of Linguistics"
+      ],
+      "summary": "A Christian organization of linguists that studies small languages, and publishes the best-known list of the languages of the world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1934, Sulphur Springs, Arkansas",
+          "sources": [
+            "sil-history",
+            "tsha-sil"
+          ]
+        },
+        {
+          "label": "Earlier name",
+          "text": "Summer Institute of Linguistics",
+          "sources": [
+            "tsha-sil"
+          ]
+        },
+        {
+          "label": "Staff",
+          "text": "More than 4,300, from 89 countries",
+          "sources": [
+            "sil-members"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "Projects in 104 countries",
+          "sources": [
+            "sil-members"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A summer school for two",
+          "passages": [
+            {
+              "text": "It began in 1934 as Camp Wycliffe, a summer course in how to write down languages. There were two students.",
+              "sources": [
+                "tsha-sil",
+                "sil-history"
+              ]
+            },
+            {
+              "text": "President Lázaro Cárdenas welcomed its workers to Mexico, where they studied Indigenous languages.",
+              "sources": [
+                "sil-history",
+                "tsha-sil"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The languages of the world",
+          "passages": [
+            {
+              "text": "In 1951 Richard Pittman made a small typed list of 46 languages or groups of languages. It grew into the Ethnologue, which now lists more than 7,000.",
+              "sources": [
+                "ethnologue-history",
+                "sil-ethnologue-75"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Praise and criticism",
+          "passages": [
+            {
+              "text": "SIL has described many languages that few others had studied. Some scholars have questioned the tie between its research and its missionary aim.",
+              "sources": [
+                "lsa-sil"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

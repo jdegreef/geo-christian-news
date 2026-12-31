@@ -1,0 +1,101 @@
+{
+  "kind": "society",
+  "year": 1658,
+  "countries": [
+    "france",
+    "thailand",
+    "vietnam",
+    "south-korea"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/paris-foreign-missions-candidates",
+  "languages": {
+    "en": {
+      "title": "The Paris Foreign Missions Society",
+      "names": [
+        "Paris Foreign Missions Society"
+      ],
+      "summary": "The French society that sent priests to Asia from the 1660s with one main aim: to train Asian priests and bishops.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "1658 to 1663",
+          "sources": [
+            "cath-enc-mep"
+          ]
+        },
+        {
+          "label": "Founders",
+          "text": "Bishops François Pallu and Pierre Lambert de la Motte, with others",
+          "sources": [
+            "cath-enc-mep"
+          ]
+        },
+        {
+          "label": "Priests",
+          "text": "About 150, in 14 countries, reported in 2025",
+          "sources": [
+            "fides-mep-2025"
+          ]
+        },
+        {
+          "label": "Aim",
+          "text": "To form local clergy in Asia",
+          "sources": [
+            "cath-enc-mep"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Priests from the people",
+          "passages": [
+            {
+              "text": "Rome sent bishops of its own to Asia in 1658, so that the church there need not depend on Portugal and Spain. François Pallu and Pierre Lambert de la Motte were among them, and the society grew up in Paris to supply their missions.",
+              "sources": [
+                "cath-enc-mep"
+              ]
+            },
+            {
+              "text": "They opened a seminary at Ayutthaya, the capital of Siam, in 1665 or 1666 to train Asian priests.",
+              "sources": [
+                "cath-enc-mep"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Korea",
+          "passages": [
+            {
+              "text": "Bishop Laurent Imbert and the priests Pierre Maubant and Jacques Chastan were beheaded near Seoul on 21 September 1839. Imbert had asked the other two to give themselves up, in the hope that their people would be spared.",
+              "sources": [
+                "ucan-korea-relics"
+              ]
+            },
+            {
+              "text": "They are among the 103 Korean Martyrs whom Pope John Paul II declared saints in 1984.",
+              "sources": [
+                "ucan-korea-relics",
+                "collegegeneral-martyrs"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "About 150 priests of the society now serve in 14 countries, most of them in Asia. They work under local bishops, which is what the founders hoped for.",
+              "sources": [
+                "fides-mep-2025",
+                "cath-enc-mep"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

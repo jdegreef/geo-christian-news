@@ -1,0 +1,88 @@
+{
+  "kind": "society",
+  "year": 1914,
+  "countries": [
+    "united-states"
+  ],
+  "tradition": "pentecostal",
+  "photo": "archive/assemblies-of-god-centennial",
+  "languages": {
+    "en": {
+      "title": "Assemblies of God World Missions",
+      "names": [],
+      "summary": "The mission agency of the largest Pentecostal family, which decided early that churches abroad should run themselves.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Began",
+          "text": "April 1914, Hot Springs, Arkansas",
+          "sources": [
+            "ag-history"
+          ]
+        },
+        {
+          "label": "Sent by",
+          "text": "The Assemblies of God in the United States",
+          "sources": [
+            "ag-history"
+          ]
+        },
+        {
+          "label": "Workers",
+          "text": "2,672 in 2024",
+          "sources": [
+            "agwm-state"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "155 countries in 2024",
+          "sources": [
+            "agwm-state"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Missions from the start",
+          "passages": [
+            {
+              "text": "The Assemblies of God was formed at Hot Springs in April 1914, partly to support missionaries already abroad. It had endorsed about thirty of them by 1915.",
+              "sources": [
+                "ag-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Churches that lead themselves",
+          "passages": [
+            {
+              "text": "Alice Luce, a missionary who had worked in India and then among Mexicans, argued in 1921 that new churches should govern themselves, pay their own way and spread the faith themselves.",
+              "sources": [
+                "ajps-luce"
+              ]
+            },
+            {
+              "text": "That became the movement’s policy, and Melvin Hodges set it out in a well-known book in 1953.",
+              "sources": [
+                "ajps-luce"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A world family",
+          "passages": [
+            {
+              "text": "National churches joined with the American one in the World Assemblies of God Fellowship in 1989.",
+              "sources": [
+                "waf-history"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

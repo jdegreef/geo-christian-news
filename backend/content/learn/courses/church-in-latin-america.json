@@ -1,0 +1,1362 @@
+{
+  "kind": "course",
+  "order": 4,
+  "photo": "peru/lima-palm-sunday-crowd",
+  "languages": {
+    "en": {
+      "title": "The church in Latin America",
+      "summary": "From the conquest to the most Christian region on earth: seven parts on Mexico, Brazil, the Andes and the Caribbean.",
+      "how": [
+        "The course goes roughly in order of time. Allow 15 minutes alone, or an hour with a group.",
+        "Every part has a map, dates, a Bible passage, questions and a short quiz.",
+        "Leading a group? The leader’s kit has slides, a handout and a plan for each meeting."
+      ],
+      "quiz": {
+        "key": "church-in-latin-america",
+        "order": 4,
+        "title": "The church in Latin America",
+        "summary": "Twenty-one questions from the seven-part course."
+      },
+      "lessons": [
+        {
+          "title": "The cross and the sword",
+          "summary": "The gospel came to Latin America on the ships of its conquerors, and the wound is still felt.",
+          "photo": "mexico/mexico-city-santiago-tlatelolco",
+          "country": "mexico",
+          "aim": "To look honestly at how Christianity arrived, and to see that people received it for many different reasons.",
+          "verse": "Then Jesus told him, “Put your sword back where it belongs. Everyone who takes up the sword will die by the sword.”",
+          "verse_ref": "Matthew 26:52",
+          "read": "Matthew 26:47–56",
+          "welcome": "Has anyone ever tried to give you something good in a bad way?",
+          "passages": [
+            {
+              "heading": "A terrible beginning",
+              "photo": "haiti/cap-haitien-cathedral",
+              "text": "In 1492 Columbus reached the island that Haiti and the Dominican Republic now share. Spanish rule destroyed its Indigenous people. That is where the story of the church in Latin America begins, and Christians there do not hide it.",
+              "sources": [
+                "wcc-haiti"
+              ]
+            },
+            {
+              "heading": "Millions baptised",
+              "photo": "mexico/puebla-st-clare",
+              "text": "Four clergy came to Mexico with Hernán Cortés in 1519. Twelve Franciscans followed in 1524. They were few, and at first they could not speak to the people. Yet in the years after the conquest millions were baptised.",
+              "sources": [
+                "mx-lengua",
+                "mx-colon"
+              ]
+            },
+            {
+              "text": "The friars called it a great turning to God. A modern historian finds mixed causes. The old religion had been violently destroyed. Rulers were looking for allies. And people hoped that the missions would protect them from slavery and from the settlers.",
+              "sources": [
+                "mx-colon"
+              ]
+            },
+            {
+              "heading": "What it cost",
+              "photo": "peru/cusco-cathedral",
+              "text": "In the highlands around what is now Bogotá the numbers of the Muisca people fell by perhaps 80% in seventy years. In Peru the Spanish had conquered the Inca empire by force in the 1530s.",
+              "sources": [
+                "cobo-muisca",
+                "wcc-peru"
+              ]
+            },
+            {
+              "heading": "A bishop says no",
+              "photo": "peru/lima-cathedral-front",
+              "text": "Some church leaders used what power they had on the other side. In 1585 Turibius, the archbishop of Lima, shut a royal official out of the church for abusing Indigenous people. It did not stop the abuse. It did say, in public, whose side God was on.",
+              "sources": [
+                "vatican-lima-bishops"
+              ]
+            },
+            {
+              "text": "And there is one more part of the story. Indigenous Christians did much of the teaching themselves, as interpreters and helpers. They were not only people to whom things were done.",
+              "sources": [
+                "mx-lengua"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1492",
+              "text": "Columbus reaches the Caribbean",
+              "source": "wcc-haiti"
+            },
+            {
+              "when": "1519",
+              "text": "Clergy arrive in Mexico with Cortés",
+              "source": "mx-lengua"
+            },
+            {
+              "when": "1524",
+              "text": "Twelve Franciscans come to Mexico",
+              "source": "mx-lengua"
+            },
+            {
+              "when": "1532",
+              "text": "Spain conquers the Inca empire",
+              "source": "wcc-peru"
+            },
+            {
+              "when": "1585",
+              "text": "Archbishop Turibius of Lima acts against a cruel official",
+              "source": "vatican-lima-bishops"
+            }
+          ],
+          "places": [
+            {
+              "name": "Hispaniola",
+              "at": [
+                19.0,
+                -71.5
+              ]
+            },
+            {
+              "name": "Mexico City",
+              "at": [
+                19.43,
+                -99.13
+              ]
+            },
+            {
+              "name": "Bogotá",
+              "at": [
+                4.71,
+                -74.07
+              ]
+            },
+            {
+              "name": "Lima",
+              "at": [
+                -12.05,
+                -77.04
+              ]
+            },
+            {
+              "name": "Cusco",
+              "at": [
+                -13.53,
+                -71.97
+              ]
+            }
+          ],
+          "words": [
+            "friar",
+            "colonialism",
+            "indigenous",
+            "baptism"
+          ],
+          "points": [
+            "Christianity came to Latin America with conquest, and millions died.",
+            "People were baptised for many reasons, and not all of them were free.",
+            "Some church leaders stood up to the powerful, and Indigenous Christians taught others."
+          ],
+          "questions": [
+            "Jesus tells his friend to put his sword away. Why do Christians so often forget it?",
+            "What should the church say today about what was done then?",
+            "Can good fruit come from a bad beginning? How would we know?",
+            "If you had been one of the twelve friars, what would you have found hardest?"
+          ],
+          "prayers": [
+            "Lord, have mercy. Forgive the harm that was done with your cross in one hand. Comfort those who still carry the pain."
+          ],
+          "action": "Find out which people lived first on the land where you live now, and pray for them by name.",
+          "leader": [
+            "People from Latin America may be in the room, with ancestors on both sides of this story. Give them the first word.",
+            "Do not try to balance the harm with the good, as if one cancelled the other. Say both.",
+            "A moment of silence after the first passage is better than a comment."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "How does one historian explain the mass baptisms in Mexico?",
+              "answers": [
+                "Everyone had read the Bible",
+                "The causes were mixed, with force, alliances and a hope of protection",
+                "People were paid in gold",
+                "It never happened"
+              ],
+              "answer": 1,
+              "reply": "The friars themselves called it a great turning to God.",
+              "source": "mx-colon"
+            },
+            {
+              "question": "What did Archbishop Turibius do in 1585?",
+              "answers": [
+                "He went home to Spain",
+                "He led an army",
+                "He closed every church in Lima",
+                "He shut an official out of the church for abusing Indigenous people"
+              ],
+              "answer": 3,
+              "reply": "He also walked through his huge diocese three times.",
+              "source": "vatican-lima-bishops"
+            },
+            {
+              "question": "Who did much of the teaching in the early church in Mexico?",
+              "answers": [
+                "Indigenous Christians",
+                "Soldiers",
+                "Monks from Egypt",
+                "The king of Spain"
+              ],
+              "answer": 0,
+              "reply": "They worked as interpreters and helpers, and later taught where there was no priest.",
+              "source": "mx-lengua"
+            }
+          ]
+        },
+        {
+          "title": "A faith with an Indigenous face",
+          "summary": "In pictures, songs, wooden churches and their own languages, people made the faith their own.",
+          "photo": "mexico/mexico-city-guadalupe-church",
+          "country": "mexico",
+          "aim": "To see how the gospel began to speak Nahuatl, Quechua, Aymara and Tupi.",
+          "verse": "Jews and converts to Judaism; we are Cretans and Arabs. Yet we hear them telling in our own languages the mighty deeds of God!",
+          "verse_ref": "Acts 2:11",
+          "read": "Luke 1:46–55",
+          "welcome": "Is there a picture of Jesus or Mary that you remember from childhood?",
+          "passages": [
+            {
+              "heading": "Roses in winter",
+              "photo": "archive/our-lady-of-guadalupe",
+              "text": "A man named Cuauhtlatoatzin was baptised when he was about 50, and took the name Juan Diego. In Catholic tradition, Mary appeared to him in December 1531 on a hill near Mexico City and asked for a church. When the bishop wanted a sign, Juan Diego brought him roses in winter, and her image was on the cloak he had carried them in.",
+              "sources": [
+                "vatican-juan-diego"
+              ]
+            },
+            {
+              "photo": "archive/guadalupe-basilica",
+              "text": "The woman in the picture has the features and the dress of the people of the land. Many Catholics see in it a sign that Christ had come to be born among them too. The oldest Indigenous account was written in Nahuatl in 1556. Protestants honour Mary, but do not share this devotion.",
+              "sources": [
+                "vatican-juan-diego",
+                "vatican-ecumenism"
+              ]
+            },
+            {
+              "heading": "Painted confessions",
+              "photo": "mexico/puebla-chapel-of-the-rosary",
+              "text": "Church leaders argued about language. Should everyone learn Spanish? Some friars learned the people’s languages, and people confessed their sins with painted pictures. In Peru, Archbishop Turibius had catechisms made in Quechua and Aymara.",
+              "sources": [
+                "mx-lengua",
+                "vatican-lima-bishops"
+              ]
+            },
+            {
+              "heading": "A hostage for peace",
+              "photo": "archive/jose-de-anchieta",
+              "text": "José de Anchieta was 19, and in poor health, when he came to Brazil in 1553. He learned Tupi and wrote its grammar. When the Tamoio people rose against the Portuguese, he stayed with them for five months as a hostage while others made peace.",
+              "sources": [
+                "vn-anchieta",
+                "vatican-anchieta"
+              ]
+            },
+            {
+              "heading": "Churches like boats",
+              "photo": "chile/castro-san-francisco",
+              "text": "On the islands of Chiloé, off Chile, priests came round once a year by boat. The rest of the time a local lay person looked after each church. The people built their churches out of wood, joined like the hulls of their boats, and set them on high ground where sailors could see them.",
+              "sources": [
+                "unesco-chiloe"
+              ]
+            },
+            {
+              "heading": "Without weapons",
+              "photo": "archive/laura-montoya",
+              "text": "In 1914 a Colombian teacher, Laura Montoya, set out for the forest with her mother and a few companions to live among Indigenous people. They went without weapons. Leaders who looked down on those people criticised her, and she went on. In 2013 she became the first saint born in Colombia.",
+              "sources": [
+                "vatican-laura",
+                "vatican-laura-2013"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1531",
+              "text": "By tradition, Mary appears to Juan Diego at Tepeyac",
+              "source": "vatican-juan-diego"
+            },
+            {
+              "when": "1554",
+              "text": "A Jesuit school opens, and São Paulo grows up around it",
+              "source": "vn-anchieta"
+            },
+            {
+              "when": "1580s",
+              "text": "Catechisms are made in Quechua and Aymara",
+              "source": "vatican-lima-bishops"
+            },
+            {
+              "when": "1608",
+              "text": "Jesuits begin their yearly tours of Chiloé",
+              "source": "unesco-chiloe"
+            },
+            {
+              "when": "1914",
+              "text": "Laura Montoya goes to live among Indigenous people",
+              "source": "vatican-laura"
+            }
+          ],
+          "places": [
+            {
+              "name": "Tepeyac, Mexico City",
+              "at": [
+                19.48,
+                -99.12
+              ]
+            },
+            {
+              "name": "Lima",
+              "at": [
+                -12.05,
+                -77.04
+              ]
+            },
+            {
+              "name": "São Paulo",
+              "at": [
+                -23.55,
+                -46.63
+              ]
+            },
+            {
+              "name": "Chiloé",
+              "at": [
+                -42.48,
+                -73.76
+              ]
+            },
+            {
+              "name": "Dabeiba, Colombia",
+              "at": [
+                7.0,
+                -76.26
+              ]
+            }
+          ],
+          "words": [
+            "indigenous",
+            "catechism",
+            "laity",
+            "saint"
+          ],
+          "points": [
+            "The image of Guadalupe shows a woman with the features and dress of the land.",
+            "Catechisms and grammars were made in the languages of the people.",
+            "Lay people looked after churches where no priest could stay."
+          ],
+          "questions": [
+            "In Mary’s song God lifts up the lowly. Who would have heard that gladly in Mexico in 1531?",
+            "Why does it matter how Jesus and Mary look in our pictures?",
+            "Laura Montoya went without weapons. What do you carry that might frighten people?",
+            "Who looks after your church when no leader is there?"
+          ],
+          "prayers": [
+            "Lord, you lifted up the lowly. Thank you for speaking to each people in its own way."
+          ],
+          "action": "Look closely at one picture or window in a church this week, and ask who made it and for whom.",
+          "leader": [
+            "Catholics and Protestants see Guadalupe differently. Let each speak for themselves, and rule out jokes.",
+            "Bring a large print of the image, or use the slide, and simply ask people what they see.",
+            "Read Luke 1:46–55 in Spanish or Portuguese, if someone can."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What did Juan Diego carry to the bishop?",
+              "answers": [
+                "Gold",
+                "Roses",
+                "A letter",
+                "A sword"
+              ],
+              "answer": 1,
+              "reply": "It was winter. When he opened his cloak, the story says, Mary’s image was on it.",
+              "source": "vatican-juan-diego"
+            },
+            {
+              "question": "How are the churches of Chiloé built?",
+              "answers": [
+                "Of stone from Spain",
+                "Of mud bricks",
+                "Of wood, joined like a boat",
+                "Of iron"
+              ],
+              "answer": 2,
+              "reply": "They stand on high ground, where sailors could see them.",
+              "source": "unesco-chiloe"
+            },
+            {
+              "question": "What did José de Anchieta do during the Tamoio rising?",
+              "answers": [
+                "He stayed as a hostage while peace was made",
+                "He led the soldiers",
+                "He sailed home",
+                "He hid in São Paulo"
+              ],
+              "answer": 0,
+              "reply": "He was there for five months, and is said to have written a poem in the sand.",
+              "source": "vn-anchieta"
+            }
+          ]
+        },
+        {
+          "title": "The slave ships, and a church in chains",
+          "summary": "Africans were brought to the Americas in chains. Some found, in the faith of their owners, a God who set people free.",
+          "photo": "archive/st-peter-claver-church",
+          "country": "colombia",
+          "aim": "To hear how enslaved Christians worshipped, and what a few others did beside them.",
+          "verse": "The LORD said, “I have taken full note of the misery of my people in Egypt. I have heard them cry out under their taskmasters. I know how they are suffering.”",
+          "verse_ref": "Exodus 3:7",
+          "read": "Exodus 3:1–12",
+          "welcome": "What helps you to keep your dignity when somebody treats you badly?",
+          "passages": [
+            {
+              "heading": "Hands first",
+              "photo": "archive/peter-claver-tomb",
+              "text": "Ships from West Africa landed about 10,000 enslaved people at Cartagena every year. Two Jesuits, Alonso de Sandoval and Peter Claver, went down into the holds with interpreters, food and medicine. “We must speak with our hands,” Claver said, “before we speak to them with our lips.” He did it for some forty years.",
+              "sources": [
+                "vaticannews-claver",
+                "vatican-cartagena"
+              ]
+            },
+            {
+              "heading": "A brotherhood of their own",
+              "photo": "brazil/salvador-pelourinho",
+              "text": "We should not make it prettier than it was. For centuries the church justified slavery. In Brazil, enslaved people were allowed to form no group of their own, with one exception, the Catholic brotherhoods. These cared for the sick and buried the dead.",
+              "sources": [
+                "irsh-brotherhoods"
+              ]
+            },
+            {
+              "photo": "brazil/ouro-preto-sao-francisco",
+              "text": "In Minas Gerais people still tell a story. Mary was standing in the sea. The masters and the priests called her, and she would not come. Then enslaved Africans sang and danced for her with their drums, and she came ashore to them.",
+              "sources": [
+                "amer-rosary",
+                "irsh-brotherhoods"
+              ]
+            },
+            {
+              "heading": "Ten years before Carey",
+              "photo": "archive/first-african-baptist-savannah",
+              "text": "George Liele was born a slave in Virginia, and was freed. In January 1783 he landed in Jamaica with his wife and four children, and began to preach to slaves. He took no pay for it, and earned his living with a farm and a wagon. He went to prison more than once. William Carey, often called the first Baptist missionary, sailed for India ten years later.",
+              "sources": [
+                "bu-liele"
+              ]
+            },
+            {
+              "text": "By 1814 there were some 8,000 Baptists in Jamaica, and Baptists played a leading part in the struggle against slavery. In 1838 some 300,000 people there were freed in full. Soon Christians from Jamaica were asking to take the gospel to Africa.",
+              "sources": [
+                "bu-liele",
+                "wcc-jamaica",
+                "wcc-jamaica-united",
+                "dacb-slessor"
+              ]
+            },
+            {
+              "heading": "A nation frees itself",
+              "photo": "haiti/jacmel-cathedral",
+              "text": "In Haiti enslaved people had not waited to be given their freedom. After a long revolt, in 1804, Haiti became the first nation to free itself from both slavery and colonial rule.",
+              "sources": [
+                "wcc-haiti"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1610",
+              "text": "Peter Claver sails for Cartagena",
+              "source": "vaticannews-claver"
+            },
+            {
+              "when": "1654",
+              "text": "Claver dies, after some forty years beside the ships",
+              "source": "vatican-cartagena"
+            },
+            {
+              "when": "1783",
+              "text": "George Liele lands in Jamaica",
+              "source": "bu-liele"
+            },
+            {
+              "when": "1804",
+              "text": "Haiti wins its freedom",
+              "source": "wcc-haiti"
+            },
+            {
+              "when": "1838",
+              "text": "Some 300,000 people in Jamaica are freed in full",
+              "source": "wcc-jamaica-united"
+            }
+          ],
+          "places": [
+            {
+              "name": "Cartagena",
+              "at": [
+                10.39,
+                -75.51
+              ]
+            },
+            {
+              "name": "Kingston, Jamaica",
+              "at": [
+                17.97,
+                -76.79
+              ]
+            },
+            {
+              "name": "Port-au-Prince",
+              "at": [
+                18.54,
+                -72.34
+              ]
+            },
+            {
+              "name": "Salvador, Brazil",
+              "at": [
+                -12.97,
+                -38.5
+              ]
+            },
+            {
+              "name": "Ouro Preto",
+              "at": [
+                -20.39,
+                -43.5
+              ]
+            }
+          ],
+          "words": [
+            "abolition",
+            "jesuit",
+            "baptist",
+            "missionary"
+          ],
+          "points": [
+            "The church long justified slavery, and a few Christians worked beside those who were enslaved.",
+            "Enslaved people formed brotherhoods and churches that were their own.",
+            "A freed slave was preaching in Jamaica ten years before William Carey sailed for India."
+          ],
+          "questions": [
+            "God tells Moses that he has heard his people cry out. How do you think enslaved Christians heard that verse?",
+            "What is the story of Mary in the sea saying about the priests and the masters?",
+            "Peter Claver helped people in chains, and did not end the trade. How do you judge him?",
+            "Where are people being bought and sold today?"
+          ],
+          "prayers": [
+            "God who hears the cry of your people, break every chain. Forgive your church for the times when it held the key."
+          ],
+          "action": "Find a group that works against slavery today, and learn what it needs.",
+          "leader": [
+            "Some people in your group may be descended from people who were enslaved. Do not turn to them to explain.",
+            "Leave out the worst details. People know enough.",
+            "Exodus 3 is worth reading twice, the second time slowly."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What did Peter Claver say must come first, before words?",
+              "answers": [
+                "Money",
+                "Our hands",
+                "A church building",
+                "The law"
+              ],
+              "answer": 1,
+              "reply": "He went down into the ships with food and medicine for some forty years.",
+              "source": "vaticannews-claver"
+            },
+            {
+              "question": "Who was George Liele?",
+              "answers": [
+                "A slave trader who repented",
+                "The governor of Jamaica",
+                "A freed slave who preached in Jamaica",
+                "A Jesuit from Mallorca"
+              ],
+              "answer": 2,
+              "reply": "He began there in 1783, ten years before William Carey sailed for India.",
+              "source": "bu-liele"
+            },
+            {
+              "question": "What did the brotherhoods in Brazil do for enslaved people?",
+              "answers": [
+                "They cared for the sick and the dead",
+                "They sold them",
+                "They sent them to Portugal",
+                "They taught them to be soldiers"
+              ],
+              "answer": 0,
+              "reply": "They were the only groups that enslaved people were allowed to form.",
+              "source": "irsh-brotherhoods"
+            }
+          ]
+        },
+        {
+          "title": "New nations, new churches",
+          "summary": "After independence the old order cracked. Protestants came, and Christians were not always kind to one another.",
+          "photo": "archive/rio-presbyterian-cathedral",
+          "country": "brazil",
+          "aim": "To see how religious freedom grew in Latin America, and how much it cost.",
+          "verse": "Freedom was Christ’s purpose when he set us free. So stand firm, and do not let yourselves be held again under a yoke of slavery.",
+          "verse_ref": "Galatians 5:1",
+          "read": "Galatians 5:1–15",
+          "welcome": "When did you first meet a Christian from a very different church?",
+          "passages": [
+            {
+              "heading": "Who decides what you believe?",
+              "photo": "colombia/bogota-cathedral",
+              "text": "In the early 1800s much of Latin America became independent. The Catholic Church had been part of the old empires, and each new country had to decide what its place would be. In Colombia the constitution of 1853 promised freedom of religion. The one of 1886 made the Catholic Church the church of the state.",
+              "sources": [
+                "wcc-colombia",
+                "iclrs-colombia",
+                "wcc-mexico"
+              ]
+            },
+            {
+              "heading": "How Protestants came",
+              "photo": "mexico/mexico-city-methodist-church",
+              "text": "Protestants came in more than one way. German settlers brought their Lutheran faith to Brazil in 1824. In Mexico the Methodist story began with a Mexican, who was converted in the United States and came home in 1871 to share his faith. In Brazil, pastors soon wanted a church free from North American control, and in 1903 they formed one.",
+              "sources": [
+                "wcc-lutheran-brazil",
+                "wcc-methodist-mexico",
+                "wcc-ipib"
+              ]
+            },
+            {
+              "heading": "Mexico closes its churches",
+              "photo": "mexico/guanajuato-houses",
+              "text": "In Mexico after the revolution the government set out to break the power of the Catholic Church. Priests were expelled and churches were closed. From 1926 to 1929 many Catholics took up arms, and there was cruelty on both sides. Others chose secret Masses, petitions and prayer.",
+              "sources": [
+                "mx-martyrs",
+                "mx-cris"
+              ]
+            },
+            {
+              "heading": "Ten years called The Violence",
+              "photo": "colombia/villa-de-leyva-church",
+              "text": "In Colombia it was the Protestants’ turn to suffer. A civil war began in 1948. In 1957 an evangelical leader reported that 49 of their churches had been destroyed and 89 church leaders murdered. Catholic leaders called it politics, not persecution, though one Catholic office admitted that Catholics had used violence. Catholics died in that war as well, and a priest was among them.",
+              "sources": [
+                "ct-colombia-1957",
+                "america-colombia-martyrs"
+              ]
+            },
+            {
+              "heading": "Equal at last",
+              "photo": "colombia/pereira-cathedral-service",
+              "text": "Minds changed slowly. In 1991 Protestants helped to write a new constitution for Colombia, and all churches became equal before the law. Chile passed a law of the same kind in 1999.",
+              "sources": [
+                "ct-colombia-2016",
+                "iclrs-colombia",
+                "wcc-chile"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1824",
+              "text": "German settlers bring Lutheran faith to Brazil",
+              "source": "wcc-lutheran-brazil"
+            },
+            {
+              "when": "1871",
+              "text": "A Mexican Methodist comes home to share his faith",
+              "source": "wcc-methodist-mexico"
+            },
+            {
+              "when": "1926",
+              "text": "The Cristero War begins in Mexico",
+              "source": "mx-martyrs"
+            },
+            {
+              "when": "1948",
+              "text": "Civil war breaks out in Colombia",
+              "source": "ct-colombia-2020"
+            },
+            {
+              "when": "1991",
+              "text": "A new constitution makes all churches in Colombia equal",
+              "source": "ct-colombia-2016"
+            }
+          ],
+          "places": [
+            {
+              "name": "Rio de Janeiro",
+              "at": [
+                -22.91,
+                -43.17
+              ]
+            },
+            {
+              "name": "Mexico City",
+              "at": [
+                19.43,
+                -99.13
+              ]
+            },
+            {
+              "name": "Bogotá",
+              "at": [
+                4.71,
+                -74.07
+              ]
+            },
+            {
+              "name": "Buenos Aires",
+              "at": [
+                -34.6,
+                -58.38
+              ]
+            },
+            {
+              "name": "Santiago",
+              "at": [
+                -33.45,
+                -70.67
+              ]
+            }
+          ],
+          "words": [
+            "religious-freedom",
+            "protestant",
+            "lutheran",
+            "evangelical"
+          ],
+          "points": [
+            "Each new country had to decide whether people could choose their church.",
+            "Catholics suffered in Mexico, and Protestants suffered in Colombia.",
+            "Freedom of religion was won slowly, and by Christians of different churches."
+          ],
+          "questions": [
+            "Paul writes that we were called to freedom, and warns us not to bite one another. Where have you seen Christians do that?",
+            "Why is it so easy to see what was done to our side, and so hard to see what our side did?",
+            "If your church were the largest in the land, how should it treat the smallest?",
+            "What would you do if the government closed your church next week?"
+          ],
+          "prayers": [
+            "Lord, set us free, and teach us to want for others the freedom we want for ourselves."
+          ],
+          "action": "Visit, or write to, a church of another tradition near you, and tell them one thing you are thankful for in them.",
+          "leader": [
+            "Catholics and Protestants may both be in the room. Make sure that each story is heard to the end.",
+            "In this part numbers come from people who took sides. Say who counted.",
+            "Pray for one another’s churches by name before you finish."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "How did Methodist work in Mexico begin?",
+              "answers": [
+                "With an army",
+                "With a Mexican who had been converted abroad",
+                "With a ship full of Bibles",
+                "With a letter from the pope"
+              ],
+              "answer": 1,
+              "reply": "He came home in 1871 to share his faith. Missionaries followed two years later.",
+              "source": "wcc-methodist-mexico"
+            },
+            {
+              "question": "What happened to Colombian Protestants in the years after 1948?",
+              "answers": [
+                "They all emigrated",
+                "They took over the government",
+                "They joined the Catholic Church",
+                "Many churches were destroyed and leaders were killed"
+              ],
+              "answer": 3,
+              "reply": "An evangelical leader reported 49 churches destroyed and 89 church leaders murdered.",
+              "source": "ct-colombia-1957"
+            },
+            {
+              "question": "What did Colombia’s constitution of 1991 do?",
+              "answers": [
+                "It made all churches equal before the law",
+                "It banned Protestants",
+                "It closed the seminaries",
+                "It moved the capital"
+              ],
+              "answer": 0,
+              "reply": "Protestants helped to write it.",
+              "source": "iclrs-colombia"
+            }
+          ]
+        },
+        {
+          "title": "Fire in the south",
+          "summary": "In a little over a hundred years Pentecostals went from a few prayer meetings to tens of millions of people.",
+          "photo": "brazil/aracaju-baptism",
+          "country": "brazil",
+          "aim": "To understand why Pentecostal churches grew so fast in Latin America.",
+          "verse": "And afterward I will pour out my Spirit upon all people. Your sons and your daughters will prophesy; your old men will have dreams, and your young men will see visions.",
+          "verse_ref": "Joel 2:28",
+          "read": "Acts 4:23–31",
+          "welcome": "Have you been to a Pentecostal service? What did you notice first?",
+          "passages": [
+            {
+              "heading": "A Chilean fire",
+              "text": "In 1909 revival broke out in the Methodist Church in Chile. It ended in a split, and the people who left formed a Pentecostal church of their own. It was not only about teaching. Chileans wanted a faith that spoke with a Chilean voice, and not a foreign one.",
+              "sources": [
+                "wcc-chile-methodist"
+              ]
+            },
+            {
+              "heading": "From Belém to São Paulo",
+              "photo": "brazil/sao-paulo-street-preacher",
+              "text": "In 1910 an Italian missionary began a Pentecostal church among immigrants in São Paulo. A year later two Swedes started one in Belém, at the mouth of the Amazon. It became the Assemblies of God. Brazilians have led it since 1930.",
+              "sources": [
+                "pew-pentecostal-brazil"
+              ]
+            },
+            {
+              "text": "In the 1950s Manoel de Mello founded Brazil for Christ, the first large Pentecostal church begun by a Brazilian. In Guatemala, local leaders founded churches too. After an earthquake struck that country in 1976, aid and new churches followed, and Pentecostal faith grew.",
+              "sources": [
+                "pew-pentecostal-brazil",
+                "pew-pentecostal-guatemala"
+              ]
+            },
+            {
+              "heading": "Gifts for everyone",
+              "photo": "brazil/brasilia-baptist-choir",
+              "text": "Pentecostals make room for testimony, for prayer for healing and for gifts of the Spirit, and encourage everyone to tell others what God has done for them. In Chile and elsewhere in the region their churches arose with little or no contact with missions from North America. In 1961 two Chilean churches were the first Pentecostals to join the World Council of Churches.",
+              "sources": [
+                "wcc-pentecostal",
+                "wcc-chile"
+              ]
+            },
+            {
+              "heading": "On the air",
+              "text": "A later wave used radio and television. The Universal Church of the Kingdom of God, founded in Brazil in 1977, had 14 radio stations and a television station by 1990.",
+              "sources": [
+                "pew-pentecostal-brazil"
+              ]
+            },
+            {
+              "heading": "A changed map",
+              "photo": "brazil/porto-alegre-santo-antonio",
+              "text": "In 2000, 74% of Brazilians were Catholic. In the census of 2022 it was 56.7%, and more than a quarter of the people were evangelicals, a word that covers Pentecostals there. The census also showed that their growth has begun to slow.",
+              "sources": [
+                "pew-brazil",
+                "ct-brazil-census"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1909",
+              "text": "Revival in the Methodist Church in Chile",
+              "source": "wcc-chile-methodist"
+            },
+            {
+              "when": "1910",
+              "text": "The Christian Congregation begins in São Paulo",
+              "source": "pew-pentecostal-brazil"
+            },
+            {
+              "when": "1911",
+              "text": "The church in Belém that becomes the Assemblies of God",
+              "source": "pew-pentecostal-brazil"
+            },
+            {
+              "when": "1976",
+              "text": "An earthquake in Guatemala, and a time of church growth",
+              "source": "pew-pentecostal-guatemala"
+            },
+            {
+              "when": "2022",
+              "text": "More than a quarter of Brazilians are evangelicals",
+              "source": "ct-brazil-census"
+            }
+          ],
+          "places": [
+            {
+              "name": "Valparaíso, Chile",
+              "at": [
+                -33.05,
+                -71.61
+              ]
+            },
+            {
+              "name": "São Paulo",
+              "at": [
+                -23.55,
+                -46.63
+              ]
+            },
+            {
+              "name": "Belém",
+              "at": [
+                -1.46,
+                -48.5
+              ]
+            },
+            {
+              "name": "Guatemala City",
+              "at": [
+                14.63,
+                -90.51
+              ]
+            }
+          ],
+          "words": [
+            "pentecostal",
+            "speaking-in-tongues",
+            "charismatic",
+            "revival"
+          ],
+          "points": [
+            "Pentecostal faith in Chile began in a Methodist revival, with little help from abroad.",
+            "Brazilians and Guatemalans soon led and founded churches of their own.",
+            "Pentecostals have changed the religious map of the whole continent."
+          ],
+          "questions": [
+            "In Acts 4 believers pray for boldness, and not for safety. What do you usually pray for?",
+            "Why do you think people joined these churches in such numbers?",
+            "What could older churches learn from Pentecostals, and the other way round?",
+            "When a church splits, what is lost and what is gained?"
+          ],
+          "prayers": [
+            "Come, Holy Spirit. Give us boldness, love and good sense."
+          ],
+          "action": "Pray this week for one Pentecostal church and one Catholic parish near you, both by name.",
+          "leader": [
+            "Invite a Pentecostal friend to this meeting, if you do not have one in the group.",
+            "People may have been hurt in churches of this kind, or healed in them. Make room for both.",
+            "Keep the numbers short. The question about why people joined will take most of your time."
+          ],
+          "books": [
+            {
+              "slug": "baptism-with-the-holy-spirit"
+            }
+          ],
+          "quiz": [
+            {
+              "question": "Where did the Pentecostal movement in Chile begin?",
+              "answers": [
+                "In a Catholic cathedral",
+                "In a prison",
+                "In a revival in the Methodist Church",
+                "On a ship from Italy"
+              ],
+              "answer": 2,
+              "reply": "That was in 1909. It ended in a split, and new churches were formed.",
+              "source": "wcc-chile-methodist"
+            },
+            {
+              "question": "Who started the church in Belém that became the Assemblies of God?",
+              "answers": [
+                "Missionaries from Sweden",
+                "A Brazilian bishop",
+                "German settlers",
+                "Jesuits"
+              ],
+              "answer": 0,
+              "reply": "They began in 1911. Brazilians took over its leadership in 1930.",
+              "source": "pew-pentecostal-brazil"
+            },
+            {
+              "question": "About how many Brazilians were evangelicals in the 2022 census?",
+              "answers": [
+                "One in a hundred",
+                "One in ten",
+                "Half",
+                "More than one in four"
+              ],
+              "answer": 3,
+              "reply": "The figure was 26.9% of people aged ten and over.",
+              "source": "ct-brazil-census"
+            }
+          ]
+        },
+        {
+          "title": "Bishops, generals and the poor",
+          "summary": "When generals ruled and people disappeared, some Christians kept silent, and some wrote down the names.",
+          "photo": "archive/cardinal-arns",
+          "country": "colombia",
+          "aim": "To see how the church in Latin America learned to stand with the poor, and what it cost.",
+          "verse": "Open your mouth for those who have no voice, for the cause of all who are left to perish.",
+          "verse_ref": "Proverbs 31:8",
+          "read": "Proverbs 31:1–9; Luke 4:16–21",
+          "welcome": "Who spoke up for you when you could not speak for yourself?",
+          "passages": [
+            {
+              "heading": "Medellín, 1968",
+              "photo": "colombia/tunja-cathedral-interior",
+              "text": "In August 1968 Paul VI flew to Bogotá, the first pope to visit Latin America. He told some 300,000 country people that inequality was wrong, and that violence was not the answer. Then the bishops of the continent met at Medellín to ask what the church should do about poverty.",
+              "sources": [
+                "vatican-news-medellin"
+              ]
+            },
+            {
+              "heading": "The secret copies",
+              "text": "Many of their countries were ruled by soldiers. In Brazil some church leaders backed the generals and others opposed them. From 1979 a group of church workers and lawyers secretly copied the army’s own court files, which recorded torture. Cardinal Arns and the Presbyterian pastor Jaime Wright stood behind them. In 1985 the files came out as a book, “Brazil: Never Again”.",
+              "sources": [
+                "wcc-brazil-files",
+                "ct-brazil-truth"
+              ]
+            },
+            {
+              "heading": "The voice on the radio",
+              "photo": "el-salvador/church-panchimalco",
+              "text": "In El Salvador, Archbishop Oscar Romero used his weekly sermons on the radio to name the kidnappings and the killings. In his last broadcast he begged the soldiers, in God’s name, to stop. On 24 March 1980 he was shot as he said Mass. In 2018 he was named a saint.",
+              "sources": [
+                "vn-romero"
+              ]
+            },
+            {
+              "heading": "Two days later",
+              "photo": "guatemala/chajul-church-candles",
+              "text": "In Guatemala a war between the state and armed groups killed more than 200,000 people. Three priests and seven lay people of Quiché, one of them a boy of 12, are honoured as martyrs. In April 1998 Bishop Juan Gerardi presented a church report on the abuses of that war. Two days later he was murdered.",
+              "sources": [
+                "vatican-news-quiche",
+                "vatican-news-gerardi"
+              ]
+            },
+            {
+              "heading": "No simple sides",
+              "photo": "chile/santiago-cathedral",
+              "text": "Not everyone who died was killed by soldiers. In Colombia guerrillas kidnapped and killed Bishop Jesús Emilio Jaramillo in 1989. In Chile some churches helped the victims of the generals, while leaders of others supported those generals.",
+              "sources": [
+                "america-colombia-martyrs",
+                "wcc-chile"
+              ]
+            },
+            {
+              "heading": "The first step",
+              "photo": "colombia/cartagena-cathedral-interior",
+              "text": "Colombia made peace with its largest guerrilla army in 2016. More than eight million people had been driven from their homes, and churches had taken many of them in. In 2017 Pope Francis told Colombians that laws alone do not make peace. People have to meet one another, and take the first step.",
+              "sources": [
+                "ct-colombia-2020",
+                "ct-colombia-2016",
+                "vatican-cartagena"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "1968",
+              "text": "Latin America’s bishops meet at Medellín",
+              "source": "vatican-news-medellin"
+            },
+            {
+              "when": "1980",
+              "text": "Archbishop Oscar Romero is killed",
+              "source": "vn-romero"
+            },
+            {
+              "when": "1985",
+              "text": "“Brazil: Never Again” is published",
+              "source": "wcc-brazil-files"
+            },
+            {
+              "when": "1998",
+              "text": "Bishop Juan Gerardi is murdered",
+              "source": "vatican-news-gerardi"
+            },
+            {
+              "when": "2016",
+              "text": "A peace agreement in Colombia",
+              "source": "ct-colombia-2016"
+            }
+          ],
+          "places": [
+            {
+              "name": "Medellín",
+              "at": [
+                6.25,
+                -75.56
+              ]
+            },
+            {
+              "name": "São Paulo",
+              "at": [
+                -23.55,
+                -46.63
+              ]
+            },
+            {
+              "name": "San Salvador",
+              "at": [
+                13.69,
+                -89.22
+              ]
+            },
+            {
+              "name": "Guatemala City",
+              "at": [
+                14.63,
+                -90.51
+              ]
+            },
+            {
+              "name": "Santiago",
+              "at": [
+                -33.45,
+                -70.67
+              ]
+            }
+          ],
+          "words": [
+            "martyr",
+            "cardinal",
+            "clergy",
+            "laity"
+          ],
+          "points": [
+            "In 1968 the bishops asked publicly what the church owed to the poor.",
+            "A cardinal and a Presbyterian pastor worked together to bring torture to light.",
+            "Romero and Gerardi died because they told the truth."
+          ],
+          "questions": [
+            "“Open your mouth for those who have no voice.” Who is that where you live?",
+            "Copying files is quiet, slow work. Why was it so important?",
+            "Some church leaders backed the generals. What might have led them to do it?",
+            "What would the first step towards peace look like in your family or your town?"
+          ],
+          "prayers": [
+            "Lord, make your church brave enough to tell the truth and humble enough to make peace."
+          ],
+          "action": "Write one letter this week for somebody who has no voice, to a leader, a newspaper or a prison.",
+          "leader": [
+            "Politics runs close to the surface here. Keep to what people did, and ask what faith had to do with it.",
+            "Someone in your group may have fled one of these countries. Check with them before you use the slides.",
+            "Read Romero’s story aloud, and then wait a little before the questions."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What did church workers in Brazil copy in secret?",
+              "answers": [
+                "Old hymn books",
+                "Bank notes",
+                "The army’s own court files",
+                "Letters from the pope"
+              ],
+              "answer": 2,
+              "reply": "The files recorded torture. They came out in 1985 as a book.",
+              "source": "wcc-brazil-files"
+            },
+            {
+              "question": "How did Oscar Romero make the killings in El Salvador known?",
+              "answers": [
+                "In his sermons on the radio",
+                "By painting the walls",
+                "In a film",
+                "By a letter to the king of Spain"
+              ],
+              "answer": 0,
+              "reply": "He was killed as he said Mass on 24 March 1980.",
+              "source": "vn-romero"
+            },
+            {
+              "question": "What did Bishop Gerardi do two days before he was murdered?",
+              "answers": [
+                "He flew to Rome",
+                "He closed his cathedral",
+                "He baptised a general",
+                "He presented a church report on abuses in the war"
+              ],
+              "answer": 3,
+              "reply": "The report was about the war in Guatemala, which killed more than 200,000 people.",
+              "source": "vatican-news-gerardi"
+            }
+          ]
+        },
+        {
+          "title": "The church in Latin America today",
+          "summary": "This is the most Christian region on earth, and it is changing quickly.",
+          "photo": "brazil/rio-copacabana-mass",
+          "country": "brazil",
+          "aim": "To see the church in Latin America now, with its gifts and its worries.",
+          "verse": "Of this I am convinced: the one who started a good work in you will keep working at it until it is finished on the day of Christ Jesus.",
+          "verse_ref": "Philippians 1:6",
+          "read": "Philippians 1:3–11",
+          "welcome": "If you could join one festival in Latin America, which would it be?",
+          "passages": [
+            {
+              "heading": "The numbers",
+              "photo": "peru/lima-palm-sunday-crowd",
+              "text": "About 85% of the people of Latin America and the Caribbean are Christians, a larger share than in any other region. Almost one in four of the world’s Christians live there. Brazil has about 168 million, more than any country but the United States, and Mexico has about 113 million.",
+              "sources": [
+                "pew-christian-change",
+                "pew-global-change"
+              ]
+            },
+            {
+              "heading": "A region in motion",
+              "photo": "chile/providencia-lutheran-choir",
+              "text": "The numbers are moving. In Colombia 60% of adults were Catholic in 2024, down from 79% about ten years before. In Chile the Christian share of the people fell from 86% in 2010 to about 68% in 2020. Even so, in Brazil 92% of people with no religion still believe in God.",
+              "sources": [
+                "pew-latin-america",
+                "pew-composition"
+              ]
+            },
+            {
+              "heading": "Faith in the street",
+              "photo": "guatemala/antigua-flower-carpet",
+              "text": "Faith here is seen in the street. In Guatemala people lay carpets of flowers and coloured sawdust for the Holy Week processions to walk over. In Belém in Brazil an image of Mary is carried through the city each October, with vast crowds around it.",
+              "sources": [
+                "unesco-guatemala-holy-week",
+                "unesco-cirio"
+              ]
+            },
+            {
+              "heading": "Popes and pastors",
+              "photo": "archive/pope-leo-xiv",
+              "text": "The region now leads as well as receives. In 2013 the archbishop of Buenos Aires became Pope Francis. In 2025 Leo XIV followed him. Leo was born in the United States, but spent much of his life as a missionary and a bishop in Peru, and he is a citizen of both.",
+              "sources": [
+                "vatican-francis-biography",
+                "vatican-leo-xiv",
+                "vatican-news-leo-biography"
+              ]
+            },
+            {
+              "photo": "brazil/sao-luis-entrance-song",
+              "text": "Latin American Christians have planted thousands of churches in Spain and Portugal, the very countries that once sent friars to them. Few large cities in Europe are now without a Spanish-speaking or a Brazilian congregation.",
+              "sources": [
+                "ct-europe-revival"
+              ]
+            },
+            {
+              "heading": "What to pray for",
+              "photo": "haiti/grande-riviere-first-baptist",
+              "text": "Being a church leader can still be dangerous. In Mexico, Open Doors reports, those who work for peace can become targets of criminal groups. In the Caribbean, churches led relief work after Hurricane Melissa in October 2025, as they have after so many storms.",
+              "sources": [
+                "open-doors-mexico",
+                "wcc-melissa"
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "when": "2013",
+              "text": "The archbishop of Buenos Aires becomes Pope Francis",
+              "source": "vatican-francis-biography"
+            },
+            {
+              "when": "2018",
+              "text": "Oscar Romero is named a saint",
+              "source": "vn-romero"
+            },
+            {
+              "when": "2020",
+              "text": "85% of people in the region are Christians",
+              "source": "pew-christian-change"
+            },
+            {
+              "when": "2024",
+              "text": "60% of Colombian adults are Catholic, down from 79%",
+              "source": "pew-latin-america"
+            },
+            {
+              "when": "2025",
+              "text": "Leo XIV, long a missionary in Peru, becomes pope",
+              "source": "vatican-news-leo-biography"
+            }
+          ],
+          "places": [
+            {
+              "name": "Rio de Janeiro",
+              "at": [
+                -22.91,
+                -43.17
+              ]
+            },
+            {
+              "name": "Mexico City",
+              "at": [
+                19.43,
+                -99.13
+              ]
+            },
+            {
+              "name": "Buenos Aires",
+              "at": [
+                -34.6,
+                -58.38
+              ]
+            },
+            {
+              "name": "Chiclayo, Peru",
+              "at": [
+                -6.77,
+                -79.84
+              ]
+            },
+            {
+              "name": "Antigua Guatemala",
+              "at": [
+                14.56,
+                -90.73
+              ]
+            }
+          ],
+          "words": [
+            "pope",
+            "holy-week",
+            "diaspora",
+            "catholic"
+          ],
+          "points": [
+            "No region has a larger share of Christians.",
+            "Fewer people are Catholic than before, and more are Protestant or have no religion.",
+            "Latin American Christians now lead, and send, across the world."
+          ],
+          "questions": [
+            "Which story from these seven parts will you tell to someone else?",
+            "People who say they have no religion may still believe in God. What might they be looking for?",
+            "What do processions and flowers say that a sermon cannot?",
+            "Latin Americans now plant churches in Spain. What does that tell you about how God works?"
+          ],
+          "prayers": [
+            "Lord, you began a good work in Latin America. Carry it on to the end, and give peace to its streets."
+          ],
+          "action": "Learn to say the Lord’s Prayer in Spanish or Portuguese this week.",
+          "leader": [
+            "Finish with a meal, if you can, and ask people to bring something from the region.",
+            "The figures come from surveys that ask in different ways, so do not add them up.",
+            "Close by praying for one country each, going round the circle."
+          ],
+          "books": [],
+          "quiz": [
+            {
+              "question": "What share of people in Latin America and the Caribbean are Christians?",
+              "answers": [
+                "About 10%",
+                "About 40%",
+                "About 85%",
+                "All of them"
+              ],
+              "answer": 2,
+              "reply": "No other region has a larger share.",
+              "source": "pew-christian-change"
+            },
+            {
+              "question": "What links Pope Leo XIV with Latin America?",
+              "answers": [
+                "He was a missionary and a bishop in Peru",
+                "He was born in Brazil",
+                "He was president of Chile",
+                "He wrote a Quechua grammar"
+              ],
+              "answer": 0,
+              "reply": "He was born in the United States, and became a citizen of Peru in 2015.",
+              "source": "vatican-leo-xiv"
+            },
+            {
+              "question": "Where have Latin American Christians planted thousands of churches?",
+              "answers": [
+                "In Japan",
+                "In Spain and Portugal",
+                "In Egypt",
+                "In Norway"
+              ],
+              "answer": 1,
+              "reply": "These are the countries that once sent friars to Latin America.",
+              "source": "ct-europe-revival"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

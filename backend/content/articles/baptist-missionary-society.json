@@ -13,7 +13,8 @@
       "title": "The Baptist Missionary Society",
       "names": [
         "Baptist Missionary Society",
-        "BMS"
+        "BMS",
+        "BMS World Mission"
       ],
       "summary": "The society that a shoemaker turned pastor talked his fellow ministers into founding, and which helped to start the modern mission movement.",
       "finished": false,
@@ -44,6 +45,13 @@
           "text": "1878",
           "sources": [
             "dacb-grenfell"
+          ]
+        },
+        {
+          "label": "Name since 2000",
+          "text": "BMS World Mission",
+          "sources": [
+            "mundus-bms"
           ]
         }
       ],
@@ -111,6 +119,18 @@
               "sources": [
                 "dacb-kimbangu",
                 "dacb-kimbangu-f"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The society became BMS World Mission in 2000. It reported 777 mission workers over the four years to 2025.",
+              "sources": [
+                "mundus-bms",
+                "bms-impact-2025"
               ]
             }
           ]
