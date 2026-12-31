@@ -69,6 +69,60 @@
       "other_names": ["Haitian", "Haitians"],
       "headline": "Churches that stay when little else is left standing",
       "summary": "Almost nine in ten Haitians are Christian. Haiti was the first nation to free itself from slavery. Today churches serve people caught between armed gangs, poverty and storms.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Haiti has long been mostly Catholic. Baptist, Pentecostal and charismatic churches are also large, and there are Methodists and Episcopalians.",
+          "sources": [
+            "wcc-haiti",
+            "wcc-haiti-baptist"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians grew from about 8.9 million in 2010 to 10 million in 2020. Their share fell from 91.1% to 88.7%, and is projected to be 89% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "About 1.5 million people have had to leave their homes. Church schools, convents and parishes have been attacked, burned or taken over, and priests have been kidnapped.",
+          "sources": [
+            "vn-haiti-parishes-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Hurricane Melissa killed more than 300 people in Haiti in October 2025, and destroyed churches and homes.",
+          "sources": [
+            "wcc-melissa"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Hunger is widespread. Many foreign mission groups have had to stop large programmes because of the danger.",
+          "sources": [
+            "ct-haiti-2025"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "When missionaries had to leave one Protestant school in the capital, Haitian workers kept it open. It gives about 500 children lessons and a daily meal.",
+          "sources": [
+            "ct-haiti-2025"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In a mountain parish in the south, children learn to grow food in a new school garden. At Christmas 2026 the bishops wrote: “The night will not have the last word.”",
+          "sources": [
+            "vn-haiti-parish-2026",
+            "vn-haiti-christmas-2026"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1492",

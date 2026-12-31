@@ -239,7 +239,7 @@ class ContentTests(TestCase):
     def test_every_line_of_a_history_page_has_a_source(self):
         countries = self.client.get("/api/countries/").json()
         written = [c for c in countries if c["has_history_page"]]
-        self.assertEqual(len(written), 35)
+        self.assertEqual(len(written), 55)
         for country in written:
             body = self.client.get(f"/api/countries/{country['slug']}/history/").json()
             self.assertIs(body["finished"], country["finished"])

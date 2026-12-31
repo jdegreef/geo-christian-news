@@ -1,0 +1,164 @@
+{
+  "en": {
+    "summary": "Peru’s first great bishop learned Quechua and stood up for Indigenous people. Four centuries later, Christians in the same mountains were caught between rebels and soldiers.",
+    "chapters": [
+      {
+        "period": "1532 to 1606",
+        "title": "Lima and its saints",
+        "photo": "lima-cathedral-front",
+        "passages": [
+          {
+            "text": "Spain conquered the Inca empire in 1532 and took its gold and silver. By 1546 Lima had an archbishop.",
+            "sources": [
+              "wcc-peru"
+            ]
+          },
+          {
+            "text": "Turibius of Mogrovejo, a lawyer who was not even a priest when he was chosen, became the second archbishop. He spent 18 of his 22 years on the road, visiting his people.",
+            "sources": [
+              "vatican-lima-2026",
+              "vatican-lima-bishops"
+            ]
+          },
+          {
+            "text": "He told priests to learn Quechua. The catechism made under him, in Spanish, Quechua and Aymara, was the first book printed in South America.",
+            "sources": [
+              "vatican-lima-2026",
+              "vn-turibius"
+            ]
+          },
+          {
+            "text": "In 1585 he shut a royal official out of the church for abusing Indigenous people. He also wanted Indigenous men to become priests, though many clergy despised them.",
+            "sources": [
+              "vatican-lima-bishops",
+              "vatican-lima-2026"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1600s to 1800s",
+        "title": "A people’s devotion",
+        "photo": "lima-santo-domingo",
+        "passages": [
+          {
+            "text": "Lima in this age also had Rose of Lima and Martin de Porres, whom Turibius confirmed. Both are saints.",
+            "sources": [
+              "vatican-lima-2026",
+              "vatican-zana-2026"
+            ]
+          },
+          {
+            "text": "Peru became independent in 1821.",
+            "sources": [
+              "wcc-peru"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1870s to 1970",
+        "title": "Bibles and prison",
+        "passages": [
+          {
+            "text": "Methodists began in the 1870s, but war with Chile stopped the work. When it started again, a missionary, Francisco Penzotti, was put in prison for handing out Bibles. The case became known around the world, and he was freed.",
+            "sources": [
+              "wcc-peru-methodist"
+            ]
+          },
+          {
+            "text": "In 1889 a church was founded in the port of Callao, the first Spanish-speaking evangelical church in Peru. Its members were mostly poor people who had come from the countryside.",
+            "sources": [
+              "wcc-peru-methodist"
+            ]
+          },
+          {
+            "text": "Evangelical and Pentecostal churches grew fast in the 20th century, most of all among Andean people.",
+            "sources": [
+              "wcc-peru"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1980 to 1992",
+        "title": "Between two fires",
+        "photo": "andahuaylillas-saint-peter",
+        "passages": [
+          {
+            "text": "The Shining Path rebels began their war in 1980. They banned Christian work in villages they held, and it was dangerous even to carry a Bible.",
+            "sources": [
+              "ct-peru-1984",
+              "ct-peru-1994"
+            ]
+          },
+          {
+            "text": "In July 1984 they attacked a Pentecostal prayer meeting and killed seven people. The meeting had been called because another attack had closed the church. “A church of God should not be closed,” said the pastor.",
+            "sources": [
+              "ct-peru-1984"
+            ]
+          },
+          {
+            "text": "Soldiers killed innocent people too. By 1994 about 550 evangelicals had died at the hands of one side or the other. Pastors sometimes led village guards armed only with hoes and rakes.",
+            "sources": [
+              "ct-peru-1984",
+              "ct-peru-1994"
+            ]
+          },
+          {
+            "text": "In 1991 three foreign priests near Chimbote chose to stay with their people, and were murdered.",
+            "sources": [
+              "vatican-chimbote"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "2018 to today",
+        "title": "The Amazon and a pope",
+        "photo": "cusco-good-friday",
+        "passages": [
+          {
+            "text": "In 2018 Pope Francis met Indigenous peoples in Puerto Maldonado. They had never been so threatened on their own land, he said, by oil, gas, logging and mining.",
+            "sources": [
+              "vatican-puerto-maldonado"
+            ]
+          },
+          {
+            "text": "Robert Prevost had served in Peru for many years, and was bishop of Chiclayo from 2015 to 2023. In 2025 he became Pope Leo XIV. He came back in November 2026 to give thanks for Turibius.",
+            "sources": [
+              "vatican-news-leo-biography",
+              "vatican-lima-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Turibius of Mogrovejo",
+        "years": "Archbishop for 22 years",
+        "text": "He died on a journey to visit his people, and is the patron saint of bishops in Latin America.",
+        "source": "vatican-zana-2026"
+      },
+      {
+        "name": "Martin de Porres",
+        "years": "Confirmed by Turibius",
+        "text": "Remembered with love by Peruvians of African descent, and honoured far beyond Peru.",
+        "source": "vatican-zana-2026"
+      },
+      {
+        "name": "Francisco Penzotti",
+        "years": "Bible distributor",
+        "text": "His time in prison made religious freedom a public question in Peru.",
+        "source": "wcc-peru-methodist"
+      },
+      {
+        "name": "Justino Quicaña",
+        "years": "Killed in 1989",
+        "text": "A Quechua community leader in Ayacucho who told his church to be strong and follow Christ, days before he was killed for his work with the young.",
+        "source": "ct-peru-1992"
+      }
+    ]
+  }
+}

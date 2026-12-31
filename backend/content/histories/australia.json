@@ -1,0 +1,145 @@
+{
+  "en": {
+    "summary": "Christianity came to Australia on convict ships, to a land where Aboriginal people had lived for more than 40,000 years. The churches built schools and cared for the poor, but Aboriginal people suffered great wrongs. Today Christians are learning to be a minority.",
+    "chapters": [
+      {
+        "period": "1788 to 1836",
+        "title": "Chaplains and convicts",
+        "photo": "sydney-saint-james-choir",
+        "passages": [
+          {
+            "text": "Britain founded a prison colony in 1788. An Anglican chaplain came with the first fleet of convicts and soldiers.",
+            "sources": [
+              "wcc-australia",
+              "wcc-australia-country"
+            ]
+          },
+          {
+            "text": "Quite a few of the convicts were Irish Catholics. One chaplain, Samuel Marsden, was known as the “flogging parson” because he had convicts whipped. From the start many settlers had mixed feelings about the church.",
+            "sources": [
+              "ct-breward-2002"
+            ]
+          },
+          {
+            "text": "At first Australia belonged to the Anglican diocese of Calcutta. It had its own bishop from 1836.",
+            "sources": [
+              "wcc-australia"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1836 to 1900",
+        "title": "Churches for a new society",
+        "photo": "hahndorf-saint-pauls",
+        "passages": [
+          {
+            "text": "Anglicans, Catholics, Presbyterians, Methodists and others built churches across the colonies. Church people led campaigns against drink, and for women to have the vote.",
+            "sources": [
+              "wcc-australia",
+              "ct-breward-2002"
+            ]
+          },
+          {
+            "text": "In 1866 Mary MacKillop began a school for poor children in South Australia. She and her sisters opened many more in country places across Australia and New Zealand.",
+            "sources": [
+              "vatican-mackillop",
+              "vatican-mackillop-canonisation"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1800s to 1967",
+        "title": "First Peoples and the missions",
+        "photo": "port-douglas-saint-marys",
+        "passages": [
+          {
+            "text": "Aboriginal people suffered years of injustice, and are still often poor and pushed aside. Whole communities were moved to small reserves, and families were broken up. Missionaries brought teaching and health care, and also made mistakes, as Pope John Paul II said in 1986.",
+            "sources": [
+              "wcc-australia-country",
+              "vatican-alice-springs"
+            ]
+          },
+          {
+            "text": "At the Point McLeay mission, James Ngungaiponi became a lay preacher. His son David Unaipon, born in 1872, is often called the first published Aboriginal writer.",
+            "sources": [
+              "cup-unaipon"
+            ]
+          },
+          {
+            "text": "He was speaking to Aboriginal people at Alice Springs, and told them that their culture “must not be allowed to disappear”.",
+            "sources": [
+              "vatican-alice-springs"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1945 to 1977",
+        "title": "New neighbours and full stadiums",
+        "photo": "melbourne-uniting-church",
+        "passages": [
+          {
+            "text": "After 1945 people came from all over Europe, and later from Asia. Orthodox churches took root, along with churches of Pacific islanders.",
+            "sources": [
+              "wcc-australia-country"
+            ]
+          },
+          {
+            "text": "In 1959 Billy Graham’s meetings in Australia and New Zealand drew more than three million visits. The head of the Methodists called it the most remarkable religious event of that generation in Australia.",
+            "sources": [
+              "ct-graham-1959"
+            ]
+          },
+          {
+            "text": "In 1977 Methodists, Congregationalists and most Presbyterians became the Uniting Church. In the 1980s it set up a body led by Indigenous Christians.",
+            "sources": [
+              "wcc-australia-uniting"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1960s to today",
+        "title": "A smaller church",
+        "photo": "melbourne-saint-patricks",
+        "passages": [
+          {
+            "text": "From the 1960s the big Protestant churches shrank faster. In the 2021 census 44% of people said they were Christian, the first time they were not the majority.",
+            "sources": [
+              "ct-breward-2002",
+              "ct-australia-2025"
+            ]
+          },
+          {
+            "text": "In 2010 Mary MacKillop became the country’s first saint.",
+            "sources": [
+              "vatican-mackillop-canonisation"
+            ]
+          },
+          {
+            "text": "In 2023 voters were asked to give Aboriginal people a voice to Parliament, written into the constitution. Aboriginal Christians themselves had mixed views. About 60% said no.",
+            "sources": [
+              "ct-australia-voice"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Mary MacKillop",
+        "years": "1842–1909",
+        "text": "Founder of the first community of religious sisters begun in Australia, and its only saint so far.",
+        "source": "vatican-mackillop"
+      },
+      {
+        "name": "David Unaipon",
+        "years": "Born in 1872",
+        "text": "A writer and thinker of the Ngarrindjeri people, raised at a mission where his father preached.",
+        "source": "cup-unaipon"
+      }
+    ]
+  }
+}

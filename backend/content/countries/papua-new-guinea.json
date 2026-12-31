@@ -69,6 +69,54 @@
       "other_names": ["Papua New Guinean", "Papua New Guineans", "PNG"],
       "headline": "One Lord, praised in more than 800 languages",
       "summary": "Almost everyone in Papua New Guinea is Christian. The gospel came with missionaries from Europe and the Pacific islands, and was carried inland by local teachers and evangelists.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is the largest single church, with about a third of the people. Protestants together are the majority. The Lutheran and United churches are the biggest of these, and there are strong Pentecostal and evangelical churches.",
+          "sources": [
+            "vatican-news-png",
+            "wcc-png"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians rose from about 7.6 million in 2010 to 9.7 million in 2020. They are 99.1% of the people, and projected to be 98.9% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Violence between tribes, and crime, go on in a country where nearly everyone is Christian.",
+          "sources": [
+            "vatican-png-audience",
+            "wcc-papua"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Christians disagree about politics. Some evangelical groups want the constitution to declare a Christian state. Catholic bishops say this would not fit the country’s many cultures and faiths.",
+          "sources": [
+            "vatican-news-png"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Most Catholic priests and sisters now come from the country itself.",
+          "sources": [
+            "vatican-news-png"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Churches run a large part of the schools and health care. The Lutherans alone have about 170 primary schools.",
+          "sources": [
+            "wcc-png-lutheran",
+            "vn-png-msc"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1844",

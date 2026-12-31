@@ -81,6 +81,52 @@
       "other_names": ["Romanian", "Romanians"],
       "headline": "A praying people whose martyrs came from many churches",
       "summary": "Nearly everyone in Romania is Christian, and most are Orthodox. Under communism, believers of different churches shared the same prisons, and that memory still draws them together.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Most people are Romanian Orthodox. There are also Roman and Greek Catholics, Reformed, Lutheran, Baptist, Pentecostal and Adventist churches, and an evangelical church among Roma people.",
+          "sources": [
+            "wcc-romania"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Romania is still one of the most Christian countries in Europe: 98.5% in 2020, and a projected 96.3% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The population is shrinking, and the old German-speaking Lutheran church is now very small.",
+          "sources": [
+            "pew-composition",
+            "wcc-romania-lutheran"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Roma people have long met with contempt, from Christians too.",
+          "sources": [
+            "vatican-romania-roma"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In a Pew survey 95% of adults said they believed in God.",
+          "sources": [
+            "pew-eastern-europe"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Most Orthodox Romanians, 62%, said that they would like unity with the Catholic Church. It was the only country in the study where that was so.",
+          "sources": [
+            "pew-orthodox"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "First centuries",

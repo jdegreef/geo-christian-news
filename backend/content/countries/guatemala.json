@@ -69,6 +69,46 @@
       "other_names": ["Guatemalan", "Guatemalans"],
       "headline": "Mayan villages, city churches and a faith tested by war",
       "summary": "More than nine in ten Guatemalans are Christian. A Pew survey found about half were Catholic and about four in ten Protestant, one of the highest Protestant shares in Latin America.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "About half of adults were Catholic and about four in ten Protestant in a Pew survey published in 2014. Most Protestants are Pentecostal or charismatic, and many belong to churches founded in Guatemala.",
+          "sources": [
+            "pew-latin-america-2014",
+            "pew-pentecostal-guatemala"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians rose from about 13.5 million in 2010 to 16 million in 2020. They are 92% of the people, a share projected to slip to 90.3% by 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The war’s wounds remain. Church human rights workers still ask that its victims be remembered.",
+          "sources": [
+            "vatican-news-gerardi"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In 2021 the ten martyrs of Quiché were beatified. Their bishop called it a source of courage for the whole country.",
+          "sources": [
+            "vatican-news-quiche"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Protestant and Catholic worship can be found in many Maya languages and communities, often led by Maya people themselves.",
+          "sources": [
+            "gt-rural",
+            "larr-guatemala-2023"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1600s",

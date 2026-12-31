@@ -1,0 +1,148 @@
+{
+  "en": {
+    "summary": "A Māori leader invited the first preacher, and Māori evangelists carried the faith across the islands. War over land broke that trust. The churches have tried, more than most, to mend it.",
+    "chapters": [
+      {
+        "period": "1814 to 1840",
+        "title": "The gospel in Māori hands",
+        "photo": "raukokore-church-inside",
+        "passages": [
+          {
+            "text": "Ruatara, a Māori leader, invited the Anglican chaplain Samuel Marsden from Sydney. On Christmas Day 1814 the first Anglican sermon was preached in the Bay of Islands, under a chief’s protection.",
+            "sources": [
+              "ct-maori-bible-2024",
+              "wcc-new-zealand"
+            ]
+          },
+          {
+            "text": "The New Testament was printed in Māori in 1837. Its printer, William Colenso, was also a missionary and a keen botanist.",
+            "sources": [
+              "bu-colenso"
+            ]
+          },
+          {
+            "text": "In the 1830s and 1840s many Māori embraced the faith. They were weary of a decade of war between tribes, and wanted peace and law.",
+            "sources": [
+              "ct-breward-2002"
+            ]
+          },
+          {
+            "text": "Young Māori evangelists did most of the work, writes a Māori Christian leader today, mostly beyond the missionaries’ control.",
+            "sources": [
+              "cd-maori-lessons"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1840 to 1872",
+        "title": "A treaty and a betrayal",
+        "photo": "mangatoki-church",
+        "passages": [
+          {
+            "text": "In 1840 Māori chiefs and the British Crown signed the Treaty of Waitangi. It promised Māori their land.",
+            "sources": [
+              "wcc-new-zealand",
+              "wcc-new-zealand-country"
+            ]
+          },
+          {
+            "text": "Settlers broke it. Christians who spoke up for Māori were told to keep out of politics. Between 1843 and 1872 Māori lost several wars, and the Māori church was scattered.",
+            "sources": [
+              "wcc-new-zealand-country",
+              "ct-breward-2002",
+              "wcc-new-zealand"
+            ]
+          },
+          {
+            "text": "Some came to see the Bible itself as a tool of the land-takers. “Take your bibles away,” said one group of Māori Christians when a new edition came out in 1887.",
+            "sources": [
+              "ct-maori-bible-2024"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1840 to 1901",
+        "title": "Settlers’ churches",
+        "photo": "dunedin-knox-church",
+        "passages": [
+          {
+            "text": "Scottish Presbyterians landed at what is now Wellington in 1840, and settled the south from 1848. Anglicans, Methodists, Catholics and Baptists built churches too.",
+            "sources": [
+              "wcc-new-zealand-presbyterian",
+              "wcc-new-zealand-methodist",
+              "wcc-new-zealand-baptist",
+              "wcc-new-zealand-country"
+            ]
+          },
+          {
+            "text": "In 1893 New Zealand became the first country to give women the vote. Christian campaigners had helped to win it.",
+            "sources": [
+              "ct-breward-2002"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1970s to 1992",
+        "title": "Two peoples, one church",
+        "photo": "auckland-conference",
+        "passages": [
+          {
+            "text": "As Māori found their voice again, the churches went back to the treaty. Methodists decided in 1983 to become a church of two cultures. In 1992 Anglicans made Māori, European and Pacific members equal partners.",
+            "sources": [
+              "wcc-new-zealand",
+              "wcc-new-zealand-methodist"
+            ]
+          },
+          {
+            "text": "The Anglican Church ordained its first women priests in 1977. In 1990 Penny Jamieson became the first woman in the world to lead an Anglican diocese.",
+            "sources": [
+              "wcc-new-zealand"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1966 to today",
+        "title": "Fewer people, shared grief",
+        "photo": "christchurch-cardboard-cathedral",
+        "passages": [
+          {
+            "text": "In March 2019 a gunman attacked two mosques in Christchurch. All five Catholic bishops wrote to the Muslim community in solidarity.",
+            "sources": [
+              "vatican-news-christchurch"
+            ]
+          },
+          {
+            "text": "In 1966 about 80% of people called themselves Christian in the census. In 2023 it was 32.3%.",
+            "sources": [
+              "cd-new-zealand-tide"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Ruatara",
+        "years": "Early 1800s",
+        "text": "The Māori leader who invited the first missionaries and gave them a home in his village.",
+        "source": "ct-maori-bible-2024"
+      },
+      {
+        "name": "Elizabeth Colenso",
+        "years": "1821–1904",
+        "text": "Born to missionaries in New Zealand, she taught, interpreted for Māori visitors to Queen Victoria, and worked on the Māori Bible of 1868.",
+        "source": "bu-colenso"
+      },
+      {
+        "name": "Penny Jamieson",
+        "years": "Bishop from 1990",
+        "text": "The first woman to lead a diocese in the worldwide Anglican Communion.",
+        "source": "wcc-new-zealand"
+      }
+    ]
+  }
+}

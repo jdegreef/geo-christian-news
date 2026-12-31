@@ -69,6 +69,47 @@
       "other_names": ["Polish", "Poles", "Polska"],
       "headline": "One of the most Catholic countries in Europe, and slowly changing",
       "summary": "Nine in ten people in Poland were Christian in 2020, nearly all of them Catholic. Orthodox and Protestant Christians are small communities with long histories.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Most people are Catholic: 92% of adults. The Orthodox Church and the Lutheran Church are much smaller, as are the Mariavites.",
+          "sources": [
+            "pew-switching-tables",
+            "wcc-poland-orthodox",
+            "wcc-poland-lutheran",
+            "wcc-mariavite"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 97.3% of the people in 2010 to 91.2% in 2020, and are projected to be 88.4% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The share of people with no religion more than tripled in ten years, from 2.7% to 8.6%.",
+          "sources": [
+            "pew-composition"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "When war came to Ukraine in 2022, Polish Christians took refugees in. A bishop said that every parish had helped.",
+          "sources": [
+            "vn-poland-refugees"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Catholic, Orthodox and Lutheran charities raise money together for children at Christmas.",
+          "sources": [
+            "wcc-poland-lutheran"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "966",

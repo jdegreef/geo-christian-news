@@ -87,6 +87,46 @@
       "other_names": ["Ukrainian", "Ukrainians"],
       "headline": "Churches at prayer in a country at war",
       "summary": "More than eight in ten people in Ukraine were Christian in 2020. Most are Orthodox, and there are Greek Catholics, Roman Catholics and Protestants too. Since 2022 millions have had to flee their homes.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "There are two large Orthodox churches. One was recognised by the Patriarch of Constantinople. The other was linked to Moscow, and says that it is now independent. There are also Greek Catholics, Roman Catholics and Protestants.",
+          "sources": [
+            "wcc-ukraine-2023",
+            "vatican-lviv-2001",
+            "deseret-ukraine"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians were 83.4% of the people in 2020, before the full invasion, and 85.5% in 2010.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "War goes on. By early 2026 a Ukrainian research group had counted 643 damaged places of worship.",
+          "sources": [
+            "deseret-ukraine"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The two Orthodox churches are still apart, and there are worries about the freedom of the one that was linked to Moscow.",
+          "sources": [
+            "wcc-ukraine-2023"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "A council of churches and other faiths speaks for more than 90% of religious communities, and has done so for 30 years.",
+          "sources": [
+            "wcc-ukraine-2026"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "988",

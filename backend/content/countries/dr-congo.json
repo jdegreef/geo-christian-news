@@ -94,6 +94,54 @@
       "other_names": ["DRC", "Congo", "Congolese", "Democratic Republic of the Congo", "Congo-Kinshasa"],
       "headline": "More than nine in ten people in DR Congo are Christian",
       "summary": "About 92 million people were Christian in 2020, the world’s seventh-largest Christian population. Nearly half of the country’s people are under 15.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "There are many churches. In a national health survey in 2023–24, 39% of women belonged to non-denominational churches, 27% were Protestant and 24% Catholic. The Church of Christ in Congo brings together more than 70 Protestant denominations.",
+          "sources": [
+            "dhs-drc-2023",
+            "irf-drc-2019"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians were 96.3% of the people in 2020, and are projected to be 95.9% in 2070. There were about 92 million of them in 2020.",
+          "sources": [
+            "pew-composition",
+            "pew-projections",
+            "pew-global-change"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Violence has driven millions from their homes. About 5.7 million people were displaced inside the country in 2025.",
+          "sources": [
+            "unhcr-global-2025"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Open Doors recorded 339 Christians killed for their faith in a year.",
+          "sources": [
+            "open-doors-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Protestant and Catholic health networks count more than 3,000 health centres and other institutions. By a 2015 estimate, 72% of primary pupils went to government-funded schools run by religious bodies.",
+          "sources": [
+            "ccih-assets",
+            "irf-drc"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "By 2070 the country is projected to have more Christians than any other.",
+          "sources": [
+            "pew-future-christians"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1491",

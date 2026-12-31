@@ -1,0 +1,158 @@
+{
+  "en": {
+    "summary": "Spain sent missionaries across the world, and gave the church some of its greatest teachers of prayer. It also punished those who believed differently. Freedom of religion is younger there than many of its people.",
+    "chapters": [
+      {
+        "period": "100s to 1492",
+        "title": "Three faiths in one land",
+        "photo": "girona-cathedral",
+        "passages": [
+          {
+            "text": "Christianity had reached Spain by the 2nd century.",
+            "sources": [
+              "wcc-spain"
+            ]
+          },
+          {
+            "text": "Muslim rulers held much of the land for centuries, until Spanish kings took the last of it in 1492. There was war. There was also learning: at Toledo, Christian, Muslim and Jewish scholars worked together to translate great books.",
+            "sources": [
+              "wcc-spain",
+              "vatican-spain-authorities"
+            ]
+          },
+          {
+            "text": "Pilgrims from all over Europe walked to Santiago de Compostela.",
+            "sources": [
+              "vatican-santiago-1989"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1500s",
+        "title": "Fire and prayer",
+        "photo": "archive/teresa-of-avila",
+        "passages": [
+          {
+            "text": "The Inquisition hunted down Jews, Muslims and Protestants, and thousands were killed.",
+            "sources": [
+              "wcc-spain"
+            ]
+          },
+          {
+            "text": "In the same century Ignatius of Loyola, a soldier wounded in battle, turned to God. In 1540 the pope approved his new order, the Jesuits.",
+            "sources": [
+              "ct-loyola"
+            ]
+          },
+          {
+            "text": "Teresa of Ávila founded seventeen convents and wrote with honesty and joy about prayer. Her friend John of the Cross wrote some of Spain’s finest poems from a prison cell.",
+            "sources": [
+              "vatican-teresa-avila",
+              "vatican-madrid-2026"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1868 to 1939",
+        "title": "Small churches, and civil war",
+        "photo": "villafranca-service",
+        "passages": [
+          {
+            "text": "Protestant churches took root in the 19th century. In 1868 former Catholic priests began the Spanish Reformed Episcopal Church, which became known for its schools.",
+            "sources": [
+              "wcc-spain",
+              "wcc-spain-episcopal"
+            ]
+          },
+          {
+            "text": "Civil war tore the country apart from 1936 to 1939. Catholics killed for their faith in those years are honoured as martyrs. Protestants suffered too.",
+            "sources": [
+              "vatican-news-lucia",
+              "wcc-spain-episcopal"
+            ]
+          },
+          {
+            "text": "During the war two nuns ran from men who had threatened them. A Protestant pastor, Samuel Vila, hid them in his home.",
+            "sources": [
+              "ct-spain-clie"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1939 to 1975",
+        "title": "Under Franco",
+        "passages": [
+          {
+            "text": "The dictator Francisco Franco made the Catholic Church the state church. Many Protestant churches were closed by force. Some met in secret, and one remembers its door being sealed by a court.",
+            "sources": [
+              "wcc-spain",
+              "ct-spain-1996",
+              "ef-spain-protestants"
+            ]
+          },
+          {
+            "text": "Samuel Vila went on publishing Christian books, printed in friends’ workshops. He marked them as printed in the United States to get past the censor.",
+            "sources": [
+              "ct-spain-clie"
+            ]
+          },
+          {
+            "text": "A law in 1967 gave other churches real freedom to worship for the first time.",
+            "sources": [
+              "wcc-spain-episcopal"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1966 to today",
+        "title": "Freedom, and falling away",
+        "photo": "gospel-choir",
+        "passages": [
+          {
+            "text": "In the 1960s Roma farm workers heard the gospel in France and took it home. Their Filadelfia Church is now the largest Protestant church in Spain.",
+            "sources": [
+              "ct-spain-gypsy",
+              "wcc-spain"
+            ]
+          },
+          {
+            "text": "The 1978 constitution gave full freedom of religion. Many had hoped for revival. “But this just did not happen,” says a Protestant writer. Spaniards left the church faster instead.",
+            "sources": [
+              "ct-spain-clie"
+            ]
+          },
+          {
+            "text": "In June 2026 Pope Leo XIV prayed in the Canary Islands for migrants lost at sea.",
+            "sources": [
+              "vatican-gran-canaria"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Ignatius of Loyola",
+        "years": "1491–1556",
+        "text": "The soldier who founded the Society of Jesus, or Jesuits.",
+        "source": "ct-loyola"
+      },
+      {
+        "name": "Teresa of Ávila",
+        "years": "1515–1582",
+        "text": "A Carmelite nun, reformer and writer, and one of the best loved teachers of prayer.",
+        "source": "vatican-teresa-avila"
+      },
+      {
+        "name": "Samuel Vila",
+        "years": "Born in 1902",
+        "text": "He began a Protestant publishing house in 1924, and kept it going under Franco.",
+        "source": "ct-spain-clie"
+      }
+    ]
+  }
+}

@@ -81,6 +81,51 @@
       "other_names": ["Armenian", "Armenians"],
       "headline": "The first nation to become Christian",
       "summary": "By tradition, Armenia took Christianity as its state religion in 301. Seventeen centuries later, 97% of its people are Christian, most of them in the Armenian Apostolic Church.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Most people belong to the Armenian Apostolic Church. There are also Catholics, Baptists and other Protestants, and some newer evangelical and Pentecostal churches.",
+          "sources": [
+            "wcc-armenia"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Almost everyone is Christian by name: 97.3% in 2020, and a projected 97.4% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "In 2023 more than 100,000 Armenians fled Nagorno-Karabakh, and left behind a land with about 400 Christian holy places.",
+          "sources": [
+            "ct-artsakh"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "In 2026 the World Council of Churches voiced concern about outside interference in the life of the Apostolic Church.",
+          "sources": [
+            "wcc-armenia-concern"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Since independence churches have been opened again, and priests and teachers trained. Schools teach the history of the church.",
+          "sources": [
+            "wcc-etchmiadzin"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In a Pew survey 95% of adults said that they believe in God.",
+          "sources": [
+            "pew-eastern-europe"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1st century",

@@ -81,6 +81,47 @@
       "other_names": ["Colombian", "Colombians"],
       "headline": "Churches working for peace after years of conflict",
       "summary": "About 44 million people in Colombia were Christian in 2020. Most are Catholic, Protestant churches are growing slowly, and more young adults now say they have no religion.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is the largest, with 60% of adults in 2024. Protestants were 15%, and about half of them are Pentecostal.",
+          "sources": [
+            "pew-latin-america",
+            "wcc-colombia"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 92.4% of the people in 2010 to 86.2% in 2020, and are projected to be 75.1% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "A third of adults under 35 say they have no religion. Among those aged 50 and over it is one in ten.",
+          "sources": [
+            "pew-latin-america-identity"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Armed groups still bring fear. Open Doors ranked Colombia 47th in the world in 2026 for pressure on Christians.",
+          "sources": [
+            "open-doors-2026",
+            "wcc-colombia"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Churches have taken in people driven from their homes, and have often tried to make peace, sometimes in great danger.",
+          "sources": [
+            "ct-colombia-2020",
+            "wcc-colombia"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "16th century",

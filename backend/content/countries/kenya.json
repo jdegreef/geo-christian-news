@@ -76,6 +76,45 @@
       "other_names": ["Kenyan", "Kenyans"],
       "headline": "Kenya counted 40 million Christians in its 2019 census",
       "summary": "They were about 86% of the population. Protestants were the largest group, followed by Catholics and evangelical churches.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "In the 2019 census 33% of the people were Protestant, and about one in five Catholic. Almost as many belonged to evangelical churches. Another 3.3 million were in churches founded by Africans.",
+          "sources": [
+            "census-kenya-2019"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians rose from 83.1% of the people in 2010 to 85.7% in 2020. The share is projected to be 80.7% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Gunmen of al-Shabaab have singled out Christians, as in the attack at Garissa in 2015. Open Doors placed Kenya 54th in the world in 2026 for pressure on Christians.",
+          "sources": [
+            "hrw-garissa",
+            "open-doors-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Kenyans trust religious leaders more than any other group in a 2024 survey: 70% trust them somewhat or a lot.",
+          "sources": [
+            "afrobarometer-kenya"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Two Christian networks count 998 health centres and hospitals between them.",
+          "sources": [
+            "ccih-assets"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1598",

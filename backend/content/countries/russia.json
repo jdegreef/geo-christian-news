@@ -87,6 +87,52 @@
       "other_names": ["Russian", "Russians", "Russian Federation"],
       "headline": "A church that came back after decades of persecution",
       "summary": "About 102 million people in Russia were Christian in 2020, most of them Orthodox. Many more people call themselves Orthodox than did in 1991, but few go to church often.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Russian Orthodox Church is by far the largest. Baptists, Pentecostals, Adventists, Lutherans, Methodists and Catholics live here too.",
+          "sources": [
+            "wcc-russia-country"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 77.1% of the people in 2010 to 69.9% in 2020. They are projected to be 72.6% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Many people call themselves Orthodox, but few practise. Among Orthodox adults, 6% go to church every week and 18% pray every day.",
+          "sources": [
+            "pew-orthodox"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "A law of 2016 limits where and how people may share their faith, and evangelicals have been charged under it.",
+          "sources": [
+            "chi-russia-persecution",
+            "ct-russia-law"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The war in Ukraine has divided churches that were once close. The World Council of Churches calls it illegal and unjustifiable.",
+          "sources": [
+            "wcc-war-2022"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In the 25 years up to 2016, thousands of new churches and hundreds of monasteries were built.",
+          "sources": [
+            "vatican-havana"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "About 988",
