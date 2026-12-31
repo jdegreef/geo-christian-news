@@ -19,7 +19,7 @@
 	import { getLocale, localizeHref } from '#lib/paraglide/runtime.js';
 	import { PHOTOS } from '#lib/site.ts';
 	import { hundred } from '#lib/slides/pack.ts';
-	import type { Source } from '#lib/types.ts';
+	import type { Figure, Source } from '#lib/types.ts';
 
 	let { data } = $props();
 	const country = $derived(data.country);
@@ -44,8 +44,16 @@
 		'christian_growth',
 		'muslim_growth'
 	];
+	/** The chart of religions, from the same source, already draws the past and the projection. */
+	const drawn = $derived(data.charts.religions);
+	const inChart = (f: Figure) =>
+		f.measure === 'christian_share' &&
+		f.year !== 2020 &&
+		drawn?.years.some(({ year }) => year === f.year) &&
+		drawn.sources.some(({ key }) => key === f.source.key);
 	const numbers = $derived(
 		country.figures
+			.filter((f) => !inChart(f))
 			.toSorted((a, b) => order.indexOf(a.measure) - order.indexOf(b.measure))
 			.flatMap((f) => {
 				const year = String(f.year);
@@ -53,7 +61,6 @@
 					case 'christians':
 						return {
 							f,
-							hue: 'indigo',
 							value: number.format(f.value),
 							label: m.christians({ year })
 						};
@@ -62,28 +69,24 @@
 					case 'weekly_catholics':
 						return {
 							f,
-							hue: 'oxblood',
 							value: percent(f.value),
 							label: weekly[f.measure]({ year })
 						};
 					case 'christian_share':
 						return {
 							f,
-							hue: 'slate',
 							value: percent(f.value),
 							label: f.projection ? m.projected_share({ year }) : m.christian_share({ year })
 						};
 					case 'christian_growth':
 						return {
 							f,
-							hue: 'cypress',
 							value: `+${percent(f.value)}`,
 							label: m.christian_growth({ year })
 						};
 					case 'muslim_growth':
 						return {
 							f,
-							hue: 'ochre',
 							value: `+${percent(f.value)}`,
 							label: m.muslim_growth({ year })
 						};
@@ -92,6 +95,23 @@
 				}
 			})
 	);
+
+	/** The first things to know. Every source's figure is here, so none is chosen over another. */
+	const glance = $derived([
+		...numbers.filter(
+			({ f }) =>
+				f.measure === 'christians' ||
+				f.measure in weekly ||
+				(f.measure === 'christian_share' && !f.projection && f.year >= 2020)
+		),
+		...country.figures
+			.filter((f) => f.measure === 'pressure')
+			.map((f) => ({
+				f,
+				value: number.format(f.value),
+				label: m.pressure_score({ year: String(f.year) })
+			}))
+	]);
 
 	const lifeOrder = [
 		'population',
@@ -111,22 +131,20 @@
 					case 'population':
 						return {
 							f,
-							hue: 'indigo',
 							value: number.format(f.value),
 							label: m.population({ year })
 						};
 					case 'child_share':
-						return { f, hue: 'ochre', value, label: m.child_share({ year }) };
+						return { f, value, label: m.child_share({ year }) };
 					case 'urban_share':
-						return { f, hue: 'slate', value, label: m.urban_share({ year }) };
+						return { f, value, label: m.urban_share({ year }) };
 					case 'internet_share':
-						return { f, hue: 'cypress', value, label: m.internet_share({ year }) };
+						return { f, value, label: m.internet_share({ year }) };
 					case 'literacy':
-						return { f, hue: 'indigo', value, label: m.literacy({ year }) };
+						return { f, value, label: m.literacy({ year }) };
 					case 'life_expectancy':
 						return {
 							f,
-							hue: 'oxblood',
 							value: new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }).format(
 								f.value
 							),
@@ -168,12 +186,12 @@
 
 	const jumps = $derived(
 		[
+			{ id: 'history', text: m.search_history(), show: country.history.length },
 			{ id: 'numbers', text: m.numbers(), show: true },
 			{ id: 'state', text: m.state_jump(), show: state.length },
 			{ id: 'photos', text: m.photos(), show: gallery.length },
 			{ id: 'news', text: m.nav_news(), show: country.stories.length },
 			{ id: 'pray', text: m.nav_pray(), show: country.prayers.length },
-			{ id: 'history', text: m.search_history(), show: country.history.length },
 			{ id: 'articles', text: m.articles(), show: country.articles.length },
 			{ id: 'facts', text: m.nav_facts(), show: country.facts.length },
 			{ id: 'compare', text: m.nav_compare(), show: true },
@@ -187,7 +205,7 @@
 {#snippet tiles(items: typeof numbers)}
 	<ul class="tiles">
 		{#each items as n (n.label)}
-			<li style:--ink="var(--hue-{n.hue})" style:--ground="var(--hue-{n.hue}-soft)">
+			<li>
 				<b>{n.value}</b>
 				<span>{n.label}</span>
 				<a class="source" href={n.f.source.url}>{n.f.source.publisher}</a>
@@ -209,26 +227,72 @@
 {/snippet}
 
 {#if lead}
-	<PhotoHero photos={[lead]} {folder} children={words} tall />
+	<PhotoHero photos={[lead]} {folder} children={words} tall part />
 {:else}
 	<section class="band"><div class="plain col">{@render words()}</div></section>
 {/if}
 
 <JumpNav items={jumps} />
 
-{#if country.summary || country.has_childrens_page || follow}
-	<section class="intro col">
-		{#if country.summary}<p>{country.summary}</p>{/if}
-		{#if country.has_childrens_page}
-			<a class="btn" href={localizeHref(`/countries/${country.slug}/children`)}>
-				{m.children_link({ name: country.name })}
-			</a>
-		{/if}
-		{#if follow}
-			<a class="btn" href={localizeHref(`/follow?c=${country.slug}`)}>
-				{m.follow_country({ name: country.name })}
-			</a>
-		{/if}
+<section class="intro col">
+	{#if glance.length}
+		<div class="glance">
+			<h2>{m.articles_facts()}</h2>
+			<dl>
+				{#each glance as { f, value, label } (f.measure + f.year + f.source.key)}
+					<div>
+						<dt>{label}</dt>
+						<dd>
+							<b>{value}</b>
+							<a class="source" href={f.source.url}>{f.source.publisher}</a>
+						</dd>
+					</div>
+				{/each}
+			</dl>
+			{#if country.facts.length}
+				<p class="small muted">{m.glance_note()} <a href="#facts">{m.glance_facts()}</a></p>
+			{/if}
+		</div>
+	{/if}
+	<div>
+		{#if country.summary}<p class="summary">{country.summary}</p>{/if}
+		<div class="actions">
+			<a class="btn" href={localizeHref(`/countries/${country.slug}/pack`)}>{m.pack_get()}</a>
+			{#if country.has_childrens_page}
+				<a class="btn" href={localizeHref(`/countries/${country.slug}/children`)}>
+					{m.children_link({ name: country.name })}
+				</a>
+			{/if}
+			{#if follow}
+				<a class="btn" href={localizeHref(`/follow?c=${country.slug}`)}>
+					{m.follow_country({ name: country.name })}
+				</a>
+			{/if}
+		</div>
+	</div>
+</section>
+
+{#if country.history.length}
+	<section id="history" class="section">
+		<div class="col">
+			<div class="section-head">
+				<h2>{m.history()}</h2>
+				{#if country.has_history_page}
+					<a href={localizeHref(`/countries/${country.slug}/history`)}>{m.history_read()}</a>
+				{/if}
+			</div>
+			<ol class="time">
+				{#each country.history as line, i (line.text)}
+					<li id="history-{i}">
+						<b>{line.label}</b>
+						<p>
+							<Linked words={line.words} />
+							<a class="source" href={line.source.url}>{line.source.publisher}</a>
+						</p>
+					</li>
+				{/each}
+			</ol>
+		</div>
 	</section>
 {/if}
 
@@ -321,30 +385,6 @@
 	</section>
 {/if}
 
-{#if country.history.length}
-	<section id="history" class="section">
-		<div class="col">
-			<div class="section-head">
-				<h2>{m.history()}</h2>
-				{#if country.has_history_page}
-					<a href={localizeHref(`/countries/${country.slug}/history`)}>{m.history_read()}</a>
-				{/if}
-			</div>
-			<ol class="time">
-				{#each country.history as line, i (line.text)}
-					<li id="history-{i}">
-						<b>{line.label}</b>
-						<p>
-							<Linked words={line.words} />
-							<a class="source" href={line.source.url}>{line.source.publisher}</a>
-						</p>
-					</li>
-				{/each}
-			</ol>
-		</div>
-	</section>
-{/if}
-
 {#if country.articles.length}
 	<section id="articles" class="section">
 		<div class="col">
@@ -387,7 +427,6 @@
 				{#if country.has_infographic}
 					<a href={localizeHref(`/countries/${country.slug}/infographic`)}>{m.info_get()}</a>
 				{/if}
-				<a href={localizeHref(`/countries/${country.slug}/pack`)}>{m.pack_get()}</a>
 				<a href={localizeHref('/facts')}>{m.facts_more()}</a>
 			</div>
 			<FactList facts={country.facts} slug={country.slug} linkable limit={6} />
@@ -440,14 +479,55 @@
 		font: 500 clamp(1.25rem, 2.4vw, 1.75rem) / 1.35 var(--font-display);
 	}
 	.intro {
-		padding-block-start: clamp(4rem, 8vw, 6.5rem);
+		display: grid;
+		gap: 2rem 4rem;
+		padding-block-start: clamp(2rem, 6vw, 5rem);
 	}
-	.intro p {
+	.summary {
 		max-width: 40ch;
 		font: 400 clamp(1.375rem, 2.6vw, 1.875rem) / 1.45 var(--font-display);
 	}
-	.intro p + .btn {
+	.actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
 		margin-block-start: 1.75rem;
+	}
+	.glance p {
+		margin-block-start: 0.75rem;
+	}
+	.glance h2 {
+		font-size: var(--fs-h3);
+	}
+	.glance dl > div {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) auto;
+		gap: 1rem;
+		align-items: center;
+		padding-block: 0.65rem;
+		border-block-end: 1px solid var(--border);
+	}
+	.glance dt {
+		line-height: 1.4;
+	}
+	.glance dd {
+		display: grid;
+		justify-items: end;
+		margin: 0;
+		text-align: end;
+	}
+	.glance b {
+		font: 600 1.75rem / 1.2 var(--font-display);
+		letter-spacing: -0.02em;
+	}
+	/* The words first on a wide screen, and the facts first on a phone. */
+	@media (min-width: 900px) {
+		.intro:has(.glance) {
+			grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+		}
+		.glance {
+			order: 1;
+		}
 	}
 	.numbers {
 		display: grid;
@@ -485,20 +565,18 @@
 		gap: 0.35rem;
 		padding: 1.25rem 1rem;
 		border-radius: var(--radius-card);
-		background: var(--ground);
+		border: 1px solid var(--border);
+		background: var(--surface);
 		text-align: center;
 		line-height: 1.4;
 	}
 	.tiles b {
-		color: var(--ink);
 		font: 600 2.25rem / 1.1 var(--font-display);
 		letter-spacing: -0.02em;
 	}
-	/* The soft grounds need the full text colour to stay readable. */
 	.tiles .source {
 		margin-block-start: auto;
 		padding-block-start: 0.35rem;
-		color: var(--text);
 	}
 	.state {
 		display: grid;

@@ -19,13 +19,16 @@
 		photos,
 		folder,
 		children,
-		tall = false
+		tall = false,
+		part = false
 	}: {
 		photos: Photo[];
 		folder: string;
 		children: Snippet;
 		/** Fill the screen under the menu bar. */
 		tall?: boolean;
+		/** On a phone, take only part of the screen. */
+		part?: boolean;
 	} = $props();
 
 	const SECONDS = 6;
@@ -141,7 +144,7 @@
 <!-- The swipe is an extra: the buttons do the same. -->
 <!-- svelte-ignore a11y_no_static_element_interactions -->
 <section
-	class={{ tall }}
+	class={{ tall, part }}
 	bind:this={section}
 	onloadcapture={loaded}
 	onerrorcapture={failed}
@@ -211,6 +214,12 @@
 	}
 	section.tall {
 		min-height: calc(100svh - 4.1rem - 1px);
+	}
+	/* Leaves room on a phone's first screen for the start of what follows. */
+	@media (max-width: 639.98px) {
+		section.part {
+			min-height: 58svh;
+		}
 	}
 	.photo {
 		position: absolute;

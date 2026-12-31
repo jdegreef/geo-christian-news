@@ -66,6 +66,9 @@
 		<h1>{m.week_title()}</h1>
 		{#if week.stories.length}
 			<p class="muted">{m.week_read({ minutes: String(minutes) })}</p>
+			<a class="btn no-print" href={localizeHref(`/news/week/${week.monday}/sheet`)}>
+				{m.week_sheet()}
+			</a>
 		{:else}
 			<p>{m.news_none()}</p>
 		{/if}
@@ -164,7 +167,8 @@
 		gap: 3rem;
 		max-width: 48rem;
 	}
-	header p:last-child {
+	header p:not(.eyebrow),
+	header .btn {
 		margin-block-start: 0.75rem;
 	}
 	header .eyebrow {
