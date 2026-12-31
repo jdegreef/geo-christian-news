@@ -87,6 +87,45 @@
       "other_names": ["Ugandan", "Ugandans"],
       "headline": "A church that grew from the witness of its martyrs",
       "summary": "About nine in ten Ugandans are Christian, most of them Catholic or Anglican. The first missionaries came in 1877, and within ten years young believers at the royal court had died for their faith.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church and the Church of Uganda, which is Anglican and has about eight million members, both go back to the first missions.",
+          "sources": [
+            "wcc-uganda-anglican",
+            "dacb-uganda"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "There were about 39 million Christians in 2020, up from about 28 million in 2010. The share stayed almost the same, at 87.7%, and is projected to be 85.5% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The church is very young. More than four in ten Ugandans are under 15.",
+          "sources": [
+            "wb-children"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The courage of the Uganda martyrs still shapes the church. Twenty-two of them were declared saints in 1964.",
+          "sources": [
+            "dacb-lwanga"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Mission hospitals led the way in modern medicine, beginning with Mengo in 1897.",
+          "sources": [
+            "dacb-uganda"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1877",

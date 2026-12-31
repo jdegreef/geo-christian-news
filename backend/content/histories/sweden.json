@@ -1,0 +1,146 @@
+{
+  "en": {
+    "summary": "For more than four hundred years, being Swedish meant being Lutheran. The state church has let go of its power, and most Swedes have let go of its faith. Newcomers from many lands are changing the picture again.",
+    "chapters": [
+      {
+        "period": "800s to 1100s",
+        "title": "Slow beginnings",
+        "photo": "lund-cathedral-inside",
+        "passages": [
+          {
+            "text": "Ansgar, a monk, brought the gospel in the 9th century. Lasting change came two hundred years later, with missionaries from Germany and England.",
+            "sources": [
+              "wcc-church-of-sweden",
+              "wcc-sweden"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1300s",
+        "title": "Bridget",
+        "photo": "archive/bridget-of-sweden",
+        "passages": [
+          {
+            "text": "Bridget was a wife and the mother of eight children. After her husband died she gave herself to prayer. She left for Rome in 1349, pleaded with the popes to come back there from Avignon, and founded an order with its home at Vadstena.",
+            "sources": [
+              "vatican-bridget"
+            ]
+          },
+          {
+            "text": "At home she cared for the poor and founded a hospital. She and her husband Ulf walked together to Santiago de Compostela in Spain.",
+            "sources": [
+              "vatican-bridget"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1527 to 1800s",
+        "title": "One church for all",
+        "photo": "strangnas-easter-night",
+        "passages": [
+          {
+            "text": "The Reformation began in 1527, and in 1593 a church meeting at Uppsala settled the Lutheran faith. Until the 19th century no other church was recognised.",
+            "sources": [
+              "wcc-sweden",
+              "wcc-church-of-sweden"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1800s to 1900s",
+        "title": "Revival outside the walls",
+        "photo": "vargarda-advent-service",
+        "passages": [
+          {
+            "text": "People touched by revival began to meet on their own. The Mission Covenant Church was formed in 1878. These “free churches” protested against the state church and helped to build Swedish democracy.",
+            "sources": [
+              "wcc-sweden-uniting"
+            ]
+          },
+          {
+            "text": "Until then the law had obliged every Swede to be baptised and to take communion in the Church of Sweden.",
+            "sources": [
+              "wcc-sweden-uniting"
+            ]
+          },
+          {
+            "text": "Lewi Pethrus led the Pentecostals. He started a daily newspaper, and sent out radio programmes from a boat when Swedish radio would not carry them. Antisemitic words he wrote in the 1930s have also come to light.",
+            "sources": [
+              "ct-sweden-pethrus"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1925 to 2000",
+        "title": "Reaching out, letting go",
+        "photo": "gothenburg-cathedral-inside",
+        "passages": [
+          {
+            "text": "Archbishop Nathan Söderblom was a pioneer of friendship between churches. In 1968 the World Council of Churches met in Uppsala.",
+            "sources": [
+              "vatican-uppsala-1989",
+              "wcc-sweden"
+            ]
+          },
+          {
+            "text": "On 1 January 2000 the Church of Sweden stopped being the state church.",
+            "sources": [
+              "wcc-church-of-sweden",
+              "ef-sweden-state"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "2000 to today",
+        "title": "Fewer Swedes, more nations",
+        "photo": "solna-choir-rehearsal",
+        "passages": [
+          {
+            "text": "Methodists, Baptists and the Mission Covenant Church joined as the Uniting Church in 2011. Migrants brought Orthodox churches with them.",
+            "sources": [
+              "wcc-sweden-uniting",
+              "wcc-sweden"
+            ]
+          },
+          {
+            "text": "Refugees have also come to faith in Sweden. One large church in Uppsala counts more than 900 Muslims who have become Christians there in ten years. Leaders say that helping new believers to grow is harder than the first step.",
+            "sources": [
+              "ct-sweden-refugees-2025"
+            ]
+          },
+          {
+            "text": "In 2016 Pope Francis came to Lund to pray with Lutherans, as they marked 500 years since the Reformation.",
+            "sources": [
+              "vatican-lund-country"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Ansgar",
+        "years": "9th century",
+        "text": "The monk remembered as the first missionary to Sweden.",
+        "source": "wcc-church-of-sweden"
+      },
+      {
+        "name": "Bridget of Sweden",
+        "years": "1303–1373",
+        "text": "A mother, a widow, and a founder. She is one of the patron saints of Europe.",
+        "source": "vatican-bridget"
+      },
+      {
+        "name": "Lewi Pethrus",
+        "years": "20th century",
+        "text": "The leader who shaped Swedish Pentecostalism. His work helped to prepare the way for a Christian political party.",
+        "source": "ct-sweden-pethrus"
+      }
+    ]
+  }
+}

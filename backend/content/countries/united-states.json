@@ -82,6 +82,54 @@
       "other_names": ["USA", "America", "American", "Americans"],
       "headline": "217 million Christians, more than any other country",
       "summary": "The share is falling, from 78% of the population in 2010 to 64% in 2020. In a 2023-24 survey, 40% of adults were Protestant and 19% Catholic.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "All the main traditions are here. In a 2023–24 survey 40% of adults were Protestant and 19% Catholic. The Catholic Church is the largest single church, and the Southern Baptist Convention the largest evangelical one.",
+          "sources": [
+            "pew-us-landscape",
+            "pew-us-identity",
+            "wcc-us"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The Christian share of adults fell from 78% in 2007 to 62% in 2023–24, but has held fairly steady in recent years.",
+          "sources": [
+            "pew-us-landscape"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Counting everyone, Christians were 64% of the people in 2020, and are projected to be 47.8% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "More than a third of adults, 35%, no longer have the religion they were raised in.",
+          "sources": [
+            "pew-us-landscape"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "No other country has as many Christians: about 217 million in 2020. And 44% of adults pray at least once a day.",
+          "sources": [
+            "pew-future-christians",
+            "pew-us-landscape"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Black churches stood at the heart of the Civil Rights movement, and their witness still speaks to the whole church.",
+          "sources": [
+            "wcc-us"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1709",

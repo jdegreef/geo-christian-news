@@ -76,6 +76,55 @@
       "other_names": ["Korea", "Republic of Korea", "Korean", "Koreans"],
       "headline": "From 1% to almost a third in little more than a century",
       "summary": "Only 1% of Koreans were Christian in 1900. By 2020 it was 32% in South Korea, though nearly half the people had no religion.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Protestants are the largest group, with Presbyterian and Methodist churches among them. The Yoido Full Gospel Church in Seoul is one of the largest congregations in the world. Catholics were 11% of the people in 2005.",
+          "sources": [
+            "wcc-korea",
+            "wcc-pck",
+            "wcc-kmc",
+            "pew-korea"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The Christian share held steady at 32% from 2010 to 2020. It is projected to fall to 26.3% by 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Almost half the people had no religion in 2020, and half of adults have left the religion they were raised in.",
+          "sources": [
+            "pew-composition",
+            "pew-switching"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Families are small. Christian women have fewer than one child each on average.",
+          "sources": [
+            "pew-future-christians"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Korean churches have sent thousands of missionaries to all parts of the world.",
+          "sources": [
+            "wcc-korea"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Since the 1980s churches in the South have worked for peace with the North.",
+          "sources": [
+            "wcc-korea"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1784",

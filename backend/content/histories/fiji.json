@@ -1,0 +1,128 @@
+{
+  "en": {
+    "summary": "Fiji first heard the gospel from other islanders. Its people made the faith their own in song, and carried it across the Pacific. They have also had to ask what it means to be neighbours to those of other faiths.",
+    "chapters": [
+      {
+        "period": "1830 to 1854",
+        "title": "Teachers from Tahiti",
+        "photo": "levuka-holy-redeemer",
+        "passages": [
+          {
+            "text": "The first missionaries were three teachers from Tahiti, who came in 1830. Two Methodists, William Cross and David Cargill, followed in 1835.",
+            "sources": [
+              "wcc-fiji",
+              "ct-fiji-hymns"
+            ]
+          },
+          {
+            "text": "Fiji has more than a hundred islands with people on them. The missionaries soon saw that Fijians themselves would have to take the message from one to the next.",
+            "sources": [
+              "ct-fiji-hymns"
+            ]
+          },
+          {
+            "text": "Catholic priests from France arrived in 1844. In 1854 many leading chiefs became Christian, and many of their people followed.",
+            "sources": [
+              "vatican-suva-1986",
+              "wcc-fiji"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1854 to 1900",
+        "title": "A singing church",
+        "photo": "wainibuka-village-church",
+        "passages": [
+          {
+            "text": "Fijians set Christian words to their own kinds of music, and turned Methodist hymns into something new. Congregations still chant psalms and sing in four parts, with tunes handed down by ear.",
+            "sources": [
+              "ct-fiji-hymns"
+            ]
+          },
+          {
+            "text": "Fijian missionaries went to the Solomon Islands, Papua New Guinea and northern Australia.",
+            "sources": [
+              "wcc-fiji"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1874 to 1970",
+        "title": "Under British rule",
+        "photo": "suva-anglican-cathedral",
+        "passages": [
+          {
+            "text": "Fiji became a British colony in 1874. From 1879 the British brought in large numbers of workers from India for the sugar fields. Most were Hindu or Muslim, and their families stayed.",
+            "sources": [
+              "wcc-fiji",
+              "wcc-fiji-country",
+              "wcc-fiji-minute-2009"
+            ]
+          },
+          {
+            "text": "Methodists opened a mission among them in 1892, but few joined. Indian Fijians are about 1.5% of the church’s members.",
+            "sources": [
+              "wcc-fiji"
+            ]
+          },
+          {
+            "text": "The Methodist Church became self-governing in 1964. Fiji became independent in 1970.",
+            "sources": [
+              "wcc-fiji",
+              "wcc-fiji-country"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1987 to 2014",
+        "title": "Coups and a divided church",
+        "photo": "suva-saint-andrews",
+        "passages": [
+          {
+            "text": "In 1987 the army took power twice, in a struggle between Indigenous Fijians and Indian Fijians. Most Methodists backed the movement against the Indian population. A minority said this was wrong, and the church split for a time.",
+            "sources": [
+              "wcc-fiji",
+              "wcc-fiji-country"
+            ]
+          },
+          {
+            "text": "After another coup in 2006, the Methodist Church said that the new government was illegal. The government banned its yearly conference and its choir festival, and charged nine of its leaders.",
+            "sources": [
+              "wcc-fiji-minute-2009"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "2020s",
+        "title": "Rising water",
+        "photo": "fiji-gathering-outside-church",
+        "passages": [
+          {
+            "text": "The sea is now taking villages. In Togoru it swallows more than a metre of land each year, and the graves with it. Pacific churches met there in April 2026 to begin ten years of work on climate justice.",
+            "sources": [
+              "wcc-togoru"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "William Cross and David Cargill",
+        "years": "Arrived in 1835",
+        "text": "The first Methodist missionaries in Fiji, who saw that Fijians should lead the work.",
+        "source": "ct-fiji-hymns"
+      },
+      {
+        "name": "Alan Tippett",
+        "years": "1911–1988",
+        "text": "An Australian who served in Fiji for twenty years, and helped its ministers to win their first theology diplomas.",
+        "source": "bu-tippett"
+      }
+    ]
+  }
+}

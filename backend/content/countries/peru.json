@@ -69,6 +69,52 @@
       "other_names": ["Peruvian", "Peruvians"],
       "headline": "A land of saints, from Lima to the Andes and the Amazon",
       "summary": "More than nine in ten Peruvians are Christian. Two in three adults are Catholic, and evangelical churches have grown fast, above all among people of the Andes.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "In a 2024 survey 67% of adults called themselves Catholic, with Protestants second. Adventists, the Evangelical Church of Peru and the Assemblies of God are among the largest other churches.",
+          "sources": [
+            "pew-latin-america-identity",
+            "wcc-peru"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians rose from about 27.3 million in 2010 to 31 million in 2020, or 94.5% of the people. Their share is projected to be 87% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "On his visit in 2026 Pope Leo XIV said that many Indigenous leaders had been murdered in recent years for defending their land.",
+          "sources": [
+            "vatican-peru-missionaries"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Andean people are the poorest in the country. Many live in city slums or in the mountains.",
+          "sources": [
+            "wcc-peru"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The Methodist Church has about 130 congregations, and its schools are among the best in the country.",
+          "sources": [
+            "wcc-peru-methodist"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Indigenous Christians are taking on more of the church’s work. Francis asked the peoples of the Amazon to help shape a church with their own face.",
+          "sources": [
+            "vatican-puerto-maldonado"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1532",

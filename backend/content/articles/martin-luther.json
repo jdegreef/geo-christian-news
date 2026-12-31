@@ -10,7 +10,7 @@
     "en": {
       "title": "Martin Luther",
       "summary": "The German friar whose protest against the sale of forgiveness began the Reformation.",
-      "finished": false,
+      "finished": true,
       "facts": [
         {
           "label": "Born",

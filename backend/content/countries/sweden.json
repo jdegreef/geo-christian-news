@@ -75,6 +75,53 @@
       "other_names": ["Swede", "Swedes", "Swedish"],
       "headline": "A Lutheran land with free churches and new arrivals",
       "summary": "About six in ten people in Sweden are Christian, down from almost three in four in 2010. Orthodox, Catholic and evangelical newcomers are changing the life of the church.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Church of Sweden is still the largest, with 5.8 million members in 2020. There are also free churches, Catholics, and Syrian, Serbian and other Orthodox churches.",
+          "sources": [
+            "ef-sweden-state",
+            "wcc-sweden"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 72.8% of the people in 2010 to 60.8% in 2020, and are projected to be 38.8% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Belonging is not the same as believing. In 2017, 72% of adults said that religion was not important in their lives.",
+          "sources": [
+            "pew-western-europe-practice"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The Church of Sweden loses about 1.5% of its members a year.",
+          "sources": [
+            "ef-sweden-state"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Members from Africa, Asia and Latin America have brought new life to Pentecostal churches.",
+          "sources": [
+            "ct-sweden-pethrus"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "26 churches from four traditions work together in the Christian Council of Sweden.",
+          "sources": [
+            "wcc-sweden-council",
+            "wcc-sweden"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "800s",

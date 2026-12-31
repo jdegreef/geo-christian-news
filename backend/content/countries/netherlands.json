@@ -75,6 +75,47 @@
       "other_names": ["Dutch", "Holland"],
       "headline": "A small church in a land that shaped the Reformation",
       "summary": "About one in three people in the Netherlands is Christian, and more than half have no religion. Migrant churches are among the liveliest congregations in the country.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church and the Protestant Church in the Netherlands are the main churches. There are also Mennonites, Old Catholics, evangelicals and many churches begun by migrants.",
+          "sources": [
+            "wcc-netherlands",
+            "wcc-netherlands-protestant"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 42.7% of the people in 2010 to 35.1% in 2020, and are projected to be 21.9% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "About 54% of the people had no religion in 2020. More than a third of adults have left the faith they grew up in.",
+          "sources": [
+            "pew-composition",
+            "pew-switching"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Those who stay are often committed. In 2017, 35% of Dutch Christians were highly observant.",
+          "sources": [
+            "pew-western-europe-practice"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Migrant churches are described as new and vibrant, and hundreds of local Protestant churches have joined across old divides.",
+          "sources": [
+            "wcc-netherlands",
+            "wcc-netherlands-protestant"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "690",

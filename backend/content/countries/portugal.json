@@ -81,6 +81,53 @@
       "other_names": ["Portuguese"],
       "headline": "A seafaring people who still gather to pray",
       "summary": "More than eight in ten people in Portugal are Christian, most of them Catholic. Pew found it to be the most religious country in western Europe.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "About 80% of the people called themselves Catholic in the 2021 census. Presbyterian, Methodist and Anglican churches are very small. Larger newer churches have come from Brazil and southern Africa.",
+          "sources": [
+            "ef-portugal-2025",
+            "wcc-portugal"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 91.8% of the people in 2010 to 85.1% in 2020. They are projected to be 76.4% in 2070, a slower fall than in most of western Europe.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Many keep the name but not the practice. In one survey only about a third of Portuguese Christians took part regularly.",
+          "sources": [
+            "ef-portugal-2025"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Churches begun by migrants and older Portuguese churches do not always find it easy to worship together.",
+          "sources": [
+            "ef-portugal-2025"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Of 15 countries in western Europe surveyed in 2017, Portugal had the largest share of highly observant adults, 37%.",
+          "sources": [
+            "pew-western-europe-practice"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Small churches do practical good: a clinic, homes for older people, and hot meals near Lisbon.",
+          "sources": [
+            "wcc-portugal-presbyterian",
+            "wcc-portugal-lusitanian"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1100s",
