@@ -1,0 +1,88 @@
+{
+  "kind": "society",
+  "year": 1998,
+  "countries": [
+    "south-korea",
+    "china"
+  ],
+  "tradition": "reformed",
+  "languages": {
+    "en": {
+      "title": "The Global Mission Society",
+      "names": [
+        "Global Mission Society",
+        "Global Missionary Society"
+      ],
+      "summary": "The mission agency of a large Presbyterian church in South Korea, a country that once received missionaries and now sends thousands.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Sent by",
+          "text": "The Presbyterian Church in Korea (Hapdong)",
+          "sources": [
+            "emory-gms"
+          ]
+        },
+        {
+          "label": "Present form",
+          "text": "1998",
+          "sources": [
+            "emory-gms"
+          ]
+        },
+        {
+          "label": "Missionaries",
+          "text": "More than 2,100",
+          "sources": [
+            "emory-gms"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "More than 100 countries",
+          "sources": [
+            "emory-gms"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "The first ones sent",
+          "passages": [
+            {
+              "text": "Korean Presbyterians ordained their first seven pastors in 1907, and sent one of them, Yi Gi-pung, as a missionary to the island of Jeju. A storm wrecked his boat on the way.",
+              "sources": [
+                "pft-yi",
+                "drew-jeju"
+              ]
+            },
+            {
+              "text": "When their General Assembly was formed in 1912, the church sent three ministers to Shandong in China.",
+              "sources": [
+                "ef-korean-movement"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "From one church to many countries",
+          "passages": [
+            {
+              "text": "Korean Presbyterians later divided into several churches. The mission board of one of them, Hapdong, took its present form in 1998.",
+              "sources": [
+                "emory-gms"
+              ]
+            },
+            {
+              "text": "A study in South Africa counted about 1,538 of its missionaries in 2006. A later one, in the United States, gave more than 2,100.",
+              "sources": [
+                "up-korean-missions",
+                "emory-gms"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

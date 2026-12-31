@@ -1,0 +1,95 @@
+{
+  "kind": "society",
+  "year": 1875,
+  "countries": [
+    "netherlands",
+    "germany",
+    "china"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/arnold-janssen-tomb",
+  "languages": {
+    "en": {
+      "title": "The Divine Word Missionaries",
+      "names": [
+        "Divine Word Missionaries",
+        "Society of the Divine Word"
+      ],
+      "summary": "A mission society that a German priest had to found across the border in the Netherlands, because Germany had closed its church houses.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "8 September 1875, Steyl, Netherlands",
+          "sources": [
+            "svd-founder"
+          ]
+        },
+        {
+          "label": "Founder",
+          "text": "Arnold Janssen",
+          "sources": [
+            "svd-founder"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "About 5,750",
+          "sources": [
+            "svd-150"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "79 countries",
+          "sources": [
+            "svd-150"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A house over the border",
+          "passages": [
+            {
+              "text": "In the 1870s the German state was in conflict with the Catholic Church, and new religious houses could not open. Arnold Janssen began his in Steyl, just inside the Netherlands, on 8 September 1875.",
+              "sources": [
+                "svd-founder",
+                "svd-history-us"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "To China",
+          "passages": [
+            {
+              "text": "The first two missionaries, Joseph Freinademetz and Johann Baptist Anzer, left for China on 2 March 1879. In 1882 they were given part of Shandong province.",
+              "sources": [
+                "svd-founder",
+                "svd-history-ph"
+              ]
+            },
+            {
+              "text": "Freinademetz stayed for the rest of his life. He and Janssen were declared saints together in October 2003.",
+              "sources": [
+                "svd-founder"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The society marked 150 years in 2025, with members from many nations living in mixed communities.",
+              "sources": [
+                "svd-150"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

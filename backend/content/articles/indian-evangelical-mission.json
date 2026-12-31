@@ -1,0 +1,86 @@
+{
+  "kind": "society",
+  "year": 1965,
+  "countries": [
+    "india"
+  ],
+  "tradition": "evangelical",
+  "languages": {
+    "en": {
+      "title": "The Indian Evangelical Mission",
+      "names": [
+        "Indian Evangelical Mission",
+        "Theodore Williams"
+      ],
+      "summary": "A mission that Indian church leaders set up in 1965 so that Indian Christians would send missionaries of their own.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "15 January 1965",
+          "sources": [
+            "iem-uk-history"
+          ]
+        },
+        {
+          "label": "Founded by",
+          "text": "Leaders of the Evangelical Fellowship of India",
+          "sources": [
+            "iem-uk-history"
+          ]
+        },
+        {
+          "label": "First leader",
+          "text": "Theodore Williams, 1965 to 1990",
+          "sources": [
+            "iem-uk-history",
+            "faith2share-iem"
+          ]
+        },
+        {
+          "label": "Workers",
+          "text": "580",
+          "sources": [
+            "faith2share-iem-prayer"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Indian from the start",
+          "passages": [
+            {
+              "text": "Leaders of the Evangelical Fellowship of India founded the mission on 15 January 1965, so that Indian Christians would send Indian missionaries.",
+              "sources": [
+                "iem-uk-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Theodore Williams",
+          "passages": [
+            {
+              "text": "Theodore Williams was general secretary from 1965 to 1990.",
+              "sources": [
+                "iem-uk-history",
+                "faith2share-iem"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "Most of its workers serve in India, and some go to six other countries.",
+              "sources": [
+                "faith2share-iem-prayer"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
