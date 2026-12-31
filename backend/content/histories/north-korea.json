@@ -1,0 +1,194 @@
+{
+  "en": {
+    "summary": "Pyongyang was once one of the most Christian cities in Asia. Revival began there in 1907. War and a government that allows no rival faith then drove the church out of sight, and believers today meet only in secret.",
+    "chapters": [
+      {
+        "period": "1784 to 1880s",
+        "title": "A faith that Koreans brought home",
+        "passages": [
+          {
+            "text": "Korea’s first Catholics were scholars who read Christian books brought from China. In 1784 they sent one of their number to Beijing, where he was baptised. For its first fifty years the church was led almost entirely by lay people.",
+            "sources": [
+              "vatican-korea-1984"
+            ]
+          },
+          {
+            "text": "Waves of persecution followed, from 1791 to 1866. Pope John Paul II spoke of some ten thousand martyrs in less than a century. This was one church in one country: Korea was not yet divided.",
+            "sources": [
+              "vatican-korea-1984"
+            ]
+          },
+          {
+            "text": "Koreans also had a part in bringing the Protestant faith. Some learned it in Manchuria, across the northern border, and helped to translate the Bible. The first Korean New Testament was finished in 1887 under the missionary John Ross.",
+            "sources": [
+              "ct-korea",
+              "bu-ross"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1893 to 1907",
+        "title": "Pyongyang and the great revival",
+        "photo": "archive/jangdaehyun-church-pyongyang",
+        "passages": [
+          {
+            "text": "Missionaries opened a station in Pyongyang in 1893, and by October they reported a growing church. A church building was finished in 1900, and a Christian academy opened the same year.",
+            "sources": [
+              "bu-moffett"
+            ]
+          },
+          {
+            "text": "In January 1907 about 960 men came to a Bible study course at the city’s largest church. In the evenings up to 2,000 people gathered. On 14 January they began to pray aloud all together, and many wept and confessed their sins late into the night.",
+            "sources": [
+              "ct-pyongyang"
+            ]
+          },
+          {
+            "text": "A church elder, Kil Sun-ju, preached the next day and became the central leader of the revival. It spread across the country. That year the Korean Presbyterian Church was organised, and Kil was one of its first ministers.",
+            "sources": [
+              "ct-pyongyang",
+              "ct-korea"
+            ]
+          },
+          {
+            "text": "Hundreds of churches were founded. Pyongyang became known as the “Jerusalem of the East”.",
+            "sources": [
+              "od-north-korea"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1910 to 1945",
+        "title": "Under Japanese rule",
+        "photo": "archive/pyongyang-1900",
+        "passages": [
+          {
+            "text": "Japan annexed Korea in 1910. In the 1930s its rulers wanted Koreans to take part in ceremonies at Japanese shrines. Mission schools in Pyongyang closed in 1938 after a dispute over the ceremonies.",
+            "sources": [
+              "ct-korea",
+              "bu-moffett"
+            ]
+          },
+          {
+            "text": "Ju Gi-cheol, pastor of Sanjonghyun Church in Pyongyang, refused to visit the shrines. He was arrested and tortured, and died in prison in 1944. South Korea later honoured him for his part in the struggle for independence.",
+            "sources": [
+              "koreatimes-joo"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1945 to 1953",
+        "title": "Division and war",
+        "passages": [
+          {
+            "text": "When Korea was divided in 1945, about 500,000 Christians lived in the North.",
+            "sources": [
+              "ct-north-korea"
+            ]
+          },
+          {
+            "text": "The new communist rulers turned against the churches. Thirty-six people linked with the Benedictine abbey of Tokwon, among them its bishop, Boniface Sauer, died in camps between 1949 and 1952. The Catholic Church has opened the cause for them to be declared martyrs.",
+            "sources": [
+              "asianews-tokwon"
+            ]
+          },
+          {
+            "text": "Many Christians fled south during the Korean War. Seoul became the centre of Korean church life.",
+            "sources": [
+              "od-north-korea",
+              "ct-pyongyang"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1953 to 1990s",
+        "title": "A church underground",
+        "photo": "pyongyang-chilgol-church",
+        "passages": [
+          {
+            "text": "After the war the government campaigned against Christians. Open Doors says that tens of thousands were killed, imprisoned or sent to remote areas. The rest of the church went underground.",
+            "sources": [
+              "od-north-korea"
+            ]
+          },
+          {
+            "text": "Every citizen was given a rank by family loyalty. Christians and their descendants were placed in the “hostile” class, and that rank still shapes a person’s life.",
+            "sources": [
+              "od-north-korea"
+            ]
+          },
+          {
+            "text": "Pyongyang has a few churches under state control: three Protestant, one Catholic and one Russian Orthodox. Open Doors calls them a show for visitors.",
+            "sources": [
+              "irf-north-korea",
+              "od-north-korea"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1990s to today",
+        "title": "Faith in secret",
+        "photo": "pyongyang-korean-bible",
+        "passages": [
+          {
+            "text": "In the famine of the 1990s many North Koreans crossed into China and found help in churches there. Some became Christians, went home and quietly told people they trusted.",
+            "sources": [
+              "od-north-korea"
+            ]
+          },
+          {
+            "text": "A law of 2020 against “reactionary thought” bans the Bible. An estimated 80,000 to 120,000 people are held in prisons and labour camps, and many of them are Christians.",
+            "sources": [
+              "od-north-korea",
+              "uscirf-north-korea-2026"
+            ]
+          },
+          {
+            "text": "Nobody can count the church. United Nations estimates run from 200,000 to 400,000, and one research centre says 100,000. Pew’s estimate is 0.4% of the people.",
+            "sources": [
+              "irf-north-korea",
+              "pew-composition"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "John Ross",
+        "years": "1842–1915",
+        "text": "The Scottish missionary who worked with Koreans in Manchuria on the first Korean New Testament.",
+        "source": "bu-ross"
+      },
+      {
+        "name": "Kil Sun-ju",
+        "years": "",
+        "text": "A church elder who became the central leader of the 1907 revival and one of the first Korean Presbyterian ministers.",
+        "source": "ct-korea"
+      },
+      {
+        "name": "Samuel Moffett",
+        "years": "1864–1939",
+        "text": "An American missionary in Pyongyang who helped to begin its church and its schools.",
+        "source": "bu-moffett"
+      },
+      {
+        "name": "Ju Gi-cheol",
+        "years": "1897–1944",
+        "text": "A Pyongyang pastor who refused to take part in shrine ceremonies and died in prison.",
+        "source": "koreatimes-joo"
+      },
+      {
+        "name": "Boniface Sauer",
+        "years": "",
+        "text": "The Benedictine bishop and abbot of Tokwon, one of 36 who died in the camps between 1949 and 1952.",
+        "source": "asianews-tokwon"
+      }
+    ]
+  }
+}
