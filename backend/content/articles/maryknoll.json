@@ -1,0 +1,97 @@
+{
+  "kind": "society",
+  "year": 1911,
+  "countries": [
+    "united-states",
+    "china",
+    "el-salvador"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/maryknoll-boxing-lesson",
+  "languages": {
+    "en": {
+      "title": "Maryknoll",
+      "names": [
+        "Maryknoll Sisters",
+        "Maryknoll Fathers and Brothers"
+      ],
+      "summary": "The mission society of Catholics in the United States, begun in 1911 when their country was only starting to send missionaries abroad.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1911",
+          "sources": [
+            "maryknoll-century"
+          ]
+        },
+        {
+          "label": "Founders",
+          "text": "James A. Walsh and Thomas F. Price",
+          "sources": [
+            "maryknoll-century"
+          ]
+        },
+        {
+          "label": "Priests and brothers",
+          "text": "286, in 21 countries",
+          "sources": [
+            "ctu-maryknoll"
+          ]
+        },
+        {
+          "label": "Sisters",
+          "text": "423, in 24 countries",
+          "sources": [
+            "maryknoll-sisters-count"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "First to China",
+          "passages": [
+            {
+              "text": "The first four priests left for China in September 1918 and took charge of a mission in the south.",
+              "sources": [
+                "maryknoll-china",
+                "maryknoll-century"
+              ]
+            },
+            {
+              "text": "Mollie Rogers founded the Maryknoll Sisters. The first of them went to China in 1921.",
+              "sources": [
+                "maryknoll-china",
+                "maryknoll-century"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "El Salvador, 1980",
+          "passages": [
+            {
+              "text": "On 2 December 1980 members of the National Guard of El Salvador killed four American churchwomen. Two were Maryknoll Sisters, Ita Ford and Maura Clarke. With them died Dorothy Kazel, an Ursuline sister, and Jean Donovan, a lay worker.",
+              "sources": [
+                "maryknoll-sisters-40",
+                "maryknoll-mag-martyrs"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The society and the sisters are smaller than they were, and lay people serve beside them. They still send people to more than twenty countries.",
+              "sources": [
+                "ctu-maryknoll",
+                "maryknoll-sisters-count"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

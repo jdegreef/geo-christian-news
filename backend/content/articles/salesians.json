@@ -1,0 +1,94 @@
+{
+  "kind": "society",
+  "year": 1859,
+  "countries": [
+    "italy",
+    "argentina"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/salesian-crespi-canoe",
+  "languages": {
+    "en": {
+      "title": "The Salesians",
+      "names": [
+        "Salesians",
+        "Salesians of Don Bosco"
+      ],
+      "summary": "The followers of John Bosco, a priest who worked with poor boys in Turin. They now run schools and youth work around the world.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founder",
+          "text": "John Bosco, known as Don Bosco",
+          "sources": [
+            "sdb-sons"
+          ]
+        },
+        {
+          "label": "First mission",
+          "text": "Argentina, 1875",
+          "sources": [
+            "sdb-missions-148"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "13,444, end of 2025",
+          "sources": [
+            "sdb-statistics-2025"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "The wider Salesian family is in 138 countries",
+          "sources": [
+            "sdb-statistics-2025"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Ten men for Argentina",
+          "passages": [
+            {
+              "text": "On 11 November 1875 Don Bosco sent off his first missionaries from Turin. There were ten of them, and they were bound for Argentina.",
+              "sources": [
+                "sdb-missions-148"
+              ]
+            },
+            {
+              "text": "Giovanni Cagliero led them. He later became the first Salesian bishop, and then the first Salesian cardinal.",
+              "sources": [
+                "sdb-missions-148",
+                "sdb-sons"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A farewell every year",
+          "passages": [
+            {
+              "text": "The order still remembers that date as the birth of its missions, and new missionaries are sent out each year.",
+              "sources": [
+                "sdb-missions-148"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Work with the young",
+          "passages": [
+            {
+              "text": "Schools, trades and youth centres remain the heart of the work. The Salesian Sisters share the same founder and spirit.",
+              "sources": [
+                "sdb-sons",
+                "fma-vatican-150"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

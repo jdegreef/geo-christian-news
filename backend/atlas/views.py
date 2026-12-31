@@ -785,7 +785,7 @@ def _article_card(article, photos) -> dict:
 def articles(request):
     """Every article in this language, the oldest subject first.
 
-    ``?kind=city`` gives one kind only, each with its countries.
+    ``?kind=city`` gives one kind only, each with its countries and its tradition.
     """
     language = _language(request)
     found = Article.objects.filter(language=language)
@@ -795,7 +795,11 @@ def articles(request):
     names = _names(language)
     return Response(
         [
-            {**card, "countries": _article_countries(article, names)}
+            {
+                **card,
+                "countries": _article_countries(article, names),
+                "tradition": article.tradition,
+            }
             for article, card in zip(found, _article_cards(found, language), strict=True)
         ]
     )

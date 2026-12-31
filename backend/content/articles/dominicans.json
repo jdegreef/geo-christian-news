@@ -1,0 +1,93 @@
+{
+  "kind": "society",
+  "year": 1216,
+  "countries": [
+    "italy",
+    "dominican-republic",
+    "philippines"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/dominican-friars-fribourg",
+  "languages": {
+    "en": {
+      "title": "The Dominicans",
+      "names": [
+        "Dominicans",
+        "Order of Preachers"
+      ],
+      "summary": "The order of preachers whose friars stood up in 1511 and told Spanish settlers that they were mistreating the people of the Caribbean.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1216, confirmed on 22 December",
+          "sources": [
+            "op-story"
+          ]
+        },
+        {
+          "label": "Official name",
+          "text": "Order of Preachers",
+          "sources": [
+            "op-story"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "5,111 friars, end of 2025",
+          "sources": [
+            "op-statistics"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "107 countries",
+          "sources": [
+            "op-statistics"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Made for preaching",
+          "passages": [
+            {
+              "text": "Dominic founded an order whose work was to preach. The pope confirmed it on 22 December 1216.",
+              "sources": [
+                "op-story"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "A sermon in the Caribbean",
+          "passages": [
+            {
+              "text": "In Advent of 1511, on the island of Hispaniola, the friar Antonio de Montesinos preached against the settlers’ cruelty to the Indigenous people.",
+              "sources": [
+                "op-story"
+              ]
+            },
+            {
+              "text": "His words influenced Bartolomé de las Casas, who later joined the order and became the best-known defender of Indigenous people in Spanish America.",
+              "sources": [
+                "op-story"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "East Asia",
+          "passages": [
+            {
+              "text": "Dominicans began a mission in the Philippines in 1587. It became a base for their work elsewhere in Asia.",
+              "sources": [
+                "mdsd-history"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

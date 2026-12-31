@@ -1,0 +1,85 @@
+{
+  "kind": "society",
+  "year": 1979,
+  "countries": [
+    "united-states",
+    "nigeria"
+  ],
+  "tradition": "evangelical",
+  "languages": {
+    "en": {
+      "title": "Pioneers, the mission agency",
+      "names": [
+        "Ted Fletcher"
+      ],
+      "summary": "A mission that an American sales manager and his wife ran at first from the basement of their home.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1979, as World Evangelical Outreach",
+          "sources": [
+            "pioneers-uk-history"
+          ]
+        },
+        {
+          "label": "Founders",
+          "text": "Ted and Peggy Fletcher",
+          "sources": [
+            "pioneers-uk-history"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "More than 3,000, 2025",
+          "sources": [
+            "pioneers-annual"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "109 countries, 2025",
+          "sources": [
+            "pioneers-annual"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "A basement in Virginia",
+          "passages": [
+            {
+              "text": "Ted and Peggy Fletcher founded the mission in 1979. Their basement in Virginia was the office, and the first missionary went to Nigeria.",
+              "sources": [
+                "pioneers-uk-history",
+                "pioneers-au-story"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Older missions join",
+          "passages": [
+            {
+              "text": "Two older missions became part of Pioneers: Action Partners in 2007, and Arab World Ministries, which was founded in 1881, in 2010.",
+              "sources": [
+                "pioneers-uk-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "Its teams go to peoples with few or no churches. About 2,100 of its members served abroad in 2025.",
+              "sources": [
+                "pioneers-annual"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

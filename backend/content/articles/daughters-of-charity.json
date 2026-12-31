@@ -1,0 +1,93 @@
+{
+  "kind": "society",
+  "year": 1633,
+  "countries": [
+    "france",
+    "poland"
+  ],
+  "tradition": "catholic",
+  "photo": "archive/louise-de-marillac",
+  "languages": {
+    "en": {
+      "title": "The Daughters of Charity",
+      "names": [
+        "Daughters of Charity"
+      ],
+      "summary": "Sisters who left the convent wall behind in 1633 to serve poor people in their homes.",
+      "finished": false,
+      "facts": [
+        {
+          "label": "Founded",
+          "text": "1633, Paris",
+          "sources": [
+            "fdc-history"
+          ]
+        },
+        {
+          "label": "Founders",
+          "text": "Louise de Marillac and Vincent de Paul",
+          "sources": [
+            "fdc-history"
+          ]
+        },
+        {
+          "label": "Members",
+          "text": "12,855 sisters in 2021",
+          "sources": [
+            "fdc-portal"
+          ]
+        },
+        {
+          "label": "Reach",
+          "text": "96 countries in 2021",
+          "sources": [
+            "fdc-portal"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Sisters in the street",
+          "passages": [
+            {
+              "text": "Louise de Marillac, a widow, took a few young women into her home in Paris in 1633. With the priest Vincent de Paul she trained them to nurse and serve poor people.",
+              "sources": [
+                "fdc-history",
+                "famvin-marillac"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Beyond France",
+          "passages": [
+            {
+              "text": "In 1652 the first sisters went abroad, to Poland.",
+              "sources": [
+                "fdc-history"
+              ]
+            },
+            {
+              "text": "Both founders died in 1660. By then there were more than forty houses.",
+              "sources": [
+                "fdc-history"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Today",
+          "passages": [
+            {
+              "text": "The Daughters of Charity are one of the largest communities of Catholic women. They belong to the same family as the Vincentian priests.",
+              "sources": [
+                "fdc-portal",
+                "famvin-400"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
