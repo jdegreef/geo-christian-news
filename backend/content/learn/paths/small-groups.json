@@ -1,0 +1,91 @@
+{
+  "order": 2,
+  "photo": "papua-new-guinea/lutheran-women-with-drums",
+  "languages": {
+    "en": {
+      "title": "Small groups",
+      "summary": "Four evenings, or twelve, that open a window on the world. Everything a leader needs is here.",
+      "intro": [
+        "You do not have to be an expert to lead any of this. Each evening has a Bible passage, something to read aloud, questions to talk about and a way to pray.",
+        "Begin with the four-week course. If the group enjoys it, go on to the story of the church."
+      ],
+      "stages": [
+        {
+          "title": "Four weeks together",
+          "steps": [
+            {
+              "path": "/learn/one-church",
+              "title": "One church, every nation",
+              "why": "A four-week course on the world church, with a plan for each evening."
+            },
+            {
+              "path": "/learn/one-church/kit",
+              "title": "The leader’s kit",
+              "why": "Slides, handouts and notes for all four evenings."
+            },
+            {
+              "path": "/learn/quizzes/world-church",
+              "title": "A quiz to begin or end with",
+              "why": "Play it in teams."
+            }
+          ]
+        },
+        {
+          "title": "Twelve weeks together",
+          "steps": [
+            {
+              "path": "/learn/story-of-the-church",
+              "title": "The story of the church",
+              "why": "One part each week, from Jerusalem to today."
+            },
+            {
+              "path": "/learn/story-of-the-church/kit",
+              "title": "The leader’s kit",
+              "why": "Slides to show, handouts to print and questions to ask."
+            }
+          ]
+        },
+        {
+          "title": "Six to eight weeks on one part of the world",
+          "steps": [
+            {
+              "path": "/learn/church-in-africa",
+              "title": "The church in Africa",
+              "why": "Eight parts, from Egypt to Kinshasa."
+            },
+            {
+              "path": "/learn/church-in-asia",
+              "title": "The church in Asia",
+              "why": "Seven parts, on the continent where Christianity began."
+            },
+            {
+              "path": "/learn/church-in-latin-america",
+              "title": "The church in Latin America",
+              "why": "Seven parts, from the conquest to today."
+            },
+            {
+              "path": "/learn/understanding-persecution",
+              "title": "Understanding persecution",
+              "why": "Six parts. Read the notes for leaders before you begin."
+            }
+          ]
+        },
+        {
+          "title": "Pray as a group",
+          "steps": [
+            {
+              "path": "/pray",
+              "title": "Pray for one country",
+              "why": "A different country every day. Good for the last five minutes."
+            },
+            {
+              "path": "/news/good",
+              "title": "Good news",
+              "why": "Something to give thanks for each week."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

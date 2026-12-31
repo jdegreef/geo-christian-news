@@ -13,5 +13,20 @@
         "caption": "Condrița monastery in Moldova"
       }
     }
+  },
+  {
+    "file": "cave-monastery-orheiul-vechi",
+    "width": 1600,
+    "height": 1071,
+    "credit": "Bertramz",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:OrheiulVechi,CaveMonastery.jpg",
+    "languages": {
+      "en": {
+        "alt": "Cave monastery chapel with icons on the walls",
+        "caption": "The cave monastery at Orheiul Vechi, Moldova"
+      }
+    }
   }
 ]

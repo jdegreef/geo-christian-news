@@ -23,7 +23,7 @@ from functools import lru_cache
 import snowballstemmer
 from django.conf import settings
 
-from learn.models import Course, FamilySheet, Quiz, ReadingList
+from learn.models import Course, FamilySheet, Path, Quiz, ReadingList, Word
 
 from .models import (
     Article,
@@ -31,6 +31,7 @@ from .models import (
     CountryText,
     DayPrayer,
     Entry,
+    EssayPicture,
     Guide,
     LongStory,
     Passage,
@@ -47,6 +48,7 @@ KINDS = (
     "article",
     "guide",
     "worship",
+    "essay",
     "lesson",
     "topic",
     "story",
@@ -235,6 +237,16 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
                 page=f"worship/{w.page.key}",
             )
         )
+    pictures = EssayPicture.objects.filter(essay__language=language).select_related("essay")
+    for p in pictures.order_by("essay__order", "order"):
+        searched = [(TITLE, p.title), (COUNTRY, p.essay.title), (BODY, p.text)]
+        searched.append((BODY, kinds.get("essay", "")))
+        items.append(
+            Item(
+                *("essay", None, set(), f"picture-{p.order + 1}", p.title, p.essay.title, searched),
+                page=f"photo-essays/{p.essay.key}",
+            )
+        )
     items += _lessons(language, kinds.get("lesson", ""))
     place, index = None, 0
     entries = Entry.objects.filter(language=language).select_related("source", "country")
@@ -271,11 +283,11 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
 
 
 def _lessons(language: str, extra: str) -> list[Item]:
-    """Courses, their lessons, quizzes, activity sheets and reading lists."""
+    """Everything in the learning centre: courses, quizzes, sheets, paths, words and books."""
 
-    def item(page, title, text, body=""):
+    def item(page, title, text, body="", anchor=""):
         searched = [(TITLE, title), (COUNTRY, text), (BODY, body), (BODY, extra)]
-        return Item("lesson", None, set(), "", title, text, searched, page=page)
+        return Item("lesson", None, set(), anchor, title, text, searched, page=page)
 
     found = []
     for course in Course.objects.filter(language=language).prefetch_related("lessons__passages"):
@@ -287,6 +299,10 @@ def _lessons(language: str, extra: str) -> list[Item]:
     for folder, model in (("quizzes", Quiz), ("family", FamilySheet)):
         for page in model.objects.filter(language=language):
             found.append(item(f"learn/{folder}/{page.key}", page.title, page.summary))
+    for path in Path.objects.filter(language=language):
+        found.append(item(f"learn/paths/{path.key}", path.title, path.summary))
+    for w in Word.objects.filter(language=language):
+        found.append(item("glossary", w.word, w.meaning, f"{w.more} {' '.join(w.forms)}", w.key))
     for books in ReadingList.objects.filter(language=language):
         titles = " ".join(f"{b['title']} {b['author']}" for b in books.books)
         found.append(item("learn/reading", books.title, books.summary, titles))
@@ -326,33 +342,31 @@ def _marked(text: str, hit: set[str]) -> list[dict]:
     return runs
 
 
-def find(query: str, language: str, kind: str | None = None, limit: int = 5) -> dict:
-    query = " ".join(query[:MAX_QUERY].split())
-    result = {
-        "query": query,
-        "corrected": "",
-        "partial": False,
-        "named": [],
-        "counts": dict.fromkeys(KINDS, 0),
-        "hits": [],
-    }
-    typed = split(query)
-    if not typed or len(query) < 2:
-        return result
+def country_texts(language: str) -> dict[int, CountryText]:
+    """Each country page in ``language``, by the country's id."""
+    texts = CountryText.objects.filter(language=language).select_related("country")
+    return {t.country_id: t for t in texts.order_by("name")}
 
+
+@dataclass
+class Matched:
+    """What matched, best first, and how the query was read."""
+
+    items: list[Item]
+    hit: set[str]
+    named: list[CountryText]
+    corrected: str = ""
+    partial: bool = False
+
+
+def match(query: str, language: str, items: list[Item], texts, kinds: dict[str, str]) -> Matched:
+    """The ``items`` that ``query`` asks for. A country it names keeps only that country's."""
+    typed = split(query)
     settings_for = _vocabulary().get(language, {})
     ignore = set(settings_for.get("ignore", []))
-    kinds = settings_for.get("kinds", {})
     synonyms = [
         {stem(w, language) for w in words(group)} for group in settings_for.get("synonyms", [])
     ]
-    texts = {
-        t.country_id: t
-        for t in CountryText.objects.filter(language=language)
-        .select_related("country")
-        .order_by("name")
-    }
-    items = _items(language, texts, kinds)
     known = set().union(*(distinct(text) for item in items for _, text in item.searched))
 
     @lru_cache(maxsize=None)
@@ -373,7 +387,7 @@ def find(query: str, language: str, kind: str | None = None, limit: int = 5) -> 
 
     # Correct a word only when it means nothing here at all.
     meant = set(ignore).union(*(words(text) for text in kinds.values()))
-    corrected, asked = query, []
+    corrected, asked, partial = query, [], False
     for start, end, word in reversed(typed):
         if len(word) > 3 and word.isalpha() and word not in meant and not matches(word):
             # Few typos are in the first letter: "bibel" means "bible", never "libel".
@@ -383,14 +397,12 @@ def find(query: str, language: str, kind: str | None = None, limit: int = 5) -> 
                 word = close[0]
                 corrected = corrected[:start] + word + corrected[end:]
         asked.insert(0, word)
-    if corrected != query:
-        result["corrected"] = corrected
 
-    result["named"], rest = _named(asked, texts.values())
-    if result["named"]:
-        slugs = {text.country.slug for text in result["named"]}
+    named, rest = _named(asked, texts.values())
+    if named:
+        slugs = {text.country.slug for text in named}
         items = [i for i in items if i.kind != "country" and i.slugs & slugs]
-    wanted = [w for w in rest if w not in ignore] or ([] if result["named"] else rest)
+    wanted = [w for w in rest if w not in ignore] or ([] if named else rest)
     wanted = list(dict.fromkeys(wanted))
 
     # Each item with how many of the words it has, and how well it has them.
@@ -407,14 +419,42 @@ def find(query: str, language: str, kind: str | None = None, limit: int = 5) -> 
     if not full and len(wanted) > 1:
         most = max((row[0] for row in scored), default=0)
         full = [row for row in scored if most and row[0] == most]
-        result["partial"] = bool(full)
+        partial = bool(full)
     full.sort(key=lambda row: -row[1])  # equals keep their order: newest news first
 
-    hit = set().union(*meanings)
+    return Matched(
+        items=[item for _, _, item in full],
+        hit=set().union(*meanings),
+        named=named,
+        corrected=corrected if corrected != query else "",
+        partial=partial,
+    )
+
+
+def find(query: str, language: str, kind: str | None = None, limit: int = 5) -> dict:
+    query = " ".join(query[:MAX_QUERY].split())
+    result = {
+        "query": query,
+        "corrected": "",
+        "partial": False,
+        "named": [],
+        "counts": dict.fromkeys(KINDS, 0),
+        "hits": [],
+    }
+    if not split(query) or len(query) < 2:
+        return result
+
+    kinds = _vocabulary().get(language, {}).get("kinds", {})
+    texts = country_texts(language)
+    matched = match(query, language, _items(language, texts, kinds), texts, kinds)
+    result["corrected"] = matched.corrected
+    result["partial"] = matched.partial
+    result["named"] = matched.named
+    hit = matched.hit
     limit = min(limit, MAX_LIMIT)
     # Two passages of one chapter open the same place, so only the better match is listed.
     places = {}
-    for _, _, item in full:
+    for item in matched.items:
         slug = item.country["slug"] if item.country else ""
         places.setdefault((item.kind, slug, item.page, item.anchor), item)
     for name in KINDS:
