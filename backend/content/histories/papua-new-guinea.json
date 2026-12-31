@@ -1,0 +1,151 @@
+{
+  "en": {
+    "summary": "In a land of more than 800 languages, the faith was carried from valley to valley mostly by local people. When war took the missionaries away, village teachers kept the church alive, and one of them is now a saint.",
+    "chapters": [
+      {
+        "period": "1844 to 1899",
+        "title": "Across the sea",
+        "photo": "dogura-cathedral-building",
+        "passages": [
+          {
+            "text": "The pope set up a Catholic mission district for Melanesia in 1844, but its first years were full of setbacks.",
+            "sources": [
+              "vatican-news-png"
+            ]
+          },
+          {
+            "text": "From 1872 Christians from other Pacific islands came with the London Missionary Society to teach on the Papuan coast. Australian Methodists followed.",
+            "sources": [
+              "wcc-papua"
+            ]
+          },
+          {
+            "text": "Catholic missionaries of the Sacred Heart landed in 1882. None spoke a local language, so they lived among the people and learned.",
+            "sources": [
+              "vn-png-msc"
+            ]
+          },
+          {
+            "text": "In the north-east, a German Lutheran, Johann Flierl, began work in 1886 and stayed until 1930.",
+            "sources": [
+              "bu-flierl"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1899 to 1939",
+        "title": "A church from below",
+        "photo": "lutheran-women-with-drums",
+        "passages": [
+          {
+            "text": "Too few missionaries came, so Flierl gave local elders and teachers the task of spreading the faith.",
+            "sources": [
+              "bu-flierl"
+            ]
+          },
+          {
+            "text": "His colleague Christian Keysser went further. He trained evangelists from the churches that already existed. He wanted the message to be preached in ways that fitted the people’s own culture.",
+            "sources": [
+              "bu-keysser"
+            ]
+          },
+          {
+            "text": "Whole groups often became Christian together, and Flierl waited to baptise until many were ready. The work spread to the hill peoples.",
+            "sources": [
+              "bu-flierl"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1942 to 1945",
+        "title": "War, and faithful teachers",
+        "photo": "ampo-lutheran-church",
+        "passages": [
+          {
+            "text": "Japan invaded in 1942. Missionaries were put in prison or left. Several Catholic religious workers, men and women, were killed.",
+            "sources": [
+              "vatican-news-to-rot",
+              "vatican-news-png",
+              "wcc-png-lutheran"
+            ]
+          },
+          {
+            "text": "The Anglican Church remembers a group known as the New Guinea martyrs. Vivian Redlich, a priest killed in August 1942, was one of them.",
+            "sources": [
+              "sch-redlich"
+            ]
+          },
+          {
+            "text": "Peter To Rot, a village teacher of the faith, led prayers, baptised and helped couples to marry, even after all worship was banned. “I must die,” he said in prison. He was killed in 1945.",
+            "sources": [
+              "vatican-news-to-rot"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1956 to 1975",
+        "title": "Churches and a nation",
+        "photo": "port-moresby-catholic-cathedral",
+        "passages": [
+          {
+            "text": "Lutherans, who had lost many schools and hospitals in the war, formed their own church in 1956. They chose their first local bishop in 1973.",
+            "sources": [
+              "wcc-png-lutheran"
+            ]
+          },
+          {
+            "text": "Several Protestant churches became the United Church in 1968. Independence came in 1975, and the constitution promises to uphold Christian values.",
+            "sources": [
+              "wcc-papua",
+              "wcc-png-lutheran",
+              "vatican-news-png"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1990s to today",
+        "title": "Peacemaking, and a saint",
+        "photo": "enga-thatched-church",
+        "passages": [
+          {
+            "text": "The United Church worked for peace in the conflict on Bougainville.",
+            "sources": [
+              "wcc-papua"
+            ]
+          },
+          {
+            "text": "Pope Francis visited in 2024. On 19 October 2025 Peter To Rot was declared the country’s first saint.",
+            "sources": [
+              "vatican-png-audience",
+              "vatican-news-to-rot-october"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Johann Flierl",
+        "years": "1858–1947",
+        "text": "The Lutheran pioneer. He learned by doing rather than from a fixed plan.",
+        "source": "bu-flierl"
+      },
+      {
+        "name": "Christian Keysser",
+        "years": "1877–1961",
+        "text": "A missionary and scholar of the Kâte language, whose methods shaped mission well beyond New Guinea.",
+        "source": "bu-keysser"
+      },
+      {
+        "name": "Peter To Rot",
+        "years": "1912–1945",
+        "text": "A husband, father and catechist who died for defending marriage and the faith.",
+        "source": "vatican-news-to-rot-october"
+      }
+    ]
+  }
+}

@@ -75,6 +75,53 @@
       "other_names": ["Australian", "Australians"],
       "headline": "An old land, a young church and a time of change",
       "summary": "A little under half of Australians are Christian, down from two in three in 2010. Newcomers from Asia and the Pacific are bringing fresh life to many churches.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is the largest, with about one Australian in five. The Anglican and Uniting churches come next. Pentecostal and Orthodox churches are also sizeable.",
+          "sources": [
+            "vatican-news-australia",
+            "wcc-australia-uniting",
+            "wcc-australia-country"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 67.1% of the people in 2010 to 46.8% in 2020, by Pew’s count, and are projected to be 28.8% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Many people keep the name without the habit. Only about 8% of Catholics go to Mass on a normal weekend.",
+          "sources": [
+            "vatican-news-australia"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The churches still have to build new and fairer ties with Aboriginal communities.",
+          "sources": [
+            "wcc-australia-country"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Researchers found that nearly 195,000 people over 55 moved from no religion to Christianity in five years. Young people, too, are more open to faith.",
+          "sources": [
+            "ct-australia-2025"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Members of the Uniting Church worship in more than 35 languages, and its services care for people in every part of the country.",
+          "sources": [
+            "wcc-australia-uniting"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1788",

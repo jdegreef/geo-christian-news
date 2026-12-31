@@ -81,6 +81,61 @@
       "other_names": ["Argentine", "Argentines", "Argentinian"],
       "headline": "The homeland of Pope Francis, shaped by many migrations",
       "summary": "Almost nine in ten Argentines are Christian. Most are Catholic, with Lutherans, Methodists, Orthodox and Pentecostals whose churches often began among newcomers.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is by far the largest. In a 2024 survey 58% of adults called themselves Catholic. Most evangelicals are Pentecostal, and there are Orthodox, Lutheran, Methodist and Anglican churches.",
+          "sources": [
+            "pew-latin-america-identity",
+            "ct-argentina-1992",
+            "wcc-argentina"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "A national study found that Catholics fell from 76.5% to 62.9% of the people between 2008 and 2019, while evangelicals rose from 9% to 15.3%.",
+          "sources": [
+            "ef-argentina-prisons",
+            "ct-argentina-2023"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Counting all Christians, Pew puts the share at 88.5% in 2020 and projects 77% in 2070, as more people leave religion.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Evangelicals say the law still treats them as second-class, because the state supports the Catholic Church.",
+          "sources": [
+            "ct-argentina-2023"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The Evangelical Church of the River Plate has seen many of its own members fall into poverty, and has struggled to pay its pastors.",
+          "sources": [
+            "wcc-river-plate"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "That church has started new congregations among people pushed to the edge of society, joining worship with practical help.",
+          "sources": [
+            "wcc-river-plate"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "By 2023, 18 of the 24 provinces marked Reformation Day, 31 October, in honour of Protestant churches.",
+          "sources": [
+            "ct-argentina-2023"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "Late 1700s",

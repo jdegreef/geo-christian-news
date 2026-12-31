@@ -75,6 +75,53 @@
       "other_names": ["Fijian", "Fijians"],
       "headline": "Islands of song, where churches face a rising sea",
       "summary": "About seven in ten people in Fiji are Christian and about a quarter are Hindu. The Methodist Church is the largest, and churches here help lead the Pacific’s work on climate and peace.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Methodist Church is by far the largest, and nearly two-thirds of Indigenous Fijians belonged to it in 2009. The Catholic Church is second. Pentecostal and charismatic groups are about a quarter of Protestants.",
+          "sources": [
+            "wcc-fiji-minute-2009",
+            "wcc-fiji-country"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians rose from 65.5% of the people in 2010 to 69.5% in 2020, or about 630,000. They are projected to be 75.4% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Rising seas are forcing villages to move, and fresh water is running short. Some people will not leave the place where their ancestors are buried.",
+          "sources": [
+            "wcc-fiji-sea"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "About three in ten Fijians are Hindu or Muslim. The World Council of Churches says the Methodist Church must become an instrument of peace and unity for all.",
+          "sources": [
+            "pew-composition",
+            "wcc-fiji"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The Methodist Church works with the government to help villages move safely.",
+          "sources": [
+            "wcc-fiji-sea"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "A yearly hymn-singing competition draws thousands of Methodists, and fans around the world heard Fijian athletes sing hymns at the Paris Olympics.",
+          "sources": [
+            "ct-fiji-hymns"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1830",

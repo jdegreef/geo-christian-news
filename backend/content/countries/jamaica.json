@@ -69,6 +69,54 @@
       "other_names": ["Jamaican", "Jamaicans"],
       "headline": "An island where freedom and faith grew side by side",
       "summary": "About two in three Jamaicans are Christian. Baptists, whose first missionary here was a freed slave, helped bring slavery to an end, and the island still has many churches of many kinds.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Pentecostals are about a quarter of Christians, and the New Testament Church of God is their largest church. Baptists, Anglicans, Methodists, Moravians, Catholics and the United Church are all well known.",
+          "sources": [
+            "wcc-jamaica-country",
+            "wcc-jamaica",
+            "wcc-west-indies"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians were 68.6% of the people in 2020, down from 70.4% in 2010. The share is projected to stay almost the same until 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Hurricane Melissa struck in October 2025. It killed at least 45 people and destroyed many churches and homes.",
+          "sources": [
+            "wcc-melissa"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Crime and unemployment are major problems. Churches run work among poor people in the cities.",
+          "sources": [
+            "wcc-jamaica-country",
+            "wcc-jamaica-united"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Many Baptist churches run clinics, schools and training centres for work.",
+          "sources": [
+            "wcc-jamaica"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In April 2026 Christians from around the world met in Kingston. They spoke about how to heal the harm left by the slave trade.",
+          "sources": [
+            "wcc-jamaica-2026"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1512",

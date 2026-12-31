@@ -75,6 +75,51 @@
       "other_names": ["Irish", "Republic of Ireland"],
       "headline": "From Patrick’s mission to a church learning to be humble",
       "summary": "About four in five people in Ireland are Christian, most of them Catholic. Trust in the church was badly shaken by abuse, while newcomers are adding to its life.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is much the largest. The Church of Ireland, Presbyterians and Methodists follow. All of them serve both sides of the border.",
+          "sources": [
+            "wcc-ireland-country"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 91.9% of the people in 2010 to 81.2% in 2020, and are projected to be 68.6% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The hurt caused by abuse is still felt.",
+          "sources": [
+            "vatican-dublin-2018"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Fewer families see themselves as Catholic. Between 2016 and 2022 the share of small children recorded as Catholic fell from 78.3% to 65.5%.",
+          "sources": [
+            "ef-ireland-baptisms-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "A study in 2018 found more than 500 evangelical churches outside the older denominations. More than half were a mix of peoples.",
+          "sources": [
+            "ef-ireland-2025"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In 2025 almost 200 evangelical churches studied Patrick’s own Confession together.",
+          "sources": [
+            "ef-ireland-2025"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "400s",

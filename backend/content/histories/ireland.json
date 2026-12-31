@@ -1,0 +1,161 @@
+{
+  "en": {
+    "summary": "Ireland’s most famous missionary first came as a slave. Its monks helped to bring faith and learning back to Europe. The Irish church was loved, persecuted and powerful in turn, and has been humbled by its own sins.",
+    "chapters": [
+      {
+        "period": "400s",
+        "title": "A slave returns",
+        "photo": "croagh-patrick-pilgrims",
+        "passages": [
+          {
+            "text": "Patrick was sixteen when raiders carried him from Britain and sold him as a slave. He looked after pigs, prayed, and got away after six years. Then he went back to preach to the Irish.",
+            "sources": [
+              "ct-patrick-1998"
+            ]
+          },
+          {
+            "text": "He was not the first Christian there. Another bishop, Palladius, had been sent in 431, and some say the faith came as early as the 3rd century. Patrick spoke out strongly against slavery.",
+            "sources": [
+              "ct-patrick-1998",
+              "wcc-ireland-country"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "500s to 600s",
+        "title": "Monks on the move",
+        "photo": "archive/bobbio-abbey",
+        "passages": [
+          {
+            "text": "Irish monks built monasteries that were also schools. Columbanus and his followers founded at least 60 of them across Europe. He died at Bobbio in Italy in 613.",
+            "sources": [
+              "ct-columbanus",
+              "vatican-ireland-letter"
+            ]
+          },
+          {
+            "text": "He was tough on his monks: even wanting to hit someone meant forty days on bread and water. A king of the Franks threw him out, so he went on over the Alps.",
+            "sources": [
+              "ct-columbanus"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1500s to 1800s",
+        "title": "Rulers, rebels and famine",
+        "photo": "dublin-saint-patricks",
+        "passages": [
+          {
+            "text": "England slowly took control of Ireland and brought its Reformation. Most Irish people stayed Catholic, and suffered for it. Oliver Plunkett, archbishop of Armagh, was one of those killed.",
+            "sources": [
+              "wcc-ireland-country",
+              "vatican-ireland-letter"
+            ]
+          },
+          {
+            "text": "John Wesley first came in 1747, and visited many times. Irish Methodists who left for America in 1760 later built a chapel in New York.",
+            "sources": [
+              "wcc-ireland-methodist"
+            ]
+          },
+          {
+            "text": "In the famine of the 1840s a million people died, and millions more left.",
+            "sources": [
+              "wcc-ireland-country"
+            ]
+          },
+          {
+            "text": "In 1879 fifteen people in the village of Knock said that they had seen Mary, standing in the rain. Knock became Ireland’s best known shrine.",
+            "sources": [
+              "vatican-news-knock"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1800s to 1960s",
+        "title": "A powerful church",
+        "photo": "cobh-cathedral",
+        "passages": [
+          {
+            "text": "Once Catholics were free again, their church ran much of the country’s schooling. It sent priests, sisters and brothers to every continent.",
+            "sources": [
+              "vatican-ireland-letter"
+            ]
+          },
+          {
+            "text": "The island was divided in 1921. The north, with its Protestant majority, stayed in the United Kingdom.",
+            "sources": [
+              "ct-northern-ireland",
+              "wcc-ireland-country"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1960s to 1998",
+        "title": "Conflict and peace",
+        "photo": "cork-saint-finbarrs-altar",
+        "passages": [
+          {
+            "text": "Several thousand people were killed in Northern Ireland, in a conflict between those who wanted a united Ireland, most of them Catholic, and those who wanted to stay British, most of them Protestant.",
+            "sources": [
+              "ct-northern-ireland"
+            ]
+          },
+          {
+            "text": "Churches worked for peace. The Good Friday Agreement of 1998 ended most of the violence.",
+            "sources": [
+              "wcc-ireland-country",
+              "ct-northern-ireland"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1990s to today",
+        "title": "Truth and loss of trust",
+        "photo": "tuam-cathedral-nave",
+        "passages": [
+          {
+            "text": "It came out that priests and members of religious orders had abused children, and that church leaders had often failed to act. In 2010 Pope Benedict XVI wrote to Irish Catholics of his shame and dismay. In 2018 Pope Francis, in Dublin, called it a “grave scandal”.",
+            "sources": [
+              "vatican-ireland-letter",
+              "vatican-dublin-2018"
+            ]
+          },
+          {
+            "text": "As many Irish people walked away, others arrived. Migrants have brought new life to Methodist, evangelical and other churches.",
+            "sources": [
+              "ef-ireland-2025",
+              "wcc-ireland-methodist",
+              "ct-ireland-2007"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Patrick",
+        "years": "5th century",
+        "text": "Taken to Ireland as a slave, he came back as its best known missionary.",
+        "source": "ct-patrick-1998"
+      },
+      {
+        "name": "Columbanus",
+        "years": "543–613",
+        "text": "A monk who founded monasteries in Europe, and died in Italy.",
+        "source": "ct-columbanus"
+      },
+      {
+        "name": "Oliver Plunkett",
+        "years": "Archbishop of Armagh",
+        "text": "A martyr of the years of persecution, now a saint.",
+        "source": "vatican-ireland-letter"
+      }
+    ]
+  }
+}

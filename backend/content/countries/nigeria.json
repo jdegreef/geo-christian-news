@@ -106,6 +106,52 @@
       "other_names": ["Nigerian", "Nigerians"],
       "headline": "Nigeria has 93 million Christians, and even more Muslims",
       "summary": "It has the world’s sixth-largest Christian population and fifth-largest Muslim population. No other country is in the top ten for both.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Churches range from Catholic and Anglican to Pentecostal and African-founded. Catholics, older Protestant churches, Pentecostals and African-founded churches work together in the Christian Association of Nigeria.",
+          "sources": [
+            "pew-pentecostal-nigeria"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Nigeria had about 93 million Christians in 2020, up 25% in ten years. The number of Muslims grew faster, so the Christian share fell a little, to 43.4%. It is projected to be 31.6% in 2070.",
+          "sources": [
+            "pew-nigeria",
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Of the 4,849 Christians that Open Doors recorded as killed for their faith worldwide in a year, 3,490 were in Nigeria.",
+          "sources": [
+            "open-doors-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "About 3.5 million people were displaced inside the country in 2025.",
+          "sources": [
+            "unhcr-global-2025"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Nigeria sends missionaries as well as receiving them: about 15,600, by its own agencies’ count.",
+          "sources": [
+            "missio-nexus"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Most Nigerians, 83%, would like or would not mind a neighbour of another religion.",
+          "sources": [
+            "afrobarometer-nigeria"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1515",

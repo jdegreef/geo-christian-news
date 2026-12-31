@@ -106,16 +106,15 @@ test('a photo essay tells its story in order and opens a picture on the whole sc
 	expect((await page.goto('/photo-essays/atlantis'))?.status()).toBe(404);
 });
 
-test('search engines may list the finished countries and nothing else', async ({
-	page,
-	request
-}) => {
+test('search engines may list the finished pages and nothing else', async ({ page, request }) => {
 	const site = 'https://church.observer';
 	const sitemap = await (await request.get('/sitemap.xml')).text();
 	const listed = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((found) => found[1]);
-	// The home page, About, and two pages for each of the first 15 countries.
-	expect(listed).toHaveLength(32);
-	expect(listed).toEqual(expect.arrayContaining([`${site}/`, `${site}/about`]));
+	// The home page, About, two pages for each of the first 15 countries, 10 guides and
+	// 20 articles, and the three lists that lead to them.
+	expect(listed).toHaveLength(65);
+	const open = ['', 'about', 'guides', 'guides/orthodox', 'articles', 'great-churches'];
+	expect(listed).toEqual(expect.arrayContaining(open.map((path) => `${site}/${path}`)));
 	for (const address of listed) {
 		const html = await (await request.get(new URL(address).pathname)).text();
 		expect(html, address).not.toContain('name="robots"');
@@ -141,17 +140,17 @@ test('search engines may list the finished countries and nothing else', async ({
 	];
 	const tools = ['ask', 'follow', 'church-map?c=kenya', 'report'];
 	const read = [
-		'guides',
-		'guides/orthodox',
+		'guides/lutheran',
 		'guides/the-church-in-china',
-		'articles',
 		'articles/frumentius',
+		'mission-organizations',
+		'cities',
 		'topics'
 	];
 	const learn = ['learn', 'learn/thirty-days', 'learn/thirty-days/1', 'learn/one-church/print'];
 	const kit = ['glossary', 'learn/paths/families', 'learn/one-church/kit'];
 	const play = ['learn/reading', 'learn/quizzes/who-am-i', 'learn/family/word-search'];
-	const stories = ['family-tree', 'guides/great-revivals'];
+	const stories = ['family-tree', 'photo-essays'];
 	const more = [...lists, ...tools, ...read, ...learn, ...kit, ...play, ...stories];
 	for (const path of [...hidden.map((name) => `countries/${name}`), ...more]) {
 		await page.goto(`/${path}`);
@@ -177,7 +176,7 @@ test('a newcomer reads the first guide, checks a source and goes on to a traditi
 	await page.goto('/');
 	await page.getByRole('link', { name: 'Read the guide' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText(/New here/);
-	await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+	await expect(page.locator('meta[name=robots]')).toHaveCount(0);
 	await page.locator('#part-0 sup a').first().click();
 	await expect(page).toHaveURL(/#ref-1$/);
 	await expect(page.locator('#ref-1 a')).toHaveAttribute('href', /^https:/);
@@ -509,13 +508,7 @@ test('a reader finds a country in the prayer calendar and opens its day', async 
 });
 
 test('a reader goes from a list of great churches to one of them and back', async ({ page }) => {
-	for (const path of [
-		'/cities',
-		'/great-churches',
-		'/sundays',
-		'/mission-organizations',
-		'/guides/mission-trips'
-	]) {
+	for (const path of ['/cities', '/sundays', '/mission-organizations']) {
 		await page.goto(path);
 		await expect(page.locator('meta[name=robots]'), path).toHaveAttribute('content', 'noindex');
 	}
@@ -986,7 +979,9 @@ for (const { code, name, unchecked } of [
 		await menu.locator('summary').click();
 		await menu.getByRole('link', { name }).click();
 		await expect(page).toHaveURL(new RegExp(`/${code}/?$`));
-		expect(await (await request.get('/sitemap.xml')).text()).not.toContain(`/${code}`);
+		expect(await (await request.get('/sitemap.xml')).text()).not.toMatch(
+			new RegExp(`church\\.observer/${code}[/<]`)
+		);
 	});
 
 	test(`no link on the main ${name} pages leads to an empty or missing page`, async ({

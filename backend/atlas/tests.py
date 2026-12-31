@@ -94,6 +94,23 @@ class ContentTests(TestCase):
         then = "philippines india south-korea mexico egypt italy south-africa"
         self.assertEqual(self.finished_countries(), {*first.split(), *then.split()})
 
+    def test_search_engines_may_list_only_the_guides_and_articles_the_owner_opened(self):
+        guides = (
+            "new-here catholic orthodox oriental-orthodox catholic-and-protestant "
+            "women-who-shaped-the-church martyrs-and-witnesses great-revivals "
+            "diaspora-churches mission-trips"
+        )
+        articles = (
+            "augustine-of-hippo athanasius-of-alexandria council-of-nicaea east-west-schism "
+            "francis-of-assisi catherine-of-siena lalibela the-reformation martin-luther "
+            "john-calvin william-tyndale matteo-ricci john-wesley william-carey "
+            "samuel-ajayi-crowther sojourner-truth pandita-ramabai azusa-street-revival "
+            "albert-luthuli desmond-tutu"
+        )
+        for path, opened in (("guides", guides), ("articles", articles)):
+            cards = self.client.get(f"/api/{path}/").json()
+            self.assertEqual({c["key"] for c in cards if c["finished"]}, set(opened.split()), path)
+
     def test_a_page_is_unfinished_until_its_file_says_otherwise(self):
         before = self.finished_countries()
         command = load_content.Command()
@@ -239,7 +256,7 @@ class ContentTests(TestCase):
     def test_every_line_of_a_history_page_has_a_source(self):
         countries = self.client.get("/api/countries/").json()
         written = [c for c in countries if c["has_history_page"]]
-        self.assertEqual(len(written), 35)
+        self.assertEqual(len(written), 55)
         for country in written:
             body = self.client.get(f"/api/countries/{country['slug']}/history/").json()
             self.assertIs(body["finished"], country["finished"])
@@ -344,7 +361,6 @@ class ContentTests(TestCase):
         self.assertEqual({c["kind"] for c in cards}, set(Guide.Kind.values))
         for card in cards:
             with self.subTest(guide=card["key"]):
-                self.assertIs(card["finished"], False)
                 body = self.client.get(f"/api/guides/{card['key']}/").json()
                 self.assertTrue(body["title"] and body["summary"] and body["sections"])
                 for section in body["sections"]:
@@ -498,7 +514,6 @@ class ContentTests(TestCase):
         self.assertEqual({c["kind"] for c in cards}, set(Article.Kind.values))
         for card in cards:
             with self.subTest(article=card["key"]):
-                self.assertIs(card["finished"], False)
                 body = self.client.get(f"/api/articles/{card['key']}/").json()
                 self.assertGreaterEqual(len(body["facts"]), 3)
                 self.assertTrue(body["sections"])
