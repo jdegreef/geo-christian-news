@@ -363,7 +363,8 @@ test('the footer lists the rest of the site, and the menu shows which section a 
 	for (const [link, section] of [
 		['Facts for Sunday', 'Numbers'],
 		['On this day', 'News'],
-		['The family tree of the churches', 'Learn']
+		['The family tree of the churches', 'Learn'],
+		['Infographics and drawings', 'Learn']
 	]) {
 		await footer.getByRole('link', { name: link }).click();
 		await expect(menu.locator('[aria-current=page]')).toHaveText(section);
