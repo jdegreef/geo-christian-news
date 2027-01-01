@@ -80,6 +80,55 @@
       ],
       "headline": "A thousand years of Nubian Christianity, and a church in the middle of war",
       "summary": "Christian kingdoms once lined the Nile in Sudan. Christians are now a small minority, and since 2023 they have shared in the suffering of a terrible war. In Khartoum some churches are opening their doors again.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church and the Church of Sudan, which is Anglican, both have long roots here. The Africa Inland Church is among the others.",
+          "sources": [
+            "dacb-sudan",
+            "ens-khartoum"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Counts are far apart. Pew puts Christians at 0.5% of the people in 2020, and projects 0.3% in 2070. Open Doors says 2.2 million, or 4.3%.",
+          "sources": [
+            "pew-composition",
+            "pew-projections",
+            "od-sudan"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "War has torn the country since 2023. Nearly 14 million people have had to leave their homes, and about two-thirds of the people needed help in 2026.",
+          "sources": [
+            "rns-sudan-2026",
+            "ens-khartoum"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "At least 150 churches have been damaged or attacked. Mosques have been damaged too.",
+          "sources": [
+            "ens-khartoum",
+            "aljazeera-khartoum"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "All Saints Cathedral in Khartoum, once used as a base by fighters, holds services again for a small congregation.",
+          "sources": [
+            "ens-khartoum"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In April 2026 more than 5,000 Christians gathered in Omdurman, on the site of a church that was bombed in 2023.",
+          "sources": [
+            "rns-sudan-2026"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "About 543–580",
