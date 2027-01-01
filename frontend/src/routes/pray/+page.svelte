@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Cite from '#lib/Cite.svelte';
 	import CopyButton from '#lib/CopyButton.svelte';
 	import EmailSignup from '#lib/EmailSignup.svelte';
 	import PageHead from '#lib/PageHead.svelte';
@@ -6,16 +7,46 @@
 	import PlaceMap from '#lib/PlaceMap.svelte';
 	import PrayerWeek from '#lib/PrayerWeek.svelte';
 	import { dayName, isoDay, localDay, longDay, weekdayOf } from '#lib/dates.svelte.ts';
+	import { MEASURES } from '#lib/measures.ts';
+	import { percent } from '#lib/numbers.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
 	import { prayerOn } from '#lib/prayer.ts';
+	import { numbered } from '#lib/references.ts';
+	import References from '#lib/References.svelte';
 	import { PHOTOS } from '#lib/site.ts';
+	import type { Figure } from '#lib/types.ts';
 
 	let { data, form } = $props();
 	const today = localDay(() => data.today);
 	const turn = $derived(prayerOn(data.days, data.chosen ?? today.current, data.today));
 	const next = $derived(
 		turn ? data.days.filter(({ day }) => day > turn.day && day <= turn.day + 6) : []
+	);
+	const background = $derived(turn?.background ?? []);
+	const points = $derived(turn?.points ?? []);
+	const figures = $derived(turn?.figures ?? []);
+	const references = $derived(
+		numbered([...background.flatMap(({ sources }) => sources), ...figures.map((f) => f.source)])
+	);
+	/** A figure as readers see it, and what it counts. */
+	const shown = ({ measure, value, year }: Figure) => {
+		const when = { year: String(year) };
+		if (measure === 'population') return [MEASURES.population.show(value), m.population(when)];
+		if (measure === 'pressure') return [String(value), m.pressure_score(when)];
+		return [
+			percent(value),
+			measure === 'poverty' ? m.poverty_share(when) : m.christian_share(when)
+		];
+	};
+	const copied = $derived(
+		turn &&
+			[
+				m.pray_today_for({ name: turn.in_sentence }),
+				turn.title,
+				turn.text,
+				...(points.length ? ['', m.pray_points(), ...points.map((p) => `• ${p}`)] : [])
+			].join('\n')
 	);
 	const isToday = $derived(data.chosen === undefined || data.chosen === today.current);
 </script>
@@ -38,10 +69,10 @@
 		<h2>{turn.title}</h2>
 		<p class="text">{turn.text}</p>
 		<div class="actions">
-			<CopyButton
-				text={`${m.pray_today_for({ name: turn.in_sentence })}\n${turn.title}\n${turn.text}`}
-				label={m.pray_copy()}
-			/>
+			<CopyButton text={copied ?? ''} label={m.pray_copy()} />
+			{#if points.length}
+				<a class="btn" href="#behind">{m.pray_behind_link()}</a>
+			{/if}
 			{#if turn.has_page}
 				<a class="btn" href={localizeHref(`/countries/${turn.slug}`)}>
 					{m.about_country({ name: turn.in_sentence })}
@@ -69,6 +100,43 @@
 			</div>
 		</section>
 	{/if}
+{/if}
+
+{#if turn && points.length}
+	<section class="section" id="behind">
+		<div class="behind col">
+			<div>
+				<h2>{m.pray_background()}</h2>
+				{#each background as { text, sources } (text)}
+					<p>{text}<Cite {sources} {references} /></p>
+				{/each}
+			</div>
+			<div class="card points">
+				<h2>{m.pray_points()}</h2>
+				<ul>
+					{#each points as point (point)}
+						<li>{point}</li>
+					{/each}
+				</ul>
+			</div>
+			{#if figures.length}
+				<div class="wide">
+					<h2>{m.pray_figures()}</h2>
+					{#if figures.length > 1}<p class="small muted">{m.pray_figures_note()}</p>{/if}
+					<dl>
+						{#each figures as figure (figure.measure)}
+							{const [value, label] = $derived(shown(figure))}
+							<div>
+								<dt>{value}</dt>
+								<dd>{label}<Cite sources={[figure.source]} {references} /></dd>
+							</div>
+						{/each}
+					</dl>
+				</div>
+			{/if}
+			<div class="wide"><References {references} /></div>
+		</div>
+	</section>
 {/if}
 
 {#if data.email.open}
@@ -159,6 +227,48 @@
 		align-items: center;
 		gap: 0.75rem;
 		margin-block-start: 1.5rem;
+	}
+	.behind {
+		display: grid;
+		gap: 2rem 3rem;
+	}
+	@media (min-width: 768px) {
+		.behind {
+			grid-template-columns: 3fr 2fr;
+			align-items: start;
+		}
+		.wide {
+			grid-column: 1 / -1;
+		}
+	}
+	.behind p {
+		max-width: 60ch;
+		margin-block-start: 0.9rem;
+	}
+	.points {
+		padding: 1.5rem;
+	}
+	.points ul {
+		margin-block-start: 0.75rem;
+		padding-inline-start: 1.2rem;
+		list-style: disc;
+	}
+	.points li {
+		padding-block: 0.3rem;
+	}
+	.behind dl {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(11rem, 100%), 1fr));
+		gap: 1.25rem 2rem;
+		margin-block-start: 0.9rem;
+	}
+	dt {
+		font: 600 1.75rem / 1.2 var(--font-display);
+	}
+	dd {
+		margin: 0;
+		color: var(--muted);
+		font-size: var(--fs-small);
 	}
 	.next {
 		display: grid;

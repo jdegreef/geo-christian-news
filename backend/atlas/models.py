@@ -917,6 +917,7 @@ class DayPrayer(models.Model):
     )
     title = models.CharField(max_length=120)
     text = models.TextField()
+    points = models.JSONField(default=list, help_text="A list of short things to pray for.")
 
     class Meta:
         ordering = ["place"]
@@ -929,6 +930,27 @@ class DayPrayer(models.Model):
 
     def __str__(self):
         return f"{self.name}: {self.title}"
+
+
+class PrayerBackground(models.Model):
+    """A sourced line that tells readers why a country's day prayer asks what it asks."""
+
+    prayer = models.ForeignKey(DayPrayer, on_delete=models.CASCADE, related_name="background")
+    order = models.PositiveSmallIntegerField()
+    text = models.TextField()
+    source = models.ForeignKey(Source, on_delete=models.PROTECT, related_name="prayer_lines")
+    also = models.ManyToManyField(Source, blank=True, related_name="also_prayer_lines")
+
+    class Meta:
+        ordering = ["order"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["prayer", "order"], name="one_background_line_per_place"
+            )
+        ]
+
+    def __str__(self):
+        return self.text[:60]
 
 
 class ChildrensPage(models.Model):

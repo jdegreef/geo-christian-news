@@ -106,7 +106,7 @@ test('a photo essay tells its story in order and opens a picture on the whole sc
 	expect((await page.goto('/photo-essays/atlantis'))?.status()).toBe(404);
 });
 
-test('search engines may list the finished pages and nothing else', async ({ page, request }) => {
+test('search engines may list the finished pages', async ({ request }) => {
 	const site = 'https://church.observer';
 	const sitemap = await (await request.get('/sitemap.xml')).text();
 	const listed = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((found) => found[1]);
@@ -120,6 +120,10 @@ test('search engines may list the finished pages and nothing else', async ({ pag
 		expect(html, address).not.toContain('name="robots"');
 		expect(html, address).toContain(`rel="canonical" href="${address}"`);
 	}
+});
+
+// Apart from the test above, because the two together can outlast one test's 30 seconds.
+test('search engines may list nothing but the finished pages', async ({ page, request }) => {
 	const hidden = [
 		'uganda',
 		'uganda/history',
@@ -484,6 +488,24 @@ test('the prayer of the day follows the reader’s own calendar, and moves on to
 	await page.goto('/pray');
 	await expect(page.getByText(`${weekday}, today`).first()).toBeVisible();
 	await expect(title).toHaveText(next!);
+});
+
+test('each day’s prayer has its background, figures and points to pray for', async ({ page }) => {
+	// Cameroon is the last in the round.
+	await page.goto('/pray?day=2027-07-18');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pray for Cameroon');
+	await page.getByRole('link', { name: 'Why we pray' }).click();
+	await expect(page.getByRole('heading', { name: 'Background' })).toBeInViewport();
+	expect(await page.locator('.points li').count()).toBeGreaterThan(2);
+	await expect(page.locator('#behind dt')).toHaveCount(4);
+	// Every line leads to its source.
+	const cited = await page
+		.locator('#behind sup a')
+		.evaluateAll((all) =>
+			all.map((a) => document.querySelector(a.getAttribute('href')!)?.querySelector('a')?.href)
+		);
+	expect(cited.length).toBeGreaterThan(4);
+	for (const url of cited) expect(url).toMatch(/^https:/);
 });
 
 test('a reader finds a country in the prayer calendar and opens its day', async ({ page }) => {

@@ -14,7 +14,7 @@
   "open-doors-2026": {
     "title": "World Watch List 2026",
     "publisher": "Open Doors",
-    "url": "https://www.opendoors.org/research-reports/wwl-documentation/WWL2026-Compilation-of-main-documents.pdf",
+    "url": "https://cdn.sanity.io/files/c61knduu/production/08e9a3cf993911c87ea5e7526ec7ce077f79a7ff.pdf",
     "terms": "Free to distribute with credit to Open Doors International."
   },
   "missio-nexus": {
@@ -11895,6 +11895,1314 @@
     "title": "The Christian building at Dura-Europos",
     "publisher": "Yale University Art Gallery",
     "url": "https://duraeuropos.artgallery.yale.edu/christian-building",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-equatorial-guinea-country": {
+    "title": "Equatorial Guinea",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/equatorial-guinea",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-oman": {
+    "title": "Does Oman’s Ban on Evangelism Increase Its Religious Liberty? (October 2025)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/10/oman-religious-liberty-evangelism-ban-open-doors/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-oman": {
+    "title": "Golden Jubilee opens at Oman’s first Catholic church (November 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-11/oman-golden-jubilee-saints-peter-paul-catholic-church.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-hungary-country": {
+    "title": "Hungary",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/hungary",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-barbados-country": {
+    "title": "Barbados",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/barbados",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "uscirf-kyrgyzstan": {
+    "title": "Kyrgyzstan, 2026 Annual Report",
+    "publisher": "United States Commission on International Religious Freedom",
+    "url": "https://www.ecoi.net/en/file/local/2137793/USCIRF+2026+Annual+Report+Kyrgyzstan.pdf",
+    "terms": "US government work, public domain. Cited and linked."
+  },
+  "od-kyrgyzstan": {
+    "title": "Kyrgyzstan, country dossier (2026)",
+    "publisher": "Open Doors",
+    "url": "https://www.opendoors.org.za/wp-content/uploads/2025/12/40-kyrgyzstan-country-dossier-odi-2026.pdf",
+    "terms": "Copyright. We state facts in our own words with credit to Open Doors International and a link."
+  },
+  "vn-kyrgyzstan": {
+    "title": "Kyrgyzstan Jesuit: ‘If the Holy Father can do it, we all can do it’ (September 2022)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2022-09/apostolic-journey-kazakhstan-jesuit-father-corcoran.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-switzerland-country": {
+    "title": "Switzerland",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/switzerland",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-solomon-islands-country": {
+    "title": "Solomon Islands",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/solomon-islands",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "unhcr-chad": {
+    "title": "Chad: refugees from Sudan (August 2026)",
+    "publisher": "UN Refugee Agency",
+    "url": "https://data.unhcr.org/ar/documents/details/123657",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "aj-chad": {
+    "title": "More than 55,000 Sudanese refugees flee to Chad as UN calls for funding (September 2026)",
+    "publisher": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/9/25/more-than-55000-sudanese-refugees-flee-to-chad-as-un-calls-for-funding",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-burkina-faso-chad": {
+    "title": "Prayer cycle: Burkina Faso, Chad, Mali, Mauritania, Niger",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/burkina-faso-chad-mali-mauritania-niger",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-serbia-country": {
+    "title": "Serbia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/serbia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-the-balkans-albania": {
+    "title": "Prayer cycle: The Balkans - Albania, Bosnia and Herzegovina, Croatia, Kosovo, Montenegro, North Macedonia, Serbia, Slovenia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/the-balkans-albania-bosnia-and-herzegovina-croatia-kosovo-montenegro-north-macedonia-serbia-slovenia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-honduras": {
+    "title": "Pope mourns killing of environmental activist in Honduras (September 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2024-09/pope-angelus-honduras-enviornmental-activist-juan-antonio-lopez.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-belize-guatemala-honduras": {
+    "title": "Prayer cycle: Belize, Guatemala, Honduras, Mexico",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/belize-guatemala-honduras-mexico",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-mozambique-un": {
+    "title": "Mozambique Bishop appeals for solidarity after church set on fire by jihadists (May 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-05/mozambique-church-set-on-fire-by-jihadists.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-mozambique-bishops": {
+    "title": "Mozambican Bishops demand end to conflict in Cabo Delgado (December 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-bishops-appeal-cabo-delgado-violence.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-mozambique-country": {
+    "title": "Mozambique",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/mozambique",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-togo-country": {
+    "title": "Togo",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/togo",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "irf-maldives": {
+    "title": "Maldives, 2018 Report on International Religious Freedom",
+    "publisher": "U.S. Department of State",
+    "url": "https://www.ecoi.net/en/document/2011129.html",
+    "terms": "US government work, public domain. Cited and linked."
+  },
+  "irf-maldives-2023": {
+    "title": "Maldives, 2023 Report on International Religious Freedom",
+    "publisher": "U.S. Department of State",
+    "url": "https://www.ecoi.net/en/document/2111916.html",
+    "terms": "US government work, public domain. Cited and linked."
+  },
+  "od-maldives": {
+    "title": "Maldives, advocacy dossier (2025)",
+    "publisher": "Open Doors",
+    "url": "https://opendoors.org/persecution/reports/Maldives-Media_Advocacy_Dossier-ODI-2025.pdf",
+    "terms": "Copyright. We state facts in our own words with credit to Open Doors International and a link."
+  },
+  "stl-bible": {
+    "title": "The New Testament, Kwéyòl version (October 1999)",
+    "publisher": "Government of Saint Lucia",
+    "url": "https://archive.stlucia.gov.lc/pr1999/the_new_testament_kweyol_version.htm",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "pew-palau": {
+    "title": "Palau National Marine Sanctuary goes into effect (January 2020)",
+    "publisher": "The Pew Charitable Trusts",
+    "url": "https://www.pew.org/en/research-and-analysis/articles/2020/01/01/palau-national-marine-sanctuary-goes-into-effect",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "npr-palau": {
+    "title": "In Palau, residents are divided on easing fishing restrictions (August 2024)",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2024/08/25/nx-s1-5071209/in-palau-residents-are-divided-on-easing-fishing-restrictions",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-qatar": {
+    "title": "Catholics celebrate Mass at Qatar’s first Christian place of worship (January 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2024-01/qatar-catholic-mass-our-lady-rosary-bishop-berardi.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-qatar": {
+    "title": "World Cup Showcases Christian Athletes and Actions in Qatar (December 2022)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2022/12/world-cup-christians-argentina-messi-france-qatar-2022/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-gulf-2026": {
+    "title": "Apostolic Vicar calls for prayer after Gulf explosions (February 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-02/apostolic-vicar-northern-arabia-explosions-bahrein-qatar-kuwait.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-benin-country": {
+    "title": "Benin",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/benin",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-benin-ivory-coast": {
+    "title": "Prayer cycle: Benin, Ivory Coast, Togo",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/benin-ivory-coast-togo",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-monaco": {
+    "title": "Pope Leo XIV begins his visit to Principality of Monaco (March 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2026-03/pope-leo-xiv-apostolic-visit-principality-monaco.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-uruguay-country": {
+    "title": "Uruguay",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/uruguay",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-angola-country": {
+    "title": "Angola",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/angola",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-panama-country": {
+    "title": "Panama",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/panama",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-costa-rica-el": {
+    "title": "Prayer cycle: Costa Rica, El Salvador, Nicaragua, Panama",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/costa-rica-el-salvador-nicaragua-panama",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-car": {
+    "title": "Central African Republic Bishops: Peace is a right, not a luxury (January 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-01/central-african-republic-bishops-message-peace-politics-africa.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-cameroon-central-african": {
+    "title": "Prayer cycle: Cameroon, Central African Republic, Equatorial Guinea",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/cameroon-central-african-republic-equatorial-guinea",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-norway-country": {
+    "title": "Norway",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/norway",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-morocco": {
+    "title": "Morocco faces challenge of rebuilding after devastating earthquake (October 2023)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/world/news/2023-10/morocco-earthquake-rebuilding-north-africa.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-morocco": {
+    "title": "Shaken Yet Stirred: Turkish Christians Advise Moroccan Church on Earthquake Aid (September 2023)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2023/september/morocco-earthquake-turkish-christians-church-unity.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-tangier": {
+    "title": "Church in Morocco assists migrants returning from Ceuta (August 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-08/the-church-in-morocco-assists-migrants-returning-from-ceuta.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-kiribati-country": {
+    "title": "Kiribati",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/kiribati",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-oceania": {
+    "title": "Prayer cycle: Oceania",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/oceania",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "un-beryl": {
+    "title": "After Hurricane Beryl in the Caribbean",
+    "publisher": "United Nations Caribbean",
+    "url": "https://caribbean.un.org/en/node/274890",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-iraq-kurdistan": {
+    "title": "‘It’s not our war, but we’re targeted anyway’: Bombs fall on Iraqi Kurdistan (March 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-03/iran-conflict-iraqi-kurdistan-erbil-ankawa-dilan-adamat.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-iraq-sako": {
+    "title": "Iraq’s Patriarch Sako: ‘War is not the solution’ (March 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-03/cardinal-sako-iraq-iran-war-not-the-solution.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-mosul": {
+    "title": "Iraq: Few Christian families have returned to Mosul after 10 years (June 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2024-06/iraq-christian-families-refuse-return-mosul-isis.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-ivory": {
+    "title": "Ivory Coast (Cote d’Ivoire)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/ivory-coast-cote-divoire",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-ivory": {
+    "title": "Cote d’Ivoire: Church spearheads initiative for a peaceful election (September 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2025-09/cote-d-ivoire-church-spearheads-initiatives-for-a-peaceful-elec.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-bolivia-country": {
+    "title": "Bolivia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/bolivia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-brunei": {
+    "title": "Cardinal Sim: Brunei Church has something to share with older Churches (December 2020)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2020-12/brunei-church-sim-interview-periphery-migrants-muslim-dialogue.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-monaco-church": {
+    "title": "Church in Monaco awaits Pope Leo with joy (February 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2026-02/church-in-monaco-awaits-pope-leo-with-joy.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-monaco-mass": {
+    "title": "Pope at Mass in Monaco: ‘You are called to bear witness to living in peace’ (March 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2026-03/pope-leo-xiv-at-mass-in-monaco-28-march-2026.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "delfino-costa-rica": {
+    "title": "Costa Rica registró 873 homicidios en 2025 (in Spanish)",
+    "publisher": "Delfino",
+    "url": "https://www.delfino.cr/2026/01/costa-rica-registro-873-homicidios-en-2025-el-tercer-ano-mas-violento-de-la-historia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "la-republica-costa-rica": {
+    "title": "Costa Rica supera los 500 homicidios en siete meses (2025, in Spanish)",
+    "publisher": "La República",
+    "url": "https://www.larepublica.net/noticia/costa-rica-supera-los-500-homicidios-en-siete-meses-y-se-encamina-a-otro-ano-de-violencia-record",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "unhcr-costarica": {
+    "title": "Costa Rica, Annual Results Report 2025",
+    "publisher": "UN Refugee Agency",
+    "url": "https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-costa-rica.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-bahrain": {
+    "title": "Bahrain inaugurates Cathedral of Mary Queen of Arabia (November 2021)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2021-11/bahrein-inaugurates-cathedral-of-mary-queen-of-arabia.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-algeria-libya-morocco": {
+    "title": "Prayer cycle: Algeria, Libya, Morocco, Western Sahara, Tunisia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/algeria-libya-morocco-western-sahara-tunisia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-tunisia": {
+    "title": "Tunisia Church Tries to Hold Steady (April 2025)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/04/tunisia-chrisitan-migrant-kais-saied-authoritarian/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-estonia-country": {
+    "title": "Estonia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/estonia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-myanmar-bo": {
+    "title": "Cardinal Bo: Myanmar forgotten by world, but not by God (February 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-02/myanmar-cardinal-bo-osservatore-romano1.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-myanmar": {
+    "title": "Myanmar’s Christians: As Our Churches Burn and People Flee, We Need the US’s Help (September 2023)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2023/09/myanmar-chin-coup-burma-christian-persecution/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-loikaw": {
+    "title": "Myanmar Catholics celebrate return of Loikaw Cathedral (June 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-06/myanmar-the-return-of-the-cathedral-in-loikaw-to-the-church.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-tonga-country": {
+    "title": "Tonga",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/tonga",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-austria-country": {
+    "title": "Austria",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/austria",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-taiwan-country": {
+    "title": "Taiwan",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/taiwan",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-sri-lanka-country": {
+    "title": "Sri Lanka",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/sri-lanka",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-belarus": {
+    "title": "Belarus: Catholic priest charged for treason (November 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2024-11/belarus-catholic-priest-trial-treason-detention.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-belarus-moldova-russia": {
+    "title": "Prayer cycle: Belarus, Moldova, Russia, Ukraine",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/belarus-moldova-russia-ukraine",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-botswana-country": {
+    "title": "Botswana",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/botswana",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-botswana-zimbabwe": {
+    "title": "Prayer cycle: Botswana, Zimbabwe",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/botswana-zimbabwe",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "guampedia-suicide": {
+    "title": "Suicide in Micronesia",
+    "publisher": "Guampedia",
+    "url": "https://www.guampedia.com/contemporary-guam-suicide-in-micronesia/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "kuam-micronesia": {
+    "title": "FSM church leaders develop three-year strategic plan (2015)",
+    "publisher": "KUAM News",
+    "url": "https://www.kuam.com/story/28417247/fsm-church-leaders-develop-three-year-strategic-plan",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-latvia-country": {
+    "title": "Latvia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/latvia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-lesotho-country": {
+    "title": "Lesotho",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/lesotho",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-jordan-country": {
+    "title": "Jordan",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/jordan",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-albania-country": {
+    "title": "Albania",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/albania",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-cyprus-country": {
+    "title": "Cyprus",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/cyprus",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-dominica-country": {
+    "title": "Dominica",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/dominica",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-the-caribbean": {
+    "title": "Prayer cycle: The Caribbean",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/the-caribbean",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "issup-seychelles": {
+    "title": "Why Seychelles has the world’s worst heroin problem",
+    "publisher": "International Society of Substance Use Professionals",
+    "url": "https://www.issup.net/node/6510",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "afro-seychelles": {
+    "title": "Seychellois losing confidence in anti-drug efforts (2025)",
+    "publisher": "Afrobarometer",
+    "url": "https://www.afrobarometer.org/publication/ad1061-seychellois-losing-confidence-in-anti-drug-efforts-see-government-action-as-a-top-priority/",
+    "terms": "Copyright Afrobarometer; its policy asks for credit and does not address commercial use. We quote single figures with credit and do not use the datasets."
+  },
+  "wcc-malta-country": {
+    "title": "Malta",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/malta",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "jns-israel": {
+    "title": "Israel’s Christian population approaches 185,000 (December 2025)",
+    "publisher": "Jewish News Syndicate",
+    "url": "https://www.jns.org/israels-christian-population-approaches-185000/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-egypt-israel-jordan": {
+    "title": "Prayer cycle: Egypt, Israel, Jordan, Lebanon, Palestine",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/egypt-israel-jordan-lebanon-palestine",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-paraguay-country": {
+    "title": "Paraguay",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/paraguay",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-argentina-paraguay-uruguay": {
+    "title": "Prayer cycle: Argentina, Paraguay, Uruguay",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/argentina-paraguay-uruguay",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-iceland-country": {
+    "title": "Iceland",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/iceland",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-hongkong": {
+    "title": "Pastors Press on After 46,000 Churchgoers Leave Hong Kong (May 2025)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/05/hong-kong-church-exodus-pastors-stay/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-antigua-and-barbuda-country": {
+    "title": "Antigua and Barbuda",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/antigua-and-barbuda",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-mali": {
+    "title": "Mali: Bishops meet to discern and strengthen the mission of the Church (January 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2026-01/mali-bishops-meet-to-discern-and-strengthen-the-mission-of-the.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-mali-bamako": {
+    "title": "Mali: Islamisten blockieren die Hauptstadt (November 2025, in German)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/de/welt/news/2025-11/mali-islamisten-bamako-blockade-treibstoff-politik-putsch-armee.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-mali-meals": {
+    "title": "Mali: 300 meals provided daily throughout Ramadan and Lent (March 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/world/news/2025-03/meals-in-mali-become-means-of-solidarity-for-christians-muslims.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-laos-country": {
+    "title": "Laos",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/laos",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-nepal-country": {
+    "title": "Nepal",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/nepal",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-croatia-country": {
+    "title": "Croatia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/croatia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-djibouti": {
+    "title": "The Catholic Church’s presence in Djibouti (December 2021)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2021-12/the-catholic-church-s-presence-in-djibouti.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-djibouti-somalia": {
+    "title": "Prayer cycle: Djibouti, Somalia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/djibouti-somalia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-kuwait": {
+    "title": "Kuwait: Cardinal Parolin to elevate Our Lady of Arabia to Minor Basilica (January 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2026-01/cardinal-pietro-parolin-kuwait-our-lady-arabia-minor-basilica.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-kuwait-parolin": {
+    "title": "‘Truly historic’: Kuwait’s first church elevated to Minor Basilica (January 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2026-01/kuwait-basilica-our-lady-of-arabia-cardinal-parolin-desert.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-finland-country": {
+    "title": "Finland",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/finland",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "theprint-ecuador": {
+    "title": "Murders in Ecuador jump 30% in 2025",
+    "publisher": "ThePrint",
+    "url": "https://theprint.in/world/murders-in-ecuador-jump-30-in-2025/2832371",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "rio-times-ecuador": {
+    "title": "Ecuador’s crackdown didn’t stop a 30% rise in killings",
+    "publisher": "The Rio Times",
+    "url": "https://www.riotimesonline.com/ecuadors-crackdown-didnt-stop-a-30-rise-in-killings/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-malaysia-country": {
+    "title": "Malaysia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/malaysia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-southsudan": {
+    "title": "As humanitarian crises mount, Sudan and South Sudan church leaders urge sustained global attention",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/as-humanitarian-crises-mount-sudan-and-south-sudan-church-leaders-urge-sustained-global-attention",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-southsudan-war": {
+    "title": "As renewed fighting triggers fears of full-blown war, South Sudan churches flag threats to stabilizing peace pact",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/as-renewed-fighting-triggers-fears-of-full-blown-war-south-sudan-churches-flag-threats-to-stabilizing-peace-pact",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-southsudan-pray": {
+    "title": "Churches in South Sudan begin 70 days of peace prayers and fasting",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/churches-in-south-sudan-begin-70-days-of-peace-prayers-and-fasting",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-moldova": {
+    "title": "Moldova Welcomes 100K Ukraine Refugees, With Evangelicals Opening Doors (March 2022)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2022/march/ukraine-refugees-moldova-evangelical-aid-russia-war-eu.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-moldova": {
+    "title": "Caritas’ commitment to Ukrainian refugees in Moldova (April 2022)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2022-04/caritas-moldova-transnistria-ukraine-war-russia-refugees.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-nicaragua-exile": {
+    "title": "Nicaragua: Two more priests expelled and sent to Rome (August 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2024-08/nicaragua-two-more-priests-expelled-rome.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-nicaragua-elections": {
+    "title": "President Ortega of Nicaragua announces there will be ‘no more elections’ (July 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/world/news/2026-07/nicaragua-ortega-says-there-will-be-no-more-elections.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-nicaragua-seminary": {
+    "title": "Seminary in Nicaragua’s Diocese of Matagalpa seized (January 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2025-01/nicaragua-ortega-government-attack-on-the-catholic-church.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-thailand-country": {
+    "title": "Thailand",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/thailand",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "od-comoros": {
+    "title": "Comoros, country dossier (2026)",
+    "publisher": "Open Doors",
+    "url": "https://www.opendoors.org.za/wp-content/uploads/2025/12/43-comoros-country-dossier-odi-2026.pdf",
+    "terms": "Copyright. We state facts in our own words with credit to Open Doors International and a link."
+  },
+  "vn-guineabissau": {
+    "title": "Church consecrates Guinea-Bissau to the Immaculate Heart of Mary and calls for reconciliation (December 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2025-12/church-consecrates-guinea-bissau-to-the-immaculate-heart-of-mary.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-afghanistan": {
+    "title": "Over 1 million Afghan girls denied education since 2021 ban (April 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/world/news/2026-04/over-1-million-girls-in-afghanistan-denied-right-to-education.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-tuvalu-country": {
+    "title": "Tuvalu",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/tuvalu",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-lithuania-country": {
+    "title": "Lithuania",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/lithuania",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-capeverde": {
+    "title": "‘Believe in yourself’: Three nuns freeing victims of prostitution in Cape Verde (September 2022)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2022-09/sisters-project-cape-verde-freeing-women-prostitution.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-capeverde-diocese": {
+    "title": "Diocese of Santiago de Cabo Verde celebrates 491 years since its creation (January 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2024-01/diocese-of-santiago-de-cabo-verde-celebrates-491-years-since-its.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-azerbaijan-cpc": {
+    "title": "Azerbaijan Added to US List of Religious Freedom Offenders (January 2024)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2024/01/azerbaijan-religious-freedom-watch-list-cpc-uscirf-artsakh/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-afghanistan-kazakhstan-kyrgyzstan": {
+    "title": "Prayer cycle: Afghanistan, Kazakhstan, Kyrgyzstan, Mongolia, Tajikistan, Turkmenistan, Uzbekistan",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/afghanistan-kazakhstan-kyrgyzstan-mongolia-tajikistan-turkmenistan-uzbekistan",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-mauritania": {
+    "title": "Mauritania, la Diocesi di Nouakchott: 60 anni di speranza e servizio (December 2026, in Italian)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/mauritania-diocesi-nouakchott-vescovo-anniversario-60-anni.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-mauritania-boat": {
+    "title": "Over 200 migrants drown in boat sinking off Mauritania (December 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/world/news/2026-12/senegal-mauritania-migrant-boat-tragedy-europe-atlantic.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-macedonia": {
+    "title": "Pope brings message of peace, unity to North Macedonia (May 2019)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2019-05/pope-francis-north-macedonia-apostolic-journey-skopje.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-liberia-country": {
+    "title": "Liberia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/liberia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-belgium-country": {
+    "title": "Belgium",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/belgium",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-uae-sunday": {
+    "title": "Sunday Worship Comes to the Gulf (December 2021)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2021/12/united-arab-emirates-christians-sunday-worship-uae-workweek/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-gulf": {
+    "title": "Why Christianity Is Surging in the Heart of Islam (September 2015)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2015/09/christianity-islam-saudi-arabia-uae-migrant-workers/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-mauritius-civil": {
+    "title": "Pope to Mauritius’ authorities: Promote jobs for youth, welcome migrants (September 2019)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2019-09/pope-francis-mauritius-civil-authorities-promote-youth-migrants.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-mauritius-2019": {
+    "title": "Apostolic Journey to Mauritius: Meeting with the Authorities, Civil Society and the Diplomatic Corps in the Presidential Palace (Port Louis, 9 September 2019)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2019/september/documents/papa-francesco_20190909_autorita-maurizio.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-mauritius": {
+    "title": "Mauritius: Drogensucht und Armut, aber auch Hoffnung (September 2019, in German)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/de/welt/news/2019-09/mauritius-drogen-probleme-zusammenleben-interview-jesuit.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-bahamas-country": {
+    "title": "Bahamas",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/bahamas",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "diplomat-nauru": {
+    "title": "Small Island, Big Business: Nauru’s Choice on Migrants (2015)",
+    "publisher": "The Diplomat",
+    "url": "https://thediplomat.com/2015/09/small-island-big-business-naurus-choice-on-migrants",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "kaldor-nauru": {
+    "title": "Research brief on refugee status in Nauru",
+    "publisher": "Kaldor Centre, UNSW Sydney",
+    "url": "https://www.unsw.edu.au/content/dam/pdfs/unsw-adobe-websites/kaldor-centre/2023-09-research-briefs/2023-09-Research-Brief_NauruRSD_Aug2018.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-turkey": {
+    "title": "Despite Drop in Deportations, Turkey Still Troubles Christians (April 2022)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2022/april/turkey-christians-deportations-religious-freedom-apc.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-turkey": {
+    "title": "Türkiye: First new church in 100 years opens its doors (October 2023)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/world/news/2023-10/turkey-first-church-syriac-orthodox-mor-st-ephrem-istanbul.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-slovenia-country": {
+    "title": "Slovenia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/slovenia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-guyana-country": {
+    "title": "Guyana",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/guyana",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-niger": {
+    "title": "‘We Are Not in Heaven’: Niger Analyst Explains Christians’ Concern After Coup (August 2023)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2023/august/coup-niger-christians-persecution-sahel-jihadism-ecowas-war.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-niger": {
+    "title": "Burkina Faso-Niger: Bishops call for strengthening Small Christian Communities (June 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2026-06/burkina-faso-niger-bishops-call-for-strengthening-small-christi.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-belize-country": {
+    "title": "Belize",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/belize",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-gabon-country": {
+    "title": "Gabon",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/gabon",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-uzbekistan-2020": {
+    "title": "US Adds Nigeria to Top of Religious Persecution List, Removes Sudan and Uzbekistan (December 2020)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2020/december/nigeria-persecution-sudan-uzbekistan-religious-freedom-cpc.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-uzbekistan-2021": {
+    "title": "Will Central Asia Become ‘Stans’ for Religious Freedom? (July 2021)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2021/july/kazakhstan-religious-freedom-irf-summit-uzbekistan-lync.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-liechtenstein": {
+    "title": "Liechtenstein: Kirche sieht Vorstoß zu Gesetzesänderung mit Sorge (April 2024, in German)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/de/kirche/news/2024-04/liechtenstein-verhaehltnis-staat-kirche-bischof-elbs-kritisch.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-liechtenstein-elbs": {
+    "title": "Liechtenstein: Mehr Seelsorger als Vorgesetzter (October 2024, in German)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/de/kirche/news/2024-10/liechtenstein-elbs-mehr-seelsorger-vorgesetzter-bilanz-erzbistum.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-samoa-country": {
+    "title": "Samoa",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/samoa",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-trinidad-and-tobago-country": {
+    "title": "Trinidad and Tobago",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/trinidad-and-tobago",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-timor-independence": {
+    "title": "Struggle for independence has made Catholic faith stronger in Timor-Leste (August 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2024-08/struggle-for-independence-has-made-faith-stronger-in-timor-leste.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-timor-gov": {
+    "title": "Pope to people of Timor-Leste: Let your faith be your culture! (September 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2024-09/pope-to-people-of-timor-leste-let-your-faith-be-your-culture.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-timor-youth": {
+    "title": "Meet the first Cardinal of East Timor (August 2022)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2022-08/meet-the-first-cardinal-of-east-timor-interview.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-wwl-2025": {
+    "title": "The 50 Most Dangerous Countries for Christians Get More Violent in 2025 (January 2025)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/01/christian-persecution-2025-countries-open-doors-watch-list/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-burkina-2024": {
+    "title": "15 Catholics reported killed in terrorist attack in Burkina Faso (February 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2024-02/15-catholics-reported-killed-in-terrorist-attack-in-burkina-faso.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-czech-republic-poland": {
+    "title": "Prayer cycle: Czech Republic, Poland, Slovakia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/czech-republic-poland-slovakia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-kazakhstan": {
+    "title": "Archbishop Peta: Pope’s visit to Kazakhstan a ‘great blessing’ (September 2022)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2022-09/archbishop-peta-reflects-on-pope-francis-in-kazakhstan.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-kazakhstan-overview": {
+    "title": "Overview of Church in Kazakhstan for Pope’s visit (September 2022)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2022-09/kazakhstan-catholic-church-overview-pope-francis-visit.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-montenegro": {
+    "title": "Controversial Religion Law Tips Montenegro Election (September 2020)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2020/09/montenegro-election-religion-law-serbian-orthodox-church/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-montenegro-2021": {
+    "title": "Montenegro’s Churches Get a Religious Freedom Do-Over (January 2021)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2021/january/montenegro-religion-law-serbian-orthodox-church-property.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-montenegro-2020": {
+    "title": "Religious Freedom Comes to Europe’s Second-Newest Nation. But Christians Are Concerned (February 2020)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2020/february/montenegro-religion-law-serbian-orthodox-church-balkans.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wb-svg-volcano": {
+    "title": "How Saint Vincent is rebuilding after a volcanic eruption (January 2026)",
+    "publisher": "World Bank",
+    "url": "https://www.worldbank.org/en/news/feature/2026/01/20/rising-from-the-ashes-how-saint-vincent-is-rebuilding-after-a-volcanic-eruption",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wb-svg-beryl": {
+    "title": "Building back better and stronger in Saint Vincent and the Grenadines (January 2026)",
+    "publisher": "World Bank",
+    "url": "https://www.worldbank.org/en/news/feature/2026/01/20/building-back-better-and-stronger-in-saint-vincent-and-the-grenadines",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-cambodia-country": {
+    "title": "Cambodia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/cambodia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-eswatini-country": {
+    "title": "Eswatini",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/eswatini",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-sierra-leone-country": {
+    "title": "Sierra Leone",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/sierra-leone",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-liberia-sierra-leone": {
+    "title": "Prayer cycle: Liberia, Sierra Leone",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/liberia-sierra-leone",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-azerbaijan": {
+    "title": "Azerbaijan’s Churches Explain Their Evangelism (April 2022)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2022/april/azerbaijan-churches-evangelicals-orthodox-evangelism-conver.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-azerbaijan-heritage": {
+    "title": "Satellite Imagery Documents Erasure of Armenian Christian Heritage (October 2024)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2024/10/armenia-azerbaijan-artsakh-satellite-images-document-cultural-erasure/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-kosovo": {
+    "title": "Church and Peace gathering in Pristina helps shine a European light on Kosovo",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/church-and-peace-gathering-in-pristina-helps-shine-a-european-light-on-kosovo",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-kosovo": {
+    "title": "Dozens of Churches Destroyed in Kosovo (2004)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/ct/2004/marchweb-only/3-22-31.0.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-el-salvador-country": {
+    "title": "El Salvador",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/el-salvador",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-guinea-country": {
+    "title": "Guinea",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/guinea",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-srebrenica": {
+    "title": "Thousands mark 31st anniversary of Srebrenica genocide (July 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/world/news/2026-07/srebrenica-genocide-31st-anniversary-bosnia-war.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-bosnia": {
+    "title": "Archbishop Gallagher visits Bosnia-Herzegovina: ‘May religious leaders be custodians of peace’ (March 2022)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2022-03/archbishop-gallagher-visits-bosnia-and-herzegovina.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-venezuela": {
+    "title": "After Maduro’s Capture, Venezuelan Pastors Pray for Peace (January 2026)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2026/01/maduro-venezuela-evangelical-pastors-us-attack-diaspora/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-venezuela": {
+    "title": "Church in Venezuela calls for restoration of democracy (February 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-02/venezuela-bishops-statement-hope-solidarity-politics-economics.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-venezuela-quake": {
+    "title": "Death toll on the rise in quake-struck Venezuela amid humanitarian crisis (July 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/world/news/2026-07/humanitarian-crisis-venezuela-earthquake-death-toll-homeless.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-southafrica": {
+    "title": "South Africa: Catholic Bishops condemn violence against migrants (May 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2026-05/south-africa-catholic-bishops-condemn-violence-against-migrants.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-bulgaria": {
+    "title": "Pope in Bulgaria: a bridge between East and West (May 2019)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2019-05/pope-francis-bulgaria-apostolic-journey-authorities-diplomats.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-dominican": {
+    "title": "Haiti bishops decry mass deportation of Haitians from Dominican Republic (October 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2024-10/haiti-bishops-decry-haitians-deportation-from-dominican-republic.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-vietnam": {
+    "title": "Feast of Eden (January 2025)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/01/vietnam-christians-feast-of-eden/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-vietnam-decree": {
+    "title": "Vietnam’s New Religious Decree Further Burdens Local Churches (April 2024)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2024/04/vietnam-religious-decree-liberty-church-christian/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-congo": {
+    "title": "Evangelical Church of Congo",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-church-of-congo",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-prayer-republic-of-congo": {
+    "title": "Prayer cycle: Republic of Congo, Gabon, São Tomé and Príncipe",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/prayer-cycle/republic-of-congo-gabon-sao-tome-and-principe",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-mongolia": {
+    "title": "As Mongolia Catholics Welcome Francis, Evangelicals Wrestle with Growing Pains (August 2023)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2023/08/mongolia-pope-francis-visit-christian-church-growth/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-mongolia": {
+    "title": "An overview of the Catholic Church in Mongolia (August 2023)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2023-08/an-overview-of-the-catholic-church-in-mongolia.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-luxembourg": {
+    "title": "Pope: Luxembourg can be a model of cooperation on behalf of peace (September 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2024-09/pope-luxembourg-can-be-a-model-of-cooperation-for-peace.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-luxembourg-interview": {
+    "title": "Pope Francis visits Luxembourg ‘to spread new humanism’ (September 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2024-09/pope-luxembourg-visit-interview-theologian.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-saotome": {
+    "title": "Mudanças na Diocese de São Tomé e Príncipe (July 2022, in Portuguese)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/pt/africa/news/2022-07/mudanas-na-diocese-de-so-tome-e-principeca.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-gaza-strike": {
+    "title": "Pope renews call for ceasefire in Gaza after attack on Catholic parish (July 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2025-07/pope-renews-calls-for-ceasefire-in-gaza-following-attack-on-cath.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-gaza": {
+    "title": "Fadi Lost His Apartment. He Won’t Let the Same Happen to His Church (December 2024)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2024/12/gaza-war-israel-palestine-holy-family-church/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-gaza-2026": {
+    "title": "Patriarch Pizzaballa makes Christmas visit to Holy Family Parish (December 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-12/patriarch-pizzaballa-makes-christmas-visit-to-holy-family-parish.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-suriname-country": {
+    "title": "Suriname",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/suriname",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-saudi-2018": {
+    "title": "Still No Churches in Saudi Arabia, But Small Steps Toward Religious Freedom (October 2018)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2018/october/saudi-arabia-religious-freedom-islam-johnnie-moore-uscirf.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-saudi-2023": {
+    "title": "Saudi Arabia Embraced Coptic Christmas. Could Its First Church Be Next? (March 2023)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2023/03/saudi-arabia-christians-religious-freedom-coptic-christmas/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-marshall-islands-country": {
+    "title": "Marshall Islands",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/marshall-islands",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "skn-government": {
+    "title": "Homicides in St Kitts and Nevis fall sharply (December 2025)",
+    "publisher": "Government of St Kitts and Nevis, Consulate in Toronto",
+    "url": "https://skncgtoronto.gov.kn/?p=14322",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wic-stkitts": {
+    "title": "St Kitts and Nevis records lowest number of homicides in two decades",
+    "publisher": "WIC News",
+    "url": "https://wicnews.com/saint-kitts-nevis/st-kitts-and-nevis-records-lowest-number-of-homicides-in-two-decades",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "nia-stkitts": {
+    "title": "Premier commends police for the fall in violent crime (2025)",
+    "publisher": "Nevis Island Administration",
+    "url": "https://nia.gov.kn/premier-brantley-highly-commends-law-enforcement-for-significant-reduction-in-violent-crime-in-st-kitts-and-nevis/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-gambia-country": {
+    "title": "Gambia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/gambia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-denmark-country": {
+    "title": "Denmark",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/denmark",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-sanmarino": {
+    "title": "Pope in San Marino: Respond to conflict by following Gospel (August 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2026-08/pope-in-san-marino-respond-to-conflict-by-following-gospel.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-sanmarino-leaders": {
+    "title": "Pope Leo: San Marino offers world an example of ‘care of human person’ (August 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/pope/news/2026-08/pope-leo-xiv-republic-san-marino-civil-leaders-human-person.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "uscirf-tajikistan": {
+    "title": "Tajikistan, 2026 Annual Report",
+    "publisher": "United States Commission on International Religious Freedom",
+    "url": "https://www.uscirf.gov/sites/default/files/2026-03/USCIRF%202026%20Annual%20Report%20Tajikistan.pdf",
+    "terms": "US government work, public domain. Cited and linked."
+  },
+  "od-tajikistan": {
+    "title": "Tajikistan, country dossier (2026)",
+    "publisher": "Open Doors",
+    "url": "https://www.opendoors.org.za/wp-content/uploads/2025/12/27-tajikistan-country-dossier-odi-2026.pdf",
+    "terms": "Copyright. We state facts in our own words with credit to Open Doors International and a link."
+  },
+  "owid-tajikistan": {
+    "title": "Tajikistan’s remittances are worth nearly half the country’s GDP (May 2026)",
+    "publisher": "Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/tajikistans-remittances-are-worth-nearly-half-the-countrys-gdp",
+    "terms": "CC BY 4.0. We state facts in our own words with a link."
+  },
+  "wcc-algeria-country": {
+    "title": "Algeria",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/algeria",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-cuba": {
+    "title": "US raid targets military facility and naval shipyard in Cuba (December 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/world/news/2026-12/us-military-attack-targets-shipyard-havana-cuba.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-slovakia-country": {
+    "title": "Slovakia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/slovakia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "od-bhutan": {
+    "title": "Bhutan, country dossier (2026)",
+    "publisher": "Open Doors",
+    "url": "https://www.opendoors.org.za/wp-content/uploads/2025/12/34-bhutan-country-dossier-odi-2026.pdf",
+    "terms": "Copyright. We state facts in our own words with credit to Open Doors International and a link."
+  },
+  "wcc-burundi-country": {
+    "title": "Burundi",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/burundi",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-vanuatu-country": {
+    "title": "Vanuatu",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/vanuatu",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-bangladesh-country": {
+    "title": "Bangladesh",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/bangladesh",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-puertorico": {
+    "title": "Puerto Rico: 3,000 Churches Damaged, Fewer Christians Left to Rebuild (February 2018)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2018/february/puerto-rico-hurricane-maria-churches-migration-nhclc-nalec.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ocha-cameroon": {
+    "title": "Cameroon Humanitarian Needs and Response Plan 2026",
+    "publisher": "UN OCHA",
+    "url": "https://reliefweb.int/report/cameroon/cameroon-humanitarian-needs-and-response-plan-2026",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ocha-cameroon-march": {
+    "title": "Cameroon Humanitarian Update, March 2026",
+    "publisher": "UN OCHA",
+    "url": "https://reliefweb.int/report/cameroon/cameroon-humanitarian-update-march-2026",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }

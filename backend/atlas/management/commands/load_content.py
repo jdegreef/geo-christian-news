@@ -43,6 +43,7 @@ from atlas.models import (
     PhotoEssay,
     PhotoText,
     Prayer,
+    PrayerBackground,
     Region,
     RegionText,
     Source,
@@ -237,15 +238,17 @@ class Command(BaseCommand):
         DayPrayer.objects.all().delete()
         for language, prayers in data["languages"].items():
             written = [slug for slug in data["order"] if slug in prayers]
-            DayPrayer.objects.bulk_create(
-                DayPrayer(
-                    country=countries[slug],
-                    language=language,
-                    place=place,
-                    **{"in_sentence": prayers[slug]["name"], **prayers[slug]},
+            for place, slug in enumerate(written):
+                fields = {"in_sentence": prayers[slug]["name"], **prayers[slug]}
+                background = fields.pop("background", [])
+                prayer = DayPrayer.objects.create(
+                    country=countries[slug], language=language, place=place, **fields
                 )
-                for place, slug in enumerate(written)
-            )
+                for order, line in enumerate(background):
+                    first, *also = (self.sources[key] for key in line["sources"])
+                    PrayerBackground.objects.create(
+                        prayer=prayer, order=order, text=line["text"], source=first
+                    ).also.set(also)
 
     def load_photos(self):
         """Every country's photos, with or without a page, then the two shelves."""

@@ -11,7 +11,7 @@ export const load = async ({ fetch, url }) => {
 	// The reader's day may be the one before or after the server's, and the page shows six more.
 	const from = (chosen ?? today) - 1;
 	const [days, countries, email] = await Promise.all([
-		api<DayPrayer[]>(fetch, 'prayers/days/', { from: String(from), count: '9' }),
+		api<DayPrayer[]>(fetch, 'prayers/days/', { from: String(from), count: '9', full: '1' }),
 		api<CountryPrayers[]>(fetch, 'prayers/'),
 		api<{ open: boolean }>(fetch, 'subscribe/')
 	]);
