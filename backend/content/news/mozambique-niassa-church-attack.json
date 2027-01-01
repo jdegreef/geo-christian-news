@@ -1,0 +1,31 @@
+{
+  "language": "en",
+  "countries": [
+    "mozambique"
+  ],
+  "topics": [
+    "persecution",
+    "peace"
+  ],
+  "date": "2026-12-20",
+  "photo": "mozambique/church-gondola",
+  "headline": "Dozens of worshippers killed after attack on a church in Mozambique",
+  "summary": "Armed men attacked Catholics gathered in church in Niassa province, northern Mozambique, on 20 December and took about 50 men. A Catholic bishop says 34 of them were later found killed, and that nobody knows where the others are. The government confirmed attacks on religious communities, but has not given a death toll.",
+  "background": "The attackers are believed to belong to an Islamist insurgency that began in neighbouring Cabo Delgado province in 2017. On 1 January Pope Leo XIV asked the authorities to protect everyone’s right to life and religious freedom. The World Council of Churches also condemned the attack.",
+  "prayer": "Pray for the families who are grieving, for the safe return of those still missing, and for peace in northern Mozambique.",
+  "reviewer_note": "Please read this one with care. The figure of 34 comes from church leaders, mainly one bishop, and AFP could not confirm it with other church contacts because the area is remote. The story says who claims it. Reports differ on details: the World Council of Churches speaks of three churches, others of one. Aid to the Church in Need and Vatican News name the village, so they are not linked. How the men were killed is left out; the linked headline from CBS states it. The photo is of a church in Gondola, in another part of Mozambique.",
+  "links": [
+    {
+      "publisher": "CBS News and AFP",
+      "url": "https://www.cbsnews.com/news/mozambique-confirms-attacks-reported-beheadings-christians/"
+    },
+    {
+      "publisher": "Crux",
+      "url": "https://cruxnow.com/vatican/2027/01/pope-condemns-abduction-and-murder-of-christians-by-islamic-insurgents-in-mozambique/"
+    },
+    {
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/news/wcc-condemns-attack-on-christians-in-mozambique"
+    }
+  ]
+}

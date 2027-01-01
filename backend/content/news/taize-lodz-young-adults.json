@@ -1,0 +1,28 @@
+{
+  "language": "en",
+  "countries": [
+    "poland"
+  ],
+  "topics": [
+    "unity",
+    "worship"
+  ],
+  "date": "2027-01-01",
+  "good_news": true,
+  "photo": "poland/gliwice-mary-help-church",
+  "headline": "Thousands of young Christians see in the New Year together in Poland",
+  "summary": "Young people from more than 50 countries met in Łódź, Poland, from 28 December to 1 January to pray for peace. Vatican News counted about 9,000 of them, and Euronews about 10,000. Many stayed in the homes of local families.",
+  "background": "The Taizé Community, which brings together brothers from Catholic and Protestant churches, has held these meetings since 1978. This was the 49th. The next will be in Porto, Portugal, a year from now.",
+  "prayer": "Give thanks for the families who opened their homes, and pray that these young people will carry peace back to their own countries.",
+  "reviewer_note": "Two reports read, one in Polish. They give different numbers, so the story shows both. “More than 50 countries” and the next meeting in Porto come from Euronews. The photo is of a church in Gliwice, not Łódź.",
+  "links": [
+    {
+      "publisher": "Vatican News",
+      "url": "https://www.vaticannews.va/en/church/news/2026-12/taize-lodz-poland-young-adults-meeting.html"
+    },
+    {
+      "publisher": "Euronews (in Polish)",
+      "url": "https://pl.euronews.com/2027/01/01/lodz-na-kilka-dni-stala-sie-stolica-mlodej-europy-zakonczylo-sie-spotkanie-taize"
+    }
+  ]
+}

@@ -107,6 +107,8 @@ test('a photo essay tells its story in order and opens a picture on the whole sc
 });
 
 test('search engines may list the finished pages and nothing else', async ({ page, request }) => {
+	// It opens about 90 pages, which takes most of the usual 30 seconds.
+	test.slow();
 	const site = 'https://church.observer';
 	const sitemap = await (await request.get('/sitemap.xml')).text();
 	const listed = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((found) => found[1]);
