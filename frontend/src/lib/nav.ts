@@ -50,7 +50,13 @@ export const SECTIONS: (Link & { icon: IconName; hue: string; holds?: string[] }
 		]
 	},
 	{ path: '/persecution', label: m.persecution, icon: 'candle', hue: 'ochre' },
-	{ path: '/pray', label: m.nav_pray, icon: 'heart', hue: 'oxblood' },
+	{
+		path: '/pray',
+		label: m.nav_pray,
+		icon: 'heart',
+		hue: 'oxblood',
+		holds: ['/churches', '/mission-moment']
+	},
 	{
 		path: '/learn',
 		label: m.nav_learn,
@@ -127,6 +133,7 @@ export const FOOTER: { title: () => string; links: Link[] }[] = [
 		links: [
 			{ path: '/pray', label: m.nav_pray },
 			{ path: '/persecution', label: m.persecution_title },
+			{ path: '/churches', label: m.churches_title },
 			{ path: '/mission-moment', label: m.moment },
 			{ path: '/learn', label: m.learn_title },
 			...READ,

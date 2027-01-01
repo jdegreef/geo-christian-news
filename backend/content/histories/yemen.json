@@ -1,0 +1,162 @@
+{
+  "en": {
+    "summary": "Yemen had churches, and for about fifty years Christian rulers, before Islam. On the island of Socotra the faith lasted a thousand years. Today the church is small and hidden, in a country worn out by war.",
+    "chapters": [
+      {
+        "period": "340s to 522",
+        "title": "The kingdom of Himyar",
+        "passages": [
+          {
+            "text": "In the 340s the Roman emperor sent Theophilus, called “the Indian”, to the king of Himyar in Yemen. He won leave to build churches in three places.",
+            "sources": [
+              "nebes-najran"
+            ]
+          },
+          {
+            "text": "From the 380s the kings worshipped one God. Many scholars see the influence of Judaism in this.",
+            "sources": [
+              "nebes-najran"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "522 to 575",
+        "title": "Najran, and an army from Africa",
+        "passages": [
+          {
+            "text": "About 522 King Yusuf took power and turned against Christians. He burned the church in the capital. In 523 his army surrounded Najran, now in Saudi Arabia, and killed many of its Christians, men and women.",
+            "sources": [
+              "nebes-najran"
+            ]
+          },
+          {
+            "text": "A bishop who wrote soon afterwards said that 2,000 died. The historian Norbert Nebes thinks that is probably too many.",
+            "sources": [
+              "nebes-najran"
+            ]
+          },
+          {
+            "text": "Kaleb, the Christian king of Aksum in Ethiopia, crossed the sea in 525 and ended Yusuf’s rule. New churches were built, and Yemen had Christian rulers for about fifty years. Persia took it in about 575, and after that it became Muslim.",
+            "sources": [
+              "nebes-najran"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "6th century to 1680",
+        "title": "The Christians of Socotra",
+        "photo": "socotra-trees-mountain",
+        "passages": [
+          {
+            "text": "A traveller in the sixth century found Christians on Socotra, an island far out in the sea. Their bishops were sent by the Church of the East in what is now Iraq.",
+            "sources": [
+              "socotra-church"
+            ]
+          },
+          {
+            "text": "Francis Xavier stopped there in 1542. The people told him that the apostle Thomas had brought them the faith.",
+            "sources": [
+              "socotra-church",
+              "zwemer-somalia"
+            ]
+          },
+          {
+            "text": "They had been cut off for a long time, and the church faded. By about 1680 it was almost gone.",
+            "sources": [
+              "socotra-church"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1885 to 1967",
+        "title": "Doctors in Aden",
+        "photo": "aden-christ-church",
+        "passages": [
+          {
+            "text": "Ion Keith-Falconer, a Scottish scholar of Arabic, chose Aden for a mission in 1885. He came back with a doctor in 1886, and died of malaria the next May. He was about 30.",
+            "sources": [
+              "keith-falconer"
+            ]
+          },
+          {
+            "text": "Others took up the work. A church was built in his memory in 1897. The mission’s hospital had about 80 beds, and a hundred or more people came to each clinic.",
+            "sources": [
+              "keith-falconer"
+            ]
+          },
+          {
+            "text": "Danish missionaries worked in Aden too. From 1904 they ran schools, and the Scots cared for the sick.",
+            "sources": [
+              "keith-falconer"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1973 to 2016",
+        "title": "Sisters among the poor",
+        "passages": [
+          {
+            "text": "The Missionaries of Charity came to Yemen in 1973. In 1992 they opened a home for old people at the government’s request.",
+            "sources": [
+              "vn-aden"
+            ]
+          },
+          {
+            "text": "In March 2016 gunmen broke into their home in Aden. They killed four sisters, from Rwanda, India and Kenya, and twelve of the staff. A priest, Tom Uzhunnalil, was kidnapped and held for more than a year.",
+            "sources": [
+              "vn-aden"
+            ]
+          },
+          {
+            "text": "The sisters did not leave Yemen. Two communities still serve the poor, in Hodeidah and Sanaa.",
+            "sources": [
+              "vn-aden"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "2014 to today",
+        "title": "A church in hiding",
+        "passages": [
+          {
+            "text": "War began after Houthi forces took the capital in 2014. Most foreign Christians fled. The three official church buildings, all in Aden, are damaged and closed.",
+            "sources": [
+              "od-yemen"
+            ]
+          },
+          {
+            "text": "At least 95% of the church are people who came to faith from Islam, and their children. Open Doors speaks of a few thousand Christians, and gives no exact number for their safety. Dozens of small groups can no longer meet.",
+            "sources": [
+              "od-yemen"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Theophilus “the Indian”",
+        "years": "4th century",
+        "text": "Sent by the Roman emperor to Himyar, where he won leave to build churches.",
+        "source": "nebes-najran"
+      },
+      {
+        "name": "Kaleb of Aksum",
+        "years": "6th century",
+        "text": "The Christian king who ended the persecution in Himyar.",
+        "source": "nebes-najran"
+      },
+      {
+        "name": "Ion Keith-Falconer",
+        "years": "1856–1887",
+        "text": "A Scottish scholar who began a mission in Aden and died there within months.",
+        "source": "keith-falconer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "en": {
+    "summary": "Spain made Guatemala a Catholic country. Today it is one of the most Protestant in Latin America, and the change came above all through churches Guatemalans began themselves. Both traditions passed through a long and terrible war.",
+    "chapters": [
+      {
+        "period": "1500s to 1800s",
+        "title": "A Catholic land",
+        "photo": "antigua-la-merced",
+        "passages": [
+          {
+            "text": "For more than three centuries after the Spanish conquest, almost every Guatemalan was Catholic. In Maya villages the faith was woven into local life and custom.",
+            "sources": [
+              "gt-rural"
+            ]
+          },
+          {
+            "text": "Pedro de Betancurt sailed from Tenerife in the 1600s to care for the poor. He opened a little hospital called Our Lady of Bethlehem, and those who followed him became the Bethlehemite order. In 2002 he was declared a saint.",
+            "sources": [
+              "vatican-pedro-guatemala"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1873 to 1944",
+        "title": "A president sends for missionaries",
+        "passages": [
+          {
+            "text": "Justo Rufino Barrios, who took power in 1873, wanted to weaken the Catholic Church. He went to New York himself in 1882 and brought back a Presbyterian, John Clark Hill, who had been due to go to China.",
+            "sources": [
+              "gt-rural"
+            ]
+          },
+          {
+            "text": "Other missions came between 1896 and 1915. They built schools, clinics and a hospital, but won few people. In 1903 one man selling Bibles in the mountains was whipped fifty times and barely lived.",
+            "sources": [
+              "gt-rural"
+            ]
+          },
+          {
+            "text": "Missionaries first spoke to Maya people through Spanish-speaking translators. In 1919 Cameron Townsend began to work in the Kaqchikel language. From that came his dream of a Bible for every people, and later Wycliffe Bible Translators.",
+            "sources": [
+              "gt-rural",
+              "ct-guatemala-1982"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1944 to 1970s",
+        "title": "Churches of their own",
+        "photo": "quetzaltenango-cathedral-inside",
+        "passages": [
+          {
+            "text": "In the 1940s the government and Protestant missions ran a campaign together to teach people to read.",
+            "sources": [
+              "gt-rural"
+            ]
+          },
+          {
+            "text": "From the 1950s Guatemalans broke away to start churches that were, in their own words, purely Guatemalan. They had no money ties to churches abroad. The Prince of Peace church began in 1955, and Elim in 1962.",
+            "sources": [
+              "gt-rural",
+              "pew-pentecostal-guatemala"
+            ]
+          },
+          {
+            "text": "An earthquake in 1976 brought foreign aid, and new churches with it. Protestants had been almost 2% of the people in 1937. By 1982 one estimate put them at 20%.",
+            "sources": [
+              "pew-pentecostal-guatemala",
+              "ct-guatemala-1982"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1960 to 1996",
+        "title": "Faith in a time of war",
+        "photo": "chajul-church-candles",
+        "passages": [
+          {
+            "text": "War between the army and rebel groups killed more than 200,000 people. In Quiché the Catholic Church was attacked for standing up for the poor. Three priests and seven lay people killed there are now honoured as martyrs. One was a boy of twelve.",
+            "sources": [
+              "vatican-news-quiche"
+            ]
+          },
+          {
+            "text": "In 1982 a coup made Efraín Ríos Montt ruler. He was a general and an active member of a new evangelical church, and prayed with its elders before he took power. In 2013 a court found him guilty of genocide against Maya people. That verdict was later overturned.",
+            "sources": [
+              "ct-guatemala-1982",
+              "larr-guatemala-2023"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1998 to today",
+        "title": "Never again",
+        "photo": "antigua-procession-volcano",
+        "passages": [
+          {
+            "text": "On 24 April 1998 Bishop Juan Gerardi presented the church’s report on the crimes of the war, “Guatemala: Never Again”. Two days later he was murdered.",
+            "sources": [
+              "vatican-news-gerardi"
+            ]
+          },
+          {
+            "text": "Pentecostal ways of worship have now spread far beyond Pentecostal churches. Many Catholics pray in the same lively style, and some scholars call this the deepest change in the country since the 1940s.",
+            "sources": [
+              "larr-guatemala-2023"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Pedro de Betancurt",
+        "years": "A saint of the 1600s",
+        "text": "He cared for sick and homeless people, and is Guatemala’s first saint.",
+        "source": "vatican-pedro-guatemala"
+      },
+      {
+        "name": "Encarnación Rosal",
+        "years": "Reformer of the Bethlehemite Sisters",
+        "text": "The first Guatemalan to be beatified. She led her sisters back to the simple life of their founder.",
+        "source": "vatican-pedro-guatemala"
+      },
+      {
+        "name": "Cameron Townsend",
+        "years": "Bible translator",
+        "text": "A missionary who left the usual path to learn a Maya language, and founded Wycliffe Bible Translators.",
+        "source": "ct-guatemala-1982"
+      },
+      {
+        "name": "Juan Gerardi",
+        "years": "Died 1998",
+        "text": "Bishop of Quiché during the worst of the war, and later head of the church’s human rights work.",
+        "source": "vatican-news-gerardi"
+      }
+    ]
+  }
+}

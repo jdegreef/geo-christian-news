@@ -59,6 +59,12 @@
 		font: 400 15px var(--font-sans);
 		text-anchor: middle;
 	}
+	/* The drawing shrinks with the screen, so its words must grow. */
+	@media (max-width: 640px) {
+		text {
+			font-size: 26px;
+		}
+	}
 	.rank {
 		fill: var(--text);
 		font-weight: 600;

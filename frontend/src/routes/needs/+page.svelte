@@ -245,6 +245,9 @@
 	.scroll {
 		overflow-x: auto;
 	}
+	.scroll table {
+		max-width: none;
+	}
 	table {
 		width: 100%;
 		max-width: 46rem;

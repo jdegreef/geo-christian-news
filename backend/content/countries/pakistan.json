@@ -93,6 +93,53 @@
       ],
       "headline": "A singing church among the poorest of the poor",
       "summary": "More than three million Christians live in Pakistan. Most come from families who were at the bottom of society when they turned to Christ in the 1800s. They are known for singing the Psalms in Punjabi, and they live with real danger.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is the largest. The second is the Church of Pakistan, formed in 1970 by Anglicans, Methodists, Lutherans and some Presbyterians. The Presbyterian Church of Pakistan is separate.",
+          "sources": [
+            "wcc-church-pakistan",
+            "wcc-presbyterian-pakistan"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The 2023 census counted 3.3 million Christians, 1.4% of the people. Open Doors says about 4.8 million. Pew projects that their share will fall to 1% by 2070.",
+          "sources": [
+            "census-pakistan-2023",
+            "od-pakistan",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Accusations of blasphemy are often false, Open Doors reports, and the penalty can be death. In 2023 mobs damaged more than 25 churches in one attack in Punjab.",
+          "sources": [
+            "od-pakistan"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Many Christians do the hardest and lowest-paid work, such as cleaning drains. Some families are trapped by debt in brick kilns.",
+          "sources": [
+            "od-pakistan"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The Church of Pakistan says that schools taken over by the government in 1972 have been given back. Forman Christian College in Lahore was returned to the Presbyterians in 2003.",
+          "sources": [
+            "wcc-church-pakistan"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In 2026 Punjab raised the lowest age for marriage to 18 for girls as well as boys. Catholic bishops welcomed the law.",
+          "sources": [
+            "ewtn-punjab-marriage"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1595",

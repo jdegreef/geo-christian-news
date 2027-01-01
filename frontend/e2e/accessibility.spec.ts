@@ -22,6 +22,7 @@ const PAGES = [
 	'/children',
 	'/church-calendar',
 	'/church-map',
+	'/churches',
 	'/cities',
 	'/church-map?name=Grace+Church&c=kenya&c=malta&c=nepal',
 	'/compare',

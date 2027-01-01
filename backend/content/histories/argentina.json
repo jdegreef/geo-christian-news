@@ -1,0 +1,147 @@
+{
+  "en": {
+    "summary": "Argentina’s Catholic faith was carried by travelling preachers, saints and a woman who walked barefoot. Migrants added many other churches, and in 2013 an Argentine became pope.",
+    "chapters": [
+      {
+        "period": "1500s to 1799",
+        "title": "A faith carried on foot",
+        "photo": "san-ignacio-mini-ruins",
+        "passages": [
+          {
+            "text": "Argentina has been a Catholic country since Spanish times.",
+            "sources": [
+              "wcc-argentina"
+            ]
+          },
+          {
+            "text": "An image of Mary is said to have reached Luján on a cart that would go no further. Her shrine there is the heart of Argentine devotion, and Pope Leo XIV celebrated Mass before it in 2026.",
+            "sources": [
+              "vatican-lujan-2026"
+            ]
+          },
+          {
+            "text": "When the Jesuits were expelled in the 18th century, María Antonia de San José, called Mama Antula, took up their work. She walked thousands of kilometres, teaching people to pray as the Jesuits had. In 2024 she became the country’s first woman saint.",
+            "sources": [
+              "vatican-news-mama-antula"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1836 to 1916",
+        "title": "Newcomers and their churches",
+        "photo": "baradero-church-inside",
+        "passages": [
+          {
+            "text": "Protestants came with trade and migration. Methodists began in Buenos Aires in 1836, but preaching in Spanish was forbidden until 1867.",
+            "sources": [
+              "wcc-argentina-methodist"
+            ]
+          },
+          {
+            "text": "German settlers arrived from 1840, and formed a synod in 1899. Anglicans went to the peoples of Patagonia. Migrants from Eastern Europe and the Middle East brought Orthodox Christianity.",
+            "sources": [
+              "wcc-river-plate",
+              "wcc-anglican-south-america",
+              "wcc-argentina"
+            ]
+          },
+          {
+            "text": "In 1916 Italian Pentecostals came from Chicago to reach other Italians in Buenos Aires.",
+            "sources": [
+              "wcc-christian-biblical"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1976 to 1983",
+        "title": "Under the generals",
+        "passages": [
+          {
+            "text": "In 1976, under military rule, Bishop Enrique Angelelli, two priests and a layman were murdered in La Rioja. All four have been beatified.",
+            "sources": [
+              "vatican-news-argentina-saints"
+            ]
+          },
+          {
+            "text": "In 1979 the government set up a register for religious groups. Every faith except the Catholic Church has to be on it.",
+            "sources": [
+              "ct-argentina-2023"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1982 to 1991",
+        "title": "Revival after defeat",
+        "photo": "buenos-aires-maronite-mass",
+        "passages": [
+          {
+            "text": "Defeat by Britain in 1982 broke the nation’s pride. Democracy came back in 1983, and preachers could work freely. Evangelical churches grew quickly. Carlos Annacondia, a Pentecostal, claimed a million conversions in five years.",
+            "sources": [
+              "ct-argentina-1987"
+            ]
+          },
+          {
+            "text": "In 1991 rival evangelical churches came together to fill a Buenos Aires stadium for Billy Graham, with more than 80,000 people at each of the last two meetings.",
+            "sources": [
+              "ct-argentina-1992"
+            ]
+          },
+          {
+            "text": "Evangelical prisoners now run whole wings of some prisons, where officials say there is less violence.",
+            "sources": [
+              "ef-argentina-prisons"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "2013 to today",
+        "title": "A pope from Buenos Aires",
+        "photo": "rosario-cathedral-doors",
+        "passages": [
+          {
+            "text": "Jorge Mario Bergoglio, a son of Italian migrants and archbishop of Buenos Aires, was elected in 2013. As Francis he was the first pope from the Americas.",
+            "sources": [
+              "vatican-francis-biography"
+            ]
+          },
+          {
+            "text": "He never went back to Argentina as pope. In November 2026 Leo XIV became the first pope to visit since 1987.",
+            "sources": [
+              "vatican-news-argentina-saints"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Mama Antula",
+        "years": "18th century",
+        "text": "She came to Buenos Aires barefoot, with nothing but a crucifix.",
+        "source": "vatican-cordoba-church-2026"
+      },
+      {
+        "name": "José Gabriel Brochero",
+        "years": "Declared a saint in 2016",
+        "text": "The “gaucho priest”. He rode a mule to reach his people, and kept serving when leprosy had made him blind.",
+        "source": "vatican-cordoba-church-2026"
+      },
+      {
+        "name": "Enrique Angelelli",
+        "years": "Killed in 1976",
+        "text": "A bishop murdered during military rule, now called blessed.",
+        "source": "vatican-news-argentina-saints"
+      },
+      {
+        "name": "Pope Francis",
+        "years": "1936–2025",
+        "text": "The first Jesuit pope, and the first from the Americas.",
+        "source": "vatican-francis-biography"
+      }
+    ]
+  }
+}

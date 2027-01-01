@@ -87,6 +87,53 @@
       "other_names": ["Canadian", "Canadians"],
       "headline": "From two-thirds Christian to about half in ten years",
       "summary": "About 20 million people in Canada were Christian in 2020: 53% of the population, down from 67% in 2010. Churches are also facing up to the harm done to Indigenous children in schools they ran.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is the largest. In 2018, 29% of adults were Catholic and 18% Protestant. The United and Anglican churches are among the older Protestant ones, and there are Orthodox, evangelical and Pentecostal churches.",
+          "sources": [
+            "pew-canada",
+            "wcc-canada"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 67.2% of the people in 2010 to 53.3% in 2020, and are projected to be 33.3% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Churches once ran residential schools that were meant to take Indigenous children away from their own culture. They have owned up to that wrong, and putting it right takes time.",
+          "sources": [
+            "wcc-canada"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "More than a third of the people now have no religion. In 1971 it was 4%.",
+          "sources": [
+            "pew-composition",
+            "pew-canada-landscape"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "People from many countries worship here. Presbyterians alone have held services in Hungarian, Chinese and Gaelic.",
+          "sources": [
+            "wcc-canada-presbyterian"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "About one in ten members of the Anglican Church is First Nations, Inuit or Métis, and they are working for more say over their own church life.",
+          "sources": [
+            "wcc-canada-anglican"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1534",

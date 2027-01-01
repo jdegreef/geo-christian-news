@@ -80,6 +80,52 @@
       ],
       "headline": "One of the oldest churches, and one of the newest",
       "summary": "Persians were in the crowd at Pentecost, and Persia’s church once reached as far as China. Armenian and Assyrian Christians still worship here. Many Iranians have come to faith from Islam, and for them meeting to pray can lead to prison.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Armenian Apostolic Church is the largest of the historic churches. There are also Assyrian, Catholic, Anglican, Presbyterian and Pentecostal Christians. Open Doors says that people who came to faith from Islam are now the largest group.",
+          "sources": [
+            "wcc-iran",
+            "od-iran"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Nobody has a sure count. Pew puts Christians at 0.1% of the people in 2020. Open Doors estimates 800,000, about 0.9%.",
+          "sources": [
+            "pew-composition",
+            "od-iran"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "At least 254 Christians were arrested in 2025, nearly twice as many as the year before. At least 43 were serving sentences at the end of that year.",
+          "sources": [
+            "article18-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Armenian and Assyrian Christians may worship in their own languages, but may not reach out to Muslims.",
+          "sources": [
+            "od-iran"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "One of the oldest churches in the world is still here. Each July, Armenian Christians make a three-day pilgrimage to the monastery of Saint Thaddeus.",
+          "sources": [
+            "unesco-thaddeus"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Many Iranians have come to faith from Islam, in spite of the danger.",
+          "sources": [
+            "od-iran"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1st century",

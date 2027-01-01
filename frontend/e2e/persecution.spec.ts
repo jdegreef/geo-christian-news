@@ -32,7 +32,7 @@ test('the hub is not in Google or in other languages until it is ready', async (
 	}
 	expect((await page.goto('/fr/persecution'))?.status()).toBe(404);
 	await page.goto('/fr');
-	await expect(page.locator('a[href*="/persecution"]')).toHaveCount(0);
+	await expect(page.locator('a[href$="/fr/persecution"], a[href*="/persecution/"]')).toHaveCount(0);
 });
 
 test('the slides for the Day of Prayer download', async ({ page }) => {

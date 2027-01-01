@@ -17,9 +17,9 @@
 	/** Countries with nothing to say here. Without them there would be holes in the map. */
 	const others = $derived.by(() => {
 		const named = new Set(places.map((p) => p.slug));
-		return Object.entries(shapes).flatMap(([slug, shape]) =>
-			shape && !named.has(slug) ? [shape.d] : []
-		);
+		return Object.entries(shapes)
+			.map(([slug, shape]) => (named.has(slug) ? '' : (shape?.d ?? '')))
+			.join('');
 	});
 	const shown = $derived(places.find((p) => p.slug === active));
 </script>
@@ -27,7 +27,7 @@
 <!-- The lists below the map hold the same figures, for a keyboard or a screen reader. -->
 <svg viewBox={map.world.join(' ')} role="img" aria-label={label}>
 	<path class="land" d={map.rest} />
-	{#each others as d (d)}<path class="land" {d} />{/each}
+	<path class="land" d={others} />
 	{#each places as place (place.slug)}
 		{const shape = $derived(shapes[place.slug])}
 		{#if shape}

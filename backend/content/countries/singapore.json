@@ -81,6 +81,53 @@
       "other_names": ["Singaporean", "Singaporeans"],
       "headline": "Many faiths in one city, and a church that keeps growing",
       "summary": "Almost one in five people in Singapore is Christian. Many came to faith as adults, in a city where Buddhists, Muslims, Christians and Hindus live close together.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Methodist Church is the largest Protestant church. There are also Catholics, Anglicans, Presbyterians and Brethren, Assemblies of God and other charismatic churches, and Mar Thoma and Orthodox Syrian churches.",
+          "sources": [
+            "wcc-singapore",
+            "wcc-singapore-methodist",
+            "ct-singapore-1978"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians were 18.8% of the people in 2020, a little more than in 2010, and are projected to be the same in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Singapore is by some measures the most religiously diverse society in the world. Churches must share their faith with care and respect.",
+          "sources": [
+            "pew-southeast-asia"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The number of missionaries sent abroad has levelled off.",
+          "sources": [
+            "ct-singapore-antioch"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Nearly half of the Christians, 47%, were raised in another religion or in none.",
+          "sources": [
+            "pew-switching-christianity"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Methodists alone run 15 schools, with more than 22,000 students.",
+          "sources": [
+            "wcc-singapore-methodist"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1552",

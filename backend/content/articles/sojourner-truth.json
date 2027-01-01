@@ -10,7 +10,7 @@
     "en": {
       "title": "Sojourner Truth",
       "summary": "The woman who walked out of slavery, took her son’s case to court, and travelled the country telling the truth.",
-      "finished": false,
+      "finished": true,
       "facts": [
         {
           "label": "Born",

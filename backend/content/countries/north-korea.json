@@ -62,6 +62,46 @@
       ],
       "headline": "A hidden church in a land once known for revival",
       "summary": "Pyongyang was once a centre of Christian life in Asia. Today believers can worship only in secret, and being found with a Bible can mean prison or worse. Nobody knows how many there are.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Almost all Christian worship is hidden. Pyongyang has a few churches under state control: three Protestant, one Catholic and one Russian Orthodox.",
+          "sources": [
+            "od-north-korea",
+            "irf-north-korea"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Nobody can count the Christians. United Nations estimates run from 200,000 to 400,000, and one research centre says 100,000. In 1945 there were about 500,000 in the North.",
+          "sources": [
+            "irf-north-korea",
+            "ct-north-korea"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Open Doors ranked North Korea first in the world in 2026 for pressure on Christians. They and their descendants are placed in a “hostile” class.",
+          "sources": [
+            "open-doors-2026",
+            "od-north-korea"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "An estimated 80,000 to 120,000 people are held in prisons and labour camps. Many are Christians.",
+          "sources": [
+            "uscirf-north-korea-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The church has lasted through more than seventy years of pressure. In the famine of the 1990s some North Koreans found faith through churches that helped them in China, and took it home.",
+          "sources": [
+            "od-north-korea"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1887",

@@ -85,6 +85,53 @@
       ],
       "headline": "An ancient church, and many believers in prison",
       "summary": "The faith came to Eritrea through its Red Sea port in the fourth century. Nearly half its people are Christian, most of them Orthodox. Since 2002 only four faith groups have been allowed, and many other Christians have been jailed.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Most Christians belong to the Eritrean Orthodox Church, which reports 2 million members and 1,500 congregations. The Catholic and Lutheran churches are the only others that the government recognises.",
+          "sources": [
+            "wcc-eritrea-orthodox",
+            "od-eritrea"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians were 46.7% of the people in 2020, a little less than in 2010, and are projected to be 46.1% in 2070. Open Doors puts them at 44%.",
+          "sources": [
+            "pew-composition",
+            "pew-projections",
+            "od-eritrea"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Evangelical and Pentecostal churches have been closed since 2002. By one estimate about 350 Christians were in prison in 2024, and others say up to 1,000. Two pastors had been held for twenty years without a trial.",
+          "sources": [
+            "cdi-eritrea"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "In 2019 the government took over 22 Catholic health centres, which had cared for people of every faith.",
+          "sources": [
+            "vn-eritrea-clinics"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The Orthodox Church has 1,250 students preparing for the priesthood, and a school at every church and monastery.",
+          "sources": [
+            "wcc-eritrea-orthodox"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In 2023 thirteen Christian prisoners were set free after ten years.",
+          "sources": [
+            "cdi-eritrea"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "329",

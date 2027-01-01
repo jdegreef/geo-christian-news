@@ -1,0 +1,147 @@
+{
+  "en": {
+    "summary": "The Baptist faith in Jamaica was planted by a man who had been a slave. It gave enslaved people words for the freedom they longed for, and one of their deacons led the rising that helped to end slavery.",
+    "chapters": [
+      {
+        "period": "1494 to 1754",
+        "title": "Two empires",
+        "photo": "spanish-town-cathedral",
+        "passages": [
+          {
+            "text": "Columbus came in 1494, and ten Franciscan friars followed in 1512. Britain took the island in 1655. It banned the Catholic Church until 1837, and covered Jamaica with sugar estates worked by enslaved Africans.",
+            "sources": [
+              "wcc-jamaica-country",
+              "vatican-kingston-1993"
+            ]
+          },
+          {
+            "text": "Moravians, who began in 1754, were among the first missionaries of the British years.",
+            "sources": [
+              "wcc-jamaica-moravian"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1783 to 1814",
+        "title": "A freed man preaches",
+        "photo": "falmouth-knibb-church",
+        "passages": [
+          {
+            "text": "George Liele was born a slave in Virginia and set free by his master. He sailed to Jamaica in 1783, ten years before William Carey left England for India. He was the first Baptist to go to another land as a missionary.",
+            "sources": [
+              "bu-liele"
+            ]
+          },
+          {
+            "text": "He took no pay, and lived by farming and by carting goods. He baptised hundreds of people. The authorities harassed him, and once kept him in prison for more than three years.",
+            "sources": [
+              "bu-liele"
+            ]
+          },
+          {
+            "text": "By 1814 his work had led, directly or through others, to some 8,000 Baptists. That year British Baptists sent their first missionary.",
+            "sources": [
+              "bu-liele",
+              "wcc-jamaica"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1831 to 1838",
+        "title": "The rising that shook slavery",
+        "photo": "montego-bay-baptist-church",
+        "passages": [
+          {
+            "text": "Samuel Sharpe, an enslaved Baptist deacon, read in the Bible that no one can serve two masters. He planned a peaceful strike for the days after Christmas 1831.",
+            "sources": [
+              "ci-sam-sharpe"
+            ]
+          },
+          {
+            "text": "On 27 December an estate was set on fire. Tens of thousands joined what became the largest uprising of enslaved people in Britain’s Atlantic empire. It was crushed within weeks. Hundreds were killed, and more than half of the 627 people put on trial were executed.",
+            "sources": [
+              "jbs-fire-jamaica"
+            ]
+          },
+          {
+            "text": "Sharpe was hanged on 23 May 1832. “I would rather die upon yonder gallows than live in slavery,” he told the crowd.",
+            "sources": [
+              "ci-sam-sharpe"
+            ]
+          },
+          {
+            "text": "The rising and the cruel revenge that followed helped to persuade Parliament. Slavery ended in law in 1834, and full freedom came in 1838.",
+            "sources": [
+              "jbs-fire-jamaica",
+              "wcc-jamaica",
+              "wcc-jamaica-united"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1838 to 1904",
+        "title": "Schools and new villages",
+        "photo": "carmel-moravian-church",
+        "passages": [
+          {
+            "text": "Churches turned to the needs of freed people. Moravians founded settlements for them, and some 40 schools. Methodists and Presbyterians also did much for education.",
+            "sources": [
+              "wcc-jamaica-moravian",
+              "wcc-jamaica-country"
+            ]
+          },
+          {
+            "text": "By 1842 Jamaican Baptists paid their own way. They also began a society to send missionaries to Africa.",
+            "sources": [
+              "wcc-jamaica"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1951 to today",
+        "title": "Churches led by Jamaicans",
+        "photo": "kingston-trinity-moravian",
+        "passages": [
+          {
+            "text": "Jamaicans took over the leadership of their churches. Moravians chose their first Jamaican-born president in 1951. Jamaica became independent in 1962.",
+            "sources": [
+              "wcc-jamaica-moravian",
+              "wcc-jamaica-country"
+            ]
+          },
+          {
+            "text": "In 1965 Presbyterians and Congregationalists formed one church. Pentecostal churches grew strong too. The Rastafari movement, which began in Jamaica, teaches Black pride and return to Africa.",
+            "sources": [
+              "wcc-jamaica-united",
+              "wcc-jamaica-country"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "George Liele",
+        "years": "About 1750–1828",
+        "text": "The first African American to be ordained, and the founder of Baptist work in Jamaica.",
+        "source": "bu-liele"
+      },
+      {
+        "name": "Samuel Sharpe",
+        "years": "Hanged in 1832",
+        "text": "A Baptist deacon, now a national hero. He took the blame himself to save the missionaries who had been arrested.",
+        "source": "ci-sam-sharpe"
+      },
+      {
+        "name": "Merlyn Hyde Riley",
+        "years": "Baptist leader today",
+        "text": "General secretary of the Jamaica Baptist Union, who has spoken up for the people hit by Hurricane Melissa.",
+        "source": "wcc-melissa"
+      }
+    ]
+  }
+}

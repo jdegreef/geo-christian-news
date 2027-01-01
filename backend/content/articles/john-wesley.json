@@ -11,7 +11,7 @@
     "en": {
       "title": "John Wesley",
       "summary": "The Church of England priest who took the gospel out of doors, and never meant to start a new church.",
-      "finished": false,
+      "finished": true,
       "facts": [
         {
           "label": "Born",

@@ -61,10 +61,13 @@
 					<td>{government === null ? m.persecution_no_page() : GOVERNMENT[government]()}</td>
 				{/each}
 			</tr>
-			<tr>
-				<th scope="row">{m.persecution_behind_it()}</th>
-				{#each pair as { slug, causes } (slug)}<td>{causes.join('; ')}</td>{/each}
-			</tr>
+			<!-- We name causes for some countries only, and an empty cell would say there are none. -->
+			{#if pair.every(({ causes }) => causes.length)}
+				<tr>
+					<th scope="row">{m.persecution_behind_it()}</th>
+					{#each pair as { slug, causes } (slug)}<td>{causes.join('; ')}</td>{/each}
+				</tr>
+			{/if}
 		</tbody>
 	</table>
 	{#if withParts.length === 2}

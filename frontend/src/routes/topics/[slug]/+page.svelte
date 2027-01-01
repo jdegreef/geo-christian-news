@@ -222,10 +222,17 @@
 		margin-block-start: 1.75rem;
 	}
 	.ranking {
-		max-width: 34rem;
 		margin-block-end: 1.25rem;
 	}
+	/* Read down the first column, then the second. */
+	@media (min-width: 900px) {
+		.ranking {
+			columns: 2;
+			column-gap: 4rem;
+		}
+	}
 	.ranking li {
+		break-inside: avoid;
 		display: grid;
 		grid-template-columns: 2rem 1fr auto;
 		gap: 0.75rem;
