@@ -363,7 +363,8 @@ test('the footer lists the rest of the site, and the menu shows which section a 
 	for (const [link, section] of [
 		['Facts for Sunday', 'Numbers'],
 		['On this day', 'News'],
-		['The family tree of the churches', 'Learn']
+		['The family tree of the churches', 'Learn'],
+		['Infographics and drawings', 'Learn']
 	]) {
 		await footer.getByRole('link', { name: link }).click();
 		await expect(menu.locator('[aria-current=page]')).toHaveText(section);
@@ -519,8 +520,9 @@ test('a reader finds a country in the prayer calendar and opens its day', async 
 	await page.goto('/pray/calendar');
 	await page.getByRole('link', { name: 'Kiribati' }).click();
 	await expect(page.locator('main svg .dot')).toBeInViewport();
-	await page.goto('/pray?day=2027-01-01');
-	await expect(page.getByText('Friday, January 1')).toBeVisible();
+	// A day already past, so that it is never today.
+	await page.goto('/pray?day=2026-01-01');
+	await expect(page.getByText('Thursday, January 1')).toBeVisible();
 	await page.goto('/pray?day=2027-02-31');
 	await expect(page.getByText(', today').first()).toBeVisible();
 });
