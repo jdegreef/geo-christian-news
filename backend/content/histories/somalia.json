@@ -1,0 +1,159 @@
+{
+  "en": {
+    "summary": "Few countries have so small a church as Somalia, or one that has paid so much. Its story is of small beginnings, schools and hospitals, and people who stayed when it was dangerous to stay.",
+    "chapters": [
+      {
+        "period": "Before 1500",
+        "title": "Traces of an early faith",
+        "passages": [
+          {
+            "text": "Early Arab writers suggest that there were Christians in what is now Somalia in the tenth century. The port of Saylac was described as Christian, with a few Muslim traders.",
+            "sources": [
+              "zwemer-somalia"
+            ]
+          },
+          {
+            "text": "Some think that the faith came from the Christian kingdom of Aksum, to the north-west, and lasted until about 1500. The evidence is thin.",
+            "sources": [
+              "zwemer-somalia",
+              "bu-somali-christians"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1881 to 1935",
+        "title": "Orphans, and the first Lutherans",
+        "photo": "berbera-boats",
+        "passages": [
+          {
+            "text": "Catholic missionaries opened an orphanage near Berbera, on the northern coast, in 1881. The British later made them leave.",
+            "sources": [
+              "zwemer-somalia",
+              "somali-bible-history"
+            ]
+          },
+          {
+            "text": "Swedish Lutherans came to Kismayo in the south in 1896 and spread to other towns. They won some adult believers. The Italian rulers expelled them in 1935.",
+            "sources": [
+              "somali-bible-history"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1904 to 1960",
+        "title": "A cathedral in Mogadishu",
+        "photo": "mogadishu-cathedral-front",
+        "passages": [
+          {
+            "text": "The Catholic Church came to Mogadishu in 1904, under Italian rule. A cathedral was built in 1928.",
+            "sources": [
+              "somali-bible-history"
+            ]
+          },
+          {
+            "text": "Catholics ran schools, with 1,776 pupils in 1939. In 1940 their bishop reported 40,000 Somali Catholics. A later bishop, Giorgio Bertin, thinks that figures like this are too high.",
+            "sources": [
+              "somali-bible-history"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1953 to 1976",
+        "title": "Mennonites and Somali believers",
+        "passages": [
+          {
+            "text": "Mennonites came to Mogadishu in 1953, and the Sudan Interior Mission a year later.",
+            "sources": [
+              "zwemer-somalia"
+            ]
+          },
+          {
+            "text": "In 1962 the Mennonite Merlin Grove was stabbed to death in Mogadishu. The mission stayed. In 1966 groups of Somali Christians in three towns joined the Mennonite church.",
+            "sources": [
+              "somali-bible-history"
+            ]
+          },
+          {
+            "text": "The government took over the 15 Catholic schools in 1972. In 1976 it expelled both Protestant missions.",
+            "sources": [
+              "encyclopedia-somalia",
+              "somali-bible-history"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1980 to 1998",
+        "title": "A bishop is killed, and a state falls",
+        "photo": "mogadishu-cathedral-inside",
+        "passages": [
+          {
+            "text": "Bishop Salvatore Colombo founded the charity Caritas Somalia in 1980. It dug hundreds of wells. The cathedral opened a library for Muslims and Christians to share, and the Catholic service was put into Somali.",
+            "sources": [
+              "encyclopedia-somalia"
+            ]
+          },
+          {
+            "text": "The bishop was murdered in July 1989. War reached Mogadishu at the end of 1990, and within weeks the cathedral had burned.",
+            "sources": [
+              "encyclopedia-somalia"
+            ]
+          },
+          {
+            "text": "Some Consolata sisters went on running a hospital in the ruined city, and treated 500 children a week. In 1998 one of them was kidnapped, and they had to leave.",
+            "sources": [
+              "encyclopedia-somalia"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "2001 to today",
+        "title": "Forgiveness, and a hidden church",
+        "passages": [
+          {
+            "text": "Sister Leonella Sgorbati, a nurse from Italy, began a school for nurses and midwives in Mogadishu. Gunmen killed her in September 2006, and her guard too. On the way to hospital she said the word “pardon” three times.",
+            "sources": [
+              "vn-sgorbati"
+            ]
+          },
+          {
+            "text": "Every registered church has been closed or destroyed. Open Doors speaks of hundreds of Christians, and gives no exact number for their safety.",
+            "sources": [
+              "od-somalia"
+            ]
+          },
+          {
+            "text": "Some of the old missions still reach out to Somalis from Kenya and Ethiopia.",
+            "sources": [
+              "zwemer-somalia"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Merlin Grove",
+        "years": "Died 1962",
+        "text": "A Mennonite missionary from Canada, killed in Mogadishu.",
+        "source": "somali-bible-history"
+      },
+      {
+        "name": "Salvatore Colombo",
+        "years": "Died 1989",
+        "text": "The Catholic bishop of Mogadishu, who founded Caritas Somalia.",
+        "source": "encyclopedia-somalia"
+      },
+      {
+        "name": "Leonella Sgorbati",
+        "years": "1940–2006",
+        "text": "A nurse and nun who trained Somali midwives and forgave those who killed her.",
+        "source": "vn-sgorbati"
+      }
+    ]
+  }
+}

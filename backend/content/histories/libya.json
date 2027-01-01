@@ -1,0 +1,185 @@
+{
+  "en": {
+    "summary": "A man from Cyrene, in today’s Libya, carried the cross of Jesus. Churches once lined this coast. After the Arab conquest they slowly disappeared, and nearly all Christians in Libya today have come from other countries.",
+    "chapters": [
+      {
+        "period": "1st to 3rd centuries",
+        "title": "Men of Cyrene",
+        "passages": [
+          {
+            "text": "Simon of Cyrene carried the cross. Jews from the parts of Libya near Cyrene heard Peter preach at Pentecost.",
+            "sources": [
+              "mark-15",
+              "acts-2"
+            ]
+          },
+          {
+            "text": "Believers from Cyrene and Cyprus were among the first to tell people who were not Jews about Jesus. They did it at Antioch.",
+            "sources": [
+              "acts-11"
+            ]
+          },
+          {
+            "text": "Coptic tradition says that the evangelist Mark was a Jew from Cyrene, who went on to Egypt.",
+            "sources": [
+              "vatican-libya"
+            ]
+          },
+          {
+            "text": "Victor, from Leptis Magna on the western coast, became bishop of Rome in about 186.",
+            "sources": [
+              "vatican-libya"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "4th and 5th centuries",
+        "title": "Arius and a married bishop",
+        "photo": "apollonia-east-basilica",
+        "passages": [
+          {
+            "text": "Arius, a priest in Alexandria, was probably born in Libya in about 250. He taught that Jesus was not equal to God the Father. The Council of Nicaea rejected this in 325, and wrote the creed that churches still say.",
+            "sources": [
+              "ebsco-arius",
+              "ct-nicaea"
+            ]
+          },
+          {
+            "text": "Synesius of Cyrene was a philosopher. When the people wanted him as bishop of Ptolemais, in about 410, he said openly that he had doubts, and that he would never send his wife away. He was made bishop all the same.",
+            "sources": [
+              "livius-synesius"
+            ]
+          },
+          {
+            "text": "A governor ignored the safety that a church had offered to people who fled there. Synesius put him out of the church. He also wrote a lament for his ruined country. His three sons died before him.",
+            "sources": [
+              "livius-synesius"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "6th and 7th centuries",
+        "title": "Mosaics, then silence",
+        "photo": "qasr-libya-bird-mosaic",
+        "passages": [
+          {
+            "text": "Archaeologists have recorded at least 35 ancient churches in the east of Libya. One of them, at Qasr Libya, had a floor of mosaic pictures of birds, beasts and buildings.",
+            "sources": [
+              "oapen-cyrenaica"
+            ]
+          },
+          {
+            "text": "The Arabs took Cyrene in 642 and all of Libya by 670. The church in North Africa was already weak after the Vandal invasions. In time it disappeared.",
+            "sources": [
+              "vatican-libya"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1600s to 1969",
+        "title": "Slaves, friars and Italians",
+        "photo": "benghazi-old-cathedral",
+        "passages": [
+          {
+            "text": "Pirates brought Christian captives to Tripoli and held them as slaves. In 1630 some captured Franciscans were freed, and chose to stay to look after the others.",
+            "sources": [
+              "ofm-libya"
+            ]
+          },
+          {
+            "text": "A church was built in the old city of Tripoli in 1645, and one was founded in Benghazi in 1858 with the leave of the Ottoman sultan.",
+            "sources": [
+              "vatican-libya"
+            ]
+          },
+          {
+            "text": "As Italy’s power grew, Catholics from Italy came to live in Libya. Tripoli became the seat of a bishop in 1911 and Benghazi in 1927.",
+            "sources": [
+              "vatican-libya"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1969 to 2011",
+        "title": "Under Gaddafi",
+        "passages": [
+          {
+            "text": "Muammar Gaddafi took power in 1969. The next year the government expelled the Italians and took church property. The cathedral in Tripoli became a mosque.",
+            "sources": [
+              "ofm-libya",
+              "vatican-libya"
+            ]
+          },
+          {
+            "text": "Talks went on. Tripoli held a congress of Muslims and Christians in 1976, and Libya and the Holy See opened diplomatic relations in 1997.",
+            "sources": [
+              "vatican-libya"
+            ]
+          },
+          {
+            "text": "The church cared for migrants. Its health workers saw more than 1,400 people in 23 months, and volunteers visited prisoners.",
+            "sources": [
+              "vatican-libya"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "2011 to today",
+        "title": "War, and a church of strangers",
+        "passages": [
+          {
+            "text": "After the revolution of 2011 most Catholic sisters left. Mother Teresa’s sisters, the Missionaries of Charity, stayed.",
+            "sources": [
+              "ofm-libya"
+            ]
+          },
+          {
+            "text": "In 2015 fighters of the Islamic State group killed 21 Christian workers on the coast near Sirte, 20 Egyptians and a man from Ghana. A Libyan court later sentenced 37 people for it.",
+            "sources": [
+              "vn-libya-martyrs",
+              "irf-libya"
+            ]
+          },
+          {
+            "text": "There are about 36,000 Christians. Almost all are foreigners. Libyans who believe must keep it secret, and some were arrested in 2023.",
+            "sources": [
+              "irf-libya",
+              "od-libya"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Simon of Cyrene",
+        "years": "1st century",
+        "text": "The man from Libya who was made to carry the cross of Jesus.",
+        "source": "mark-15"
+      },
+      {
+        "name": "Victor I",
+        "years": "",
+        "text": "A bishop of Rome from Leptis Magna, chosen in about 186.",
+        "source": "vatican-libya"
+      },
+      {
+        "name": "Arius",
+        "years": "About 250–336",
+        "text": "A priest whose teaching led to the Council of Nicaea, which rejected it.",
+        "source": "ebsco-arius"
+      },
+      {
+        "name": "Synesius of Cyrene",
+        "years": "Died about 413",
+        "text": "A philosopher and married man who became bishop in a time of war.",
+        "source": "livius-synesius"
+      }
+    ]
+  }
+}
