@@ -224,5 +224,55 @@
   "zimbabwe": {
     "history": ["1560", "1879", "1896", "1932", "1980", "1998"],
     "facts": ["Pilgrims come each year", "Bernard Mizeki learned many", "The Reformed Church in"]
+  },
+  "china": {
+    "history": ["635", "1601", "1807", "1900", "1966–1976", "1979"],
+    "facts": ["A printing works in", "House churches are not", "Open Doors places China"],
+    "note": "Open Doors estimates about"
+  },
+  "eritrea": {
+    "history": ["329", "1866", "1993", "2002", "2019", "2023"],
+    "facts": ["Four groups are recognised", "About 350 Christians were", "Open Doors places Eritrea"],
+    "note": "Open Doors counts about"
+  },
+  "iran": {
+    "history": ["1st century", "About 224", "339–379", "1834", "1979", "2025"],
+    "facts": ["People who have come", "Armenian and Assyrian Christians", "Open Doors places Iran"],
+    "note": "Counts of Christians in"
+  },
+  "libya": {
+    "history": ["About 410", "1600s", "1858", "1970", "2011", "2015"],
+    "facts": ["Simon, who carried the", "Pope Francis added the", "Open Doors places Libya"],
+    "note": "Libya has about 36,000"
+  },
+  "north-korea": {
+    "history": ["1887", "1907", "1945", "1950–1953", "1990s", "2020"],
+    "facts": ["Pyongyang had so many", "Meeting for worship is", "Open Doors places North"],
+    "note": "Nobody can count the"
+  },
+  "pakistan": {
+    "history": ["1595", "1873", "1904", "1970", "2011", "2023"],
+    "facts": ["Most of Pakistan’s Christians", "Imam-ud-Din Shahbaz lost his", "Open Doors places Pakistan"],
+    "note": "Open Doors uses a"
+  },
+  "somalia": {
+    "history": ["1881", "1928", "1953", "1972", "1991", "2006"],
+    "facts": ["Open Doors speaks of", "Sister Leonella set up", "Open Doors places Somalia"],
+    "note": "Christians are fewer than"
+  },
+  "sudan": {
+    "history": ["About 543–580", "1323", "1873", "1890", "1976", "2023"],
+    "facts": ["By about the year", "At least 150 churches", "Open Doors places Sudan"],
+    "note": "Counts of Christians in"
+  },
+  "syria": {
+    "history": ["1st century", "About 390–459", "7th century", "1957", "2011", "2025"],
+    "facts": ["Syria has two Orthodox", "The street called Straight,", "Syria rose from 18th"],
+    "note": "Counts of Syria’s Christians"
+  },
+  "yemen": {
+    "history": ["About 340", "523", "1542", "1886", "1973", "2016"],
+    "facts": ["At least 95% of", "Yemen’s three official church", "Open Doors places Yemen"],
+    "note": "Christians are fewer than"
   }
 }

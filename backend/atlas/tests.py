@@ -1740,8 +1740,11 @@ class ExplainerTests(TestCase):
             self.assertTrue(country["photo"], country["slug"])
             history = self.get(f"countries/{country['slug']}/infographic")["history"]
             self.assertEqual(history, sorted(history), country["slug"])
-        self.assertFalse(self.get("countries/china")["has_infographic"])
-        self.assertEqual(self.client.get("/api/countries/china/infographic/").status_code, 404)
+        with patch.dict(one_page_countries()):
+            del one_page_countries()["kenya"]
+            self.assertFalse(self.get("countries/kenya")["has_infographic"])
+            response = self.client.get("/api/countries/kenya/infographic/")
+            self.assertEqual(response.status_code, 404)
 
     def test_every_step_of_an_explainer_has_a_source(self):
         cards = self.get("infographics")["explainers"]

@@ -197,7 +197,10 @@ export function infographic(country: Country, page: OnePage): Slide {
 		});
 	}
 
-	heading(at(1), y, column.w, 28, m.info_where(), 12);
+	// The map fills the place of a picture we have no numbers for.
+	const left = page.people ? at(1) : at(0);
+	const across = (page.change.length ? at(1) : at(2)) + column.w - left;
+	heading(left, y, across, 28, m.info_where(), 12);
 	const countries = Object.entries(map.countries);
 	const own = countries.find(([slug]) => slug === country.slug)?.[1];
 	if (own) {
@@ -209,11 +212,12 @@ export function infographic(country: Country, page: OnePage): Slide {
 		const middle = mainland ? own : { x: box.x + box.w / 2, y: box.y + box.h / 2 };
 		const w = mainland ?? Math.max(1500, box.w * 1.2, (box.h * 1.2 * column.w) / tall);
 		const h = (w * tall) / column.w;
-		const view = { x: middle.x - w / 2, y: middle.y - h / 2, w, h };
-		block({ x: at(1), y: y + 30, w: column.w, h: tall }, INK.soft);
+		const wide = (h * across) / tall;
+		const view = { x: middle.x - wide / 2, y: middle.y - h / 2, w: wide, h };
+		block({ x: left, y: y + 30, w: across, h: tall }, INK.soft);
 		parts.push({
 			kind: 'drawing',
-			...inches({ x: at(1), y: y + 30, w: column.w, h: tall }),
+			...inches({ x: left, y: y + 30, w: across, h: tall }),
 			view,
 			line: INK.paper,
 			paths: [
@@ -225,7 +229,7 @@ export function infographic(country: Country, page: OnePage): Slide {
 			],
 			ring: Math.max(box.w, box.h) < w / 10 ? { ...middle, color: INK.accent } : undefined
 		});
-		add({ x: at(1), y: caption, w: column.w, h: 13 }, country.region?.name ?? country.name, {
+		add({ x: left, y: caption, w: across, h: 13 }, country.region?.name ?? country.name, {
 			...SMALL,
 			size: 9,
 			align: 'center'
