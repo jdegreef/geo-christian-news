@@ -76,10 +76,9 @@
 		background: var(--surface-2);
 		border-block-end: 1px solid var(--border);
 	}
-	/* Three columns keep the links centred whatever sits on either side. */
 	.bar {
 		display: grid;
-		grid-template-columns: 1fr auto 1fr;
+		grid-template-columns: auto 1fr auto;
 		align-items: center;
 		grid-template-rows: 4.1rem;
 		gap: 0 0.9rem;
@@ -90,6 +89,7 @@
 	}
 	.links {
 		display: flex;
+		justify-content: center;
 		gap: 0.25rem;
 	}
 	.links a {
@@ -97,7 +97,7 @@
 		align-items: center;
 		gap: 0.4rem;
 		min-height: 44px;
-		padding: 0.35rem 0.75rem;
+		padding: 0.35rem 0.6rem;
 		border-radius: var(--radius-pill);
 		color: var(--muted);
 		white-space: nowrap;
@@ -111,7 +111,7 @@
 		color: var(--text);
 		font-weight: 600;
 		background: linear-gradient(var(--section-hue), var(--section-hue)) no-repeat center bottom /
-			calc(100% - 1.5rem) 2px;
+			calc(100% - 1.2rem) 2px;
 	}
 	.links a:hover :global(svg),
 	.links a[aria-current] :global(svg) {
@@ -135,25 +135,13 @@
 		color: var(--text);
 		cursor: pointer;
 	}
-	/* Not enough room to centre the links without squeezing the logo. */
-	@media (max-width: 1199.98px) {
-		.bar {
-			grid-template-columns: auto 1fr auto;
-		}
-		.links {
-			justify-content: end;
-		}
-		.links a {
-			padding-inline: 0.6rem;
-		}
-	}
-	/* Without this the icons shrink to dots. */
-	@media (min-width: 900px) and (max-width: 1199.98px) {
+	/* Eight links with icons would squeeze the logo and the search. */
+	@media (min-width: 1100px) {
 		.links :global(svg) {
 			display: none;
 		}
 	}
-	@media (max-width: 899.98px) {
+	@media (max-width: 1099.98px) {
 		.bar {
 			grid-template-columns: 1fr auto;
 		}

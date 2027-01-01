@@ -1,0 +1,2622 @@
+{
+  "parts_source": "od-scores-2026",
+  "countries": {
+    "north-korea": {
+      "parts": [
+        16.7,
+        16.7,
+        16.7,
+        16.7,
+        16.7,
+        13.9
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 2
+        },
+        {
+          "year": 2023,
+          "rank": 1
+        },
+        {
+          "year": 2024,
+          "rank": 1
+        },
+        {
+          "year": 2025,
+          "rank": 1
+        },
+        {
+          "year": 2026,
+          "rank": 1
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "There is no freedom of religion. Christians who are found are sent to labour camps with their families, or killed. Since 2020 a law has banned the Bible. The few churches in Pyongyang that visitors see are run by the state.",
+              "sources": [
+                "od-north-korea"
+              ]
+            },
+            {
+              "text": "People are also punished for shamanism, which ordinary citizens and officials practise in secret.",
+              "sources": [
+                "od-north-korea"
+              ]
+            }
+          ],
+          "pray": [
+            "For believers who cannot tell even their own children what they believe.",
+            "For people in the camps, and for the day when the gates are opened."
+          ]
+        }
+      }
+    },
+    "somalia": {
+      "parts": [
+        16.7,
+        16.7,
+        16.7,
+        16.7,
+        16.7,
+        11.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 3
+        },
+        {
+          "year": 2023,
+          "rank": 2
+        },
+        {
+          "year": 2024,
+          "rank": 2
+        },
+        {
+          "year": 2025,
+          "rank": 2
+        },
+        {
+          "year": 2026,
+          "rank": 2
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The armed group al-Shabaab has won back ground and wants no Christians left in the country. Leaving Islam is seen as a betrayal of the clan, so a believer may be in danger from relatives too. Worship has to be completely secret.",
+              "sources": [
+                "od-somalia"
+              ]
+            },
+            {
+              "text": "Shia Muslims keep a low profile, and moderate Sunnis are attacked as well.",
+              "sources": [
+                "od-somalia"
+              ]
+            }
+          ],
+          "pray": [
+            "For Somali believers who have never met another Christian.",
+            "For peace, and a government that can protect everyone."
+          ]
+        }
+      }
+    },
+    "yemen": {
+      "parts": [
+        16.7,
+        16.7,
+        16.7,
+        16.7,
+        16.7,
+        9.8
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 5
+        },
+        {
+          "year": 2023,
+          "rank": 3
+        },
+        {
+          "year": 2024,
+          "rank": 5
+        },
+        {
+          "year": 2025,
+          "rank": 3
+        },
+        {
+          "year": 2026,
+          "rank": 3
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Most Yemeni Christians grew up as Muslims, and they meet in secret or not at all. Dozens of small fellowships have had to stop. In a hungry country, aid is often handed out through mosques, and Christians can be passed over.",
+              "sources": [
+                "od-yemen"
+              ]
+            }
+          ],
+          "pray": [
+            "For food, medicine and peace in Yemen.",
+            "For believers who have lost their fellowship, that they will find one another again."
+          ]
+        }
+      }
+    },
+    "sudan": {
+      "parts": [
+        14.1,
+        14.2,
+        15.5,
+        16.0,
+        16.1,
+        16.7
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 13
+        },
+        {
+          "year": 2023,
+          "rank": 10
+        },
+        {
+          "year": 2024,
+          "rank": 8
+        },
+        {
+          "year": 2025,
+          "rank": 5
+        },
+        {
+          "year": 2026,
+          "rank": 4
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "War between the army and the Rapid Support Forces began in April 2023. Hundreds of churches have been damaged, services have been broken up and church leaders have been held. Converts and Christians from African ethnic groups are treated worst.",
+              "sources": [
+                "od-sudan"
+              ]
+            },
+            {
+              "text": "Shia and Sufi Muslims have been attacked too, and holy places of the Sufis have been destroyed.",
+              "sources": [
+                "od-sudan"
+              ]
+            }
+          ],
+          "pray": [
+            "For an end to the war.",
+            "For churches that go on feeding their neighbours."
+          ]
+        }
+      }
+    },
+    "eritrea": {
+      "parts": [
+        14.6,
+        14.9,
+        15.5,
+        15.9,
+        15.9,
+        13.3
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 6
+        },
+        {
+          "year": 2023,
+          "rank": 4
+        },
+        {
+          "year": 2024,
+          "rank": 4
+        },
+        {
+          "year": 2025,
+          "rank": 6
+        },
+        {
+          "year": 2026,
+          "rank": 5
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The state recognises only four religious groups. Christians outside them can be held for years with no trial, some in shipping containers. National service has no end date, and people who worship while they serve are punished.",
+              "sources": [
+                "od-eritrea"
+              ]
+            }
+          ],
+          "pray": [
+            "For prisoners in heat and darkness, and for their families who wait.",
+            "For young people on dangerous roads out of the country."
+          ]
+        }
+      }
+    },
+    "syria": {
+      "parts": [
+        14.6,
+        14.6,
+        14.3,
+        15.1,
+        14.9,
+        16.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 15
+        },
+        {
+          "year": 2023,
+          "rank": 12
+        },
+        {
+          "year": 2024,
+          "rank": 12
+        },
+        {
+          "year": 2025,
+          "rank": 18
+        },
+        {
+          "year": 2026,
+          "rank": 6
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The government of Bashar al-Assad fell in December 2024, and an Islamist group now leads the country. Christians report more deaths and attacks on churches, including a deadly attack on a church in Damascus in June 2025. It rose from 18th to 6th on the list in one year.",
+              "sources": [
+                "od-syria",
+                "od-scores-2026"
+              ]
+            },
+            {
+              "text": "Alawites and Druze suffered most in the killings of March and July 2025. Yazidis and Shia Muslims are under threat as well.",
+              "sources": [
+                "od-syria"
+              ]
+            }
+          ],
+          "pray": [
+            "For those who mourn, and for courage to open the church doors again.",
+            "For a new Syria with room for all its peoples."
+          ]
+        }
+      }
+    },
+    "nigeria": {
+      "parts": [
+        13.5,
+        14.1,
+        14.6,
+        14.9,
+        14.8,
+        16.7
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 7
+        },
+        {
+          "year": 2023,
+          "rank": 6
+        },
+        {
+          "year": 2024,
+          "rank": 6
+        },
+        {
+          "year": 2025,
+          "rank": 7
+        },
+        {
+          "year": 2026,
+          "rank": 7
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "In the north, armed groups attack Christian communities, and in states with Sharia law Christians are denied basic freedoms. Open Doors says that Fulani militants and bandits now do more of the violence than Boko Haram and its rival together. The violence has spread to the south.",
+              "sources": [
+                "od-nigeria"
+              ]
+            },
+            {
+              "text": "More and more Muslims, many of them Hausa, are killed, abducted or driven out by the same groups.",
+              "sources": [
+                "od-nigeria"
+              ]
+            }
+          ],
+          "pray": [
+            "For villages that are afraid of the night.",
+            "For honest courts, and for Christians and Muslims who work for peace side by side."
+          ]
+        }
+      }
+    },
+    "pakistan": {
+      "parts": [
+        13.4,
+        13.9,
+        15.0,
+        15.0,
+        13.0,
+        16.3
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 8
+        },
+        {
+          "year": 2023,
+          "rank": 7
+        },
+        {
+          "year": 2024,
+          "rank": 7
+        },
+        {
+          "year": 2025,
+          "rank": 8
+        },
+        {
+          "year": 2026,
+          "rank": 8
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Blasphemy laws are used to frighten Christians, settle quarrels and take land. Many Christians are poor and do the jobs that others refuse. Girls are at risk of being abducted, converted and married by force.",
+              "sources": [
+                "od-pakistan"
+              ]
+            },
+            {
+              "text": "Most people accused of blasphemy are Muslims, and many are Ahmadis. Hindu girls are taken too.",
+              "sources": [
+                "od-pakistan"
+              ]
+            }
+          ],
+          "pray": [
+            "For people waiting in prison on a false charge.",
+            "For girls to be safe, and for judges with courage."
+          ]
+        }
+      }
+    },
+    "libya": {
+      "parts": [
+        16.0,
+        15.9,
+        15.9,
+        16.2,
+        16.4,
+        6.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 4
+        },
+        {
+          "year": 2023,
+          "rank": 5
+        },
+        {
+          "year": 2024,
+          "rank": 3
+        },
+        {
+          "year": 2025,
+          "rank": 4
+        },
+        {
+          "year": 2026,
+          "rank": 9
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "No single government is in control. Libyan Christians keep their faith secret, and the authorities watch what they do online. Migrants from other parts of Africa, many of them Christians, are kidnapped for ransom or forced to work.",
+              "sources": [
+                "od-libya"
+              ]
+            },
+            {
+              "text": "Ibadi and Sufi Muslims are attacked by Sunni armed groups.",
+              "sources": [
+                "od-libya"
+              ]
+            }
+          ],
+          "pray": [
+            "For migrants in detention, and for those at sea tonight.",
+            "For the few Libyan believers to find one another safely."
+          ]
+        }
+      }
+    },
+    "iran": {
+      "parts": [
+        14.9,
+        14.6,
+        13.5,
+        16.0,
+        16.5,
+        11.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 9
+        },
+        {
+          "year": 2023,
+          "rank": 8
+        },
+        {
+          "year": 2024,
+          "rank": 9
+        },
+        {
+          "year": 2025,
+          "rank": 9
+        },
+        {
+          "year": 2026,
+          "rank": 10
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Converts from Islam are arrested and given long sentences, often for acting against national security. At least 50 Christians were detained just after the war with Israel in June 2025. Armenian and Assyrian churches are allowed, but may not welcome Persian speakers.",
+              "sources": [
+                "od-iran"
+              ]
+            },
+            {
+              "text": "The Baha’is are persecuted harshly, and Sunni Muslims and Sufis also face limits.",
+              "sources": [
+                "od-iran"
+              ]
+            }
+          ],
+          "pray": [
+            "For house churches, and for those in prison.",
+            "For new believers who learn the faith alone, from a screen."
+          ]
+        }
+      }
+    },
+    "afghanistan": {
+      "parts": [
+        15.6,
+        16.5,
+        15.9,
+        16.4,
+        16.7,
+        4.8
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 1
+        },
+        {
+          "year": 2023,
+          "rank": 9
+        },
+        {
+          "year": 2024,
+          "rank": 10
+        },
+        {
+          "year": 2025,
+          "rank": 10
+        },
+        {
+          "year": 2026,
+          "rank": 11
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The Taliban do not accept that an Afghan can be a Christian. Almost all believers are converts, and leaving Islam can be punished by death. They meet rarely and in secret, and women are in double danger.",
+              "sources": [
+                "od-afghanistan"
+              ]
+            },
+            {
+              "text": "Shia and Ahmadi Muslims, Sikhs, Hindus and Baha’is are also attacked.",
+              "sources": [
+                "od-afghanistan"
+              ]
+            }
+          ],
+          "pray": [
+            "For Christians who have been sent back to Afghanistan.",
+            "For Afghan women and girls."
+          ]
+        }
+      }
+    },
+    "india": {
+      "parts": [
+        12.4,
+        13.1,
+        13.2,
+        15.1,
+        13.7,
+        16.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 10
+        },
+        {
+          "year": 2023,
+          "rank": 11
+        },
+        {
+          "year": 2024,
+          "rank": 11
+        },
+        {
+          "year": 2025,
+          "rank": 11
+        },
+        {
+          "year": 2026,
+          "rank": 12
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Hindu nationalists say that Christians do not belong, and mobs attack them. Twelve states have laws against conversion, and these are used more and more to prosecute Christians. Converts from Hinduism are under the most pressure.",
+              "sources": [
+                "od-india"
+              ]
+            },
+            {
+              "text": "The Muslim minority is much larger, and has been attacked for a long time. Most hate speech is aimed at Muslims.",
+              "sources": [
+                "od-india"
+              ]
+            }
+          ],
+          "pray": [
+            "For pastors who face false charges.",
+            "For Manipur, and for Hindu neighbours who stand up for Christians."
+          ]
+        }
+      }
+    },
+    "saudi-arabia": {
+      "parts": [
+        15.2,
+        15.5,
+        14.9,
+        15.8,
+        16.6,
+        4.3
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 11
+        },
+        {
+          "year": 2023,
+          "rank": 13
+        },
+        {
+          "year": 2024,
+          "rank": 13
+        },
+        {
+          "year": 2025,
+          "rank": 12
+        },
+        {
+          "year": 2026,
+          "rank": 13
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Most Christians here are workers from Asia and Africa. They may not share their faith, and some were expelled by 2025. A small but growing number of Saudis have become Christians, and most keep it from their families.",
+              "sources": [
+                "od-saudi-arabia"
+              ]
+            },
+            {
+              "text": "Shia Muslims, about one person in ten, face discrimination, and some have been executed.",
+              "sources": [
+                "od-saudi-arabia"
+              ]
+            }
+          ],
+          "pray": [
+            "For migrant workers who are far from home and badly treated.",
+            "For Saudi believers who have nobody to talk to."
+          ]
+        }
+      }
+    },
+    "myanmar": {
+      "parts": [
+        12.7,
+        11.5,
+        13.2,
+        14.3,
+        13.0,
+        16.3
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 12
+        },
+        {
+          "year": 2023,
+          "rank": 14
+        },
+        {
+          "year": 2024,
+          "rank": 17
+        },
+        {
+          "year": 2025,
+          "rank": 13
+        },
+        {
+          "year": 2026,
+          "rank": 14
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "To be Burmese, many people say, is to be Buddhist. Civil war has hit the border areas where many Christians live, and more than 3.5 million people have fled inside the country. A great earthquake in March 2025 made everything harder.",
+              "sources": [
+                "od-myanmar"
+              ]
+            }
+          ],
+          "pray": [
+            "For families living in camps and forests.",
+            "For peace between Myanmar’s many peoples."
+          ]
+        }
+      }
+    },
+    "mali": {
+      "parts": [
+        11.1,
+        10.1,
+        14.7,
+        13.0,
+        15.2,
+        16.7
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 24
+        },
+        {
+          "year": 2023,
+          "rank": 17
+        },
+        {
+          "year": 2024,
+          "rank": 14
+        },
+        {
+          "year": 2025,
+          "rank": 14
+        },
+        {
+          "year": 2026,
+          "rank": 15
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Islamist armed groups have spread from the north to the centre and south, and have burned churches and abducted Christians. Many areas are no longer safe for them. The military government also watches and arrests those who speak out.",
+              "sources": [
+                "od-mali"
+              ]
+            }
+          ],
+          "pray": [
+            "For churches that have had to leave their villages.",
+            "For those who have been abducted, and for their return."
+          ]
+        }
+      }
+    },
+    "burkina-faso": {
+      "parts": [
+        11.7,
+        9.7,
+        13.5,
+        13.8,
+        14.9,
+        16.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 32
+        },
+        {
+          "year": 2023,
+          "rank": 23
+        },
+        {
+          "year": 2024,
+          "rank": 20
+        },
+        {
+          "year": 2025,
+          "rank": 20
+        },
+        {
+          "year": 2026,
+          "rank": 16
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The state has lost control of large areas to armed groups. They burn churches, force Christian institutions to close, and drive people from their homes. The country has risen from 32nd on the list in 2022 to 16th.",
+              "sources": [
+                "od-burkina-faso"
+              ]
+            },
+            {
+              "text": "Sufi Muslims are threatened too, and teachers are forced to change what they teach.",
+              "sources": [
+                "od-burkina-faso"
+              ]
+            }
+          ],
+          "pray": [
+            "For families who have fled with nothing.",
+            "For Burkina Faso’s long friendship between Muslims and Christians to last."
+          ]
+        }
+      }
+    },
+    "china": {
+      "parts": [
+        13.4,
+        9.5,
+        13.0,
+        15.8,
+        16.1,
+        11.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 17
+        },
+        {
+          "year": 2023,
+          "rank": 16
+        },
+        {
+          "year": 2024,
+          "rank": 19
+        },
+        {
+          "year": 2025,
+          "rank": 15
+        },
+        {
+          "year": 2026,
+          "rank": 17
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The Communist Party sees religion as a threat. Only churches inside two official bodies are legal, and they must fit their teaching to the Party. House churches are raided and their leaders arrested, and there are new limits on what clergy may do online.",
+              "sources": [
+                "od-china"
+              ]
+            },
+            {
+              "text": "Around a million Muslims in Xinjiang have been held in camps, and Tibetan Buddhists are under heavy pressure.",
+              "sources": [
+                "od-china"
+              ]
+            }
+          ],
+          "pray": [
+            "For house churches that now meet in groups of ten or twenty.",
+            "For wisdom for leaders of registered churches."
+          ]
+        }
+      }
+    },
+    "iraq": {
+      "parts": [
+        14.2,
+        14.4,
+        14.3,
+        14.9,
+        13.9,
+        7.2
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 14
+        },
+        {
+          "year": 2023,
+          "rank": 18
+        },
+        {
+          "year": 2024,
+          "rank": 16
+        },
+        {
+          "year": 2025,
+          "rank": 17
+        },
+        {
+          "year": 2026,
+          "rank": 18
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Armed Shia groups backed by Iran have taken local power from Christians in the towns where they live. Christian families report that their homes and land have been taken. Turkish and Iranian attacks on Kurdish fighters have emptied Christian villages.",
+              "sources": [
+                "od-iraq"
+              ]
+            },
+            {
+              "text": "The Yazidis suffered atrocities under the so-called Islamic State, and are still waiting for the help that a law promised them.",
+              "sources": [
+                "od-iraq"
+              ]
+            }
+          ],
+          "pray": [
+            "For Iraq’s ancient churches, that they will have a future at home.",
+            "For justice for the Yazidis."
+          ]
+        }
+      }
+    },
+    "maldives": {
+      "parts": [
+        15.8,
+        15.6,
+        14.3,
+        15.5,
+        16.5,
+        0.7
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 16
+        },
+        {
+          "year": 2023,
+          "rank": 15
+        },
+        {
+          "year": 2024,
+          "rank": 18
+        },
+        {
+          "year": 2025,
+          "rank": 16
+        },
+        {
+          "year": 2026,
+          "rank": 19
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The law says that every citizen must be a Muslim. Anyone who becomes a Christian may lose their citizenship. There are no official churches. Foreign workers meet quietly and are watched, and it is dangerous to own Christian books in the local language.",
+              "sources": [
+                "od-maldives"
+              ]
+            },
+            {
+              "text": "Atheists, and Muslims who are thought not to be strict enough, are threatened as well.",
+              "sources": [
+                "od-maldives"
+              ]
+            }
+          ],
+          "pray": [
+            "For Maldivian believers, who are very few and very alone.",
+            "For Christians from India and Sri Lanka who work on the islands."
+          ]
+        }
+      }
+    },
+    "algeria": {
+      "parts": [
+        14.7,
+        14.5,
+        12.2,
+        14.9,
+        16.1,
+        4.8
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 22
+        },
+        {
+          "year": 2023,
+          "rank": 19
+        },
+        {
+          "year": 2024,
+          "rank": 15
+        },
+        {
+          "year": 2025,
+          "rank": 19
+        },
+        {
+          "year": 2026,
+          "rank": 20
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "All 47 churches of the main Protestant body have stopped their activities because of state pressure. More than 50 Christians were prosecuted in a year. Most Algerian Christians are converts from Islam, and many now have nowhere to worship together.",
+              "sources": [
+                "od-algeria"
+              ]
+            },
+            {
+              "text": "Ahmadi Muslims are prosecuted, and Shia Muslims and Jews are also under pressure.",
+              "sources": [
+                "od-algeria"
+              ]
+            }
+          ],
+          "pray": [
+            "For churches to be allowed to open their doors.",
+            "For believers who have been left on their own."
+          ]
+        }
+      }
+    },
+    "mauritania": {
+      "parts": [
+        14.7,
+        14.3,
+        13.9,
+        14.3,
+        15.3,
+        3.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 23
+        },
+        {
+          "year": 2023,
+          "rank": 20
+        },
+        {
+          "year": 2024,
+          "rank": 23
+        },
+        {
+          "year": 2025,
+          "rank": 23
+        },
+        {
+          "year": 2026,
+          "rank": 21
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The law demands death for a Muslim who leaves Islam, and since 2018 saying sorry no longer changes that. Converts face anger from family and neighbours. Migrants who show their faith in public can be jailed or deported.",
+              "sources": [
+                "od-mauritania"
+              ]
+            },
+            {
+              "text": "Sunni leaders have called for action against the small Shia minority.",
+              "sources": [
+                "od-mauritania"
+              ]
+            }
+          ],
+          "pray": [
+            "For the small number of Mauritanian believers.",
+            "For a change in the law."
+          ]
+        }
+      }
+    },
+    "central-african-republic": {
+      "parts": [
+        10.3,
+        8.6,
+        13.9,
+        12.4,
+        14.0,
+        16.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 31
+        },
+        {
+          "year": 2023,
+          "rank": 24
+        },
+        {
+          "year": 2024,
+          "rank": 28
+        },
+        {
+          "year": 2025,
+          "rank": 27
+        },
+        {
+          "year": 2026,
+          "rank": 22
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "There has been conflict since 2013, and armed groups have held much of the country. Church leaders who spoke against the violence were threatened, and churches were burned and robbed. Thousands of Christians had to live in camps. These facts are from a report of 2022, the newest we could read.",
+              "sources": [
+                "od-central-african-republic"
+              ]
+            },
+            {
+              "text": "Muslim civilians have been attacked too, by the mostly animist anti-Balaka groups.",
+              "sources": [
+                "od-central-african-republic"
+              ]
+            }
+          ],
+          "pray": [
+            "For people in camps to go home safely.",
+            "For pastors, priests and imams who speak for peace together."
+          ]
+        }
+      }
+    },
+    "morocco": {
+      "parts": [
+        13.2,
+        13.8,
+        11.3,
+        12.9,
+        14.4,
+        9.3
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 27
+        },
+        {
+          "year": 2023,
+          "rank": 29
+        },
+        {
+          "year": 2024,
+          "rank": 24
+        },
+        {
+          "year": 2025,
+          "rank": 21
+        },
+        {
+          "year": 2026,
+          "rank": 23
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Young Moroccan Christians may be beaten or sent away by their families. A law against “shaking the faith of a Muslim” can be used against anyone who talks about Jesus. Church leaders have been questioned more often of late.",
+              "sources": [
+                "od-morocco"
+              ]
+            },
+            {
+              "text": "Jews are recognised in the constitution. Shia and Ahmadi Muslims and Baha’is are restricted.",
+              "sources": [
+                "od-morocco"
+              ]
+            }
+          ],
+          "pray": [
+            "For young believers who have lost their homes.",
+            "For Moroccan Christians to be free to meet in the open."
+          ]
+        }
+      }
+    },
+    "cuba": {
+      "parts": [
+        13.2,
+        8.7,
+        13.9,
+        13.3,
+        15.1,
+        9.3
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 37
+        },
+        {
+          "year": 2023,
+          "rank": 27
+        },
+        {
+          "year": 2024,
+          "rank": 22
+        },
+        {
+          "year": 2025,
+          "rank": 26
+        },
+        {
+          "year": 2026,
+          "rank": 24
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The Communist Party has governed since 1959. It refuses to register new churches, so many have to work outside the law and can be fined, closed or pulled down. Leaders who criticise the government are arrested and harassed.",
+              "sources": [
+                "od-cuba"
+              ]
+            }
+          ],
+          "pray": [
+            "For pastors who speak the truth and pay for it.",
+            "For churches that share the little they have with hungry neighbours."
+          ]
+        }
+      }
+    },
+    "uzbekistan": {
+      "parts": [
+        14.6,
+        12.7,
+        13.6,
+        12.4,
+        15.6,
+        3.7
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 21
+        },
+        {
+          "year": 2023,
+          "rank": 21
+        },
+        {
+          "year": 2024,
+          "rank": 25
+        },
+        {
+          "year": 2025,
+          "rank": 25
+        },
+        {
+          "year": 2026,
+          "rank": 25
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Churches that are not registered are raided and fined. Russian Orthodox churches are mostly left alone. Uzbeks who leave Islam are under pressure from the state, their family and their neighbours, most of all in the countryside.",
+              "sources": [
+                "od-uzbekistan"
+              ]
+            },
+            {
+              "text": "Many Muslims are in prison for peaceful worship outside the state’s mosques. Jehovah’s Witnesses are refused registration.",
+              "sources": [
+                "od-uzbekistan"
+              ]
+            }
+          ],
+          "pray": [
+            "For small churches that are waiting for permission to exist.",
+            "For families to welcome a son or daughter who believes."
+          ]
+        }
+      }
+    },
+    "niger": {
+      "parts": [
+        9.4,
+        9.6,
+        14.5,
+        7.7,
+        14.6,
+        16.3
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 33
+        },
+        {
+          "year": 2023,
+          "rank": 28
+        },
+        {
+          "year": 2024,
+          "rank": 27
+        },
+        {
+          "year": 2025,
+          "rank": 28
+        },
+        {
+          "year": 2026,
+          "rank": 26
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Since the coup of July 2023 armed groups have moved more freely. In the west they force strict rules on villages, and in the south-east they destroy churches, abduct people and kill. Converts from Islam have to worship in secret.",
+              "sources": [
+                "od-niger"
+              ]
+            }
+          ],
+          "pray": [
+            "For Christians in the border villages.",
+            "For good neighbours and good government in Niger."
+          ]
+        }
+      }
+    },
+    "tajikistan": {
+      "parts": [
+        14.4,
+        12.8,
+        12.9,
+        13.6,
+        14.6,
+        3.3
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 45
+        },
+        {
+          "year": 2023,
+          "rank": 44
+        },
+        {
+          "year": 2024,
+          "rank": 46
+        },
+        {
+          "year": 2025,
+          "rank": 39
+        },
+        {
+          "year": 2026,
+          "rank": 27
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The government controls all religious life tightly. A law on young people has left churches unsure what work with them is still allowed. Tajiks who become Christians are under pressure from the state and from their families.",
+              "sources": [
+                "od-tajikistan"
+              ]
+            }
+          ],
+          "pray": [
+            "For children and teenagers who want to come to church.",
+            "For Tajik believers to be patient and kind under pressure."
+          ]
+        }
+      }
+    },
+    "laos": {
+      "parts": [
+        12.0,
+        10.9,
+        13.4,
+        14.0,
+        13.9,
+        7.4
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 26
+        },
+        {
+          "year": 2023,
+          "rank": 31
+        },
+        {
+          "year": 2024,
+          "rank": 21
+        },
+        {
+          "year": 2025,
+          "rank": 22
+        },
+        {
+          "year": 2026,
+          "rank": 28
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Two pastors have been killed, in 2022 and 2024, and leaders have been warned that the same could happen to them. Villages sometimes expel families who become Christians. Three churches are recognised, and about three in four congregations of the largest have no building of their own.",
+              "sources": [
+                "od-laos"
+              ]
+            },
+            {
+              "text": "The Hmong people, many of them animists or Christians, are treated worst by the authorities.",
+              "sources": [
+                "od-laos"
+              ]
+            }
+          ],
+          "pray": [
+            "For village leaders to let neighbours live in peace.",
+            "For pastors who have been threatened."
+          ]
+        }
+      }
+    },
+    "dr-congo": {
+      "parts": [
+        8.0,
+        7.9,
+        13.9,
+        11.1,
+        14.5,
+        16.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 40
+        },
+        {
+          "year": 2023,
+          "rank": 37
+        },
+        {
+          "year": 2024,
+          "rank": 41
+        },
+        {
+          "year": 2025,
+          "rank": 35
+        },
+        {
+          "year": 2026,
+          "rank": 29
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "In the east, an armed group linked to the so-called Islamic State has killed and abducted Christians and burned churches. The rebels of M23 took more land in 2024 and 2025, and great numbers of people fled. Church leaders who speak against them may disappear.",
+              "sources": [
+                "od-dr-congo"
+              ]
+            }
+          ],
+          "pray": [
+            "For the people of North Kivu and Ituri.",
+            "For church leaders who are working for peace, and for their safety."
+          ]
+        }
+      }
+    },
+    "mexico": {
+      "parts": [
+        11.7,
+        9.0,
+        12.5,
+        11.8,
+        11.0,
+        15.4
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 43
+        },
+        {
+          "year": 2023,
+          "rank": 38
+        },
+        {
+          "year": 2024,
+          "rank": 37
+        },
+        {
+          "year": 2025,
+          "rank": 31
+        },
+        {
+          "year": 2026,
+          "rank": 30
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Criminal gangs threaten and attack church leaders who get in their way or refuse their demands. In some indigenous communities, people who give up the local customs for another church are fined, jailed or driven out.",
+              "sources": [
+                "od-mexico"
+              ]
+            }
+          ],
+          "pray": [
+            "For priests and pastors in towns run by gangs.",
+            "For young people to be offered something better than crime."
+          ]
+        }
+      }
+    },
+    "tunisia": {
+      "parts": [
+        12.4,
+        13.2,
+        10.1,
+        12.8,
+        14.2,
+        8.7
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 35
+        },
+        {
+          "year": 2023,
+          "rank": 36
+        },
+        {
+          "year": 2024,
+          "rank": 33
+        },
+        {
+          "year": 2025,
+          "rank": 34
+        },
+        {
+          "year": 2026,
+          "rank": 31
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The security services watch Tunisian Christians more closely than before, and have arrested several foreign Christians. Many converts hide their faith from neighbours. Christians from south of the Sahara also face racist abuse, which surged after a speech by the president in 2023.",
+              "sources": [
+                "od-tunisia"
+              ]
+            },
+            {
+              "text": "Baha’is have no recognition. Jews may worship freely, but a Jewish festival was attacked in 2023.",
+              "sources": [
+                "od-tunisia"
+              ]
+            }
+          ],
+          "pray": [
+            "For African migrants to be treated with dignity.",
+            "For Tunisian believers to find friends."
+          ]
+        }
+      }
+    },
+    "nicaragua": {
+      "parts": [
+        12.6,
+        7.7,
+        13.7,
+        13.4,
+        14.2,
+        9.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": null
+        },
+        {
+          "year": 2023,
+          "rank": 50
+        },
+        {
+          "year": 2024,
+          "rank": 30
+        },
+        {
+          "year": 2025,
+          "rank": 30
+        },
+        {
+          "year": 2026,
+          "rank": 32
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The government treats the church as an enemy when it speaks about human rights. It has closed Christian universities and charities, taken their property, and sent church leaders into exile without their citizenship. Pressure has grown since the protests of 2018.",
+              "sources": [
+                "od-nicaragua"
+              ]
+            }
+          ],
+          "pray": [
+            "For bishops, priests and pastors in exile.",
+            "For a peaceful way back to freedom."
+          ]
+        }
+      }
+    },
+    "bangladesh": {
+      "parts": [
+        12.6,
+        10.7,
+        12.9,
+        10.7,
+        10.9,
+        12.8
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 29
+        },
+        {
+          "year": 2023,
+          "rank": 30
+        },
+        {
+          "year": 2024,
+          "rank": 26
+        },
+        {
+          "year": 2025,
+          "rank": 24
+        },
+        {
+          "year": 2026,
+          "rank": 33
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Converts from Islam, Hinduism, Buddhism and tribal religions face the most attacks, and often meet in small house churches. Christians from tribal peoples lose land to others. Rohingya refugees who become Christians have been threatened with death.",
+              "sources": [
+                "od-bangladesh"
+              ]
+            },
+            {
+              "text": "Hindus have been attacked by mobs, sometimes after a rumour on social media.",
+              "sources": [
+                "od-bangladesh"
+              ]
+            }
+          ],
+          "pray": [
+            "For Rohingya families in the camps.",
+            "For Bangladesh to protect all of its minorities."
+          ]
+        }
+      }
+    },
+    "bhutan": {
+      "parts": [
+        13.2,
+        13.1,
+        12.3,
+        14.1,
+        14.3,
+        3.5
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 34
+        },
+        {
+          "year": 2023,
+          "rank": 40
+        },
+        {
+          "year": 2024,
+          "rank": 36
+        },
+        {
+          "year": 2025,
+          "rank": 36
+        },
+        {
+          "year": 2026,
+          "rank": 34
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Everyone is expected to follow Buddhism. No church has official recognition, so Christians worship outside the law. Everyday papers, such as a certificate for a job or a loan, can be refused to them.",
+              "sources": [
+                "od-bhutan"
+              ]
+            },
+            {
+              "text": "The mostly Hindu Lhotshampa people, of Nepali descent, have been badly treated for decades.",
+              "sources": [
+                "od-bhutan"
+              ]
+            }
+          ],
+          "pray": [
+            "For churches to be recognised.",
+            "For believers who are laughed at or left out."
+          ]
+        }
+      }
+    },
+    "turkmenistan": {
+      "parts": [
+        14.4,
+        12.5,
+        13.6,
+        13.9,
+        15.4,
+        0.7
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 25
+        },
+        {
+          "year": 2023,
+          "rank": 26
+        },
+        {
+          "year": 2024,
+          "rank": 29
+        },
+        {
+          "year": 2025,
+          "rank": 29
+        },
+        {
+          "year": 2026,
+          "rank": 35
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The state watches every religious group, even the Orthodox and Armenian churches at Sunday worship. Printing or importing Christian books is restricted. Turkmens who become Christians are under pressure from officials and family.",
+              "sources": [
+                "od-turkmenistan"
+              ]
+            },
+            {
+              "text": "Muslims, Jews and Baha’is are watched as well, and Muslims have been jailed for peaceful worship.",
+              "sources": [
+                "od-turkmenistan"
+              ]
+            }
+          ],
+          "pray": [
+            "For Bibles to reach those who want one.",
+            "For believers to know whom they can trust."
+          ]
+        }
+      }
+    },
+    "ethiopia": {
+      "parts": [
+        9.9,
+        9.7,
+        12.6,
+        10.4,
+        12.1,
+        15.6
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 38
+        },
+        {
+          "year": 2023,
+          "rank": 39
+        },
+        {
+          "year": 2024,
+          "rank": 32
+        },
+        {
+          "year": 2025,
+          "rank": 33
+        },
+        {
+          "year": 2026,
+          "rank": 36
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Here the pressure sometimes comes from other Christians. Some in the large Orthodox Church see Protestants as foreign, and people who leave it can be badly treated. In mostly Muslim areas converts have been attacked. War in several regions has left many people without protection.",
+              "sources": [
+                "od-ethiopia"
+              ]
+            },
+            {
+              "text": "Newer religious groups must meet strict rules before they can register.",
+              "sources": [
+                "od-ethiopia"
+              ]
+            }
+          ],
+          "pray": [
+            "For Orthodox and Protestant Christians to honour one another.",
+            "For peace in Tigray, Amhara and Oromia."
+          ]
+        }
+      }
+    },
+    "cameroon": {
+      "parts": [
+        8.8,
+        7.6,
+        12.6,
+        11.8,
+        13.3,
+        16.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 44
+        },
+        {
+          "year": 2023,
+          "rank": 45
+        },
+        {
+          "year": 2024,
+          "rank": 43
+        },
+        {
+          "year": 2025,
+          "rank": 43
+        },
+        {
+          "year": 2026,
+          "rank": 37
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "In the far north Boko Haram abducts Christians and burns churches. Hundreds of churches that criticised the government have been closed. Before the election of October 2025 Christians were pressed to say whom they supported.",
+              "sources": [
+                "od-cameroon"
+              ]
+            }
+          ],
+          "pray": [
+            "For farmers near the northern border.",
+            "For church leaders to speak the truth with grace."
+          ]
+        }
+      }
+    },
+    "oman": {
+      "parts": [
+        14.5,
+        14.1,
+        10.9,
+        14.0,
+        14.4,
+        2.2
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 36
+        },
+        {
+          "year": 2023,
+          "rank": 47
+        },
+        {
+          "year": 2024,
+          "rank": 31
+        },
+        {
+          "year": 2025,
+          "rank": 32
+        },
+        {
+          "year": 2026,
+          "rank": 38
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "In 2025 more foreign Christians than ever were deported, accused of trying to convert people. Foreigners may worship in a few places, and their meetings are watched. Omanis who become Christians can lose their job, their home and their children.",
+              "sources": [
+                "od-oman"
+              ]
+            },
+            {
+              "text": "Hindus, Buddhists and Muslims who are not Ibadis are fairly free to worship in set places.",
+              "sources": [
+                "od-oman"
+              ]
+            }
+          ],
+          "pray": [
+            "For Omani believers, and for their children.",
+            "For foreign churches to be good guests and brave friends."
+          ]
+        }
+      }
+    },
+    "mozambique": {
+      "parts": [
+        9.3,
+        8.5,
+        13.9,
+        8.4,
+        12.5,
+        16.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 41
+        },
+        {
+          "year": 2023,
+          "rank": 32
+        },
+        {
+          "year": 2024,
+          "rank": 39
+        },
+        {
+          "year": 2025,
+          "rank": 37
+        },
+        {
+          "year": 2026,
+          "rank": 39
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "In the northern province of Cabo Delgado, fighters linked to the so-called Islamic State burn villages and churches and kill people. Drug smugglers threaten church workers who help young people. Promises of religious freedom are weakly kept.",
+              "sources": [
+                "od-mozambique"
+              ]
+            },
+            {
+              "text": "Hindus, Baha’is and Jews wait long for registration and for land.",
+              "sources": [
+                "od-mozambique"
+              ]
+            }
+          ],
+          "pray": [
+            "For the people who have fled from Cabo Delgado.",
+            "For Christian and Muslim families who shelter one another."
+          ]
+        }
+      }
+    },
+    "kyrgyzstan": {
+      "parts": [
+        13.5,
+        10.3,
+        11.9,
+        11.9,
+        12.8,
+        7.6
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": null
+        },
+        {
+          "year": 2023,
+          "rank": null
+        },
+        {
+          "year": 2024,
+          "rank": null
+        },
+        {
+          "year": 2025,
+          "rank": 47
+        },
+        {
+          "year": 2026,
+          "rank": 40
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "A new religion law came into force in February 2025. It bans groups that are not registered and worship in public places, and raises the penalties. Kyrgyz people who leave Islam may be locked up or beaten by their own families.",
+              "sources": [
+                "od-kyrgyzstan"
+              ]
+            },
+            {
+              "text": "Ahmadi Muslims and Jehovah’s Witnesses have been banned or taken to court.",
+              "sources": [
+                "od-kyrgyzstan"
+              ]
+            }
+          ],
+          "pray": [
+            "For small churches that cannot meet the new rules.",
+            "For lawmakers to think again."
+          ]
+        }
+      }
+    },
+    "turkey": {
+      "parts": [
+        13.0,
+        11.7,
+        11.7,
+        13.3,
+        11.7,
+        6.7
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 42
+        },
+        {
+          "year": 2023,
+          "rank": 41
+        },
+        {
+          "year": 2024,
+          "rank": 50
+        },
+        {
+          "year": 2025,
+          "rank": 45
+        },
+        {
+          "year": 2026,
+          "rank": 41
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Many people think that a real Turk is a Muslim. Since 2019 more than 200 foreign Christians have been banned from the country, some with Turkish husbands, wives and children. Changing religion is legal, but some hide it. Others live their faith openly.",
+              "sources": [
+                "od-turkey"
+              ]
+            },
+            {
+              "text": "Alevis, Yazidis and Kurds are also discriminated against.",
+              "sources": [
+                "od-turkey"
+              ]
+            }
+          ],
+          "pray": [
+            "For families who have been split by a travel ban.",
+            "For Turkey’s churches, both the ancient and the new."
+          ]
+        }
+      }
+    },
+    "egypt": {
+      "parts": [
+        12.8,
+        13.7,
+        12.1,
+        12.6,
+        10.9,
+        5.7
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 20
+        },
+        {
+          "year": 2023,
+          "rank": 35
+        },
+        {
+          "year": 2024,
+          "rank": 38
+        },
+        {
+          "year": 2025,
+          "rank": 40
+        },
+        {
+          "year": 2026,
+          "rank": 42
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "The president speaks well of Egypt’s Christians, who are among the oldest churches in the world. But in villages mobs have driven families out, and new churches are hard to build. Converts from Islam have been detained by the security services.",
+              "sources": [
+                "od-egypt"
+              ]
+            },
+            {
+              "text": "Shia Muslims, Baha’is and atheists are also treated badly.",
+              "sources": [
+                "od-egypt"
+              ]
+            }
+          ],
+          "pray": [
+            "For village Christians and their Muslim neighbours to live in peace.",
+            "For women and girls to be safe in the street."
+          ]
+        }
+      }
+    },
+    "comoros": {
+      "parts": [
+        12.7,
+        14.0,
+        11.2,
+        12.4,
+        14.2,
+        3.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": null
+        },
+        {
+          "year": 2023,
+          "rank": 42
+        },
+        {
+          "year": 2024,
+          "rank": 45
+        },
+        {
+          "year": 2025,
+          "rank": 42
+        },
+        {
+          "year": 2026,
+          "rank": 43
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Only Sunni Islam may hold public worship. Converts hide their faith, and a woman who is found out may be shut in her house. Parents feel that they must send their children to Islamic schools.",
+              "sources": [
+                "od-comoros"
+              ]
+            },
+            {
+              "text": "Some in government have spoken in public against Shia Muslims.",
+              "sources": [
+                "od-comoros"
+              ]
+            }
+          ],
+          "pray": [
+            "For believers to find a safe place to pray.",
+            "For parents who want to pass on their faith."
+          ]
+        }
+      }
+    },
+    "qatar": {
+      "parts": [
+        14.2,
+        14.2,
+        10.5,
+        13.2,
+        14.4,
+        0.9
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 18
+        },
+        {
+          "year": 2023,
+          "rank": 34
+        },
+        {
+          "year": 2024,
+          "rank": 40
+        },
+        {
+          "year": 2025,
+          "rank": 41
+        },
+        {
+          "year": 2026,
+          "rank": 44
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Most Christians are migrant workers. They have one official site for churches outside Doha, and it is too small. In January 2025 evangelical churches began to build there. Qataris who become Christians have no legal way to change their religion.",
+              "sources": [
+                "od-qatar"
+              ]
+            },
+            {
+              "text": "Baha’is have lost jobs and work permits, and many have had to leave.",
+              "sources": [
+                "od-qatar"
+              ]
+            }
+          ],
+          "pray": [
+            "For workers who are poorly paid and far from home.",
+            "Give thanks for the new church building."
+          ]
+        }
+      }
+    },
+    "kazakhstan": {
+      "parts": [
+        13.4,
+        11.7,
+        12.2,
+        12.8,
+        13.8,
+        2.8
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 47
+        },
+        {
+          "year": 2023,
+          "rank": 48
+        },
+        {
+          "year": 2024,
+          "rank": 47
+        },
+        {
+          "year": 2025,
+          "rank": 38
+        },
+        {
+          "year": 2026,
+          "rank": 45
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "A law of 2011 restricts religion, and meetings are raided. Kazakhs who leave Islam may be locked up by their families or sent away. Russian Orthodox churches have the fewest problems.",
+              "sources": [
+                "od-kazakhstan"
+              ]
+            }
+          ],
+          "pray": [
+            "For believers whose families have turned against them.",
+            "For police and officials to treat churches fairly."
+          ]
+        }
+      }
+    },
+    "nepal": {
+      "parts": [
+        12.4,
+        11.5,
+        9.6,
+        13.3,
+        12.2,
+        7.6
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 48
+        },
+        {
+          "year": 2023,
+          "rank": null
+        },
+        {
+          "year": 2024,
+          "rank": null
+        },
+        {
+          "year": 2025,
+          "rank": null
+        },
+        {
+          "year": 2026,
+          "rank": 46
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Nepal has a law against converting people. Attacks on Christians by Hindu extremists increased in the last year, in a time of great political change. The church is growing, but more slowly than it did.",
+              "sources": [
+                "od-nepal"
+              ]
+            },
+            {
+              "text": "Other religious minorities face the same law and the same threats.",
+              "sources": [
+                "od-nepal"
+              ]
+            }
+          ],
+          "pray": [
+            "For a wise and stable government.",
+            "For young churches in the hills."
+          ]
+        }
+      }
+    },
+    "colombia": {
+      "parts": [
+        11.0,
+        7.7,
+        12.7,
+        11.5,
+        10.5,
+        12.8
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 30
+        },
+        {
+          "year": 2023,
+          "rank": 22
+        },
+        {
+          "year": 2024,
+          "rank": 34
+        },
+        {
+          "year": 2025,
+          "rank": 46
+        },
+        {
+          "year": 2026,
+          "rank": 47
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Guerrillas and criminal groups threaten and kill church leaders who work for peace or help young people to leave the gangs. In some indigenous areas, people who become Christians are punished or lose their rights.",
+              "sources": [
+                "od-colombia"
+              ]
+            }
+          ],
+          "pray": [
+            "For pastors and priests who refuse to be silent.",
+            "For peace in the countryside."
+          ]
+        }
+      }
+    },
+    "chad": {
+      "parts": [
+        11.0,
+        8.2,
+        10.2,
+        9.9,
+        10.3,
+        16.1
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": null
+        },
+        {
+          "year": 2023,
+          "rank": null
+        },
+        {
+          "year": 2024,
+          "rank": null
+        },
+        {
+          "year": 2025,
+          "rank": 49
+        },
+        {
+          "year": 2026,
+          "rank": 48
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Boko Haram and its rival attack villages round Lake Chad, burn churches and abduct people. In the south-west, fighting between communities has driven families from their homes. Converts in mostly Muslim areas may be beaten.",
+              "sources": [
+                "od-chad"
+              ]
+            }
+          ],
+          "pray": [
+            "For the villages round Lake Chad.",
+            "For an end to revenge."
+          ]
+        }
+      }
+    },
+    "jordan": {
+      "parts": [
+        12.9,
+        14.3,
+        10.4,
+        12.2,
+        12.8,
+        2.8
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 39
+        },
+        {
+          "year": 2023,
+          "rank": 49
+        },
+        {
+          "year": 2024,
+          "rank": 48
+        },
+        {
+          "year": 2025,
+          "rank": 50
+        },
+        {
+          "year": 2026,
+          "rank": 49
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "Most Christians here belong to old churches and have a good deal of freedom, though less of it at work and in public. Converts from Islam are at risk of violence or arrest. Since the war in Gaza the pressure to be seen as a good Muslim has grown.",
+              "sources": [
+                "od-jordan"
+              ]
+            },
+            {
+              "text": "Shia Muslims, Baha’is and Druze are not recognised.",
+              "sources": [
+                "od-jordan"
+              ]
+            }
+          ],
+          "pray": [
+            "Give thanks for the friendship between many Muslims and Christians in Jordan.",
+            "For converts to be safe."
+          ]
+        }
+      }
+    },
+    "brunei": {
+      "parts": [
+        14.8,
+        15.1,
+        10.7,
+        9.8,
+        14.0,
+        0.7
+      ],
+      "ranks": [
+        {
+          "year": 2022,
+          "rank": 46
+        },
+        {
+          "year": 2023,
+          "rank": 46
+        },
+        {
+          "year": 2024,
+          "rank": 44
+        },
+        {
+          "year": 2025,
+          "rank": 48
+        },
+        {
+          "year": 2026,
+          "rank": 50
+        }
+      ],
+      "languages": {
+        "en": {
+          "text": [
+            {
+              "text": "A Muslim who becomes a Christian may be sent to a religious counsellor, and those who do not return can be punished under Sharia law. Churches that welcome them risk fines or prison. New churches cannot register as churches at all.",
+              "sources": [
+                "od-brunei"
+              ]
+            },
+            {
+              "text": "Shia and Ahmadi Muslims are banned, and Hindus, Buddhists and Sikhs are restricted.",
+              "sources": [
+                "od-brunei"
+              ]
+            }
+          ],
+          "pray": [
+            "For secret believers in a small country where everyone knows everyone.",
+            "For churches to be wise and brave."
+          ]
+        }
+      }
+    }
+  }
+}

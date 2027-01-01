@@ -469,6 +469,57 @@ class ContentTests(TestCase):
         self.assertEqual(found[0]["page"], "photo-essays/churches-cut-from-rock")
         self.assertRegex(found[0]["anchor"], r"^picture-\d+$")
 
+    def test_the_persecution_hub_is_sourced_and_holds_together(self):
+        folder = settings.BASE_DIR / "content" / "persecution"
+        hub = self.client.get("/api/persecution/").json()
+        order = load_content.read(folder.with_suffix(".json"))["order"]
+        self.assertEqual(sorted(order), sorted(path.stem for path in folder.glob("*.json")))
+        self.assertEqual([card["key"] for card in hub["subjects"]], order)
+        self.assertIs(hub["finished"], False)
+        self.assertEqual(len(hub["week"]), 7)
+        self.assertTrue(hub["photo"] and hub["pray_photo"] and hub["history_photo"])
+        for line in [*hub["history"], hub["minute"]]:
+            self.assertTrue(line["sources"], line)
+        for figure in hub["figures"]:
+            self.assertTrue(figure["source"] and figure["topic"] in order)
+        for prayer in hub["week"]:
+            self.assertIn(prayer["topic"], order)
+        for key in order:
+            with self.subTest(subject=key):
+                subject = self.client.get(f"/api/persecution/{key}/").json()
+                self.assertIs(subject["finished"], False)
+                self.assertTrue(subject["photo"] and subject["pray"] and subject["act"])
+                self.assertTrue(subject["others"]["sources"] and subject["thanks"]["sources"])
+                # A passage with no source is our own advice. It belongs only on some pages.
+                if subject["kind"] == "pressure":
+                    for section in subject["sections"]:
+                        for passage in section["passages"]:
+                            self.assertTrue(passage["sources"], passage)
+        self.assertEqual(self.client.get("/api/persecution/atlantis/").status_code, 404)
+        self.assertEqual(self.client.get("/api/persecution/?language=fr").status_code, 404)
+        found = self.client.get("/api/search/?q=forgive+persecutors").json()["hits"]
+        self.assertTrue(any(hit["page"].startswith("persecution/") for hit in found))
+
+    def test_every_country_on_the_list_has_a_profile(self):
+        listed = self.client.get("/api/persecution/countries/").json()["countries"]
+        self.assertEqual(len(listed), 50)
+        for country in listed:
+            with self.subTest(country=country["slug"]):
+                profile = self.client.get(f"/api/persecution/countries/{country['slug']}/").json()
+                self.assertTrue(profile["pray"] and profile["text"])
+                self.assertTrue(all(passage["sources"] for passage in profile["text"]))
+                # Open Doors' own total is the sum of the six parts, each rounded here.
+                self.assertEqual(len(profile["parts"]), 6)
+                self.assertAlmostEqual(sum(profile["parts"]), country["score"], delta=0.9)
+                self.assertEqual(
+                    profile["ranks"][-1], {"year": profile["year"], "rank": country["rank"]}
+                )
+        self.assertEqual(self.client.get("/api/persecution/countries/kenya/").status_code, 404)
+        day = self.client.get("/api/persecution/day-of-prayer/").json()
+        self.assertTrue(day["about"]["sources"] and day["children"]["sources"] and day["photo"])
+        groups = self.client.get("/api/persecution/organisations/").json()["groups"]
+        self.assertTrue(all(item["sources"] for group in groups for item in group["items"]))
+
     def test_the_lords_prayer_is_in_a_hundred_languages_we_may_quote(self):
         prayers = self.client.get("/api/worship/lords-prayer/").json()["prayers"]
         self.assertEqual(len({prayer["name"] for prayer in prayers}), 100)

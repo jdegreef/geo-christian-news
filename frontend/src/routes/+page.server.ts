@@ -1,4 +1,7 @@
 import { isoDay, utcDay } from '#lib/dates.svelte.ts';
+import { hasSection } from '#lib/languages.ts';
+import { m } from '#lib/paraglide/messages.js';
+import { getLocale } from '#lib/paraglide/runtime.js';
 import { api } from '#lib/server/api.ts';
 import type {
 	Anniversary,
@@ -8,6 +11,7 @@ import type {
 	GuideCard,
 	Learn,
 	PageCard,
+	PersecutionHub,
 	Photo,
 	Story,
 	TopicCard
@@ -34,7 +38,8 @@ export const load = async ({ fetch }) => {
 		sundays,
 		buildings,
 		essays,
-		learn
+		learn,
+		persecution
 	] = await Promise.all([
 		api<CountryCard[]>(fetch, 'countries/'),
 		api<Story[]>(fetch, 'news/'),
@@ -48,7 +53,8 @@ export const load = async ({ fetch }) => {
 		api<ArticleCard[]>(fetch, 'articles/', { kind: 'sunday' }),
 		api<ArticleCard[]>(fetch, 'articles/', { kind: 'building' }),
 		api<PageCard[]>(fetch, 'photo-essays/'),
-		api<Learn>(fetch, 'learn/')
+		api<Learn>(fetch, 'learn/'),
+		hasSection('/persecution', getLocale()) ? api<PersecutionHub>(fetch, 'persecution/') : undefined
 	]);
 	// A different photo opens the page each day.
 	const first = day % photos.length || 0;
@@ -60,6 +66,10 @@ export const load = async ({ fetch }) => {
 		return [...all.slice(from), ...all.slice(0, from)].slice(0, n);
 	};
 	return {
+		persecution: persecution && {
+			photo: persecution.photo,
+			minute: m.persecution_intro()
+		},
 		photos: [...photos.slice(first), ...photos.slice(0, first)],
 		countries,
 		shown: [...countries.slice(from), ...countries.slice(0, from)].slice(0, SHOWN),

@@ -1,0 +1,125 @@
+{
+  "kind": "deeper",
+  "photo": "archive/torre-pellice-church",
+  "articles": [
+    "jan-hus",
+    "waldensians",
+    "menno-simons",
+    "the-reformation",
+    "nostra-aetate"
+  ],
+  "guides": [],
+  "timelines": [],
+  "countries": [
+    "nigeria",
+    "ethiopia",
+    "italy"
+  ],
+  "languages": {
+    "en": {
+      "title": "When Christians did the harm",
+      "summary": "Christians have persecuted others, and one another. Telling that truth is part of speaking honestly about freedom.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "1,712",
+          "text": "Waldensians were killed by soldiers in the valleys of Italy in Easter week of 1655",
+          "source": "ct-waldensians"
+        },
+        {
+          "n": "1965",
+          "text": "was the year that the Second Vatican Council said that no one should be forced to act against their beliefs",
+          "source": "vatican-religious-freedom"
+        }
+      ],
+      "sections": [
+        {
+          "title": "From the arena to the throne",
+          "passages": [
+            {
+              "text": "For almost three hundred years Christians had no power, and some died for their faith. When rulers became Christians that changed. In time some used the power of the state against people of other beliefs, and against other Christians.",
+              "sources": [
+                "vatican-cyprian",
+                "vatican-religious-freedom"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Against one another",
+          "passages": [
+            {
+              "text": "Jan Hus, a preacher in Prague, was promised a safe journey to a church council. He was arrested when he got there, and burned in 1415. In 1999 Pope John Paul II said that he deeply regretted it.",
+              "sources": [
+                "ct-hus",
+                "vatican-hus-1999"
+              ]
+            },
+            {
+              "text": "Protestants did it too. Anabaptists were hunted by Catholics and Protestants alike. One man was put to death just for giving Menno Simons a bed.",
+              "sources": [
+                "ct-menno"
+              ]
+            },
+            {
+              "text": "In 2015 Pope Francis visited a Waldensian church in Turin and asked for forgiveness for what Catholics had done.",
+              "sources": [
+                "vatican-waldensians"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In our own time",
+          "passages": [
+            {
+              "text": "At Yelwa in Nigeria in 2004, Christian fighters killed hundreds of Muslims after armed Muslims had killed at least 78 Christians.",
+              "sources": [
+                "hrw-nigeria-2013"
+              ]
+            },
+            {
+              "text": "In Ethiopia, Open Doors reports, the large Orthodox Church has put pressure on Protestant communities.",
+              "sources": [
+                "ct-wwl-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why it belongs here",
+          "passages": [
+            {
+              "text": "Jesus told his friends to look first at the beam in their own eye. Christians who admit the harm they have done can speak about freedom, and be believed.",
+              "sources": [
+                "vatican-waldensians",
+                "vatican-religious-freedom"
+              ]
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "Freedom of religion is for everybody. A Christian who asks for it asks for a Muslim, a Hindu and an atheist as well.",
+        "sources": [
+          "un-human-rights",
+          "vatican-religious-freedom"
+        ]
+      },
+      "thanks": {
+        "text": "Old enemies have made peace. The Waldensian valleys that saw the killings of 1655 have a Waldensian church today, and a pope has asked its members for forgiveness.",
+        "sources": [
+          "vatican-waldensians",
+          "wcc-waldensian"
+        ]
+      },
+      "pray": [
+        "Forgive us, Lord, for the harm that Christians have done in your name.",
+        "Show us where our own church has pushed others out.",
+        "Heal old wounds between churches.",
+        "Make us glad when our neighbours are free, whatever they believe."
+      ],
+      "act": "Find out about one group that your own church once treated badly. Pray for them by name."
+    }
+  }
+}

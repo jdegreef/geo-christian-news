@@ -1,0 +1,131 @@
+{
+  "kind": "pressure",
+  "photo": "eritrea/asmara-enda-mariam-cathedral",
+  "articles": [
+    "edict-of-milan"
+  ],
+  "guides": [],
+  "timelines": [],
+  "countries": [
+    "eritrea",
+    "china",
+    "north-korea",
+    "nicaragua",
+    "cuba",
+    "algeria"
+  ],
+  "languages": {
+    "en": {
+      "title": "When the law is against you",
+      "summary": "A government can stop a church without a single blow. It can refuse a permit, demand a register, or recognise some believers and not others.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "43",
+          "text": "countries and territories banned at least one religious group in 2023",
+          "source": "pew-restrictions-summary"
+        },
+        {
+          "n": "85",
+          "text": "had a constitution or basic law that favoured one religion or more",
+          "source": "pew-restrictions-summary"
+        },
+        {
+          "n": "147",
+          "text": "promised freedom of religion in their constitution or basic law",
+          "source": "pew-restrictions-summary"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Who may exist",
+          "passages": [
+            {
+              "text": "Eritrea recognises four religious groups: the Orthodox, Catholic and Lutheran churches, and Sunni Islam. Christians outside them, such as Pentecostals and Baptists, are treated most harshly.",
+              "sources": [
+                "od-eritrea"
+              ]
+            },
+            {
+              "text": "Being recognised is no guarantee. In 2019 Eritrea’s government took over 22 Catholic health centres, which had cared for people of every faith.",
+              "sources": [
+                "vn-eritrea-clinics"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Who may gather",
+          "passages": [
+            {
+              "text": "In China house churches are not legal, though some have had hundreds of members. Many now meet in groups of 10 to 20. In October 2025 nearly 30 pastors and members of one large house church were arrested in seven cities.",
+              "sources": [
+                "od-china",
+                "hrw-zion"
+              ]
+            },
+            {
+              "text": "Egypt passed a long-awaited law on building churches in 2016, and the Coptic Church supported it. Human Rights Watch and some Copts said that it still treated Christians unfairly.",
+              "sources": [
+                "hrw-egypt-church-law"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What may be read",
+          "passages": [
+            {
+              "text": "A North Korean law of 2020 bans the Bible. In Iran it is against the law to sell or use the Bible in Persian, the language most people speak.",
+              "sources": [
+                "od-north-korea",
+                "ct-iran-persists-2026"
+              ]
+            },
+            {
+              "text": "Nicaragua shows how fast things can change in a country where most people are Christians. Its government has closed seminaries, taken church property and expelled hundreds of clergy.",
+              "sources": [
+                "vn-acn-2026",
+                "pew-composition"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Rules that sound fair",
+          "passages": [
+            {
+              "text": "Not every rule about religion is persecution. Governments may fairly ask churches to keep honest accounts and safe buildings. In Uganda, officials say that a plan to register places of worship would stop leaders who exploit their followers. Church leaders fear that it could be turned against them.",
+              "sources": [
+                "cdi-uganda-policy"
+              ]
+            },
+            {
+              "text": "A useful test is whether a rule is the same for every faith, whether a court can overturn it, and whether people can worship while they wait for the answer.",
+              "sources": []
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "Laws like these seldom stop at Christians. Pew Research Center counts limits on every religion, and in 2023 it found at least 45 countries and territories that limited changing from one religion to another.",
+        "sources": [
+          "pew-restrictions-summary"
+        ]
+      },
+      "thanks": {
+        "text": "Laws can change for the better. Syrian evangelicals say that they have far more freedom than before 2024, and have been allowed to build a centre in Damascus that the old government refused for more than thirty years.",
+        "sources": [
+          "ct-wwl-2026"
+        ]
+      },
+      "pray": [
+        "Give wisdom to those who write laws, Lord, and make them love justice.",
+        "Be with churches that wait years for a permit. Keep them patient and hopeful.",
+        "Help lawyers and judges who defend the freedom of others at a cost to themselves.",
+        "Teach us to use our own freedom well."
+      ],
+      "act": "Look up what your own country’s law says about faith, on our page about religious freedom. Then compare it with one country here."
+    }
+  }
+}

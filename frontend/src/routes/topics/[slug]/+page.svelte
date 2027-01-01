@@ -27,7 +27,8 @@
 		mission: { path: '/spread', text: m.topic_see_spread },
 		worship: { path: '/pray', text: m.topic_see_pray },
 		unity: { path: '/countries?by=tradition', text: m.topic_see_tradition },
-		care: { path: '/needs', text: m.topic_see_needs }
+		care: { path: '/needs', text: m.topic_see_needs },
+		persecution: { path: '/persecution', text: m.topic_see_persecution }
 	};
 	const more = $derived.by(() => {
 		const found = further[topic.slug];

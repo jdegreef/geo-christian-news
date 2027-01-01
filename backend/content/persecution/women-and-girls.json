@@ -1,0 +1,123 @@
+{
+  "kind": "pressure",
+  "photo": "pakistan/karachi-holy-trinity-window",
+  "articles": [
+    "perpetua-and-felicity",
+    "pandita-ramabai"
+  ],
+  "guides": [],
+  "timelines": [
+    "pakistan-blasphemy"
+  ],
+  "countries": [
+    "nigeria",
+    "pakistan",
+    "central-african-republic",
+    "dr-congo",
+    "syria",
+    "mozambique"
+  ],
+  "languages": {
+    "en": {
+      "title": "Women and girls",
+      "summary": "Women are often persecuted in ways that never reach the news: behind a door, in a marriage they did not choose, in a silence that shame protects.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "201 million",
+          "text": "of the 388 million Christians who face high levels of persecution are women and girls, by the estimate of Open Doors",
+          "source": "vn-open-doors-2026"
+        },
+        {
+          "n": "4,055",
+          "text": "cases of rape or sexual harassment linked to faith were recorded in a year, up from 3,123",
+          "source": "ct-wwl-2026"
+        },
+        {
+          "n": "1,147",
+          "text": "forced marriages of Christians to people of another faith were recorded, up from 821",
+          "source": "ct-wwl-2026"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Why the numbers are too low",
+          "passages": [
+            {
+              "text": "Open Doors says that these cases are very hard to count, because of trauma and because of what a community may think of a woman who speaks. It treats its figures as the least that can have happened.",
+              "sources": [
+                "ct-wwl-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Taken from their families",
+          "passages": [
+            {
+              "text": "In Pakistan, girls from Christian and Hindu families have been abducted, made to convert and made to marry. The World Council of Churches raised it in 2012. A Catholic report raised it again in 2026, and said that courts sometimes let such marriages stand.",
+              "sources": [
+                "wcc-pakistan-abductions",
+                "vn-acn-2026"
+              ]
+            },
+            {
+              "text": "Nigeria, Pakistan and the Central African Republic had the most forced marriages of Christians in the 2026 count. In the north of Mozambique armed groups have abducted women and children.",
+              "sources": [
+                "ct-wwl-2026",
+                "vn-acn-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Rejected twice",
+          "passages": [
+            {
+              "text": "Attackers often count on shame to do the rest. A woman who came back from captivity in Nigeria said that her own community treated her as an outcast. A leader of the World Evangelical Alliance asks churches to resist this, and to welcome survivors with honour.",
+              "sources": [
+                "ct-pray-2024"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What helps",
+          "passages": [
+            {
+              "text": "Laws can help. In May 2026 Punjab raised the lowest age for marriage to 18 for girls. Catholic bishops welcomed it, and said that enforcing it would be the test.",
+              "sources": [
+                "ewtn-punjab-marriage"
+              ]
+            },
+            {
+              "text": "So can a safe place to learn. In rural Upper Egypt a church ministry works among women in the villages. It asks for prayer that the selling of girls into marriage will end.",
+              "sources": [
+                "ct-pray-persecuted"
+              ]
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "Hindu girls in Pakistan face the same danger as Christian girls. The World Council of Churches spoke for both.",
+        "sources": [
+          "wcc-pakistan-abductions"
+        ]
+      },
+      "thanks": {
+        "text": "In December 2026 Pakistan’s Senate voted to raise the marriage age to 18 in the last province where girls of 16 could marry. The National Assembly had still to agree.",
+        "sources": [
+          "cdi-pakistan-marriage"
+        ]
+      },
+      "pray": [
+        "Guard every girl who is in danger tonight, Lord, and bring home those who have been taken.",
+        "Heal women who carry what they cannot say. Give them someone safe to tell.",
+        "Give police and judges the will to act, and parents the courage to go on asking.",
+        "Make our churches places where no survivor is ever ashamed."
+      ],
+      "act": "Ask how your own church would receive a woman who told you she had been abused. Find out who is trained to help, before anyone needs it."
+    }
+  }
+}

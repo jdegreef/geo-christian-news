@@ -49,6 +49,7 @@ export const SECTIONS: (Link & { icon: IconName; hue: string; holds?: string[] }
 			'/downloads'
 		]
 	},
+	{ path: '/persecution', label: m.persecution, icon: 'candle', hue: 'ochre' },
 	{ path: '/pray', label: m.nav_pray, icon: 'heart', hue: 'oxblood' },
 	{
 		path: '/learn',
@@ -125,6 +126,7 @@ export const FOOTER: { title: () => string; links: Link[] }[] = [
 		title: m.footer_learn,
 		links: [
 			{ path: '/pray', label: m.nav_pray },
+			{ path: '/persecution', label: m.persecution_title },
 			{ path: '/mission-moment', label: m.moment },
 			{ path: '/learn', label: m.learn_title },
 			...READ,

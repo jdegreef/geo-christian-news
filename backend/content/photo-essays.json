@@ -68,5 +68,15 @@
         "finished": false
       }
     }
+  },
+  "faith-kept-alive": {
+    "photo": "home/japan-oura-church",
+    "languages": {
+      "en": {
+        "title": "Faith kept alive",
+        "summary": "Ten places where people went on praying when it was dangerous, from a Roman arena to a Bible buried in a yard.",
+        "finished": false
+      }
+    }
   }
 }

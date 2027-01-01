@@ -1,0 +1,125 @@
+{
+  "kind": "pressure",
+  "photo": "somalia/mogadishu-cathedral-inside",
+  "articles": [
+    "cave-church-of-saint-simon"
+  ],
+  "guides": [],
+  "timelines": [
+    "sudan-war",
+    "ukraine-war"
+  ],
+  "countries": [
+    "sudan",
+    "algeria",
+    "somalia",
+    "china",
+    "niger",
+    "nigeria"
+  ],
+  "languages": {
+    "en": {
+      "title": "Closed, bombed and burned churches",
+      "summary": "A church is more than its building. Yet when a building goes, people lose the place where they were baptised and where they buried their parents.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "3,632",
+          "text": "attacks on churches and church property were recorded in a year, down from 7,679",
+          "source": "vn-open-doors-2026"
+        },
+        {
+          "n": "165",
+          "text": "churches or more have closed in Sudan since the war began in 2023",
+          "source": "ct-sudan-churches"
+        },
+        {
+          "n": "3 in 4",
+          "text": "Algerian believers no longer belong to an organised church, Open Doors estimates",
+          "source": "ct-wwl-2026"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Closed by order",
+          "passages": [
+            {
+              "text": "Algeria’s government has closed churches one after another. Those who meet in private risk arrest.",
+              "sources": [
+                "ct-wwl-2026"
+              ]
+            },
+            {
+              "text": "All of Somalia’s registered churches have been closed or destroyed, Open Doors reports. The cathedral in Mogadishu was burned as the country fell into civil war.",
+              "sources": [
+                "od-somalia",
+                "encyclopedia-somalia"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Lost in war",
+          "passages": [
+            {
+              "text": "In Sudan both armies have hit churches. In December 2024 an air strike by the army killed eleven people at a church in Khartoum, eight of them children. Fighters of the other side used the Anglican cathedral as a base, and chopped up its pews for firewood.",
+              "sources": [
+                "ct-sudan-churches",
+                "ens-khartoum"
+              ]
+            },
+            {
+              "text": "In Ukraine an official said in July 2026 that more than 800 church buildings had been damaged or destroyed since Russia invaded.",
+              "sources": [
+                "wcc-ukraine-officials-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How the church goes on",
+          "passages": [
+            {
+              "text": "When El Fasher in Darfur fell in October 2025, an Anglican priest led Christians to Tawila. There 117 families went on worshipping under a tree.",
+              "sources": [
+                "wcc-sudan-tawila"
+              ]
+            },
+            {
+              "text": "In China, large churches that were closed have divided into groups of 10 to 20 people.",
+              "sources": [
+                "od-china"
+              ]
+            },
+            {
+              "text": "In Japan, families kept the faith for about 250 years with no church building and no priest.",
+              "sources": [
+                "vn-japan"
+              ]
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "Mosques have been damaged in Sudan’s war as well.",
+        "sources": [
+          "aljazeera-khartoum"
+        ]
+      },
+      "thanks": {
+        "text": "Some doors have opened again. Khartoum’s Anglican cathedral held worship in January 2026, three years after it closed. In April more than 5,000 Christians met in Omdurman on the site of a church that had been bombed.",
+        "sources": [
+          "ens-khartoum",
+          "rns-sudan-2026"
+        ]
+      },
+      "pray": [
+        "Lord, you do not live in houses made by hands. Meet your people under trees and in kitchens today.",
+        "Comfort those who have lost the church where they were married or baptised.",
+        "Provide for churches that are building again, and give them kind neighbours.",
+        "Teach us not to take an open door for granted."
+      ],
+      "act": "Next Sunday, stop at the door of your church. Thank God that it is open, and pray for one that is not."
+    }
+  }
+}

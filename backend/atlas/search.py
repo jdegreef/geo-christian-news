@@ -43,6 +43,7 @@ from .models import (
     TopicText,
     WorshipEntry,
 )
+from .persecution_content import subjects
 
 KINDS = (
     "country",
@@ -199,6 +200,17 @@ def _items(language: str, texts: dict[int, CountryText], kinds: dict[str, str]) 
         searched.append((BODY, kinds.get("guide", "")))
         items.append(
             Item("guide", None, set(), "", g.title, g.summary, searched, page=f"guides/{g.key}")
+        )
+    for key, _, words in subjects(language):
+        told = [p for s in words["sections"] for p in s["passages"]]
+        body = " ".join(p["text"] for p in [*told, words["others"], words["thanks"]])
+        searched = [(TITLE, words["title"]), (COUNTRY, words["summary"]), (BODY, body)]
+        searched.append((BODY, kinds.get("guide", "")))
+        items.append(
+            Item(
+                *("guide", None, set(), "", words["title"], words["summary"], searched),
+                page=f"persecution/{key}",
+            )
         )
     timelines = LongStory.objects.filter(language=language).prefetch_related("events")
     for t in timelines:

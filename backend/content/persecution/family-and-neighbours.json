@@ -1,0 +1,117 @@
+{
+  "kind": "pressure",
+  "photo": "yemen/shibam-towers",
+  "articles": [],
+  "guides": [],
+  "timelines": [],
+  "countries": [
+    "mexico",
+    "india",
+    "egypt",
+    "pakistan",
+    "north-korea",
+    "somalia"
+  ],
+  "languages": {
+    "en": {
+      "title": "Pressure from family and neighbours",
+      "summary": "The hardest pressure can come from people who love you, or from the village you have lived in all your life.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "5",
+          "text": "of the six things that Open Doors scores are about pressure and not violence: private, family, community, national and church life",
+          "source": "ct-wwl-2026"
+        },
+        {
+          "n": "1 in 7",
+          "text": "Christians worldwide live with high levels of persecution or discrimination, Open Doors says",
+          "source": "ct-wwl-2026"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Inside the home",
+          "passages": [
+            {
+              "text": "Some believers cannot pray where they live. In North Korea, one report says, people may hide a Bible even from their husband or wife, because being found out can mean torture, forced labour or death.",
+              "sources": [
+                "vn-acn-2026"
+              ]
+            },
+            {
+              "text": "A Korean pastor who had fled as a boy found his mother again in the North in 1984. She had kept her faith for over thirty years. She prayed alone in a corner of her room, with her Bible buried in the yard, and had never told the children who stayed with her.",
+              "sources": [
+                "ct-pray-2024"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "In the village",
+          "passages": [
+            {
+              "text": "In some Indigenous communities in Mexico, Christians who stop taking part in local rituals risk fines, prison or losing their homes, Open Doors reports.",
+              "sources": [
+                "open-doors-mexico"
+              ]
+            },
+            {
+              "text": "In parts of India Christian families have been refused the right to bury their dead in the village.",
+              "sources": [
+                "vn-acn-2026"
+              ]
+            },
+            {
+              "text": "In Egypt most trouble for Christians happens in villages and neighbourhoods, mainly in the rural south, Open Doors reports. It is a matter of who your neighbours are as much as of the law.",
+              "sources": [
+                "open-doors-egypt"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "At work and at school",
+          "passages": [
+            {
+              "text": "In Pakistan many Christians clean streets and drains, and some families are trapped by debt in brick kilns. Being poor and being Christian press on people together, and it is hard to say where one ends and the other begins.",
+              "sources": [
+                "od-pakistan"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Within the church",
+          "passages": [
+            {
+              "text": "Pressure can go on after an attack is over. A woman who escaped from Boko Haram in Nigeria told a gathering of church leaders in 2024 that her greatest shock was how she was received at home: as someone shameful, and not as a survivor.",
+              "sources": [
+                "ct-pray-2024"
+              ]
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "The same pressure falls on others who do not fit in: people who leave a Christian family for another faith, and people of no faith. Article 18 protects them all.",
+        "sources": [
+          "un-human-rights"
+        ]
+      },
+      "thanks": {
+        "text": "Neighbours also protect one another. In northern Mozambique an archbishop says that Christians and Muslims go on living side by side in peace, sometimes within one family.",
+        "sources": [
+          "vn-mozambique-2026"
+        ]
+      },
+      "pray": [
+        "Lord, you know what it is to be rejected by your own town. Stay with those who are shut out.",
+        "Give patience and gentleness to believers who live with angry relatives.",
+        "Bless every neighbour who chooses friendship over fear.",
+        "Make our churches safe for people who come to us wounded."
+      ],
+      "act": "Think of someone in your church who came without their family. Invite them for a meal, and for the next feast day."
+    }
+  }
+}

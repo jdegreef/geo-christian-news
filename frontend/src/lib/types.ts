@@ -923,3 +923,119 @@ export interface Explainer extends PageCard {
 	guide: string;
 	steps: { title: string; passages: { text: string; sources: Source[] }[] }[];
 }
+
+/** A page of the hub on persecution. */
+export interface PersecutionCard extends PageCard {
+	/** Ten kinds of pressure, three pages that go deeper, and one on how to help. */
+	kind: 'pressure' | 'deeper' | 'help';
+}
+/** One large number, what it counts and who counted it. */
+export interface BigNumber {
+	n: string;
+	text: string;
+	source: Source;
+}
+/** A line of the long history. `country`: the slug of a country with a page. */
+export interface PersecutionMoment extends Passage {
+	year: number;
+	when: string;
+	place: string;
+	country: string | null;
+}
+type TimelineLink = Titled & { summary: string };
+
+export interface PersecutionHub {
+	finished: boolean;
+	languages: Record<string, boolean>;
+	photo: Photo | null;
+	pray_photo: Photo | null;
+	history_photo: Photo | null;
+	minute: { text: string; sources: Source[] };
+	figures: (BigNumber & { topic: string })[];
+	subjects: PersecutionCard[];
+	stories: Story[];
+	timelines: TimelineLink[];
+	/** Sunday first. */
+	week: { topic: string; title: string; text: string; read: string }[];
+	history: PersecutionMoment[];
+	witnesses: ArticleCard[];
+}
+
+export interface PersecutionPlace {
+	slug: string;
+	iso2: string;
+	name: string;
+	has_page: boolean;
+}
+export interface PersecutionCountries {
+	year: number;
+	source: Source;
+	freedom_year: number;
+	freedom_source: Source;
+	/** `government`: Pew's level, from 0 to 3. Null where we have no page to show it on. */
+	countries: (PersecutionPlace & { rank: number; score: number; government: number | null })[];
+	causes: { title: string; text: string; sources: Source[]; countries: PersecutionPlace[] }[];
+}
+
+export interface PersecutionSubject extends PersecutionCard {
+	languages: Record<string, boolean>;
+	figures: BigNumber[];
+	sections: { title: string; passages: Passage[] }[];
+	/** The people of other faiths who suffer the same. */
+	others: Passage;
+	thanks: Passage;
+	pray: string[];
+	act: string;
+	countries: (PersecutionPlace & { score: number | null })[];
+	articles: ArticleCard[];
+	guides: GuideCard[];
+	timelines: TimelineLink[];
+	subjects: Pick<PersecutionCard, 'key' | 'title' | 'kind'>[];
+}
+
+type Sourced<T> = T & { sources: Source[] };
+
+/** What a church needs to keep the Day of Prayer in November. */
+export interface DayOfPrayer {
+	finished: boolean;
+	languages: Record<string, boolean>;
+	photo: Photo | null;
+	about: Sourced<{ text: string }>;
+	steps: { minutes: number; title: string; text: string }[];
+	care: string[];
+	children: Sourced<{ title: string; text: string; ask: string[]; make: string; pray: string }>;
+	week: PersecutionHub['week'];
+}
+
+export interface PersecutionGroups {
+	finished: boolean;
+	languages: Record<string, boolean>;
+	/** What to ask any of them before you give. */
+	questions: string[];
+	groups: { title: string; items: Sourced<{ name: string; text: string }>[] }[];
+}
+
+/** One of the 50 countries on Open Doors' list. */
+export interface PersecutionProfile extends PersecutionPlace {
+	finished: boolean;
+	languages: Record<string, boolean>;
+	year: number;
+	source: Source;
+	rank: number;
+	score: number;
+	/** What the score is made of: private, family, community, national and church life, and
+	 *  violence, each out of 16.7. */
+	parts: number[] | null;
+	parts_source: Source;
+	/** Its place on the list each year, oldest first. Null: it was not among the 50. */
+	ranks: { year: number; rank: number | null }[];
+	government: number | null;
+	freedom_year: number;
+	freedom_source: Source;
+	causes: string[];
+	text: Sourced<{ text: string }>[];
+	pray: string[];
+	subjects: PersecutionCard[];
+	before: Named | null;
+	after: Named | null;
+}
