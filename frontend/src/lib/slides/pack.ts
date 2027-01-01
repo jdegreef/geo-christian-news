@@ -60,7 +60,8 @@ export const photoPart = (slug: string, photo: Photo, box: Box, shade = false): 
 
 /** The licences ask for the name, a link to each, and a word about any change. */
 export const creditRuns = (photo: Photo): Run[] => [
-	{ text: `${photo.caption}. ${m.photo_by()} ` },
+	// A caption of two sentences ends with its own full stop.
+	{ text: `${photo.caption.replace(/\.$/, '')}. ${m.photo_by()} ` },
 	{ text: photo.credit.replace(/ \(cropped\)$/, ''), link: photo.source_url },
 	{ text: ', ' },
 	{ text: photo.license, link: photo.license_url || undefined },
