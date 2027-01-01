@@ -1,0 +1,135 @@
+{
+  "kind": "deeper",
+  "photo": "egypt/coptic-cairo-church-interior",
+  "articles": [
+    "festo-kivengere",
+    "janani-luwum",
+    "desmond-tutu",
+    "coptic-orthodox-church"
+  ],
+  "guides": [
+    "martyrs-and-witnesses"
+  ],
+  "timelines": [],
+  "countries": [
+    "egypt",
+    "uganda",
+    "iran",
+    "nigeria"
+  ],
+  "languages": {
+    "en": {
+      "title": "Courage and forgiveness",
+      "summary": "People who have lived through persecution do not talk only about pain. They talk about prayer, about songs, and sometimes about forgiving.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "43%",
+          "text": "of the Christian responses that researchers studied in 25 countries were about survival, such as hiding or leaving",
+          "source": "ct-caesars-sword"
+        },
+        {
+          "n": "38%",
+          "text": "were about building ties with others: churches, neighbours and people of other faiths",
+          "source": "ct-caesars-sword"
+        },
+        {
+          "n": "19%",
+          "text": "were about speaking out. Almost none were violent",
+          "source": "ct-caesars-sword"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Twelve seconds of silence",
+          "passages": [
+            {
+              "text": "On Palm Sunday 2017 a guard at a cathedral in Alexandria turned back a man with a bomb. The guard died, and dozens inside lived. His widow said on television that she was not angry with the man who did it, and that she and her family forgave him. The presenter fell silent for twelve seconds.",
+              "sources": [
+                "ct-egypt-forgive"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "“Pardon”",
+          "passages": [
+            {
+              "text": "Sister Leonella Sgorbati trained nurses in Mogadishu, and was shot there in 2006. As she died she said “pardon” three times.",
+              "sources": [
+                "vn-sgorbati"
+              ]
+            },
+            {
+              "text": "In Uganda Bishop Festo Kivengere saw men from his diocese shot by Idi Amin’s soldiers, and his archbishop was murdered. He later wrote a book called I Love Idi Amin.",
+              "sources": [
+                "dacb-kivengere",
+                "dacb-luwum"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Quiet courage",
+          "passages": [
+            {
+              "text": "In Iran, a couple who prepare food for their neighbours were offered a safer place to live during the war. They chose to stay and help.",
+              "sources": [
+                "ct-iran-persists-2026"
+              ]
+            },
+            {
+              "text": "A man held captive by militants in northern Nigeria said that he and the other hostages prayed each night when their guards were asleep. That, he said, gave them the strength to go on.",
+              "sources": [
+                "vn-acn-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "No one may demand it",
+          "passages": [
+            {
+              "text": "Not everyone can forgive, and no one should be told to. When Desmond Tutu asked South Africans to forgive, some answered that it was too much. Forgiving does not cancel justice either. After mobs attacked churches in Egypt in 2013, Human Rights Watch asked why police and soldiers had stood aside.",
+              "sources": [
+                "wcc-tutu-tribute",
+                "hrw-egypt-2013"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What they ask for",
+          "passages": [
+            {
+              "text": "Christians who live with persecution were asked how others should pray. They asked for perseverance, for unity, for their leaders’ families, and for the hearts of their persecutors to be softened. They also asked for justice.",
+              "sources": [
+                "ct-pray-persecuted",
+                "ct-pray-2024"
+              ]
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "In Egypt Muslims were among the millions who were moved by the widow’s words.",
+        "sources": [
+          "ct-egypt-forgive"
+        ]
+      },
+      "thanks": {
+        "text": "The church that suffers has something to give. A church leader from the Middle East asks Christians elsewhere to learn from its endurance, and not only to help it.",
+        "sources": [
+          "ct-pray-2024"
+        ]
+      },
+      "pray": [
+        "Thank you, Lord, for people whose faith has cost them more than ours has cost us.",
+        "Give them songs in the night.",
+        "Comfort those who cannot forgive yet, and do not let anyone hurry them.",
+        "Teach us to forgive the smaller things that we still hold on to."
+      ],
+      "act": "Tell one of these stories at your table this week, or read it aloud in church."
+    }
+  }
+}

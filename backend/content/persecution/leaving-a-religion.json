@@ -1,0 +1,120 @@
+{
+  "kind": "pressure",
+  "photo": "tunisia/old-bible-reformed-church-tunis",
+  "articles": [],
+  "guides": [],
+  "timelines": [],
+  "countries": [
+    "iran",
+    "india",
+    "yemen",
+    "saudi-arabia",
+    "mauritania",
+    "afghanistan",
+    "maldives"
+  ],
+  "languages": {
+    "en": {
+      "title": "Changing your religion",
+      "summary": "For many people the most dangerous step is the first one: to say that they now follow Jesus.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "46",
+          "text": "countries had national laws that limit changing or sharing a religion, in a count published in 2023",
+          "source": "ct-conversion-laws"
+        },
+        {
+          "n": "12",
+          "text": "of India’s 28 states had laws against conversion",
+          "source": "ct-conversion-laws"
+        },
+        {
+          "n": "254",
+          "text": "Christians or more were arrested in Iran in 2025, nearly twice as many as the year before",
+          "source": "article18-2026"
+        }
+      ],
+      "sections": [
+        {
+          "title": "What the laws do",
+          "passages": [
+            {
+              "text": "A US government commission gathered 73 such laws in 2023. The most common kind limits sharing a faith. In seven countries, among them Brunei, Mauritania and Saudi Arabia, changing your religion is itself a crime. In Yemen the punishment can be death.",
+              "sources": [
+                "ct-conversion-laws"
+              ]
+            },
+            {
+              "text": "Other laws work more quietly. Seven countries limit changing the religion on a person’s identity papers, and 25 limit marriage between people of different faiths.",
+              "sources": [
+                "ct-conversion-laws"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Iran: old churches and new believers",
+          "passages": [
+            {
+              "text": "Armenian and Assyrian Christians in Iran may worship in their own languages, but may not reach out to Muslims. People who come to faith from Islam have no legal church. They meet in homes and can be arrested for it.",
+              "sources": [
+                "od-iran",
+                "ct-iran-persists-2026"
+              ]
+            },
+            {
+              "text": "They are now the largest group of Christians in the country, Open Doors says. In 2025 Christians in Iran were sentenced to more than 280 years in prison in total.",
+              "sources": [
+                "od-iran",
+                "article18-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "India: a law and a rumour",
+          "passages": [
+            {
+              "text": "Supporters say that India’s laws protect poor people from being pressed or paid to convert. Open Doors says that a false report under them can lead to arrest or to mob violence. Human Rights Watch says that they are misused against Christians and Muslims, and India’s government rejects such reports as unfair.",
+              "sources": [
+                "open-doors-india",
+                "hrw-india-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "The cost at home",
+          "passages": [
+            {
+              "text": "Often the law is not the worst of it. In much of the Middle East families see conversion as a disgrace, a church leader from the region writes, and it can tear a home apart.",
+              "sources": [
+                "ct-pray-2024"
+              ]
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "The right to change your religion belongs to everyone, and so does the right to have none. It is written in Article 18 of the Universal Declaration of Human Rights.",
+        "sources": [
+          "un-human-rights"
+        ]
+      },
+      "thanks": {
+        "text": "Iran’s house churches kept meeting through the war of 2026. One group of nine grew to 21, after friends and relatives noticed their peace, a mission that works with them reports.",
+        "sources": [
+          "ct-iran-persists-2026"
+        ]
+      },
+      "pray": [
+        "Be close to those who believed this week and have told no one, Lord. Send each of them a friend.",
+        "Soften the hearts of parents who have turned a son or daughter away.",
+        "Protect those who meet in homes, and those who open their door to them.",
+        "Help us to welcome new believers as family, because some have lost theirs."
+      ],
+      "act": "If someone tells you that they have left another faith to follow Jesus, ask them before you tell anyone else. Never post a picture of a baptism without asking."
+    }
+  }
+}

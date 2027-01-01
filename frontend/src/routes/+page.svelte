@@ -5,6 +5,7 @@
 	import CountryCards from '#lib/CountryCards.svelte';
 	import LinkCards from '#lib/LinkCards.svelte';
 	import PageHead from '#lib/PageHead.svelte';
+	import PhotoCredit from '#lib/PhotoCredit.svelte';
 	import PhotoHero from '#lib/PhotoHero.svelte';
 	import PictureCards from '#lib/PictureCards.svelte';
 	import StoryList from '#lib/StoryList.svelte';
@@ -126,6 +127,31 @@
 	</section>
 {/if}
 
+{#if data.persecution}
+	{const { photo, minute } = $derived(data.persecution)}
+	<section class="persecution section">
+		<div class="col">
+			{#if photo}
+				<img
+					src="{PHOTOS}/{photo.folder}/{photo.file}-800.webp"
+					alt={photo.alt}
+					width="800"
+					height="533"
+					loading="lazy"
+					style:object-position={photo.focus}
+				/>
+			{/if}
+			<div>
+				<h2>{m.persecution_title()}</h2>
+				<p class="text">{m.persecution_lead()}</p>
+				<p>{minute}</p>
+				<a class="btn" href={localizeHref('/persecution')}>{m.persecution_open()}</a>
+				{#if photo}<p class="small muted credit"><PhotoCredit {photo} /></p>{/if}
+			</div>
+		</div>
+	</section>
+{/if}
+
 {#if data.worship.length}
 	<section class="section">
 		<div class="col">
@@ -232,6 +258,29 @@
 	.cards {
 		--card-width: 18rem;
 		margin-block-end: 1.5rem;
+	}
+	.persecution .col {
+		display: grid;
+		gap: 2rem clamp(2rem, 5vw, 4rem);
+		align-items: center;
+	}
+	.persecution img {
+		display: block;
+		width: 100%;
+		height: auto;
+		border-radius: var(--radius-card);
+	}
+	.persecution .text {
+		margin-block: 0.75rem;
+		font: 400 1.3rem / 1.45 var(--font-display);
+	}
+	.persecution .btn {
+		margin-block: 1.25rem 0.75rem;
+	}
+	@media (min-width: 800px) {
+		.persecution .col {
+			grid-template-columns: 1fr 1fr;
+		}
 	}
 	.numbers {
 		margin-block-start: 2.5rem;

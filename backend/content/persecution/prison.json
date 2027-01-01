@@ -1,0 +1,122 @@
+{
+  "kind": "pressure",
+  "photo": "archive/bunyan-in-prison",
+  "articles": [
+    "john-bunyan",
+    "dietrich-bonhoeffer",
+    "maximilian-kolbe",
+    "william-tyndale"
+  ],
+  "guides": [],
+  "timelines": [],
+  "countries": [
+    "eritrea",
+    "iran",
+    "china",
+    "north-korea",
+    "india",
+    "bangladesh"
+  ],
+  "languages": {
+    "en": {
+      "title": "In prison for their faith",
+      "summary": "The New Testament was partly written in prison. Christians are still locked up for meeting, teaching and refusing to be silent.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "4,712",
+          "text": "Christians were arrested for their faith in a year, almost the same as the 4,744 of the year before",
+          "source": "vn-open-doors-2026"
+        },
+        {
+          "n": "1,298",
+          "text": "were sentenced to prison, labour camps or mental hospitals, up from 1,140",
+          "source": "ct-wwl-2026"
+        },
+        {
+          "n": "280 years",
+          "text": "and more was the total of the prison sentences given to Christians in Iran in 2025",
+          "source": "article18-2026"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Held without a trial",
+          "passages": [
+            {
+              "text": "Two Eritrean pastors who were arrested in 2004 were still in prison twenty years later. They had not been given a trial. By one estimate about 350 Christians were in prison in Eritrea in 2024. Others say up to 1,000.",
+              "sources": [
+                "cdi-eritrea"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Counts that nobody can check",
+          "passages": [
+            {
+              "text": "North Korea lets no one count its prisoners. A US commission estimates that 80,000 to 120,000 people are held in prisons and labour camps. Aid to the Church in Need gives about 190,000 in political prison camps. Both say that many are Christians. Neither figure can be checked from outside.",
+              "sources": [
+                "uscirf-north-korea-2026",
+                "vn-acn-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Charges with other names",
+          "passages": [
+            {
+              "text": "Prisoners of faith are seldom charged with faith. In China, pastors of house churches have been accused of “provoking trouble”, or of fraud for taking a collection.",
+              "sources": [
+                "ct-wwl-2026"
+              ]
+            },
+            {
+              "text": "In Iran, the authorities label members of house churches “Zionists”.",
+              "sources": [
+                "ct-iran-persists-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "An old story",
+          "passages": [
+            {
+              "text": "John Bunyan spent twelve years in Bedford jail for preaching without permission. The rulers who put him there were Christians too.",
+              "sources": [
+                "ct-bunyan"
+              ]
+            },
+            {
+              "text": "When Paul wrote from prison he did not ask his friends to pray for his release. He asked them to pray that he would speak boldly.",
+              "sources": [
+                "ephesians-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "A US government commission keeps a list of people of every religion who have suffered for their faith. In 2023 it held 2,174 names, and it is not complete.",
+        "sources": [
+          "ct-conversion-laws"
+        ]
+      },
+      "thanks": {
+        "text": "Prisoners do come home. In 2023 Eritrea freed thirteen Christians after ten years.",
+        "sources": [
+          "cdi-eritrea"
+        ]
+      },
+      "pray": [
+        "Be with those who are in a cell today, Lord. Let them know that they are not forgotten.",
+        "Give food, warmth and medicine to those who have none.",
+        "Look after husbands, wives and children who wait, and who may not know where the prisoner is.",
+        "Give us, who are free, the same boldness that Paul asked for."
+      ],
+      "act": "Read Hebrews 13:3 aloud before your next prayer meeting. Then keep one minute of silence for prisoners."
+    }
+  }
+}

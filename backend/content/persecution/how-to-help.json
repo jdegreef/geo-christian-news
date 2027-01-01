@@ -1,0 +1,112 @@
+{
+  "kind": "help",
+  "photo": "lebanon/bsharri-cathedral",
+  "articles": [],
+  "guides": [
+    "mission-trips"
+  ],
+  "timelines": [],
+  "countries": [],
+  "languages": {
+    "en": {
+      "title": "How to help without doing harm",
+      "summary": "You can pray, speak, welcome and give. Each can do real good, and each can do harm if it is done carelessly.",
+      "finished": false,
+      "figures": [],
+      "sections": [
+        {
+          "title": "Pray",
+          "passages": [
+            {
+              "text": "One of the first things that persecuted Christians ask, says a researcher who has interviewed many, is not to be forgotten. Put one country or one subject into your church’s prayers each week.",
+              "sources": [
+                "vn-acn-2026"
+              ]
+            },
+            {
+              "text": "Pray for courage and wisdom, for children and neighbours, for justice, and for those who do the harm.",
+              "sources": [
+                "ct-pray-2024",
+                "ephesians-6"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Speak",
+          "passages": [
+            {
+              "text": "Freedom of religion is a promise that governments have made. Write to the person who represents you. Be brief, exact and polite, say where your facts come from, and ask for the same freedom for people of every faith.",
+              "sources": [
+                "un-human-rights",
+                "pew-restrictions-summary"
+              ]
+            },
+            {
+              "text": "An archbishop in Mozambique puts prayer and speaking side by side. The church must pray, he says, and must also remind those in power of their duty.",
+              "sources": [
+                "vn-mozambique-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Welcome",
+          "passages": [
+            {
+              "text": "Some of the people on these pages may live in your town. A lift to an appointment, help with a form or a place at your table may be worth more than a campaign.",
+              "sources": [
+                "open-doors-trends-2026"
+              ]
+            },
+            {
+              "text": "Let new arrivals choose what they tell you. Do not ask someone to give a testimony in church until you know them well, and never film it without asking what it could cost their family.",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "title": "Give",
+          "passages": [
+            {
+              "text": "Before you give, ask a charity five things. Who do you work with there? How do you know that the help arrives? What do you do to keep people safe? Do you help their neighbours of other faiths too? May I see your accounts?",
+              "sources": []
+            },
+            {
+              "text": "Be careful with appeals that show a suffering person’s face and full name, or that promise to rescue one named person for a set price.",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "title": "Learn together",
+          "passages": [
+            {
+              "text": "Our course on persecution has six parts for a group, with notes for the leader, and a quiz. Someone in the group may know this at first hand, so ask them in private before you begin.",
+              "sources": []
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "Ask for freedom for everyone. It is the right thing to do, and it also protects Christians: a law that defends one small group defends the next.",
+        "sources": [
+          "un-human-rights"
+        ]
+      },
+      "thanks": {
+        "text": "Help is already on its way in many places, from people who have little themselves. In Iran a new believer sent his tithe to a poor family in another city, just when they had run out of money.",
+        "sources": [
+          "ct-iran-persists-2026"
+        ]
+      },
+      "pray": [
+        "Show us one thing to do, Lord, and help us to do it.",
+        "Give wisdom to those who work with persecuted churches.",
+        "Keep us from helping in ways that make us feel good and leave others in danger.",
+        "Join us to our brothers and sisters, so that when one suffers we all feel it."
+      ],
+      "act": "Choose one of the four this week: pray, speak, welcome or give. Tell a friend which one, so that you do it."
+    }
+  }
+}

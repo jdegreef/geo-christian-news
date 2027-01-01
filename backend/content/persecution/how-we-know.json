@@ -1,0 +1,142 @@
+{
+  "kind": "deeper",
+  "photo": "yemen/aden-christ-church",
+  "articles": [],
+  "guides": [
+    "how-many-persecuted",
+    "how-many-christians"
+  ],
+  "timelines": [],
+  "countries": [
+    "somalia",
+    "north-korea",
+    "nigeria"
+  ],
+  "languages": {
+    "en": {
+      "title": "How we know, and how we tell it",
+      "summary": "Who counts, how they count, why their numbers differ, and what we leave out to keep people safe.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "388 million",
+          "text": "Christians face high levels of persecution and discrimination, Open Doors says",
+          "source": "vn-open-doors-2026"
+        },
+        {
+          "n": "220 million",
+          "text": "face its most severe forms, Aid to the Church in Need says",
+          "source": "vn-acn-2026"
+        },
+        {
+          "n": "165",
+          "text": "is the number of countries where Pew found Christians harassed in 2023. For Muslims it was 143",
+          "source": "pew-harassment-2023"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Three ways to count",
+          "passages": [
+            {
+              "text": "Open Doors is an evangelical charity that works with persecuted Christians. Each year it scores countries out of 100, for violence and for pressure in private, family, community, national and church life. The scores come from long questionnaires.",
+              "sources": [
+                "ct-wwl-2026",
+                "open-doors-list-2026"
+              ]
+            },
+            {
+              "text": "Aid to the Church in Need is a Catholic charity. Its report for 2024 to 2026 looks closely at 18 countries.",
+              "sources": [
+                "vn-acn-2026"
+              ]
+            },
+            {
+              "text": "Pew Research Center is a research institute, not a charity for Christians. It studies every religion, and asks where people are harassed at all, from insults to killings. It does not count victims.",
+              "sources": [
+                "pew-harassment-2023"
+              ]
+            },
+            {
+              "text": "Both charities ask for donations to help the people they count. That does not make their numbers wrong, but you should know it.",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "title": "Why the numbers differ",
+          "passages": [
+            {
+              "text": "The figures 388 million and 220 million answer different questions. The first counts Christians who live with high levels of pressure or violence. The second counts those most directly exposed to its worst forms. Neither means that so many people have been attacked.",
+              "sources": [
+                "vn-open-doors-2026",
+                "vn-acn-2026"
+              ]
+            },
+            {
+              "text": "Deaths are hard to count as well. Open Doors calls its figures the least that can have happened, and sometimes gives round numbers where nobody can know.",
+              "sources": [
+                "ct-wwl-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Careful sentences",
+          "passages": [
+            {
+              "text": "“Open Doors recorded 4,849 Christians killed for their faith in a year” is a careful sentence. “Millions of Christians are being killed” is not true.",
+              "sources": [
+                "vn-open-doors-2026"
+              ]
+            },
+            {
+              "text": "“One in seven Christians lives with high levels of persecution or discrimination, Open Doors says” is careful. “One in seven Christians has been attacked” is not.",
+              "sources": [
+                "open-doors-list-2026"
+              ]
+            },
+            {
+              "text": "“Christians are harassed in more countries than any other group, and Muslims come second” is careful. “Only Christians are persecuted” is not true.",
+              "sources": [
+                "pew-harassment-2023"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What we leave out",
+          "passages": [
+            {
+              "text": "We leave out the names of victims, small villages, and anything that could lead someone to a believer at risk. We do the same for people who are safe only because no one knows what they believe. When a report we link to gives more than we do, that is why ours is shorter.",
+              "sources": []
+            },
+            {
+              "text": "Our photographs show churches, streets and old art. They are never of the event beside them. We show no one’s face where being known as a Christian is dangerous.",
+              "sources": []
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "In 2023 Pew found that Christians and Muslims, the world’s two largest religious groups, were harassed in more countries than any others.",
+        "sources": [
+          "pew-harassment-2023"
+        ]
+      },
+      "thanks": {
+        "text": "We know more than people did a generation ago. Researchers, lawyers and local churches write down what happens, often at some risk.",
+        "sources": [
+          "ct-wwl-2026"
+        ]
+      },
+      "pray": [
+        "God of truth, guard our tongues.",
+        "Protect those who collect the facts in dangerous places.",
+        "Forgive us when we have used the pain of others to win an argument.",
+        "Help us to see a person behind every number."
+      ],
+      "act": "The next time you see a number about persecution online, find out who counted before you share it."
+    }
+  }
+}

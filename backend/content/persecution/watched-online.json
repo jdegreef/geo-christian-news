@@ -1,0 +1,95 @@
+{
+  "kind": "pressure",
+  "photo": "china/zhujiajiao-church-river",
+  "articles": [],
+  "guides": [],
+  "timelines": [],
+  "countries": [
+    "china",
+    "iran",
+    "north-korea",
+    "somalia"
+  ],
+  "languages": {
+    "en": {
+      "title": "Watched online",
+      "summary": "A phone can carry a Bible into a closed country. It can also tell the police who read it.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "17th",
+          "text": "is China’s place on the 2026 Open Doors list. Its score is its highest yet, because of new rules and not more violence",
+          "source": "ct-wwl-2026"
+        }
+      ],
+      "sections": [
+        {
+          "title": "New rules in China",
+          "passages": [
+            {
+              "text": "Rules made in September 2025 stopped clergy from sharing religious teaching on their own social media. Preaching may go only on registered websites. Livestreams without permission are banned, and Bible apps are gone from China’s app stores.",
+              "sources": [
+                "od-china",
+                "vn-acn-2026",
+                "ct-wwl-2026"
+              ]
+            },
+            {
+              "text": "House churches had learned to meet by video during the pandemic. In 2022 a pastor in Hubei said that such meetings were often disturbed or cut off by the government.",
+              "sources": [
+                "ct-pray-persecuted"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Two sides of one screen",
+          "passages": [
+            {
+              "text": "For a hidden believer, a voice message may be the only sermon of the week. During the war of 2026 believers in Iran sent news by voice message whenever the connection held.",
+              "sources": [
+                "ct-iran-persists-2026"
+              ]
+            },
+            {
+              "text": "The same tools carry hatred. A Christian leader in Sri Lanka warns of online attacks aimed at small religious groups across Asia, and of the harm they do offline.",
+              "sources": [
+                "ct-pray-2024"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What this asks of us",
+          "passages": [
+            {
+              "text": "A picture that is harmless where you live may be evidence somewhere else. Open Doors gives no exact number of Christians in Somalia, to keep them safe. If experts are this careful, the rest of us can be too.",
+              "sources": [
+                "od-somalia"
+              ]
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "China’s online rules are for the religious leaders of every faith, and not for Christians alone.",
+        "sources": [
+          "vn-acn-2026"
+        ]
+      },
+      "thanks": {
+        "text": "In China churches have used the same tools to teach and to reach people whom they could never have met before.",
+        "sources": [
+          "ct-pray-persecuted"
+        ]
+      },
+      "pray": [
+        "Lord, let your word reach people whom no one can visit.",
+        "Hide those who are watched, and give them wisdom about what to write and what to leave unsaid.",
+        "Bless those who make safe tools for others.",
+        "Make us careful with pictures and names, for the sake of people we will never meet."
+      ],
+      "act": "Look through your own posts from trips abroad. Take down any that show the face, name or town of a believer who could be at risk."
+    }
+  }
+}

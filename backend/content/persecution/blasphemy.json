@@ -1,0 +1,125 @@
+{
+  "kind": "pressure",
+  "photo": "pakistan/karachi-holy-trinity-door",
+  "articles": [],
+  "guides": [
+    "pakistan-blasphemy-law"
+  ],
+  "timelines": [
+    "pakistan-blasphemy"
+  ],
+  "countries": [
+    "pakistan",
+    "iran",
+    "mauritania",
+    "saudi-arabia",
+    "brunei"
+  ],
+  "languages": {
+    "en": {
+      "title": "Accused of blasphemy",
+      "summary": "In some countries one accusation of insulting religion can end a family’s life as they knew it, even if a court later finds that nothing happened.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "95",
+          "text": "countries had blasphemy laws, in a count by a US government commission in 2023",
+          "source": "ct-conversion-laws"
+        },
+        {
+          "n": "1,472",
+          "text": "people or more were charged in Pakistan between 1987 and 2016",
+          "source": "hrw-pakistan-2019"
+        },
+        {
+          "n": "65",
+          "text": "people or more were killed over accusations in Pakistan between 1990 and 2019. The state has put no one to death",
+          "source": "hrw-pakistan-2019"
+        }
+      ],
+      "sections": [
+        {
+          "title": "What the law says",
+          "passages": [
+            {
+              "text": "Pakistan’s law is the best known. Its first form was written under British rule. It was made much harsher in the 1980s, and an insult to the Prophet Muhammad now carries a mandatory death sentence.",
+              "sources": [
+                "hrw-pakistan-2010",
+                "hrw-pakistan-2025"
+              ]
+            },
+            {
+              "text": "Pakistan is not alone. The death penalty is also possible in Brunei, Iran, Mauritania and Saudi Arabia.",
+              "sources": [
+                "ct-conversion-laws"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How an accusation works",
+          "passages": [
+            {
+              "text": "The danger often comes before any trial. In August 2023 mobs attacked more than 25 churches in one town in Punjab after an accusation spread.",
+              "sources": [
+                "od-pakistan"
+              ]
+            },
+            {
+              "text": "Accusations are also used for gain. Human Rights Watch described in 2025 how people use them to push families off land they want, or to blackmail them. Poor people and minorities suffer most.",
+              "sources": [
+                "hrw-pakistan-2025"
+              ]
+            },
+            {
+              "text": "Rules meant to prevent this are often ignored. Since 2005 a senior police officer has had to look into a case before anyone is charged.",
+              "sources": [
+                "hrw-pakistan-2025"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Being cleared is not the end",
+          "passages": [
+            {
+              "text": "Asia Bibi, a Christian farm worker, was sentenced to death in 2010 after a quarrel with other women. The Supreme Court cleared her in 2018, after eight years on death row.",
+              "sources": [
+                "hrw-pakistan-2010",
+                "hrw-pakistan-2019"
+              ]
+            },
+            {
+              "text": "Two politicians who had called for change were murdered in 2011: Salmaan Taseer, a Muslim and the governor of Punjab, and Shahbaz Bhatti, a Christian and the minister for minorities.",
+              "sources": [
+                "hrw-pakistan-2025",
+                "vn-bhatti"
+              ]
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "Muslims are accused too, and members of other small groups. Ahmadis are at special risk.",
+        "sources": [
+          "hrw-pakistan-2010",
+          "hrw-pakistan-2019"
+        ]
+      },
+      "thanks": {
+        "text": "Pakistan’s highest court did clear Asia Bibi, in spite of the pressure. And a Muslim governor gave his life for a fairer law.",
+        "sources": [
+          "hrw-pakistan-2019",
+          "hrw-pakistan-2025"
+        ]
+      },
+      "pray": [
+        "Free those who are in prison on false charges, Lord, and guard them when they come home.",
+        "Give lawyers and judges courage to look for the truth.",
+        "Quiet the crowd before it gathers. Raise up neighbours who will stand at the door.",
+        "Teach us never to spread an accusation that we have not checked."
+      ],
+      "act": "Read the history behind the law in our guide, and follow the timeline."
+    }
+  }
+}

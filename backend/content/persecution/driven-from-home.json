@@ -1,0 +1,119 @@
+{
+  "kind": "pressure",
+  "photo": "syria/maaloula-valley",
+  "articles": [],
+  "guides": [
+    "greek-orthodox-in-turkey",
+    "diaspora-churches"
+  ],
+  "timelines": [
+    "sudan-war"
+  ],
+  "countries": [
+    "nigeria",
+    "myanmar",
+    "cameroon",
+    "syria",
+    "iraq",
+    "sudan"
+  ],
+  "languages": {
+    "en": {
+      "title": "Driven from home",
+      "summary": "Some leave with an hour’s warning. Others leave slowly, one family at a time, until the oldest churches in the world have no children in them.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "224,129",
+          "text": "Christians had to leave their homes in a year because of violence, up from 209,771",
+          "source": "ct-wwl-2026"
+        },
+        {
+          "n": "300,000",
+          "text": "Christians are left in Syria, from 1.5 to 2 million before 2011, by the estimate of Open Doors",
+          "source": "ct-wwl-2026"
+        },
+        {
+          "n": "25,794",
+          "text": "attacks on Christian homes, shops and businesses were recorded in a year, down from 28,368",
+          "source": "vn-open-doors-2026"
+        }
+      ],
+      "sections": [
+        {
+          "title": "In a night",
+          "passages": [
+            {
+              "text": "Most of the Christians forced to leave home in the 2026 count were in Nigeria, Myanmar and Cameroon. Violence there drives out their neighbours of other faiths too.",
+              "sources": [
+                "ct-wwl-2026"
+              ]
+            },
+            {
+              "text": "In Nigeria more than 3.5 million people of all faiths have been driven from home and are still inside the country, a Catholic report says.",
+              "sources": [
+                "vn-acn-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Over a lifetime",
+          "passages": [
+            {
+              "text": "Around 1900 nearly two million Greek Orthodox Christians lived in the land that is now Turkey. A Christian legal group said in 2026 that about 2,000 are left.",
+              "sources": [
+                "ct-halki",
+                "cdi-turkey-property"
+              ]
+            },
+            {
+              "text": "Iraq had an estimated 1.5 million Christians in 2003. By 2016 there were about 400,000.",
+              "sources": [
+                "ct-caesars-sword"
+              ]
+            },
+            {
+              "text": "Those who stay in Syria describe fear and hope together. A bomb killed worshippers at a church in Damascus in June 2025. Open Doors counts 22 dead, and Aid to the Church in Need 25. The next Christmas, security forces guarded Christian districts.",
+              "sources": [
+                "od-syria",
+                "vn-acn-2026",
+                "ct-wwl-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Arriving somewhere else",
+          "passages": [
+            {
+              "text": "Leaving is not the end of the story. Christians are about 30% of the world’s people, but 47% of those who live outside the country where they were born. They leave for many reasons, and they take their churches with them.",
+              "sources": [
+                "pew-christian-migrants"
+              ]
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "Nearly 14 million people of every faith have been forced from their homes by Sudan’s war.",
+        "sources": [
+          "rns-sudan-2026"
+        ]
+      },
+      "thanks": {
+        "text": "In Lebanon, convents took in families who fled when war came back in March 2026.",
+        "sources": [
+          "vatican-news-lebanon-war"
+        ]
+      },
+      "pray": [
+        "Lord Jesus, you were a refugee as a child. Walk with families on the road tonight.",
+        "Give strength to those who choose to stay, and peace to those who had to go.",
+        "Provide food, papers, schools and work for people who have lost everything.",
+        "Open our homes and our churches to those who arrive."
+      ],
+      "act": "Find out who helps refugees in your town, and ask them what they need this month. It may be furniture, a lift or an hour of conversation."
+    }
+  }
+}

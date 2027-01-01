@@ -1,0 +1,129 @@
+{
+  "kind": "pressure",
+  "photo": "nigeria/osogbo-st-benedict",
+  "articles": [],
+  "guides": [
+    "why-plateau-is-attacked",
+    "how-many-persecuted"
+  ],
+  "timelines": [
+    "plateau-violence",
+    "sudan-war"
+  ],
+  "countries": [
+    "nigeria",
+    "dr-congo",
+    "burkina-faso",
+    "mali",
+    "sudan",
+    "mozambique"
+  ],
+  "languages": {
+    "en": {
+      "title": "Attacked for their faith",
+      "summary": "Most persecution leaves no bruises. This page is about the part that does: killings, abductions and burned homes, and why the causes are so often tangled.",
+      "finished": false,
+      "figures": [
+        {
+          "n": "4,849",
+          "text": "Christians killed for their faith in a year, as far as Open Doors could record",
+          "source": "vn-open-doors-2026"
+        },
+        {
+          "n": "3,302",
+          "text": "Christians abducted in the same year, fewer than the 3,775 of the year before",
+          "source": "vn-open-doors-2026"
+        },
+        {
+          "n": "67,843",
+          "text": "cases of Christians beaten, threatened or abused in other ways",
+          "source": "ct-wwl-2026"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Where it happens",
+          "passages": [
+            {
+              "text": "Of the 4,849 Christians that Open Doors recorded as killed for their faith from October 2024 to September 2025, 3,490 were in Nigeria. DR Congo came next with 339, and then Burkina Faso with 150.",
+              "sources": [
+                "open-doors-2026",
+                "ct-wwl-2026"
+              ]
+            },
+            {
+              "text": "The violence has moved south and west across Africa. Ten years ago six countries south of the Sahara were among the 20 most violent for Christians. In the 2026 list there are 12, and only Sudan, Nigeria and Mali have the highest possible score for violence.",
+              "sources": [
+                "ct-wwl-2026"
+              ]
+            },
+            {
+              "text": "In the north of Mozambique, armed groups linked to the so-called Islamic State have attacked villages since 2017. In December 2026 an archbishop there spoke of open persecution. He also said that Christians and Muslims in the region have always lived side by side, sometimes in one family, and that families of both faiths are fleeing.",
+              "sources": [
+                "vn-acn-2026",
+                "vn-mozambique-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Why the causes are tangled",
+          "passages": [
+            {
+              "text": "In central Nigeria, farmers are mostly Christian and herders mostly Muslim. They compete for land, criminals and militants join in, and people are killed for the side they are on. Some church leaders speak of genocide. Others point to land, and to killers who are never punished.",
+              "sources": [
+                "hrw-nigeria-2013",
+                "ct-plateau-2023",
+                "vn-plateau-2023"
+              ]
+            },
+            {
+              "text": "A report by the Catholic charity Aid to the Church in Need warns of the opposite mistake. When attacks are described only as quarrels over land and water, it says, the part that religion plays can disappear, even when the attackers name it themselves.",
+              "sources": [
+                "vn-acn-2026"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "What keeps it going",
+          "passages": [
+            {
+              "text": "Weak government is a large part of the answer. In five years, five of the 14 African countries on the list south of the Sahara have seen their governments overthrown. Open Doors names crime and corruption among the main causes in ten of the 14.",
+              "sources": [
+                "ct-wwl-2026"
+              ]
+            },
+            {
+              "text": "So does a lack of justice. Human Rights Watch found in 2013 that almost no one had been punished for the killings around Jos in Nigeria, whichever side they were on. In February 2026 nine suspects were brought to court over an attack in Benue State that killed about 150 people. In April survivors were still waiting for justice.",
+              "sources": [
+                "hrw-nigeria-2013",
+                "ct-nigeria-2026"
+              ]
+            }
+          ]
+        }
+      ],
+      "others": {
+        "text": "Muslims die in these conflicts in large numbers too. At Yelwa in Nigeria in 2004, armed Muslims killed at least 78 Christians, and Christian fighters then killed hundreds of Muslims. Nigeria’s national body for Muslims called the Christmas attacks of 2023 barbaric.",
+        "sources": [
+          "hrw-nigeria-2013",
+          "ct-plateau-2023"
+        ]
+      },
+      "thanks": {
+        "text": "Attacks on churches fell by more than half in a year, from 7,679 to 3,632, by the count of Open Doors.",
+        "sources": [
+          "vn-open-doors-2026"
+        ]
+      },
+      "pray": [
+        "Comfort those who mourn today, Lord, whose names you know and we do not.",
+        "Protect villages that go to sleep afraid. Give soldiers and police the will to guard them.",
+        "Give judges courage, so that killers are stopped and no one takes revenge.",
+        "Turn the hearts of those who kill, as you turned the heart of Saul."
+      ],
+      "act": "When you share news of an attack, say who reported it. Leave out the victims’ names and the name of a small village."
+    }
+  }
+}

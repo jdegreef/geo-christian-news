@@ -1,0 +1,126 @@
+[
+  {
+    "photo": "archive/carthage-amphitheatre",
+    "sources": [
+      "perpetua-passion",
+      "ct-perpetua"
+    ],
+    "languages": {
+      "en": {
+        "title": "A diary from prison",
+        "text": "Perpetua was a young mother in Roman Carthage. She was arrested while she was preparing for baptism, and she wrote down what happened to her. She died in the arena here with Felicity, a slave. This is what is left of it."
+      }
+    }
+  },
+  {
+    "photo": "iran/st-thaddeus-monastery",
+    "sources": [
+      "unesco-thaddeus"
+    ],
+    "languages": {
+      "en": {
+        "title": "Three days in July",
+        "text": "Every July, Armenian Christians camp for three days around the old monastery of St Thaddeus in the north-west of Iran. They fast, pray and walk in procession, and then they sing, dance and eat together."
+      }
+    }
+  },
+  {
+    "photo": "home/japan-oura-church",
+    "sources": [
+      "vn-japan"
+    ],
+    "languages": {
+      "en": {
+        "title": "Two hundred and fifty years of silence",
+        "text": "Japan’s rulers outlawed the faith in 1614 and killed tens of thousands. Around Nagasaki some families went on in secret, with no church and no priest, and taught the prayers to their children for about 250 years. When freedom came, they were still there."
+      }
+    }
+  },
+  {
+    "photo": "archive/andrew-kim-taegon-statue",
+    "sources": [
+      "vatican-korea-1984",
+      "ct-korea"
+    ],
+    "languages": {
+      "en": {
+        "title": "The first priest",
+        "text": "Korea’s first Catholics were lay people who had read about the faith in books. Andrew Kim was the first Korean to become a priest, in 1845, and he was executed soon after. About ten thousand Catholics died in less than a century."
+      }
+    }
+  },
+  {
+    "photo": "archive/barmen-memorial",
+    "sources": [
+      "wcc-barmen"
+    ],
+    "languages": {
+      "en": {
+        "title": "No other lord",
+        "text": "In May 1934 Protestants from three traditions met at Barmen in Germany. Others in their churches had begun to follow Hitler. These said that the church answers to Jesus Christ. The memorial stands in the street in Wuppertal."
+      }
+    }
+  },
+  {
+    "photo": "albania/sacred-heart-jesus-catholic-church-tirana",
+    "sources": [
+      "ct-albania",
+      "wcc-albania-smashed"
+    ],
+    "languages": {
+      "en": {
+        "title": "The hidden bell",
+        "text": "Albania banned all religion in 1967, and more than 2,000 places of worship were taken or pulled down. When people dared to gather for Mass again in 1990, a bell rang that a Muslim family had hidden and kept safe. This church is in the capital, Tirana."
+      }
+    }
+  },
+  {
+    "photo": "archive/jerzy-popieluszko",
+    "sources": [
+      "ipn-popieluszko"
+    ],
+    "languages": {
+      "en": {
+        "title": "The steelworkers’ priest",
+        "text": "Jerzy Popiełuszko said Mass for striking steelworkers in Warsaw and helped people who had been punished. The secret police kidnapped and killed him in 1984. He was named blessed in 2010, with his mother there."
+      }
+    }
+  },
+  {
+    "photo": "archive/leipzig-nikolaikirche",
+    "sources": [
+      "wcc-berlin-wall"
+    ],
+    "languages": {
+      "en": {
+        "title": "Candles before the wall fell",
+        "text": "In East Germany people met in this church in Leipzig to pray for peace. In 1989 the prayers grew into a march every Monday. On 9 November the Berlin Wall fell."
+      }
+    }
+  },
+  {
+    "photo": "egypt/cairo-cave-church",
+    "sources": [
+      "ct-samaan",
+      "ru-cave-church"
+    ],
+    "languages": {
+      "en": {
+        "title": "A church under the cliff",
+        "text": "The families who collect Cairo’s rubbish once had no church and no priest. Now they have six churches in the caves of the Mokattam cliffs. The first, opened in 1990, has seats for 3,000."
+      }
+    }
+  },
+  {
+    "photo": "north-korea/pyongyang-korean-bible",
+    "sources": [
+      "ct-pray-2024"
+    ],
+    "languages": {
+      "en": {
+        "title": "A Bible in the yard",
+        "text": "This Bible lies in one of the few churches in Pyongyang, which the state controls. One pastor who fled the North as a boy went back to see his mother when she was 80. She sang him the hymns of his childhood. For more than 30 years she had prayed alone in a corner, with her Bible buried in the yard."
+      }
+    }
+  }
+]

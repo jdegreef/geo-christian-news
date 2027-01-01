@@ -1,0 +1,604 @@
+{
+  "order": [
+    "violence",
+    "unjust-laws",
+    "blasphemy",
+    "leaving-a-religion",
+    "family-and-neighbours",
+    "women-and-girls",
+    "prison",
+    "closed-churches",
+    "driven-from-home",
+    "watched-online",
+    "courage-and-forgiveness",
+    "when-christians-did-the-harm",
+    "how-we-know",
+    "how-to-help"
+  ],
+  "photo": "iran/st-thaddeus-monastery",
+  "pray_photo": "armenia/geghard-monastery-candles",
+  "history_photo": "archive/carthage-amphitheatre",
+  "witnesses": [
+    "perpetua-and-felicity",
+    "polycarp",
+    "korean-martyrs",
+    "lorenzo-ruiz",
+    "rasalama",
+    "uganda-martyrs",
+    "bernard-mizeki",
+    "maximilian-kolbe",
+    "dietrich-bonhoeffer",
+    "janani-luwum",
+    "gudina-tumsa",
+    "oscar-romero"
+  ],
+  "timelines": [
+    "sudan-war",
+    "plateau-violence",
+    "pakistan-blasphemy",
+    "ukraine-war"
+  ],
+  "languages": {
+    "en": {
+      "finished": false,
+      "minute": {
+        "text": "Persecution means making people suffer for what they believe. It can be a bomb or a prison cell. More often it is a permit refused, a job lost or a family that turns its back. Open Doors says that more than 388 million Christians, one in seven, live with high levels of it. It is hardest in North Korea, Somalia and Yemen. Most of the killings it records are in Nigeria. Christians are not the only ones who suffer, and in many of these places the church is still growing.",
+        "sources": [
+          "open-doors-list-2026",
+          "vn-open-doors-2026",
+          "od-iran",
+          "pew-harassment-2023"
+        ]
+      },
+      "figures": [
+        {
+          "n": "388 million",
+          "text": "Christians face high levels of persecution and discrimination. That is one in seven",
+          "source": "vn-open-doors-2026",
+          "topic": "how-we-know"
+        },
+        {
+          "n": "4,849",
+          "text": "Christians were recorded as killed for their faith in a year, 3,490 of them in Nigeria",
+          "source": "vn-open-doors-2026",
+          "topic": "violence"
+        },
+        {
+          "n": "224,129",
+          "text": "Christians had to leave their homes in a year because of violence",
+          "source": "ct-wwl-2026",
+          "topic": "driven-from-home"
+        },
+        {
+          "n": "4,712",
+          "text": "Christians were arrested for their faith in a year",
+          "source": "vn-open-doors-2026",
+          "topic": "prison"
+        },
+        {
+          "n": "3,632",
+          "text": "attacks on churches were recorded in a year. The year before it was 7,679",
+          "source": "vn-open-doors-2026",
+          "topic": "closed-churches"
+        },
+        {
+          "n": "165",
+          "text": "countries had some harassment of Christians in 2023. For Muslims it was 143",
+          "source": "pew-harassment-2023",
+          "topic": "how-we-know"
+        }
+      ],
+      "causes": [
+        {
+          "title": "A state that wants control",
+          "text": "Some governments fear any loyalty but their own. North Korea is the clearest case. China and Eritrea decide which churches may exist, and what they may do.",
+          "sources": [
+            "od-north-korea",
+            "od-china",
+            "od-eritrea"
+          ],
+          "countries": [
+            "north-korea",
+            "china",
+            "eritrea",
+            "cuba",
+            "nicaragua"
+          ]
+        },
+        {
+          "title": "Armed groups",
+          "text": "Militants linked to al-Qaeda or the so-called Islamic State attack Christians and drive Muslims from their homes too. They are strongest where the government is weak.",
+          "sources": [
+            "vn-acn-2026",
+            "vn-mozambique-2026",
+            "ct-wwl-2026"
+          ],
+          "countries": [
+            "nigeria",
+            "mali",
+            "burkina-faso",
+            "somalia",
+            "mozambique"
+          ]
+        },
+        {
+          "title": "One nation, one religion",
+          "text": "When people are told that a true citizen belongs to one faith, those of other faiths become strangers at home. India and Myanmar show how nation and religion can be tied together.",
+          "sources": [
+            "vn-acn-2026",
+            "hrw-india-2026",
+            "ct-conversion-laws"
+          ],
+          "countries": [
+            "india",
+            "myanmar",
+            "pakistan"
+          ]
+        },
+        {
+          "title": "Family, clan and village",
+          "text": "In many places faith belongs to the whole family. A person who leaves it seems to betray everyone.",
+          "sources": [
+            "ct-pray-2024",
+            "open-doors-mexico"
+          ],
+          "countries": [
+            "somalia",
+            "yemen",
+            "mexico",
+            "afghanistan"
+          ]
+        },
+        {
+          "title": "Crime and corruption",
+          "text": "Where gangs and corrupt officials hold power, a church that stands in their way can become a target. Open Doors names crime and corruption among the main causes in ten of 14 African countries on its list.",
+          "sources": [
+            "ct-wwl-2026"
+          ],
+          "countries": [
+            "mexico",
+            "colombia",
+            "dr-congo"
+          ]
+        },
+        {
+          "title": "Land, money and war",
+          "text": "Often faith is one thread among several. In central Nigeria farmers and herders compete for land. In Sudan two armies fight for power, and churches and mosques are both hit.",
+          "sources": [
+            "hrw-nigeria-2013",
+            "aljazeera-khartoum"
+          ],
+          "countries": [
+            "nigeria",
+            "sudan",
+            "ethiopia"
+          ]
+        }
+      ],
+      "week": [
+        {
+          "topic": "closed-churches",
+          "title": "For churches that meet in secret",
+          "text": "Lord, you promised to be where two or three gather. Be in the small rooms where people sing under their breath today. Guard the one who opens the door. Let no one there feel alone, and let us remember them when we sing out loud.",
+          "read": "Matthew 18:19–20"
+        },
+        {
+          "topic": "prison",
+          "title": "For prisoners",
+          "text": "Lord, you were arrested at night and judged unfairly. Stay beside those who are in prison because they trust you. Give them food, sleep and hope. Look after their families, and bring them home.",
+          "read": "Hebrews 13:1–3"
+        },
+        {
+          "topic": "women-and-girls",
+          "title": "For women and girls",
+          "text": "Lord, you saw Hagar in the desert, and you see each girl who is in danger now. Protect her. Bring back those who have been taken. Heal those who are hurt, and make your church a place where they are honoured.",
+          "read": "Genesis 16:7–13"
+        },
+        {
+          "topic": "driven-from-home",
+          "title": "For families driven from home",
+          "text": "Lord, you were carried into Egypt as a child because a king wanted you dead. Go with families who are running tonight. Give them shelter and safe roads, and people who will welcome them.",
+          "read": "Matthew 2:13–15"
+        },
+        {
+          "topic": "leaving-a-religion",
+          "title": "For new believers",
+          "text": "Lord, some people have just met you and have nobody to tell. Give them a friend, a Bible and time to grow. Soften the hearts of their families. Where they lose a home for your sake, give them a new one.",
+          "read": "Mark 10:28–30"
+        },
+        {
+          "topic": "violence",
+          "title": "For those who mourn",
+          "text": "Lord, you wept at the grave of a friend. Sit with those who have buried someone this week. Protect villages that are afraid of the night. Let nothing separate them from your love.",
+          "read": "Romans 8:35–39"
+        },
+        {
+          "topic": "courage-and-forgiveness",
+          "title": "For those who do the harm",
+          "text": "Lord, you told us to pray for people who persecute your church. It is hard, and we are doing it now. Stop their hands. Change their hearts. Give judges the courage to be fair, and make friends out of enemies.",
+          "read": "Matthew 5:43–45"
+        }
+      ],
+      "history": [
+        {
+          "year": 34,
+          "country": null,
+          "sources": [
+            "acts-7"
+          ],
+          "when": "The first years",
+          "place": "Jerusalem",
+          "text": "Stephen is stoned to death and prays for his killers. A young man named Saul looks on. He will become the apostle Paul."
+        },
+        {
+          "year": 112,
+          "country": null,
+          "sources": [
+            "chi-pliny"
+          ],
+          "when": "About 112",
+          "place": "Bithynia, now in Turkey",
+          "text": "The governor Pliny asks the emperor what to do about Christians. His letter gives one of the earliest descriptions of their worship."
+        },
+        {
+          "year": 203,
+          "country": null,
+          "sources": [
+            "ct-perpetua"
+          ],
+          "when": "203",
+          "place": "Carthage, now in Tunisia",
+          "text": "Perpetua, a noblewoman, and Felicity, an enslaved woman, die side by side in the arena."
+        },
+        {
+          "year": 303,
+          "country": "egypt",
+          "sources": [
+            "ct-egypt-forgive",
+            "dacb-piamoun"
+          ],
+          "when": "From 303",
+          "place": "Egypt",
+          "text": "So many die under the emperor Diocletian that the Coptic Church still counts its years from the start of his rule."
+        },
+        {
+          "year": 313,
+          "country": null,
+          "sources": [
+            "ct-milan"
+          ],
+          "when": "313",
+          "place": "Milan",
+          "text": "Two emperors agree that Christians and everyone else may worship as they wish."
+        },
+        {
+          "year": 339,
+          "country": "iran",
+          "sources": [
+            "iranica-christianity"
+          ],
+          "when": "339–379",
+          "place": "Persia",
+          "text": "King Shapur II persecutes Christians for forty years. Perhaps 35,000 die."
+        },
+        {
+          "year": 523,
+          "country": "yemen",
+          "sources": [
+            "nebes-najran"
+          ],
+          "when": "523",
+          "place": "Najran, in Arabia",
+          "text": "Christians are killed in the kingdom of Himyar."
+        },
+        {
+          "year": 1415,
+          "country": null,
+          "sources": [
+            "ct-hus"
+          ],
+          "when": "1415",
+          "place": "Constance",
+          "text": "Christians burn a Christian. Jan Hus had been promised a safe journey to a church council."
+        },
+        {
+          "year": 1614,
+          "country": "japan",
+          "sources": [
+            "vn-japan",
+            "vatican-news-japan"
+          ],
+          "when": "1614",
+          "place": "Japan",
+          "text": "The rulers outlaw the faith, and tens of thousands are killed. Some families keep it in secret for about 250 years."
+        },
+        {
+          "year": 1655,
+          "country": "italy",
+          "sources": [
+            "ct-waldensians",
+            "vatican-waldensians"
+          ],
+          "when": "1655",
+          "place": "The Alps of Italy",
+          "text": "Soldiers kill 1,712 Waldensians in Easter week. In 2015 a pope asks for forgiveness."
+        },
+        {
+          "year": 1791,
+          "country": "south-korea",
+          "sources": [
+            "vatican-korea-1984"
+          ],
+          "when": "1791–1866",
+          "place": "Korea",
+          "text": "About ten thousand Catholics die in waves of persecution. Lay people had begun their church after reading about the faith in books."
+        },
+        {
+          "year": 1837,
+          "country": "madagascar",
+          "sources": [
+            "dacb-rasalama"
+          ],
+          "when": "1837",
+          "place": "Madagascar",
+          "text": "Rasalama is the first Malagasy Christian to be put to death. She sings hymns on the way."
+        },
+        {
+          "year": 1885,
+          "country": "uganda",
+          "sources": [
+            "dacb-uganda",
+            "dacb-lwanga"
+          ],
+          "when": "1885–1886",
+          "place": "Buganda, now in Uganda",
+          "text": "Young men at the king’s court, Catholic and Anglican, die rather than deny Christ."
+        },
+        {
+          "year": 1915,
+          "country": "armenia",
+          "sources": [
+            "wcc-cilicia",
+            "vatican-narek",
+            "ct-armenia"
+          ],
+          "when": "From 1915",
+          "place": "Ottoman Empire",
+          "text": "About one and a half million Armenians die, the World Council of Churches says. Pope Francis called it genocide. Turkey denies that it was."
+        },
+        {
+          "year": 1937,
+          "country": "russia",
+          "sources": [
+            "chi-russia-persecution"
+          ],
+          "when": "1937",
+          "place": "Soviet Union",
+          "text": "More than 30,000 church people are arrested in four months. In a census that year over half of the people say that they believe in God."
+        },
+        {
+          "year": 1948,
+          "country": null,
+          "sources": [
+            "un-human-rights"
+          ],
+          "when": "1948",
+          "place": "Paris",
+          "text": "The nations agree that everyone has the right to freedom of religion, and to change their religion."
+        },
+        {
+          "year": 1953,
+          "country": "north-korea",
+          "sources": [
+            "od-north-korea"
+          ],
+          "when": "After 1953",
+          "place": "North Korea",
+          "text": "The government campaigns against Christians, and the church goes underground."
+        },
+        {
+          "year": 1977,
+          "country": "uganda",
+          "sources": [
+            "dacb-luwum"
+          ],
+          "when": "1977",
+          "place": "Uganda",
+          "text": "Archbishop Janani Luwum, who had spoken against the killings of Idi Amin’s soldiers, is shot."
+        },
+        {
+          "year": 1979,
+          "country": "iran",
+          "sources": [
+            "wcc-iran",
+            "ct-iran-persists-2026"
+          ],
+          "when": "After 1979",
+          "place": "Iran",
+          "text": "The Bible society is banned and many churches are closed. In the years that follow, many Iranians come to faith in homes."
+        },
+        {
+          "year": 2008,
+          "country": "india",
+          "sources": [
+            "ct-india-displaced",
+            "ct-kandhamal"
+          ],
+          "when": "2008",
+          "place": "Odisha, India",
+          "text": "Mobs kill at least 100 people in Kandhamal, and drive at least 75,000 from their homes."
+        },
+        {
+          "year": 2015,
+          "country": "libya",
+          "sources": [
+            "vn-libya-martyrs"
+          ],
+          "when": "2015",
+          "place": "Libya",
+          "text": "Fighters of the so-called Islamic State kill 21 men, twenty Egyptians and one from Ghana. The Coptic and Catholic churches honour them as martyrs."
+        },
+        {
+          "year": 2017,
+          "country": "egypt",
+          "sources": [
+            "ct-egypt-forgive"
+          ],
+          "when": "2017",
+          "place": "Alexandria, Egypt",
+          "text": "The widow of a church guard forgives the man who killed him, on national television."
+        },
+        {
+          "year": 2023,
+          "country": "sudan",
+          "sources": [
+            "ct-sudan-churches",
+            "ens-khartoum"
+          ],
+          "when": "From 2023",
+          "place": "Sudan",
+          "text": "Two armies go to war. At least 165 churches have closed. Some have begun to open again."
+        }
+      ],
+      "day": {
+        "about": {
+          "text": "Each November the World Evangelical Alliance asks churches everywhere to keep a Day of Prayer for the Persecuted Church. Many keep it on the first Sunday of the month, but any Sunday will do.",
+          "sources": [
+            "ct-pray-2024",
+            "od-idop"
+          ]
+        },
+        "steps": [
+          {
+            "minutes": 5,
+            "title": "Welcome and light a candle",
+            "text": "Light one candle and say why: for Christians who cannot meet openly today. Leave it burning until the end."
+          },
+          {
+            "minutes": 5,
+            "title": "Read",
+            "text": "Hebrews 13:1–3, slowly. Then keep a minute of silence."
+          },
+          {
+            "minutes": 10,
+            "title": "Tell one true story",
+            "text": "Choose one page from the hub and read a part of it aloud, with its source. One story is enough. Say too who else suffers in that place."
+          },
+          {
+            "minutes": 5,
+            "title": "Sing quietly",
+            "text": "Sing a hymn that everyone knows, first in a whisper and then in full voice. Some believers can only ever do the first."
+          },
+          {
+            "minutes": 15,
+            "title": "Pray in small groups",
+            "text": "Give each group one day from the week of prayer. End with the prayer for those who do the harm."
+          },
+          {
+            "minutes": 5,
+            "title": "Do one thing",
+            "text": "Ask everyone to choose one: pray for one country for a month, write to someone in power, welcome a newcomer, or give. Then give a blessing, and put out the candle."
+          }
+        ],
+        "care": [
+          "If someone in your church has lived through this, ask in private whether they want to be mentioned. Do not surprise them from the front.",
+          "Do not show photos of suffering people, and do not name anyone who is still at risk.",
+          "Do not speak against people of another faith. Some of them are suffering too, and some may be in the room."
+        ],
+        "children": {
+          "title": "The bell that waited",
+          "text": "In a country called Albania, the government once said that nobody was allowed to pray. Churches and mosques were closed. A church bell might have been melted down. But one family hid a bell and kept it safe. They were not Christians. They were Muslims, and they were good neighbours. Years later, people were brave enough to pray together again. And the bell rang.",
+          "sources": [
+            "wcc-albania-smashed",
+            "ct-albania"
+          ],
+          "ask": [
+            "Why do you think the family hid the bell?",
+            "Is there someone at your school who is left out because of what they believe?",
+            "What could you keep safe for a friend?"
+          ],
+          "make": "Cut a bell out of paper. On it write or draw one thing to thank God for, and one person to pray for. Hang the bells where everyone can see them.",
+          "pray": "Dear God, be close to children who have to pray in secret. Help them to be brave. Help us to be good neighbours. Amen."
+        }
+      },
+      "organisations": {
+        "questions": [
+          "Who do they work with in the country, and do local churches trust them?",
+          "How do they know that a report is true, and do they say when they are not sure?",
+          "Do they protect people’s names and faces?",
+          "Do they stand up for people of other faiths too?",
+          "Do they publish their accounts?"
+        ],
+        "groups": [
+          {
+            "title": "They count and report",
+            "items": [
+              {
+                "name": "Open Doors",
+                "text": "Began in 1955, when a young Dutchman took Bibles to Christians behind the Iron Curtain. It publishes the World Watch List each January, and supports churches.",
+                "sources": [
+                  "od-history"
+                ]
+              },
+              {
+                "name": "Aid to the Church in Need",
+                "text": "A Catholic charity that a Dutch priest began in 1947 to help refugees after the war. It has been a papal foundation since 2011. It reports on religious freedom and pays for church projects.",
+                "sources": [
+                  "acn-history"
+                ]
+              },
+              {
+                "name": "International Institute for Religious Freedom",
+                "text": "Researchers who keep a database of violent incidents against people of all faiths. They say that it cannot be complete, and that they cannot check every case themselves.",
+                "sources": [
+                  "iirf-vid"
+                ]
+              },
+              {
+                "name": "Forum 18",
+                "text": "A Norwegian news service on freedom of belief for everyone, in Central Asia, Russia, Ukraine, Belarus and the South Caucasus.",
+                "sources": [
+                  "forum18-about"
+                ]
+              },
+              {
+                "name": "U.S. Commission on International Religious Freedom",
+                "text": "A body of the United States government, set up by a law of 1998, which reports each year on freedom of belief in other countries. It is independent of the State Department.",
+                "sources": [
+                  "uscirf-about"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "They speak up and help",
+            "items": [
+              {
+                "name": "CSW",
+                "text": "A Christian organisation that works for freedom of religion for people of all faiths in more than 20 countries, through the United Nations and governments.",
+                "sources": [
+                  "csw-about"
+                ]
+              },
+              {
+                "name": "Middle East Concern",
+                "text": "Works at the request of local church leaders in the Middle East and North Africa. It helps people who are persecuted, and challenges unjust laws.",
+                "sources": [
+                  "gc-mec"
+                ]
+              },
+              {
+                "name": "The Voice of the Martyrs",
+                "text": "Began in 1967 with Richard and Sabina Wurmbrand, who had been in prison for their faith in Communist Romania. It serves persecuted Christians in many countries.",
+                "sources": [
+                  "vom-about"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "day_photo": "canada/toronto-orthodox-easter-candles"
+}
