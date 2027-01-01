@@ -70,6 +70,10 @@ export const sourcesOnPage = (page: OnePage): Source[] => [
 	).values()
 ];
 
+/** Countries with a part far from the rest: Alaska's last islands lie at the other edge of our map,
+ *  and French Guiana is in South America. Their maps show the mainland, this much of the map wide. */
+const MAINLAND: Record<string, number | undefined> = { 'united-states': 4200, france: 1500 };
+
 /** The smallest box around a shape on our map, whose paths use only M, l and z. */
 function bounds(d: string): Box {
 	const [xs, ys]: [number[], number[]] = [[], []];
@@ -198,11 +202,12 @@ export function infographic(country: Country, page: OnePage): Slide {
 	const own = countries.find(([slug]) => slug === country.slug)?.[1];
 	if (own) {
 		// The country in the middle, with enough around it to know the part of the world.
-		const box = bounds(own.d);
-		// Alaska's last islands lie at the far edge of the map, so go by the mainland instead.
-		const split = box.w > 5000;
-		const middle = split ? own : { x: box.x + box.w / 2, y: box.y + box.h / 2 };
-		const w = split ? 4200 : Math.max(1500, box.w * 1.2, (box.h * 1.2 * column.w) / tall);
+		// One too small for the map to draw, such as Singapore, gets a dot.
+		const shape = own.d || `M${own.x - 9} ${own.y - 9}l18 0 0 18-18 0z`;
+		const box = bounds(shape);
+		const mainland = MAINLAND[country.slug];
+		const middle = mainland ? own : { x: box.x + box.w / 2, y: box.y + box.h / 2 };
+		const w = mainland ?? Math.max(1500, box.w * 1.2, (box.h * 1.2 * column.w) / tall);
 		const h = (w * tall) / column.w;
 		const view = { x: middle.x - w / 2, y: middle.y - h / 2, w, h };
 		block({ x: at(1), y: y + 30, w: column.w, h: tall }, INK.soft);
@@ -215,8 +220,8 @@ export function infographic(country: Country, page: OnePage): Slide {
 				{ d: map.rest, fill: LAND },
 				...countries
 					.filter(([slug]) => slug !== country.slug)
-					.map(([, shape]) => ({ d: shape.d, fill: LAND })),
-				{ d: own.d, fill: INK.accent }
+					.map(([, other]) => ({ d: other.d, fill: LAND })),
+				{ d: shape, fill: INK.accent }
 			],
 			ring: Math.max(box.w, box.h) < w / 10 ? { ...middle, color: INK.accent } : undefined
 		});

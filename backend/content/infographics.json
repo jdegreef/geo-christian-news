@@ -103,5 +103,126 @@
   "colombia": {
     "history": ["1654", "1856", "1914", "1968", "2013", "2017"],
     "facts": ["60% of adults in Colombia", "About half of Colombia’s Protestants", "The Catholic Church in Colombia has often"]
+  },
+  "argentina": {
+    "history": ["1836", "1867", "1916", "1976", "2013", "2024"],
+    "facts": ["Migrants from Eastern Europe", "Saint José Gabriel Brochero,", "Methodists work with Toba"]
+  },
+  "australia": {
+    "history": ["1788", "1866", "1977", "1986", "1992", "2010"],
+    "facts": ["Members of the Uniting", "Frontier Services sends ministers", "The Sisters of Saint"]
+  },
+  "cameroon": {
+    "history": ["1845", "1872", "1897", "1935", "1957", "2026"],
+    "facts": ["Mammie Johnson was born", "Lydie Mengwelune was baptised", "The Presbyterian Church in"]
+  },
+  "chile": {
+    "history": ["1909", "1925", "1952", "1973", "1999", "2018"],
+    "facts": ["Most Christians in Chile", "The Pentecostal Church of Chile grew", "The Pentecostal Church of Chile runs"]
+  },
+  "fiji": {
+    "history": ["1830", "1854", "1879", "1964", "1987", "2026"],
+    "facts": ["The Methodist Church is", "Fijian missionaries went to", "Some villages have already"]
+  },
+  "france": {
+    "history": ["100s", "1598", "1685", "1905", "2013", "2026"],
+    "facts": ["The Catholic Church expected", "A 2006 survey found", "A 14th-century statue of"]
+  },
+  "georgia": {
+    "history": ["300s", "1900s", "1977", "1991", "2016", "2026"],
+    "facts": ["Saint Nino spread the", "Pope Francis praised the", "A small Catholic community"]
+  },
+  "guatemala": {
+    "history": ["1600s", "1882", "1955", "1976", "1998", "2021"],
+    "facts": ["Churches with local founders,", "Saint Pedro de Betancurt", "Many of the martyrs"]
+  },
+  "haiti": {
+    "history": ["1804", "1860", "1964", "1986", "2010", "2025"],
+    "facts": ["Haiti has long been", "The Baptist Convention of", "A missionary who has"]
+  },
+  "ireland": {
+    "history": ["400s", "500s–600s", "1747", "1840s", "1998", "2018"],
+    "facts": ["Catholic, Anglican, Presbyterian and", "The Methodist Church in", "Irish Methodists who left"]
+  },
+  "jamaica": {
+    "history": ["1754", "1783", "1834", "1842", "1962", "2025"],
+    "facts": ["Three of Jamaica’s national", "Pentecostals are about a", "Moravians set up some"]
+  },
+  "japan": {
+    "history": ["1549", "1597", "1614", "1872", "1945", "2019"],
+    "facts": ["One family on the", "Saint Nicholas of Japan", "The Korean Christian Church"]
+  },
+  "lebanon": {
+    "history": ["1st century", "4th century", "1848", "1916", "1975–1990", "2025"],
+    "facts": ["Lebanon is home to", "A Protestant group of", "Elias Hoayek, patriarch from"]
+  },
+  "madagascar": {
+    "history": ["1818", "1835", "1837", "1862", "1894", "1968"],
+    "facts": ["The Malagasy Bible of", "The Church of Jesus", "Nenilava, who began the"]
+  },
+  "malawi": {
+    "history": ["1875", "1889", "1915", "1924", "1964", "1992"],
+    "facts": ["The Catholic Church is", "William Koyi, from South", "John Chilembwe’s schools had"]
+  },
+  "namibia": {
+    "history": ["1842", "1870", "1904–1908", "1963", "1990", "2017"],
+    "facts": ["The two largest churches", "The Protestant church in", "A Nama woman helped"]
+  },
+  "netherlands": {
+    "history": ["690", "1583–1795", "1834", "1948", "1997", "2004"],
+    "facts": ["Those who remain are", "Churches of African, Asian", "Christians from the Moluccas"]
+  },
+  "new-zealand": {
+    "history": ["1814", "1822", "1851", "1901", "1992", "2019"],
+    "facts": ["Early missionaries taught the", "Churches were the first", "Samoan, Fijian and Tongan"]
+  },
+  "papua-new-guinea": {
+    "history": ["1872", "1886", "1942", "1968", "1975", "2025"],
+    "facts": ["The Catholic Church is", "The people of Papua", "The Lutheran church runs"]
+  },
+  "peru": {
+    "history": ["1546", "1580s", "1889", "1940", "2018", "2025"],
+    "facts": ["Evangelical and Pentecostal churches", "Turibius of Mogrovejo spent", "The Methodist Church of"]
+  },
+  "portugal": {
+    "history": ["1400s", "1688", "1845", "1917", "1974", "2023"],
+    "facts": ["In a 2017 survey", "Portugal was hardly touched", "The Lusitanian Church runs"]
+  },
+  "romania": {
+    "history": ["First centuries", "1568", "1885", "1948", "1989", "2019"],
+    "facts": ["Thousands of monks and", "The German-speaking Lutheran church", "In 2019 Pope Francis"]
+  },
+  "rwanda": {
+    "history": ["1900", "1907", "1930s", "1962", "1994", "2004"],
+    "facts": ["From the start, Rwandan", "Some people gave their", "Since 1994, the Presbyterian"]
+  },
+  "senegal": {
+    "history": ["15th century", "1819", "1846", "1888", "1962", "1992"],
+    "facts": ["Christians and Muslims in", "The shrine at Popenguine", "Pierre Boilat, a Senegalese"]
+  },
+  "singapore": {
+    "history": ["1819", "1886", "1942–1945", "1974", "1991", "2024"],
+    "facts": ["Nearly half of Christians", "The Methodist Church is", "Methodists run 15 schools"]
+  },
+  "spain": {
+    "history": ["100s", "Middle Ages", "1500s", "1578", "1967", "2026"],
+    "facts": ["The largest Protestant church", "The Sagrada Família in", "The Spanish Reformed Episcopal"]
+  },
+  "sweden": {
+    "history": ["800s", "1300s", "1527", "2000", "2011", "2016"],
+    "facts": ["Every member of the", "Migrants have brought Syrian,", "The Christian Council of"],
+    "note": "A 2024 survey gives"
+  },
+  "tanzania": {
+    "history": ["1863", "1888", "1961", "1963", "1977", "2025"],
+    "facts": ["Catholics make up about", "In the early 1900s", "Laurean Rugambwa was the"]
+  },
+  "zambia": {
+    "history": ["1888", "1891", "1945", "1964", "1965", "1991"],
+    "facts": ["The United Church is", "African evangelists and teachers", "Churches in Zambia have"]
+  },
+  "zimbabwe": {
+    "history": ["1560", "1879", "1896", "1932", "1980", "1998"],
+    "facts": ["Pilgrims come each year", "Bernard Mizeki learned many", "The Reformed Church in"]
   }
 }
