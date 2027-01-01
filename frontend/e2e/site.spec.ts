@@ -106,7 +106,7 @@ test('a photo essay tells its story in order and opens a picture on the whole sc
 	expect((await page.goto('/photo-essays/atlantis'))?.status()).toBe(404);
 });
 
-test('search engines may list the finished pages and nothing else', async ({ page, request }) => {
+test('search engines may list the finished pages', async ({ request }) => {
 	const site = 'https://church.observer';
 	const sitemap = await (await request.get('/sitemap.xml')).text();
 	const listed = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((found) => found[1]);
@@ -120,6 +120,10 @@ test('search engines may list the finished pages and nothing else', async ({ pag
 		expect(html, address).not.toContain('name="robots"');
 		expect(html, address).toContain(`rel="canonical" href="${address}"`);
 	}
+});
+
+// Apart from the test above, because the two together can outlast one test's 30 seconds.
+test('search engines may list nothing but the finished pages', async ({ page, request }) => {
 	const hidden = [
 		'uganda',
 		'uganda/history',
