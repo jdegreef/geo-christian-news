@@ -502,8 +502,9 @@ test('a reader finds a country in the prayer calendar and opens its day', async 
 	await page.goto('/pray/calendar');
 	await page.getByRole('link', { name: 'Kiribati' }).click();
 	await expect(page.locator('main svg .dot')).toBeInViewport();
-	await page.goto('/pray?day=2027-01-01');
-	await expect(page.getByText('Friday, January 1')).toBeVisible();
+	// A day already past, so that it is never today.
+	await page.goto('/pray?day=2026-01-01');
+	await expect(page.getByText('Thursday, January 1')).toBeVisible();
 	await page.goto('/pray?day=2027-02-31');
 	await expect(page.getByText(', today').first()).toBeVisible();
 });
