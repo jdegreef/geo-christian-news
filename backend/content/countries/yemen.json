@@ -62,6 +62,45 @@
       ],
       "headline": "An old Christian story, and a small church in a land at war",
       "summary": "There were churches in Yemen before Islam. Today nearly all Christians here are Yemenis who have come to faith from Islam, and they meet in secret. War and hunger touch almost every home.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Nearly all Yemeni Christians came to faith from Islam, and they meet in secret. The three official church buildings, all in Aden, are closed and damaged by war.",
+          "sources": [
+            "od-yemen"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians are fewer than one in a thousand of the people, Pew estimates. At least 95% of the Yemeni church are people who came to faith from Islam, Open Doors says.",
+          "sources": [
+            "pew-composition",
+            "od-yemen"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Open Doors ranked Yemen third in the world in 2026 for pressure on Christians. Dozens of small groups could no longer meet.",
+          "sources": [
+            "open-doors-2026",
+            "od-yemen"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "More than 18 million people faced severe hunger in December 2026.",
+          "sources": [
+            "un-yemen-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Mother Teresa’s sisters first came in 1973. Four of them were killed in 2016, yet others stayed, and in 2026 they were still caring for the poorest of every faith.",
+          "sources": [
+            "vn-aden"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "About 340",

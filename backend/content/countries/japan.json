@@ -75,6 +75,47 @@
       "other_names": ["Japanese"],
       "headline": "A small church that once kept the faith in secret for 250 years",
       "summary": "About two in every hundred people in Japan are Christian. The first believers faced terrible persecution, and some families handed down the faith in hiding, with no priest, for generations.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The largest are the Catholic Church, with about 536,000 Japanese members, and the United Church of Christ. There are also Anglican, Orthodox, Korean and many other churches.",
+          "sources": [
+            "vatican-news-japan",
+            "wcc-japan"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians were 2.2% of the people in 2020, the same as in 2010. They are projected to be 3% in 2070. Some other counts are below 1%.",
+          "sources": [
+            "pew-composition",
+            "pew-projections",
+            "ct-japan-survival"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Most Protestant churches are very small: about four in five have fewer than 50 people. At that count, in 2016, nearly three-quarters of pastors were over 60.",
+          "sources": [
+            "ct-japan-survival"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Migrants fill many Catholic churches. There may be as many Catholics from abroad as there are Japanese ones.",
+          "sources": [
+            "vatican-news-japan"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Churches have worked for peace between Japan and the countries it once occupied, and for the rights of minorities.",
+          "sources": [
+            "wcc-japan",
+            "wcc-japan-korean"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1549",

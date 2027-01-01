@@ -93,6 +93,53 @@
       ],
       "headline": "Where Paul met Jesus, and where many Christians have had to leave",
       "summary": "Christians have lived in Syria since the days of the apostles. War has driven away most of them in our own time. Those who remain keep many ancient churches alive, and look for safety under a new government.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Greek Orthodox and Syriac Orthodox churches both have their patriarch here. There are also Armenian Orthodox Christians, Catholics of six traditions, Assyrians, and Protestant churches.",
+          "sources": [
+            "wcc-syria",
+            "wcc-antioch",
+            "wcc-syriac"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "War has driven many away. Pew estimates that Christians fell from 8.6% of the people in 2010 to 3.8% in 2020. Open Doors counts about 300,000 in 2026, or 1.2%.",
+          "sources": [
+            "pew-composition",
+            "od-syria"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "In 2025 a suicide bomber killed 22 people at Sunday worship in a Greek Orthodox church in Damascus. Syria rose from 18th to 6th on the Open Doors list in one year.",
+          "sources": [
+            "od-syria"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "For Christmas 2026 some Christians in Damascus kept their celebrations small, because of threats.",
+          "sources": [
+            "euronews-syria"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In 2026 a damaged Syriac Orthodox church in eastern Syria opened for prayers again.",
+          "sources": [
+            "euronews-syria"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Help is coming for some who want to stay. A foundation linked to the Vatican is paying for 25 homes in the countryside of Idlib.",
+          "sources": [
+            "euronews-syria"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1st century",

@@ -88,6 +88,55 @@
       "other_names": ["Indian", "Indians", "Bharat"],
       "headline": "A small share of India, and millions of Christians",
       "summary": "Christians were about 2% of India’s people in 2020. By tradition the church began with the Apostle Thomas in the year 52. About half of all Indian Christians live in the south.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "In a survey in 2019–20, 37% of Christians were Catholic and 13% Baptist. The Church of South India and the Church of North India had 7% each. The south also has very old Saint Thomas churches.",
+          "sources": [
+            "pew-india",
+            "wcc-malankara",
+            "wcc-mar-thoma"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Pew counts Christians as 2.2% of the people in 2020, and projects the same for 2070. Open Doors gives a higher figure, 5%.",
+          "sources": [
+            "pew-composition",
+            "pew-projections",
+            "open-doors-india"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Open Doors ranked India 12th in the world in 2026 for pressure on Christians. Laws against conversion are in force in 12 states, and false reports under them can lead to arrest or mob violence.",
+          "sources": [
+            "open-doors-2026",
+            "open-doors-india"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Christian Dalits are still left out of the places reserved for Dalits in public jobs and education.",
+          "sources": [
+            "pew-pentecostal-india"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Christians here are active in their faith: 77% pray every day, and 55% go to church every week.",
+          "sources": [
+            "pew-india"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In Kandhamal, years after the violence of 2008, some of the attackers have said that they are sorry. One helped to rebuild a house that he had pulled down.",
+          "sources": [
+            "ct-kandhamal"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "52",

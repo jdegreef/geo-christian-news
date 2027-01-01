@@ -82,6 +82,45 @@
       "other_names": ["UK", "Britain", "Great Britain", "British", "England", "Scotland", "Wales", "Northern Ireland"],
       "headline": "Christians are no longer a majority in the United Kingdom",
       "summary": "About 49% of people were Christian in 2020, down from 62% in 2010, and 40% had no religion. The church here goes back to Roman times.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The four largest churches are the Anglican churches, the Catholic Church, the Church of Scotland and the Methodist Church. There are many others.",
+          "sources": [
+            "wcc-methodist-gb"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians fell from 62.4% of the people in 2010 to 49.4% in 2020, and are projected to be 25.4% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "In the 2021 census of England and Wales fewer than half the people, 46.2%, called themselves Christian. Ten years before it was 59.3%.",
+          "sources": [
+            "census-ew-2021"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Churches begun by people from Africa and the Caribbean have grown strongly. The Redeemed Christian Church of God, from Nigeria, had about 1,000 congregations by 2020.",
+          "sources": [
+            "ef-world-christians",
+            "ct-uk-churches"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In London churchgoing rose from 620,000 people in 2005 to 720,000 in 2012.",
+          "sources": [
+            "ct-uk-churches"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "2nd century",

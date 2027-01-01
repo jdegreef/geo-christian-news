@@ -94,6 +94,53 @@
       "other_names": ["Ethiopian", "Ethiopians"],
       "headline": "Ethiopia has about 73 million Christians, many of them Orthodox",
       "summary": "It had the world’s eighth-largest Christian population in 2020. In the 2007 census, the last to report religion, the Ethiopian Orthodox were the largest group, at 44% of the people.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Ethiopian Orthodox Church is the largest: 44% of the people in the 2007 census, the last to report religion. Evangelicals and Pentecostals were 19%. Mekane Yesus is the largest church in the Lutheran World Federation.",
+          "sources": [
+            "irf-ethiopia",
+            "lwf-mekane-yesus"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "There were about 73 million Christians in 2020, 61.6% of the people. The share is projected to fall to 53.7% by 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections",
+            "pew-global-change"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Open Doors ranked Ethiopia 36th in the world in 2026 for pressure on Christians.",
+          "sources": [
+            "open-doors-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The Orthodox Church, divided since the early 1990s, was reconciled in 2018.",
+          "sources": [
+            "wcc-ethiopia-schism"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Faith is part of daily life. In a Pew survey 78% of Orthodox Ethiopians said that they go to church every week, and 87% fast in holy seasons such as Lent.",
+          "sources": [
+            "pew-ethiopia-orthodox"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "East Oromo, spoken by about 10.8 million people, received its first full Bible in 2025.",
+          "sources": [
+            "ubs-listing-2025"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "About 356",

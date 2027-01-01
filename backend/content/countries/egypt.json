@@ -82,6 +82,54 @@
       "other_names": ["Egyptian", "Egyptians", "Copts", "Coptic"],
       "headline": "One of the oldest churches in the world, and a minority at home",
       "summary": "By tradition St Mark founded the church in Egypt. Most Christians here are Coptic Orthodox. Counts of their number vary widely, from about 5% of the population to 10% or more.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Coptic Orthodox Church is by far the largest, and the largest Christian community in the Middle East. There are smaller churches too, among them the Evangelical Presbyterian Church.",
+          "sources": [
+            "wcc-coptic",
+            "wcc-epc-egypt"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians is disputed. Pew puts them at 4.8% of the people in 2020, a little less than in 2010. Open Doors says 8.8%.",
+          "sources": [
+            "pew-composition",
+            "open-doors-egypt"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Open Doors ranked Egypt 42nd in the world in 2026 for pressure on Christians. Most trouble comes in villages and neighbourhoods, mainly in the rural south.",
+          "sources": [
+            "open-doors-2026",
+            "open-doors-egypt"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "New churches are still hard to build, although a law of 2016 was meant to help.",
+          "sources": [
+            "open-doors-egypt",
+            "hrw-egypt-church-law"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "About twenty monasteries, with more than 1,000 monks, are still alive in the deserts where Christian monks first lived. The old Coptic language is still used in worship.",
+          "sources": [
+            "wcc-coptic"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Churches serve their neighbours. The Evangelical Presbyterians founded the first primary schools for girls, and churches run dozens of schools today.",
+          "sources": [
+            "wcc-epc-egypt"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1st century",

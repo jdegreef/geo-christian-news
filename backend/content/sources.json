@@ -14,7 +14,7 @@
   "open-doors-2026": {
     "title": "World Watch List 2026",
     "publisher": "Open Doors",
-    "url": "https://www.opendoors.org/research-reports/wwl-documentation/WWL2026-Compilation-of-main-documents.pdf",
+    "url": "https://cdn.sanity.io/files/c61knduu/production/08e9a3cf993911c87ea5e7526ec7ce077f79a7ff.pdf",
     "terms": "Free to distribute with credit to Open Doors International."
   },
   "missio-nexus": {
@@ -5426,7 +5426,7 @@
   "wcc-haiti-federation": {
     "title": "Protestant Federation of Haiti",
     "publisher": "World Council of Churches",
-    "url": "https://www.oikoumene.org/member-churches/protestant-federation-of-haiti",
+    "url": "https://www.oikoumene.org/organization/protestant-federation-of-haiti",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "wcc-caribbean-methodist": {
@@ -5558,7 +5558,7 @@
   "wcc-peru-evangelical": {
     "title": "National Evangelical Council of Peru",
     "publisher": "World Council of Churches",
-    "url": "https://www.oikoumene.org/member-churches/national-evangelical-council-of-peru",
+    "url": "https://www.oikoumene.org/organization/national-evangelical-council-of-peru",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "vatican-lima-bishops": {
@@ -5690,7 +5690,7 @@
   "wcc-australia-council": {
     "title": "National Council of Churches in Australia",
     "publisher": "World Council of Churches",
-    "url": "https://www.oikoumene.org/member-churches/national-council-of-churches-in-australia",
+    "url": "https://www.oikoumene.org/organization/national-council-of-churches-in-australia",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "vatican-mackillop": {
@@ -5816,7 +5816,7 @@
   "wcc-france-council": {
     "title": "Council of Christian Churches in France",
     "publisher": "World Council of Churches",
-    "url": "https://www.oikoumene.org/member-churches/council-of-christian-churches-in-france",
+    "url": "https://www.oikoumene.org/organization/council-of-christian-churches-in-france",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "vatican-paris-2026": {
@@ -5972,7 +5972,7 @@
   "wcc-skin": {
     "title": "SKIN, Together Church in the Netherlands",
     "publisher": "World Council of Churches",
-    "url": "https://www.oikoumene.org/member-churches/skin-together-church-in-the-netherlands",
+    "url": "https://www.oikoumene.org/organization/skin-together-church-in-the-netherlands",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "vatican-willibrord": {
@@ -6026,7 +6026,7 @@
   "wcc-sweden-council": {
     "title": "Christian Council of Sweden",
     "publisher": "World Council of Churches",
-    "url": "https://www.oikoumene.org/member-churches/christian-council-of-sweden",
+    "url": "https://www.oikoumene.org/organization/christian-council-of-sweden",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "wcc-romania": {
@@ -6182,7 +6182,7 @@
   "wcc-singapore-council": {
     "title": "National Council of Churches of Singapore",
     "publisher": "World Council of Churches",
-    "url": "https://www.oikoumene.org/member-churches/national-council-of-churches-of-singapore",
+    "url": "https://www.oikoumene.org/organization/national-council-of-churches-of-singapore",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "vatican-singapore-1986": {
@@ -9449,6 +9449,372 @@
     "url": "https://ccel.org/s/schaff/encyc07/htm/ii.viii.lxiii.iii.htm",
     "terms": "Public domain in the United States. We link to it."
   },
+  "bu-holly": {
+    "title": "Holly, James Theodore (1829-1911)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/g-h/holly-james-theodore-1829-1911/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-flierl": {
+    "title": "Flierl, Johann (1858-1947)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/e-f/flierl-johann-1858-1947/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-keysser": {
+    "title": "Keysser, Christian (J.E.) (1877-1961)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/i-k/keysser-christian-j-e-1877-1961/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-colenso": {
+    "title": "Colenso, Elizabeth [Fairburn] (1821-1904) and William (1811-1899)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/c-d/colenso-elizabeth-fairburn-1821-1904-and-william-1811-1899/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-tippett": {
+    "title": "Tippett, Alan R. (1911-1988)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/t-u-v/tippett-alan-r-1911-1988/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-haiti-2025": {
+    "title": "Grace in Gangland (2025)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/01/haiti-grace-in-gangland-violence-christians/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-guatemala-1982": {
+    "title": "You Heard It Right: The Dictator Is an Evangelical Christian (1982)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1982/04/you-heard-it-right-dictator-is-evangelical-christian/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-argentina-1987": {
+    "title": "Evangelism: War, Political Change Fuel Church Growth in Argentina (1987)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1987/07/evangelism-war-political-change-fuel-church-growth-in/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-argentina-1992": {
+    "title": "Evangelism: Fervor, Unity Greet Graham (1992)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1992/01/evangelism-fervor-unity-greet-graham/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-argentina-2023": {
+    "title": "Argentina Takes Next Step in Officially Honoring Evangelicals. They Want More. (2023)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2023/10/argentina-evangelical-protestant-catholic-religious-freedom/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-chile-1975": {
+    "title": "World’s Largest Congregation: A Cathedral in Chile (1975)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1975/01/worlds-largest-congregation-cathedral-in-chile/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-chile-2024": {
+    "title": "Chilean Church Seeks ‘Spiritual Reconstruction’ After Deadly Fires (2024)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2024/02/chile-fire-vina-del-mar-valapariso-churches/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-peru-1992": {
+    "title": "The Killing Path (1992)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1992/07/peru-killing-path/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-peru-1984": {
+    "title": "Christians Fall Victim to Terrorist Violence in Peru (1984)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1984/10/christians-fall-victim-to-terrorist-violence-in-peru/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-peru-1994": {
+    "title": "Peru: Arrest of Evangelical Spurs Political Awareness (1994)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1994/04/peru-arrest-of-evangelical-spurs-political-awareness/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-graham-1959": {
+    "title": "Graham in Australasia: What Really Happened (1959)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1959/07/graham-in-australasia-what-really-happened/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-australia-2025": {
+    "title": "Christianity Is Declining in Australia. Or Is It? (2025)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/06/australia-christian-church-conversion-open-faith/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-australia-voice": {
+    "title": "‘We Do Need Healing’: What First Nation Christians Make of Australia’s Indigenous Representation Referendum",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2023/10/australia-voice-uluru-statement-indigenous-christian/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-breward-2002": {
+    "title": "South Pacific Christianities (2002)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2002/11/south-pacific-christianities/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-maori-bible-2024": {
+    "title": "In the Beginning, Did God Make ‘Sky Father’ and ‘Earth Mother’? (2024)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2024/05/bible-translation-maori-new-zealand-atua/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-haiti-parishes-2026": {
+    "title": "Haiti: violência fecha 40 paróquias e agrava crise humanitária (2026) (in Portuguese)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/haiti-violencia-fecha-40-paroquias-agrava-crise-humanitaria.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-haiti-christmas-2026": {
+    "title": "Obispos de Haití en Navidad: Basta de armas y violencia (2026) (in Spanish)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/obispos-de-haiti-en-navidad-basta-de-armas-y-violencia.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-haiti-parish-2026": {
+    "title": "Haiti: Mountain parish reinforces community as gangs spread (2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/world/news/2026-11/haiti-community-mountain-parish-gangs.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-chile-2018": {
+    "title": "Chilean bishops implore forgiveness for sex abuse scandal and offer to resign (2018)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2018-05/chile-bishops-statement-resignation-sex-abuse.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-png-msc": {
+    "title": "Papua New Guinea: Vibrant faith enriched by work of Sacred Heart Missionaries",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2024-09/papua-new-guinea-sacred-heart-missionaries-tatamai.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "gt-rural": {
+    "title": "Protestantism in Rural Guatemala, 1872–1954",
+    "publisher": "Latin American Research Review",
+    "url": "https://doi.org/10.1017/S002387910002286X",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "larr-guatemala-2023": {
+    "title": "Religion, Resistance, and Rights in Guatemala (2023)",
+    "publisher": "Latin American Research Review",
+    "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/religion-resistance-and-rights-in-guatemala/23F610D7BFACD267C59CBE58C967268D",
+    "terms": "CC BY 4.0. We state facts in our own words with a link."
+  },
+  "jbs-fire-jamaica": {
+    "title": "Fire in Jamaica, 1831–32",
+    "publisher": "Journal of British Studies",
+    "url": "https://www.cambridge.org/core/journals/journal-of-british-studies/article/fire-in-jamaica-183132/36B474E0BA8B92A8889DA0A45FF6DC29",
+    "terms": "CC BY-NC-ND 4.0. We state facts in our own words with a link, and copy no text."
+  },
+  "sch-redlich": {
+    "title": "Vivian Redlich, 1905–1942: A Martyr in the Tradition",
+    "publisher": "Studies in Church History",
+    "url": "https://www.cambridge.org/core/journals/studies-in-church-history/article/abs/vivian-redlich-19051942-a-martyr-in-the-tradition/B93FA50DE621D671B36E6754EC6787FC",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cup-unaipon": {
+    "title": "The David Unaipon Monument at Raukkan, in Locating Australian Literary Memory",
+    "publisher": "Cambridge University Press",
+    "url": "https://www.cambridge.org/core/books/abs/locating-australian-literary-memory/david-unaipon-monument-at-raukkan/793F3C3A4529F93E0C326E2EB8E01309",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ci-sam-sharpe": {
+    "title": "Sam Sharpe executed for master-minding a slave revolt",
+    "publisher": "Christian History Institute",
+    "url": "https://christianhistoryinstitute.org/dailystory/permalink/sam-sharpe-executed-for-master-minding-a-slave-revolt",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ef-argentina-prisons": {
+    "title": "Faith thrives behind bars in Argentina",
+    "publisher": "Evangelical Focus",
+    "url": "https://evangelicalfocus.com/world/14902/faith-thrives-behind-bars-in-argentina",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-fiji-minute-2009": {
+    "title": "Minute on the situation facing the Methodist Church in Fiji and Rotuma (2009)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/resources/documents/minute-on-the-situation-facing-the-methodist-church-in-fiji-and-rotuma",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cd-maori-lessons": {
+    "title": "Indigenous lessons for gospel spread today (opinion)",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/opinion/indigenous-lessons-for-gospel-spread-today",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cd-new-zealand-tide": {
+    "title": "Only God can turn the tide: New Zealand Christian leader calls for revival, not politics",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/only-god-can-turn-the-tide-new-zealand-christian-leader-calls-for-revival-not-politics",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ci-marie-durand": {
+    "title": "It Happened Today, 26 December: Marie Durand freed",
+    "publisher": "Christian History Institute",
+    "url": "https://christianhistoryinstitute.org/it-happened-today/12/26",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ci-wurmbrand": {
+    "title": "It Happened Today, 29 February: Richard Wurmbrand imprisoned",
+    "publisher": "Christian History Institute",
+    "url": "https://christianhistoryinstitute.org/it-happened-today/2/29",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "itinerario-huguenots": {
+    "title": "Inventing the Refugee Crisis: Huguenots and the Rise of Refugee Identity",
+    "publisher": "Itinerario",
+    "url": "https://www.cambridge.org/core/journals/itinerario/article/inventing-the-refugee-crisis-huguenots-and-the-rise-of-refugee-identity/D521900419FB9FD20945C6CD3EB7F2F3",
+    "terms": "CC BY 4.0. We state facts in our own words with a link."
+  },
+  "ef-spain-protestants": {
+    "title": "Documentary shows Spanish Protestant resistance during Franco regime",
+    "publisher": "Evangelical Focus",
+    "url": "https://evangelicalfocus.com/culture/14251/documentary-shows-protestant-resistance-during-franco-regime",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-spain-clie": {
+    "title": "Spain’s Oldest Protestant Publishing House Began Underground 100 Years Ago",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2024/11/clie-spain-protestant-publisher-catholicism-franco-books/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-spain-1996": {
+    "title": "Spain: Evangelicals Weary of 'Cult' Label (1996)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1996/10/spain-evangelicals-weary-of-cult-label/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-spain-gypsy": {
+    "title": "The Gypsy Reformation",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1999/02/gypsy-reformation/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-portugal-1963": {
+    "title": "Signs of Awakening in Portugal (1963)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1963/12/signs-of-awakening-in-portugal/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ef-portugal-2025": {
+    "title": "Evangelising “Christians without Christ” (2025)",
+    "publisher": "Evangelical Focus",
+    "url": "https://evangelicalfocus.com/vista-journal/32122/evangelising-christians-without-christ",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ef-portugal-2016": {
+    "title": "Portugal: Church planting does not stop the decrease of evangelical churches (2016)",
+    "publisher": "Evangelical Focus",
+    "url": "https://evangelicalfocus.com/europe/2375/Church-planting-does-not-stop-sharp-decrease-of-evangelical-Christians-in-Portugal",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ef-kuyper": {
+    "title": "The Paradox Of Abraham Kuyper",
+    "publisher": "Evangelical Focus",
+    "url": "https://evangelicalfocus.com/window-on-europe/2843/the-paradox-of-abraham-kuyper-jeff-fountain",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ef-netherlands": {
+    "title": "Netherlands: pluralism and tolerance",
+    "publisher": "Evangelical Focus",
+    "url": "https://evangelicalfocus.com/solas/3125/spotlight-on-netherlands",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-romania-1990": {
+    "title": "Romania: The Persecuted Church: Heart of the Revolution (1990)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1990/02/romania-persecuted-church-heart-of-revolution/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-romania-1991": {
+    "title": "Romania: Reforms Stalled by Splits (1991)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1991/03/romania-reforms-stalled-by-splits/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-john-sung": {
+    "title": "Sung, John (Sung Shangjie) (1901-1944)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/2020/02/28/sung-john-sung-shangjie-1901-1944/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-uchimura": {
+    "title": "Uchimura, Kanzo (1861-1930)",
+    "publisher": "Boston University",
+    "url": "https://www.bu.edu/missiology/missionary-biography/t-u-v/uchimura-kanzo-1861-1930/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-singapore-1978": {
+    "title": "Spiritual Upsurge in Singapore (1978)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1978/05/spiritual-upsurge-in-singapore/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-singapore-antioch": {
+    "title": "The ‘Antioch of Asia’?",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2024/09/singapore-antioch-asia-billy-graham-mission-lausanne/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-sweden-pethrus": {
+    "title": "The Pentecostal Who Shaped Swedish Politics",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2024/07/swedish-pentecostals-evangelicals-lewi-pethrus-politics/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ef-sweden-state": {
+    "title": "Political influence in the Church of Sweden is still visible 20 years after it ceased to be a state church",
+    "publisher": "Evangelical Focus",
+    "url": "https://evangelicalfocus.com/europe/13293/the-swedish-lutheran-church-is-no-longer-a-state-church-but-the-secularising-influence-of-politics-remains",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-news-shio": {
+    "title": "Shio III is new Catholicos-Patriarch of Orthodox Church in Georgia",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-05/georgia-orthodox-church-shio-iii-ilia-ii-catholicos-patriarch.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-japan-survival": {
+    "title": "Growth Is Good. Survival Is, Too.",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/03/japan-christian-church-survival-faithful-remnant/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-japan-women": {
+    "title": "These 3 Japanese Christian Women Changed Their Country",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2023/03/japan-christians-gracia-hosokawa-umeko-tsuda-tamaki-uemura/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ef-ireland-2025": {
+    "title": "Ireland - The land of welcomes (2025)",
+    "publisher": "Evangelical Focus",
+    "url": "https://evangelicalfocus.com/vista-journal/31701/ireland-the-land-of-welcomes",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-ireland-2007": {
+    "title": "Ireland's Evangelical Moment (2007)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2007/03/irelands-evangelical-moment/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ef-ireland-baptisms-2026": {
+    "title": "In Ireland, Catholic baptisms fall by 30 per cent over a decade (2026)",
+    "publisher": "Evangelical Focus",
+    "url": "https://evangelicalfocus.com/europe/35963/in-ireland-catholic-baptisms-have-fallen-by-30-per-cent-in-a-decade",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
   "wb-older": {
     "title": "Population ages 65 and above, % of total",
     "publisher": "World Bank",
@@ -9466,6 +9832,12 @@
     "publisher": "World Bank",
     "url": "https://data.worldbank.org/indicator/SP.POP.0004.MA.5Y",
     "terms": "CC BY 4.0: reuse allowed, including commercially, with credit to the World Bank."
+  },
+  "ct-sweden-refugees-2025": {
+    "title": "Where Refugees Were Seen as an Opportunity from God (2025)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/09/mass-migration-conversion-evangelism-muslims/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "america-jesuits-2025": {
     "title": "Jesuit Superior General Arturo Sosa reflects on Pope Francis",
@@ -11423,6 +11795,108 @@
     "url": "https://dacb.org/stories/southafrica/ntsikana3/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
+  "asianews-tokwon": {
+    "title": "North Korean martyrs: the first process for beatification gets underway (2007)",
+    "publisher": "AsiaNews",
+    "url": "https://www.asianews.it/news-en/North-Korean-Martyrs,-the-first-process-for-beatification-gets-underway-9368.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "bu-somali-christians": {
+    "title": "A brief introduction to Somali Christian history (2023)",
+    "publisher": "Dictionary of African Christian Biography and Boston University",
+    "url": "https://open.bu.edu/items/6b1a3f68-b7e1-450c-b886-8d14cdba9785",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cnewa-bizen": {
+    "title": "Holiness in the Eritrean Highlands (David Orr, 1995)",
+    "publisher": "Catholic Near East Welfare Association",
+    "url": "https://cnewa.org/magazine/holiness-in-the-eritrean-highlands-30646/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ebsco-arius": {
+    "title": "Arius",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://ebsco.com/research-starters/religion-and-philosophy/arius-christian-ascetic",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "gedsh-shemon": {
+    "title": "Shemʿon bar Ṣabbaʿe",
+    "publisher": "Gorgias Encyclopedic Dictionary of the Syriac Heritage",
+    "url": "https://gedsh.bethmardutho.org/Shemon-bar-Sabbae",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "gedsh-urmia": {
+    "title": "Urmia",
+    "publisher": "Gorgias Encyclopedic Dictionary of the Syriac Heritage",
+    "url": "https://gedsh.bethmardutho.org/Urmia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "iranica-julfa": {
+    "title": "Julfa in the Safavid period",
+    "publisher": "Encyclopaedia Iranica",
+    "url": "https://iranicaonline.org/articles/julfa-i-safavid-period",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "koreatimes-joo": {
+    "title": "Pastor Joo remembered (2007)",
+    "publisher": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20071115/pastor-joo-remembered",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "minority-pakistan": {
+    "title": "Christians in Pakistan",
+    "publisher": "Minority Rights Group",
+    "url": "https://minorityrights.org/communities/christians-5/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "newarab-1860": {
+    "title": "What the 1860 Damascus massacre teaches us about coexistence, on Eugene Rogan’s history",
+    "publisher": "The New Arab",
+    "url": "https://www.newarab.com/features/what-1860-damascus-massacre-teaches-us-about-coexistence",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "pan-faras": {
+    "title": "The Wizard of Faras (Stefan Jakobielski, 2014)",
+    "publisher": "Polish Academy of Sciences",
+    "url": "https://www.czasopisma.pan.pl//Content/126642/PDF/6_ACADEMIA_EN_4_44_2014_Jakobielski_The_Wizard.pdf",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "phys-adulis": {
+    "title": "Early churches in an ancient African kingdom (2022)",
+    "publisher": "Phys.org, on a study in Antiquity",
+    "url": "https://phys.org/news/2022-12-early-churches-ancient-african-kingdom.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "syriacpress-bishops": {
+    "title": "Twelve years on, fate of two kidnapped Aleppo archbishops remains unknown (April 2025)",
+    "publisher": "Syriac Press",
+    "url": "https://syriacpress.com/blog/2025/04/22/twelve-years-on-fate-of-two-kidnapped-aleppo-archbishops-remains-unknown-patriarchs-of-antioch-appeal-for-justice",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "un-iran-2026": {
+    "title": "UN experts on the seizure of a church compound in Tehran (July 2026)",
+    "publisher": "United Nations human rights office, copy held by ecoi.net",
+    "url": "https://www.ecoi.net/de/dokument/2145423.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-damascus-martyrs": {
+    "title": "The martyrs of Damascus declared saints (October 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2024-10/maronite-martyrs-damascus-canonization-bishop-faddoul.print.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-sudan-2020": {
+    "title": "Sudan amends its laws on apostasy (July 2020)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/world/news/2020-07/sudan-amendments-apostasy-christianity-transition.print.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "yale-dura": {
+    "title": "The Christian building at Dura-Europos",
+    "publisher": "Yale University Art Gallery",
+    "url": "https://duraeuropos.artgallery.yale.edu/christian-building",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
   "wcc-equatorial-guinea-country": {
     "title": "Equatorial Guinea",
     "publisher": "World Council of Churches",
@@ -11633,18 +12107,6 @@
     "url": "https://www.oikoumene.org/countries/angola",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "ef-ireland-baptisms-2026": {
-    "title": "In Ireland, Catholic baptisms fall by 30 per cent over a decade (2026)",
-    "publisher": "Evangelical Focus",
-    "url": "https://evangelicalfocus.com/europe/35963/in-ireland-catholic-baptisms-have-fallen-by-30-per-cent-in-a-decade",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "ef-ireland-2025": {
-    "title": "Ireland - The land of welcomes (2025)",
-    "publisher": "Evangelical Focus",
-    "url": "https://evangelicalfocus.com/vista-journal/31701/ireland-the-land-of-welcomes",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "wcc-panama-country": {
     "title": "Panama",
     "publisher": "World Council of Churches",
@@ -11655,12 +12117,6 @@
     "title": "Prayer cycle: Costa Rica, El Salvador, Nicaragua, Panama",
     "publisher": "World Council of Churches",
     "url": "https://www.oikoumene.org/resources/prayer-cycle/costa-rica-el-salvador-nicaragua-panama",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "ct-japan-survival": {
-    "title": "Growth Is Good. Survival Is, Too.",
-    "publisher": "Christianity Today",
-    "url": "https://www.christianitytoday.com/2025/03/japan-christian-church-survival-faithful-remnant/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "vn-car": {
@@ -11849,34 +12305,10 @@
     "url": "https://www.oikoumene.org/countries/taiwan",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "gt-rural": {
-    "title": "Protestantism in Rural Guatemala, 1872–1954",
-    "publisher": "Latin American Research Review",
-    "url": "https://doi.org/10.1017/S002387910002286X",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "ef-portugal-2025": {
-    "title": "Evangelising “Christians without Christ” (2025)",
-    "publisher": "Evangelical Focus",
-    "url": "https://evangelicalfocus.com/vista-journal/32122/evangelising-christians-without-christ",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "wcc-sri-lanka-country": {
     "title": "Sri Lanka",
     "publisher": "World Council of Churches",
     "url": "https://www.oikoumene.org/countries/sri-lanka",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "vn-chile-2018": {
-    "title": "Chilean bishops implore forgiveness for sex abuse scandal and offer to resign (2018)",
-    "publisher": "Vatican News",
-    "url": "https://www.vaticannews.va/en/vatican-city/news/2018-05/chile-bishops-statement-resignation-sex-abuse.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "ct-chile-2024": {
-    "title": "Chilean Church Seeks ‘Spiritual Reconstruction’ After Deadly Fires (2024)",
-    "publisher": "Christianity Today",
-    "url": "https://www.christianitytoday.com/2024/02/chile-fire-vina-del-mar-valapariso-churches/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "vn-belarus": {
@@ -12009,12 +12441,6 @@
     "title": "Pastors Press on After 46,000 Churchgoers Leave Hong Kong (May 2025)",
     "publisher": "Christianity Today",
     "url": "https://www.christianitytoday.com/2025/05/hong-kong-church-exodus-pastors-stay/",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "ct-australia-2025": {
-    "title": "Christianity Is Declining in Australia. Or Is It? (2025)",
-    "publisher": "Christianity Today",
-    "url": "https://www.christianitytoday.com/2025/06/australia-christian-church-conversion-open-faith/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "wcc-antigua-and-barbuda-country": {
@@ -12491,12 +12917,6 @@
     "url": "https://www.christianitytoday.com/2024/10/armenia-azerbaijan-artsakh-satellite-images-document-cultural-erasure/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
-  "vn-png-msc": {
-    "title": "Papua New Guinea: Vibrant faith enriched by work of Sacred Heart Missionaries",
-    "publisher": "Vatican News",
-    "url": "https://www.vaticannews.va/en/church/news/2024-09/papua-new-guinea-sacred-heart-missionaries-tatamai.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "wcc-kosovo": {
     "title": "Church and Peace gathering in Pristina helps shine a European light on Kosovo",
     "publisher": "World Council of Churches",
@@ -12569,18 +12989,6 @@
     "url": "https://www.vaticannews.va/en/church/news/2024-10/haiti-bishops-decry-haitians-deportation-from-dominican-republic.html",
     "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
   },
-  "ct-maori-bible-2024": {
-    "title": "In the Beginning, Did God Make ‘Sky Father’ and ‘Earth Mother’? (2024)",
-    "publisher": "Christianity Today",
-    "url": "https://www.christianitytoday.com/2024/05/bible-translation-maori-new-zealand-atua/",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "cd-new-zealand-tide": {
-    "title": "Only God can turn the tide: New Zealand Christian leader calls for revival, not politics",
-    "publisher": "Christian Daily International",
-    "url": "https://www.christiandaily.com/news/only-god-can-turn-the-tide-new-zealand-christian-leader-calls-for-revival-not-politics",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
   "ct-vietnam": {
     "title": "Feast of Eden (January 2025)",
     "publisher": "Christianity Today",
@@ -12616,18 +13024,6 @@
     "publisher": "Vatican News",
     "url": "https://www.vaticannews.va/en/church/news/2023-08/an-overview-of-the-catholic-church-in-mongolia.html",
     "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link, and copy no text."
-  },
-  "vn-haiti-parishes-2026": {
-    "title": "Haiti: violência fecha 40 paróquias e agrava crise humanitária (2026) (in Portuguese)",
-    "publisher": "Vatican News",
-    "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/haiti-violencia-fecha-40-paroquias-agrava-crise-humanitaria.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "ct-haiti-2025": {
-    "title": "Grace in Gangland (2025)",
-    "publisher": "Christianity Today",
-    "url": "https://www.christianitytoday.com/2025/01/haiti-grace-in-gangland-violence-christians/",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "vn-luxembourg": {
     "title": "Pope: Luxembourg can be a model of cooperation on behalf of peace (September 2024)",
@@ -12795,12 +13191,6 @@
     "title": "Puerto Rico: 3,000 Churches Damaged, Fewer Christians Left to Rebuild (February 2018)",
     "publisher": "Christianity Today",
     "url": "https://www.christianitytoday.com/news/2018/february/puerto-rico-hurricane-maria-churches-migration-nhclc-nalec.html",
-    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
-  },
-  "ct-sweden-pethrus": {
-    "title": "The Pentecostal Who Shaped Swedish Politics",
-    "publisher": "Christianity Today",
-    "url": "https://www.christianitytoday.com/2024/07/swedish-pentecostals-evangelicals-lewi-pethrus-politics/",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   },
   "ocha-cameroon": {

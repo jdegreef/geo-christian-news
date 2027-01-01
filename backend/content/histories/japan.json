@@ -1,0 +1,176 @@
+{
+  "en": {
+    "summary": "Christianity came to Japan, flowered, and was almost destroyed. Yet some families kept the faith for 250 years with no priest. The church is still very small, and has given Japan some of its boldest voices.",
+    "chapters": [
+      {
+        "period": "1549 to 1597",
+        "title": "A bright beginning",
+        "photo": "archive/francis-xavier",
+        "passages": [
+          {
+            "text": "Francis Xavier brought the gospel in 1549. In time there were more than 300,000 Christians.",
+            "sources": [
+              "vn-japan",
+              "vatican-news-japan"
+            ]
+          },
+          {
+            "text": "Among them was Gracia Hosokawa, a noblewoman who translated Christian books into Japanese.",
+            "sources": [
+              "ct-japan-women"
+            ]
+          },
+          {
+            "text": "“My faith will not change, no matter what kind of persecution there is,” she said.",
+            "sources": [
+              "ct-japan-women"
+            ]
+          },
+          {
+            "text": "Then the rulers turned against the foreign faith. On 5 February 1597, 26 Christians were crucified at Nagasaki. One of them, Paul Miki, preached from his cross.",
+            "sources": [
+              "vatican-news-japan",
+              "vatican-nagasaki-martyrs"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1614 to 1871",
+        "title": "The hidden Christians",
+        "photo": "archive/japan-baptism-bowl",
+        "passages": [
+          {
+            "text": "Christianity was banned in 1614. Tens of thousands died, and others went into hiding.",
+            "sources": [
+              "vn-japan"
+            ]
+          },
+          {
+            "text": "With no priests, they handed on the faith in secret, from parents to children. One family on the island of Kuroshima did so for about 250 years.",
+            "sources": [
+              "vn-japan",
+              "vatican-news-japan"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1858 to 1912",
+        "title": "A second start",
+        "photo": "hakodate-orthodox-church",
+        "passages": [
+          {
+            "text": "Protestant missionaries came from 1858, and their first church opened at Yokohama in 1872. The persecution had ended the year before.",
+            "sources": [
+              "wcc-japan-united",
+              "vn-japan"
+            ]
+          },
+          {
+            "text": "Nicholas, a Russian priest, came to Hakodate in 1861. Almost 20,000 people became Orthodox Christians, with prayer books that he put into Japanese.",
+            "sources": [
+              "wcc-japan-orthodox"
+            ]
+          },
+          {
+            "text": "Uchimura Kanzō, from a samurai family, wanted a Christian life that did not copy the West. He led what is called the Non-Church movement.",
+            "sources": [
+              "bu-uchimura"
+            ]
+          },
+          {
+            "text": "In 1891, as a teacher, he would not bow before the emperor’s signature. The storm that followed ended his career in schools, so he turned to writing. His Bible magazine ran for 357 issues.",
+            "sources": [
+              "bu-uchimura"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1900s to 1945",
+        "title": "Love and war",
+        "photo": "urakami-cathedral-nagasaki",
+        "passages": [
+          {
+            "text": "Toyohiko Kagawa went to live in the slums of Kobe, and worked for the poor and for peace. In 1934 Tamaki Uemura became the first woman ordained as a pastor in her church.",
+            "sources": [
+              "bu-kagawa",
+              "ct-japan-women"
+            ]
+          },
+          {
+            "text": "After the great earthquake of 1923 he moved his work to Tokyo.",
+            "sources": [
+              "bu-kagawa"
+            ]
+          },
+          {
+            "text": "In 1941 a new law forced the Protestant churches to join together. The United Church later confessed its responsibility in the war.",
+            "sources": [
+              "wcc-japan-united"
+            ]
+          },
+          {
+            "text": "The Anglican Church went underground during the war.",
+            "sources": [
+              "wcc-japan-anglican"
+            ]
+          },
+          {
+            "text": "On 9 August 1945 an atomic bomb fell on Nagasaki, the old heart of Catholic Japan. It killed 74,000 people and destroyed the cathedral.",
+            "sources": [
+              "vn-nagasaki-bell",
+              "vatican-news-japan"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1945 to today",
+        "title": "A small flock",
+        "photo": "kateri-bell-of-hope-nagasaki",
+        "passages": [
+          {
+            "text": "Pope Francis prayed at Nagasaki in 2019, and called for a world without nuclear weapons.",
+            "sources": [
+              "vatican-nagasaki-2019"
+            ]
+          },
+          {
+            "text": "For the eightieth anniversary of the bomb, in 2025, a new bell was hung in the cathedral’s empty tower. More than 600 Americans had paid for it.",
+            "sources": [
+              "vn-nagasaki-bell"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Paul Miki",
+        "years": "Died 1597",
+        "text": "A Japanese Jesuit who preached from the cross on which he died.",
+        "source": "vatican-nagasaki-martyrs"
+      },
+      {
+        "name": "Nicholas of Japan",
+        "years": "Came in 1861",
+        "text": "The missionary who built up the Orthodox Church in Japan.",
+        "source": "wcc-japan-orthodox"
+      },
+      {
+        "name": "Uchimura Kanzō",
+        "years": "1861–1930",
+        "text": "The foremost leader of the Non-Church movement.",
+        "source": "bu-uchimura"
+      },
+      {
+        "name": "Toyohiko Kagawa",
+        "years": "1888–1960",
+        "text": "A preacher and reformer who made his home among the poor.",
+        "source": "bu-kagawa"
+      }
+    ]
+  }
+}

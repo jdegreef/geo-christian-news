@@ -1,0 +1,163 @@
+{
+  "en": {
+    "summary": "Traders brought the faith to Eritrea’s Red Sea port, and monks carried it into the mountains. Nearly half of the people are Christian. Since 2002 only a few churches have been allowed, and many believers have gone to prison.",
+    "chapters": [
+      {
+        "period": "4th to 7th centuries",
+        "title": "The port of Adulis",
+        "photo": "archive/ezana-stone",
+        "passages": [
+          {
+            "text": "Eritrea was part of the kingdom of Aksum, whose great port was Adulis. Traders brought the faith there. By tradition the church was founded in 329 under Frumentius, its first bishop, whom Athanasius sent from Alexandria.",
+            "sources": [
+              "wcc-eritrea-orthodox",
+              "dacb-frumentius"
+            ]
+          },
+          {
+            "text": "Archaeologists have dated two churches at Adulis. Work on the larger one began between 400 and 535. The other had a dome, which was rare in the kingdom, and a ring of columns.",
+            "sources": [
+              "phys-adulis"
+            ]
+          },
+          {
+            "text": "Adulis later declined, and the churches fell out of use. Muslims buried their dead in the ruins of the larger one.",
+            "sources": [
+              "phys-adulis"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1361 to 1800s",
+        "title": "Monks in the mountains",
+        "passages": [
+          {
+            "text": "In 1361 Abuna Philipos and his followers climbed into the mountains above Nefasit, where bandits lived, and founded the monastery of Debre Bizen. The climb still takes about three hours.",
+            "sources": [
+              "cnewa-bizen"
+            ]
+          },
+          {
+            "text": "Eritrea now has 22 Orthodox monasteries. The church keeps 239 fast days in the year. In Lent the monks of Debre Bizen eat only dry bread once a day.",
+            "sources": [
+              "cnewa-eritrea",
+              "cnewa-bizen"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1866 to 1935",
+        "title": "Missions and Italian rule",
+        "photo": "archive/massawa-coast",
+        "passages": [
+          {
+            "text": "Three Swedish Lutheran missionaries landed at Massawa in 1866. They opened schools and hospitals, and trained both men and women.",
+            "sources": [
+              "sweden-eritrea"
+            ]
+          },
+          {
+            "text": "From 1886 their press printed parts of the Bible and hymn books in Tigre, Tigrinya and Kunama.",
+            "sources": [
+              "sweden-eritrea"
+            ]
+          },
+          {
+            "text": "Eritrea became an Italian colony in 1890. The Italian governor, with the support of the Catholic Church, expelled the Swedish missionaries in 1935. They were allowed back under British rule, and in 1955 opened a school for deaf children.",
+            "sources": [
+              "cnewa-eritrea",
+              "sweden-eritrea"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1941 to 1998",
+        "title": "A new country and a new church",
+        "photo": "asmara-enda-mariam-cathedral",
+        "passages": [
+          {
+            "text": "The British took Eritrea in 1941. It was joined to Ethiopia in 1952 and made a province in 1962, and a long war for independence followed. Ethiopian soldiers used Debre Bizen as a base, and shelling killed one of its monks.",
+            "sources": [
+              "cnewa-eritrea",
+              "cnewa-bizen"
+            ]
+          },
+          {
+            "text": "Eritrea became independent in 1993. Its Orthodox Christians asked the Coptic pope in Egypt to let their church govern itself, and he agreed. Philippos became its first patriarch in 1998.",
+            "sources": [
+              "cnewa-eritrea"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "2002 to today",
+        "title": "Closed doors",
+        "passages": [
+          {
+            "text": "In 2002 the government closed the evangelical churches. Only the Orthodox, Catholic and Lutheran churches and Sunni Islam are recognised.",
+            "sources": [
+              "cdi-eritrea",
+              "od-eritrea"
+            ]
+          },
+          {
+            "text": "Even the largest church was not left alone. In 2005 the government put a layman in charge of its affairs. Patriarch Antonios was removed and kept under house arrest. He had died by February 2022.",
+            "sources": [
+              "cnewa-eritrea",
+              "wcc-eritrea-orthodox"
+            ]
+          },
+          {
+            "text": "In 2019 the government took over 22 Catholic health centres, which had cared for people of every faith.",
+            "sources": [
+              "vn-eritrea-clinics"
+            ]
+          },
+          {
+            "text": "One estimate said that about 350 Christians were in prison in 2024, and others say up to 1,000. Two pastors arrested in 2004 were still held twenty years later without a trial.",
+            "sources": [
+              "cdi-eritrea"
+            ]
+          },
+          {
+            "text": "Counts differ. Pew puts Christians at 46.7% of the people in 2020, and Open Doors at 44% in 2026.",
+            "sources": [
+              "pew-composition",
+              "od-eritrea"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Frumentius",
+        "years": "4th century",
+        "text": "The first bishop of the Aksumite church, remembered as Abba Salama, Father of Peace.",
+        "source": "dacb-frumentius"
+      },
+      {
+        "name": "Abuna Philipos",
+        "years": "14th century",
+        "text": "Founded the mountain monastery of Debre Bizen in 1361.",
+        "source": "cnewa-bizen"
+      },
+      {
+        "name": "Abune Philippos",
+        "years": "Died 2002",
+        "text": "The first patriarch of the Eritrean Orthodox Church. He died aged 101.",
+        "source": "cnewa-eritrea"
+      },
+      {
+        "name": "Abune Antonios",
+        "years": "Born 1927",
+        "text": "The patriarch who was removed from office and held under house arrest.",
+        "source": "cnewa-eritrea"
+      }
+    ]
+  }
+}

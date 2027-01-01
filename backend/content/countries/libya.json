@@ -81,6 +81,52 @@
       ],
       "headline": "A Bible land where most Christians today are strangers",
       "summary": "Libyans were in Jerusalem at Pentecost, and an early church grew along this coast. Today nearly all Christians in Libya are migrants and foreign workers. The few Libyans who follow Jesus must keep it secret.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Almost all Christians are foreigners, mostly from African countries south of the Sahara and the Philippines. Catholic, Anglican and other Protestant churches in Tripoli have held services for them.",
+          "sources": [
+            "irf-libya"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The numbers rise and fall with migration. Christians were 2.6% of the people in 2010 and 0.5% in 2020, and are projected to be 1.4% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Libyans who become Christians have to keep their faith secret. Open Doors ranked Libya ninth in the world in 2026 for pressure on Christians.",
+          "sources": [
+            "od-libya",
+            "open-doors-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Christian migrants can suffer for both their race and their faith.",
+          "sources": [
+            "od-libya"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "The 21 men killed on the coast in 2015, 20 Egyptians and a man from Ghana, are honoured as martyrs by both the Coptic and the Catholic churches.",
+          "sources": [
+            "vn-libya-martyrs"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In 2009 the Catholic bishop of Tripoli told how his church, made up mostly of African migrants, visited prisoners every week and ran health care.",
+          "sources": [
+            "vatican-libya"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1st century",

@@ -1,0 +1,150 @@
+{
+  "en": {
+    "summary": "Romania stands where eastern and western Christianity meet. Its churches were put under heavy pressure by communism. When the dictatorship fell, the first crowd had gathered around a pastor’s house.",
+    "chapters": [
+      {
+        "period": "100s to 1500",
+        "title": "Roots by the Danube",
+        "photo": "humor-monastery",
+        "passages": [
+          {
+            "text": "Romanians trace their faith to the apostle Andrew. Many Christians died here in the great persecution under the emperor Diocletian.",
+            "sources": [
+              "wcc-romania-orthodox"
+            ]
+          },
+          {
+            "text": "The Orthodox church was organised in Wallachia in 1359 and in Moldavia in 1401.",
+            "sources": [
+              "wcc-romania-orthodox"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1100s to 1600s",
+        "title": "Many churches in Transylvania",
+        "photo": "cisnadioara-fortified-church",
+        "passages": [
+          {
+            "text": "German settlers came to Transylvania in the 12th century. In the 16th, Lutheran and Reformed churches grew there. In 1568 the Edict of Torda became one of the first laws in Europe to allow different kinds of Christians to worship.",
+            "sources": [
+              "wcc-romania-lutheran",
+              "wcc-romania-reformed",
+              "vatican-blaj"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1885 to 1925",
+        "title": "A church for a nation",
+        "photo": "sinaia-monastery",
+        "passages": [
+          {
+            "text": "The Romanian Orthodox Church became self-governing in 1885, and had its own patriarch from 1925.",
+            "sources": [
+              "wcc-romania-orthodox"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1948 to 1989",
+        "title": "Under communism",
+        "passages": [
+          {
+            "text": "The communist state took church schools, closed monasteries and jailed pastors and priests.",
+            "sources": [
+              "wcc-romania-orthodox",
+              "wcc-romania-reformed"
+            ]
+          },
+          {
+            "text": "Seven Greek Catholic bishops suffered harsh imprisonment rather than give up their church, and are honoured as martyrs. One, Iuliu Hossu, said that God had sent them into the darkness “to offer forgiveness and to pray for the conversion of all”.",
+            "sources": [
+              "vatican-blaj"
+            ]
+          },
+          {
+            "text": "Richard Wurmbrand, a pastor from a Jewish family, was seized on his way to church in 1948 and spent many years in prison. He later founded a mission for persecuted Christians.",
+            "sources": [
+              "ci-wurmbrand"
+            ]
+          },
+          {
+            "text": "Christians went on printing and sharing Bibles in secret. “Christianity in our country is like a nail,” said a Pentecostal leader: the harder it was struck, the deeper it went.",
+            "sources": [
+              "ct-romania-1990"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "December 1989",
+        "title": "A pastor and a crowd",
+        "passages": [
+          {
+            "text": "In Timișoara the police came to remove László Tőkés, a Reformed pastor who had spoken out. His people stood round the building to protect him. Their protest became the revolution that ended the dictatorship.",
+            "sources": [
+              "ct-romania-1990"
+            ]
+          },
+          {
+            "text": "Days later, as news came that the dictator had fled, a Baptist pastor in the same city led more than 100,000 people in prayer.",
+            "sources": [
+              "ct-romania-1990"
+            ]
+          },
+          {
+            "text": "That Christmas Eve young Christians went to sing carols at the railway station in Cluj. There was shooting in the square nearby. Everyone in the station knelt to pray.",
+            "sources": [
+              "ct-romania-1990"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1990 to today",
+        "title": "Free, and learning to live together",
+        "photo": "iasi-saint-paraskeva",
+        "passages": [
+          {
+            "text": "Freedom brought its own strains, and some churches split between Romanian and Hungarian members. The German-speaking Lutheran church shrank from 190,000 members in 1945 to about 14,000.",
+            "sources": [
+              "ct-romania-1991",
+              "wcc-romania-lutheran"
+            ]
+          },
+          {
+            "text": "In 1999 John Paul II came to Romania, the first pope to visit a country with an Orthodox majority. In 2019 Pope Francis asked Roma people for forgiveness.",
+            "sources": [
+              "vatican-romania-orthodox",
+              "vatican-romania-roma"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Iuliu Hossu",
+        "years": "20th century",
+        "text": "A Greek Catholic bishop, jailed for his faith. He was one of seven declared blessed in 2019.",
+        "source": "vatican-blaj"
+      },
+      {
+        "name": "Richard Wurmbrand",
+        "years": "20th century",
+        "text": "A pastor and prisoner whose story led to a mission for the persecuted church.",
+        "source": "ci-wurmbrand"
+      },
+      {
+        "name": "László Tőkés",
+        "years": "Pastor in 1989",
+        "text": "The Reformed pastor whose removal sparked the uprising at Timișoara.",
+        "source": "ct-romania-1990"
+      }
+    ]
+  }
+}

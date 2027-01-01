@@ -87,6 +87,46 @@
       "other_names": ["Indonesian", "Indonesians"],
       "headline": "Twenty-eight million Christians in the country with the most Muslims",
       "summary": "About one in ten Indonesians is Christian. Some islands and highlands are mostly Christian, while in much of the country believers are a small minority among Muslim neighbours.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The state counts Protestants and Catholics as two religions. There are many Protestant churches, and a good number serve one people or one island. The largest is the Protestant Christian Batak Church in Sumatra.",
+          "sources": [
+            "wcc-indonesia",
+            "wcc-batak"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians grew from 9.9% of the people in 2010 to 10.3% in 2020, about 28 million, and are projected to be 13.1% in 2070.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Peace cannot be taken for granted. Thousands died in fighting in the Moluccas from 1999, and three churches in Surabaya were bombed in 2018.",
+          "sources": [
+            "wcc-moluccas",
+            "ct-surabaya"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In 2024 the pope and the Grand Imam met at Jakarta’s great mosque, which a Christian designed. A tunnel joins it to the cathedral.",
+          "sources": [
+            "vatican-indonesia-2024"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In Papua, churches of different traditions work together for peace.",
+          "sources": [
+            "wcc-papua"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "1546",

@@ -67,6 +67,44 @@
       ],
       "headline": "Very few believers, and most must stay hidden",
       "summary": "Almost everyone in Somalia is Muslim. The churches that once stood in its cities are gone, and Somalis who follow Jesus must keep their faith secret. Drought and war press on everyone.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "There is no open church life for Somalis. Open Doors reports that every registered church has been closed or destroyed. Those who follow Jesus must keep their faith secret.",
+          "sources": [
+            "od-somalia"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "Christians are fewer than one in a thousand of the people, Pew estimates. Open Doors speaks of hundreds, and gives no exact number for their safety.",
+          "sources": [
+            "pew-composition",
+            "od-somalia"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Open Doors ranked Somalia second in the world in 2026 for pressure on Christians.",
+          "sources": [
+            "open-doors-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Nearly 6.5 million people faced severe hunger in the drought of 2026.",
+          "sources": [
+            "nwcatholic-somalia"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Sister Leonella Sgorbati set up a training centre for nurses and midwives in Mogadishu. She was killed in 2006, and her last words were of pardon. The Catholic Church has declared her blessed.",
+          "sources": [
+            "vn-sgorbati"
+          ]
+        }
+      ],
       "history": [
         {
           "label": "10th century",
