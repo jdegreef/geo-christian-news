@@ -69,6 +69,7 @@ export const SECTIONS: (Link & { icon: IconName; hue: string; holds?: string[] }
 			'/family-tree',
 			'/children',
 			'/glossary',
+			'/infographics',
 			...COLLECTIONS.map(({ path }) => path)
 		]
 	},
@@ -97,6 +98,7 @@ export const READ: Card[] = [
 	{ path: '/articles', label: m.articles, intro: m.articles_intro },
 	{ path: '/worship', label: m.worship_title, intro: m.worship_intro },
 	{ path: '/photo-essays', label: m.essays_title, intro: m.essays_intro },
+	{ path: '/infographics', label: m.info_title, intro: m.info_intro },
 	{ path: '/family-tree', label: m.tree_title, intro: m.tree_intro },
 	{ path: '/glossary', label: m.glossary_title, intro: m.glossary_intro },
 	...COLLECTIONS.map(({ path, title, intro }) => ({ path, label: title, intro }))
