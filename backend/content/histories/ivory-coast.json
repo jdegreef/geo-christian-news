@@ -1,0 +1,122 @@
+{
+  "en": {
+    "summary": "Missionaries worked for years on this coast and saw little change. Then an African prophet walked through it in a white robe. The churches of southern Ivory Coast still live with what he began.",
+    "chapters": [
+      {
+        "period": "1895 to 1913",
+        "title": "Slow years",
+        "passages": [
+          {
+            "text": "French priests of the Society of African Missions landed at Grand-Bassam in 1895. Some lost their lives. After more than 15 years there were about 2,000 baptised Christians, and in 1911 their bishop all but gave up hope.",
+            "sources": [
+              "vatican-ivory-coast-1995",
+              "dacb-harris"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1913 to 1915",
+        "title": "The prophet",
+        "passages": [
+          {
+            "text": "On 27 July 1913 William Wadé Harris crossed the river from Liberia with two women who sang. He wore white and carried a cross, a Bible and a bowl. He called people to burn their charms, to turn to the one true God and to be baptised.",
+            "sources": [
+              "dacb-harris"
+            ]
+          },
+          {
+            "text": "They came in crowds. “It’s a whole people,” the same Catholic bishop wrote in 1914. Harris told them to keep God’s commandments, to live in peace and to worship in their own way, and he named leaders for each place.",
+            "sources": [
+              "dacb-harris"
+            ]
+          },
+          {
+            "text": "The French grew afraid of a movement they did not control. Harris and his companions were beaten, and he was sent away in January 1915. He tried eight times to come back.",
+            "sources": [
+              "dacb-harris"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1924 to 1985",
+        "title": "Teachers with the Bible",
+        "photo": "methodist-church-cocody",
+        "passages": [
+          {
+            "text": "British Methodists came in 1924, and were amazed to find congregations waiting. Some of Harris’s followers joined them, some became Catholics, and others formed the Harrist Church.",
+            "sources": [
+              "dacb-harris"
+            ]
+          },
+          {
+            "text": "The Methodist church became self-governing in 1985. In 2001 it voted to join the United Methodist Church, and it now reports about a million members.",
+            "sources": [
+              "wcc-ivory-coast-methodist"
+            ]
+          },
+          {
+            "text": "Bernard Yago was the first Ivorian bishop, and later a cardinal. He led the church in Abidjan for 34 years.",
+            "sources": [
+              "vatican-ivory-coast-1995"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1980 to 1990",
+        "title": "The great basilica",
+        "photo": "basilica",
+        "passages": [
+          {
+            "text": "John Paul II blessed the first stone of a new cathedral in Abidjan in 1980 and came back to consecrate it in 1985.",
+            "sources": [
+              "vatican-abidjan-1985"
+            ]
+          },
+          {
+            "text": "In 1990 he dedicated a huge basilica at Yamoussoukro to Our Lady of Peace. It holds 18,000 people. Thirty years later a bishop called it an invitation to pray for peace.",
+            "sources": [
+              "vatican-yamoussoukro-1990",
+              "vn-yamoussoukro"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Since 2010",
+        "title": "Praying for peace",
+        "photo": "saint-pauls-cathedral-abidjan",
+        "passages": [
+          {
+            "text": "The elections of 2010 and 2020 were followed by violence. In March 2025 the bishops said the country was still healing. They spoke against bribes, hatred and the jailing of opponents.",
+            "sources": [
+              "vn-ivory-coast-2025"
+            ]
+          },
+          {
+            "text": "“We need to rediscover the Côte d’Ivoire of yesteryear,” said one priest in 2023, as people prayed at four shrines for a country at peace.",
+            "sources": [
+              "vn-ivory-coast-2023"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "William Wadé Harris",
+        "years": "About 1860 to 1929",
+        "text": "The prophet from Liberia who led more than 100,000 people to baptism.",
+        "source": "dacb-harris"
+      },
+      {
+        "name": "Bernard Yago",
+        "years": "Archbishop of Abidjan for 34 years",
+        "text": "The first Ivorian to become a bishop.",
+        "source": "vatican-ivory-coast-1995"
+      }
+    ]
+  }
+}

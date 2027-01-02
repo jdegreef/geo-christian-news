@@ -1,0 +1,130 @@
+{
+  "en": {
+    "summary": "Burundi became Christian within about two generations. Then its people were torn apart by killing. Its best-known believers are those who refused to hate.",
+    "chapters": [
+      {
+        "period": "1898 to 1961",
+        "title": "A people turn to the faith",
+        "photo": "gitega-mushasha-church",
+        "passages": [
+          {
+            "text": "The first Catholic missionaries to stay came in 1898. The White Fathers worked through catechists, ordinary believers who taught their neighbours. In 1925 two Burundians, Émile Ngendagende and Patrice Ntidendereza, were ordained as priests.",
+            "sources": [
+              "vn-burundi-125",
+              "vn-burundi-priests",
+              "vn-burundi-congress"
+            ]
+          },
+          {
+            "text": "Anglicans opened missions at Buhiga, Matana and Buye in 1935 and 1936. A revival that crossed the whole region reached them, and their church grew fast.",
+            "sources": [
+              "wcc-burundi-anglican"
+            ]
+          },
+          {
+            "text": "Kirundi had no Bible. Harold Guillebaud, a missionary, began a New Testament, and died in 1941. His daughter Rosemary took it up though she knew only a few words of Kirundi. With Stephano Ndimubandi and others she finished the New Testament, printed in 1951, and then the whole Bible in 1961.",
+            "sources": [
+              "dacb-guillebaud"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1962 to 1990",
+        "title": "Independence and grief",
+        "passages": [
+          {
+            "text": "After independence in 1962, rivalry between Hutu and Tutsi turned deadly. In 1972 many Hutu were massacred.",
+            "sources": [
+              "wcc-burundi",
+              "dacb-kayoya"
+            ]
+          },
+          {
+            "text": "Michel Kayoya, a priest and poet, had written that Burundians should honour the best in their fathers’ ways. He was arrested in May 1972. In prison he had the others sing, “We are going to the house of our Father.” A witness said he forgave the soldiers who shot him, and that they wept.",
+            "sources": [
+              "dacb-kayoya"
+            ]
+          },
+          {
+            "text": "Hard years followed for the churches. Lay people kept parishes going, and the pope thanked them when he came in 1990.",
+            "sources": [
+              "vatican-gitega-1990"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1993 to 2005",
+        "title": "Martyrs of brotherhood",
+        "photo": "regina-mundi-cathedral-front",
+        "passages": [
+          {
+            "text": "The first president chosen in a free vote was killed in 1993, and war followed. More than 300,000 people died.",
+            "sources": [
+              "wcc-burundi"
+            ]
+          },
+          {
+            "text": "In July 1996 Archbishop Joachim Ruhuna buried hundreds of murdered Tutsi, and condemned the killing in plain words. In September gunmen attacked his car, and he died with a religious sister.",
+            "sources": [
+              "dacb-ruhuna"
+            ]
+          },
+          {
+            "text": "At Buta seminary Hutu and Tutsi students lived as brothers. At dawn on 30 April 1997 armed men ordered them to separate. They refused, and forty were killed. Their rector called them “martyrs of the fraternity”.",
+            "sources": [
+              "dacb-buta-martyrs"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Since 2005",
+        "title": "Learning to live together",
+        "photo": "pentecostal-church-bujumbura",
+        "passages": [
+          {
+            "text": "The war was ended in 2005. The bishops still ask for truth, pardon and freedom. In 2024 they told their people that lasting peace must rest on “truth, justice, love and liberty”.",
+            "sources": [
+              "wcc-burundi",
+              "vn-burundi-2024"
+            ]
+          },
+          {
+            "text": "In December 2025 Catholics gathered in Bujumbura to thank God for a hundred years of Burundian priests.",
+            "sources": [
+              "vn-burundi-priests"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Michel Kayoya",
+        "years": "1934 to 1972",
+        "text": "A priest and poet who sang on the way to his death and forgave his killers.",
+        "source": "dacb-kayoya"
+      },
+      {
+        "name": "Rosemary Guillebaud",
+        "years": "Born 1915",
+        "text": "She helped to give Burundi the Bible in its own language.",
+        "source": "dacb-guillebaud"
+      },
+      {
+        "name": "Joachim Ruhuna",
+        "years": "1933 to 1996",
+        "text": "Archbishop of Gitega, killed after he spoke out against a massacre.",
+        "source": "dacb-ruhuna"
+      },
+      {
+        "name": "David Ndaruhutse",
+        "years": "1955 to 1997",
+        "text": "A refugee’s son who founded churches and worked for peace. He died in a plane crash on that work.",
+        "source": "dacb-ndaruhutse"
+      }
+    ]
+  }
+}

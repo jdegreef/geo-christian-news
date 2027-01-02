@@ -1,0 +1,118 @@
+{
+  "en": {
+    "summary": "The faith came to Bolivia with the silver trade, and its people were made to dig the silver. Yet they made Christianity their own, in the mission towns they built, in their own languages, and later in churches they led themselves.",
+    "chapters": [
+      {
+        "period": "1538 to 1680",
+        "title": "Silver and the cross",
+        "photo": "st-francis-sucre",
+        "passages": [
+          {
+            "text": "Spain conquered these mountains in the early 16th century, and made Indigenous people work in the silver mines. Missionaries were teaching around Charcas, now Sucre, by 1538.",
+            "sources": [
+              "wcc-bolivia",
+              "vatican-sucre-1988"
+            ]
+          },
+          {
+            "text": "Among the best remembered is Vicente Bernedo, a Dominican friar. Pope John Paul II called him a symbol of thousands who spent their lives there.",
+            "sources": [
+              "vatican-sucre-1988"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "From 1682",
+        "title": "Mission towns in the lowlands",
+        "photo": "church-concepcion",
+        "passages": [
+          {
+            "text": "In the hot lowlands of Mojos, the Jesuits José del Castillo, Marbán and Barace came, the pope later said, with no baggage but the gospel. On 25 March 1682 the chief Francisco Yucu and others were baptised at Loreto.",
+            "sources": [
+              "vatican-trinidad-1988"
+            ]
+          },
+          {
+            "text": "Mission towns grew there and in Chiquitos. People learned new ways of farming, carving and building, and had schools of art. They built churches that are still in use.",
+            "sources": [
+              "vatican-trinidad-1988"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1825 to 1972",
+        "title": "New churches",
+        "photo": "methodist-chapel-el-salvador",
+        "passages": [
+          {
+            "text": "Bolivia became free of Spain in 1825, but Indigenous people, the majority, had little share in power. For a long time only Catholic worship was allowed. A lay preacher opened a Methodist Sunday school in 1891. Freedom of worship came in 1906, and missionaries with it.",
+            "sources": [
+              "wcc-bolivia",
+              "wcc-bolivia-methodist"
+            ]
+          },
+          {
+            "text": "Among the Aymara of the high plains, Lutheran missionaries used local languages, and people passed on the message themselves. They soon asked for a say in running the church. In 1972 the Americans went home, and the church became wholly Indigenous.",
+            "sources": [
+              "wcc-bolivia-lutheran"
+            ]
+          },
+          {
+            "text": "The Methodists had a movement of their own. Aymara members, the majority, began to change the church in 1975, and the next year chose new leaders.",
+            "sources": [
+              "wcc-bolivia-methodist"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Since 1988",
+        "title": "Pardon and dignity",
+        "photo": "cathedral-la-paz-nave",
+        "passages": [
+          {
+            "text": "In Trinidad in 1988 John Paul II greeted the people in their own Mojeño language. God can be praised, he said, in the tongue of the land’s first peoples and in the tongue that came from Spain.",
+            "sources": [
+              "vatican-trinidad-1988"
+            ]
+          },
+          {
+            "text": "In 2015 Pope Francis went further. “I humbly ask forgiveness,” he said in Santa Cruz, “not only for the offenses of the Church herself, but also for crimes committed against the native peoples during the so-called conquest of America.”",
+            "sources": [
+              "vatican-bolivia-2015"
+            ]
+          },
+          {
+            "text": "Christians now help in hard times of other kinds. Gracia Violeta Ross, a Bolivian who works for the World Council of Churches, has spoken up so that people with HIV can get their medicine. In June 2026 the bishops welcomed talks after weeks of blocked roads, and asked each side to put the common good first.",
+            "sources": [
+              "wcc-bolivia-hiv",
+              "vn-bolivia-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Francisco Yucu",
+        "years": "Baptised 1682",
+        "text": "A chief of the Mojos people, among the first of them to be baptised.",
+        "source": "vatican-trinidad-1988"
+      },
+      {
+        "name": "Vicente Bernedo",
+        "years": "Dominican friar",
+        "text": "Remembered in Bolivia as a symbol of its early missionaries.",
+        "source": "vatican-sucre-1988"
+      },
+      {
+        "name": "Gracia Violeta Ross",
+        "years": "Today",
+        "text": "She works with churches so that people with HIV are treated with care and dignity.",
+        "source": "wcc-bolivia-hiv"
+      }
+    ]
+  }
+}

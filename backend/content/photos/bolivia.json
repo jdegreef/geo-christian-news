@@ -1,5 +1,20 @@
 [
   {
+    "file": "moxos-mission-church",
+    "width": 1600,
+    "height": 922,
+    "credit": "Puya Raimondi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fachada_del_Templo_Misional_San_Ignacio_de_Moxos.jpg",
+    "languages": {
+      "en": {
+        "alt": "Mission church at night with a painted front under a deep wooden roof",
+        "caption": "The mission church of San Ignacio de Moxos"
+      }
+    }
+  },
+  {
     "file": "cathedral-san-ignacio-de-velasco",
     "width": 1600,
     "height": 1079,
@@ -10,7 +25,127 @@
     "languages": {
       "en": {
         "alt": "Mission church interior with carved wooden pillars and a golden altar",
-        "caption": "Inside the cathedral in San Ignacio de Velasco, Bolivia"
+        "caption": "Inside the cathedral in San Ignacio de Velasco"
+      }
+    }
+  },
+  {
+    "file": "church-concepcion",
+    "width": 1600,
+    "height": 1071,
+    "credit": "Bamse",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Concepcion_church_interior.JPG",
+    "languages": {
+      "en": {
+        "alt": "Mission church with twisted wooden columns and a painted altarpiece",
+        "caption": "Inside the church in Concepción, one of the old Jesuit missions"
+      }
+    }
+  },
+  {
+    "file": "methodist-chapel-el-salvador",
+    "width": 1600,
+    "height": 1068,
+    "credit": "Daniela Nicole Santiváñez Limache",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Capilla_Metodista_El_Salvador.jpg",
+    "languages": {
+      "en": {
+        "alt": "Small stone chapel with an arched wooden door and a tiled roof",
+        "caption": "The Methodist chapel of El Salvador, a protected monument"
+      }
+    }
+  },
+  {
+    "file": "candle-chapel-copacabana",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Patito silvestre",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Encendido_de_velas.jpg",
+    "languages": {
+      "en": {
+        "alt": "White candles burning in a dark chapel",
+        "caption": "Candles burning in the candle chapel at Copacabana"
+      }
+    }
+  },
+  {
+    "file": "cathedral-la-paz-nave",
+    "width": 1600,
+    "height": 1280,
+    "credit": "EEJCC",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nave_de_la_catedral_bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_La_Paz.jpg",
+    "languages": {
+      "en": {
+        "alt": "Cathedral nave with massive carved stone columns",
+        "caption": "The nave of the cathedral in La Paz"
+      }
+    }
+  },
+  {
+    "file": "st-francis-sucre",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Dan Lundberg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20170805_Bolivia_1176_Sucre_sRGB_(24128535418).jpg",
+    "languages": {
+      "en": {
+        "alt": "Church interior with a gilded altarpiece and white walls",
+        "caption": "Inside the church of St Francis in Sucre"
+      }
+    }
+  },
+  {
+    "file": "church-collpani",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Parallelepiped09",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_de_Collpani.jpg",
+    "languages": {
+      "en": {
+        "alt": "Cathedral with a white bell tower and red roofs seen from above",
+        "caption": "The cathedral in Collpani"
+      }
+    }
+  },
+  {
+    "file": "cathedral-la-paz-altar",
+    "width": 1600,
+    "height": 899,
+    "credit": "Henry.loayza",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CATEDRAL_METROPOLITANA_DE_NUESTRA_SE%C3%91ORA_DE_LA_PAZ.JPG",
+    "languages": {
+      "en": {
+        "alt": "Cathedral altar with a red carpet, flowers and stained glass windows",
+        "caption": "The main altar of the cathedral in La Paz"
+      }
+    }
+  },
+  {
+    "file": "man-lights-candle-copacabana",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Dan Lundberg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20170810_Bolivia_1678_Copacabana_sRGB_(24128800168).jpg",
+    "languages": {
+      "en": {
+        "alt": "Man lighting a candle among many burning candles in a chapel",
+        "caption": "A man lights a candle in the building for pilgrims at Copacabana"
       }
     }
   }

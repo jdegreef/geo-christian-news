@@ -10,7 +10,142 @@
     "languages": {
       "en": {
         "alt": "Congregation at Mass in a church with wooden columns",
-        "caption": "A Catholic Mass in Santa Lucía, Honduras"
+        "caption": "A Catholic Mass in Santa Lucía"
+      }
+    }
+  },
+  {
+    "file": "good-friday-carpets-tegucigalpa",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Dennis Sylvester Hurd",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Try_Again_-_Good_Friday_in_Teguicgalpa_2011.jpg",
+    "languages": {
+      "en": {
+        "alt": "Long colourful sawdust carpet on a city street with crowds",
+        "caption": "People prepare for the Good Friday procession in Tegucigalpa"
+      }
+    }
+  },
+  {
+    "file": "church-ojojona",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Alfredobi",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ojojona_Interior_de_la_iglesia_principal.JPG",
+    "languages": {
+      "en": {
+        "alt": "People seated near the altar of an old wood-roofed church",
+        "caption": "Inside the main church in Ojojona"
+      }
+    }
+  },
+  {
+    "file": "cathedral-tegucigalpa-christmas",
+    "width": 1600,
+    "height": 1205,
+    "credit": "Luis Alfredo Romero",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St._Michael_Archangel_cathedral_on_December.jpg",
+    "languages": {
+      "en": {
+        "alt": "Cathedral interior with a golden altar and tall arches",
+        "caption": "Inside the cathedral of St Michael the Archangel in Tegucigalpa, at Christmas"
+      }
+    }
+  },
+  {
+    "file": "cathedral-comayagua",
+    "width": 1600,
+    "height": 885,
+    "credit": "Einkimadu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_Catedral_de_Comaygua_en_2018.jpg",
+    "languages": {
+      "en": {
+        "alt": "Cream cathedral beside a tall Christmas tree",
+        "caption": "The cathedral in Comayagua"
+      }
+    }
+  },
+  {
+    "file": "cathedral-santa-rosa-inside",
+    "width": 1600,
+    "height": 900,
+    "credit": "Einkimadu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_de_Santa_rosa_en_su_interior_.jpg",
+    "languages": {
+      "en": {
+        "alt": "White cathedral interior with wooden columns and pews",
+        "caption": "Inside the cathedral in Santa Rosa de Copán"
+      }
+    }
+  },
+  {
+    "file": "cathedral-santa-rosa-de-copan",
+    "width": 1600,
+    "height": 1067,
+    "credit": "JMRAFFi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_Santa_Rosa_Copan.jpg",
+    "languages": {
+      "en": {
+        "alt": "White cathedral with two towers on a town square",
+        "caption": "The cathedral in Santa Rosa de Copán"
+      }
+    }
+  },
+  {
+    "file": "stone-church-alubaren",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Alfredobi",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Alubaren.jpg",
+    "languages": {
+      "en": {
+        "alt": "Stone church with a round-topped tower and green door",
+        "caption": "The stone church in Alubarén"
+      }
+    }
+  },
+  {
+    "file": "church-catacamas",
+    "width": 1600,
+    "height": 1064,
+    "credit": "Sraine",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catacamas_San_Francisco_de_Asis.JPG",
+    "languages": {
+      "en": {
+        "alt": "Cream church with twisted columns and palm trees",
+        "caption": "San Francisco de Asís church in Catacamas"
+      }
+    }
+  },
+  {
+    "file": "golden-altar-tegucigalpa",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Luis Alfredo Romero",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Michael_Archangel_cathedral_interior.jpg",
+    "languages": {
+      "en": {
+        "alt": "Cathedral interior with a golden altar and red drapes",
+        "caption": "The golden altar of the cathedral in Tegucigalpa"
       }
     }
   }

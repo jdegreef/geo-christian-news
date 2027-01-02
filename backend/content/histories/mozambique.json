@@ -1,0 +1,142 @@
+{
+  "en": {
+    "summary": "The faith was first brought to Mozambique’s kings, and did not last. It took root when workers came home from South Africa with hymns and Bibles. Later the churches helped to end a terrible war.",
+    "chapters": [
+      {
+        "period": "1560 to 1561",
+        "title": "A short beginning",
+        "photo": "chapel-baluarte-mozambique-island",
+        "passages": [
+          {
+            "text": "The Jesuit Gonçalo da Silveira landed in February 1560. He baptised a king named Gamba, and then, in January 1561, the Monomotapa, a great ruler inland.",
+            "sources": [
+              "dacb-silveira-country"
+            ]
+          },
+          {
+            "text": "The mission was not only about faith. The Portuguese also wanted the gold of the interior, and Silveira agreed that his country should have it. He was liked, and about 300 people were baptised. Then traders and religious leaders at court accused him of being a spy and a sorcerer, and in March 1561 he was killed.",
+            "sources": [
+              "dacb-silveira-country"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1882 to 1940",
+        "title": "Workers who came home",
+        "photo": "church-gondola",
+        "passages": [
+          {
+            "text": "In the south, the first Protestant preachers were Africans. Josefa Mhalamhala was sent in 1882 by a church in the Transvaal that Swiss missionaries had begun. The first Swiss missionary to live there, Paul Berthoud, came in 1887.",
+            "sources": [
+              "wcc-mozambique-presbyterian"
+            ]
+          },
+          {
+            "text": "Robert Mashaba had gone to Durban to find work. He learned his letters at a night school, was baptised in Port Elizabeth, and saved for years to study at Lovedale. In 1885 he came home and opened a school and a church.",
+            "sources": [
+              "dacb-mashaba"
+            ]
+          },
+          {
+            "text": "After a rising against the Portuguese he was falsely accused of leading it. He was beaten and sent to prison on Cape Verde in 1896. When he was freed he was not allowed home to work. He served in South Africa, and came back only to end his days.",
+            "sources": [
+              "dacb-mashaba"
+            ]
+          },
+          {
+            "text": "Henri Junod, a Swiss missionary who came in 1889, spent years studying the Tsonga language and way of life.",
+            "sources": [
+              "dacb-junod"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1961 to 1975",
+        "title": "Churches and freedom",
+        "photo": "living-waters-service-maputo",
+        "passages": [
+          {
+            "text": "The Swiss mission trained many who wanted an independent country. Eduardo Mondlane, its pupil, founded the freedom movement Frelimo. He was killed by a parcel bomb in 1969.",
+            "sources": [
+              "dacb-mondlane",
+              "wcc-mozambique-presbyterian"
+            ]
+          },
+          {
+            "text": "The Portuguese police watched Protestants closely. In 1972 they arrested Presbyterian leaders, and two died in prison.",
+            "sources": [
+              "wcc-mozambique-presbyterian"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1975 to 1992",
+        "title": "War and peace",
+        "photo": "cathedral-nampula",
+        "passages": [
+          {
+            "text": "Independence came in 1975, and then civil war. About a million people died.",
+            "sources": [
+              "wcc-mozambique"
+            ]
+          },
+          {
+            "text": "Missionaries had to leave many places. Lay leaders went on gathering people to pray. When Pope John Paul II came in 1988, he spoke of their “great sacrifices”.",
+            "sources": [
+              "vatican-mozambique-1988"
+            ]
+          },
+          {
+            "text": "Churches pressed both sides to talk. The Archbishop of Beira, Jaime Gonçalves, and the Community of Sant’Egidio, a Catholic lay movement in Rome, hosted them. On 4 October 1992 they signed a peace.",
+            "sources": [
+              "vn-mozambique-accords",
+              "wcc-mozambique"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Since 2017",
+        "title": "A new wound",
+        "passages": [
+          {
+            "text": "Armed Islamists first attacked in the far north in October 2017. Local Muslim leaders had already reported some of them to the authorities. More than 1.3 million people have had to flee.",
+            "sources": [
+              "vn-cabo-delgado-2025"
+            ]
+          },
+          {
+            "text": "In November 2026 the Archbishop of Nampula begged the country’s leaders to protect people. There was no justification, he said, for killing the innocent and defenceless. Weeks later the violence reached churches in another province, and 34 people who had been taken were found dead.",
+            "sources": [
+              "wcc-mozambique-2026",
+              "vn-cabo-delgado-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Gonçalo da Silveira",
+        "years": "Died 1561",
+        "text": "A Jesuit who baptised kings, and was killed within about a year.",
+        "source": "dacb-silveira-country"
+      },
+      {
+        "name": "Robert Mashaba",
+        "years": "Born about 1850",
+        "text": "A dock worker who became the founder of Methodist work in Mozambique.",
+        "source": "dacb-mashaba"
+      },
+      {
+        "name": "Eduardo Mondlane",
+        "years": "1920 to 1969",
+        "text": "A mission pupil who became a professor and founded Frelimo.",
+        "source": "dacb-mondlane"
+      }
+    ]
+  }
+}

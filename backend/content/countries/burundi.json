@@ -1,0 +1,363 @@
+{
+  "iso2": "BI",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 12000000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 95.0,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 94.7,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 95.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 2.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 3.0,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 14390003,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 44.0,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 25.7,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 8.6,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2020,
+      "value": 71.3,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 63.8,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Burundi",
+      "other_names": [
+        "Burundian",
+        "Burundians"
+      ],
+      "headline": "A deeply Christian country that is learning to forgive",
+      "summary": "About 95 in 100 Burundians are Christian, and most are Catholic. Killings between Hutu and Tutsi have divided the country, churches included. Some believers chose to die rather than be divided.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church has eight dioceses, and says nearly 70% of the people are Catholic. Anglicans and Pentecostals are the next largest groups. The Anglican church reports 800,000 members.",
+          "sources": [
+            "vn-burundi-congress",
+            "wcc-burundi",
+            "wcc-burundi-anglican"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The share of Christians hardly changed between 2010 and 2020: 95.4% and 95.0%. As the country grew, their number rose from about 9 million to 12 million.",
+          "sources": [
+            "pew-composition"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Burundi is one of the poorest countries in the world. About three in four people lived on less than three dollars a day in 2020.",
+          "sources": [
+            "wb-poverty"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "In 2024 the Catholic bishops asked for peace, for basic freedoms, and for everyone to have a voice.",
+          "sources": [
+            "vn-burundi-2024"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In 1925 two Burundians were ordained as priests. A hundred years later there are about 1,350, and some serve in other countries.",
+          "sources": [
+            "vn-burundi-priests",
+            "vn-burundi-congress"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "label": "1898",
+          "text": "The first Catholic missionaries settle in Burundi.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vn-burundi-125"
+        },
+        {
+          "label": "1925",
+          "text": "The first two Burundian priests are ordained.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vn-burundi-priests"
+        },
+        {
+          "label": "1935",
+          "text": "Anglicans open missions at Buhiga and Matana. The East African Revival spreads from church to church.",
+          "topics": [
+            "growth"
+          ],
+          "source": "wcc-burundi-anglican"
+        },
+        {
+          "label": "1951",
+          "text": "The New Testament is printed in Kirundi.",
+          "topics": [
+            "bible"
+          ],
+          "source": "dacb-guillebaud"
+        },
+        {
+          "label": "1962",
+          "text": "Burundi becomes independent.",
+          "source": "wcc-burundi"
+        },
+        {
+          "label": "1965",
+          "text": "The Anglican church has its first Burundian bishop.",
+          "source": "wcc-burundi-anglican"
+        },
+        {
+          "label": "1972",
+          "text": "Many Hutu are massacred. Michel Kayoya, a priest and poet, is among the dead.",
+          "topics": [
+            "peace"
+          ],
+          "source": "dacb-kayoya"
+        },
+        {
+          "label": "1990",
+          "text": "Pope John Paul II thanks lay people who kept parishes alive in hard years.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vatican-gitega-1990"
+        },
+        {
+          "label": "1993",
+          "text": "The elected president is killed, and civil war begins.",
+          "topics": [
+            "peace"
+          ],
+          "source": "wcc-burundi"
+        },
+        {
+          "label": "1996",
+          "text": "Archbishop Joachim Ruhuna, who had condemned a massacre, is killed on the road.",
+          "topics": [
+            "persecution",
+            "peace"
+          ],
+          "source": "dacb-ruhuna"
+        },
+        {
+          "label": "1997",
+          "text": "Forty students at Buta seminary refuse to be divided into Hutu and Tutsi, and are killed together.",
+          "topics": [
+            "persecution",
+            "unity"
+          ],
+          "source": "dacb-buta-martyrs"
+        },
+        {
+          "label": "2005",
+          "text": "After more than 300,000 deaths, the war is brought to an end.",
+          "topics": [
+            "peace"
+          ],
+          "source": "wcc-burundi"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Burundi had about 12 million Christians in 2020, up from about 9 million in 2010.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 95% of Burundi’s people in 2020.",
+          "source": "pew-projections"
+        },
+        {
+          "text": "In 1997 gunmen told students at Buta seminary to separate, Hutu from Tutsi. They would not. Forty were killed, and some died praying for those who shot them.",
+          "topics": [
+            "persecution",
+            "unity"
+          ],
+          "source": "dacb-buta-martyrs",
+          "moment": {
+            "prayer": 1,
+            "photo": "gitega-mushasha-church"
+          }
+        },
+        {
+          "text": "The church at Buta is now a place where Burundians go to pray for peace between their peoples.",
+          "topics": [
+            "peace"
+          ],
+          "source": "dacb-buta-martyrs",
+          "moment": {
+            "prayer": 0,
+            "photo": "gitega-mushasha-church"
+          }
+        },
+        {
+          "text": "The Kirundi Bible was the work of a team. Rosemary Guillebaud, a British translator, worked with Stephano Ndimubandi and others, and the whole text was finished in 1961.",
+          "topics": [
+            "bible"
+          ],
+          "source": "dacb-guillebaud",
+          "moment": {
+            "prayer": 3,
+            "photo": "pentecostal-church-bujumbura"
+          }
+        },
+        {
+          "text": "Burundi’s first two priests were ordained in 1925. There are now about 1,350.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vn-burundi-priests",
+          "moment": {
+            "prayer": 3,
+            "photo": "regina-mundi-cathedral-bujumbura"
+          }
+        },
+        {
+          "text": "The Anglican church grew quickly through the East African Revival, and through clinics and schools.",
+          "topics": [
+            "growth"
+          ],
+          "source": "wcc-burundi-anglican",
+          "moment": {
+            "prayer": 4,
+            "photo": "pentecostal-church-bujumbura"
+          }
+        },
+        {
+          "text": "Catechists, lay people who teach the faith, did a very great part of the work of spreading it in Burundi.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-gitega-1990",
+          "moment": {
+            "prayer": 3,
+            "photo": "new-jerusalem-church"
+          }
+        },
+        {
+          "text": "The war that began in 1993 killed more than 300,000 people.",
+          "topics": [
+            "peace"
+          ],
+          "source": "wcc-burundi"
+        },
+        {
+          "text": "About three in four people in Burundi live in the countryside.",
+          "source": "wb-urban"
+        },
+        {
+          "text": "About 44 in 100 people in Burundi are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For reconciliation",
+          "text": "Pray for Hutu, Tutsi and Twa neighbours, that old fear would give way to trust.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For those who remember",
+          "text": "Many families lost someone in 1972 or after 1993. Pray for truth, comfort and healing.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For daily bread",
+          "text": "Most people farm small plots. Pray for rain, good harvests and enough to eat.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For church leaders",
+          "text": "Pray that they would speak truthfully and be fair to all."
+        },
+        {
+          "title": "For the young",
+          "text": "Pray for schools and for work, so that young people can build a life at home."
+        },
+        {
+          "title": "For freedom and justice",
+          "text": "Pray for leaders who listen, and courts that treat everyone alike.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For people who have fled",
+          "text": "Pray for Burundians who live as refugees, and for those who have come home.",
+          "topics": [
+            "care"
+          ]
+        }
+      ]
+    }
+  }
+}

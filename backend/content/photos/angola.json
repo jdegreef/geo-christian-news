@@ -1,5 +1,20 @@
 [
   {
+    "file": "muxima-church-pilgrims",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Paulo César Santos",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_Muxima,_pilgrimage_site,_Bengo_province.JPG",
+    "languages": {
+      "en": {
+        "alt": "White riverside church with a red tiled roof, and pilgrims gathered at its open door",
+        "caption": "Pilgrims at the old church of Muxima, by the Kwanza river"
+      }
+    }
+  },
+  {
     "file": "church-evangelical-congregational-church",
     "width": 1600,
     "height": 1200,
@@ -11,6 +26,141 @@
       "en": {
         "alt": "Large yellow church with twin towers and people gathered outside",
         "caption": "A church of the Evangelical Congregational Church in Angola"
+      }
+    }
+  },
+  {
+    "file": "sagrada-familia-luanda",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Fabio Vanin",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_da_Sagrada_Familia_Luanda.JPG",
+    "languages": {
+      "en": {
+        "alt": "Tall modern church with a slim tower above a city street",
+        "caption": "The church of the Holy Family in Luanda"
+      }
+    }
+  },
+  {
+    "file": "church-waku-kungo",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Rogério Melo",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_Matriz_de_Waku_Kungo_-_panoramio.jpg",
+    "languages": {
+      "en": {
+        "alt": "White church with two towers among tall trees",
+        "caption": "The parish church of Waku Kungo"
+      }
+    }
+  },
+  {
+    "file": "adventist-church-huambo",
+    "width": 1600,
+    "height": 1064,
+    "credit": "Carolyn Parsons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Seventh-day_Adventist_church_Huambo.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church with a bold triangular front beside a road",
+        "caption": "The central Seventh-day Adventist church in Huambo"
+      }
+    }
+  },
+  {
+    "file": "church-bongo-mission",
+    "width": 1600,
+    "height": 1064,
+    "credit": "Carolyn Parsons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Church_at_Bongo_Mission.jpg",
+    "languages": {
+      "en": {
+        "alt": "White mission church with round steps leading to an arched doorway",
+        "caption": "The church at Bongo Mission, in the central highlands"
+      }
+    }
+  },
+  {
+    "file": "remedios-church-luanda",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Fabio Vanin",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_Nossa_Senhora_dos_Remedios_Luanda.JPG",
+    "languages": {
+      "en": {
+        "alt": "White church with two towers behind palm trees and an iron gate",
+        "caption": "The Church of Our Lady of Remedies in Luanda, Angola’s capital"
+      }
+    }
+  },
+  {
+    "file": "church-being-rebuilt-lepi",
+    "width": 1600,
+    "height": 1064,
+    "credit": "Carolyn Parsons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Church_reconstruction_Lepi.jpg",
+    "languages": {
+      "en": {
+        "alt": "Pink church with a small tower beside a large tree",
+        "caption": "A church being rebuilt in Lepi, photographed after the war"
+      }
+    }
+  },
+  {
+    "file": "carmo-church-luanda",
+    "width": 1600,
+    "height": 863,
+    "credit": "Fabio Vanin (cropped)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_do_Carmo_Luanda.jpg",
+    "languages": {
+      "en": {
+        "alt": "Pink church with a white gable and a bell tower",
+        "caption": "The Carmo church in Luanda"
+      }
+    }
+  },
+  {
+    "file": "santo-antonio-church-luanda",
+    "width": 1600,
+    "height": 816,
+    "credit": "Fabio Vanin (cropped)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_Santo_Antonio_Luanda_01.JPG",
+    "languages": {
+      "en": {
+        "alt": "Tall pointed church with a wooden cross at the front, between green trees",
+        "caption": "The church of St Anthony in Luanda"
+      }
+    }
+  },
+  {
+    "file": "church-sumbe-1970",
+    "width": 1600,
+    "height": 1013,
+    "credit": "fvmacedo",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_N._Sra._da_Concei%C3%A7%C3%A3o,_Novo_Redondo_(Sumbe),_Angola._ca.1970._-_panoramio.jpg",
+    "languages": {
+      "en": {
+        "alt": "Black and white photo of a tall pointed church beside an open bell tower",
+        "caption": "The church at Novo Redondo, now Sumbe, in about 1970"
       }
     }
   }

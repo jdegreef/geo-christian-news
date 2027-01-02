@@ -1,0 +1,372 @@
+{
+  "iso2": "MZ",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 18900000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 61.3,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 58.6,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "pressure",
+      "year": 2026,
+      "value": 69,
+      "source": "open-doors-2026"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 56.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 18.0,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 19.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 35631653,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 44.2,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 37.2,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 20.5,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2022,
+      "value": 61.7,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 63.8,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Mozambique",
+      "other_names": [
+        "Mozambican",
+        "Mozambicans"
+      ],
+      "headline": "Churches that helped to end one war, and now suffer in another",
+      "summary": "About 61 in 100 Mozambicans are Christian, and about 19 in 100 are Muslim. Churches helped to bring peace in 1992. Since 2017 an armed Islamist revolt in the north has killed thousands, and it has now reached churches.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is the largest. Of the Protestants and members of independent churches, about four in ten are Pentecostal. Protestants were first strongest in the south.",
+          "sources": [
+            "wcc-mozambique",
+            "wcc-mozambique-presbyterian"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians rose from about 13 million in 2010 to 19 million in 2020, and their share from 56% to 61%.",
+          "sources": [
+            "pew-composition"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Armed Islamist groups have attacked the north since October 2017. By 2025 more than 6,000 people had been killed and 1.3 million had fled.",
+          "sources": [
+            "vn-cabo-delgado-2025"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "In December 2026 gunmen took some 50 people from three Catholic churches in the north, and 34 were found killed. The World Council of Churches said that churches must be “sanctuaries of peace”.",
+          "sources": [
+            "wcc-mozambique-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Churches helped to make peace once before, in 1992. Priests, bishops and lay people in the north still shelter families who have fled, and still ask for peace.",
+          "sources": [
+            "vn-mozambique-accords",
+            "vn-cabo-delgado-2026"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "label": "1560",
+          "text": "Jesuit priests, led by Gonçalo da Silveira, begin the first mission. He is killed the next year.",
+          "topics": [
+            "mission"
+          ],
+          "source": "dacb-silveira-country"
+        },
+        {
+          "label": "1882",
+          "text": "Josefa Mhalamhala, an African evangelist, is sent from the Transvaal to preach in the south.",
+          "topics": [
+            "mission"
+          ],
+          "source": "wcc-mozambique-presbyterian"
+        },
+        {
+          "label": "1885",
+          "text": "Robert Mashaba comes home from South Africa and starts a school and a Methodist church.",
+          "topics": [
+            "mission"
+          ],
+          "source": "dacb-mashaba"
+        },
+        {
+          "label": "1887",
+          "text": "The Swiss Mission sends its first missionary to work beside the Africans already there.",
+          "topics": [
+            "mission"
+          ],
+          "source": "wcc-mozambique-presbyterian"
+        },
+        {
+          "label": "1896",
+          "text": "The Portuguese arrest Mashaba on a false charge and send him to prison on Cape Verde.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "dacb-mashaba"
+        },
+        {
+          "label": "1964",
+          "text": "War for independence begins.",
+          "source": "wcc-mozambique"
+        },
+        {
+          "label": "1972",
+          "text": "Presbyterian leaders are put in prison. Two of them die there.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "wcc-mozambique-presbyterian"
+        },
+        {
+          "label": "1975",
+          "text": "Mozambique becomes independent. Civil war soon follows.",
+          "source": "vn-mozambique-accords"
+        },
+        {
+          "label": "1988",
+          "text": "Pope John Paul II comes during the war, and thanks lay leaders who have kept churches alive without priests.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vatican-mozambique-1988"
+        },
+        {
+          "label": "1992",
+          "text": "Peace is signed in Rome on 4 October. An archbishop and a Catholic lay community had helped the two sides to talk.",
+          "topics": [
+            "peace"
+          ],
+          "source": "vn-mozambique-accords"
+        },
+        {
+          "label": "2017",
+          "text": "Armed Islamist attacks begin in the far north.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "vn-cabo-delgado-2025"
+        },
+        {
+          "label": "2026",
+          "text": "Gunmen kill 34 people taken from churches in the north, days before Christmas.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "wcc-mozambique-2026"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Mozambique had about 19 million Christians in 2020, up from about 13 million in 2010.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 61.3% of Mozambique’s people in 2020, and Muslims 19.4%.",
+          "topics": [
+            "neighbours"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "The peace of 1992 was worked out in Rome, with help from the Catholic community of Sant’Egidio and Archbishop Jaime Gonçalves of Beira.",
+          "topics": [
+            "peace"
+          ],
+          "source": "vn-mozambique-accords",
+          "moment": {
+            "prayer": 0,
+            "photo": "cathedral-nampula"
+          }
+        },
+        {
+          "text": "Africans began the Presbyterian church in Mozambique. Josefa Mhalamhala was sent in 1882, five years before the first Swiss missionary.",
+          "topics": [
+            "mission"
+          ],
+          "source": "wcc-mozambique-presbyterian",
+          "moment": {
+            "prayer": 4,
+            "photo": "living-waters-service-maputo"
+          }
+        },
+        {
+          "text": "Robert Mashaba learned to read at a night school in Durban. He went on to translate 100 hymns into Tsonga.",
+          "topics": [
+            "worship",
+            "mission"
+          ],
+          "source": "dacb-mashaba",
+          "moment": {
+            "prayer": 5,
+            "photo": "living-waters-service-maputo"
+          }
+        },
+        {
+          "text": "During the civil war many missionaries had to leave. Lay leaders kept scattered churches going, often at great cost.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vatican-mozambique-1988",
+          "moment": {
+            "prayer": 5,
+            "photo": "church-gondola"
+          }
+        },
+        {
+          "text": "The civil war killed about a million people and drove some four million from their homes.",
+          "topics": [
+            "peace"
+          ],
+          "source": "wcc-mozambique"
+        },
+        {
+          "text": "Eduardo Mondlane, who founded the freedom movement Frelimo, was taught at a Swiss mission and belonged to the Presbyterian church.",
+          "source": "wcc-mozambique-presbyterian",
+          "moment": {
+            "prayer": 4,
+            "photo": "church-gondola"
+          }
+        },
+        {
+          "text": "Open Doors scored the pressure and violence Christians face in Mozambique at 69 out of 100 for 2026.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "open-doors-2026"
+        },
+        {
+          "text": "About eight in ten people lived on less than three dollars a day in 2022.",
+          "topics": [
+            "care"
+          ],
+          "source": "wb-poverty"
+        },
+        {
+          "text": "About 44 in 100 people in Mozambique are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For the north",
+          "text": "Pray for an end to the killing, and for the safe return of people who have been taken.",
+          "topics": [
+            "peace",
+            "persecution"
+          ]
+        },
+        {
+          "title": "For those who grieve",
+          "text": "Pray for families who lost someone in church days before Christmas. May God hold them close.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For people who have fled",
+          "text": "More than a million have left their homes. Pray for food, shelter and welcome.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For Christians and Muslims",
+          "text": "Most neighbours want to live in peace. Pray that nothing would turn them against each other.",
+          "topics": [
+            "neighbours"
+          ]
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for a government that protects people and treats everyone fairly.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For pastors and lay leaders",
+          "text": "Many care for several churches at once. Pray for strength and good teaching.",
+          "topics": [
+            "worship"
+          ]
+        },
+        {
+          "title": "For daily bread",
+          "text": "Storms and drought come often. Pray for farmers, and for the poorest families.",
+          "topics": [
+            "care"
+          ]
+        }
+      ]
+    }
+  }
+}

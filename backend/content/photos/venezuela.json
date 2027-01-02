@@ -10,7 +10,7 @@
     "languages": {
       "en": {
         "alt": "Huge crowd around a golden float in a procession",
-        "caption": "People at the procession of the Divina Pastora in Venezuela"
+        "caption": "People at the procession of the Divina Pastora in Barquisimeto"
       }
     }
   },
@@ -25,7 +25,127 @@
     "languages": {
       "en": {
         "alt": "Wide cathedral interior with stone arches",
-        "caption": "Inside the cathedral in Mérida"
+        "caption": "The nave of the cathedral in Mérida"
+      }
+    }
+  },
+  {
+    "file": "holy-wednesday-maracaibo",
+    "width": 1600,
+    "height": 1343,
+    "credit": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nazarene_of_the_Santa_B%C3%A1rbara_Church_in_procession_in_front_of_Maracaibo_Cathedral.jpg",
+    "languages": {
+      "en": {
+        "alt": "Statue carrying a cross above a crowd under trees",
+        "caption": "A Holy Wednesday procession in front of the cathedral in Maracaibo"
+      }
+    }
+  },
+  {
+    "file": "christmas-mass-chaguaramal",
+    "width": 1575,
+    "height": 1276,
+    "credit": "Wilfredo Rodríguez (Wilfredor) (cropped)",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Congregation_at_a_Christmas_Mass_inside_a_chapel_in_Chaguaramal,_Miranda,_Venezuela.jpg",
+    "languages": {
+      "en": {
+        "alt": "People stand in wooden pews before a small altar hung with white cloth",
+        "caption": "Christmas Mass in a chapel at Chaguaramal, December 2013"
+      }
+    }
+  },
+  {
+    "file": "basilica-chiquinquira",
+    "width": 1600,
+    "height": 1017,
+    "credit": "Rjcastillo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_Chiquinquir%C3%A1_I.JPG",
+    "languages": {
+      "en": {
+        "alt": "Yellow basilica with two domed towers on a wide square",
+        "caption": "The Basilica of Our Lady of Chiquinquirá in Maracaibo"
+      }
+    }
+  },
+  {
+    "file": "san-francisco-altar-maracaibo",
+    "width": 1600,
+    "height": 1138,
+    "credit": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_San_Francisco_de_As%C3%ADs,_Plaza_Baralt.jpg",
+    "languages": {
+      "en": {
+        "alt": "White church altar with a crucifix and orange flowers",
+        "caption": "The high altar of San Francisco de Asís church in Maracaibo"
+      }
+    }
+  },
+  {
+    "file": "san-benito-santa-rita",
+    "width": 1600,
+    "height": 1063,
+    "credit": "Rjcastillo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_San_Benito.jpg",
+    "languages": {
+      "en": {
+        "alt": "Blue church with a small bell tower",
+        "caption": "San Benito Church in Santa Rita"
+      }
+    }
+  },
+  {
+    "file": "san-rafael-el-mojan",
+    "width": 1600,
+    "height": 1166,
+    "credit": "Rjcastillo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_San_Rafael_Arcangel.jpg",
+    "languages": {
+      "en": {
+        "alt": "White church with two pointed towers",
+        "caption": "San Rafael Arcángel church in El Moján"
+      }
+    }
+  },
+  {
+    "file": "san-jose-maracaibo",
+    "width": 1600,
+    "height": 1319,
+    "credit": "Rjcastillo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_San_Jos%C3%A9_IV.jpg",
+    "languages": {
+      "en": {
+        "alt": "White stepped church with a cross among trees",
+        "caption": "San José church in Maracaibo"
+      }
+    }
+  },
+  {
+    "file": "basilica-del-valle-margarita",
+    "width": 1600,
+    "height": 1453,
+    "credit": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_Menor_de_Nuestra_Se%C3%B1ora_del_Valle,_Isla_Margarita.jpg",
+    "languages": {
+      "en": {
+        "alt": "Cream and gold church with two tall spires at dusk",
+        "caption": "The basilica of Our Lady of the Valley on Margarita Island"
       }
     }
   }

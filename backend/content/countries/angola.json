@@ -1,0 +1,360 @@
+{
+  "iso2": "AO",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 31100000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 93.0,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 93.0,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 91.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 0.2,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 0.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 39040039,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 44.1,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 71.5,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 40.7,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2023,
+      "value": 68.2,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 64.8,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Angola",
+      "other_names": [
+        "Angolan",
+        "Angolans"
+      ],
+      "headline": "Christian kings, a long war, and churches full again",
+      "summary": "About 93 in 100 Angolans are Christian. The faith reached this coast in 1491, when a Kongo king asked for missionaries. It has since lived through the slave trade, foreign rule and a long civil war.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "The Catholic Church is the largest: in 2010 about 57 in 100 Angolans were counted as Catholic. The Evangelical Congregational Church reports 950,000 members, and there are Baptist, Reformed and Pentecostal churches too.",
+          "sources": [
+            "pew-traditions",
+            "wcc-angola-congregational",
+            "wcc-angola"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians rose from about 21 million in 2010 to 31 million in 2020, as the whole country grew. By 2070 Angola is projected to have about 100 million.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "The civil war is over, but its marks remain. In April 2026 Pope Leo XIV called Angola a “beautiful yet wounded country”.",
+          "sources": [
+            "vatican-kilamba-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "About four in ten people lived on less than three dollars a day in 2018, in a country that is a major producer of oil.",
+          "sources": [
+            "wb-poverty",
+            "wcc-angola"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Churches have been rebuilt. The Congregational church lost most of its work in the countryside during the war. It now counts some 2,800 congregations.",
+          "sources": [
+            "wcc-angola-congregational"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "label": "1491",
+          "text": "Missionaries land at the mouth of the Congo river. The king of Kongo, who had asked for them, is baptised.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-luanda-1992"
+        },
+        {
+          "label": "1518",
+          "text": "Henrique, son of King Afonso I, becomes a bishop.",
+          "source": "dacb-afonso-1"
+        },
+        {
+          "label": "1526",
+          "text": "King Afonso makes rules to limit the slave trade.",
+          "topics": [
+            "peace"
+          ],
+          "source": "dacb-afonso-1"
+        },
+        {
+          "label": "1579",
+          "text": "Jesuit missionaries reach the kingdom of Ndongo, further south.",
+          "topics": [
+            "mission"
+          ],
+          "source": "dacb-barreira"
+        },
+        {
+          "label": "1599",
+          "text": "The shrine at Muxima is built by the Portuguese beside the Kwanza river.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vn-muxima-2026"
+        },
+        {
+          "label": "1656",
+          "text": "Queen Njinga makes peace with Portugal and brings Capuchin priests to her court.",
+          "topics": [
+            "peace"
+          ],
+          "source": "dacb-njinga"
+        },
+        {
+          "label": "1706",
+          "text": "Kimpa Vita, a young woman who preached a united Kongo, is burned as a heretic.",
+          "source": "dacb-kimpa-d"
+        },
+        {
+          "label": "1878",
+          "text": "British Baptists begin work in the north.",
+          "topics": [
+            "mission"
+          ],
+          "source": "wcc-angola-baptist"
+        },
+        {
+          "label": "1880",
+          "text": "Congregational missionaries from North America start work in the centre of the country.",
+          "topics": [
+            "mission"
+          ],
+          "source": "wcc-angola-congregational"
+        },
+        {
+          "label": "1961",
+          "text": "War for independence begins. Protestants in the north are severely persecuted, and most Baptists flee to Congo.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "wcc-angola-reformed"
+        },
+        {
+          "label": "1975",
+          "text": "Angola becomes independent. Civil war follows, and is thought to have cost about 1.5 million lives.",
+          "topics": [
+            "peace"
+          ],
+          "source": "wcc-angola"
+        },
+        {
+          "label": "1992",
+          "text": "Pope John Paul II comes to mark 500 years of the faith.",
+          "source": "vatican-luanda-1992"
+        },
+        {
+          "label": "2026",
+          "text": "Pope Leo XIV prays at Muxima, the first pope to go there.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vn-muxima-2026"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Angola had about 31 million Christians in 2020, up from about 21 million in 2010.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 93% of Angola’s people in 2020.",
+          "source": "pew-projections"
+        },
+        {
+          "text": "Angola is projected to have about 100 million Christians by 2070.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-projections"
+        },
+        {
+          "text": "The first missionaries came in 1491 because an African king, Nzinga a Nkuwu of Kongo, had asked for them.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-luanda-1992",
+          "moment": {
+            "prayer": 3,
+            "photo": "muxima-church-pilgrims"
+          }
+        },
+        {
+          "text": "King Afonso I of Kongo sent his son Henrique to study in Portugal. Henrique was made a bishop in 1518.",
+          "source": "dacb-afonso-1"
+        },
+        {
+          "text": "Most Baptists of the north lived as refugees in Congo from 1961 to 1974. They came home and began again.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "wcc-angola-baptist",
+          "moment": {
+            "prayer": 6,
+            "photo": "church-being-rebuilt-lepi"
+          }
+        },
+        {
+          "text": "During the civil war, churches worked together for peace across the lines that divided the country.",
+          "topics": [
+            "peace",
+            "unity"
+          ],
+          "source": "wcc-angola",
+          "moment": {
+            "prayer": 0,
+            "photo": "sagrada-familia-luanda"
+          }
+        },
+        {
+          "text": "The Evangelical Congregational Church reports 950,000 members in 2,800 congregations.",
+          "source": "wcc-angola-congregational",
+          "moment": {
+            "prayer": 5,
+            "photo": "church-evangelical-congregational-church"
+          }
+        },
+        {
+          "text": "Muxima means “heart” in the Kimbundu language. Pilgrims have prayed at its church beside the river for more than 400 years.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vn-muxima-2026",
+          "moment": {
+            "prayer": 1,
+            "photo": "muxima-church-pilgrims"
+          }
+        },
+        {
+          "text": "The Evangelical Reformed Church, in the north, reports 200,000 members. It has women among its pastors.",
+          "source": "wcc-angola-reformed"
+        },
+        {
+          "text": "More than four in ten people in Angola are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For peace that lasts",
+          "text": "Thank God that the long war is over. Pray for healing between neighbours who were once enemies.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For the young",
+          "text": "More than four in ten Angolans are children. Pray for schools, good teachers and a living faith."
+        },
+        {
+          "title": "For people in need",
+          "text": "Pray that Angola’s oil wealth would bring food, clean water and work to all.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For churches in the countryside",
+          "text": "Many were burned or emptied in the war. Pray for those who are still rebuilding.",
+          "topics": [
+            "worship"
+          ]
+        },
+        {
+          "title": "For unity",
+          "text": "Catholics, Protestants and newer churches live side by side. Pray that they would serve together.",
+          "topics": [
+            "unity"
+          ]
+        },
+        {
+          "title": "For pastors and catechists",
+          "text": "Pray for good training, honest lives and courage to speak for the poor.",
+          "topics": [
+            "mission"
+          ]
+        },
+        {
+          "title": "For the land",
+          "text": "Pray for farmers, for rain, and for safety where mines are still in the ground.",
+          "topics": [
+            "care"
+          ]
+        }
+      ]
+    }
+  }
+}

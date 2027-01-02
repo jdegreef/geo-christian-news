@@ -10,7 +10,142 @@
     "languages": {
       "en": {
         "alt": "People gathered at a glowing golden altar in a church",
-        "caption": "Inside San Luis Church in Otavalo, Ecuador"
+        "caption": "Inside San Luis Church in Otavalo"
+      }
+    }
+  },
+  {
+    "file": "sanctuary-biblian",
+    "width": 1600,
+    "height": 1013,
+    "credit": "Cayambe",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bibli%C3%A1n_Santuario_de_la_Virgen_del_Roc%C3%ADo_02.jpg",
+    "languages": {
+      "en": {
+        "alt": "Stone sanctuary with a pale blue spire on a wooded hillside above houses",
+        "caption": "The sanctuary of the Virgin of the Dew at Biblián"
+      }
+    }
+  },
+  {
+    "file": "san-blas-cuenca",
+    "width": 1600,
+    "height": 1102,
+    "credit": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Blas,_Cuenca_05.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church nave with carved columns and a patterned tile floor",
+        "caption": "Inside San Blas Church in Cuenca"
+      }
+    }
+  },
+  {
+    "file": "el-jordan-otavalo",
+    "width": 1600,
+    "height": 1137,
+    "credit": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_El_Jord%C3%A1n,_Otavalo_03.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church interior with white columns and a wooden ceiling",
+        "caption": "Inside El Jordán Church in Otavalo"
+      }
+    }
+  },
+  {
+    "file": "el-belen-quito",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Ranoutofusername",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_El_Bel%C3%A9n_000.jpg",
+    "languages": {
+      "en": {
+        "alt": "Plain white church with two small bell towers",
+        "caption": "El Belén Church in Quito"
+      }
+    }
+  },
+  {
+    "file": "san-antonio-canar",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_San_Antonio_de_Ca%C3%B1ar_03.jpg",
+    "languages": {
+      "en": {
+        "alt": "Modern church interior with sloping white pillars and a dark wooden altarpiece",
+        "caption": "Inside San Antonio Church in Cañar"
+      }
+    }
+  },
+  {
+    "file": "church-calderon",
+    "width": 1600,
+    "height": 1200,
+    "credit": "TupakAmaruIshkay",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_parroquia_Calder%C3%B3n,_Pichincha.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church interior with pale blue wooden beams and pillars",
+        "caption": "Inside the parish church of Calderón"
+      }
+    }
+  },
+  {
+    "file": "san-francisco-quito",
+    "width": 1600,
+    "height": 839,
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco,_Quito,_Ecuador,_2015-07-22,_DD_152.JPG",
+    "languages": {
+      "en": {
+        "alt": "Long white church and convent with two towers, under dark clouds",
+        "caption": "The church and convent of San Francisco in Quito"
+      }
+    }
+  },
+  {
+    "file": "cathedral-quito-ceiling",
+    "width": 1600,
+    "height": 1096,
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_de_Quito,_Quito,_Ecuador,_2015-07-22,_DD_72-74_HDR.JPG",
+    "languages": {
+      "en": {
+        "alt": "Carved wooden ceiling glowing red and gold above painted arches",
+        "caption": "The carved ceiling of Quito’s cathedral"
+      }
+    }
+  },
+  {
+    "file": "painting-la-compania-quito",
+    "width": 1600,
+    "height": 1080,
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_La_Compa%C3%B1%C3%ADa,_Quito,_Ecuador,_2015-07-22,_DD_146-148_HDR.JPG",
+    "languages": {
+      "en": {
+        "alt": "Large painting of Christ in glory above crowds of people",
+        "caption": "A painting in the church of La Compañía in Quito"
       }
     }
   }

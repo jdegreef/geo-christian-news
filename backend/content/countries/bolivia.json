@@ -1,0 +1,336 @@
+{
+  "iso2": "BO",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 10500000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 88.9,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 92.2,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 95.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 12581843,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 29.4,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 71.6,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 79.7,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2025,
+      "value": 95.6,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 68.7,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Bolivia",
+      "other_names": [
+        "Bolivian",
+        "Bolivians"
+      ],
+      "headline": "Mission towns, mountain shrines and churches led by Indigenous people",
+      "summary": "About 89 in 100 Bolivians are Christian. Most are Catholic, and about one in six is Protestant. Much of the church is Aymara, Quechua or from the peoples of the lowlands, and it prays and sings in many languages.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "In a 2014 survey, 77% of adults said they were Catholic and 16% Protestant. The largest Protestant churches include Adventists and the Christian Evangelical Union.",
+          "sources": [
+            "pew-latin-america-2014-report",
+            "wcc-bolivia"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The share of Christians fell from 95.7% in 2010 to 88.9% in 2020, as more people said they had no religion. Their number still rose, to about 10.5 million.",
+          "sources": [
+            "pew-composition"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "In 2026 protests blocked roads for more than 40 days, and food, fuel and oxygen ran short. The Catholic bishops welcomed the talks that ended them.",
+          "sources": [
+            "vn-bolivia-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Few young people are becoming priests, and distances are great, above all in the lowlands.",
+          "sources": [
+            "vn-bolivia-2025"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Indigenous Christians lead their own churches. The Lutheran church, entirely Indigenous, has 95 congregations. Methodists, most of them Aymara, run hospitals and schools.",
+          "sources": [
+            "wcc-bolivia-lutheran",
+            "wcc-bolivia-methodist"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "label": "1538",
+          "text": "Missionaries begin to teach the faith in what is now Bolivia.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-sucre-1988"
+        },
+        {
+          "label": "1682",
+          "text": "People of Mojos, led by their chief Francisco Yucu, are baptised at Loreto.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-trinidad-1988"
+        },
+        {
+          "label": "17th and 18th centuries",
+          "text": "Jesuits and local people build mission towns in Mojos and Chiquitos, with schools of art and craft.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vatican-trinidad-1988"
+        },
+        {
+          "label": "1825",
+          "text": "Bolivia becomes independent.",
+          "source": "wcc-bolivia"
+        },
+        {
+          "label": "1891",
+          "text": "A lay preacher opens the first Methodist Sunday school.",
+          "topics": [
+            "mission"
+          ],
+          "source": "wcc-bolivia-methodist"
+        },
+        {
+          "label": "1906",
+          "text": "The law now allows other forms of worship. Methodist missionaries arrive.",
+          "topics": [
+            "worship"
+          ],
+          "source": "wcc-bolivia-methodist"
+        },
+        {
+          "label": "1969",
+          "text": "The Methodist church becomes self-governing and chooses its first Bolivian bishop.",
+          "source": "wcc-bolivia-methodist"
+        },
+        {
+          "label": "1972",
+          "text": "Aymara and Quechua Lutherans form their own church, and the missionaries leave.",
+          "topics": [
+            "unity"
+          ],
+          "source": "wcc-bolivia-lutheran"
+        },
+        {
+          "label": "1988",
+          "text": "Pope John Paul II comes for 450 years of the faith.",
+          "source": "vatican-sucre-1988"
+        },
+        {
+          "label": "2006",
+          "text": "Bolivia gives its highest honour to the Methodist church, for its work in schools and health.",
+          "topics": [
+            "care"
+          ],
+          "source": "wcc-bolivia-methodist"
+        },
+        {
+          "label": "2015",
+          "text": "Pope Francis asks pardon in Santa Cruz for the church’s sins against Indigenous peoples.",
+          "topics": [
+            "peace"
+          ],
+          "source": "vatican-bolivia-2015"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Bolivia had about 10.5 million Christians in 2020, up from about 9.7 million in 2010.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 88.9% of Bolivia’s people in 2020.",
+          "source": "pew-projections"
+        },
+        {
+          "text": "Christians are projected to be 92.2% of the population by 2070, a larger share than today.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-projections"
+        },
+        {
+          "text": "The Lutheran church of Bolivia is made up entirely of Indigenous people. It is the largest Indigenous Lutheran church in the Americas.",
+          "topics": [
+            "unity"
+          ],
+          "source": "wcc-bolivia-lutheran",
+          "moment": {
+            "prayer": 1,
+            "photo": "church-collpani"
+          }
+        },
+        {
+          "text": "Old mission churches still stand in the lowlands, built by local craftsmen in the time of the Jesuits.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vatican-trinidad-1988",
+          "moment": {
+            "prayer": 3,
+            "photo": "moxos-mission-church"
+          }
+        },
+        {
+          "text": "Until 1906 the law did not allow Protestants to worship freely in Bolivia.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "wcc-bolivia-methodist"
+        },
+        {
+          "text": "In 1982 Quechua church leaders from Bolivia, Peru and Ecuador met for four days. They talked about worshipping God in their own culture.",
+          "topics": [
+            "worship",
+            "unity"
+          ],
+          "source": "ct-quechua-1982",
+          "moment": {
+            "prayer": 0,
+            "photo": "church-collpani"
+          }
+        },
+        {
+          "text": "The Methodist church, with about 9,000 members, runs two hospitals, five health centres and 16 centres of education.",
+          "topics": [
+            "care"
+          ],
+          "source": "wcc-bolivia-methodist",
+          "moment": {
+            "prayer": 4,
+            "photo": "methodist-chapel-el-salvador"
+          }
+        },
+        {
+          "text": "In 2015 Pope Francis said in Bolivia that “grave sins were committed against the native peoples of America in the name of God”.",
+          "topics": [
+            "peace"
+          ],
+          "source": "vatican-bolivia-2015",
+          "moment": {
+            "prayer": 1,
+            "photo": "cathedral-la-paz-nave"
+          }
+        },
+        {
+          "text": "About seven in ten people in Bolivia live in towns and cities.",
+          "source": "wb-urban"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For calm and fair leaders",
+          "text": "Protests and shortages have worn people out. Pray for honest talks and daily bread.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For Indigenous churches",
+          "text": "Pray for Aymara, Quechua and Guaraní Christians, and for the Bible in every home and language.",
+          "topics": [
+            "bible",
+            "worship"
+          ]
+        },
+        {
+          "title": "For miners",
+          "text": "Pray for safety, fair pay and good health for those who work underground, and for their families.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For the lowlands",
+          "text": "Pray for forest peoples, for an end to great fires, and for priests and pastors who travel far.",
+          "topics": [
+            "neighbours"
+          ]
+        },
+        {
+          "title": "For the sick",
+          "text": "Medicine has been hard to find. Pray for hospitals, and for people living with HIV.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For those who serve children",
+          "text": "Pray for church schools, and for children who have to work.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For unity",
+          "text": "Pray that Catholics and evangelicals would trust each other and work together.",
+          "topics": [
+            "unity"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -26,6 +26,22 @@
     }
   ],
   "countries": {
+    "angola": {
+      "government": 1,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 1,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 1,
+        "hostility": 0
+      }
+    },
     "argentina": {
       "government": 1,
       "society": 1,
@@ -74,6 +90,22 @@
         "hostility": 0
       }
     },
+    "bolivia": {
+      "government": 0,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
     "brazil": {
       "government": 0,
       "society": 2,
@@ -88,6 +120,22 @@
         "registration": 1,
         "bans": 0,
         "hostility": 1
+      }
+    },
+    "burundi": {
+      "government": 1,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
       }
     },
     "cameroon": {
@@ -170,6 +218,22 @@
         "hostility": 0
       }
     },
+    "dominican-republic": {
+      "government": 0,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 1,
+        "worship": 0,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
     "dr-congo": {
       "government": 1,
       "society": 2,
@@ -182,6 +246,22 @@
         "changing": 0,
         "missionaries": 0,
         "registration": 2,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "ecuador": {
+      "government": 0,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 1,
         "bans": 0,
         "hostility": 0
       }
@@ -362,6 +442,22 @@
         "hostility": 0
       }
     },
+    "honduras": {
+      "government": 0,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 1,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
     "india": {
       "government": 2,
       "society": 3,
@@ -438,6 +534,22 @@
         "changing": 0,
         "missionaries": 1,
         "registration": 3,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "ivory-coast": {
+      "government": 0,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 2,
         "bans": 0,
         "hostility": 0
       }
@@ -568,6 +680,22 @@
         "registration": 2,
         "bans": 0,
         "hostility": 1
+      }
+    },
+    "mozambique": {
+      "government": 1,
+      "society": 2,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 2,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 0,
+        "registration": 1,
+        "bans": 1,
+        "hostility": 0
       }
     },
     "namibia": {
@@ -999,6 +1127,38 @@
         "missionaries": 0,
         "registration": 1,
         "bans": 0,
+        "hostility": 0
+      }
+    },
+    "venezuela": {
+      "government": 1,
+      "society": 0,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 1,
+        "preaching": 0,
+        "sharing": 0,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 2,
+        "bans": 0,
+        "hostility": 0
+      }
+    },
+    "vietnam": {
+      "government": 3,
+      "society": 1,
+      "answers": {
+        "constitution": 0,
+        "favoured": 0,
+        "worship": 3,
+        "preaching": 2,
+        "sharing": 2,
+        "changing": 0,
+        "missionaries": 1,
+        "registration": 3,
+        "bans": 1,
         "hostility": 0
       }
     },

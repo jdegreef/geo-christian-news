@@ -1,0 +1,367 @@
+{
+  "iso2": "CI",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 13000000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 44.9,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 38.3,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 40.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2010,
+      "value": 43.7,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "muslim_share",
+      "year": 2020,
+      "value": 46.3,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 32711547,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 40.5,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 54.5,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 41.4,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2021,
+      "value": 50,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 62.1,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Ivory Coast",
+      "other_names": [
+        "Côte d’Ivoire",
+        "Cote d’Ivoire",
+        "Ivorian",
+        "Ivorians"
+      ],
+      "headline": "Where one man with a cross walked the coast, and whole villages followed",
+      "summary": "About 45 in 100 people in Ivory Coast are Christian, and about 46 in 100 are Muslim. In 1913 a prophet from Liberia walked along the coast, and more than 100,000 people were baptised. Today churches ask above all for peace.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Catholics, Methodists, the Harrist Church and many evangelical and Pentecostal churches live side by side. The United Methodist Church reports about a million members.",
+          "sources": [
+            "wcc-ivory-coast-methodist",
+            "dacb-harris"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The share of Christians rose from 40.8% in 2010 to 44.9% in 2020, and their number from about 9 million to 13 million. By 2070 it is projected to be 38%, as the Muslim population grows faster.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Elections have brought violence before, above all in 2010. Before the vote of 2025 the Catholic bishops pleaded: “No more war! No more deaths!”",
+          "sources": [
+            "vn-ivory-coast-2025"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "About one in five people lived on less than three dollars a day in 2021, and half of adults could not read.",
+          "sources": [
+            "wb-poverty",
+            "wb-literacy"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Worship is full of life. About 75,000 people came to Yamoussoukro in November 2024 to mark 50 years of the Catholic charismatic renewal.",
+          "sources": [
+            "vn-ivory-coast-charismatic"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "label": "1895",
+          "text": "French Catholic missionaries land at Grand-Bassam.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-ivory-coast-1995"
+        },
+        {
+          "label": "1913",
+          "text": "William Wadé Harris, a prophet from Liberia, crosses into Ivory Coast with a cross, a Bible and a bowl.",
+          "topics": [
+            "mission"
+          ],
+          "source": "dacb-harris"
+        },
+        {
+          "label": "1914",
+          "text": "By the end of his walk more than 100,000 people have been baptised.",
+          "topics": [
+            "growth"
+          ],
+          "source": "dacb-harris"
+        },
+        {
+          "label": "1915",
+          "text": "The French rulers beat Harris and send him out of the country.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "dacb-harris"
+        },
+        {
+          "label": "1924",
+          "text": "British Methodists arrive, and find that Harris’s people have been waiting for them.",
+          "topics": [
+            "mission"
+          ],
+          "source": "dacb-harris"
+        },
+        {
+          "label": "Mid-20th century",
+          "text": "Bernard Yago becomes the first local bishop. He will lead the church in Abidjan for 34 years.",
+          "source": "vatican-ivory-coast-1995"
+        },
+        {
+          "label": "1985",
+          "text": "The Methodist church becomes self-governing.",
+          "source": "wcc-ivory-coast-methodist"
+        },
+        {
+          "label": "1985",
+          "text": "John Paul II consecrates the new cathedral of Abidjan. He had blessed its first stone in 1980.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vatican-abidjan-1985"
+        },
+        {
+          "label": "1990",
+          "text": "John Paul II dedicates the basilica of Our Lady of Peace at Yamoussoukro.",
+          "topics": [
+            "worship",
+            "peace"
+          ],
+          "source": "vn-yamoussoukro"
+        },
+        {
+          "label": "2001",
+          "text": "The Methodists decide to join the United Methodist Church, a worldwide family.",
+          "topics": [
+            "unity"
+          ],
+          "source": "wcc-ivory-coast-methodist"
+        },
+        {
+          "label": "2010",
+          "text": "An election ends in violence.",
+          "topics": [
+            "peace"
+          ],
+          "source": "vn-ivory-coast-2025"
+        },
+        {
+          "label": "2025",
+          "text": "Before another election, bishops call for honest politics and no more deaths.",
+          "topics": [
+            "peace"
+          ],
+          "source": "vn-ivory-coast-2025"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Ivory Coast had about 13 million Christians in 2020, up from about 9 million in 2010.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "In 2020 Christians were 44.9% of the people and Muslims 46.3%. The two are almost equal.",
+          "topics": [
+            "neighbours"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "William Wadé Harris baptised more than 100,000 people in about 18 months. Catholic missionaries had won some 2,000 in more than 15 years.",
+          "topics": [
+            "mission",
+            "growth"
+          ],
+          "source": "dacb-harris",
+          "moment": {
+            "prayer": 6,
+            "photo": "baptist-music-group-abidjan"
+          }
+        },
+        {
+          "text": "Harris told people to worship in their own languages, with their own music and dance.",
+          "topics": [
+            "worship"
+          ],
+          "source": "dacb-harris",
+          "moment": {
+            "prayer": 4,
+            "photo": "baptist-music-group-abidjan"
+          }
+        },
+        {
+          "text": "Harris told people to wait for teachers with the Bible. The Methodists who came in 1924 wrote down more than 32,000 names in 16 months.",
+          "topics": [
+            "bible"
+          ],
+          "source": "dacb-harris",
+          "moment": {
+            "prayer": 3,
+            "photo": "methodist-church-cocody"
+          }
+        },
+        {
+          "text": "The United Methodist Church of Ivory Coast reports about 1,018,000 members in 850 congregations. It runs 46 primary schools and a hospital.",
+          "topics": [
+            "care"
+          ],
+          "source": "wcc-ivory-coast-methodist",
+          "moment": {
+            "prayer": 5,
+            "photo": "methodist-church-cocody"
+          }
+        },
+        {
+          "text": "The basilica at Yamoussoukro can hold about 18,000 people. It is dedicated to Our Lady of Peace.",
+          "topics": [
+            "worship",
+            "peace"
+          ],
+          "source": "vn-yamoussoukro",
+          "moment": {
+            "prayer": 1,
+            "photo": "basilica"
+          }
+        },
+        {
+          "text": "In October 2023 Catholics prayed for the whole country on one day at four shrines. They asked for peace, brotherhood and reconciliation.",
+          "topics": [
+            "peace"
+          ],
+          "source": "vn-ivory-coast-2023",
+          "moment": {
+            "prayer": 0,
+            "photo": "saint-pauls-cathedral-abidjan"
+          }
+        },
+        {
+          "text": "Christians are projected to be 38.3% of Ivory Coast’s people by 2070.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-projections"
+        },
+        {
+          "text": "About four in ten people in Ivory Coast are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For peace",
+          "text": "Pray that elections would be fair, and that no one would die because of politics again.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For Muslims and Christians",
+          "text": "Most families know both. Pray that friendship would be stronger than rumour.",
+          "topics": [
+            "neighbours"
+          ]
+        },
+        {
+          "title": "For cocoa farmers",
+          "text": "Pray for fair prices, and for children to be in school and not at work in the fields.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For teachers",
+          "text": "Church schools teach many thousands of children. Pray for wisdom, patience and good pay.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For churches",
+          "text": "Thank God for lively worship. Pray for deep teaching and honest leaders.",
+          "topics": [
+            "worship"
+          ]
+        },
+        {
+          "title": "For unity",
+          "text": "Catholics, Methodists, Harrists and Pentecostals share one Lord. Pray that they would act like one family.",
+          "topics": [
+            "unity"
+          ]
+        },
+        {
+          "title": "For the young",
+          "text": "About four in ten people are children. Pray for work, hope and faith."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "iso2": "HN",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 9000000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 88.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 88.6,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 90.1,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 11005850,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 30.3,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 59.3,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 58.6,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2024,
+      "value": 88.2,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 73.0,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Honduras",
+      "other_names": [
+        "Honduran",
+        "Hondurans"
+      ],
+      "headline": "Farmers who preach, and a church changing fast",
+      "summary": "About 88 in 100 Hondurans are Christian. Catholics were once almost everyone. Today there are about as many evangelicals as Catholics. Both have faced years of violence, storms and poverty.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "In a 2014 survey, 46% of adults said they were Catholic and 41% Protestant. A later survey found evangelicals ahead, at 43% to 38%.",
+          "sources": [
+            "pew-latin-america-2014-report",
+            "ef-honduras"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians rose from about 7.5 million in 2010 to 9 million in 2020. Their share slipped from 90.1% to 88.5%.",
+          "sources": [
+            "pew-composition"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Gangs and killings have touched many families. In 2023 the Catholic bishops said that the country’s plans for safety were not working.",
+          "sources": [
+            "vn-honduras-2023"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Defending land and rivers can be deadly. Juan Antonio López, a lay church leader, was shot as he left Mass in September 2024.",
+          "sources": [
+            "vn-honduras-lopez"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Ordinary believers lead. More than 10,000 “Delegates of the Word” serve places without a priest, in Honduras and nearby countries. In 2014 more than four in ten Protestants helped in their church beyond Sunday worship.",
+          "sources": [
+            "vatican-synod-plante",
+            "pew-latin-america-practice"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "label": "1747",
+          "text": "Farm workers find a tiny statue of Mary at Suyapa. She is now honoured as patron of Honduras.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vn-suyapa-2026"
+        },
+        {
+          "label": "1910",
+          "text": "About 97% of Hondurans are Catholic.",
+          "source": "pew-latin-america-2014-report"
+        },
+        {
+          "label": "1930",
+          "text": "The Moravian Church begins work in La Mosquitia, the forest country of the north-east.",
+          "topics": [
+            "mission"
+          ],
+          "source": "moravian-honduras"
+        },
+        {
+          "label": "1966",
+          "text": "A bishop sends 17 farmers to lead Holy Week in villages without a priest. They are the first Delegates of the Word.",
+          "topics": [
+            "mission",
+            "bible"
+          ],
+          "source": "vatican-synod-plante"
+        },
+        {
+          "label": "1970",
+          "text": "Catholics are still about 94% of the people. A great change is about to begin.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-latin-america-2014-report"
+        },
+        {
+          "label": "1981",
+          "text": "Evangelical pastors of different churches form an alliance in the capital.",
+          "topics": [
+            "unity"
+          ],
+          "source": "ct-honduras-1982"
+        },
+        {
+          "label": "1983",
+          "text": "Pope John Paul II visits Suyapa, and meets Delegates of the Word in San Pedro Sula.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-honduras-1983"
+        },
+        {
+          "label": "2014",
+          "text": "A survey finds 46% of adults Catholic and 41% Protestant.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-latin-america-2014-report"
+        },
+        {
+          "label": "2020",
+          "text": "Two hurricanes strike within two weeks. Churches open their doors as shelters.",
+          "topics": [
+            "care"
+          ],
+          "source": "wcc-hurricanes-2020"
+        },
+        {
+          "label": "2023",
+          "text": "Bishops ask for a new approach to violence.",
+          "topics": [
+            "peace"
+          ],
+          "source": "vn-honduras-2023"
+        },
+        {
+          "label": "2024",
+          "text": "Juan Antonio López, who spoke up for rivers and forests, is killed after Mass.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "vn-honduras-lopez"
+        },
+        {
+          "label": "2026",
+          "text": "Pope Leo XIV asks the church in Honduras to teach peace and defend human dignity.",
+          "topics": [
+            "peace"
+          ],
+          "source": "vn-honduras-2026"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Honduras had about 9 million Christians in 2020, up from about 7.5 million in 2010.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 88.5% of Honduras’s people in 2020.",
+          "source": "pew-projections"
+        },
+        {
+          "text": "The Catholic share of Honduras fell by 47 points between 1970 and 2014. That was the biggest fall of any country surveyed in Latin America.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-latin-america-2014-report",
+          "moment": {
+            "prayer": 4,
+            "photo": "good-friday-carpets-tegucigalpa"
+          }
+        },
+        {
+          "text": "About 78% of adults in Honduras said in 2014 that they prayed every day.",
+          "topics": [
+            "worship"
+          ],
+          "source": "pew-latin-america-practice"
+        },
+        {
+          "text": "In 1966 a bishop trained 17 farmers to lead worship where there was no priest. By 2008 there were more than 10,000 such leaders in the region.",
+          "topics": [
+            "mission",
+            "bible"
+          ],
+          "source": "vatican-synod-plante",
+          "moment": {
+            "prayer": 3,
+            "photo": "church-ojojona"
+          }
+        },
+        {
+          "text": "The Delegates of the Word are not paid. In the Diocese of Choluteca all the young priests in 2008 had once been delegates.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-synod-plante",
+          "moment": {
+            "prayer": 3,
+            "photo": "catholic-mass-santa-lucia"
+          }
+        },
+        {
+          "text": "The statue of Our Lady of Suyapa is tiny. The farm workers who found it thought at first that it was a stone.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vn-suyapa-2026",
+          "moment": {
+            "prayer": 0,
+            "photo": "cathedral-tegucigalpa-christmas"
+          }
+        },
+        {
+          "text": "Before Hurricane Iota in November 2020, 63,500 people were moved to safety in the north. Churches became shelters and gave food and comfort.",
+          "topics": [
+            "care"
+          ],
+          "source": "wcc-hurricanes-2020",
+          "moment": {
+            "prayer": 6,
+            "photo": "cathedral-santa-rosa-de-copan"
+          }
+        },
+        {
+          "text": "The Garifuna are a people of African descent. Sister Suyapa Cacho, a Honduran nun, helps them to worship in ways that are their own.",
+          "topics": [
+            "worship",
+            "neighbours"
+          ],
+          "source": "vn-garifuna"
+        },
+        {
+          "text": "When Moravians came to La Mosquitia in 1930, it had no schools or health care. The clinic they opened at Ahuas in 1946 still serves the region.",
+          "topics": [
+            "care",
+            "mission"
+          ],
+          "source": "moravian-honduras"
+        },
+        {
+          "text": "About three in ten people in Honduras are under 15.",
+          "source": "wb-children"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For safety at home",
+          "text": "Pray for families who live in fear of gangs, and for young men to choose another life.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For those who defend land and water",
+          "text": "Pray for courage and protection, and for justice for those who have been killed.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For people on the road",
+          "text": "Many leave Honduras to look for work or safety. Pray for travellers and the families they leave.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For lay leaders",
+          "text": "Thank God for farmers and workers who teach the Bible. Pray for strength and wisdom.",
+          "topics": [
+            "mission",
+            "bible"
+          ]
+        },
+        {
+          "title": "For Catholics and evangelicals",
+          "text": "There are now about as many of each. Pray for respect, friendship and shared work.",
+          "topics": [
+            "unity"
+          ]
+        },
+        {
+          "title": "For Garifuna, Lenca and Miskito Christians",
+          "text": "Pray that they would worship in their own languages, and keep their land.",
+          "topics": [
+            "neighbours",
+            "worship"
+          ]
+        },
+        {
+          "title": "For those hurt by storms",
+          "text": "Pray for strong homes, good harvests and help that arrives in time.",
+          "topics": [
+            "care"
+          ]
+        }
+      ]
+    }
+  }
+}

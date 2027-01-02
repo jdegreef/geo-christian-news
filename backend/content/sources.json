@@ -11896,5 +11896,629 @@
     "publisher": "Yale University Art Gallery",
     "url": "https://duraeuropos.artgallery.yale.edu/christian-building",
     "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-angola": {
+    "title": "Angola",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/angola",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-angola-baptist": {
+    "title": "Evangelical Baptist Church in Angola",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-baptist-church-in-angola",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-angola-congregational": {
+    "title": "Evangelical Congregational Church in Angola",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-congregational-church-in-angola",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-angola-reformed": {
+    "title": "Evangelical Reformed Church of Angola",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-reformed-church-of-angola",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-chipenda": {
+    "title": "WCC celebrates life of African ecumenist Rev. Dr Jose Belo Chipenda",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/wcc-celebrates-life-of-african-ecumenist-rev-dr-jose-belo-chipenda",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-luanda-1992": {
+    "title": "Homily in Luanda, in Portuguese (John Paul II, 1992)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/pt/homilies/1992/documents/hf_jp-ii_hom_19920607_luanda-angola.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-kilamba-2026": {
+    "title": "Homily at Kilamba, Angola (Leo XIV, April 2026)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20260419-angola-messa-kilamba.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-muxima-2026": {
+    "title": "Rosary at the shrine of Mamã Muxima (Leo XIV, April 2026)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/leo-xiv/en/speeches/2026/april/documents/20260419-angola-rosario-muxima.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-muxima-2026": {
+    "title": "Pope Leo’s historic visit reinforces Mama Muxima as a shrine (April 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2026-04/pope-leo-s-historic-visit-reinforces-mama-muxima-as-a-shrine-of.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "dacb-njinga": {
+    "title": "Queen Njinga",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/angola/njinga/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-barreira": {
+    "title": "Balthazar Barreira",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/angola/barreira-balthazar/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-clarke": {
+    "title": "Minnehaha Clarke",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/angola/clarke-minnehaha/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-buta": {
+    "title": "Frederico Buta",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/angola/buta-frederico/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-afonso-1": {
+    "title": "Afonso I, an earlier biography",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/congo/afonso1/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-mozambique": {
+    "title": "Mozambique",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/mozambique",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-mozambique-presbyterian": {
+    "title": "Presbyterian Church of Mozambique",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/presbyterian-church-of-mozambique",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-mozambique-2026": {
+    "title": "WCC condemns attack on Christians in Mozambique (December 2026)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/wcc-condemns-attack-on-christians-in-mozambique",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-mozambique-1988": {
+    "title": "Address to the bishops of Mozambique, in Portuguese (John Paul II, 1988)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/pt/speeches/1988/september/documents/hf_jp-ii_spe_19880918_vescovi-mozambico.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-mozambique-accords": {
+    "title": "Mozambique: 29 years after the peace accords that ended the civil war (October 2021)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2021-10/mozambique-29-years-after-the-peace-accords-that-ended-the-civi.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-cabo-delgado-2025": {
+    "title": "Cabo Delgado: eight years of violence, in Italian (October 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/it/mondo/news/2025-10/mozambico-cabo-delgado-otto-anni-violenze.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-cabo-delgado-2026": {
+    "title": "Archbishop demands end to killing in Cabo Delgado (December 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/world/news/2026-12/bishops-demands-end-to-killing-in-cabo-delgado.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "dacb-mashaba": {
+    "title": "Robert Mashaba",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/mozambique/mashaba-robert/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-mondlane": {
+    "title": "Eduardo Mondlane",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/mozambique/mondlane-eduardo/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-junod": {
+    "title": "Henri-Alexandre Junod",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/mozambique/junod-henrialex/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-burundi": {
+    "title": "Burundi",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/burundi",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-burundi-anglican": {
+    "title": "Anglican Church of Burundi",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/anglican-church-of-burundi",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-burundi-125": {
+    "title": "Church in Burundi celebrates 125 years of evangelisation (August 2023)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2023-08/church-in-burundi-celebrates-125-years-of-evangelisation.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-burundi-priests": {
+    "title": "Burundi marks 100 years of its first priests, in French (December 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/fr/eglise/news/2025-12/burundi-celebrations-des-100-ans-1eres-ordinations-autochtones.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-burundi-congress": {
+    "title": "Burundi: soul-searching and renewed hope at priestly congress (August 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2025-08/burundi-soul-searching-and-renewed-hope-at-priestly-congress-in.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-burundi-2024": {
+    "title": "Burundi: bishops call for peace and respect for freedoms, in French (April 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/fr/eglise/news/2024-04/burundi-les-eveques-en-appellent-a-la-paix-et-au-respect-des-li.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-gitega-1990": {
+    "title": "Address to lay people in Gitega, in French (John Paul II, 1990)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/fr/speeches/1990/september/documents/hf_jp-ii_spe_19900906_laici-burundi.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "dacb-buta-martyrs": {
+    "title": "The martyrs of Buta",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/burundi/martyrs-burundi/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-ruhuna": {
+    "title": "Joachim Ruhuna",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/burundi/ruhuna-joachim/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-kayoya": {
+    "title": "Michel Kayoya",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/burundi/kayoya-michel/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-guillebaud": {
+    "title": "Rosemary Guillebaud",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/burundi/guillebaud-rosemary/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-ndaruhutse": {
+    "title": "David Ndaruhutse",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/burundi/ndaruhutse-david/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "pew-latin-america-2014-report": {
+    "title": "Religion in Latin America, full report (November 2014)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2014/11/Religion-in-Latin-America-11-12-PM-full-PDF.pdf",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "pew-latin-america-practice": {
+    "title": "Religion in Latin America: religious commitment and practice (November 2014)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2014/11/13/chapter-2-religious-commitment-and-practice/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "vatican-venezuela-1985": {
+    "title": "Address to the bishops of Venezuela, in Spanish (John Paul II, 1985)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1985/january/documents/hf_jp-ii_spe_19850126_vescovi-venezuela.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-venezuela-1996": {
+    "title": "Arrival in Venezuela, in Spanish (John Paul II, 1996)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1996/february/documents/hf_jp-ii_spe_19960209_welcome-venezuela.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-venezuela-saints": {
+    "title": "Thanksgiving for Venezuela’s first saints (October 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2025-10/parolin-homily-venezuela-canonizations-thanksgiving.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-venezuela-saints-letter": {
+    "title": "Venezuelan bishops call for reconciliation as they celebrate their first saints, in Spanish (October 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/iglesia/news/2025-10/carta-pastoral-obispos-venezuela-canonizacion-hernandez-rendiles.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-venezuela-2026": {
+    "title": "Church in Venezuela calls for restoration of democracy (February 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-02/venezuela-bishops-statement-hope-solidarity-politics-economics.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "ct-venezuela-2019": {
+    "title": "Venezuela’s turmoil and its Protestants, a podcast with a transcript (2019)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/podcasts/quick-to-listen/venezuela-turmoil-protestants-evangelicos-maduro-guaido/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cdi-venezuela-2026": {
+    "title": "Churches in Venezuela call for prayer, calm and hope (January 2026)",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/churches-in-venezuela-call-for-prayer-calm-and-hope-amid-the-countrys-situation",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "cdi-venezuela-earthquake": {
+    "title": "World Vision brings Christmas joy to children displaced by earthquakes (December 2026)",
+    "publisher": "Christian Daily International",
+    "url": "https://www.christiandaily.com/news/world-vision-brings-christmas-joy-to-venezuelan-children-displaced-by-earthquakes",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-quito-1985": {
+    "title": "Homily in Quito for 450 years of the faith, in Spanish (John Paul II, 1985)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1985/documents/hf_jp-ii_hom_19850130_evangelizzazione.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-quito-cathedral-1985": {
+    "title": "Address in Quito cathedral, in Spanish (John Paul II, 1985)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1985/january/documents/hf_jp-ii_spe_19850129_cattedrale-quito.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-latacunga-1985": {
+    "title": "Meeting with Indigenous peoples at Latacunga, in Spanish (John Paul II, 1985)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1985/january/documents/hf_jp-ii_spe_19850131_indigeni.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-mercedes-molina": {
+    "title": "Beatification of Mercedes de Jesús Molina, in Spanish (John Paul II, 1985)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1985/documents/hf_jp-ii_hom_19850201_mercedes-molina.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-voto-nacional-1985": {
+    "title": "Address in the Basilica of the National Vow, in Spanish (John Paul II, 1985)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1985/january/documents/hf_jp-ii_spe_19850130_voto-nacional.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "ch-waorani": {
+    "title": "Martyrs to the Spear, on the five missionaries of 1956 (2006)",
+    "publisher": "Christian History",
+    "url": "https://www.christianitytoday.com/history/issues/issue-89/martyrs-to-spear.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-padilla": {
+    "title": "Died: C. René Padilla, father of integral mission (April 2021)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/news/2021/april/rene-padilla-died-integral-mission-latin-american-theology.html",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-quechua-1982": {
+    "title": "The gospel spreads among descendants of the Incas (October 1982)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1982/10/gospel-spreads-among-descendants-of-incas/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-ecuador-2024": {
+    "title": "Ecuadorian bishops appeal for unity amid gang violence (January 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2024-01/ecuadorian-bishops-appeal-for-unity-amid-gang-violence-upsurge.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-ecuador-2026": {
+    "title": "Church in Ecuador delivers aid as heavy rain and floods continue (November 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/church/news/2026-11/church-in-ecuador-offers-aid-heavy-rainfall-floods-continue.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-bolivia": {
+    "title": "Bolivia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/countries/bolivia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-bolivia-lutheran": {
+    "title": "Bolivian Evangelical Lutheran Church",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/bolivian-evangelical-lutheran-church",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-bolivia-methodist": {
+    "title": "Evangelical Methodist Church in Bolivia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/evangelical-methodist-church-in-bolivia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-bolivia-hiv": {
+    "title": "WCC sees fruits of HIV treatment work in Bolivia",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/wcc-sees-fruits-of-hiv-treatment-work-in-bolivia",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-sucre-1988": {
+    "title": "Homily in Sucre for 450 years of the faith, in Spanish (John Paul II, 1988)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1988/documents/hf_jp-ii_hom_19880512_sucre.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-trinidad-1988": {
+    "title": "Homily in Trinidad, Bolivia, in Spanish (John Paul II, 1988)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1988/documents/hf_jp-ii_hom_19880514_trinidad.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-bolivia-2015": {
+    "title": "Address to popular movements in Santa Cruz (Francis, 2015)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2015/july/documents/papa-francesco_20150709_bolivia-movimenti-popolari.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-bolivia-2025": {
+    "title": "Bolivia’s bishops on a church on the way, in Spanish (September 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/iglesia/news/2025-09/obispos-de-bolivia-hemos-presentado-al-papa-la-realidad-de-una.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-bolivia-2026": {
+    "title": "Bolivia: bishops hopeful after talks begin, in Spanish (June 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/iglesia/news/2026-06/bolivia-obispos-infunden-esperanza-tras-el-dialogo-entre-el-gob.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "wcc-ivory-coast-methodist": {
+    "title": "United Methodist Church of Ivory Coast",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/member-churches/united-methodist-church-of-ivory-coast",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-ivory-coast-1995": {
+    "title": "Ordination of the nuncio to Ivory Coast, in Italian (1995)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/roman_curia/secretariat_state/documents/rc_seg-st_19950429_ordinaz-ventura_it.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-abidjan-1985": {
+    "title": "Homily at the consecration of Abidjan cathedral, in French (John Paul II, 1985)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/fr/homilies/1985/documents/hf_jp-ii_hom_19850810_cattedrale-abidjan.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-yamoussoukro-1990": {
+    "title": "Homily at the basilica in Yamoussoukro, in French (John Paul II, 1990)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/fr/homilies/1990/documents/hf_jp-ii_hom_19900910_yamoussoukro.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-yamoussoukro": {
+    "title": "Thirty years of the basilica of Yamoussoukro, in Italian (September 2020)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/it/chiesa/news/2020-09/costa-avorio-basilica-yamoussoukro.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-ivory-coast-charismatic": {
+    "title": "Ivory Coast: Catholic charismatic renewal marks 50 years, in French (December 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/fr/eglise/news/2024-12/cote-d-ivoire-cloture-du-jubile-d-or-du-renouveau-charismatique.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-ivory-coast-2025": {
+    "title": "Bishops call for free and fair elections in Côte d’Ivoire (March 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2025-03/bishops-call-for-free-and-fair-elections-in-cote-d-ivoire.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-ivory-coast-2023": {
+    "title": "Côte d’Ivoire: church reconsecrates country to the Virgin Mary (October 2023)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/africa/news/2023-10/cote-d-ivoire-church-reconsecrates-country-to-the-virgin-mary.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-honduras-1983": {
+    "title": "Homily in San Pedro Sula, in Spanish (John Paul II, 1983)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1983/documents/hf_jp-ii_hom_19830308_san-pedro-sula.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-synod-plante": {
+    "title": "Synod of Bishops 2008: Bishop Guido Plante on the Delegates of the Word",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/news_services/press/sinodo/documents/bollettino_22_xii-ordinaria-2008/02_inglese/b16_02.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-suyapa-2026": {
+    "title": "279 years since the finding of Our Lady of Suyapa, in Spanish (February 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/iglesia/news/2026-02/celebrando-279-aniversario-hallazgo-virgen-suyapa-honduras.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-honduras-2023": {
+    "title": "Honduras: bishops ask for a new approach to violence, in Spanish (June 2023)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/iglesia/news/2023-06/violencia-honduras-comunicado-obispos-cambio-estrategias.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-honduras-lopez": {
+    "title": "Pope mourns Juan Antonio López, in Spanish (September 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/papa/news/2024-09/papa-francisco-angelus-honduras-pesame-muerte-lopez-activista.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-honduras-2026": {
+    "title": "Pope Leo asks the church in Honduras to teach peace, in Spanish (October 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/papa/news/2026-10/leon-xiv-iglesia-hondurena-educar-paz-dignidad-humana-ad-limina.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-garifuna": {
+    "title": "Sister Suyapa Cacho on ministry with Garifuna people, in Spanish (October 2021)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/iglesia/news/2021-10/sor-maria-suyapa-cacho-pastoral-afro-latinoamericana-sinodo.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "ct-honduras-1982": {
+    "title": "Gospel thrust in Honduras while political seas are calm (January 1982)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1982/01/gospel-thrust-in-honduras-while-political-seas-are-calm/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ef-honduras": {
+    "title": "Evangelicals are the largest group in a survey of Honduras",
+    "publisher": "Evangelical Focus",
+    "url": "https://evangelicalfocus.com/world/13689/evangelical-christians-are-a-majority-in-honduras",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "wcc-hurricanes-2020": {
+    "title": "As repeat hurricanes threaten, churches offer vital services in Nicaragua, Honduras (November 2020)",
+    "publisher": "World Council of Churches",
+    "url": "https://www.oikoumene.org/news/as-repeat-hurricanes-threaten-churches-offer-vital-services-in-nicaragua-honduras",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ch-lights": {
+    "title": "Lights in the Darkness, on those who protested against the conquest (1992)",
+    "publisher": "Christian History",
+    "url": "https://www.christianitytoday.com/1992/07/lights-in-darkness/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "chi-montesinos": {
+    "title": "21 December 1511: Antonio de Montesinos",
+    "publisher": "Christian History Institute",
+    "url": "https://christianhistoryinstitute.org/dailyquote/12/21/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vatican-first-baptisms": {
+    "title": "Letter on the first baptisms in the New World, in Spanish (John Paul II, 1996)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/letters/1996/documents/hf_jp-ii_let_19960904_santo-domingo.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-santo-domingo-1979": {
+    "title": "Visit to the cathedral of Santo Domingo (John Paul II, 1979)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1979/january/documents/hf_jp-ii_spe_19790125_santo-domingo-chiesa.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-santo-domingo-1984": {
+    "title": "Homily in Santo Domingo, in Spanish (John Paul II, 1984)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1984/documents/hf_jp-ii_hom_19841012_celebrazione-santo-domingo.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-santo-domingo-1992": {
+    "title": "Arrival in Santo Domingo, in Spanish (John Paul II, 1992)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1992/october/documents/hf_jp-ii_spe_19921010_welcome-santo-domingo.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-dominican-bishops-2015": {
+    "title": "Address to the bishops of the Dominican Republic (Francis, 2015)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/francesco/en/speeches/2015/may/documents/papa-francesco_20150528_ad-limina-repubblica-dominicana.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "ef-dominican": {
+    "title": "Evangelicals grow and Catholics fall in the Dominican Republic",
+    "publisher": "Evangelical Focus",
+    "url": "https://evangelicalfocus.com/world/17942/evangelicals-grow-in-dominican-republic",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-dominican-2025": {
+    "title": "Dominican bishops set out their plans, in Spanish (July 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/iglesia/news/2025-07/obispos-dominicanos-trazan-hoja-de-ruta-pastoral.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-stella-maris": {
+    "title": "Pope Leo founds the diocese of Stella Maris, in Spanish (August 2025)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/es/papa/news/2025-08/el-papa-erige-la-diocesis-de-stella-maris-en-republica-dominican.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-vietnam-martyrs": {
+    "title": "Canonisation of the martyrs of Vietnam, in Italian (John Paul II, 1988)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/it/homilies/1988/documents/hf_jp-ii_hom_19880619_martiri.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vatican-phu-yen": {
+    "title": "Address after the beatification of Andrew of Phú Yên (John Paul II, 2000)",
+    "publisher": "The Holy See",
+    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/2000/jan-mar/documents/hf_jp-ii_spe_20000306_beatifications.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "cup-vietnam": {
+    "title": "Vietnam: Christianity’s Contributions to Freedoms and Human Flourishing in Adversity (Reg Reimer, 2016), abstract",
+    "publisher": "Cambridge University Press",
+    "url": "https://www.cambridge.org/core/books/abs/christianity-and-freedom/vietnam-christianitys-contributions-to-freedoms-and-human-flourishing-in-adversity/562C30892E0A048424D427003F0666EC",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-vietnam-1968": {
+    "title": "Viet Nam: the vulnerable ones (March 1968)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1968/03/viet-nam-vulnerable-ones/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-vietnam-1993": {
+    "title": "Vietnam: churches prosper as restrictions are lifted (November 1993)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/1993/11/vietnam-churches-prosper-as-restrictions-are-lifted/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "ct-vietnam-hmong": {
+    "title": "A Hmong village changed by the gospel (January 2025)",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/01/vietnam-christians-feast-of-eden/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "vn-vietnam-2026": {
+    "title": "Viet Nam and Holy See discuss papal visit (December 2026)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/viet-nam-holy-see-relations-papal-visit-diplomacy-working-group.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "vn-vietnam-2024": {
+    "title": "Archbishop Gallagher visits Viet Nam (April 2024)",
+    "publisher": "Vatican News",
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2024-04/paul-richard-gallagher-vietnam-diplomatic-visit-holy-see.html",
+    "terms": "Copyright Dicastery for Communication or Libreria Editrice Vaticana. We state facts in our own words with a link."
+  },
+  "pew-east-asia-2024": {
+    "title": "Religion and Spirituality in East Asian Societies: religious landscape and change (June 2024)",
+    "publisher": "Pew Research Center",
+    "url": "https://www.pewresearch.org/religion/2024/06/17/religious-landscape-and-change/",
+    "terms": "Use allowed with attribution and a disclaimer; translations need a disclaimer too."
+  },
+  "moravian-honduras": {
+    "title": "Honduras, on the Moravian mission there",
+    "publisher": "Board of World Mission of the Moravian Church",
+    "url": "https://www.moravian.org/mission/honduras/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
+  },
+  "dacb-silveira-country": {
+    "title": "Gonçalo da Silveira",
+    "publisher": "Dictionary of African Christian Biography",
+    "url": "https://dacb.org/stories/mozambique/silveira-goncalo/",
+    "terms": "Copyright. We state facts in our own words with a link, and copy no text."
   }
 }

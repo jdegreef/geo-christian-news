@@ -1,0 +1,337 @@
+{
+  "iso2": "EC",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 15500000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 88.5,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 86.5,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 95.6,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 18289896,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 23.9,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 63.4,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 80.1,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2025,
+      "value": 93.7,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 77.6,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Ecuador",
+      "other_names": [
+        "Ecuadorian",
+        "Ecuadorians",
+        "Ecuadorean"
+      ],
+      "headline": "Golden churches, mountain choirs and a story of forgiveness",
+      "summary": "About 88 in 100 people in Ecuador are Christian. Most are Catholic. Among the Quichua people of the mountains many evangelical churches have grown, with their own leaders, language and music.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "In a 2014 survey, 79% of adults said they were Catholic and 13% Protestant. Indigenous evangelicals have their own national federation.",
+          "sources": [
+            "pew-latin-america-2014-report",
+            "ct-quechua-1982"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The share of Christians fell from 95.6% in 2010 to 88.5% in 2020, as more people said they had no religion. Their number still rose, to about 15.5 million.",
+          "sources": [
+            "pew-composition"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Gangs that trade in drugs have brought fear to cities and prisons. When violence exploded in January 2024 the Catholic bishops asked the country to stand together.",
+          "sources": [
+            "vn-ecuador-2024"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Floods from August 2026 touched more than 106,000 people. Parishes and Caritas gave food and shelter.",
+          "sources": [
+            "vn-ecuador-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Indigenous Christians lead their own churches. A missionary in Chimborazo once counted on one hand the Quichua believers won in 50 years. By 1982 there were 10,000.",
+          "sources": [
+            "ct-quechua-1982"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "label": "1534",
+          "text": "The Spanish found the city of Quito. Friars begin to teach the faith.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-quito-1985"
+        },
+        {
+          "label": "1545",
+          "text": "Quito has its own bishop.",
+          "source": "vatican-quito-cathedral-1985"
+        },
+        {
+          "label": "Colonial times",
+          "text": "Mariana de Jesús, later a saint, prays and cares for people in Quito.",
+          "topics": [
+            "care"
+          ],
+          "source": "vatican-voto-nacional-1985"
+        },
+        {
+          "label": "1873",
+          "text": "Mercedes Molina, who has cared for orphans and lived among Indigenous people, founds a community of sisters.",
+          "topics": [
+            "care"
+          ],
+          "source": "vatican-mercedes-molina"
+        },
+        {
+          "label": "19th century",
+          "text": "Ecuador is dedicated to the Heart of Jesus. A great basilica in Quito marks the promise.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vatican-voto-nacional-1985"
+        },
+        {
+          "label": "1932",
+          "text": "René Padilla is born in Quito. He will teach evangelicals that faith and justice belong together.",
+          "source": "ct-padilla"
+        },
+        {
+          "label": "1956",
+          "text": "Five young missionaries are killed by Waorani men beside the Curaray river.",
+          "topics": [
+            "persecution",
+            "mission"
+          ],
+          "source": "ch-waorani"
+        },
+        {
+          "label": "By 1961",
+          "text": "Rachel Saint and Elisabeth Elliot, a sister and a widow of the dead, have been welcomed by the Waorani.",
+          "topics": [
+            "peace"
+          ],
+          "source": "ch-waorani"
+        },
+        {
+          "label": "1980",
+          "text": "Quichua and other Indigenous evangelicals have by now formed a national federation.",
+          "topics": [
+            "unity"
+          ],
+          "source": "ct-quechua-1982"
+        },
+        {
+          "label": "1985",
+          "text": "John Paul II is the first pope to visit. He meets Indigenous peoples at Latacunga.",
+          "topics": [
+            "neighbours"
+          ],
+          "source": "vatican-latacunga-1985"
+        },
+        {
+          "label": "2024",
+          "text": "Gang violence brings a state of emergency. Bishops appeal for unity and peace.",
+          "topics": [
+            "peace"
+          ],
+          "source": "vn-ecuador-2024"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Ecuador had about 15.5 million Christians in 2020, up from about 14.4 million in 2010.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 88.5% of Ecuador’s people in 2020, down from 95.6% in 2010.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "About 79% of adults were Catholic and 13% Protestant in a 2014 survey.",
+          "source": "pew-latin-america-2014-report"
+        },
+        {
+          "text": "Quito has had a bishop since 1545.",
+          "source": "vatican-quito-cathedral-1985",
+          "moment": {
+            "prayer": 0,
+            "photo": "el-belen-quito"
+          }
+        },
+        {
+          "text": "After five missionaries were killed in 1956, one man’s widow and another’s sister went to live with the people who had killed them. The cycle of revenge killing there slowly ended.",
+          "topics": [
+            "peace",
+            "mission"
+          ],
+          "source": "ch-waorani",
+          "moment": {
+            "prayer": 3,
+            "photo": "sanctuary-biblian"
+          }
+        },
+        {
+          "text": "The New Testament in the language of the Waorani was begun by Rachel Saint and finished by others.",
+          "topics": [
+            "bible"
+          ],
+          "source": "ch-waorani"
+        },
+        {
+          "text": "Julia Woodward served the Quichua of Chimborazo for 50 years and saw almost no one believe. Thirty years after she left, 20,000 people worshipped in churches there.",
+          "topics": [
+            "growth"
+          ],
+          "source": "ct-quechua-1982",
+          "moment": {
+            "prayer": 1,
+            "photo": "san-antonio-canar"
+          }
+        },
+        {
+          "text": "René Padilla, from Quito, called telling the good news and working for justice “two wings of a plane”.",
+          "topics": [
+            "mission"
+          ],
+          "source": "ct-padilla",
+          "moment": {
+            "prayer": 5,
+            "photo": "san-luis-church-otavalo"
+          }
+        },
+        {
+          "text": "Friars and Jesuits in Quito founded schools, and a famous school of religious art grew up there.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vatican-quito-1985",
+          "moment": {
+            "prayer": 6,
+            "photo": "san-blas-cuenca"
+          }
+        },
+        {
+          "text": "More than three in five people in Ecuador live in towns and cities.",
+          "source": "wb-urban"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For safety",
+          "text": "Pray for cities and prisons ruled by gangs. Pray for police, for victims, and for young men to find a way out.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For Indigenous churches",
+          "text": "Thank God for worship in Quichua and other languages. Pray for strong and wise leaders.",
+          "topics": [
+            "worship",
+            "bible"
+          ]
+        },
+        {
+          "title": "For families hit by floods",
+          "text": "Pray for homes, food and safe water, and for the parishes that help.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For the peoples of the forest",
+          "text": "Pray that their land and ways of life would be respected, and for believers among them.",
+          "topics": [
+            "neighbours"
+          ]
+        },
+        {
+          "title": "For those who are leaving",
+          "text": "Many people have left the churches. Pray for honest friendship and living faith.",
+          "topics": [
+            "growth"
+          ]
+        },
+        {
+          "title": "For leaders",
+          "text": "Pray for a government that is brave, clean and fair.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For those who forgive",
+          "text": "Pray for people who have lost someone to violence and choose not to take revenge.",
+          "topics": [
+            "peace"
+          ]
+        }
+      ]
+    }
+  }
+}

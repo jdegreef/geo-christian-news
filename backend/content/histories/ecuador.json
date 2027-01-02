@@ -1,0 +1,146 @@
+{
+  "en": {
+    "summary": "Ecuador’s faith can be seen in the gold of Quito’s old churches, and heard in the songs of its mountain villages. One of the best-known stories of modern mission, and of forgiveness, happened in its forest.",
+    "chapters": [
+      {
+        "period": "1534 to 1800",
+        "title": "A city of churches",
+        "photo": "el-belen-quito",
+        "passages": [
+          {
+            "text": "The Spanish conquered the Inca lands and founded Quito in 1534. Franciscans, Dominicans, Augustinians and Mercedarians set up parishes among the people. Quito had a bishop by 1545.",
+            "sources": [
+              "vatican-quito-1985",
+              "vatican-quito-cathedral-1985"
+            ]
+          },
+          {
+            "text": "Jesuits and others opened schools and two universities. In the workshops of the “Quito school” artists filled the churches with carved and painted saints.",
+            "sources": [
+              "vatican-quito-1985"
+            ]
+          },
+          {
+            "text": "Conquest was cruel to the people of the Andes. Landowners often treated the Quichua “as beasts of burden without souls”, one writer said.",
+            "sources": [
+              "ct-quechua-1982"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1800 to 1900",
+        "title": "Care for the forgotten",
+        "passages": [
+          {
+            "text": "Mercedes Molina was a mother to orphan girls in Guayaquil. She went as a missionary to the Indigenous people of Gualaquiza, where she tried to make peace. On Easter Monday 1873 she founded the sisters now known as Marianitas.",
+            "sources": [
+              "vatican-mercedes-molina"
+            ]
+          },
+          {
+            "text": "In the same century Ecuador was solemnly dedicated to the Heart of Jesus. The tall basilica above old Quito was built to remember it.",
+            "sources": [
+              "vatican-voto-nacional-1985"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1956 to 1994",
+        "title": "Beside the Curaray river",
+        "passages": [
+          {
+            "text": "The Waorani of the eastern forest killed outsiders, and one another. More than six in ten deaths among them were violent. In January 1956 five American missionaries landed a small plane near their homes. They were Jim Elliot, Pete Fleming, Ed McCully, Nate Saint and Roger Youderian. After one friendly visit, men came with spears and killed them all.",
+            "sources": [
+              "ch-waorani"
+            ]
+          },
+          {
+            "text": "A young Waorani woman, Dayuma, had fled the killing years before. Through her, Elisabeth Elliot and Rachel Saint came in peace to the very people who had killed their husband and brother. They did not seek revenge, and spoke of a God who forbids it. Over twenty years the killing nearly stopped.",
+            "sources": [
+              "ch-waorani"
+            ]
+          },
+          {
+            "text": "The story has more than one side. Not all Waorani believe, and people still argue about what missionaries and other outsiders changed.",
+            "sources": [
+              "ch-waorani"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1952 to 1985",
+        "title": "The mountains sing",
+        "photo": "san-luis-church-otavalo",
+        "passages": [
+          {
+            "text": "Julia Woodward left Chimborazo in 1952 after 50 years of work. She could count the Quichua believers she had won on one hand. Then, with Quichua leaders, schools, radio and the Bible in their own language, churches grew fast. In 1982 about 20,000 people worshipped in them.",
+            "sources": [
+              "ct-quechua-1982"
+            ]
+          },
+          {
+            "text": "They wanted churches of their own. After centuries under white landowners, one leader explained, they felt more at ease running things themselves.",
+            "sources": [
+              "ct-quechua-1982"
+            ]
+          },
+          {
+            "text": "In 1985 Pope John Paul II met Indigenous people from across the country. Some had walked from the deep forest. God, he told them, had been present with their ancestors before the first missionary came.",
+            "sources": [
+              "vatican-latacunga-1985"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Since 1974",
+        "title": "Faith with two wings",
+        "photo": "church-calderon",
+        "passages": [
+          {
+            "text": "René Padilla, born in Quito to a poor family, spoke to evangelical leaders from 150 countries at Lausanne in 1974. Jesus came not just to save souls, he said, but “to form a new society”. Hundreds of missions have since taken up his idea.",
+            "sources": [
+              "ct-padilla"
+            ]
+          },
+          {
+            "text": "Ecuador’s churches need it now. They care for people hurt by gang violence, and in late 2026 for those driven out by floods. “Charity is not merely something we do; it is part of who we are as a Church,” said the bishop who leads Caritas.",
+            "sources": [
+              "vn-ecuador-2024",
+              "vn-ecuador-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Mercedes Molina",
+        "years": "19th century",
+        "text": "She cared for orphans, lived among Indigenous people, and founded a community of sisters.",
+        "source": "vatican-mercedes-molina"
+      },
+      {
+        "name": "Dayuma",
+        "years": "Waorani",
+        "text": "She fled the killing as a girl, then opened the way home for peace.",
+        "source": "ch-waorani"
+      },
+      {
+        "name": "Rachel Saint",
+        "years": "Died 1994",
+        "text": "She lived for most of her life with the people who had killed her brother.",
+        "source": "ch-waorani"
+      },
+      {
+        "name": "René Padilla",
+        "years": "1932 to 2021",
+        "text": "A pastor and thinker who joined good news with justice for the poor.",
+        "source": "ct-padilla"
+      }
+    ]
+  }
+}
