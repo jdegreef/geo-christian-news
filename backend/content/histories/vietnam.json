@@ -1,0 +1,143 @@
+{
+  "en": {
+    "summary": "Few churches have a longer list of martyrs than Vietnam’s. Through kings, wars and communist rule it has kept its faith, and given the whole country its alphabet.",
+    "chapters": [
+      {
+        "period": "1533 to 1660",
+        "title": "A new faith and a new alphabet",
+        "photo": "notre-dame-ho-chi-minh-city",
+        "passages": [
+          {
+            "text": "The gospel was first preached here in 1533. In 1615 Jesuits settled at Faifo, near Da Nang. Alexandre de Rhodes joined them in 1624, and in 1627 went north, where 6,700 people were baptised within three years.",
+            "sources": [
+              "vatican-vietnam-martyrs",
+              "cup-vietnam"
+            ]
+          },
+          {
+            "text": "The missionaries wrote Vietnamese with Latin letters. De Rhodes finished the work, and used it in a book of eight days’ teaching for new believers. In time the whole country took it up, and it is how Vietnamese is written today.",
+            "sources": [
+              "cup-vietnam"
+            ]
+          },
+          {
+            "text": "Young local teachers did much of the work. One was Andrew of Phú Yên, whose mind and prayer de Rhodes admired. He became the first Vietnamese martyr.",
+            "sources": [
+              "vatican-phu-yen"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "17th to 19th centuries",
+        "title": "The age of martyrs",
+        "photo": "phu-cam-cathedral-hue",
+        "passages": [
+          {
+            "text": "For three centuries persecution came and went. Thousands were killed. Many more died in forests and mountains where they had been sent or had fled.",
+            "sources": [
+              "vatican-vietnam-martyrs"
+            ]
+          },
+          {
+            "text": "Andrew Dung-Lac came from a very poor family and became a priest in 1823. Christians bought him out of prison more than once. He said that it would be better to be taken than to go on hiding and paying. He was beheaded in Hanoi in December 1839.",
+            "sources": [
+              "vatican-vietnam-martyrs"
+            ]
+          },
+          {
+            "text": "In 1988 he and 116 others were made saints. Of these, 96 were Vietnamese, and others came from Spain and France.",
+            "sources": [
+              "vatican-vietnam-martyrs"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1911 to 1975",
+        "title": "Good news in a time of war",
+        "photo": "evangelical-church-hoi-an",
+        "passages": [
+          {
+            "text": "The Christian and Missionary Alliance came to Da Nang in 1911, and built a thatched chapel there in 1913. French rulers mistrusted them, but Vietnamese believers built churches in the cities and many villages. By 1967 there were 44,000 baptised adults.",
+            "sources": [
+              "ct-vietnam-1968"
+            ]
+          },
+          {
+            "text": "Robert Ziemer put the New Testament into Raday, a highland language. He was one of six missionaries who died at Ban Me Thuot when fighting reached their mission in early 1968.",
+            "sources": [
+              "ct-vietnam-1968"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1975 to 2011",
+        "title": "Voices on the radio",
+        "photo": "wooden-church-kon-tum",
+        "passages": [
+          {
+            "text": "When the war ended in 1975 foreign missionaries had left and the churches were on their own. Many believers had known war and re-education camps. An old pastor asked his people how a Christian should treat an enemy. “You say to your enemies, ‘Father, forgive them,’” he told them.",
+            "sources": [
+              "ct-vietnam-1993",
+              "ct-vietnam-hmong"
+            ]
+          },
+          {
+            "text": "In the northern mountains people turned a radio dial and heard someone telling Bible stories in Hmong. Families believed, then whole villages. Local officials feared it. They took Bibles and radios, and beat some believers.",
+            "sources": [
+              "ct-vietnam-hmong"
+            ]
+          },
+          {
+            "text": "In one village, Christians gave up opium and grew orchids instead. Its church was recognised by the government in 2011.",
+            "sources": [
+              "ct-vietnam-hmong"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Since 1988",
+        "title": "Doors opening slowly",
+        "photo": "mass-cathedral-nha-trang",
+        "passages": [
+          {
+            "text": "The government relaxed its grip in the years of economic reform, but kept control of who may be ordained and where people may meet.",
+            "sources": [
+              "ct-vietnam-1993"
+            ]
+          },
+          {
+            "text": "In December 2023 the pope named a representative to live in Vietnam, the first for many years. On 30 November 2026 both sides met in Hanoi, and spoke of a visit by Pope Leo XIV and of full diplomatic ties.",
+            "sources": [
+              "vn-vietnam-2024",
+              "vn-vietnam-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Alexandre de Rhodes",
+        "years": "Came in 1624",
+        "text": "A French Jesuit who taught in Vietnamese and gave it a lasting alphabet.",
+        "source": "cup-vietnam"
+      },
+      {
+        "name": "Andrew of Phú Yên",
+        "years": "17th century",
+        "text": "A young teacher of the faith, and the first Vietnamese martyr.",
+        "source": "vatican-phu-yen"
+      },
+      {
+        "name": "Andrew Dung-Lac",
+        "years": "Died 1839",
+        "text": "A poor boy who became a priest, and died for it in Hanoi.",
+        "source": "vatican-vietnam-martyrs"
+      }
+    ]
+  }
+}

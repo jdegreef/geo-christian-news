@@ -1,5 +1,20 @@
 [
   {
+    "file": "mass-cathedral-nha-trang",
+    "width": 1600,
+    "height": 1065,
+    "credit": "Hoangvantoanajc",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:M%E1%BB%99t_bu%E1%BB%95i_l%E1%BB%85_b%C3%AAn_trong_nh%C3%A0_th%E1%BB%9D.JPG",
+    "languages": {
+      "en": {
+        "alt": "Congregation seen from behind at Mass in a tall stone cathedral",
+        "caption": "Mass in the cathedral in Nha Trang"
+      }
+    }
+  },
+  {
     "file": "wooden-church-kon-tum",
     "width": 1600,
     "height": 1067,
@@ -10,7 +25,142 @@
     "languages": {
       "en": {
         "alt": "Wooden church interior with coloured lanterns",
-        "caption": "Inside the wooden church in Kon Tum, Vietnam"
+        "caption": "Inside the wooden church in Kon Tum"
+      }
+    }
+  },
+  {
+    "file": "evangelical-church-hoi-an",
+    "width": 1600,
+    "height": 1017,
+    "credit": "Steffen Schmitz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Evangelical_Church,_2020-01_CN-01.jpg",
+    "languages": {
+      "en": {
+        "alt": "Pink church with a pointed front and a cross, behind a white wall",
+        "caption": "The Evangelical church in Hội An"
+      }
+    }
+  },
+  {
+    "file": "phu-cam-cathedral-hue",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Chainwit.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2024_Hu%E1%BA%BF_-_Ph%E1%BB%A7_Cam_Cathedral_(Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_Ph%E1%BB%A7_Cam)_-_img_07.jpg",
+    "languages": {
+      "en": {
+        "alt": "Stone cathedral with two tall pointed towers above wide steps",
+        "caption": "Phủ Cam Cathedral in Huế"
+      }
+    }
+  },
+  {
+    "file": "cathedral-nha-trang",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Baoothersks",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Inside_Nha_Trang_cathedral.jpg",
+    "languages": {
+      "en": {
+        "alt": "Stone cathedral interior with stained glass and pews",
+        "caption": "Inside the cathedral in Nha Trang"
+      }
+    }
+  },
+  {
+    "file": "cathedral-can-tho",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Hoangvantoanajc",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cathedrale_C%E1%BA%A7n_Th%C6%A1_2.jpg",
+    "languages": {
+      "en": {
+        "alt": "Yellow cathedral beside an open concrete bell tower",
+        "caption": "The cathedral in Cần Thơ"
+      }
+    }
+  },
+  {
+    "file": "notre-dame-ho-chi-minh-city",
+    "width": 1600,
+    "height": 1062,
+    "credit": "Dennis G. Jarvis",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Inside_Notre_Dame_Cathedral,_Ho_Chi_Minh_City,_Vietnam_(3371553898).jpg",
+    "languages": {
+      "en": {
+        "alt": "Cathedral interior with white columns and a patterned floor",
+        "caption": "Inside Notre-Dame Cathedral in Ho Chi Minh City"
+      }
+    }
+  },
+  {
+    "file": "church-cai-doi",
+    "width": 1600,
+    "height": 1073,
+    "credit": "Bùi Thụy Đào Nguyên",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%AAn_trong_nh%C3%A0_th%E1%BB%9D_C%C3%A1i_%C4%90%C3%B4i.jpg",
+    "languages": {
+      "en": {
+        "alt": "Cream church interior with rows of dark pews",
+        "caption": "Inside Cái Đôi church in An Giang"
+      }
+    }
+  },
+  {
+    "file": "church-of-charity-ho-chi-minh-city",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Karel Bilek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_Charity,_Go_Vap,_Ho_Chi_Minh_City.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church interior lit in blue with a golden apse",
+        "caption": "Inside the Church of Charity in Ho Chi Minh City"
+      }
+    }
+  },
+  {
+    "file": "cathedral-da-lat",
+    "width": 1600,
+    "height": 1203,
+    "credit": "calflier001",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DA_LAT_CATHEDERAL_VIETNAM_JAN_2012_(6821884102).jpg",
+    "languages": {
+      "en": {
+        "alt": "The tower of a red-brown cathedral, seen from below at a slant",
+        "caption": "The cathedral in Đà Lạt"
+      }
+    }
+  },
+  {
+    "file": "domaine-de-marie-da-lat",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Prenn",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie,_%C4%90%C3%A0_L%E1%BA%A1t_(2).JPG",
+    "languages": {
+      "en": {
+        "alt": "Pink church with a steep gable, a round window and wide steps",
+        "caption": "The Domaine de Marie church in Da Lat"
       }
     }
   }

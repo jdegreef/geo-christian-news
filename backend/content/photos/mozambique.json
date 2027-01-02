@@ -1,5 +1,65 @@
 [
   {
+    "file": "chapel-baluarte-mozambique-island",
+    "width": 1600,
+    "height": 1071,
+    "credit": "F Mira from Lisbon, Portugal",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Capela_Nossa_Senhora_do_Baluarte.jpg",
+    "languages": {
+      "en": {
+        "alt": "Small white chapel on the sea wall of a fort, with the ocean behind",
+        "caption": "The chapel of Nossa Senhora do Baluarte on Mozambique Island"
+      }
+    }
+  },
+  {
+    "file": "living-waters-service-maputo",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Wisneyykarin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Church_service_at_Agc_Living_Waters,_Maputo.jpeg",
+    "languages": {
+      "en": {
+        "alt": "People seen from behind in a bright hall, hands raised, facing a stage",
+        "caption": "A service at Living Waters church in Maputo, August 2026"
+      }
+    }
+  },
+  {
+    "file": "cathedral-nampula",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Themisterpaps",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_de_Nossa_Senhora_de_F%C3%A1tima.jpg",
+    "languages": {
+      "en": {
+        "alt": "White cathedral with two tall towers under a blue sky",
+        "caption": "The cathedral of Our Lady of Fatima in Nampula"
+      }
+    }
+  },
+  {
+    "file": "healing-jesus-campaign-maputo",
+    "width": 1600,
+    "height": 747,
+    "credit": "Cobbyhanns",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Healing_Jesus_Campaign_-_Maputo,_Mozambique._2017.jpg",
+    "languages": {
+      "en": {
+        "alt": "Huge night crowd before a stage at an outdoor Christian campaign",
+        "caption": "A Healing Jesus Campaign meeting in Maputo"
+      }
+    }
+  },
+  {
     "file": "church-gondola",
     "width": 1600,
     "height": 1195,
@@ -10,7 +70,112 @@
     "languages": {
       "en": {
         "alt": "Cream church with red trim and a square tower",
-        "caption": "A church in Gondola, Mozambique"
+        "caption": "A church in Gondola"
+      }
+    }
+  },
+  {
+    "file": "new-cathedral-quelimane",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Jcornelius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nova_Catedral_de_Quelimane,_Mo%C3%A7ambique.jpg",
+    "languages": {
+      "en": {
+        "alt": "Modern grey cathedral with a tall open bell tower",
+        "caption": "The new cathedral of Quelimane"
+      }
+    }
+  },
+  {
+    "file": "cathedral-inhambane",
+    "width": 1600,
+    "height": 1064,
+    "credit": "Rosino",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Church_Inhambane_(3984583818).jpg",
+    "languages": {
+      "en": {
+        "alt": "Yellow church with a red sloping roof",
+        "caption": "Our Lady of the Immaculate Conception Cathedral in Inhambane"
+      }
+    }
+  },
+  {
+    "file": "orthodox-cathedral-maputo-inside",
+    "width": 1600,
+    "height": 1200,
+    "credit": "August Dominus",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pravoslavna_crkva_u_Maputu.jpg",
+    "languages": {
+      "en": {
+        "alt": "Orthodox church interior with a carved icon stand",
+        "caption": "Inside the Orthodox Cathedral of Archangels Michael and Gabriel in Maputo"
+      }
+    }
+  },
+  {
+    "file": "orthodox-cathedral-maputo",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Jcornelius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_Ortodoxa_Arcangel_Micael_e_Gabriel_Maputo.JPG",
+    "languages": {
+      "en": {
+        "alt": "White Orthodox cathedral with a bell tower",
+        "caption": "The Orthodox cathedral in Maputo"
+      }
+    }
+  },
+  {
+    "file": "cathedral-pemba",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Rosino",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_de_S%C3%A3o_Paulo,_Pemba,_Mozambique_(3874593523).jpg",
+    "languages": {
+      "en": {
+        "alt": "Cream cathedral with arched front and a square tower behind a leafy tree",
+        "caption": "The cathedral of St Paul in Pemba, in the north"
+      }
+    }
+  },
+  {
+    "file": "church-our-lady-of-victories-maputo",
+    "width": 1600,
+    "height": 1203,
+    "credit": "Chwonn",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_Nossa_Senhora_das_Vit%C3%B3rias_in_Maputo,_Mozambique.jpg",
+    "languages": {
+      "en": {
+        "alt": "Concrete church with a sweeping roof and a patterned wall",
+        "caption": "The church of Our Lady of Victories in Maputo"
+      }
+    }
+  },
+  {
+    "file": "church-cabeceira-grande",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Erik Cleves Kristensen",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Igreja_de_Cabeceira_Grande.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old weathered stone church with arches, beside palm trees",
+        "caption": "The old church at Cabeceira Grande, across the water from Mozambique Island"
       }
     }
   }

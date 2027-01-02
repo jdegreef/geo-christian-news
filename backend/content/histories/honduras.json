@@ -1,0 +1,128 @@
+{
+  "en": {
+    "summary": "Honduras has had too few priests for most of its history. So farmers learned to lead, and later thousands of small evangelical churches grew. This is a story of ordinary believers.",
+    "chapters": [
+      {
+        "period": "1747 to 1966",
+        "title": "A small statue and a large country",
+        "photo": "cathedral-comayagua",
+        "passages": [
+          {
+            "text": "In 1747 farm workers were on their way home from the fields. What seemed to be a stone on the road turned out to be a tiny statue of Mary with brown skin. Hondurans still gather round it each February. To one priest it is “a symbol of the small that is sacred to God”.",
+            "sources": [
+              "vn-suyapa-2026"
+            ]
+          },
+          {
+            "text": "Nearly everyone was Catholic: about 97% in 1910 and 96% in 1950. But many mountain villages rarely saw a priest.",
+            "sources": [
+              "pew-latin-america-2014-report",
+              "vatican-synod-plante"
+            ]
+          },
+          {
+            "text": "In the far north-east, La Mosquitia had no schools or health care when Moravians came in 1930. So teaching and medicine were part of their work from the start. Their clinic at Ahuas opened in 1946 and turned 80 in 2026.",
+            "sources": [
+              "moravian-honduras"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1966 to 1983",
+        "title": "Farmers with the Bible",
+        "photo": "church-ojojona",
+        "passages": [
+          {
+            "text": "In March 1966 Bishop Marcelo Gérin of Choluteca trained 17 farmers and sent them to villages with no priest, to lead the services of Holy Week. People were so glad that they asked for the same every Sunday.",
+            "sources": [
+              "vatican-synod-plante"
+            ]
+          },
+          {
+            "text": "That was the start of the Delegates of the Word. They read the Bible with their neighbours, and did more. Youth groups, women’s clubs and work for the rights of the poor grew out of it. The idea spread to other countries.",
+            "sources": [
+              "vatican-synod-plante"
+            ]
+          },
+          {
+            "text": "John Paul II met them in San Pedro Sula in 1983.",
+            "sources": [
+              "vatican-honduras-1983"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1970 to 2014",
+        "title": "The great change",
+        "photo": "catholic-mass-santa-lucia",
+        "passages": [
+          {
+            "text": "By the early 1980s an estimated 7% to 10% of people were evangelical. Baptists, Holiness churches, Assemblies of God and those begun by a Central American mission were the largest.",
+            "sources": [
+              "ct-honduras-1982"
+            ]
+          },
+          {
+            "text": "In 1981 two groups of pastors, one Pentecostal and one not, joined as one alliance. That year 300 young people handed out 200,000 football scorecards at the national stadium, each with a message about Jesus inside. Wars were raging in the countries around, and people were anxious.",
+            "sources": [
+              "ct-honduras-1982"
+            ]
+          },
+          {
+            "text": "Growth then came quickly. By 2014 Catholics were 46% of adults and Protestants 41%. No other country surveyed in Latin America had changed so much since 1970.",
+            "sources": [
+              "pew-latin-america-2014-report"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Since 2014",
+        "title": "Faith under pressure",
+        "photo": "good-friday-carpets-tegucigalpa",
+        "passages": [
+          {
+            "text": "When Hurricanes Eta and Iota came in November 2020, churches opened as shelters, cooked, and sat with people who had lost everything.",
+            "sources": [
+              "wcc-hurricanes-2020"
+            ]
+          },
+          {
+            "text": "Juan Antonio López was a Delegate of the Word, a husband and a father of two. He spoke out against a mine in a national park. In September 2024 he was shot after Mass. Pope Francis mourned him by name, and said he stood with all whose basic rights are trampled.",
+            "sources": [
+              "vn-honduras-lopez"
+            ]
+          },
+          {
+            "text": "In 2026 Pope Leo XIV spent more than two hours with the bishops of Honduras. They told him of their joys and fears. He asked them to teach peace.",
+            "sources": [
+              "vn-honduras-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Marcelo Gérin",
+        "years": "Bishop of Choluteca in 1966",
+        "text": "He trusted farmers to lead worship, and began the Delegates of the Word.",
+        "source": "vatican-synod-plante"
+      },
+      {
+        "name": "Suyapa Cacho",
+        "years": "Today",
+        "text": "A Honduran sister who serves Garifuna communities and honours their ways of praying.",
+        "source": "vn-garifuna"
+      },
+      {
+        "name": "Juan Antonio López",
+        "years": "Died 2024",
+        "text": "A lay leader who defended rivers and forests, and was killed for it.",
+        "source": "vn-honduras-lopez"
+      }
+    ]
+  }
+}

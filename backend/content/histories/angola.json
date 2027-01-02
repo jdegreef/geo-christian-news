@@ -1,0 +1,157 @@
+{
+  "en": {
+    "summary": "A king of Kongo asked for missionaries before Columbus had crossed the ocean. What followed was both faith and the slave trade. Angola’s Christians have carried that double history through 500 years.",
+    "chapters": [
+      {
+        "period": "1491 to 1543",
+        "title": "The Christian kings of Kongo",
+        "photo": "muxima-church-pilgrims",
+        "passages": [
+          {
+            "text": "In 1491 missionaries landed at Pinda, at the mouth of the Congo river. King Nzinga a Nkuwu had asked for them, and was baptised. Four men from Kongo, already Christians, had come back from Europe and told what they had seen.",
+            "sources": [
+              "vatican-luanda-1992"
+            ]
+          },
+          {
+            "text": "His son Afonso I ruled for almost 40 years. He built churches and schools, and sent young men to study in Portugal. One of them, his son Henrique, was made a bishop in 1518.",
+            "sources": [
+              "dacb-afonso-1",
+              "dacb-afonso"
+            ]
+          },
+          {
+            "text": "But Portuguese traders wanted slaves, and some of the priests sent to him lived badly. Afonso wrote to the king of Portugal and to the pope to protest. In 1526 he made rules to limit the trade. On Easter Day 1540 Portuguese men tried to kill him while he was at Mass.",
+            "sources": [
+              "dacb-afonso-1"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1579 to 1706",
+        "title": "A queen and a prophet",
+        "passages": [
+          {
+            "text": "Jesuits came to Ndongo, in the south, in 1579. One of them, Balthazar Barreira, claimed 20,000 converts in about ten years.",
+            "sources": [
+              "dacb-barreira"
+            ]
+          },
+          {
+            "text": "Njinga, a princess of Ndongo, was baptised in Luanda in 1622 while she was there to make peace. Then she fought the Portuguese for some thirty years. In the 1650s she wrote to the Capuchins, and in 1656 signed a treaty. She died in 1663 with a priest beside her. Historians still debate how deep her faith was.",
+            "sources": [
+              "dacb-njinga"
+            ]
+          },
+          {
+            "text": "War broke up Kongo. Kimpa Vita, a young Christian woman, said that Saint Anthony had sent her to bring the kingdom together. Crowds followed her to the ruined capital. In 1706 she was burned as a heretic.",
+            "sources": [
+              "dacb-kimpa-d",
+              "cup-kimpa"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1878 to 1961",
+        "title": "Missions, schools and villages",
+        "photo": "church-bongo-mission",
+        "passages": [
+          {
+            "text": "Baptists came to the north in 1878, and Congregationalists to the centre in 1880. Canadians joined them in 1886.",
+            "sources": [
+              "wcc-angola-baptist",
+              "wcc-angola-congregational"
+            ]
+          },
+          {
+            "text": "Minnie Clarke, a young teacher from Ontario, came in 1890 and taught girls at Chissamba. She died of fever in March 1893.",
+            "sources": [
+              "dacb-clarke"
+            ]
+          },
+          {
+            "text": "Angolans did most of the work of spreading the faith. Frederico Buta, a village teacher, was sent to Chacumba, where there was no church. He began by teaching people who loved to dance how to sing. He was ordained in 1945.",
+            "sources": [
+              "dacb-buta"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1961 to 2000",
+        "title": "War, and churches between the lines",
+        "photo": "church-being-rebuilt-lepi",
+        "passages": [
+          {
+            "text": "When the war for independence began in 1961, Portuguese rulers treated Protestants in the north as enemies. Most Baptists fled to Congo. The Reformed church there was severely persecuted until 1975.",
+            "sources": [
+              "wcc-angola-baptist",
+              "wcc-angola-reformed"
+            ]
+          },
+          {
+            "text": "Independence in 1975 brought civil war, and foreign powers fed it. About 1.5 million people are thought to have died by 2000. Churches had members on every side, and spoke together for peace.",
+            "sources": [
+              "wcc-angola"
+            ]
+          },
+          {
+            "text": "José Belo Chipenda, a pastor from Huambo, led the All Africa Conference of Churches from 1988 to 1997. “People who are committed to justice struggle for justice,” he said.",
+            "sources": [
+              "wcc-chipenda"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Since 2000",
+        "title": "Rebuilding",
+        "photo": "church-evangelical-congregational-church",
+        "passages": [
+          {
+            "text": "The Congregational church, whose village work had been destroyed, now counts 950,000 members. Evangelical, Pentecostal and charismatic Christians were about one in ten of Angola’s Christians in 2000.",
+            "sources": [
+              "wcc-angola-congregational",
+              "wcc-angola"
+            ]
+          },
+          {
+            "text": "In April 2026 Pope Leo XIV came to a country that, he said, “hungers and thirsts for hope, peace and fraternity”. At Muxima he prayed with people who have carried joys and griefs to that riverside church for centuries.",
+            "sources": [
+              "vatican-kilamba-2026",
+              "vatican-muxima-2026"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Afonso I",
+        "years": "King of Kongo from 1506",
+        "text": "He spread the faith in his kingdom, and protested to Portugal against the slave trade.",
+        "source": "dacb-afonso-1"
+      },
+      {
+        "name": "Queen Njinga",
+        "years": "1582 to 1663",
+        "text": "Ruler of Ndongo and Matamba. She fought the Portuguese, made peace, and died a Catholic.",
+        "source": "dacb-njinga"
+      },
+      {
+        "name": "Minnehaha Clarke",
+        "years": "Died 1893",
+        "text": "A Canadian teacher who wanted girls in Angola to have a school.",
+        "source": "dacb-clarke"
+      },
+      {
+        "name": "José Belo Chipenda",
+        "years": "Born 1929",
+        "text": "A Congregational pastor who led Africa’s churches in work for justice and unity.",
+        "source": "wcc-chipenda"
+      }
+    ]
+  }
+}

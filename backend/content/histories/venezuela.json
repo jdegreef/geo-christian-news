@@ -1,0 +1,123 @@
+{
+  "en": {
+    "summary": "Venezuela’s church began small and poor, with one bishop on a hot coast. Its heroes are people who went out to others: a bishop on a mule, a doctor on foot, neighbours with a pot of soup.",
+    "chapters": [
+      {
+        "period": "1532 to 1806",
+        "title": "Bishops on the road",
+        "photo": "merida-cathedral-inside",
+        "passages": [
+          {
+            "text": "Rodrigo de Bastidas was the first bishop, from 1532, in the coastal town of Coro. Priests were few. Pedro de Ágreda, bishop from 1561, taught Latin and theology to future priests himself.",
+            "sources": [
+              "vatican-venezuela-1985"
+            ]
+          },
+          {
+            "text": "Mariano Martí became bishop in 1770. For 13 years he rode through a diocese that has since been divided into 15. He visited more than 300 towns and villages, and wrote down what he saw in each.",
+            "sources": [
+              "vatican-venezuela-1985"
+            ]
+          },
+          {
+            "text": "For more than two and a half centuries every bishop came from abroad. Francisco de Ibarra, in 1792, was the first born in the country. He became the first archbishop of Caracas.",
+            "sources": [
+              "vatican-venezuela-1985"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1806 to 1900",
+        "title": "A new nation and an uneasy church",
+        "photo": "san-francisco-altar-maracaibo",
+        "passages": [
+          {
+            "text": "When Venezuela broke free of Spain, its church lost touch with Rome. Bishop Rafael Lasso de la Vega of Mérida helped to mend the link. Ramón Ignacio Méndez had backed independence, but he would not let the new state rule the church. He was exiled twice, and died abroad.",
+            "sources": [
+              "vatican-venezuela-1985"
+            ]
+          },
+          {
+            "text": "Ordinary people kept the faith in their own way. A statue of Mary as a shepherdess had stood in the village of Santa Rosa since 1736. Each January it is still carried to Barquisimeto, among one of the largest crowds of its kind in the world.",
+            "sources": [
+              "vn-divina-pastora-2020"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1900 to 2000",
+        "title": "A doctor, a founder, and new churches",
+        "photo": "basilica-chiquinquira",
+        "passages": [
+          {
+            "text": "José Gregorio Hernández, born in the village of Isnotú, was a pioneer of modern medicine in Venezuela. He walked the streets to care for the sick and poor.",
+            "sources": [
+              "vn-venezuela-saints-letter",
+              "vn-venezuela-saints"
+            ]
+          },
+          {
+            "text": "Oil changed the country. Foreign companies brought workers from abroad, and many were Protestants who saw a place to share their faith. Baptists, Lutherans and others started churches. By 2019 one pastor could say that every town had an evangelical congregation.",
+            "sources": [
+              "ct-venezuela-2019"
+            ]
+          },
+          {
+            "text": "Carmen Rendiles, born in Caracas in 1903, lived with a disability. She founded the Servants of Jesus, sisters who taught and served the poor.",
+            "sources": [
+              "vn-venezuela-saints-letter"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Since 2013",
+        "title": "Hungry years",
+        "photo": "christmas-mass-chaguaramal",
+        "passages": [
+          {
+            "text": "When oil prices fell, so did everything else. Shops emptied, and people looked for food in the rubbish. By 2019 more than three million had left. A Venezuelan pastor said that his friends in ministry had grown thin, and some ate one poor meal a day.",
+            "sources": [
+              "ct-venezuela-2019"
+            ]
+          },
+          {
+            "text": "In January 2026 came a sudden political upheaval. The bishops asked that the good of the people come first, and asked for free elections. The Evangelical Council called its churches to prayer and told them not to be ruled by fear.",
+            "sources": [
+              "vn-venezuela-2026",
+              "cdi-venezuela-2026"
+            ]
+          },
+          {
+            "text": "On 24 June 2026 two earthquakes struck near Morón and La Guaira. More than 6,500 people died. At Christmas many families were still in tents.",
+            "sources": [
+              "cdi-venezuela-earthquake"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Mariano Martí",
+        "years": "Bishop from 1770",
+        "text": "He rode for 13 years to visit more than 300 towns and villages.",
+        "source": "vatican-venezuela-1985"
+      },
+      {
+        "name": "José Gregorio Hernández",
+        "years": "Made a saint in 2025",
+        "text": "A doctor who brought modern medicine to Venezuela, and treated the poor.",
+        "source": "vn-venezuela-saints-letter"
+      },
+      {
+        "name": "Carmen Rendiles",
+        "years": "Born 1903, made a saint in 2025",
+        "text": "She founded a community of sisters who teach and serve.",
+        "source": "vn-venezuela-saints-letter"
+      }
+    ]
+  }
+}

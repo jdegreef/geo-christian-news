@@ -1,0 +1,343 @@
+{
+  "iso2": "DO",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 8500000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 77.6,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 69.2,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 84.9,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 11520487,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 26.2,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 72.5,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 91.0,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2025,
+      "value": 94.3,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 73.9,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Dominican Republic",
+      "other_names": [
+        "Dominican",
+        "Dominicans"
+      ],
+      "headline": "Where the faith first came to the Americas, and where a friar cried out for justice",
+      "summary": "About 78 in 100 people in the Dominican Republic are Christian. The first baptisms in the Americas were here, and the first archbishop. So was the first great sermon against the cruelty of the conquest.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "Surveys disagree about who is what. One in 2020 found 49% Catholic and about 26% evangelical. The Catholic bishops’ own site said 85.8% were Catholic, and an evangelical council counted 30% as Protestant.",
+          "sources": [
+            "ef-dominican"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The share of Christians fell from 84.9% in 2010 to 77.6% in 2020, as more people said they had no religion. By 2070 it is projected to be 69%.",
+          "sources": [
+            "pew-composition",
+            "pew-projections"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Many Haitians live here, and many have been sent back. In 2025 the bishops warned against hatred and asked that hospitals should not become places to check papers.",
+          "sources": [
+            "vn-dominican-2025"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Pope Francis asked the church to care for migrants, and to stand against corruption, people trafficking and violence at home.",
+          "sources": [
+            "vatican-dominican-bishops-2015"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Churches are still being planted. In 2025 Pope Leo XIV made a new diocese, Stella Maris, for more than 900,000 Catholics east of the capital.",
+          "sources": [
+            "vn-stella-maris"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "label": "1494",
+          "text": "The first Mass is said at La Isabela, on 6 January.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vatican-first-baptisms"
+        },
+        {
+          "label": "1496",
+          "text": "Guaticaba, a Taíno man, is baptised with his family on 21 September. They are the first to be baptised in the Americas.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-first-baptisms"
+        },
+        {
+          "label": "1511",
+          "text": "The pope founds the first dioceses of the New World.",
+          "source": "vatican-first-baptisms"
+        },
+        {
+          "label": "1511",
+          "text": "Antonio de Montesinos preaches against the cruelty of the Spanish settlers.",
+          "topics": [
+            "peace"
+          ],
+          "source": "ch-lights"
+        },
+        {
+          "label": "1512",
+          "text": "New laws to protect native people are made, but hardly kept.",
+          "topics": [
+            "peace"
+          ],
+          "source": "ch-lights"
+        },
+        {
+          "label": "1910",
+          "text": "About 98% of Dominicans are Catholic.",
+          "source": "pew-latin-america-2014-report"
+        },
+        {
+          "label": "1979",
+          "text": "John Paul II says the first Mass of his first journey abroad as pope in Santo Domingo.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vatican-santo-domingo-1992"
+        },
+        {
+          "label": "1992",
+          "text": "He returns for 500 years of Christianity in the Americas.",
+          "source": "vatican-santo-domingo-1992"
+        },
+        {
+          "label": "2014",
+          "text": "A survey finds 57% of adults Catholic and 23% Protestant. Almost one in five has no religion.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-latin-america-2014-report"
+        },
+        {
+          "label": "2015",
+          "text": "Pope Francis asks the bishops to care for migrants from Haiti.",
+          "topics": [
+            "care"
+          ],
+          "source": "vatican-dominican-bishops-2015"
+        },
+        {
+          "label": "2025",
+          "text": "A new diocese, Stella Maris, is founded.",
+          "topics": [
+            "growth"
+          ],
+          "source": "vn-stella-maris"
+        }
+      ],
+      "fact": [
+        {
+          "text": "The Dominican Republic had about 8.5 million Christians in 2020.",
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 77.6% of the people in 2020, down from 84.9% in 2010.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "The first people known to be baptised in the Americas were a Taíno man, Guaticaba, and his family, in 1496.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-first-baptisms",
+          "moment": {
+            "prayer": 6,
+            "photo": "dominican-convent-garden"
+          }
+        },
+        {
+          "text": "In 1511 the friar Antonio de Montesinos asked settlers in church by what right they made cruel war on people who had lived in peace.",
+          "topics": [
+            "peace"
+          ],
+          "source": "chi-montesinos",
+          "moment": {
+            "prayer": 0,
+            "photo": "church-dominicans-santo-domingo"
+          }
+        },
+        {
+          "text": "Montesinos did not speak alone. The other Dominican friars had read his sermon and signed it.",
+          "topics": [
+            "peace",
+            "unity"
+          ],
+          "source": "ch-lights",
+          "moment": {
+            "prayer": 0,
+            "photo": "dominican-convent-garden"
+          }
+        },
+        {
+          "text": "In 1970 about 94% of Dominicans were Catholic. By 2014 it was 57%.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-latin-america-2014-report"
+        },
+        {
+          "text": "About 18% of adults in a 2014 survey said they had no religion. That was one of the highest shares in Latin America.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-latin-america-2014-report"
+        },
+        {
+          "text": "In 2014 more than half of Protestants and more than a third of Catholics went to church every week.",
+          "topics": [
+            "worship"
+          ],
+          "source": "pew-latin-america-2014-report",
+          "moment": {
+            "prayer": 3,
+            "photo": "evangelical-church-santo-domingo"
+          }
+        },
+        {
+          "text": "The cathedral of Santo Domingo stands beside what was the first seat of an archbishop in the Americas.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vatican-santo-domingo-1979",
+          "moment": {
+            "prayer": 5,
+            "photo": "cathedral-santo-domingo"
+          }
+        },
+        {
+          "text": "In 2025 the bishops wrote that “God’s love has no borders”. They asked for fair treatment of Haitian migrants.",
+          "topics": [
+            "neighbours",
+            "care"
+          ],
+          "source": "vn-dominican-2025"
+        },
+        {
+          "text": "More than seven in ten people in the Dominican Republic live in towns and cities.",
+          "source": "wb-urban"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For justice",
+          "text": "“Are they not human?” a friar once asked. Pray for eyes to see every person that way.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For Haitian neighbours",
+          "text": "Pray for migrants who live in fear, for fair laws, and for churches that welcome them.",
+          "topics": [
+            "neighbours",
+            "care"
+          ]
+        },
+        {
+          "title": "For sugar workers",
+          "text": "Pray for fair pay, safe homes and the right papers for those who cut cane.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For those who have left the churches",
+          "text": "Almost one in five has no religion. Pray for honest talk and living faith.",
+          "topics": [
+            "growth"
+          ]
+        },
+        {
+          "title": "For families",
+          "text": "Pray for an end to violence at home, and for children to grow up safe.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For unity",
+          "text": "Pray for trust between Catholics and evangelicals.",
+          "topics": [
+            "unity"
+          ]
+        },
+        {
+          "title": "For honest leaders",
+          "text": "Pray for courage to stand against corruption and trafficking.",
+          "topics": [
+            "peace"
+          ]
+        }
+      ]
+    }
+  }
+}

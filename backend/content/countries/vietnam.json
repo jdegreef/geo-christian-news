@@ -1,0 +1,365 @@
+{
+  "iso2": "VN",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 8100000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 8.3,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 9.4,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 8.8,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 101598527,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 22.9,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 38.8,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2025,
+      "value": 87.1,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2022,
+      "value": 96.1,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 74.7,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Vietnam",
+      "other_names": [
+        "Vietnamese",
+        "Viet Nam"
+      ],
+      "headline": "A church of martyrs, full to the doors",
+      "summary": "About 8 in 100 people in Vietnam are Christian: some 8 million, most of them Catholic. They have lived through persecution, war and communist rule. Today many churches are full, though the state still watches over religion.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "One scholar counts about 8 million Catholics and 1.6 million evangelicals. Pew counts about 8 million Christians in all.",
+          "sources": [
+            "cup-vietnam",
+            "pew-composition"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians rose from about 7.7 million in 2010 to 8.1 million in 2020. Their share of the people fell a little, from 8.8% to 8.3%.",
+          "sources": [
+            "pew-composition"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Religious groups need the state’s approval. In some highland areas new believers have been arrested or beaten.",
+          "sources": [
+            "ct-vietnam-1993",
+            "ct-vietnam-hmong"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Pastors say that quick growth and new wealth make it harder to share the gospel in the cities.",
+          "sources": [
+            "ct-vietnam-hmong"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "Vietnam and the Vatican cut their ties in 1975. In late 2026 they were talking about full relations, and about a visit by Pope Leo XIV.",
+          "sources": [
+            "vn-vietnam-2026"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "People who grow up Christian stay Christian. In a survey, 95% of those raised in the faith still held it as adults.",
+          "sources": [
+            "pew-east-asia-2024"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "label": "1533",
+          "text": "The gospel is first preached in the region.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-vietnam-martyrs"
+        },
+        {
+          "label": "1615",
+          "text": "Jesuits begin a mission at Faifo, near Da Nang. It is the start of a lasting church.",
+          "topics": [
+            "mission"
+          ],
+          "source": "cup-vietnam"
+        },
+        {
+          "label": "1627",
+          "text": "Alexandre de Rhodes opens a mission in the north. In three years 6,700 people are baptised.",
+          "topics": [
+            "growth"
+          ],
+          "source": "cup-vietnam"
+        },
+        {
+          "label": "17th century",
+          "text": "Andrew of Phú Yên, a young catechist, is the first Vietnamese martyr.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "vatican-phu-yen"
+        },
+        {
+          "label": "1773",
+          "text": "Vincent Liem, a Dominican priest, is put to death.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "vatican-vietnam-martyrs"
+        },
+        {
+          "label": "1839",
+          "text": "Andrew Dung-Lac, a parish priest, is beheaded in Hanoi on 21 December.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "vatican-vietnam-martyrs"
+        },
+        {
+          "label": "1911",
+          "text": "The first lasting Protestant mission opens in Da Nang.",
+          "topics": [
+            "mission"
+          ],
+          "source": "ct-vietnam-1968"
+        },
+        {
+          "label": "1968",
+          "text": "Six missionaries die in the fighting at Ban Me Thuot, in the highlands.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "ct-vietnam-1968"
+        },
+        {
+          "label": "1975",
+          "text": "The war ends, and the whole country comes under communist rule. Most missionaries have gone.",
+          "source": "ct-vietnam-hmong"
+        },
+        {
+          "label": "1980s",
+          "text": "Hmong families in the mountains begin to hear the gospel on the radio.",
+          "topics": [
+            "growth"
+          ],
+          "source": "ct-vietnam-hmong"
+        },
+        {
+          "label": "1988",
+          "text": "Pope John Paul II declares 117 martyrs of Vietnam to be saints.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "vatican-vietnam-martyrs"
+        },
+        {
+          "label": "2023",
+          "text": "A Vatican representative is allowed to live in Vietnam.",
+          "source": "vn-vietnam-2024"
+        },
+        {
+          "label": "2026",
+          "text": "Vietnam and the Vatican talk about a visit by the pope.",
+          "topics": [
+            "peace"
+          ],
+          "source": "vn-vietnam-2026"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Vietnam had about 8.1 million Christians in 2020, up from about 7.7 million in 2010.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 8.3% of Vietnam’s people in 2020. About two in three people had no religion, by the same count.",
+          "topics": [
+            "neighbours"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "The alphabet used in Vietnam today was shaped by missionaries. Alexandre de Rhodes used it in a book for new believers.",
+          "topics": [
+            "bible"
+          ],
+          "source": "cup-vietnam",
+          "moment": {
+            "prayer": 4,
+            "photo": "notre-dame-ho-chi-minh-city"
+          }
+        },
+        {
+          "text": "In 1988, 117 martyrs of Vietnam were made saints. Of these, 96 were Vietnamese.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "vatican-vietnam-martyrs",
+          "moment": {
+            "prayer": 0,
+            "photo": "mass-cathedral-nha-trang"
+          }
+        },
+        {
+          "text": "Christians paid to free the priest Andrew Dung-Lac from prison more than once. In 1839 he was arrested again and killed.",
+          "topics": [
+            "persecution"
+          ],
+          "source": "vatican-vietnam-martyrs"
+        },
+        {
+          "text": "Protestants built a tiny thatched chapel at Da Nang in 1913. Their churches became known as Tin Lanh, which means “good news”.",
+          "topics": [
+            "mission"
+          ],
+          "source": "ct-vietnam-1968",
+          "moment": {
+            "prayer": 3,
+            "photo": "evangelical-church-hoi-an"
+          }
+        },
+        {
+          "text": "More than a third of Vietnam’s million Hmong people are now Christian. Many first heard the message on the radio, in their own language.",
+          "topics": [
+            "growth",
+            "mission"
+          ],
+          "source": "ct-vietnam-hmong",
+          "moment": {
+            "prayer": 1,
+            "photo": "wooden-church-kon-tum"
+          }
+        },
+        {
+          "text": "In a survey, 95% of adults in Vietnam who were raised Christian were still Christian.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-east-asia-2024",
+          "moment": {
+            "prayer": 5,
+            "photo": "mass-cathedral-nha-trang"
+          }
+        },
+        {
+          "text": "In 2023 about 38% of adults in Vietnam said they were Buddhist, 10% said Christian and 48% said no religion.",
+          "topics": [
+            "neighbours"
+          ],
+          "source": "pew-east-asia-2024"
+        },
+        {
+          "text": "Christians are projected to be 9.4% of Vietnam’s people by 2070.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-projections"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For freedom to worship",
+          "text": "Pray that every believer could worship openly, in cities and in the mountains.",
+          "topics": [
+            "persecution"
+          ]
+        },
+        {
+          "title": "For Hmong and other highland Christians",
+          "text": "Pray for protection, for good teachers, and for the Bible in each language.",
+          "topics": [
+            "bible",
+            "persecution"
+          ]
+        },
+        {
+          "title": "For leaders of the country",
+          "text": "Pray for wisdom, fairness and trust between the state and the churches.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For Buddhist and non-religious neighbours",
+          "text": "Pray for friendship, respect and kind deeds that speak for themselves.",
+          "topics": [
+            "neighbours"
+          ]
+        },
+        {
+          "title": "For the young in the cities",
+          "text": "Life is fast and work is long. Pray for time to ask the deepest questions."
+        },
+        {
+          "title": "For priests, pastors and sisters",
+          "text": "Pray for good training and joy in serving.",
+          "topics": [
+            "mission"
+          ]
+        },
+        {
+          "title": "For Vietnamese Christians abroad",
+          "text": "Many families left after the war. Thank God for their faith, and pray for their children.",
+          "topics": [
+            "care"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "en": {
+    "summary": "Christianity in the Americas began on this island, and so did the conquest that nearly destroyed its people. Almost at once some Christians stood up and said that it was wrong.",
+    "chapters": [
+      {
+        "period": "1492 to 1511",
+        "title": "The first church in the New World",
+        "photo": "cathedral-santo-domingo",
+        "passages": [
+          {
+            "text": "Columbus came in 1492. Missionaries sailed with him on his second voyage, and on 6 January 1494 the first Mass was said at La Isabela.",
+            "sources": [
+              "vatican-first-baptisms"
+            ]
+          },
+          {
+            "text": "Guaticaba, a Taíno man, had helped the missionaries as an interpreter. He was baptised on 21 September 1496 and took the name Juan Mateo. Soon after he was killed for his faith. “I am God’s servant,” he said in his own language as he died.",
+            "sources": [
+              "vatican-first-baptisms"
+            ]
+          },
+          {
+            "text": "On 8 August 1511 Pope Julius II founded the first dioceses of the Americas.",
+            "sources": [
+              "vatican-first-baptisms"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1511 to 1560",
+        "title": "A voice crying in the wilderness",
+        "photo": "church-dominicans-santo-domingo",
+        "passages": [
+          {
+            "text": "Settlers were given native people to work for them, and many worked them to death. By one estimate there were 100,000 people on the island when the Spanish settled, and 500 about fifty years later.",
+            "sources": [
+              "ch-lights"
+            ]
+          },
+          {
+            "text": "On 21 December 1511 the friar Antonio de Montesinos climbed the pulpit. “I am the voice of Christ crying in the desert of this island,” he said, and told his hearers that they lived in mortal sin.",
+            "sources": [
+              "chi-montesinos",
+              "ch-lights"
+            ]
+          },
+          {
+            "text": "The settlers demanded that he take it back. But all the Dominican friars had signed the sermon, and their leader, Pedro de Córdoba, said he would shut out of the church all who did not free their workers. The king was furious. After a debate at court, laws to protect native people were passed in December 1512. They were “obeyed but not done”.",
+            "sources": [
+              "ch-lights"
+            ]
+          },
+          {
+            "text": "Bartolomé de Las Casas once had native workers of his own. He gave them up, became a Dominican, and crossed the ocean again and again to plead for them.",
+            "sources": [
+              "ch-lights"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "1900 to 2014",
+        "title": "From one church to many",
+        "photo": "evangelical-church-samana",
+        "passages": [
+          {
+            "text": "For four centuries to be Dominican was to be Catholic. In 1970 that was still true of 94% of the people.",
+            "sources": [
+              "pew-latin-america-2014-report"
+            ]
+          },
+          {
+            "text": "Then it changed. By 2014, 23% of adults were Protestant and 18% had no religion. Prayer for healing and lively worship mark both Protestant churches and many Catholic ones.",
+            "sources": [
+              "pew-latin-america-2014-report"
+            ]
+          },
+          {
+            "text": "Popes kept returning to where the story began. John Paul II came in 1979, 1984 and 1992. In 1984 he spoke of the friars who had defended the Indigenous peoples, and did not deny the ties “between the cross and the sword”.",
+            "sources": [
+              "vatican-santo-domingo-1984",
+              "vatican-santo-domingo-1992"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Since 2015",
+        "title": "Neighbours",
+        "photo": "mass-cathedral-santo-domingo",
+        "passages": [
+          {
+            "text": "The old question, who counts as a neighbour, is still asked. Haitians have long crossed the border to work, and as Haiti fell into chaos more came. In 2015 Pope Francis told the bishops that the church must not be indifferent to them.",
+            "sources": [
+              "vatican-dominican-bishops-2015",
+              "vn-dominican-2025"
+            ]
+          },
+          {
+            "text": "In July 2025 the bishops praised the country for the schools and hospitals it had opened to migrants. They also said that raids “generate feelings of hatred”, and that God’s love has no borders.",
+            "sources": [
+              "vn-dominican-2025"
+            ]
+          }
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Guaticaba",
+        "years": "Baptised 1496",
+        "text": "A Taíno interpreter, the first person known to be baptised in the Americas.",
+        "source": "vatican-first-baptisms"
+      },
+      {
+        "name": "Antonio de Montesinos",
+        "years": "Preached in 1511",
+        "text": "A Dominican friar who told the powerful that they were in sin.",
+        "source": "ch-lights"
+      },
+      {
+        "name": "Pedro de Córdoba",
+        "years": "Leader of the friars in 1511",
+        "text": "He stood by Montesinos, even against the king.",
+        "source": "ch-lights"
+      }
+    ]
+  }
+}

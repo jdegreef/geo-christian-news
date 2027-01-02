@@ -10,7 +10,142 @@
     "languages": {
       "en": {
         "alt": "Basilica interior with deep blue stained glass windows",
-        "caption": "Inside the basilica in Ivory Coast"
+        "caption": "Inside the Basilica of Our Lady of Peace in Yamoussoukro"
+      }
+    }
+  },
+  {
+    "file": "baptist-music-group-abidjan",
+    "width": 1600,
+    "height": 1046,
+    "credit": "Esilue",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Groupe_Musical_de_l%27Eglise_Baptiste_Evangelique_AEBECI_d%27Adjam%C3%A9.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church music group in matching orange shirts",
+        "caption": "A Baptist church music group in Abidjan"
+      }
+    }
+  },
+  {
+    "file": "methodist-church-cocody",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Zenman",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:EgliseMethodiste_Cocody.JPG",
+    "languages": {
+      "en": {
+        "alt": "Low white church with a tall cross and flowers in front",
+        "caption": "The United Methodist Jubilee church in Cocody, Abidjan"
+      }
+    }
+  },
+  {
+    "file": "saint-pauls-cathedral-abidjan",
+    "width": 1600,
+    "height": 739,
+    "credit": "Edison McCullen",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-Paul_d%27Abidjan_-_vue_centrale_int%C3%A9rieure.jpg",
+    "languages": {
+      "en": {
+        "alt": "Modern cathedral interior with large crosses on yellow walls",
+        "caption": "Inside Saint Paul’s Cathedral in Abidjan"
+      }
+    }
+  },
+  {
+    "file": "saint-laurent-yopougon",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Emmanuel Dabo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paroisse_Saint_Laurent.JPG",
+    "languages": {
+      "en": {
+        "alt": "Modern church with a curved yellow roof",
+        "caption": "Saint Laurent parish church in Yopougon"
+      }
+    }
+  },
+  {
+    "file": "mural-saint-laurent-yopougon",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Emmanuel Dabo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fresque_de_la_paroisse_Saint_Laurent.JPG",
+    "languages": {
+      "en": {
+        "alt": "Church interior with a large painted wall behind the altar",
+        "caption": "A mural at Saint Laurent parish in Yopougon"
+      }
+    }
+  },
+  {
+    "file": "saint-pauls-cathedral-glass",
+    "width": 1600,
+    "height": 930,
+    "credit": "Anthere",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cathedrale_St_Paul_Abidjan_2.jpg",
+    "languages": {
+      "en": {
+        "alt": "Cathedral interior with a long wall of stained glass",
+        "caption": "The stained glass of Saint Paul’s Cathedral in Abidjan"
+      }
+    }
+  },
+  {
+    "file": "church-grand-bassam-building",
+    "width": 1600,
+    "height": 720,
+    "credit": "Palmstephanieh",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_Grande_%C3%A9glise_de_Grand_Bassam_en_construction_02.jpg",
+    "languages": {
+      "en": {
+        "alt": "Large unfinished concrete church with tall arches and a crane",
+        "caption": "A large church being built at Grand-Bassam"
+      }
+    }
+  },
+  {
+    "file": "church-soubre",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Cyriac Gbogou",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paroisse_Saints_Martyrs_de_l%27Ouganda_de_Soubr%C3%A9_2.JPG",
+    "languages": {
+      "en": {
+        "alt": "Long low church with a tall concrete bell tower on a lawn",
+        "caption": "The parish church of the Ugandan Martyrs in Soubré"
+      }
+    }
+  },
+  {
+    "file": "church-dimbokro",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Kod B",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paroisse_Saint-Joseph_de_Dimbokro_02.jpg",
+    "languages": {
+      "en": {
+        "alt": "Cream church wall with round windows shaped like crosses in the sun",
+        "caption": "The parish church of St Joseph in Dimbokro"
       }
     }
   }

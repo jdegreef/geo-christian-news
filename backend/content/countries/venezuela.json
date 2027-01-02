@@ -1,0 +1,341 @@
+{
+  "iso2": "VE",
+  "figures": [
+    {
+      "measure": "christians",
+      "year": 2020,
+      "value": 25100000,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2020,
+      "value": 88.1,
+      "source": "pew-projections"
+    },
+    {
+      "measure": "christian_share",
+      "year": 2070,
+      "value": 82.0,
+      "source": "pew-projections",
+      "projection": true
+    },
+    {
+      "measure": "christian_share",
+      "year": 2010,
+      "value": 89.4,
+      "source": "pew-composition"
+    },
+    {
+      "measure": "population",
+      "year": 2025,
+      "value": 28516896,
+      "source": "wb-population"
+    },
+    {
+      "measure": "child_share",
+      "year": 2025,
+      "value": 24.9,
+      "source": "wb-children"
+    },
+    {
+      "measure": "urban_share",
+      "year": 2025,
+      "value": 89.3,
+      "source": "wb-urban"
+    },
+    {
+      "measure": "internet_share",
+      "year": 2024,
+      "value": 76.7,
+      "source": "wb-internet"
+    },
+    {
+      "measure": "literacy",
+      "year": 2017,
+      "value": 97.2,
+      "source": "wb-literacy"
+    },
+    {
+      "measure": "life_expectancy",
+      "year": 2024,
+      "value": 72.7,
+      "source": "wb-life-expectancy"
+    }
+  ],
+  "languages": {
+    "en": {
+      "name": "Venezuela",
+      "other_names": [
+        "Venezuelan",
+        "Venezuelans"
+      ],
+      "headline": "Two new saints, and a church that stays beside the hungry",
+      "summary": "About 88 in 100 Venezuelans are Christian. Most are Catholic, and there is a growing number of evangelicals. Churches have fed and comforted people through years of crisis, and since June 2026 through the loss of two great earthquakes.",
+      "state": [
+        {
+          "aspect": "churches",
+          "text": "In a 2014 survey, 73% of adults said they were Catholic and 17% Protestant. Protestants went to church far more often: 67% of them every week, against 17% of Catholics.",
+          "sources": [
+            "pew-latin-america-2014-report",
+            "pew-latin-america-practice"
+          ]
+        },
+        {
+          "aspect": "growth",
+          "text": "The number of Christians fell a little, from about 26 million in 2010 to 25 million in 2020. The whole population shrank too, as families left the country.",
+          "sources": [
+            "pew-composition",
+            "ct-venezuela-2019"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "After the political upheaval of January 2026, the Catholic bishops asked for reconciliation, free elections and the release of political prisoners. Evangelical leaders asked for calm and prayer.",
+          "sources": [
+            "vn-venezuela-2026",
+            "cdi-venezuela-2026"
+          ]
+        },
+        {
+          "aspect": "challenges",
+          "text": "Two earthquakes in June 2026 killed more than 6,500 people. Many families still live in tents and shelters.",
+          "sources": [
+            "cdi-venezuela-earthquake"
+          ]
+        },
+        {
+          "aspect": "hope",
+          "text": "In October 2025 the country celebrated its first two saints: a doctor who treated the poor, and a religious sister who served schools and parishes.",
+          "sources": [
+            "vn-venezuela-saints",
+            "vn-venezuela-saints-letter"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "label": "1532",
+          "text": "Rodrigo de Bastidas becomes the first bishop, at Coro.",
+          "source": "vatican-venezuela-1985"
+        },
+        {
+          "label": "1561",
+          "text": "Bishop Pedro de Ágreda begins to teach future priests himself, as there are too few.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-venezuela-1985"
+        },
+        {
+          "label": "1736",
+          "text": "The statue of the Divina Pastora, the Divine Shepherdess, comes to the village of Santa Rosa.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vn-divina-pastora-2020"
+        },
+        {
+          "label": "1770",
+          "text": "Bishop Mariano Martí begins his work. He will ride to more than 300 towns and villages.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-venezuela-1985"
+        },
+        {
+          "label": "1792",
+          "text": "Francisco de Ibarra is the first bishop born in Venezuela. He is later the first archbishop of Caracas.",
+          "source": "vatican-venezuela-1985"
+        },
+        {
+          "label": "Early 20th century",
+          "text": "Oil companies bring foreign workers. Many are Protestants, who share their faith.",
+          "topics": [
+            "mission"
+          ],
+          "source": "ct-venezuela-2019"
+        },
+        {
+          "label": "1950",
+          "text": "By now there are Protestant services in Spanish, English and German.",
+          "topics": [
+            "worship"
+          ],
+          "source": "ct-venezuela-2019"
+        },
+        {
+          "label": "1985",
+          "text": "John Paul II is the first pope to visit Venezuela.",
+          "source": "vatican-venezuela-1985"
+        },
+        {
+          "label": "1995",
+          "text": "María de San José is the first Venezuelan to be declared blessed.",
+          "source": "vatican-venezuela-1996"
+        },
+        {
+          "label": "2019",
+          "text": "By now more than 3 million people have left the country.",
+          "topics": [
+            "care"
+          ],
+          "source": "ct-venezuela-2019"
+        },
+        {
+          "label": "2025",
+          "text": "José Gregorio Hernández and Carmen Rendiles become Venezuela’s first saints.",
+          "source": "vn-venezuela-saints"
+        },
+        {
+          "label": "2026",
+          "text": "Two earthquakes strike on 24 June. Churches and charities help the survivors.",
+          "topics": [
+            "care"
+          ],
+          "source": "cdi-venezuela-earthquake"
+        }
+      ],
+      "fact": [
+        {
+          "text": "Venezuela had about 25 million Christians in 2020, a little fewer than in 2010.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-composition"
+        },
+        {
+          "text": "Christians were 88.1% of Venezuela’s people in 2020.",
+          "source": "pew-projections"
+        },
+        {
+          "text": "In 1970 about 93% of Venezuelans were Catholic. In a 2014 survey it was 73%.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-latin-america-2014-report"
+        },
+        {
+          "text": "In 2014 two in three Protestants in Venezuela went to church every week. Among Catholics it was about one in six.",
+          "topics": [
+            "worship"
+          ],
+          "source": "pew-latin-america-practice"
+        },
+        {
+          "text": "José Gregorio Hernández, a doctor, is known as “the doctor of the poor”. In October 2025 he became one of Venezuela’s first two saints.",
+          "topics": [
+            "care"
+          ],
+          "source": "vn-venezuela-saints-letter",
+          "moment": {
+            "prayer": 1,
+            "photo": "christmas-mass-chaguaramal"
+          }
+        },
+        {
+          "text": "Bishop Mariano Martí spent 13 years riding round his vast diocese in the 1770s and 1780s. His notes on its towns are still used by historians.",
+          "topics": [
+            "mission"
+          ],
+          "source": "vatican-venezuela-1985",
+          "moment": {
+            "prayer": 4,
+            "photo": "merida-cathedral-inside"
+          }
+        },
+        {
+          "text": "Oil helped to bring Protestant churches to Venezuela. Workers and managers from abroad began services there in the early 20th century.",
+          "topics": [
+            "mission"
+          ],
+          "source": "ct-venezuela-2019",
+          "moment": {
+            "prayer": 5,
+            "photo": "san-jose-maracaibo"
+          }
+        },
+        {
+          "text": "Every 14 January a huge crowd walks with the statue of the Divina Pastora to the city of Barquisimeto.",
+          "topics": [
+            "worship"
+          ],
+          "source": "vn-divina-pastora-2020",
+          "moment": {
+            "prayer": 2,
+            "photo": "people-procession-divina-pastora"
+          }
+        },
+        {
+          "text": "In December 2026 staff of the charity World Vision gave 172 toys to children who had lost their homes in the earthquakes.",
+          "topics": [
+            "care"
+          ],
+          "source": "cdi-venezuela-earthquake",
+          "moment": {
+            "prayer": 3,
+            "photo": "holy-wednesday-maracaibo"
+          }
+        },
+        {
+          "text": "Christians are projected to be 82% of Venezuela’s people by 2070.",
+          "topics": [
+            "growth"
+          ],
+          "source": "pew-projections"
+        }
+      ],
+      "prayers": [
+        {
+          "title": "For survivors of the earthquakes",
+          "text": "Pray for people who lost family and homes in June 2026, and for all who are rebuilding.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For daily needs",
+          "text": "Many families have gone without food and medicine. Pray for fair wages, full shops and open hospitals.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For peace and justice",
+          "text": "Pray for leaders who tell the truth, and for a country where all can speak freely.",
+          "topics": [
+            "peace"
+          ]
+        },
+        {
+          "title": "For families far apart",
+          "text": "Millions have left. Pray for parents, children and grandparents who miss each other.",
+          "topics": [
+            "care"
+          ]
+        },
+        {
+          "title": "For pastors and priests",
+          "text": "Some have gone hungry with their people. Pray for strength and friends.",
+          "topics": [
+            "worship"
+          ]
+        },
+        {
+          "title": "For unity",
+          "text": "Pray that Catholics and evangelicals would serve side by side.",
+          "topics": [
+            "unity"
+          ]
+        },
+        {
+          "title": "For Venezuelans abroad",
+          "text": "Pray for a welcome wherever they live, and for churches that open their doors.",
+          "topics": [
+            "neighbours"
+          ]
+        }
+      ]
+    }
+  }
+}

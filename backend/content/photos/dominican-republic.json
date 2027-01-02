@@ -10,7 +10,142 @@
     "languages": {
       "en": {
         "alt": "Cathedral nave with stone columns, a ribbed vault and dark pews",
-        "caption": "Inside the Cathedral of Santo Domingo, Dominican Republic"
+        "caption": "Inside the Cathedral of Santo Domingo"
+      }
+    }
+  },
+  {
+    "file": "mass-cathedral-santo-domingo",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Mariordo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Misa_Catedral_Primada_CCSD_08_2019_7328.jpg",
+    "languages": {
+      "en": {
+        "alt": "Altar servers with a cross leading clergy in green through a stone cathedral",
+        "caption": "Mass at the cathedral in Santo Domingo"
+      }
+    }
+  },
+  {
+    "file": "evangelical-church-samana",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Farragutful",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dominican_Evangelical_Church,_Saman%C3%A1.JPG",
+    "languages": {
+      "en": {
+        "alt": "White wooden church with a red roof and a small steeple",
+        "caption": "The Dominican Evangelical Church in Samaná"
+      }
+    }
+  },
+  {
+    "file": "basilica-higuey",
+    "width": 1586,
+    "height": 1600,
+    "credit": "Celiovmota",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlicaHig%C3%BCey.jpg",
+    "languages": {
+      "en": {
+        "alt": "Modern basilica with a tall, slender concrete arch",
+        "caption": "The Basilica of Our Lady of Altagracia in Higüey"
+      }
+    }
+  },
+  {
+    "file": "church-dominicans-santo-domingo",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Phyrexian",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_-_Iglesia_de_los_Dominicos_0662.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church with a red carpet, stone arches and a golden altar",
+        "caption": "Inside the Church of the Dominicans in Santo Domingo"
+      }
+    }
+  },
+  {
+    "file": "san-francisco-monastery-ruins",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Capilla_Tercera_Orden_Ruinas_San_Francisco_CCSD_08_2019_0086.jpg",
+    "languages": {
+      "en": {
+        "alt": "Roofless stone chapel with brick arches open to the sky",
+        "caption": "A chapel in the ruins of the San Francisco monastery, Santo Domingo"
+      }
+    }
+  },
+  {
+    "file": "dominican-convent-garden",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Mariordo (Mario Roberto Duran Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Convento_Dominicos_CCSD_03_2019_3701.jpg",
+    "languages": {
+      "en": {
+        "alt": "Convent courtyard with two levels of arches and palm trees",
+        "caption": "The garden of the Dominican convent in Santo Domingo"
+      }
+    }
+  },
+  {
+    "file": "evangelical-church-santo-domingo",
+    "width": 1600,
+    "height": 1200,
+    "credit": "-wuppertaler",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DOM_Santo_Domingo,_Ciudad_Colonial,_Primera_Iglesia_Evang%C3%A9lica_Dominicana_0007.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church interior with yellow walls, stained glass windows and wooden pews",
+        "caption": "Inside an Evangelical church in Santo Domingo"
+      }
+    }
+  },
+  {
+    "file": "santa-barbara-church-restoration",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Restoration_Iglesia_Santa_Barbara_CCSD_03_2019_4970.jpg",
+    "languages": {
+      "en": {
+        "alt": "Workers on scaffolding at an old church with a white tower and orange front",
+        "caption": "Workers restore the church of Santa Bárbara in Santo Domingo"
+      }
+    }
+  },
+  {
+    "file": "cathedral-santo-domingo-east",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_Primada_CCSD_09_2018_1278.jpg",
+    "languages": {
+      "en": {
+        "alt": "Old stone walls and towers behind an iron fence",
+        "caption": "The cathedral of Santo Domingo from the east"
       }
     }
   }

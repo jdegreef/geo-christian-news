@@ -2,6 +2,13 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { stat } from 'node:fs/promises';
 import { expect, test } from '@playwright/test';
 
+// Countries join the site in batches, so what these tests expect is read from their files.
+const folder = '../backend/content/countries';
+const countryFiles = readdirSync(folder).map((file) => readFileSync(`${folder}/${file}`, 'utf8'));
+const firstCountry = countryFiles
+	.map((file): string => JSON.parse(file).languages.en.name)
+	.sort((a, b) => a.localeCompare(b, 'en'))[0];
+
 test('a reader goes from the home page to a country and compares it', async ({ page }) => {
 	await page.goto('/');
 	// The home page shows a few countries, and leads to the rest.
@@ -14,7 +21,9 @@ test('a reader goes from the home page to a country and compares it', async ({ p
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Nigeria');
 	await expect(page.locator('[aria-current=date]')).toHaveCount(1);
 	await page.getByRole('button', { name: 'Pressure on Christians' }).click();
-	await expect(page.getByText('No score', { exact: true })).toHaveCount(47);
+	// The watch list scores only some countries; each other country says so.
+	const unscored = countryFiles.filter((file) => !file.includes('"measure": "pressure"'));
+	await expect(page.getByText('No score', { exact: true })).toHaveCount(unscored.length);
 });
 
 test('draft news stays off the page', async ({ page }) => {
@@ -647,14 +656,14 @@ test.describe('on a phone', () => {
 
 	test('a tap just beside a small country on the map still opens it', async ({ page }) => {
 		await page.goto('/');
-		const ghana = page.getByRole('navigation', { name: 'World map' }).getByRole('link', {
-			name: 'Ghana'
+		const jamaica = page.getByRole('navigation', { name: 'World map' }).getByRole('link', {
+			name: 'Jamaica'
 		});
-		await ghana.scrollIntoViewIfNeeded();
-		const box = (await ghana.boundingBox())!;
+		await jamaica.scrollIntoViewIfNeeded();
+		const box = (await jamaica.boundingBox())!;
 		expect(box.width).toBeLessThan(12);
 		await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height + 6);
-		await expect(page).toHaveURL(/\/countries\/ghana$/);
+		await expect(page).toHaveURL(/\/countries\/jamaica$/);
 	});
 });
 
@@ -742,7 +751,7 @@ test('a reader browses by region, opens one, and goes on to a country and the ne
 	await page.getByRole('heading', { name: 'Ghana' }).getByRole('link').click();
 	const next = page.locator('#next');
 	await expect(next.getByRole('link', { name: 'More of West Africa' })).toBeVisible();
-	await expect(next.locator('h3 a').first()).toHaveText('Nigeria');
+	await expect(next.locator('h3 a').first()).toHaveText('Ivory Coast');
 	await next.getByRole('link', { name: /^Next: Greece/ }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Greece');
 	expect((await page.goto('/regions/atlantis'))?.status()).toBe(404);
@@ -763,9 +772,9 @@ test('countries can be grouped by tradition, size and need, and the last leads t
 	await ways.getByRole('link', { name: 'Need' }).click();
 	await expect(group('All three').getByRole('link', { name: 'Nigeria' })).toBeVisible();
 	await page.goto('/countries?by=nonsense');
-	await expect(page.locator('main li h2').first()).toHaveText('Argentina');
+	await expect(page.locator('main li h2').first()).toHaveText(firstCountry);
 	await page.goto('/countries/zimbabwe');
-	await expect(page.getByRole('link', { name: 'Next: Argentina' })).toBeVisible();
+	await expect(page.getByRole('link', { name: `Next: ${firstCountry}` })).toBeVisible();
 	await page.goto('/countries/nigeria/history');
 	await page.getByRole('link', { name: /^Next:/ }).click();
 	await expect(page).toHaveURL(/\/history$/);

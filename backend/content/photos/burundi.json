@@ -1,5 +1,35 @@
 [
   {
+    "file": "gitega-mushasha-church",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Tequendamia",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gitega_Church.JPG",
+    "languages": {
+      "en": {
+        "alt": "Long brick church with a square bell tower on a wide lawn",
+        "caption": "The church at Mushasha in Gitega"
+      }
+    }
+  },
+  {
+    "file": "church-hills-gahongwe",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Arthur Nkunzimana",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eglise_pentecote_de_Gahongwe.jpg",
+    "languages": {
+      "en": {
+        "alt": "Long white church on a green hill, with a lake and clouds behind",
+        "caption": "A Pentecostal church on the hills of Gahongwe"
+      }
+    }
+  },
+  {
     "file": "pentecostal-church-bujumbura",
     "width": 1600,
     "height": 1071,
@@ -10,7 +40,112 @@
     "languages": {
       "en": {
         "alt": "Brick church with red and black crosses beside a city street",
-        "caption": "A Pentecostal church in Bujumbura, Burundi"
+        "caption": "A Pentecostal church in Bujumbura"
+      }
+    }
+  },
+  {
+    "file": "regina-mundi-cathedral-bujumbura",
+    "width": 1600,
+    "height": 1152,
+    "credit": "Edouard mhg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Regina_Mundi_de_Bujumbura,_2024-2.jpg",
+    "languages": {
+      "en": {
+        "alt": "Modern cathedral with a tall thin tower at the end of a wide road",
+        "caption": "Regina Mundi Cathedral in Bujumbura, in 2024"
+      }
+    }
+  },
+  {
+    "file": "new-jerusalem-church",
+    "width": 1200,
+    "height": 1600,
+    "credit": "Arthur Nkunzimana",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eglise_nouvelle_Jerusalem_au_Burundi.jpg",
+    "languages": {
+      "en": {
+        "alt": "Church with a large red cone-shaped roof",
+        "caption": "The New Jerusalem church in Burundi"
+      }
+    }
+  },
+  {
+    "file": "regina-mundi-cathedral-front",
+    "width": 1600,
+    "height": 1034,
+    "credit": "Edouard mhg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Regina_Mundi_de_Bujumbura,_2024-4.jpg",
+    "languages": {
+      "en": {
+        "alt": "The front of a modern cathedral with tall arched windows",
+        "caption": "The front of Regina Mundi Cathedral in Bujumbura"
+      }
+    }
+  },
+  {
+    "file": "former-greek-church-bujumbura",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Edouard mhg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:EGLISE_BURUNDI_01.jpg",
+    "languages": {
+      "en": {
+        "alt": "Small domed church on a city street",
+        "caption": "The former Greek Orthodox church in the centre of Bujumbura"
+      }
+    }
+  },
+  {
+    "file": "church-kagongo",
+    "width": 1600,
+    "height": 1109,
+    "credit": "Arthur Nkunzimana (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eglise_%C3%A0_Kagongo.jpg",
+    "languages": {
+      "en": {
+        "alt": "Brick church with an arched doorway beside a palm tree",
+        "caption": "A brick church in Kagongo"
+      }
+    }
+  },
+  {
+    "file": "church-mwange",
+    "width": 1600,
+    "height": 1153,
+    "credit": "Arthur Nkunzimana (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eglise_EEAC_%C3%A0_Mwange.jpg",
+    "languages": {
+      "en": {
+        "alt": "Brick church with a cross in its wall, on a grassy slope",
+        "caption": "A village church in Mwange"
+      }
+    }
+  },
+  {
+    "file": "prayer-wall-muramvya",
+    "width": 1600,
+    "height": 1200,
+    "credit": "NIHEREWENIMANA Richard",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ave_MARIE_Muramvya6.jpg",
+    "languages": {
+      "en": {
+        "alt": "White and blue wall with a prayer painted in Kirundi, French and Latin",
+        "caption": "A prayer in three languages on a shrine in Muramvya"
       }
     }
   }
