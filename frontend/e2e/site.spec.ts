@@ -656,14 +656,14 @@ test.describe('on a phone', () => {
 
 	test('a tap just beside a small country on the map still opens it', async ({ page }) => {
 		await page.goto('/');
-		const jamaica = page.getByRole('navigation', { name: 'World map' }).getByRole('link', {
-			name: 'Jamaica'
+		const fiji = page.getByRole('navigation', { name: 'World map' }).getByRole('link', {
+			name: 'Fiji'
 		});
-		await jamaica.scrollIntoViewIfNeeded();
-		const box = (await jamaica.boundingBox())!;
+		await fiji.scrollIntoViewIfNeeded();
+		const box = (await fiji.boundingBox())!;
 		expect(box.width).toBeLessThan(12);
 		await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height + 6);
-		await expect(page).toHaveURL(/\/countries\/jamaica$/);
+		await expect(page).toHaveURL(/\/countries\/fiji$/);
 	});
 });
 
@@ -790,8 +790,8 @@ test('a topic gathers facts, history and prayer from many countries', async ({ p
 	await expect(facts).toHaveCount(6);
 	await expect(facts.first().locator('.source')).toHaveAttribute('href', /^https:/);
 	await expect(page.locator('#history li').first()).toContainText('Armenia');
-	await page.locator('#pray').getByRole('link', { name: 'India' }).click();
-	await expect(page).toHaveURL(/\/countries\/india#pray$/);
+	await page.locator('#pray').getByRole('link', { name: 'Armenia' }).click();
+	await expect(page).toHaveURL(/\/countries\/armenia#pray$/);
 	await page.goto('/topics/persecution');
 	await expect(page.locator('#ranking li').first()).toContainText('North Korea');
 	const dates = await page.locator('#history li > b').allTextContents();
